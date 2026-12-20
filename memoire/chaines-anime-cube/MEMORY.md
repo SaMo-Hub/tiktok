@@ -1,0 +1,8 @@
+- [relecture-logique-objets](relecture-logique-objets.md) — En relisant une vidéo, vérifier la logique physique des objets et que chaque idée dite…
+- [rires-voix-sacha](rires-voix-sacha.md) — Tout rire dans une vidéo (personnage ou foule) se fait avec le clone de la voix de Sacha, jamais avec…
+- [musique-facon-numbers](musique-facon-numbers.md) — Musique originale « façon Numbers » intégrée quand la vidéo doit partir seule
+- [ouverture-dans-ce-monde](ouverture-dans-ce-monde.md) — Chaque vidéo d'Anime Cube commence par « Dans ce monde, … », parties 2+ comprises
+- [horaires-vacances-weekend](horaires-vacances-weekend.md) — Vacances et week-end : matin 8-10 h, soir 17 h, jamais 7 h 30 / 18 h
+- [heros-pas-en-haillons](heros-pas-en-haillons.md) — Héros d'Anime Cube : pas en haillons par défaut, une tenue soignée + un détail signature
+- [lumiere-lames-accent](lumiere-lames-accent.md) — La lumière d'une lame ou d'un pouvoir colore en accent, jamais toute l'image
+- [pas-de-flou](pas-de-flou.md) — Aucun flou de profondeur de champ dans les vidéos : flou={0} partout

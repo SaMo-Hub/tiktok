@@ -1,0 +1,11 @@
+- [Séries écrites en entier](series-ecrites-en-entier.md) — toutes les parties scriptées d'avance ; suite publiée le lendemain (13 h), fabriquée d'avance
+- [Matin automatique avec musique](matin-automatique-musique.md) — vidéos 7 h 30/10 h publiées seules avec musique du catalogue très basse ; soir en rappel
+- [Voix personnages en float32](voix-personnages-float32.md) — nina/mère clonées en float32, niveau calé sur le narrateur, écoute par fichiers ou Régie (jamais d'Artifact)
+- [Série pas obligatoire](serie-pas-obligatoire.md) — épisode unique si pas de cliffhanger fort ; série seulement si la coupure donne vraiment envie
+- [Vérifier les personnages avant d'animer](verifier-personnages-avant-animer.md) — gros plans de chaque perso et variante (lunettes, barbe…) avant toute animation
+- [Pas de page Artifact](pas-de-page-artifact.md) — jamais de « proto » ; fichiers dans l'épisode + Régie pour le téléphone
+- [Vérifier chaque image](verifier-chaque-image.md) — relecture dense : corps qui se traversent, mains jointes sur la paroi, bras qui sautent, effets stylisés
+- [Succès du Mur d'eau p1](succes-mur-eau-p1.md) — 221 k vues : première image, romance entre deux mondes, fin ouverte ; décollage à 40 h
+- [Résumé court pour valider](resume-court-pour-valider.md) — scripts à valider : histoire, enjeu, nombre de parties, rien de plus
+- [Style des règles](style-des-regles.md) — règles vie/mort/amour/temps, chose rare et visible ; jamais de gag du quotidien ni de mème
+- [Retours dans un fichier MD](retours-dans-fichier-md.md) — tout retour de Sacha va le jour même dans docs/retours-sacha.md, relu avant chaque vidéo

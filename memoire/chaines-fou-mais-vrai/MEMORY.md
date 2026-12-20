@@ -1,0 +1,2 @@
+- [État cartoon explainer](cartoon-explainer-etat.md) — niche généraliste, pilote Agloe, pas de clés API, voix Piper + SVG codé
+- [Valider une image avant la vidéo](valider-image-avant-video.md) — toujours montrer un PNG de la scène avant de rendre le MP4

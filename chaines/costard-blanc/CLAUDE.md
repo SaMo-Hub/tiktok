@@ -22,7 +22,7 @@ Code : `essais/style-roblox/src/t4/TroupeToro.ts`, `TenuesToro.ts`, `Accessoires
 ## Âges et voix (20/12/2026)
 
 - Lycéens, ~16 ans (pas 20 ans : retour de Sacha). Pas de voiture conduite par eux (chauffeur, limousine, scooter).
-- Dorian = voix `sacha` ; Romy = voix `nina` (avec ses émotions) ; **Inès = voix à créer** par Sacha (2ᵉ fille du même âge, sûre d'elle, moqueuse).
+- Dorian = voix `dorian` (narrateur et répliques) et Romy = voix `romy`, créées par Sacha dans ElevenLabs le 20/12/2026 (nonchalantes, confiantes, insolentes ; `assets/voix/`) ; **Inès = voix à créer** par Sacha (sûre d'elle, traînante, moqueuse, plus aiguë que Romy). Prompts ElevenLabs : décrire une « young adult, around 19, very youthful voice » (un âge mineur est refusé), « Native French speaker… no English accent », et coller soi-même le texte français.
 
 ## Règles de la chaîne
 

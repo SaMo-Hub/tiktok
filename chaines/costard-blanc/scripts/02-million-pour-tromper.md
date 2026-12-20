@@ -1,7 +1,7 @@
 # 02 — On m'a payé un million pour larguer ma copine devant tout le monde (script v1, 20/12/2026, à valider)
 
 **Source** : thème repris de @Toromation, « Her Billionaire Dad Paid Me $10,000,000 to Dump Her » (Shorts `Sfd3q3QMFoM`). Retours de Sacha du 20/12 : Inès la rivale pose la mallette ; pas de baiser, Dorian quitte Romy en public ; le couple est complice et partage l'argent (500 000 chacun), **révélé seulement dans la dernière scène**. Répliques, gags et mise en scène à nous.
-**Âges** : lycéens, ~16 ans (pas 20, retour de Sacha du 20/12). **Voix** : Dorian = `sacha` (narrateur et répliques) ; Romy = `nina` (émotions `triste` pour la rupture, `curieuse`/neutre ailleurs) ; **Inès : voix manquante** (2ᵉ fille du même âge, à créer par Sacha dans ElevenLabs : sûre d'elle, un peu traînante, moqueuse ; deux filles ne peuvent pas avoir la même voix dans une scène). **Durée visée** : ~65 s (≈ 240 mots).
+**Âges** : lycéens, ~16 ans (pas 20, retour de Sacha du 20/12). **Voix** : Dorian = `dorian` (narrateur et répliques) ; Romy = `romy` ; **Inès : voix manquante** (2ᵉ fille du même âge, à créer par Sacha dans ElevenLabs : sûre d'elle, un peu traînante, moqueuse ; deux filles ne peuvent pas avoir la même voix dans une scène). **Durée visée** : ~65 s (≈ 240 mots).
 
 **Ce qui doit faire commenter** : « il mérite pas Romy » pendant la rupture, puis « qui est le vrai méchant ? » ; « j'avais vu le collyre » (indice du plan 6) ; le clin d'œil avant le micro (plan 10) ; la dernière réplique.
 

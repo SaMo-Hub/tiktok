@@ -14,12 +14,14 @@ l'âge, puis le timbre. Une même voix peut jouer plusieurs rôles de son type (
 | `nina` | fille | 10-12 ans (passe pour 15) | vive, claire, expressive | enfant, ado héroïne, petite sœur | chuchote, curieuse, excitee, inquiete, triste, peur | ElevenLabs « Adina » (prise 2), fournie par Sacha | Nina (Le mur d'eau) ; Lina (La deuxième vie) ; Yuna (La lame rouge) |
 | `come` | homme | 18-25 ans | plus aigu que Sacha, sûr de lui | rival arrogant, brute, ado | — | dérivée : `sacha` +2 demi-tons (`reglages.json` : `base`, `demi_tons`) | Côme (La flamme blanche) ; Darius (La lame rouge) |
 | `sacha` | homme | 20-30 ans | naturelle, posée, dynamique (voix par défaut) | narrateur, héros | — | clone de la voix de Sacha (15 s de sa vidéo « Et si tu pouvais choisir ta vitesse chaque matin ») | narrateur de toutes les chaînes ; Milo, Kael |
+| `dorian` | homme | 18-20 ans (voix jeune) | nonchalante, confiante, insolente, sarcastique, un peu voilée | héros narquois, jeune riche, narrateur à la 1ʳᵉ personne | — | ElevenLabs Voice Design (« Voice 9.3 »), créée par Sacha le 20/12/2026 (référence : 12,4 premières secondes, float32) | Dorian (Costard blanc) |
+| `romy` | femme | 18-20 ans (voix jeune) | nonchalante, confiante, insolente, chaude, un peu voilée | héroïne sûre d'elle, copine, ado insolente | — | ElevenLabs Voice Design (« Voice 7.1 »), créée par Sacha le 20/12/2026 (référence : 14,75 premières secondes, float32) | Romy (Costard blanc) |
 | `ombre` | homme | 25-35 ans | sombre, grave, monotone, inquiétante | monstre, entité, méchant calme, directeur froid | — | ElevenLabs, créée par Sacha | l'Orbe / l'ombre (La flamme blanche) ; le directeur et le démon (La lame rouge) |
 | `mere` | femme | 35-45 ans | douce, presque chuchotée (+13 dB) | mère, femme tendre | tendre, grave, terrifiee, colere, pleure, joie | ElevenLabs, créée par Sacha | la mère de Milo ; la mère de Yuna (La lame rouge) |
 | `directrice` | femme | 45-60 ans | sèche, autoritaire, cassante | directrice, juge, cheffe | — | ElevenLabs, créée par Sacha | la directrice de l'académie |
 | `grandpere` | homme | 65-75 ans | grave, rocailleuse, chaude, lente | grand-père, vieux maître, artisan | — (scène d'émotions à faire si besoin) | ElevenLabs Voice Design, créée par Sacha le 20/12/2026 | le grand-père forgeron (La lame rouge) |
 
-Trous de la distribution (à créer avec l'accord de Sacha quand un rôle le demande) : femme 15-25 ans, homme 40-60 ans chaleureux,
+Trous de la distribution (à créer avec l'accord de Sacha quand un rôle le demande) : 2ᵉ jeune femme moqueuse (Inès, Costard blanc, en cours), homme 40-60 ans chaleureux,
 vieille femme.
 
 Format d'une voix : `<nom>/reference.wav` (24 kHz mono) + `reference.txt` (texte exact lu) + `reglages.json` ; les voix ElevenLabs

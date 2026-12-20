@@ -1,0 +1,77 @@
+- [Projet chaînes TikTok](projet-chaines-tiktok.md) — 8 chaînes isolées (dont karma-au-volant et on-en-connait-tous-un (ex-les-regles-de-lou) créées le 02/11/2026), dossiers renommés le 27/10/2026
+- [Valider une image avant la vidéo](valider-image-avant-video.md) — toujours montrer un PNG de la scène avant de rendre le MP4
+- [Sujets cartoon = titres RicksClips](cartoon-sujets-ricksclips.md) — chaîne « Fou mais vrai » : prochains épisodes sur les titres RicksClips, script réécrit et vérifié
+- [Voix des vidéos](voix-macos-rejetee.md) — Thomas rejetée ; Henri remplacé le 07/11/2026 par la voix commune Max ; faire écouter voice.mp3 avant tout rendu
+- [Mixage des bruitages](mixage-bruitages.md) — bruitages trop forts par défaut ; voix dominante, SFX ×0,45
+- [Style SVG en réserve](style-svg-reserve.md) — ancien style codé de la chaîne cartoon à garder pour d'autres chaînes, ne pas supprimer
+- [Cartoon : tout en 3D Three.js](cartoon-tout-3d-threejs.md) — décors IA rejetés, tout en Three.js avec caméra ample et personnages animés
+- [Chaîne Ça se construit](chaine-ca-se-construit.md) — style We Make Build en 3D Three.js (Blender en réserve), titres « Comment un X devient un Y », ép. 1 planche → pont ; mascotte Dylan ; ARRÊTÉE le 03/11/2026, @flagrantdelire publie Karma au volant
+- [Rythme de publication](rythme-publication.md) — 2 vidéos/jour/chaîne (7 h 30 + 19 h, week-end 10 h + 19 h), Upload-Post 5 profils < 6 chaînes
+- [Stickman : production autonome](stickman-autonomie.md) — sur stickman, aucun arrêt pour validation : titre → rendu d'une traite
+- [Production automatique](production-automatique.md) — stickman + flagrant-delire produits chaque matin sans validation par claude -p, puis Buffer
+- [Compte neuf à réchauffer](compte-neuf-rechauffer.md) — comptes neufs : likes non enregistrés pendant ~48 h, pause de publication puis reprise le 29-30/10/2026
+- [Rétention Flagrant Délire](flagrant-retention.md) — plafond ~300 vues : vidéos raccourcies à 62-70 s, accroche immédiate, Trump un titre sur deux (29/10/2026)
+- [Flagrant Délire arrêtée](flagrant-delire-arretee.md) — 01/11/2026 : chaîne stoppée, @flagrantdelire publie Ça se construit (Instagram retiré le 03/11/2026)
+- [Skill narration virale](skill-narration-virale.md) — skill global d'écriture, relecture et diagnostic des vidéos courtes, imposé à la production du matin (02/11/2026)
+- [Comptes et e-mails](comptes-emails.md) — e-mail de chaque compte TikTok/Instagram/outil (etsitoitiktok@, foumaisvrai1@…)
+- [Style low-poly pixel](style-lowpoly-pixel.md) — perso étalon cat.explains.it modélisé dans Blender par script (+ version dérivée à publier) ; VRoid et pièces rigides rejetés
+- [Catalogue musical commun](catalogue-musical-commun.md) — une seule bibliothèque Tiktok/musique/ pour toutes les chaînes, libre de droits, choix par vidéo
+- [Fou mais vrai : style v2](fou-mais-vrai-style-v2.md) — règles RicksClips mesurées (dépôt claude-animated-shorts), validé, standard de la prod du matin, arrêt net sur la chute, musique composée
+- [Sujets limites viraux](sujets-limites-viraux.md) — garder le raciste, le puceau, le petit… (moteur viral), encadrés : on rit du perso, jamais d'insulte ni de stéréotype de groupe
+- [Première vidéo ultra virale](premiere-video-ultra-virale.md) — la 1re vidéo de chaque chaîne : sujet le plus fort, ≥ 18/20, validée par Sacha
+- [Musique composée](musique-composee.md) — depuis le 03/11/2026, musique originale synthétisée par vidéo dans chaque chaîne (pipeline/musique/), plus de catalogue
+- [Audits des vues](audit-2026-11-05.md) — 05, 07, 18 et 26/11/2026 : Roblox = seul format qui perce (65 k vues en 4 j), goulot = fabrication manuelle, profils obsolètes ; on-en-connait plafonne ~730 vues, 3 abonnés ; prochain relevé 03/12
+- [La Théorie de Max](youtube-long-jeremy-bearimy.md) — chaîne YouTube longue : sujets = vidéos les plus vues de JBT/ConChaser/DOOMPERK…, pilote fait sans validation le 18/11/2026, jugé trop lent le 19/11 (cibles de rythme), pas encore de compte
+- [Voix de Sacha](voix-sacha.md) — 14/12/2026 : clone de la voix de Sacha = voix commune par défaut (voix/sacha/), Max en réserve, Roblox non changé
+- [Voix commune Max](voix-commune-max.md) — REMPLACÉE le 14/12/2026 par la voix de Sacha ; depuis le 07/11/2026 toutes les chaînes narrent avec la voix Qwen « Max » (outils/voix/), repli edge-tts
+- [Chaîne À toi de choisir](chaine-a-toi-de-choisir.md) — feuilletons à vote en commentaire, @flagrantdelire ; séries « Le sac » + « Zone rouge » validées le 12/11/2026, pilotes validés et programmés le 13/11/2026
+- [Objectif 10 k abonnés](objectif-10k-creator-rewards.md) — 18/11/2026 : 10 k abonnés sur un compte puis Creator Rewards ; 2 000 vues = inutile, référence ami 100 k/vidéo
+- [Interaction avant tout](interaction-avant-tout.md) — 19/11/2026 : chaque script prévoit le commentaire (non-dit, indice, fausse fin, vote) ; ≥ 2 chaînes en 3D cubique façon Roblox
+- [Objectif revenus](objectif-revenus.md) — 20/11/2026 : but = gagner le plus d'argent possible, toutes plateformes ; analyse chiffrée d'abord (docs/monetisation.md)
+- [Série Dans cette ville](chaine-dans-cette-ville.md) — 21/11/2026 : épisode GTA 6 rendu (out/01-gta6.mp4), compte conseillé = Et si toi renommé @danscetteville.leo, à valider
+- [Musique : baisser, pas couper](musique-baisser-pas-couper.md) — baisse de -12 dB sur les chutes par défaut, coupure nette rare (2-3, ex. blague de maman) pour l'effet comique
+- [Deux chaînes Roblox](deux-chaines-roblox.md) — 22/11/2026 : « Dans cette ville » (Léo, @etsitoivideo) + « Dans ce monde » (Jade, compte fou-mais-vrai) ; visages simples, images fixes
+- [Style Roblox animé validé](roblox-style-anime.md) — 22/11/2026 : image par image 30 i/s, visages v7, membres d'un bloc, pouvoirs visibles, narrateur Lucas voix GTA
+- [Chaîne Dans mon monde](chaine-dans-mon-monde.md) — 22/11/2026 : 3ᵉ série Roblox, univers d'œuvres (One Piece d'abord) sur @flagrantdelire, À toi de choisir en pause
+- [Écrire selon la veille récente](scripts-recherches-recentes.md) — 23/11/2026 : épisodes Roblox écrits selon les veilles des 22-23/11, pas selon narration-virale
+- [Écriture Dans mon monde](ecriture-dans-mon-monde.md) — REMPLACÉ le 01/12/2026 : plus d’adaptation d’œuvres ; chiffre au-dessus de la tête / frontière interdite, héros Noa + sœur Zoé
+- [Style Three.js cubique](style-threejs-cubique.md) — 23/11/2026 : style Three.js fait maison validé (arêtes vives, visages expressifs en code), « voix couleur » partie 1
+- [Veille : récents seulement](veille-recente-seulement.md) — likes/favoris de Sacha : n'analyser que les récents, pas l'historique ni les vieilles collections
+- [Décisions du 26/11](decisions-2026-11-26.md) — on-en-connait arrêtée, Histoire folle en Three.js sur nouveaux titres, Dans mon monde = Sacha seul, titres sport de Dans ce monde rejetés
+- [Tenues Roblox : catalogue](tenues-roblox-catalogue.md) — vrais vêtements du catalogue + planche comparée à la référence, jamais de tenue en blocs collés
+- [Vérifier chaque plan](verifier-chaque-plan.md) — avant de montrer une vidéo : planche de chaque plan, corriger les plans où on ne voit rien
+- [Tout en Three.js](tout-en-threejs.md) — 01/12/2026 : les 3 séries Roblox (ville, ce monde, mon monde) en Three.js, plus de Studio ; Haikyuu rejeté
+- [Dépôt de Maël](depot-mael.md) — 01/12/2026 : studio d’un compte à 10 k, format « Dans ce monde » aussi, 30-45 s avant 10 k, île des abonnés
+- [Cinq comptes TikTok](cinq-comptes.md) — 01/12/2026 : 3 Roblox, 1 « Dans ce monde/ville » en 2D (jspjsp035 ?), 1 niche à choisir pour 10 k
+- [Rythme des séries](rythme-series.md) — 01/12/2026 : une histoire complète par vidéo, 3/jour ; partie 2 seulement après un succès (> 5× médiane)
+- [Nouvelles séries depuis les favoris TikTok](veille-favoris-tiktok-series.md) — 01/12/2026 : plus de séries → favoris TikTok récents + Instagram « Ai Creative » ; toujours comparer nos stats aux vidéos françaises des favoris
+- [Qualité soignée validée](qualite-soignee.md) — 01/12/2026 : épisode « mensonge » validé (Habillage.tsx, lumière pas trop orange, bouches sur la voix), gabarit pour la suite
+- [Histoires adultes](histoires-adultes.md) — 01/12/2026 : sous-entendus sexuels OK seulement avec des adultes (Kevin), jamais d’ados/école, pas de « 18 ans »
+- [Pas de sport](pas-de-sport.md) — 01/12/2026 : « oublie le sport », aucune histoire de sport dans les séries Roblox
+- [Dans ce monde : cauchemars OK](dans-ce-monde-cauchemars.md) — 01/12/2026 : horreur/monstre = bon format (notre exécution était faible) ; « pouvoir de Papi » rejeté
+- [Économie de tokens](economie-tokens.md) — 14 et 17/12/2026 : qualité intacte d’abord ; Sonnet fabrique, relecteur jetable (agents fixes), CLAUDE.md allégés, silence.sh
+- [Chaîne Et si tu (YouTube long)](chaine-et-si-tu-youtube.md) — 14/12/2026 : priorité YouTube, chaîne longue « Et si tu… » sur le modèle de TOI (tête ronde, Three.js 16:9), pas de Roblox long
+- [Chaîne crypto « Pas un Radis »](chaine-crypto-histoires.md) — 14/12/2026 : chaîne YouTube crypto/argent sans visage, mascotte + voix de Sacha, sponsors agréés MiCA seulement ; identité de marque en cours
+- [Qualité avant volume (Et si tu)](qualite-univers-avant-volume.md) — 15/12/2026 : univers riche, échelle juste, cadrage et animation au niveau de TOI avant toute fabrication en série
+- [Référence qualité Black Orb](reference-qualite-black-orb.md) — 15/12/2026 : niveau visuel à atteindre = « The Black Orb » (@elseworldorigin), kit t4, itérer seul sans demander
+- [Figma par le MCP](figma-par-mcp.md) — 15/12/2026 : lire et exporter Figma par le MCP Figma, plus par Chrome
+- [Créer un perso t4 sans itérer](creer-personnage-sans-iterer.md) — 15/12/2026 : Milo et Côme validés ; nouveaux persos d'une passe, grande fiche commune, une couleur par pouvoir, un œil par perso
+- [Décors au niveau de la référence](decors-niveau-reference.md) — 15/12/2026 : vrais modèles et textures, Blender autorisé, comparés à The Black Orb, très bons dès le premier jet
+- [Assets en calques propres](assets-calques-propres.md) — 16/12/2026 : construire yeux/visages en calques vectoriels nommés, non destructifs, avant d'animer ; jamais de déformation pixel
+- [Chaîne Anime Cube](chaine-anime-cube.md) — 16/12/2026 : séries anime cubique t4 (La flamme blanche d'abord), compte fou-mais-vrai, Buffer anime-cube 18 h
+- [Deux types de chaînes](deux-types-chaines-ai-creative.md) — 16/12/2026 : chaîne magie = pouvoirs/rangs/system error ; autre chaîne = ville à règle absurde, créée : chaines/ville-absurde/
+- [Cliffhangers et commentaires](cliffhanger-et-commentaires.md) — 16/12/2026 : chaque épisode coupe avant le moment clé + mystères semés pour les commentaires
+- [Voix des personnages](voix-personnages-assets.md) — 16/12/2026 : voix clonées d'assets/voix/ (faites par Sacha), plus d'edge-tts ; il fournit les voix manquantes
+- [Saison La flamme blanche](serie-flamme-blanche-saison.md) — 16/12/2026 : écrire toute la série avant de fabriquer ; 6 épisodes validés, a23 en fabrication
+- [Ville absurde sans musique](ville-absurde-sans-musique.md) — 17/12/2026 : pas de musique composée sur cette chaîne, voix + bruitages
+- [Série La deuxième vie](serie-deuxieme-vie.md) — 17/12/2026 : 2e série Anime Cube, saison de 6 épisodes écrite (a28-a33), à valider ; puis Rang Erreur, La lame rouge
+- [Animation du corps entier](animation-corps-entier.md) — 17/12/2026 : persos t4 trop rigides (seuls les bras) ; tout le corps bouge, combats fluides, ≥ 2 combats par épisode de tournoi
+- [Grille ville-absurde](ville-absurde-grille.md) — 17/12/2026 : soirs 17 h = Mur d'eau, matins 7 h 30 = autre série, une partie par jour
+- [Bibliothèque commune](bibliotheque-commune.md) — 17/12/2026 : briques génériques partagées par moteur (bibliotheque/), héros et lieux signature propres à chaque compte ; migration du kit t4 à faire
+- [Effets et compositions](effets-et-compositions.md) — 17/12/2026 : effets au niveau Black Orb, plans lisibles sans le son, voix moins rapide, histoire expliquée
+- [Tableau de bord Régie](tableau-de-bord-voulu.md) — 18/12/2026 : Régie construite (outils/tableau-de-bord/, launchd :4747), reste Tailscale/iPhone ; prod 3 h-8 h et 2ᵉ PC pas faits
+- [Chaîne histoire (Historically)](chaine-histoire-historically.md) — 19/12/2026 : style Historically en SVG/Remotion, essais/style-histoire/ ; personnages validés avec Sacha avant décors
+- [Papi pas partout](papi-pas-partout.md) — 20/12/2026 : papi seulement quand il sert l'histoire, pas par réflexe dans chaque script
+- [Chaîne Costard blanc (façon Toromation)](chaine-duo-toromation.md) — 20/12/2026 : chaines/costard-blanc/, persos style Toro sur Perso4 validés, 1re vidéo « J'ai fait semblant d'être pauvre… »
+- [Idées depuis les enregistrés](idees-depuis-enregistres.md) — 20/12/2026 : chaque vidéo enregistrée (anglais d'abord) → script français à notre sauce, rangé sur une chaîne, à automatiser ; modèle Miko
+- [Persos : même corps t4](persos-meme-corps-t4.md) — 20/12/2026 : nouveau style = corps Perso4 habituel, seules les textures changent ; jamais de corps Blender
