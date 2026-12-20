@@ -1,0 +1,135 @@
+{
+  "slug": "2026-10-29-reveil-en-maternelle",
+  "title": "Et si tu te réveillais en maternelle avec tous tes souvenirs ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "classe",
+      "text": "Tu ouvres les yeux. Tes pieds ne touchent plus le sol.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "classe",
+      "text": "Devant toi : de la pâte à modeler, et vingt enfants qui crient.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02",
+      "shot": "mains",
+      "text": "Tu regardes tes mains. Elles sont minuscules.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "tete",
+      "text": "Tu as cinq ans. Mais dans ta tête, tu en as trente.",
+      "pause": 0.15
+    },
+    {
+      "id": "s03",
+      "shot": "tete",
+      "text": "Tu t'es réveillé en maternelle… avec tous tes souvenirs.",
+      "pause": 0.3
+    },
+    {
+      "id": "c1",
+      "shot": "lecon1",
+      "text": "Leçon numéro un : tu es un génie.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04",
+      "shot": "tableau",
+      "text": "La maîtresse demande combien font deux plus deux. Tu réponds : la racine carrée de seize.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05",
+      "shot": "journal",
+      "text": "Au petit-déjeuner, tu lis le journal. Ton père en recrache son café.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06",
+      "shot": "classes",
+      "text": "Tes parents parlent déjà de te faire sauter trois classes.",
+      "pause": 0.3
+    },
+    {
+      "id": "c2",
+      "shot": "lecon2",
+      "text": "Leçon numéro deux : tu connais la suite.",
+      "pause": 0.2
+    },
+    {
+      "id": "s07",
+      "shot": "pleure",
+      "text": "Ce petit qui pleure dans son coin ? Dans vingt ans, ce sera ton meilleur ami.",
+      "pause": 0.25
+    },
+    {
+      "id": "s08",
+      "shot": "pere",
+      "text": "Ton père rentre du travail en sifflant. Toi, tu sais que dans trois ans, son entreprise fermera.",
+      "pause": 0.25
+    },
+    {
+      "id": "s09",
+      "shot": "mamie",
+      "text": "Et ta mamie, qui te fait des crêpes tous les mercredis… Tu sais combien de mercredis il lui reste.",
+      "pause": 0.4
+    },
+    {
+      "id": "c3",
+      "shot": "lecon3",
+      "text": "Leçon numéro trois : tu ne peux rien dire.",
+      "pause": 0.2
+    },
+    {
+      "id": "s10",
+      "shot": "previens",
+      "text": "Tu préviens ton père. Il éclate de rire :",
+      "pause": 0.1
+    },
+    {
+      "id": "s10b",
+      "shot": "previens",
+      "text": "« Quelle imagination, mon grand ! »",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s11",
+      "shot": "convoque",
+      "text": "Tu dessines l'avenir à l'école. La maîtresse convoque tes parents.",
+      "pause": 0.3
+    },
+    {
+      "id": "s12",
+      "shot": "silence",
+      "text": "Alors tu te tais. Trente ans de secrets… et personne pour les entendre.",
+      "pause": 0.35
+    },
+    {
+      "id": "s13",
+      "shot": "borde",
+      "text": "Ce soir, ta mamie te borde. Tu la serres un peu plus fort que d'habitude.",
+      "pause": 0.2
+    },
+    {
+      "id": "s14",
+      "shot": "fin",
+      "text": "Puis tu fermes les yeux… Et quand tu les rouvres…",
+      "pause": 0.6
+    }
+  ]
+}

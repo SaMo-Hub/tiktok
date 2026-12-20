@@ -1,0 +1,32 @@
+{
+  "slug": "2026-11-20-vocal-sans-voix",
+  "title": "Et si chaque vocal de plus d'une minute te faisait perdre ta voix pendant une heure ?",
+  "voice": {"engine": "edge-tts", "name": "fr-FR-HenriNeural", "rate": "+5%"},
+  "scenes": [
+    {"id": "s01", "shot": "ouverture", "text": "Une minute et une seconde. Ta voix vient de partir.", "pause": 0.2},
+    {"id": "s02", "shot": "ouverture", "text": "Tu ouvres la bouche. Les mots tombent par terre.", "pause": 0.35},
+    {"id": "s03", "shot": "regle", "text": "Chaque vocal de plus d'une minute te coûte ta voix. Pendant une heure.", "pause": 0.35},
+    {"id": "s04", "shot": "vocaux", "text": "Problème : toi, tu es le pote qui envoie des vocaux de sept minutes.", "pause": 0.3},
+    {"id": "s05", "shot": "convoc", "text": "Et demain, à neuf heures, tu passes l'entretien de ta vie.", "pause": 0.4},
+    {"id": "c1", "shot": "carte1", "text": "Vocal numéro un : ta mère.", "pause": 0.35},
+    {"id": "s06", "shot": "mere", "text": "Sept minutes sur ta journée. Le chat, la météo, le voisin.", "pause": 0.25},
+    {"id": "s07", "shot": "boulangerie", "text": "Une heure sans voix. À la boulangerie, tu mimes une baguette. On te tend un parapluie.", "pause": 0.4},
+    {"id": "c2", "shot": "carte2", "text": "Vocal numéro deux : les potes.", "pause": 0.35},
+    {"id": "s08", "shot": "decoupe", "text": "Alors tu deviens malin : tu coupes tout en vocaux de cinquante-neuf secondes.", "pause": 0.25},
+    {"id": "s09", "shot": "soiree", "text": "Ta soirée racontée en onze vocaux. Pas une seconde de trop.", "pause": 0.2},
+    {"id": "r1", "shot": "soiree", "text": "Frère… fais court.", "pause": 0.4,
+     "voice": {"name": "fr-FR-RemyMultilingualNeural", "rate": "-4%", "pitch": "-4Hz"}},
+    {"id": "c3", "shot": "carte3", "text": "Vocal numéro trois : le jour J.", "pause": 0.35},
+    {"id": "s10", "shot": "jourj", "text": "Huit heures cinquante, ta mère : « Bonne chance ! » Tu réponds. Cinquante-huit, cinquante-neuf…", "pause": 0.15},
+    {"id": "s11", "shot": "jourj", "text": "Quelqu'un te bouscule. Ton pouce glisse. Une minute et une seconde.", "pause": 0.35},
+    {"id": "s12", "shot": "horloge", "text": "Ta voix revient dans une heure. L'entretien, c'est dans dix minutes.", "pause": 0.4},
+    {"id": "s13", "shot": "entretien", "text": "Neuf heures. La recruteuse sourit :", "pause": 0.1},
+    {"id": "r2", "shot": "entretien", "text": "Présentez-vous.", "pause": 0.25,
+     "voice": {"name": "fr-FR-VivienneMultilingualNeural", "rate": "-2%", "pitch": "-2Hz"}},
+    {"id": "s14", "shot": "entretien", "text": "Tu ouvres la bouche. Rien. Pas un mot.", "pause": 0.35},
+    {"id": "s15", "shot": "ecoute", "text": "Alors elle parle d'elle. Huit minutes. Et toi, pour la première fois de ta vie, tu écoutes. Tu hoches la tête.", "pause": 0.25},
+    {"id": "r3", "shot": "ecoute", "text": "Enfin quelqu'un qui écoute. Vous êtes pris.", "pause": 0.4,
+     "voice": {"name": "fr-FR-VivienneMultilingualNeural", "rate": "-2%", "pitch": "-2Hz"}},
+    {"id": "s16", "shot": "fin", "text": "Une heure plus tard, ta voix revient. Premier réflexe : tout raconter à ta mère… en vocal.", "pause": 0.5}
+  ]
+}

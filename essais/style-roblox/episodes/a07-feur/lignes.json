@@ -1,0 +1,226 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, il est interdit de dire « quoi ».",
+  "debut": 0.25,
+  "fin": 1.924
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Parce que si tu dis « quoi »…",
+  "debut": 2.004,
+  "fin": 2.841
+ },
+ {
+  "ligne": 2,
+  "qui": "papi",
+  "texte": "Feur.",
+  "debut": 3.221,
+  "fin": 3.676
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le Feur apparaît derrière toi. Toujours. En deux secondes.",
+  "debut": 4.356,
+  "fin": 7.097
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le boulanger a dit « quoi » en deux mille neuf.",
+  "debut": 7.377,
+  "fin": 9.102
+ },
+ {
+  "ligne": 5,
+  "qui": "papi",
+  "texte": "Feur.",
+  "debut": 9.482,
+  "fin": 9.938
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Depuis, il dit « pardon ». Même au pain.",
+  "debut": 10.418,
+  "fin": 12.632
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Le maire dit « plaît-il ». Même à son chien.",
+  "debut": 13.112,
+  "fin": 15.339
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Au collège, le prof explique tout trois fois. Personne n'ose demander.",
+  "debut": 15.719,
+  "fin": 18.524
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Douze ans. Je n'ai jamais dit « quoi ». Jamais.",
+  "debut": 19.004,
+  "fin": 22.541
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Le Feur, personne ne sait qui c'est.",
+  "debut": 23.021,
+  "fin": 24.447
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "On sait juste trois choses. Il porte un chapeau. Il sent la pastille à la menthe. Et il marche lentement.",
+  "debut": 24.527,
+  "fin": 28.844
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Mardi, papi m'a appelé dans sa cuisine.",
+  "debut": 29.324,
+  "fin": 30.951
+ },
+ {
+  "ligne": 13,
+  "qui": "papi",
+  "texte": "Léo, j'ai un truc important à te dire.",
+  "debut": 31.031,
+  "fin": 33.405
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Et il a chuchoté.",
+  "debut": 33.785,
+  "fin": 34.438
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Hein ? Pardon ? Comment ?",
+  "debut": 35.018,
+  "fin": 36.706
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Papi a chuchoté encore plus bas.",
+  "debut": 37.186,
+  "fin": 38.326
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Puis il a mis un torchon devant sa bouche.",
+  "debut": 38.406,
+  "fin": 39.641
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Puis il a allumé le mixeur.",
+  "debut": 40.021,
+  "fin": 40.986
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "J'ai tenu quatre minutes.",
+  "debut": 41.566,
+  "fin": 42.509
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Quoi ?!",
+  "debut": 43.189,
+  "fin": 43.418
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Je me suis retourné. Personne.",
+  "debut": 44.298,
+  "fin": 45.779
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Papi a soupiré. Il a mis son chapeau. Il a sorti une pastille à la menthe.",
+  "debut": 46.359,
+  "fin": 49.553
+ },
+ {
+  "ligne": 23,
+  "qui": "papi",
+  "texte": "Feur.",
+  "debut": 50.133,
+  "fin": 50.588
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Le Feur, c'était papi. Depuis quarante ans.",
+  "debut": 51.368,
+  "fin": 53.488
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Et il voulait partir à la retraite. Dans le Sud.",
+  "debut": 53.968,
+  "fin": 55.927
+ },
+ {
+  "ligne": 26,
+  "qui": "papi",
+  "texte": "Il me fallait un remplaçant. Quelqu'un de patient.",
+  "debut": 56.307,
+  "fin": 59.626
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Depuis mardi, j'ai un chapeau. Et des pastilles.",
+  "debut": 60.306,
+  "fin": 62.381
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Ce matin, maman m'a demandé si j'avais fait mes devoirs.",
+  "debut": 62.861,
+  "fin": 64.843
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "J'ai dit non.",
+  "debut": 64.923,
+  "fin": 65.387
+ },
+ {
+  "ligne": 30,
+  "qui": "mere",
+  "texte": "Quoi ?",
+  "debut": 65.767,
+  "fin": 66.062
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Feur.",
+  "debut": 66.742,
+  "fin": 67.125
+ }
+]

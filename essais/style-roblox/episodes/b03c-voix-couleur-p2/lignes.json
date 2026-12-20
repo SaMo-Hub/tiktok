@@ -1,0 +1,254 @@
+[
+ {
+  "ligne": 0,
+  "qui": "lucas",
+  "texte": "Dans ce monde, à treize ans, ta voix prend une couleur.",
+  "debut": 0.25,
+  "fin": 2.157
+ },
+ {
+  "ligne": 1,
+  "qui": "lucas",
+  "texte": "La mienne est sortie grise. Et devant Hugo, j'allais la rendre rouge. Pour la vie.",
+  "debut": 2.237,
+  "fin": 5.68
+ },
+ {
+  "ligne": 2,
+  "qui": "lucas",
+  "texte": "J'ai ouvert la bouche. Et Clémence m'a pris la main.",
+  "debut": 5.96,
+  "fin": 7.95
+ },
+ {
+  "ligne": 3,
+  "qui": "lucas",
+  "texte": "Pouf.",
+  "debut": 8.43,
+  "fin": 8.808
+ },
+ {
+  "ligne": 4,
+  "qui": "lucas",
+  "texte": "Violet.",
+  "debut": 9.488,
+  "fin": 10.014
+ },
+ {
+  "ligne": 5,
+  "qui": "lucas",
+  "texte": "Hugo a voulu rire. Pouf, rose pâle.",
+  "debut": 10.694,
+  "fin": 12.831
+ },
+ {
+  "ligne": 6,
+  "qui": "lucas",
+  "texte": "Le violet, ça n'existait pas. Le soir même, j'étais aux infos.",
+  "debut": 13.311,
+  "fin": 16.099
+ },
+ {
+  "ligne": 7,
+  "qui": "lucas",
+  "texte": "Le présentateur m'a demandé de dire bonjour. Ma main gauche sortait du cadre. Clémence était sous la table.",
+  "debut": 16.479,
+  "fin": 20.929
+ },
+ {
+  "ligne": 8,
+  "qui": "lucas",
+  "texte": "Toute la ville voulait du violet.",
+  "debut": 21.409,
+  "fin": 22.377
+ },
+ {
+  "ligne": 9,
+  "qui": "lucas",
+  "texte": "Le principal a tenu la main du boulanger. Pouf. Marron.",
+  "debut": 22.457,
+  "fin": 25.309
+ },
+ {
+  "ligne": 10,
+  "qui": "lucas",
+  "texte": "Les menteurs ont essayé à deux. Pouf, rouge. Mais en stéréo.",
+  "debut": 25.789,
+  "fin": 28.9
+ },
+ {
+  "ligne": 11,
+  "qui": "lucas",
+  "texte": "Papi a pris la main de Mamie pendant le Monopoly. Rouge. Elle l'a lâchée.",
+  "debut": 29.38,
+  "fin": 32.446
+ },
+ {
+  "ligne": 12,
+  "qui": "lucas",
+  "texte": "Les jumelles de la boulangerie ont essayé. Pouf. Beige. Elles en ont pleuré.",
+  "debut": 32.926,
+  "fin": 36.6
+ },
+ {
+  "ligne": 13,
+  "qui": "lucas",
+  "texte": "Hugo a essayé avec toute sa bande. Pouf, pouf, pouf. Rouge, rouge, rouge.",
+  "debut": 37.08,
+  "fin": 41.24
+ },
+ {
+  "ligne": 14,
+  "qui": "lucas",
+  "texte": "Moi, il me suffisait de Clémence.",
+  "debut": 41.62,
+  "fin": 43.068
+ },
+ {
+  "ligne": 15,
+  "qui": "lucas",
+  "texte": "À la cantine, on me servait en premier. Le prof m'interrogeait juste pour la couleur.",
+  "debut": 43.648,
+  "fin": 46.887
+ },
+ {
+  "ligne": 16,
+  "qui": "lucas",
+  "texte": "Hugo mangeait tout seul. Plus personne ne voulait de son rouge.",
+  "debut": 47.167,
+  "fin": 49.475
+ },
+ {
+  "ligne": 17,
+  "qui": "lucas",
+  "texte": "On me demandait des autographes. Je signais de la main droite. La gauche était prise.",
+  "debut": 49.955,
+  "fin": 53.436
+ },
+ {
+  "ligne": 18,
+  "qui": "lucas",
+  "texte": "Une marque de feutres m'a proposé un contrat. Violets, évidemment.",
+  "debut": 53.816,
+  "fin": 56.77
+ },
+ {
+  "ligne": 19,
+  "qui": "lucas",
+  "texte": "Alors j'ai parlé. Tout le temps. Partout. Clémence accrochée à ma main.",
+  "debut": 57.25,
+  "fin": 60.562
+ },
+ {
+  "ligne": 20,
+  "qui": "lucas",
+  "texte": "Elle ne lâchait jamais. Même quand elle bâillait.",
+  "debut": 61.042,
+  "fin": 62.759
+ },
+ {
+  "ligne": 21,
+  "qui": "lucas",
+  "texte": "Le soir, elle ne chantonnait plus en se brossant les dents.",
+  "debut": 63.139,
+  "fin": 65.081
+ },
+ {
+  "ligne": 22,
+  "qui": "lucas",
+  "texte": "En classe, elle s'endormait. La maîtresse a écrit dans son cahier : Clémence est toute pâle.",
+  "debut": 65.461,
+  "fin": 68.901
+ },
+ {
+  "ligne": 23,
+  "qui": "lucas",
+  "texte": "Ses dessins n'avaient plus de couleur. Que des traits. Je croyais qu'elle grandissait.",
+  "debut": 69.281,
+  "fin": 72.429
+ },
+ {
+  "ligne": 24,
+  "qui": "lucas",
+  "texte": "Un soir, elle m'a demandé une histoire. Sans me tenir la main. En gris.",
+  "debut": 73.009,
+  "fin": 76.339
+ },
+ {
+  "ligne": 25,
+  "qui": "lucas",
+  "texte": "J'ai dit : demain. En violet, c'est plus joli.",
+  "debut": 76.719,
+  "fin": 78.876
+ },
+ {
+  "ligne": 26,
+  "qui": "lucas",
+  "texte": "Le lendemain, elle ne m'a pas réveillé à six heures.",
+  "debut": 79.556,
+  "fin": 81.358
+ },
+ {
+  "ligne": 27,
+  "qui": "lucas",
+  "texte": "À l'hôpital, le docteur a sorti la machine. Celle qui lit les couleurs cachées.",
+  "debut": 82.038,
+  "fin": 85.267
+ },
+ {
+  "ligne": 28,
+  "qui": "lucas",
+  "texte": "Le docteur a soupiré. Un gris, ça change une fois. Un bleu, ça s'use.",
+  "debut": 85.647,
+  "fin": 89.189
+ },
+ {
+  "ligne": 29,
+  "qui": "lucas",
+  "texte": "Sa voix à elle était bleue. Bleu clair. Il n'en restait presque plus.",
+  "debut": 89.669,
+  "fin": 92.596
+ },
+ {
+  "ligne": 30,
+  "qui": "lucas",
+  "texte": "Le violet, ce n'était pas moi.",
+  "debut": 93.276,
+  "fin": 94.395
+ },
+ {
+  "ligne": 31,
+  "qui": "lucas",
+  "texte": "C'était son bleu. Mélangé à mon gris.",
+  "debut": 94.875,
+  "fin": 96.529
+ },
+ {
+  "ligne": 32,
+  "qui": "lucas",
+  "texte": "Chaque mot que je disais, c'est elle qui le payait.",
+  "debut": 97.209,
+  "fin": 98.81
+ },
+ {
+  "ligne": 33,
+  "qui": "lucas",
+  "texte": "Elle a ouvert les yeux. Elle m'a tendu la main.",
+  "debut": 99.49,
+  "fin": 101.218
+ },
+ {
+  "ligne": 34,
+  "qui": "clemence",
+  "texte": "Prends. Ça ne fait pas mal.",
+  "debut": 101.598,
+  "fin": 103.6
+ },
+ {
+  "ligne": 35,
+  "qui": "lucas",
+  "texte": "Demain, je passe à la télé.",
+  "debut": 104.48,
+  "fin": 105.698
+ }
+]

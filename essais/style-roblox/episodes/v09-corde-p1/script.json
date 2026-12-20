@@ -1,0 +1,128 @@
+{
+ "titre": "La corde de lettres — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "nina": {
+   "voix": "nina",
+   "niveau_db": 0
+  }
+ },
+ "affichage": {
+  "Mille neuf cent soixante-six": "1966"
+ },
+ "vitesse_commune": 1.15,
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, la moitié des gens vit sur les nuages. L'autre moitié, en bas, n'a jamais vu le ciel.",
+   0.5
+  ],
+  [
+   "narr",
+   "Entre les deux, un brouillard épais comme de la purée. Et une seule corde, avec un seau au bout. Rien d'autre ne passe.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le facteur d'en haut jette le courrier par-dessus bord. En bas, on reçoit les lettres sur la tête.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le boulanger d'en bas envoie ses croissants dans le seau. Ils arrivent en haut tout durs. Là-haut, ils croient que c'est un biscuit.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et le maire habite en haut. Il envoie les factures en bas. Jamais rien d'autre.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. En bas. Douze ans. Je n'ai jamais vu le ciel. Juste du gris.",
+   0.6
+  ],
+  [
+   "narr",
+   "Un jour, dans le seau, il y avait un dessin. Du bleu. Un rond jaune. Signé : Céleste.",
+   0.5
+  ],
+  [
+   "narr",
+   "Je lui ai renvoyé un dessin du brouillard. Tout gris. Elle a trouvé ça magnifique.",
+   0.5
+  ],
+  [
+   "narr",
+   "Depuis, le seau monte et descend tous les jours. Elle m'a dessiné les étoiles. Je lui ai envoyé une flaque. Dans un bocal. Elle n'en avait jamais vu.",
+   0.8
+  ],
+  [
+   "narr",
+   "Un jour, elle a envoyé un pot de yaourt avec un fil. On pouvait se parler.",
+   0.4
+  ],
+  [
+   "nina",
+   "Tu m'entends, en bas ? Il fait beau, ici. Comme toujours.",
+   0.9,
+   {
+    "emotion": "excitee"
+   }
+  ],
+  [
+   "narr",
+   "La corde est bizarre. Elle n'est pas en corde. Elle est en papier. Des centaines de lettres, tressées ensemble.",
+   0.5
+  ],
+  [
+   "narr",
+   "Personne ne sait qui l'a faite. Et le maire ne la regarde jamais. Il passe à côté en tournant la tête.",
+   0.5
+  ],
+  [
+   "narr",
+   "Un matin, il a annoncé : on remplace la corde par un ascenseur. Payant.",
+   0.6
+  ],
+  [
+   "narr",
+   "À midi, il est arrivé avec de grands ciseaux.",
+   0.6
+  ],
+  [
+   "nina",
+   "Léo ! Il coupe la corde ! Attends, je t'envoie…",
+   0.4,
+   {
+    "emotion": "peur"
+   }
+  ],
+  [
+   "narr",
+   "Clac. La corde est tombée. Des kilomètres de papier, sur toute la ville.",
+   1.0
+  ],
+  [
+   "narr",
+   "Plus de seau. Plus de Céleste. Juste le brouillard.",
+   1.4
+  ],
+  [
+   "narr",
+   "J'ai ramassé un bout de la corde. J'ai défait la tresse. C'était une lettre d'amour. Mille neuf cent soixante-six.",
+   0.8
+  ],
+  [
+   "narr",
+   "Et l'écriture, je la connaissais. Je la vois sur nos factures tous les mois.",
+   0.8
+  ],
+  [
+   "narr",
+   "La lettre était signée… du maire.",
+   0.0
+  ]
+ ]
+}

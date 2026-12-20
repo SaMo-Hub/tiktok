@@ -1,0 +1,140 @@
+[
+ {
+  "text": "Tu ouvres. Et sa main sort de sa poche…",
+  "start": 0.05,
+  "end": 2.345,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Pas une morsure. Un trousseau de 40 clés.",
+  "start": 2.586,
+  "end": 4.921,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Madame Morel arrose les plantes de tout l'immeuble. Elle a les doubles de tout le monde.",
+  "start": 5.213,
+  "end": 9.45,
+  "bloc": "les clés"
+ },
+ {
+  "text": "Même ceux du voisin du troisième. Celui qui grogne dans la rue.",
+  "start": 9.79,
+  "end": 13.037,
+  "bloc": "les clés"
+ },
+ {
+  "text": "Chez lui, dit-elle, il y a un placard plein. Des packs d'eau, des conserves.",
+  "start": 13.359,
+  "end": 17.471,
+  "bloc": "les clés"
+ },
+ {
+  "text": "Et l'eau, c'est le vrai problème.",
+  "start": 17.774,
+  "end": 19.361,
+  "bloc": "1 · l'eau"
+ },
+ {
+  "text": "Le guide de l'État conseille 6 litres par personne, pour tenir trois jours.",
+  "start": 19.703,
+  "end": 23.405,
+  "bloc": "1 · l'eau"
+ },
+ {
+  "text": "Vous êtes deux : 12 litres. Huit grosses bouteilles.",
+  "start": 23.702,
+  "end": 26.854,
+  "bloc": "1 · l'eau"
+ },
+ {
+  "text": "Toi, tu n'en as aucune. Tu as le robinet.",
+  "start": 27.1,
+  "end": 29.509,
+  "bloc": "1 · l'eau"
+ },
+ {
+  "text": "Tu l'ouvres. Il tousse. Une goutte.",
+  "start": 29.774,
+  "end": 31.843,
+  "bloc": "le robinet"
+ },
+ {
+  "text": "Et puis plus rien. Il vous reste une demi-journée.",
+  "start": 32.139,
+  "end": 34.415,
+  "bloc": "le robinet"
+ },
+ {
+  "text": "Le troisième, c'est juste en dessous.",
+  "start": 34.705,
+  "end": 36.45,
+  "bloc": "sous tes pieds"
+ },
+ {
+  "text": "Tu colles l'oreille au plancher.",
+  "start": 36.714,
+  "end": 38.066,
+  "bloc": "sous tes pieds"
+ },
+ {
+  "text": "Et sous tes pieds, quelque chose renifle.",
+  "start": 38.353,
+  "end": 40.72,
+  "bloc": "sous tes pieds"
+ },
+ {
+  "text": "Sauf que le voisin du troisième est dehors, dans la rue. Alors qui est chez lui ?",
+  "start": 41.122,
+  "end": 45.287,
+  "bloc": "sous tes pieds"
+ },
+ {
+  "text": "Madame Morel te tend la clé. Sa manche remonte.",
+  "start": 45.488,
+  "end": 47.753,
+  "bloc": "le poignet"
+ },
+ {
+  "text": "Sur son poignet, un pansement tout neuf.",
+  "start": 48.053,
+  "end": 50.332,
+  "bloc": "le poignet"
+ },
+ {
+  "text": "C'est le chat, dit-elle.",
+  "start": 50.795,
+  "end": 52.107,
+  "bloc": "le poignet"
+ },
+ {
+  "text": "Madame Morel n'a pas de chat. Elle n'en a jamais eu.",
+  "start": 52.528,
+  "end": 55.275,
+  "bloc": "le poignet"
+ },
+ {
+  "text": "Quelqu'un doit descendre. Toi, ou elle ?",
+  "start": 55.544,
+  "end": 57.931,
+  "bloc": "vote"
+ },
+ {
+  "text": "Descendre, c'est y aller toi-même, avec ce qui renifle.",
+  "start": 58.052,
+  "end": 61.01,
+  "bloc": "vote"
+ },
+ {
+  "text": "Envoyer, c'est confier toute votre eau à une femme qui ment.",
+  "start": 61.351,
+  "end": 64.349,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode trois.",
+  "start": 64.629,
+  "end": 68.535,
+  "bloc": "vote"
+ }
+]

@@ -1,0 +1,29 @@
+{
+ "duree_s": 124.4,
+ "tonalite": "ré mineur",
+ "tempo": 112,
+ "graine": 4302,
+ "sous_voix_lu": 17,
+ "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0.0, "fin_s": 13.5, "ambiance": "tension"},
+  {"debut_s": 13.5, "fin_s": 34.4, "ambiance": "calme"},
+  {"debut_s": 34.4, "fin_s": 53.8, "ambiance": "comique"},
+  {"debut_s": 53.8, "fin_s": 98.9, "ambiance": "tension"},
+  {"debut_s": 98.9, "fin_s": 116.7, "ambiance": "final", "cale": false},
+  {"debut_s": 116.7, "fin_s": 124.4, "ambiance": "calme"}
+ ],
+ "evenements": [
+  {"t_s": 63.55, "type": "stab"},
+  {"t_s": 98.94, "type": "montee", "duree_s": 1.2, "accent": true}
+ ],
+ "bruitages": [
+  {"t_s": 0.3, "type": "whoosh"}, {"t_s": 3.4, "type": "impact"}, {"t_s": 9.6, "type": "whoosh"}, {"t_s": 11.44, "type": "pop"},
+  {"t_s": 21.6, "type": "coulisse", "variante": "descend"}, {"t_s": 37.7, "type": "whoosh"}, {"t_s": 41.03, "type": "whoosh"},
+  {"t_s": 48.85, "type": "impact"}, {"t_s": 50.1, "type": "impact"}, {"t_s": 50.6, "type": "whoosh"},
+  {"t_s": 65.3, "type": "coulisse", "variante": "monte"}, {"t_s": 67.22, "type": "impact"}, {"t_s": 68.5, "type": "impact"},
+  {"t_s": 71.9, "type": "whoosh"}, {"t_s": 72.9, "type": "whoosh"}, {"t_s": 76.25, "type": "impact"},
+  {"t_s": 90.0, "type": "coulisse", "variante": "monte"}, {"t_s": 99.0, "type": "whoosh"}, {"t_s": 102.9, "type": "impact"},
+  {"t_s": 110.3, "type": "coulisse", "variante": "monte"}, {"t_s": 111.93, "type": "impact"}, {"t_s": 112.05, "type": "whoosh"}
+ ]
+}

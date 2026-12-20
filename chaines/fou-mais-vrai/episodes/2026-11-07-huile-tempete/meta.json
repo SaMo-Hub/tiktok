@@ -1,0 +1,39 @@
+{
+  "titre": "Pourquoi les marins emportaient de l'huile contre les tempêtes",
+  "legende": "Une cuillère à café d'huile sur un étang agité… et l'eau devient lisse comme un miroir 🌊🫗 Benjamin Franklin l'a testé, mais les marins le savaient depuis des siècles : en pleine tempête, ils laissaient traîner un sac d'huile de poisson derrière le canot. Tu aurais osé faire confiance à un sac d'huile en pleine tempête ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#mer",
+    "#physique",
+    "#benjaminfranklin",
+    "#anecdote"
+  ],
+  "duree_s": 73.1,
+  "couverture": {
+    "image_s": 1.5,
+    "texte": "L'HUILE QUI CALME LA MER"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : lettre de Benjamin Franklin à William Brownrigg (7 nov. 1773, Philosophical Transactions, 1774 ; Founders Online) ; Physics Today, « Oil on troubled waters: Benjamin Franklin and the honor of Dutch seamen » ; Royal Museums Greenwich, objet « Oil bag » (EQA0088 : sacs obligatoires dans les canots jusqu'en 1998) ; Wikipédia (en) « Storm oil » ; RSC Education, « Franklin's teaspoon of oil ». Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; mer vraiment ondulée (Mer2)",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6aeec0c0a7751de7c9cc9508",
+    "prevue": "2026-11-08T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-07-huile-tempete",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794031806/tiktok/fou-mais-vrai/2026-11-07-huile-tempete.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-08T09:02:59.327Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7705723144761265440"
+  }
+}

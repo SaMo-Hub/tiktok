@@ -1,0 +1,14 @@
+{
+  "titre": "La corde de lettres — partie 1",
+  "serie": "La corde de lettres",
+  "source": "essais/style-roblox/out/t4/corde/corde-p1-v4.mp4",
+  "pret_a_publier": false,
+  "etiquette_ia": false,
+  "rappel": true,
+  "texte_tiktok": "Dans cette ville, une seule corde relie le ciel et le brouillard ☁️ Pourquoi le maire a coupé sa propre corde, d'après toi ? 👇 #histoire #animation #roblox #partie1",
+  "couverture": {
+    "image_s": 1.0
+  },
+  "note": "v4 (atelier essais/style-roblox/episodes/v09-corde-p1, src/t4/CordeP1.tsx). Sans musique (voix + bruitages) : prévu pour un créneau du soir en brouillon-rappel. Texte de couverture à ajouter dans l'appli : LA CORDE EST EN LETTRES D'AMOUR. Couverture = carte postale du plan 1a (ville des nuages, brouillard, corde, seau, Léo minuscule en bas). Date du dossier = jour du rendu, à renommer au jour de sortie choisi. En attente de validation de Sacha.",
+  "duree_s": 92.0
+}

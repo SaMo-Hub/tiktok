@@ -1,0 +1,28 @@
+{
+  "titre": "La deuxième vie — partie 2 : Celui qui se souvient",
+  "serie": "La deuxième vie",
+  "source": "essais/style-roblox/out/t4/dv2/deuxieme-vie-p2-v2m.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "rappel": false,
+  "texte_tiktok": "Partie 2 — Celui qui se souvient ⏳\nQui est derrière Aurel sur le dessin ? 👀\n#anime #animation #roblox #pouvoirs #histoire #fyp #pourtoi",
+  "musique": {
+    "fichier": "essais/style-roblox/episodes/a29-deuxieme-vie-p2/musique.wav",
+    "attribution": null,
+    "note": "musique originale composée en code (numpy), dans l'esprit de « Numbers » de Temporex à la demande de Sacha, sans aucun échantillon ni suite de notes reprise"
+  },
+  "note": "Musique intégrée à la vidéo : publication automatique (rappel false), à la demande de Sacha du 19/12/2026.",
+  "publication": {
+    "buffer_post": "6b25efd8f769fff1152166e7",
+    "prevue": "2026-12-19T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-19-deuxieme-vie-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797648339/tiktok/anime-cube/2026-12-19-deuxieme-vie-p2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-19T06:31:56.449Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7720898600091372833"
+  },
+  "statut": "publiée"
+}

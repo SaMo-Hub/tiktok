@@ -1,0 +1,198 @@
+[
+ {
+  "ligne": 0,
+  "qui": "jade",
+  "texte": "Dans ce monde, à treize ans, ta voix prend une couleur.",
+  "debut": 0.25,
+  "fin": 2.301
+ },
+ {
+  "ligne": 1,
+  "qui": "jade",
+  "texte": "Bleue si tu es gentil. Rouge si tu es méchant.",
+  "debut": 2.381,
+  "fin": 4.725
+ },
+ {
+  "ligne": 2,
+  "qui": "jade",
+  "texte": "Le boulanger a une voix bleu ciel. Il fait crédit à tout le monde.",
+  "debut": 5.205,
+  "fin": 7.661
+ },
+ {
+  "ligne": 3,
+  "qui": "jade",
+  "texte": "Le principal a une voix rouge brique. Il dit bonjour, tu prends deux heures de colle.",
+  "debut": 8.041,
+  "fin": 11.319
+ },
+ {
+  "ligne": 4,
+  "qui": "jade",
+  "texte": "Mamie est bleu marine. Sauf au Scrabble.",
+  "debut": 11.699,
+  "fin": 13.648
+ },
+ {
+  "ligne": 5,
+  "qui": "jade",
+  "texte": "Moi, c'est Jade. J'ai eu treize ans mardi. Tout le collège attendait.",
+  "debut": 14.328,
+  "fin": 17.484
+ },
+ {
+  "ligne": 6,
+  "qui": "jade",
+  "texte": "J'ai ouvert la bouche.",
+  "debut": 17.864,
+  "fin": 18.606
+ },
+ {
+  "ligne": 7,
+  "qui": "jade",
+  "texte": "Grise.",
+  "debut": 19.286,
+  "fin": 19.735
+ },
+ {
+  "ligne": 8,
+  "qui": "jade",
+  "texte": "Ni gentille. Ni méchante. Rien.",
+  "debut": 20.415,
+  "fin": 22.503
+ },
+ {
+  "ligne": 9,
+  "qui": "jade",
+  "texte": "Au collège, on m'a appelée la souris.",
+  "debut": 22.983,
+  "fin": 24.349
+ },
+ {
+  "ligne": 10,
+  "qui": "jade",
+  "texte": "Margaux, elle, avait une voix rouge vif. Elle en était très fière.",
+  "debut": 24.829,
+  "fin": 27.818
+ },
+ {
+  "ligne": 11,
+  "qui": "jade",
+  "texte": "Tous les jours, elle me disait des trucs. Je ne répondais rien. À quoi bon, en gris ?",
+  "debut": 28.198,
+  "fin": 31.857
+ },
+ {
+  "ligne": 12,
+  "qui": "jade",
+  "texte": "Le soir, je lisais des histoires à ma petite sœur, Clémence.",
+  "debut": 32.337,
+  "fin": 34.959
+ },
+ {
+  "ligne": 13,
+  "qui": "clemence",
+  "texte": "Ta voix n'est pas grise. Tu parles juste pas assez fort.",
+  "debut": 35.039,
+  "fin": 38.387
+ },
+ {
+  "ligne": 14,
+  "qui": "jade",
+  "texte": "Jeudi, Margaux a vu Clémence à la sortie de l'école.",
+  "debut": 38.967,
+  "fin": 41.141
+ },
+ {
+  "ligne": 15,
+  "qui": "jade",
+  "texte": "Elle a pris son dessin. Et elle l'a déchiré. Devant tout le monde.",
+  "debut": 41.221,
+  "fin": 43.886
+ },
+ {
+  "ligne": 16,
+  "qui": "jade",
+  "texte": "J'ai senti la colère monter. Je savais que ça allait sortir rouge.",
+  "debut": 44.466,
+  "fin": 46.935
+ },
+ {
+  "ligne": 17,
+  "qui": "jade",
+  "texte": "J'ai ouvert la bouche.",
+  "debut": 47.315,
+  "fin": 48.056
+ },
+ {
+  "ligne": 18,
+  "qui": "jade",
+  "texte": "Et Clémence m'a pris la main.",
+  "debut": 48.736,
+  "fin": 49.689
+ },
+ {
+  "ligne": 19,
+  "qui": "jade",
+  "texte": "Ma voix est sortie violette.",
+  "debut": 50.569,
+  "fin": 51.673
+ },
+ {
+  "ligne": 20,
+  "qui": "jade",
+  "texte": "Violet. Ça n'existait pas.",
+  "debut": 52.553,
+  "fin": 54.048
+ },
+ {
+  "ligne": 21,
+  "qui": "jade",
+  "texte": "Margaux a lâché le dessin. Le principal a lâché son café. Le boulanger, ses croissants.",
+  "debut": 54.628,
+  "fin": 58.778
+ },
+ {
+  "ligne": 22,
+  "qui": "jade",
+  "texte": "Des scientifiques sont venus. Ils ont tout mesuré.",
+  "debut": 59.258,
+  "fin": 61.257
+ },
+ {
+  "ligne": 23,
+  "qui": "jade",
+  "texte": "Le violet, c'est la colère. Mais pour quelqu'un d'autre.",
+  "debut": 61.636,
+  "fin": 63.959
+ },
+ {
+  "ligne": 24,
+  "qui": "jade",
+  "texte": "Et ça ne marche qu'à deux.",
+  "debut": 64.439,
+  "fin": 65.213
+ },
+ {
+  "ligne": 25,
+  "qui": "jade",
+  "texte": "Depuis, Margaux m'a demandé pardon. En bleu. Bleu très clair.",
+  "debut": 65.893,
+  "fin": 69.179
+ },
+ {
+  "ligne": 26,
+  "qui": "jade",
+  "texte": "Et hier, la voix du principal est devenue rose.",
+  "debut": 69.759,
+  "fin": 71.784
+ },
+ {
+  "ligne": 27,
+  "qui": "jade",
+  "texte": "Toute la ville sait pour qui.",
+  "debut": 72.464,
+  "fin": 73.344
+ }
+]

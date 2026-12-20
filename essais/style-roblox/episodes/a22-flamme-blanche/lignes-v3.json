@@ -1,0 +1,191 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "À quinze ans, tu poses la main sur l'orbe de l'académie.",
+  "debut": 0.25,
+  "fin": 2.029
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Et la couleur qui s'allume décide de toute ta vie.",
+  "debut": 2.109,
+  "fin": 3.562
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Rouge, le feu. Bleu, l'eau. Vert, la terre. Violet, la foudre.",
+  "debut": 3.642,
+  "fin": 8.433
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Et si rien ne s'allume… tu retournes aux champs. Pour toujours.",
+  "debut": 8.513,
+  "fin": 10.979
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Moi, c'est Milo. Ma mère recoud les habits des riches, la nuit, avec une seule bougie.",
+  "debut": 11.359,
+  "fin": 15.065
+ },
+ {
+  "ligne": 5,
+  "qui": "mere",
+  "texte": "Ta lumière sera la plus belle. Tu verras.",
+  "debut": 15.145,
+  "fin": 18.1
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Le jour de la cérémonie, toute l'académie était là.",
+  "debut": 18.48,
+  "fin": 20.27
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Naïa a fait monter une vague jusqu'aux vitraux.",
+  "debut": 20.35,
+  "fin": 21.744
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Bastien a fendu le sol en deux.",
+  "debut": 21.824,
+  "fin": 22.87
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Puis Côme, le fils du gouverneur. Sa flamme a léché le plafond.",
+  "debut": 22.95,
+  "fin": 25.873
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Toute la salle s'est levée d'un bond.",
+  "debut": 25.953,
+  "fin": 26.916
+ },
+ {
+  "ligne": 11,
+  "qui": "come",
+  "texte": "Dépêche-toi, le paysan. On a tous faim.",
+  "debut": 26.996,
+  "fin": 29.427
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "J'ai posé la main.",
+  "debut": 29.757,
+  "fin": 30.345
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "J'ai fermé les yeux. J'ai attendu.",
+  "debut": 30.625,
+  "fin": 32.273
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Rien. Pas une étincelle.",
+  "debut": 32.553,
+  "fin": 33.975
+ },
+ {
+  "ligne": 15,
+  "qui": "directrice",
+  "texte": "Aucun pouvoir. Au suivant.",
+  "debut": 34.505,
+  "fin": 36.579
+ },
+ {
+  "ligne": 16,
+  "qui": "come",
+  "texte": "Même la bougie de ta mère brille plus que toi !",
+  "debut": 36.959,
+  "fin": 38.597
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Toute la salle riait. Sauf l'orbe.",
+  "debut": 38.977,
+  "fin": 40.678
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Parce que dedans, quelque chose venait d'ouvrir les yeux.",
+  "debut": 40.758,
+  "fin": 42.572
+ },
+ {
+  "ligne": 19,
+  "qui": "orbe",
+  "texte": "Mille ans que personne n'a eu la lumière blanche.",
+  "debut": 42.952,
+  "fin": 45.466
+ },
+ {
+  "ligne": 20,
+  "qui": "orbe",
+  "texte": "Elle ne s'allume pas devant eux. Elle les éteint.",
+  "debut": 45.546,
+  "fin": 48.89
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Je ne l'ai dit à personne. Pas même à ma mère.",
+  "debut": 49.42,
+  "fin": 51.417
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Cette nuit-là, sur le toit, j'ai ouvert la main.",
+  "debut": 51.497,
+  "fin": 53.15
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Et toutes les flammes de la ville se sont éteintes d'un coup.",
+  "debut": 53.23,
+  "fin": 54.801
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Il ne restait qu'une lumière. La mienne.",
+  "debut": 55.181,
+  "fin": 57.061
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Et là-haut, dans la tour de la directrice, une fenêtre s'est allumée.",
+  "debut": 57.541,
+  "fin": 59.856
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Dans un mois, c'est le tournoi. Et Côme ne sait pas encore contre qui il tombe.",
+  "debut": 60.236,
+  "fin": 63.361
+ }
+]

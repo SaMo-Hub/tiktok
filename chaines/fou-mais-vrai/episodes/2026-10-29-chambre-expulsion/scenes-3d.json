@@ -1,0 +1,226 @@
+[
+ {
+  "id": "couloir",
+  "line": 0,
+  "transition": "cut",
+  "action": "le patron conduit Tani dans le couloir"
+ },
+ {
+  "id": "porte",
+  "line": 0,
+  "word": "petite",
+  "transition": "cut",
+  "action": "depuis la pièce : la porte s'ouvre sur eux"
+ },
+ {
+  "id": "annonce",
+  "line": 0,
+  "word": "annonce",
+  "transition": "cut",
+  "action": "le patron, grand sourire"
+ },
+ {
+  "id": "mission",
+  "line": 0,
+  "word": "mission",
+  "transition": "cut",
+  "action": "Tani interloqué"
+ },
+ {
+  "id": "reve",
+  "line": 1,
+  "transition": "cut",
+  "action": "Tani se détend, mains derrière la tête"
+ },
+ {
+  "id": "moquerie",
+  "line": 1,
+  "word": "sauf",
+  "transition": "whip",
+  "action": "dans le couloir, des collègues passent et se moquent"
+ },
+ {
+  "id": "ingenieur",
+  "line": 2,
+  "transition": "fade",
+  "action": "l'open space, Tani à son poste, étiquette"
+ },
+ {
+  "id": "supprime",
+  "line": 3,
+  "transition": "cut",
+  "action": "tampon POSTE SUPPRIMÉ"
+ },
+ {
+  "id": "retraite",
+  "line": 3,
+  "word": "on",
+  "transition": "cut",
+  "action": "le patron tend l'enveloppe"
+ },
+ {
+  "id": "refuse",
+  "line": 3,
+  "word": "il",
+  "transition": "cut",
+  "action": "NON."
+ },
+ {
+  "id": "envoie",
+  "line": 4,
+  "transition": "whip",
+  "action": "Tani emporte son carton dans le couloir"
+ },
+ {
+  "id": "vide",
+  "line": 4,
+  "word": "pas",
+  "transition": "cut",
+  "action": "la pièce vide en plongée"
+ },
+ {
+  "id": "collegues",
+  "line": 4,
+  "word": "collègues",
+  "transition": "cut",
+  "action": "l'open space travaille sans lui"
+ },
+ {
+  "id": "rien",
+  "line": 4,
+  "word": "rien",
+  "transition": "cut",
+  "action": "vue du dessus, l'horloge"
+ },
+ {
+  "id": "journal",
+  "line": 5,
+  "word": "il",
+  "transition": "cut",
+  "action": "il lit le journal"
+ },
+ {
+  "id": "internet",
+  "line": 5,
+  "word": "surfe",
+  "transition": "cut",
+  "action": "il surfe sur internet"
+ },
+ {
+  "id": "manuels",
+  "line": 5,
+  "word": "révise",
+  "transition": "cut",
+  "action": "il révise, s'endort"
+ },
+ {
+  "id": "soir",
+  "line": 6,
+  "transition": "fade",
+  "action": "le soir, il écrit"
+ },
+ {
+  "id": "rapport",
+  "line": 6,
+  "word": "sur",
+  "transition": "cut",
+  "action": "le rapport du jour"
+ },
+ {
+  "id": "deuxans",
+  "line": 7,
+  "transition": "cut",
+  "action": "le temps défile, le calendrier s'effeuille"
+ },
+ {
+  "id": "nom",
+  "line": 8,
+  "transition": "fade",
+  "action": "plaque 追い出し部屋, carton OIDASHI-BEYA"
+ },
+ {
+  "id": "japon",
+  "line": 9,
+  "transition": "fade",
+  "action": "Tokyo vu du ciel au crépuscule"
+ },
+ {
+  "id": "tribunal",
+  "line": 9,
+  "word": "l’entreprise",
+  "transition": "cut",
+  "action": "le tribunal, coup de marteau sur « juges »"
+ },
+ {
+  "id": "retirent",
+  "line": 10,
+  "word": "elles",
+  "transition": "cut",
+  "action": "les objets disparaissent"
+ },
+ {
+  "id": "attendent",
+  "line": 10,
+  "word": "attendent",
+  "transition": "cut",
+  "action": "le patron guette par le hublot"
+ },
+ {
+  "id": "presse",
+  "line": 11,
+  "transition": "fade",
+  "action": "la une de 2013"
+ },
+ {
+  "id": "geants",
+  "line": 11,
+  "word": "géants",
+  "transition": "cut",
+  "action": "Tokyo de nuit"
+ },
+ {
+  "id": "studio",
+  "line": 12,
+  "transition": "fade",
+  "action": "le studio : 200 employés"
+ },
+ {
+  "id": "moitie",
+  "line": 12,
+  "word": "près",
+  "transition": "cut",
+  "action": "la moitié s'en va vers la sortie"
+ },
+ {
+  "id": "dement",
+  "line": 13,
+  "transition": "cut",
+  "action": "conférence de presse"
+ },
+ {
+  "id": "plaque",
+  "line": 14,
+  "transition": "fade",
+  "action": "la plaque SALLE 4B"
+ },
+ {
+  "id": "carriere",
+  "line": 14,
+  "word": "salle",
+  "transition": "cut",
+  "action": "SALLE DE CONCEPTION DE CARRIÈRE"
+ },
+ {
+  "id": "sourire",
+  "line": 15,
+  "transition": "cut",
+  "action": "le patron s'adresse à nous"
+ },
+ {
+  "id": "boucle",
+  "line": 15,
+  "word": "vers",
+  "transition": "whip",
+  "action": "retour au plan d'ouverture"
+ }
+]

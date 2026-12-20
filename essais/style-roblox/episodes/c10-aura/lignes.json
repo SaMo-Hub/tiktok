@@ -1,0 +1,191 @@
+[
+ {
+  "ligne": 0,
+  "qui": "heros",
+  "texte": "Dans mon monde, avoir trop d'aura est interdit.",
+  "debut": 0.25,
+  "fin": 1.802
+ },
+ {
+  "ligne": 1,
+  "qui": "heros",
+  "texte": "Chacun a sa jauge au-dessus de la tête. Au-dessus de cent, la brigade anti-aura débarque.",
+  "debut": 1.882,
+  "fin": 5.468
+ },
+ {
+  "ligne": 2,
+  "qui": "heros",
+  "texte": "Monsieur Paul a fait un clin d'œil à la boulangère. Quatre-vingt-dix-huit. Bip.",
+  "debut": 5.948,
+  "fin": 9.109
+ },
+ {
+  "ligne": 3,
+  "qui": "heros",
+  "texte": "Ils lui ont mis un bob. Pour un mois.",
+  "debut": 9.489,
+  "fin": 10.954
+ },
+ {
+  "ligne": 4,
+  "qui": "heros",
+  "texte": "Ma voisine a réussi son créneau du premier coup, devant tout le monde. Cent un.",
+  "debut": 11.434,
+  "fin": 14.719
+ },
+ {
+  "ligne": 5,
+  "qui": "heros",
+  "texte": "Amende : danser seule au mariage de sa cousine.",
+  "debut": 15.099,
+  "fin": 16.899
+ },
+ {
+  "ligne": 6,
+  "qui": "heros",
+  "texte": "Alors tout le monde fait exprès d'être nul. On se prend les portes automatiques. On répond « vous aussi » au serveur qui dit bon appétit.",
+  "debut": 17.479,
+  "fin": 22.674
+ },
+ {
+  "ligne": 7,
+  "qui": "heros",
+  "texte": "Moi, j'ai un problème.",
+  "debut": 23.254,
+  "fin": 24.19
+ },
+ {
+  "ligne": 8,
+  "qui": "heros",
+  "texte": "Je suis né avec trop d'aura.",
+  "debut": 24.57,
+  "fin": 25.55
+ },
+ {
+  "ligne": 9,
+  "qui": "heros",
+  "texte": "Quand j'entre quelque part, un petit vent me suit. Mes cheveux volent tout seuls.",
+  "debut": 26.13,
+  "fin": 28.998
+ },
+ {
+  "ligne": 10,
+  "qui": "heros",
+  "texte": "Même quand je trébuche, on dirait que c'est fait exprès.",
+  "debut": 29.378,
+  "fin": 31.136
+ },
+ {
+  "ligne": 11,
+  "qui": "heros",
+  "texte": "Ma jauge ne descend jamais sous quatre-vingt-dix-neuf.",
+  "debut": 31.516,
+  "fin": 33.33
+ },
+ {
+  "ligne": 12,
+  "qui": "heros",
+  "texte": "Alors ma famille me protège. Maman me tricote des pulls avec mon prénom dessus. Papa raconte ses blagues devant mes potes.",
+  "debut": 33.91,
+  "fin": 38.536
+ },
+ {
+  "ligne": 13,
+  "qui": "heros",
+  "texte": "Seule ma petite sœur, Zoé, n'a pas peur.",
+  "debut": 39.116,
+  "fin": 40.876
+ },
+ {
+  "ligne": 14,
+  "qui": "zoe",
+  "texte": "T'es le plus stylé du monde.",
+  "debut": 41.256,
+  "fin": 42.551
+ },
+ {
+  "ligne": 15,
+  "qui": "heros",
+  "texte": "Ne le dis jamais trop fort.",
+  "debut": 43.031,
+  "fin": 43.95
+ },
+ {
+  "ligne": 16,
+  "qui": "heros",
+  "texte": "Un soir, toute la ville s'est éteinte d'un coup.",
+  "debut": 44.63,
+  "fin": 46.372
+ },
+ {
+  "ligne": 17,
+  "qui": "heros",
+  "texte": "Plus de lumière. Plus de chauffage. Plus rien.",
+  "debut": 46.452,
+  "fin": 48.851
+ },
+ {
+  "ligne": 18,
+  "qui": "heros",
+  "texte": "La centrale de la ville marche à l'aura. Et toute la ville était à zéro.",
+  "debut": 49.231,
+  "fin": 51.731
+ },
+ {
+  "ligne": 19,
+  "qui": "heros",
+  "texte": "Zoé a peur du noir.",
+  "debut": 52.211,
+  "fin": 53.07
+ },
+ {
+  "ligne": 20,
+  "qui": "heros",
+  "texte": "Alors j'ai fait la chose la plus interdite du monde.",
+  "debut": 53.75,
+  "fin": 55.289
+ },
+ {
+  "ligne": 21,
+  "qui": "heros",
+  "texte": "Je lui ai fait un clin d'œil.",
+  "debut": 55.769,
+  "fin": 56.714
+ },
+ {
+  "ligne": 22,
+  "qui": "heros",
+  "texte": "Cent. Mille. Un million.",
+  "debut": 57.294,
+  "fin": 59.103
+ },
+ {
+  "ligne": 23,
+  "qui": "heros",
+  "texte": "Toutes les lumières se sont rallumées.",
+  "debut": 59.583,
+  "fin": 60.689
+ },
+ {
+  "ligne": 24,
+  "qui": "heros",
+  "texte": "Le lendemain, la loi a changé.",
+  "debut": 61.369,
+  "fin": 62.661
+ },
+ {
+  "ligne": 25,
+  "qui": "heros",
+  "texte": "Maintenant, c'est interdit d'avoir moins de cent.",
+  "debut": 62.741,
+  "fin": 64.409
+ },
+ {
+  "ligne": 26,
+  "qui": "heros",
+  "texte": "Papa a été arrêté le premier.",
+  "debut": 64.889,
+  "fin": 66.053
+ }
+]

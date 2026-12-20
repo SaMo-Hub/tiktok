@@ -1,0 +1,67 @@
+   0.0  Dans ce monde, au-dessus de chaque tête, il y a un écran.
+   3.0  Ton nom, ta classe, ton niveau.
+   5.3  Au-dessus de la mienne, erreur.
+   7.3  Moi, c'est Noah, 17 ans, le seul bug du pays.
+  10.4  À l'académie, quand je passe, les gens changent de couloir.
+  13.0  Reculez, ça s'attrape.
+  14.9  Séraphin, épéiste, niveau 99.
+  17.6  Le meilleur de l'académie.
+  18.9  Son sport préféré, moi.
+  20.4  Dans 7 jours, l'examen.
+  21.8  Sous le niveau 10, on te renvoie.
+  23.2  Moi, je n'avais même pas de niveau.
+  24.7  Mon seul ami, c'est Bao.
+  26.2  Soigneur, niveau 6.
+  27.4  Il soigne tout, il mange tout.
+  28.7  Tu finis pas ta tartine ?
+  30.4  Puis un matin, une fenêtre s'est ouverte.
+  32.5  Rien que pour moi.
+  33.3  Quête du jour, mange 3 tartines.
+  35.3  Récompense, force, plus 1.
+  37.1  17 ans de silence, pour des tartines.
+  39.3  J'en ai mangé 2.
+  40.4  Bao a mangé la troisième.
+  41.7  Quête échouée.
+  42.6  Elle était bonne pourtant.
+  43.8  Le lendemain, j'ai défendu mon assiette comme ma vie.
+  46.2  Quête réussie, force, plus 1.
+  48.1  Et pour la première fois, mes bras ont chauffé.
+  50.2  Alors j'ai tout fait.
+  51.1  10 bonjours à 10 pigeons.
+  52.7  Agilité, plus 3.
+  54.0  Le dixième m'a mordu.
+  55.6  D'or 9 heures.
+  56.8  Endurance, plus 5.
+  58.1  Facile.
+  58.9  Le quatrième jour, je soulevais la charrette du boulanger.
+  61.4  Avec le boulanger dessus.
+  62.7  Le sixième, j'attrapais les mouches avec des baguettes.
+  65.2  Et au-dessus de ma tête, toujours le même mot.
+  67.5  Ce midi-là, Séraphin a renversé le plateau de Bao.
+  69.8  Un soigneur qui traîne avec un bug.
+  71.4  C'est toi qu'il faut soigner.
+  72.5  Il a levé son épée.
+  73.6  Sur Bao.
+  74.3  Devant toute la cantine.
+  75.3  Quête urgente.
+  76.3  Arrête la lame.
+  77.1  Avec deux doigts.
+  78.1  Deux doigts, évidemment.
+  79.5  La lame s'est arrêtée.
+  80.7  Entre mon index et mon majeur,
+  82.2  Séraphin a poussé pas un millimètre.
+  84.0  Dans l'autre main, j'avais encore ma tartine.
+  86.3  Toute la cantine regardait au-dessus de ma tête.
+  88.4  Niveau.
+  89.0  Calcul impossible.
+  89.9  Anomalie signalée.
+  91.2  Loin d'ici, dans une salle toute blanche,
+  92.8  quelqu'un a ouvert les yeux.
+  94.4  Séraphin a lâché son épée.
+  95.9  Pas de rage.
+  96.6  De la peur.
+  97.3  T'as pas compris ?
+  98.1  Les correcteurs vont venir te chercher.
+  99.4  Et au-dessus de sa tête, pendant une seconde,
+ 101.4  j'ai lu le même mot que sur la mienne.
+ 102.7  Les correcteurs vont venir te chercher.

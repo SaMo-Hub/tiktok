@@ -1,0 +1,240 @@
+[
+ {
+  "id": "glisse",
+  "line": 0,
+  "transition": "cut",
+  "action": "Zhang Heng glisse la bille dans la gueule d'un dragon"
+ },
+ {
+  "id": "gueule0",
+  "line": 0,
+  "word": "gueule",
+  "transition": "cut",
+  "action": "très gros plan : la bille dans la gueule"
+ },
+ {
+  "id": "previent",
+  "line": 0,
+  "word": "prévient",
+  "transition": "whip",
+  "action": "l'empereur sur son trône, vu derrière la jarre"
+ },
+ {
+  "id": "avertit",
+  "line": 0,
+  "word": "le",
+  "transition": "cut",
+  "action": "Zhang Heng lève le doigt : l'avertissement"
+ },
+ {
+  "id": "chute",
+  "line": 0,
+  "word": "tombe",
+  "transition": "cut",
+  "action": "la bille tombe dans la gueule du crapaud"
+ },
+ {
+  "id": "ricanent",
+  "line": 0,
+  "word": "c’est",
+  "transition": "cut",
+  "action": "les courtisans ricanent au premier plan"
+ },
+ {
+  "id": "empire",
+  "line": 1,
+  "transition": "fade",
+  "action": "par-dessus l'épaule de l'empereur : l'armée"
+ },
+ {
+  "id": "zhang",
+  "line": 1,
+  "word": "l’inventeur",
+  "transition": "cut",
+  "action": "Zhang Heng, étiquette"
+ },
+ {
+  "id": "trone",
+  "line": 1,
+  "word": "l’astronome",
+  "transition": "cut",
+  "action": "le trône, plan frontal"
+ },
+ {
+  "id": "geante",
+  "line": 2,
+  "transition": "cut",
+  "action": "grue le long de la jarre"
+ },
+ {
+  "id": "tour",
+  "line": 2,
+  "word": "huit",
+  "transition": "cut",
+  "action": "orbite autour des huit dragons"
+ },
+ {
+  "id": "gueule",
+  "line": 2,
+  "word": "et",
+  "transition": "cut",
+  "action": "gros plan d'une gueule"
+ },
+ {
+  "id": "crapaud",
+  "line": 2,
+  "word": "crapaud",
+  "transition": "cut",
+  "action": "la grue descend jusqu'au crapaud"
+ },
+ {
+  "id": "idee",
+  "line": 3,
+  "transition": "cut",
+  "action": "Zhang explique, la salle tremble"
+ },
+ {
+  "id": "lache",
+  "line": 3,
+  "word": "un",
+  "transition": "cut",
+  "action": "le dragon de l'ouest lâche sa bille"
+ },
+ {
+  "id": "attrape",
+  "line": 3,
+  "word": "et",
+  "transition": "cut",
+  "action": "le crapaud l'attrape"
+ },
+ {
+  "id": "dessus",
+  "line": 3,
+  "word": "montre",
+  "transition": "cut",
+  "action": "vue du dessus, la flèche de l'ouest"
+ },
+ {
+  "id": "nuit",
+  "line": 4,
+  "transition": "fade",
+  "action": "la salle déserte, la nuit"
+ },
+ {
+  "id": "clac",
+  "line": 4,
+  "word": "clac",
+  "transition": "cut",
+  "action": "CLAC !"
+ },
+ {
+  "id": "ouest",
+  "line": 4,
+  "word": "une",
+  "transition": "cut",
+  "action": "vue du dessus de nuit, côté ouest"
+ },
+ {
+  "id": "personne",
+  "line": 5,
+  "transition": "fade",
+  "action": "l'empereur somnole"
+ },
+ {
+  "id": "vase",
+  "line": 5,
+  "word": "pas",
+  "transition": "cut",
+  "action": "le vase immobile"
+ },
+ {
+  "id": "rivaux",
+  "line": 6,
+  "transition": "cut",
+  "action": "les rivaux rient au premier plan"
+ },
+ {
+  "id": "detraquee",
+  "line": 6,
+  "word": "sa",
+  "transition": "whip",
+  "action": "l'un montre la jarre, l'autre tombe de rire"
+ },
+ {
+  "id": "messager",
+  "line": 7,
+  "transition": "fade",
+  "action": "le messager au galop"
+ },
+ {
+  "id": "carte",
+  "line": 8,
+  "transition": "fade",
+  "action": "carte en relief, séisme à Longxi"
+ },
+ {
+  "id": "distance",
+  "line": 8,
+  "word": "à",
+  "transition": "cut",
+  "action": "la distance jusqu'à Luoyang"
+ },
+ {
+  "id": "senti",
+  "line": 9,
+  "transition": "cut",
+  "action": "la cour sidérée"
+ },
+ {
+  "id": "secret",
+  "line": 10,
+  "transition": "fade",
+  "action": "plongée dans la jarre : le pendule"
+ },
+ {
+  "id": "pencher",
+  "line": 10,
+  "word": "la",
+  "transition": "cut",
+  "action": "le pendule penche"
+ },
+ {
+  "id": "ouvrait",
+  "line": 10,
+  "word": "et",
+  "transition": "cut",
+  "action": "la gueule s'ouvre"
+ },
+ {
+  "id": "disparu",
+  "line": 11,
+  "transition": "fade",
+  "action": "le socle vide"
+ },
+ {
+  "id": "sismo",
+  "line": 12,
+  "transition": "fade",
+  "action": "sismographe moderne"
+ },
+ {
+  "id": "ans",
+  "line": 12,
+  "word": "avec",
+  "transition": "cut",
+  "action": "recul sur l'observatoire"
+ },
+ {
+  "id": "moque",
+  "line": 13,
+  "transition": "fade",
+  "action": "toute la cour rit"
+ },
+ {
+  "id": "boucle",
+  "line": 13,
+  "word": "souviens",
+  "transition": "whip",
+  "action": "retour au cadrage d'ouverture"
+ }
+]

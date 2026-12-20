@@ -1,0 +1,11 @@
+{
+  "name": "tiktok",
+  "private": true,
+  "description": "Dépendances Node communes à toutes les chaînes (npm workspaces) : un seul node_modules ici.",
+  "workspaces": [
+    "chaines/fou-mais-vrai/remotion",
+    "chaines/et-si-toi/remotion",
+    "chaines/vrai-de-vrai/remotion",
+    "chaines/la-theorie-de-max/remotion"
+  ]
+}

@@ -1,0 +1,709 @@
+{
+ "duree_s": 71.079,
+ "tonalite": "mi mineur",
+ "tempo": 92,
+ "graine": 50,
+ "sous_voix_lu": 21.5,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 71.079,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.0,
+   "type": "ombre",
+   "duree_s": 5.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 3.699,
+   "type": "whoosh",
+   "gain_db": -16
+  },
+  {
+   "t_s": 6.699,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 7.559,
+   "type": "impact",
+   "gain_db": -1
+  },
+  {
+   "t_s": 7.599,
+   "type": "tremble",
+   "duree_s": 1.4,
+   "gain_db": -8
+  },
+  {
+   "t_s": 7.719,
+   "type": "roche",
+   "gain_db": -8
+  },
+  {
+   "t_s": 8.099,
+   "type": "roche",
+   "gain_db": -11
+  },
+  {
+   "t_s": 7.849,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 9.233,
+   "type": "ombre",
+   "duree_s": 3.0,
+   "gain_db": -13
+  },
+  {
+   "t_s": 11.128,
+   "type": "foudre",
+   "gain_db": -14
+  },
+  {
+   "t_s": 11.148,
+   "type": "tampon",
+   "gain_db": -6
+  },
+  {
+   "t_s": 12.62,
+   "type": "ombre",
+   "duree_s": 2.6,
+   "gain_db": -14
+  },
+  {
+   "t_s": 13.25,
+   "type": "foudre",
+   "gain_db": -13
+  },
+  {
+   "t_s": 14.61,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 14.66,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -8
+  },
+  {
+   "t_s": 17.973,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 18.423,
+   "type": "coulisse",
+   "variante": "monte",
+   "gain_db": -9
+  },
+  {
+   "t_s": 19.073,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 19.073,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -12
+  },
+  {
+   "t_s": 19.7,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 19.88,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -14
+  },
+  {
+   "t_s": 21.483,
+   "type": "pop",
+   "gain_db": -9
+  },
+  {
+   "t_s": 21.533,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 22.353,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 22.503,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 22.653,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 22.803,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 22.953,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 22.453,
+   "type": "foudre",
+   "gain_db": -17
+  },
+  {
+   "t_s": 22.753,
+   "type": "foudre",
+   "gain_db": -18
+  },
+  {
+   "t_s": 23.828,
+   "type": "foudre",
+   "gain_db": -2
+  },
+  {
+   "t_s": 23.848,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 23.898,
+   "type": "tremble",
+   "duree_s": 0.8,
+   "gain_db": -9
+  },
+  {
+   "t_s": 24.615,
+   "type": "pop",
+   "gain_db": -10
+  },
+  {
+   "t_s": 24.865,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 25.565,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 26.848,
+   "type": "pop",
+   "gain_db": -10
+  },
+  {
+   "t_s": 27.048,
+   "type": "coulisse",
+   "variante": "descend",
+   "gain_db": -9
+  },
+  {
+   "t_s": 27.448,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 27.448,
+   "type": "gong",
+   "gain_db": -14
+  },
+  {
+   "t_s": 27.528,
+   "type": "bois",
+   "gain_db": -8
+  },
+  {
+   "t_s": 27.748,
+   "type": "bois",
+   "gain_db": -12
+  },
+  {
+   "t_s": 27.998,
+   "type": "bois",
+   "gain_db": -13
+  },
+  {
+   "t_s": 27.998,
+   "type": "boing",
+   "gain_db": -8
+  },
+  {
+   "t_s": 28.048,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 28.448,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 28.498,
+   "type": "clic",
+   "gain_db": -5
+  },
+  {
+   "t_s": 28.548,
+   "type": "clic",
+   "gain_db": -5
+  },
+  {
+   "t_s": 28.498,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -12
+  },
+  {
+   "t_s": 29.11,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 29.31,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 29.344,
+   "type": "tampon",
+   "gain_db": -8
+  },
+  {
+   "t_s": 31.733,
+   "type": "boing",
+   "gain_db": -8
+  },
+  {
+   "t_s": 32.183,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 32.433,
+   "type": "boing",
+   "gain_db": -12
+  },
+  {
+   "t_s": 32.722,
+   "type": "pop",
+   "gain_db": -11
+  },
+  {
+   "t_s": 33.372,
+   "type": "pop",
+   "gain_db": -11
+  },
+  {
+   "t_s": 33.422,
+   "type": "ding",
+   "hz": 880,
+   "gain_db": -12
+  },
+  {
+   "t_s": 33.722,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 34.098,
+   "type": "forge",
+   "gain_db": -5
+  },
+  {
+   "t_s": 34.168,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 35.632,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 35.632,
+   "type": "roche",
+   "gain_db": -9
+  },
+  {
+   "t_s": 35.916,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 36.366,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 37.177,
+   "type": "pop",
+   "gain_db": -9
+  },
+  {
+   "t_s": 37.517,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 37.537,
+   "type": "boing",
+   "gain_db": -10
+  },
+  {
+   "t_s": 37.787,
+   "type": "raclement",
+   "duree_s": 0.4,
+   "gain_db": -10
+  },
+  {
+   "t_s": 38.237,
+   "type": "chute",
+   "gain_db": -8
+  },
+  {
+   "t_s": 38.712,
+   "type": "ombre",
+   "duree_s": 2.8,
+   "gain_db": -17
+  },
+  {
+   "t_s": 39.205,
+   "type": "tampon",
+   "gain_db": -8
+  },
+  {
+   "t_s": 41.545,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 42.115,
+   "type": "foudre",
+   "gain_db": -2
+  },
+  {
+   "t_s": 42.145,
+   "type": "impact",
+   "gain_db": -2
+  },
+  {
+   "t_s": 42.195,
+   "type": "tremble",
+   "duree_s": 0.8,
+   "gain_db": -8
+  },
+  {
+   "t_s": 42.395,
+   "type": "foudre",
+   "gain_db": -10
+  },
+  {
+   "t_s": 44.327,
+   "type": "foudre",
+   "gain_db": -3
+  },
+  {
+   "t_s": 44.477,
+   "type": "impact",
+   "gain_db": -2
+  },
+  {
+   "t_s": 44.677,
+   "type": "raclement",
+   "duree_s": 0.6,
+   "gain_db": -9
+  },
+  {
+   "t_s": 45.377,
+   "type": "roche",
+   "gain_db": -10
+  },
+  {
+   "t_s": 45.709,
+   "type": "forge",
+   "gain_db": -8
+  },
+  {
+   "t_s": 46.009,
+   "type": "forge",
+   "gain_db": -5
+  },
+  {
+   "t_s": 47.247,
+   "type": "ombre",
+   "duree_s": 1.4,
+   "gain_db": -9
+  },
+  {
+   "t_s": 47.347,
+   "type": "forge",
+   "gain_db": -9
+  },
+  {
+   "t_s": 48.179,
+   "type": "coulisse",
+   "variante": "descend",
+   "gain_db": -10
+  },
+  {
+   "t_s": 48.424,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 48.424,
+   "type": "foudre",
+   "gain_db": -9
+  },
+  {
+   "t_s": 48.724,
+   "type": "extinction",
+   "gain_db": -14
+  },
+  {
+   "t_s": 50.446,
+   "type": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t_s": 50.646,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 50.996,
+   "type": "ding",
+   "hz": 1976,
+   "gain_db": -3
+  },
+  {
+   "t_s": 50.996,
+   "type": "clic",
+   "gain_db": -5
+  },
+  {
+   "t_s": 51.006,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 53.042,
+   "type": "gong",
+   "gain_db": -12
+  },
+  {
+   "t_s": 53.042,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 53.378,
+   "type": "impact",
+   "gain_db": 0
+  },
+  {
+   "t_s": 53.398,
+   "type": "tremble",
+   "duree_s": 1.0,
+   "gain_db": -6
+  },
+  {
+   "t_s": 53.448,
+   "type": "foudre",
+   "gain_db": -5
+  },
+  {
+   "t_s": 53.728,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 53.848,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 54.298,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 54.128,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 54.248,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 54.698,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 54.528,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 54.648,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 55.098,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 54.928,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 55.048,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 55.498,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 53.478,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 53.598,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 54.048,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 53.778,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 53.898,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 54.348,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 53.978,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 54.098,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 54.548,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 53.548,
+   "type": "foudre",
+   "gain_db": -8
+  },
+  {
+   "t_s": 55.068,
+   "type": "coulisse",
+   "variante": "descend",
+   "gain_db": -9
+  },
+  {
+   "t_s": 54.112,
+   "type": "ombre",
+   "duree_s": 2.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 55.718,
+   "type": "ombre",
+   "duree_s": 2.0,
+   "gain_db": -24
+  },
+  {
+   "t_s": 62.196,
+   "type": "clic",
+   "gain_db": -7
+  },
+  {
+   "t_s": 62.085,
+   "type": "raclement",
+   "duree_s": 1.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 63.735,
+   "type": "clic",
+   "gain_db": -8
+  },
+  {
+   "t_s": 64.878,
+   "type": "pop",
+   "gain_db": -14
+  },
+  {
+   "t_s": 67.708,
+   "type": "whoosh",
+   "gain_db": -11
+  },
+  {
+   "t_s": 70.509,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -9
+  },
+  {
+   "t_s": 70.609,
+   "type": "pop",
+   "gain_db": -13
+  },
+  {
+   "t_s": 70.879,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 70.879,
+   "type": "tremble",
+   "duree_s": 0.6,
+   "gain_db": -8
+  }
+ ]
+}

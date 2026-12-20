@@ -1,0 +1,1382 @@
+[
+ {
+  "text": "Dans",
+  "start": 0.24,
+  "end": 0.4,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 0.44,
+  "end": 0.52,
+  "line": 0
+ },
+ {
+  "text": "western,",
+  "start": 0.54,
+  "end": 1.0,
+  "line": 0
+ },
+ {
+  "text": "celui",
+  "start": 1.12,
+  "end": 1.34,
+  "line": 0
+ },
+ {
+  "text": "qui",
+  "start": 1.38,
+  "end": 1.48,
+  "line": 0
+ },
+ {
+  "text": "dégaine",
+  "start": 1.54,
+  "end": 1.841,
+  "line": 0
+ },
+ {
+  "text": "en",
+  "start": 1.881,
+  "end": 1.921,
+  "line": 0
+ },
+ {
+  "text": "premier",
+  "start": 1.961,
+  "end": 2.221,
+  "line": 0
+ },
+ {
+  "text": "meurt.",
+  "start": 2.221,
+  "end": 2.501,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.721,
+  "end": 2.781,
+  "line": 1
+ },
+ {
+  "text": "un",
+  "start": 2.821,
+  "end": 2.901,
+  "line": 1
+ },
+ {
+  "text": "prix",
+  "start": 2.941,
+  "end": 3.081,
+  "line": 1
+ },
+ {
+  "text": "Nobel",
+  "start": 3.121,
+  "end": 3.381,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 3.421,
+  "end": 3.481,
+  "line": 1
+ },
+ {
+  "text": "physique",
+  "start": 3.561,
+  "end": 3.921,
+  "line": 1
+ },
+ {
+  "text": "a",
+  "start": 3.961,
+  "end": 3.981,
+  "line": 1
+ },
+ {
+  "text": "voulu",
+  "start": 4.021,
+  "end": 4.201,
+  "line": 1
+ },
+ {
+  "text": "savoir",
+  "start": 4.281,
+  "end": 4.542,
+  "line": 1
+ },
+ {
+  "text": "pourquoi.",
+  "start": 4.582,
+  "end": 4.922,
+  "line": 1
+ },
+ {
+  "text": "Copenhague.",
+  "start": 5.142,
+  "end": 5.702,
+  "line": 2
+ },
+ {
+  "text": "Le",
+  "start": 5.882,
+  "end": 5.962,
+  "line": 2
+ },
+ {
+  "text": "physicien",
+  "start": 6.022,
+  "end": 6.442,
+  "line": 2
+ },
+ {
+  "text": "Niels",
+  "start": 6.463,
+  "end": 6.663,
+  "line": 2
+ },
+ {
+  "text": "Bohr",
+  "start": 6.723,
+  "end": 6.883,
+  "line": 2
+ },
+ {
+  "text": "est",
+  "start": 6.923,
+  "end": 6.983,
+  "line": 2
+ },
+ {
+  "text": "fou",
+  "start": 7.003,
+  "end": 7.123,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 7.163,
+  "end": 7.223,
+  "line": 2
+ },
+ {
+  "text": "westerns.",
+  "start": 7.263,
+  "end": 7.823,
+  "line": 2
+ },
+ {
+  "text": "Mais",
+  "start": 8.043,
+  "end": 8.183,
+  "line": 3
+ },
+ {
+  "text": "une",
+  "start": 8.223,
+  "end": 8.323,
+  "line": 3
+ },
+ {
+  "text": "scène",
+  "start": 8.323,
+  "end": 8.543,
+  "line": 3
+ },
+ {
+  "text": "l'obsède :",
+  "start": 8.563,
+  "end": 9.003,
+  "line": 3
+ },
+ {
+  "text": "le",
+  "start": 9.163,
+  "end": 9.243,
+  "line": 3
+ },
+ {
+  "text": "méchant",
+  "start": 9.283,
+  "end": 9.564,
+  "line": 3
+ },
+ {
+  "text": "tire",
+  "start": 9.604,
+  "end": 9.764,
+  "line": 3
+ },
+ {
+  "text": "toujours",
+  "start": 9.804,
+  "end": 10.124,
+  "line": 3
+ },
+ {
+  "text": "en",
+  "start": 10.124,
+  "end": 10.184,
+  "line": 3
+ },
+ {
+  "text": "premier,",
+  "start": 10.204,
+  "end": 10.524,
+  "line": 3
+ },
+ {
+  "text": "et",
+  "start": 10.644,
+  "end": 10.724,
+  "line": 3
+ },
+ {
+  "text": "c'est",
+  "start": 10.764,
+  "end": 10.884,
+  "line": 3
+ },
+ {
+  "text": "lui",
+  "start": 10.904,
+  "end": 11.004,
+  "line": 3
+ },
+ {
+  "text": "qui",
+  "start": 11.044,
+  "end": 11.124,
+  "line": 3
+ },
+ {
+  "text": "tombe.",
+  "start": 11.204,
+  "end": 11.484,
+  "line": 3
+ },
+ {
+  "text": "Sa",
+  "start": 11.704,
+  "end": 11.784,
+  "line": 4
+ },
+ {
+  "text": "théorie :",
+  "start": 11.864,
+  "end": 12.225,
+  "line": 4
+ },
+ {
+  "text": "décider,",
+  "start": 12.345,
+  "end": 12.805,
+  "line": 4
+ },
+ {
+  "text": "c'est",
+  "start": 12.925,
+  "end": 13.065,
+  "line": 4
+ },
+ {
+  "text": "lent.",
+  "start": 13.065,
+  "end": 13.225,
+  "line": 4
+ },
+ {
+  "text": "Réagir,",
+  "start": 13.405,
+  "end": 13.865,
+  "line": 4
+ },
+ {
+  "text": "c'est",
+  "start": 13.985,
+  "end": 14.105,
+  "line": 4
+ },
+ {
+  "text": "rapide.",
+  "start": 14.125,
+  "end": 14.525,
+  "line": 4
+ },
+ {
+  "text": "Le",
+  "start": 14.745,
+  "end": 14.805,
+  "line": 5
+ },
+ {
+  "text": "méchant",
+  "start": 14.845,
+  "end": 15.165,
+  "line": 5
+ },
+ {
+  "text": "doit",
+  "start": 15.185,
+  "end": 15.325,
+  "line": 5
+ },
+ {
+  "text": "choisir",
+  "start": 15.365,
+  "end": 15.685,
+  "line": 5
+ },
+ {
+  "text": "son",
+  "start": 15.765,
+  "end": 15.865,
+  "line": 5
+ },
+ {
+  "text": "moment ;",
+  "start": 15.885,
+  "end": 16.165,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 16.285,
+  "end": 16.345,
+  "line": 5
+ },
+ {
+  "text": "héros",
+  "start": 16.385,
+  "end": 16.585,
+  "line": 5
+ },
+ {
+  "text": "n'a",
+  "start": 16.605,
+  "end": 16.685,
+  "line": 5
+ },
+ {
+  "text": "qu'à",
+  "start": 16.745,
+  "end": 16.845,
+  "line": 5
+ },
+ {
+  "text": "suivre.",
+  "start": 16.905,
+  "end": 17.225,
+  "line": 5
+ },
+ {
+  "text": "Le",
+  "start": 17.445,
+  "end": 17.525,
+  "line": 6
+ },
+ {
+  "text": "jeune",
+  "start": 17.585,
+  "end": 17.785,
+  "line": 6
+ },
+ {
+  "text": "George",
+  "start": 17.805,
+  "end": 18.045,
+  "line": 6
+ },
+ {
+  "text": "Gamow",
+  "start": 18.065,
+  "end": 18.365,
+  "line": 6
+ },
+ {
+  "text": "n'y",
+  "start": 18.425,
+  "end": 18.505,
+  "line": 6
+ },
+ {
+  "text": "croit",
+  "start": 18.565,
+  "end": 18.765,
+  "line": 6
+ },
+ {
+  "text": "pas.",
+  "start": 18.805,
+  "end": 18.965,
+  "line": 6
+ },
+ {
+  "text": "Donc",
+  "start": 19.185,
+  "end": 19.345,
+  "line": 7
+ },
+ {
+  "text": "il",
+  "start": 19.425,
+  "end": 19.485,
+  "line": 7
+ },
+ {
+  "text": "achète",
+  "start": 19.525,
+  "end": 19.785,
+  "line": 7
+ },
+ {
+  "text": "deux",
+  "start": 19.805,
+  "end": 19.925,
+  "line": 7
+ },
+ {
+  "text": "pistolets",
+  "start": 19.945,
+  "end": 20.345,
+  "line": 7
+ },
+ {
+  "text": "jouets,",
+  "start": 20.365,
+  "end": 20.625,
+  "line": 7
+ },
+ {
+  "text": "avec",
+  "start": 20.745,
+  "end": 20.945,
+  "line": 7
+ },
+ {
+  "text": "leurs",
+  "start": 21.005,
+  "end": 21.165,
+  "line": 7
+ },
+ {
+  "text": "étuis",
+  "start": 21.225,
+  "end": 21.465,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 21.465,
+  "end": 21.505,
+  "line": 7
+ },
+ {
+  "text": "cow-boy.",
+  "start": 21.545,
+  "end": 21.885,
+  "line": 7
+ },
+ {
+  "text": "Duel",
+  "start": 22.105,
+  "end": 22.325,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 22.345,
+  "end": 22.365,
+  "line": 8
+ },
+ {
+  "text": "l'institut :",
+  "start": 22.385,
+  "end": 22.905,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 23.065,
+  "end": 23.205,
+  "line": 8
+ },
+ {
+  "text": "élèves",
+  "start": 23.265,
+  "end": 23.485,
+  "line": 8
+ },
+ {
+  "text": "dégainent,",
+  "start": 23.485,
+  "end": 23.925,
+  "line": 8
+ },
+ {
+  "text": "Bohr",
+  "start": 24.045,
+  "end": 24.185,
+  "line": 8
+ },
+ {
+  "text": "riposte…",
+  "start": 24.265,
+  "end": 24.725,
+  "line": 8
+ },
+ {
+  "text": "et",
+  "start": 24.845,
+  "end": 24.925,
+  "line": 8
+ },
+ {
+  "text": "il",
+  "start": 24.945,
+  "end": 25.025,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 25.045,
+  "end": 25.186,
+  "line": 8
+ },
+ {
+  "text": "« tue »",
+  "start": 25.386,
+  "end": 25.646,
+  "line": 8
+ },
+ {
+  "text": "tous.",
+  "start": 25.766,
+  "end": 26.046,
+  "line": 8
+ },
+ {
+  "text": "Il",
+  "start": 26.266,
+  "end": 26.346,
+  "line": 9
+ },
+ {
+  "text": "faut",
+  "start": 26.386,
+  "end": 26.566,
+  "line": 9
+ },
+ {
+  "text": "attendre",
+  "start": 26.606,
+  "end": 26.926,
+  "line": 9
+ },
+ {
+  "text": "deux",
+  "start": 26.966,
+  "end": 27.066,
+  "line": 9
+ },
+ {
+  "text": "mille",
+  "start": 27.066,
+  "end": 27.226,
+  "line": 9
+ },
+ {
+  "text": "dix,",
+  "start": 27.246,
+  "end": 27.466,
+  "line": 9
+ },
+ {
+  "text": "à",
+  "start": 27.586,
+  "end": 27.607,
+  "line": 9
+ },
+ {
+  "text": "Birmingham,",
+  "start": 27.667,
+  "end": 28.247,
+  "line": 9
+ },
+ {
+  "text": "pour",
+  "start": 28.367,
+  "end": 28.507,
+  "line": 9
+ },
+ {
+  "text": "une",
+  "start": 28.527,
+  "end": 28.627,
+  "line": 9
+ },
+ {
+  "text": "vraie",
+  "start": 28.647,
+  "end": 28.827,
+  "line": 9
+ },
+ {
+  "text": "preuve.",
+  "start": 28.847,
+  "end": 29.187,
+  "line": 9
+ },
+ {
+  "text": "Des",
+  "start": 29.407,
+  "end": 29.527,
+  "line": 10
+ },
+ {
+  "text": "volontaires",
+  "start": 29.547,
+  "end": 29.967,
+  "line": 10
+ },
+ {
+  "text": "s'affrontent",
+  "start": 30.007,
+  "end": 30.388,
+  "line": 10
+ },
+ {
+  "text": "face",
+  "start": 30.388,
+  "end": 30.588,
+  "line": 10
+ },
+ {
+  "text": "à",
+  "start": 30.628,
+  "end": 30.648,
+  "line": 10
+ },
+ {
+  "text": "face :",
+  "start": 30.708,
+  "end": 31.048,
+  "line": 10
+ },
+ {
+  "text": "trois",
+  "start": 31.168,
+  "end": 31.368,
+  "line": 10
+ },
+ {
+  "text": "boutons",
+  "start": 31.388,
+  "end": 31.688,
+  "line": 10
+ },
+ {
+  "text": "à",
+  "start": 31.688,
+  "end": 31.708,
+  "line": 10
+ },
+ {
+  "text": "frapper,",
+  "start": 31.768,
+  "end": 32.148,
+  "line": 10
+ },
+ {
+  "text": "sans",
+  "start": 32.268,
+  "end": 32.408,
+  "line": 10
+ },
+ {
+  "text": "signal",
+  "start": 32.448,
+  "end": 32.708,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 32.768,
+  "end": 32.808,
+  "line": 10
+ },
+ {
+  "text": "départ.",
+  "start": 32.848,
+  "end": 33.288,
+  "line": 10
+ },
+ {
+  "text": "Résultat :",
+  "start": 33.508,
+  "end": 34.028,
+  "line": 11
+ },
+ {
+  "text": "celui",
+  "start": 34.148,
+  "end": 34.388,
+  "line": 11
+ },
+ {
+  "text": "qui",
+  "start": 34.428,
+  "end": 34.528,
+  "line": 11
+ },
+ {
+  "text": "réagit",
+  "start": 34.608,
+  "end": 34.988,
+  "line": 11
+ },
+ {
+  "text": "a",
+  "start": 35.028,
+  "end": 35.048,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 35.108,
+  "end": 35.168,
+  "line": 11
+ },
+ {
+  "text": "turbo.",
+  "start": 35.188,
+  "end": 35.468,
+  "line": 11
+ },
+ {
+  "text": "Il",
+  "start": 35.648,
+  "end": 35.748,
+  "line": 11
+ },
+ {
+  "text": "bouge",
+  "start": 35.808,
+  "end": 36.008,
+  "line": 11
+ },
+ {
+  "text": "dix",
+  "start": 36.048,
+  "end": 36.188,
+  "line": 11
+ },
+ {
+  "text": "pour",
+  "start": 36.208,
+  "end": 36.328,
+  "line": 11
+ },
+ {
+  "text": "cent",
+  "start": 36.368,
+  "end": 36.508,
+  "line": 11
+ },
+ {
+  "text": "plus",
+  "start": 36.548,
+  "end": 36.688,
+  "line": 11
+ },
+ {
+  "text": "vite.",
+  "start": 36.708,
+  "end": 36.988,
+  "line": 11
+ },
+ {
+  "text": "Bohr",
+  "start": 37.208,
+  "end": 37.368,
+  "line": 12
+ },
+ {
+  "text": "avait",
+  "start": 37.408,
+  "end": 37.568,
+  "line": 12
+ },
+ {
+  "text": "raison ?",
+  "start": 37.588,
+  "end": 37.848,
+  "line": 12
+ },
+ {
+  "text": "En",
+  "start": 38.068,
+  "end": 38.148,
+  "line": 13
+ },
+ {
+  "text": "fait,",
+  "start": 38.188,
+  "end": 38.408,
+  "line": 13
+ },
+ {
+  "text": "pas",
+  "start": 38.528,
+  "end": 38.648,
+  "line": 13
+ },
+ {
+  "text": "vraiment.",
+  "start": 38.688,
+  "end": 39.008,
+  "line": 13
+ },
+ {
+  "text": "Avant",
+  "start": 39.228,
+  "end": 39.448,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 39.468,
+  "end": 39.528,
+  "line": 14
+ },
+ {
+  "text": "bouger,",
+  "start": 39.568,
+  "end": 39.909,
+  "line": 14
+ },
+ {
+  "text": "ton",
+  "start": 40.029,
+  "end": 40.149,
+  "line": 14
+ },
+ {
+  "text": "cerveau",
+  "start": 40.209,
+  "end": 40.489,
+  "line": 14
+ },
+ {
+  "text": "doit",
+  "start": 40.529,
+  "end": 40.689,
+  "line": 14
+ },
+ {
+  "text": "d'abord",
+  "start": 40.689,
+  "end": 40.949,
+  "line": 14
+ },
+ {
+  "text": "voir",
+  "start": 40.989,
+  "end": 41.129,
+  "line": 14
+ },
+ {
+  "text": "l'autre",
+  "start": 41.169,
+  "end": 41.409,
+  "line": 14
+ },
+ {
+  "text": "bouger :",
+  "start": 41.469,
+  "end": 41.809,
+  "line": 14
+ },
+ {
+  "text": "deux",
+  "start": 41.929,
+  "end": 42.069,
+  "line": 14
+ },
+ {
+  "text": "dixièmes",
+  "start": 42.069,
+  "end": 42.409,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 42.409,
+  "end": 42.469,
+  "line": 14
+ },
+ {
+  "text": "seconde.",
+  "start": 42.549,
+  "end": 42.929,
+  "line": 14
+ },
+ {
+  "text": "Comme",
+  "start": 43.149,
+  "end": 43.329,
+  "line": 15
+ },
+ {
+  "text": "au",
+  "start": 43.349,
+  "end": 43.409,
+  "line": 15
+ },
+ {
+  "text": "feu",
+  "start": 43.449,
+  "end": 43.569,
+  "line": 15
+ },
+ {
+  "text": "vert :",
+  "start": 43.629,
+  "end": 43.869,
+  "line": 15
+ },
+ {
+  "text": "tu",
+  "start": 43.989,
+  "end": 44.089,
+  "line": 15
+ },
+ {
+  "text": "démarres",
+  "start": 44.149,
+  "end": 44.449,
+  "line": 15
+ },
+ {
+  "text": "plus",
+  "start": 44.449,
+  "end": 44.589,
+  "line": 15
+ },
+ {
+  "text": "fort,",
+  "start": 44.629,
+  "end": 44.929,
+  "line": 15
+ },
+ {
+  "text": "mais",
+  "start": 45.049,
+  "end": 45.169,
+  "line": 15
+ },
+ {
+  "text": "l'autre",
+  "start": 45.169,
+  "end": 45.409,
+  "line": 15
+ },
+ {
+  "text": "a",
+  "start": 45.449,
+  "end": 45.469,
+  "line": 15
+ },
+ {
+  "text": "déjà",
+  "start": 45.509,
+  "end": 45.709,
+  "line": 15
+ },
+ {
+  "text": "traversé.",
+  "start": 45.789,
+  "end": 46.25,
+  "line": 15
+ },
+ {
+  "text": "Le",
+  "start": 46.47,
+  "end": 46.55,
+  "line": 16
+ },
+ {
+  "text": "turbo",
+  "start": 46.61,
+  "end": 46.89,
+  "line": 16
+ },
+ {
+  "text": "fait",
+  "start": 46.97,
+  "end": 47.11,
+  "line": 16
+ },
+ {
+  "text": "gagner",
+  "start": 47.13,
+  "end": 47.39,
+  "line": 16
+ },
+ {
+  "text": "vingt",
+  "start": 47.43,
+  "end": 47.59,
+  "line": 16
+ },
+ {
+  "text": "et",
+  "start": 47.63,
+  "end": 47.69,
+  "line": 16
+ },
+ {
+  "text": "un",
+  "start": 47.75,
+  "end": 47.81,
+  "line": 16
+ },
+ {
+  "text": "millièmes.",
+  "start": 47.85,
+  "end": 48.29,
+  "line": 16
+ },
+ {
+  "text": "Le",
+  "start": 48.47,
+  "end": 48.55,
+  "line": 16
+ },
+ {
+  "text": "retard",
+  "start": 48.61,
+  "end": 48.93,
+  "line": 16
+ },
+ {
+  "text": "en",
+  "start": 48.95,
+  "end": 48.99,
+  "line": 16
+ },
+ {
+  "text": "coûte",
+  "start": 49.03,
+  "end": 49.21,
+  "line": 16
+ },
+ {
+  "text": "deux",
+  "start": 49.23,
+  "end": 49.35,
+  "line": 16
+ },
+ {
+  "text": "cents.",
+  "start": 49.39,
+  "end": 49.73,
+  "line": 16
+ },
+ {
+  "text": "Bonne",
+  "start": 49.95,
+  "end": 50.15,
+  "line": 17
+ },
+ {
+  "text": "nouvelle :",
+  "start": 50.19,
+  "end": 50.53,
+  "line": 17
+ },
+ {
+  "text": "tes",
+  "start": 50.65,
+  "end": 50.75,
+  "line": 17
+ },
+ {
+  "text": "réflexes",
+  "start": 50.79,
+  "end": 51.19,
+  "line": 17
+ },
+ {
+  "text": "vont",
+  "start": 51.19,
+  "end": 51.33,
+  "line": 17
+ },
+ {
+  "text": "plus",
+  "start": 51.37,
+  "end": 51.51,
+  "line": 17
+ },
+ {
+  "text": "vite",
+  "start": 51.53,
+  "end": 51.69,
+  "line": 17
+ },
+ {
+  "text": "que",
+  "start": 51.71,
+  "end": 51.79,
+  "line": 17
+ },
+ {
+  "text": "tes",
+  "start": 51.85,
+  "end": 51.97,
+  "line": 17
+ },
+ {
+  "text": "décisions.",
+  "start": 51.97,
+  "end": 52.45,
+  "line": 17
+ },
+ {
+  "text": "Mauvaise",
+  "start": 52.67,
+  "end": 52.99,
+  "line": 18
+ },
+ {
+  "text": "nouvelle :",
+  "start": 53.03,
+  "end": 53.37,
+  "line": 18
+ },
+ {
+  "text": "dans",
+  "start": 53.49,
+  "end": 53.63,
+  "line": 18
+ },
+ {
+  "text": "un",
+  "start": 53.69,
+  "end": 53.77,
+  "line": 18
+ },
+ {
+  "text": "vrai",
+  "start": 53.79,
+  "end": 53.95,
+  "line": 18
+ },
+ {
+  "text": "duel,",
+  "start": 53.97,
+  "end": 54.23,
+  "line": 18
+ },
+ {
+  "text": "tu",
+  "start": 54.35,
+  "end": 54.47,
+  "line": 18
+ },
+ {
+  "text": "es",
+  "start": 54.53,
+  "end": 54.59,
+  "line": 18
+ },
+ {
+  "text": "mort",
+  "start": 54.61,
+  "end": 54.81,
+  "line": 18
+ },
+ {
+  "text": "quand",
+  "start": 54.81,
+  "end": 54.97,
+  "line": 18
+ },
+ {
+  "text": "même.",
+  "start": 54.99,
+  "end": 55.23,
+  "line": 18
+ },
+ {
+  "text": "Ce",
+  "start": 55.45,
+  "end": 55.53,
+  "line": 19
+ },
+ {
+  "text": "turbo",
+  "start": 55.59,
+  "end": 55.851,
+  "line": 19
+ },
+ {
+  "text": "sert",
+  "start": 55.951,
+  "end": 56.151,
+  "line": 19
+ },
+ {
+  "text": "à",
+  "start": 56.171,
+  "end": 56.191,
+  "line": 19
+ },
+ {
+  "text": "esquiver",
+  "start": 56.231,
+  "end": 56.591,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 56.631,
+  "end": 56.691,
+  "line": 19
+ },
+ {
+  "text": "bus,",
+  "start": 56.711,
+  "end": 56.971,
+  "line": 19
+ },
+ {
+  "text": "pas",
+  "start": 57.091,
+  "end": 57.231,
+  "line": 19
+ },
+ {
+  "text": "une",
+  "start": 57.291,
+  "end": 57.391,
+  "line": 19
+ },
+ {
+  "text": "balle.",
+  "start": 57.411,
+  "end": 57.691,
+  "line": 19
+ },
+ {
+  "text": "Alors",
+  "start": 57.911,
+  "end": 58.151,
+  "line": 20
+ },
+ {
+  "text": "comment",
+  "start": 58.171,
+  "end": 58.432,
+  "line": 20
+ },
+ {
+  "text": "Bohr",
+  "start": 58.452,
+  "end": 58.612,
+  "line": 20
+ },
+ {
+  "text": "gagnait-il",
+  "start": 58.672,
+  "end": 59.032,
+  "line": 20
+ },
+ {
+  "text": "à",
+  "start": 59.052,
+  "end": 59.072,
+  "line": 20
+ },
+ {
+  "text": "chaque",
+  "start": 59.152,
+  "end": 59.352,
+  "line": 20
+ },
+ {
+  "text": "fois ?",
+  "start": 59.372,
+  "end": 59.572,
+  "line": 20
+ },
+ {
+  "text": "Selon",
+  "start": 59.792,
+  "end": 60.012,
+  "line": 21
+ },
+ {
+  "text": "les",
+  "start": 60.052,
+  "end": 60.132,
+  "line": 21
+ },
+ {
+  "text": "chercheurs,",
+  "start": 60.172,
+  "end": 60.692,
+  "line": 21
+ },
+ {
+  "text": "le",
+  "start": 60.812,
+  "end": 60.892,
+  "line": 21
+ },
+ {
+  "text": "prix",
+  "start": 60.973,
+  "end": 61.113,
+  "line": 21
+ },
+ {
+  "text": "Nobel",
+  "start": 61.153,
+  "end": 61.393,
+  "line": 21
+ },
+ {
+  "text": "était",
+  "start": 61.453,
+  "end": 61.673,
+  "line": 21
+ },
+ {
+  "text": "aussi…",
+  "start": 61.713,
+  "end": 61.933,
+  "line": 21
+ },
+ {
+  "text": "une",
+  "start": 62.233,
+  "end": 62.353,
+  "line": 21
+ },
+ {
+  "text": "fine",
+  "start": 62.373,
+  "end": 62.573,
+  "line": 21
+ },
+ {
+  "text": "gâchette.",
+  "start": 62.593,
+  "end": 63.093,
+  "line": 21
+ }
+]

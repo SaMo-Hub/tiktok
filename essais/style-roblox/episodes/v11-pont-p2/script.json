@@ -1,0 +1,32 @@
+{
+ "titre": "Le pont d'une seule fois — partie 2 (fin)",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "lou": {"voix": "nina", "niveau_db": 0},
+  "mere": {"voix": "mere", "niveau_db": 0}
+ },
+ "affichage": {"quarante degrés": "40 degrés", "mille deux cents": "1 200"},
+ "vitesse_commune": 1.15,
+ "prononcer": {"un en carton": "un, en carton"},
+ "lignes": [
+  ["narr", "Dans cette ville, il neige d'un côté de la rivière, c'est l'été de l'autre. Et le pont, on ne le traverse qu'une fois.", 0.5],
+  ["mere", "Je suis née de l'autre côté, Léo. Dans la neige.", 0.6, {"emotion": "tendre"}],
+  ["narr", "À douze ans, à la rivière étroite, elle a rencontré un garçon de l'été. Il lui lançait des cerises.", 0.4],
+  ["narr", "Le garçon aux cerises, c'était papa.", 0.6],
+  ["narr", "À dix-huit ans, elle a traversé. Sa mère la retenait par l'écharpe. L'écharpe s'est déchirée. Au soleil, le bout a brûlé.", 0.5],
+  ["narr", "Depuis, sa mère accroche sa moitié au pont. Et maman porte la sienne. Même à quarante degrés.", 0.5],
+  ["mere", "Je n'ai jamais regretté ton père. Mais je n'ai jamais revu ma mère.", 0.7, {"emotion": "grave"}],
+  ["narr", "Je suis rentré avec elle. Je n'ai pas dormi. J'ai regardé le pont toute la nuit.", 0.4],
+  ["narr", "Et j'ai compris. On ne traverse le pont qu'une fois. Mais personne n'a jamais dit qu'il n'y avait qu'un seul pont.", 0.6],
+  ["narr", "Le lendemain, avec Lou, on en a construit un. Des planches, de la ficelle, la porte du garage. Chacun de son côté. On s'est rejoints au milieu.", 0.4],
+  ["lou", "Il est un peu moche, ton pont.", 0.4],
+  ["narr", "J'ai traversé. Et je suis revenu. Ça marchait.", 0.5],
+  ["narr", "Deux jours plus tard, toute la ville construisait des ponts. Le boulanger, un pont en baguettes. Le maire, un pont payant.", 0.5],
+  ["narr", "Pour maman, j'en ai fait un en carton. Elle l'a regardé pendant une heure.", 0.5],
+  ["narr", "Puis elle a traversé. De l'autre côté, une vieille dame l'attendait. Avec la moitié d'une écharpe.", 0.5],
+  ["narr", "Elles ont noué les deux moitiés. Ça a fait une écharpe un peu courte. Elles s'en fichaient.", 0.6],
+  ["narr", "Lou est partie dans la montagne. Mais maintenant, des ponts, il y en a partout. La ville en a mille deux cents.", 0.4],
+  ["narr", "Elle garde toujours mes fleurs dans la neige. Elle dit que c'est la plus grande collection de l'hiver. Il en manque une. Je la lui apporte demain. Par mon pont.", 0.3]
+ ]
+}

@@ -1,0 +1,6 @@
+pipeline/.venv/
+pipeline/voices/*.onnx
+pipeline/voices/*.onnx.json
+episodes/*/planche/
+pipeline/.venv-mflux/
+episodes/*/decors/

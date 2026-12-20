@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tu pouvais parler aux animaux ?",
+  "texte_tiktok": "Et si tu pouvais parler aux animaux ? Tu comprends enfin ce que ton chat pense de toi… et il te met une étoile sur cinq 🐱 Serveur, gros chaton, radiateur : il ne t'adore que le jour où tu l'ignores. Ton chat te mettrait combien d'étoiles, à toi ?\n\n#etsitoi #etsi #superpouvoir #chat #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; répliques de Pacha : fr-FR-RemyMultilingualNeural",
+  "duree_s": 64.3,
+  "couverture": {
+    "image_s": 0.5,
+    "texte": "IL M'A MIS 1 ÉTOILE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af548598a1a2f52b524a284",
+    "prevue": "2026-11-12T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-12-parler-aux-animaux",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794459733/tiktok/et-si-toi/2026-11-12-parler-aux-animaux.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-12T06:31:57.686Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7707168597767900448"
+  },
+  "pret_a_publier": true
+}

@@ -1,0 +1,446 @@
+{
+ "tonalite": "mi mineur",
+ "tempo": 108,
+ "graine": 53,
+ "sous_voix_lu": 20,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 3.96,
+   "ambiance": "mystere"
+  },
+  {
+   "debut_s": 3.96,
+   "fin_s": 14.26,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 14.26,
+   "fin_s": 24.84,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 24.84,
+   "fin_s": 31.0,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 31.0,
+   "fin_s": 43.74,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 43.74,
+   "fin_s": 57.7,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 57.7,
+   "fin_s": 63.92,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 63.92,
+   "fin_s": 67.61,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 24.84,
+   "type": "stab"
+  },
+  {
+   "t_s": 49.68,
+   "type": "montee",
+   "duree_s": 1.4,
+   "accent": true
+  },
+  {
+   "t_s": 63.92,
+   "type": "stab"
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.05,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": 2
+  },
+  {
+   "t_s": 0.5,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": 2
+  },
+  {
+   "t_s": 1.0,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": 2
+  },
+  {
+   "t_s": 1.5,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": 2
+  },
+  {
+   "t_s": 3.13,
+   "type": "tampon"
+  },
+  {
+   "t_s": 4.01,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 6.03,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 6.47,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 6.9,
+   "type": "pop",
+   "gain_db": -2
+  },
+  {
+   "t_s": 7.33,
+   "type": "pop",
+   "gain_db": 0
+  },
+  {
+   "t_s": 7.77,
+   "type": "pop",
+   "gain_db": 2
+  },
+  {
+   "t_s": 10.34,
+   "type": "clic"
+  },
+  {
+   "t_s": 10.44,
+   "type": "ding",
+   "hz": 1320,
+   "gain_db": -4
+  },
+  {
+   "t_s": 11.45,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 14.28,
+   "type": "whoosh",
+   "sens": "bas"
+  },
+  {
+   "t_s": 14.56,
+   "type": "impact"
+  },
+  {
+   "t_s": 14.66,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 14.84,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 15.02,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 18.33,
+   "type": "clic"
+  },
+  {
+   "t_s": 20.52,
+   "type": "pop"
+  },
+  {
+   "t_s": 21.54,
+   "type": "pop"
+  },
+  {
+   "t_s": 22.25,
+   "type": "pop"
+  },
+  {
+   "t_s": 23.2,
+   "type": "ding",
+   "hz": 1500,
+   "gain_db": -12.0
+  },
+  {
+   "t_s": 23.34,
+   "type": "ding",
+   "hz": 1540,
+   "gain_db": -10.6
+  },
+  {
+   "t_s": 23.49,
+   "type": "ding",
+   "hz": 1580,
+   "gain_db": -9.2
+  },
+  {
+   "t_s": 23.64,
+   "type": "ding",
+   "hz": 1620,
+   "gain_db": -7.800000000000001
+  },
+  {
+   "t_s": 23.78,
+   "type": "ding",
+   "hz": 1660,
+   "gain_db": -6.4
+  },
+  {
+   "t_s": 23.93,
+   "type": "ding",
+   "hz": 1700,
+   "gain_db": -5.0
+  },
+  {
+   "t_s": 24.08,
+   "type": "ding",
+   "hz": 1740,
+   "gain_db": -3.6000000000000014
+  },
+  {
+   "t_s": 24.22,
+   "type": "ding",
+   "hz": 1780,
+   "gain_db": -2.200000000000001
+  },
+  {
+   "t_s": 24.37,
+   "type": "ding",
+   "hz": 1820,
+   "gain_db": -0.8000000000000007
+  },
+  {
+   "t_s": 24.52,
+   "type": "ding",
+   "hz": 1860,
+   "gain_db": 0.5999999999999996
+  },
+  {
+   "t_s": 25.83,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": 4
+  },
+  {
+   "t_s": 26.13,
+   "type": "impact"
+  },
+  {
+   "t_s": 28.92,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 29.07,
+   "type": "pop",
+   "gain_db": -2
+  },
+  {
+   "t_s": 31.02,
+   "type": "whoosh",
+   "sens": "bas"
+  },
+  {
+   "t_s": 31.3,
+   "type": "impact"
+  },
+  {
+   "t_s": 31.4,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 31.58,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 31.76,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 32.68,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 33.34,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 33.92,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 35.78,
+   "type": "whoosh",
+   "sens": "droite",
+   "gain_db": -6
+  },
+  {
+   "t_s": 35.91,
+   "type": "whoosh",
+   "sens": "droite",
+   "gain_db": -6
+  },
+  {
+   "t_s": 36.04,
+   "type": "whoosh",
+   "sens": "droite",
+   "gain_db": -6
+  },
+  {
+   "t_s": 38.07,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": 4
+  },
+  {
+   "t_s": 38.47,
+   "type": "impact"
+  },
+  {
+   "t_s": 40.7,
+   "type": "impact"
+  },
+  {
+   "t_s": 42.49,
+   "type": "foule",
+   "variante": "oh"
+  },
+  {
+   "t_s": 43.76,
+   "type": "whoosh",
+   "sens": "bas"
+  },
+  {
+   "t_s": 44.04,
+   "type": "impact"
+  },
+  {
+   "t_s": 44.14,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 44.32,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 44.5,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 45.47,
+   "type": "coulisse",
+   "variante": "monte"
+  },
+  {
+   "t_s": 46.84,
+   "type": "clic"
+  },
+  {
+   "t_s": 47.55,
+   "type": "tictac",
+   "duree_s": 1.6
+  },
+  {
+   "t_s": 49.68,
+   "type": "impact",
+   "gain_db": 3
+  },
+  {
+   "t_s": 49.73,
+   "type": "whoosh",
+   "sens": "haut"
+  },
+  {
+   "t_s": 52.88,
+   "type": "sirene",
+   "variante": "us",
+   "duree_s": 2.0
+  },
+  {
+   "t_s": 53.4,
+   "type": "sirene",
+   "variante": "fr",
+   "duree_s": 1.6
+  },
+  {
+   "t_s": 55.2,
+   "type": "ding",
+   "hz": 988
+  },
+  {
+   "t_s": 55.47,
+   "type": "ding",
+   "hz": 784
+  },
+  {
+   "t_s": 56.3,
+   "type": "foule",
+   "variante": "murmure"
+  },
+  {
+   "t_s": 56.9,
+   "type": "tampon"
+  },
+  {
+   "t_s": 58.92,
+   "type": "pop",
+   "gain_db": -8
+  },
+  {
+   "t_s": 59.52,
+   "type": "pop",
+   "gain_db": -8
+  },
+  {
+   "t_s": 60.12,
+   "type": "pop",
+   "gain_db": -8
+  },
+  {
+   "t_s": 60.72,
+   "type": "pop",
+   "gain_db": -8
+  },
+  {
+   "t_s": 61.32,
+   "type": "pop",
+   "gain_db": -8
+  },
+  {
+   "t_s": 63.92,
+   "type": "pop",
+   "gain_db": 0
+  }
+ ]
+}

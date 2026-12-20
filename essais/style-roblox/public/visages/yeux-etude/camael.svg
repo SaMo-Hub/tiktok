@@ -1,0 +1,47 @@
+<svg width="1100" height="380" viewBox="0 0 1100 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="ca-iris"><path d="M424 262 C424 182 500 138 615 138 C730 138 806 190 806 262 C806 300 798 326 784 344 C700 346 600 356 512 380 C460 350 424 312 424 262 Z"/></clipPath>
+<linearGradient id="ca-joue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b4b0" stop-opacity="0.2"/><stop offset="1" stop-color="#eaa6a4" stop-opacity="0.9"/></linearGradient>
+</defs>
+<g id="09 Plis de paupiere" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#1d1a1c" stroke-width="4.5">
+<path d="M218 106 C280 86 350 70 416 62"/>
+<path d="M476 58 L770 66 C815 96 858 126 896 156"/>
+</g>
+<g id="08 Rouge sous le coin externe"><path d="M330 322 C350 352 385 372 424 378 L380 378 C356 366 340 346 330 322 Z" fill="url(#ca-joue)"/></g>
+<g id="02 Blanc de l'oeil"><path d="M290 172 L520 140 L520 380 L420 376 C390 366 366 348 350 326 L262 240 Z" fill="#ffffff"/></g>
+<g id="03 Ombre du blanc">
+<path d="M290 172 L520 140 L520 216 L318 262 L270 222 Z" fill="#b99aa6"/>
+<path d="M318 262 L520 216 L520 236 L340 286 Z" fill="#e3c3c6"/>
+<path d="M205 162 L300 166 L270 222 L318 262 L340 286 L352 326 C296 286 246 228 205 162 Z" fill="#8c7482"/>
+</g>
+<g id="04 Regard" clip-path="url(#ca-iris)">
+<g id="Pupille + iris">
+<rect id="iris - fond" x="415" y="135" width="405" height="250" fill="#9aa4ba"/>
+<path id="iris - gris clair" d="M470 250 C520 226 580 218 640 218 C700 218 750 228 800 250 V385 H470 Z" fill="#bfc7d6"/>
+<path id="iris - ombre du haut" d="M415 135 H820 V226 C770 204 710 198 650 204 C590 198 520 206 415 246 Z" fill="#4c4c66"/>
+<g id="iris - festons" fill="#5e5e7c"><circle cx="482" cy="186" r="15"/><circle cx="516" cy="180" r="15"/><circle cx="550" cy="178" r="15"/><circle cx="700" cy="186" r="15"/><circle cx="734" cy="192" r="15"/><circle cx="768" cy="200" r="15"/></g>
+<path id="iris - coeur creme" d="M524 288 C522 258 560 244 590 262 C602 286 620 300 640 300 C664 300 690 282 700 258 C730 244 768 260 764 292 C756 332 700 348 640 348 C580 352 528 328 524 288 Z" fill="#f8e6da"/>
+<ellipse id="iris - rose" cx="644" cy="326" rx="72" ry="18" fill="#f5b8c0" fill-opacity="0.75"/>
+<g id="iris - graduations" fill="#e6ebf2">
+<path d="M486 268 l14 -4 l4 18 l-14 4 Z M494 300 l14 -6 l6 18 l-14 6 Z M508 332 l13 -8 l8 16 l-13 8 Z M528 358 l12 -9 l9 14 l-12 9 Z"/>
+<path d="M776 262 l14 4 l-4 16 l-14 -4 Z M770 292 l14 5 l-6 16 l-14 -5 Z"/>
+</g>
+<circle id="pupille" cx="632" cy="250" r="44" fill="#5b6682" stroke="#2c3148" stroke-width="7"/>
+<path id="pupille - reflet" d="M596 236 C604 214 624 204 646 208 C628 214 612 226 606 246 Z" fill="#8f9ab4"/>
+<g id="lumiere blanche" fill="#ffffff"><ellipse cx="628" cy="176" rx="12" ry="16"/><circle cx="640" cy="297" r="4.5"/></g>
+</g>
+</g>
+<g id="05 Contour de l'iris"><path d="M512 380 C460 350 424 312 424 262 C424 182 500 138 615 138 C730 138 806 190 806 262 C806 300 798 326 784 344" fill="none" stroke="#23232d" stroke-width="5"/></g>
+<g id="06 Reflets sur le bord" fill="#ffffff"><circle cx="468" cy="318" r="12"/><circle cx="800" cy="270" r="5"/></g>
+<g id="07 Contour du bas" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#1d1a1c" stroke-width="5">
+<path d="M416 372 C440 378 470 380 500 378"/><path d="M520 376 C600 356 700 346 792 342"/>
+<path d="M176 238 C200 234 224 234 246 238" stroke-width="4"/><path d="M276 308 C302 310 328 316 350 326" stroke-width="4"/>
+</g>
+<g id="01 Masse des cils">
+<path id="masse grise" d="M110 130 C170 126 230 118 290 108 C370 92 450 78 520 76 C600 76 690 90 760 116 C830 146 890 190 942 236 C900 214 860 196 830 190 C870 222 896 256 906 292 C880 250 846 216 800 190 C740 152 660 130 560 126 C500 128 440 136 380 150 L300 166 L214 166 Z" fill="#2a2831"/>
+<path id="epi 1" d="M222 64 C232 82 250 98 276 108 L262 112 C238 102 224 84 222 64 Z" fill="#2a2831"/>
+<path id="epi 2" d="M372 48 C374 66 384 80 400 90 L386 92 C374 80 370 66 372 48 Z" fill="#2a2831"/>
+<path id="reflet gris" d="M468 122 C520 116 600 118 660 126 C730 138 790 166 836 200 C860 220 876 236 886 252 C856 226 820 204 780 186 C720 160 650 146 580 140 L470 140 Z" fill="#b4aaab"/>
+<path id="eclats gris" d="M344 142 L414 130 L416 140 L352 150 Z M244 158 L312 148 L312 156 L262 164 Z" fill="#b4aaab"/>
+</g>
+</svg>

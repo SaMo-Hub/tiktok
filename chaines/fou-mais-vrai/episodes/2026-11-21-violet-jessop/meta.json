@@ -1,0 +1,39 @@
+{
+  "titre": "La femme qui a survécu au Titanic… et à ses deux navires jumeaux",
+  "legende": "Violet Jessop était hôtesse sur l'Olympic quand un croiseur l'a éperonné en 1911, dans le canot 16 du Titanic en 1912, et infirmière sur le Britannic coulé par une mine le 21 novembre 1916. Trois navires jumeaux, trois catastrophes… et elle a pensé à sa brosse à dents. Toi, tu reprendrais la mer après ça ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#titanic",
+    "#histoire",
+    "#naufrage",
+    "#violetjessop",
+    "#anecdote"
+  ],
+  "duree_s": 67.7,
+  "couverture": {
+    "image_s": 0.5,
+    "texte": "ELLE A SURVÉCU AUX 3 JUMEAUX"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "voix": "max",
+  "sources": "sources.md",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6b018e46943aa0abf4578ecf",
+    "prevue": "2026-11-21T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-21-violet-jessop",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795264068/tiktok/fou-mais-vrai/2026-11-21-violet-jessop.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-21T18:02:40.325Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7710686461921660192"
+  },
+  "qa": "Planche (30 plans) et 45 images du render.mp4 relues ; images 0-40 : promesse visible ; pics de scène uniquement aux transitions (whip, fondu, flash) ; tampon COLLISION recadré et plan re-rendu ; son -15 LUFS, crête -1,4 dB, aucun silence anormal ; voix Max, 67,4 s."
+}

@@ -1,0 +1,18 @@
+<svg width="1100" height="853" viewBox="0 0 1100 853" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="10 Sourcil"><path d="M70 8 C300 -8 560 18 770 86 C910 136 1040 226 1100 300 L1100 340 C1010 252 860 180 700 140 C500 86 300 52 76 32 Z" fill="#1a1238"/></g>
+<g id="09 Plis de paupiere" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M86 186 C250 242 450 312 650 346 C800 366 930 382 996 422" stroke="#4c3c7c" stroke-width="12"/>
+<path d="M510 404 C650 400 820 416 900 442 C930 456 946 476 950 496" stroke="#6c5c9c" stroke-width="9"/>
+<path d="M560 426 C700 426 820 442 882 472" stroke="#8c7cb4" stroke-width="7"/>
+</g>
+<g id="02 Blanc de l'oeil"><path d="M170 450 L432 502 L442 652 L330 622 C290 600 250 570 214 520 Z" fill="#aac8ff"/></g>
+<g id="03 Ombre du blanc"><path d="M170 450 L432 502 L432 592 L262 556 Z" fill="#3a5cf0"/></g>
+<g id="04 Regard"><g id="Pupille + iris"><path id="iris" d="M430 498 L890 498 C906 560 902 620 872 666 C780 702 600 706 470 682 L436 642 C426 592 426 540 430 498 Z" fill="#141a42"/><path id="iris - reflet bas" d="M470 640 C600 676 780 672 880 630 L872 666 C780 702 600 706 470 682 Z" fill="#1f2a66"/></g></g>
+<g id="05 Cils cote nez" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3a4ad2" stroke-width="12"><path d="M906 590 C936 600 964 612 986 628"/><path d="M914 612 C928 640 940 666 946 692"/></g>
+<g id="06 Contour du bas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M136 480 C176 530 214 578 250 622" stroke="#2a1a4a" stroke-width="10"/>
+<path d="M268 652 C400 700 520 746 662 766 C540 770 390 730 268 664 Z" fill="#221442" stroke="#221442" stroke-width="6"/>
+<path d="M736 750 L926 766" stroke="#6c5282" stroke-width="12"/>
+</g>
+<g id="01 Masse des cils"><path d="M74 288 C200 340 380 400 520 430 C650 440 780 440 860 470 C920 492 960 532 976 572 C986 602 986 622 990 636 C960 612 930 602 900 592 L890 498 L430 498 L170 450 L132 482 C100 420 84 350 74 288 Z" fill="#0f1030"/></g>
+</svg>

@@ -1,0 +1,264 @@
+{
+ "tonalite": "la mineur",
+ "tempo": 108,
+ "graine": 112,
+ "sous_voix_lu": 20,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 3.4,
+   "ambiance": "mystere"
+  },
+  {
+   "debut_s": 3.4,
+   "fin_s": 13.29,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 13.29,
+   "fin_s": 25.28,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 25.28,
+   "fin_s": 38.54,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 38.54,
+   "fin_s": 45.78,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 45.78,
+   "fin_s": 48.97,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 48.97,
+   "fin_s": 57.1,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 57.1,
+   "fin_s": 60.76,
+   "ambiance": "revelation",
+   "cale": false
+  },
+  {
+   "debut_s": 60.76,
+   "fin_s": 63.24,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 63.24,
+   "fin_s": 64.22,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 3.4,
+   "type": "stab"
+  },
+  {
+   "t_s": 22.0,
+   "type": "stab"
+  },
+  {
+   "t_s": 45.78,
+   "type": "stab"
+  },
+  {
+   "t_s": 57.08,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  },
+  {
+   "t_s": 63.24,
+   "type": "stab"
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 3.4,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 5.31,
+   "type": "ding"
+  },
+  {
+   "t_s": 5.97,
+   "type": "pop"
+  },
+  {
+   "t_s": 7.22,
+   "type": "pop"
+  },
+  {
+   "t_s": 7.52,
+   "type": "boing",
+   "gain_db": -6
+  },
+  {
+   "t_s": 9.11,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 10.5,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 13.29,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 13.59,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 14.49,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 14.62,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 14.92,
+   "type": "tampon"
+  },
+  {
+   "t_s": 16.36,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 16.61,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 16.86,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 22.0,
+   "type": "pop"
+  },
+  {
+   "t_s": 24.46,
+   "type": "ding"
+  },
+  {
+   "t_s": 25.28,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 25.58,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 26.35,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 26.48,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 26.78,
+   "type": "tampon"
+  },
+  {
+   "t_s": 28.21,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 30.89,
+   "type": "boing"
+  },
+  {
+   "t_s": 36.97,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 38.54,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 38.84,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 39.57,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 40.0,
+   "type": "tampon"
+  },
+  {
+   "t_s": 45.78,
+   "type": "pop"
+  },
+  {
+   "t_s": 48.08,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 50.7,
+   "type": "pop"
+  },
+  {
+   "t_s": 51.58,
+   "type": "pop"
+  },
+  {
+   "t_s": 52.41,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 57.08,
+   "type": "ding"
+  },
+  {
+   "t_s": 57.23,
+   "type": "pop"
+  },
+  {
+   "t_s": 59.98,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 62.77,
+   "type": "boing",
+   "gain_db": -4
+  },
+  {
+   "t_s": 63.34,
+   "type": "tampon",
+   "gain_db": -3
+  }
+ ]
+}

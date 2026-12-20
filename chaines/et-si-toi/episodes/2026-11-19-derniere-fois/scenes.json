@@ -1,0 +1,142 @@
+{
+  "slug": "2026-11-19-derniere-fois",
+  "title": "Et si chaque « c'est la dernière fois » l'était vraiment, pour toujours ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton dernier kebab. Pour toujours.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02",
+      "shot": "ouverture",
+      "text": "Trois heures du matin, tu as juste dit : « C'est le dernier. »",
+      "pause": 0.2
+    },
+    {
+      "id": "s03",
+      "shot": "rideaux",
+      "text": "Depuis, tous les kebabs de la ville se ferment à ton passage.",
+      "pause": 0.35
+    },
+    {
+      "id": "s04",
+      "shot": "regle",
+      "text": "Chaque « c'est la dernière fois » que tu prononces… l'est vraiment. Pour toujours.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "promesse",
+      "text": "Et un jour, tu vas le dire à la personne que tu aimes.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Dernière fois numéro un : la soirée.",
+      "pause": 0.4
+    },
+    {
+      "id": "s06",
+      "shot": "soiree",
+      "text": "Dimanche, cinq heures du matin, la tête en vrac : « C'est ma dernière soirée. »",
+      "pause": 0.25
+    },
+    {
+      "id": "s07",
+      "shot": "invit",
+      "text": "Depuis, chaque invitation brûle dans ta main. Même ton anniversaire se fête sans toi.",
+      "pause": 0.4
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Dernière fois numéro deux : la série.",
+      "pause": 0.4
+    },
+    {
+      "id": "s08",
+      "shot": "serie",
+      "text": "Une heure du matin : « Dernier épisode et je dors. »",
+      "pause": 0.2
+    },
+    {
+      "id": "s09",
+      "shot": "serie",
+      "text": "Le lendemain, la série est annulée. Dans le monde entier. Huit millions de fans te cherchent.",
+      "pause": 0.35
+    },
+    {
+      "id": "s10",
+      "shot": "montage",
+      "text": "Alors tu pèses chaque mot. Sauf une fois, exprès : « Ma dernière cigarette. » Celle-là, c'était cadeau.",
+      "pause": 0.4
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Dernière fois numéro trois : ta copine.",
+      "pause": 0.4
+    },
+    {
+      "id": "s11",
+      "shot": "dispute",
+      "text": "Une dispute. Une vraie. Elle fait sa valise.",
+      "pause": 0.15
+    },
+    {
+      "id": "r1",
+      "shot": "dispute",
+      "text": "Cette fois, je m'en vais.",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+2%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s12",
+      "shot": "dispute",
+      "text": "Et toi, en colère : « C'est la dernière fois que je te demande de rester ! »",
+      "pause": 0.35
+    },
+    {
+      "id": "s13",
+      "shot": "twist",
+      "text": "Elle ouvre la porte. Tu veux crier « reste ». Ta bouche refuse.",
+      "pause": 0.35
+    },
+    {
+      "id": "s14",
+      "shot": "idee",
+      "text": "Alors tu repenses à la cigarette. Et tu dis la seule phrase qui marche :",
+      "pause": 0.2
+    },
+    {
+      "id": "s15",
+      "shot": "phrase",
+      "text": "« C'est la dernière fois que tu pars. »",
+      "pause": 0.35
+    },
+    {
+      "id": "s16",
+      "shot": "sourit",
+      "text": "Elle lâche sa valise. Et elle sourit. Plus jamais elle ne partira.",
+      "pause": 0.3
+    },
+    {
+      "id": "s17",
+      "shot": "fin",
+      "text": "Pour fêter ça, elle t'emmène manger…",
+      "pause": 0.5
+    }
+  ]
+}

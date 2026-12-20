@@ -1,0 +1,28 @@
+{
+  "titre": "Dans mon monde, avoir trop d'aura est interdit.",
+  "texte_tiktok": "Dans mon monde, avoir trop d'aura est interdit ✦ Au-dessus de 100, la brigade anti-aura débarque… et moi, je suis né à 99. Et toi, tu serais à combien ?\n\n#roblox #robloxstory #aura #dansmonmonde #histoire",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 0.4
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/src/t3/Aura.tsx (Three.js, qualité soignée), voix episodes/c10-aura, 01/12/2026",
+  "valide_par_sacha": "2026-12-01",
+  "publication": {
+    "buffer_post": "6b0ee87d8083b9c2f0828789",
+    "prevue": "2026-12-02T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-mon-monde/2026-12-01-aura",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1796139129/tiktok/dans-mon-monde/2026-12-01-aura.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-02T06:31:57.401Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7714590233320344871"
+  },
+  "statut": "publiée"
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, à quinze ans, un cadeau de Noël te donne ton pouvoir. Le mien était vide.",
+  "debut": 0.25,
+  "fin": 4.833
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Tu l'ouvres sous le grand sapin. Devant toute la ville.",
+  "debut": 5.413,
+  "fin": 7.625
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Ruban vert : tu fais pousser la vie. Direction les serres.",
+  "debut": 8.155,
+  "fin": 10.914
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Ruban bleu : la glace. Tu deviens garde de la ville.",
+  "debut": 11.444,
+  "fin": 14.621
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Ruban or : une étoile. Les héros t'attendent.",
+  "debut": 15.151,
+  "fin": 17.518
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Personne ne sait qui pose les cadeaux. Et ils ne se trompent jamais.",
+  "debut": 18.048,
+  "fin": 21.086
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Pia, ma meilleure amie, a eu l'or.",
+  "debut": 21.166,
+  "fin": 22.902
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Sa première étoile a mis le feu au bonnet de Gaspard.",
+  "debut": 22.982,
+  "fin": 25.045
+ },
+ {
+  "ligne": 8,
+  "qui": "gaspard",
+  "texte": "Mon bonnet !",
+  "debut": 25.125,
+  "fin": 25.574
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Gaspard. Le fils du maire. Ruban bleu, évidemment.",
+  "debut": 25.654,
+  "fin": 28.778
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Puis ça a été mon tour. Ruban blanc. Personne n'avait jamais vu de ruban blanc.",
+  "debut": 28.858,
+  "fin": 32.67
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "J'ai ouvert. Rien.",
+  "debut": 32.75,
+  "fin": 33.787
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Pas une lumière. Pas une étincelle. Juste le fond de la boîte.",
+  "debut": 34.267,
+  "fin": 37.355
+ },
+ {
+  "ligne": 13,
+  "qui": "gaspard",
+  "texte": "Même le sapin te trouve nul.",
+  "debut": 37.435,
+  "fin": 38.722
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Toute la place a ri.",
+  "debut": 38.802,
+  "fin": 39.492
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Sans pouvoir, pas d'école. Tu pelles la neige de la ville jusqu'à la fin de ta vie.",
+  "debut": 40.072,
+  "fin": 43.579
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Ma mère pelle la neige depuis vingt ans. Elle m'avait dit : « Toi, tu auras mieux. »",
+  "debut": 43.659,
+  "fin": 47.092
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Pia m'a pris la main. Son étoile a brillé deux fois plus fort. Personne n'a remarqué. Moi non plus.",
+  "debut": 47.172,
+  "fin": 51.351
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Au fond de la boîte, gravé tout petit, il y avait quatre mots : « À toi de remplir. »",
+  "debut": 51.431,
+  "fin": 55.017
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "À dix heures, toutes les cheminées de la ville se sont mises à fumer noir. En même temps.",
+  "debut": 55.597,
+  "fin": 59.254
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Des bonshommes sont sortis des toits. Pas des bonshommes de neige. Des bonshommes de suie.",
+  "debut": 59.334,
+  "fin": 63.131
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Et derrière eux, lui. L'Homme de suie.",
+  "debut": 63.211,
+  "fin": 65.009
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Il a tendu la main vers Gaspard. Sa glace lui est sortie du corps comme une fumée bleue.",
+  "debut": 65.389,
+  "fin": 69.274
+ },
+ {
+  "ligne": 23,
+  "qui": "gaspard",
+  "texte": "Rends-la-moi !",
+  "debut": 69.354,
+  "fin": 69.808
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Vert. Bleu. Bleu. Or. Les pouvoirs s'envolaient un par un.",
+  "debut": 69.888,
+  "fin": 73.386
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Puis il s'est tourné vers Pia.",
+  "debut": 73.466,
+  "fin": 74.616
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Je n'avais rien. Je me suis mis devant elle quand même.",
+  "debut": 74.696,
+  "fin": 76.799
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Il s'est arrêté. Il a regardé ma boîte. Mon ruban blanc.",
+  "debut": 76.879,
+  "fin": 79.753
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Il avait le même. Gris, usé, noué au poignet.",
+  "debut": 79.833,
+  "fin": 82.164
+ },
+ {
+  "ligne": 29,
+  "qui": "suie",
+  "texte": "Toi aussi… ils t'ont donné une boîte vide ?",
+  "debut": 82.544,
+  "fin": 84.468
+ }
+]

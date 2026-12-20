@@ -1,0 +1,226 @@
+{
+ "titre": "Dans mon monde, on a exécuté le roi des pirates.",
+ "serie": "Dans mon monde…",
+ "oeuvre": "One Piece (jamais nommée : ni noms, ni logo, ni musique de l'animé)",
+ "accroche_type": "in medias res + image étrange (l'échafaud, l'homme qui sourit)",
+ "affichage": {
+  "trente millions": "30 000 000",
+  "dix-sept ans": "17 ans"
+ },
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, on a exécuté le roi des pirates."
+  ],
+  [
+   "heros",
+   "Et juste avant, il a souri.",
+   0.2
+  ],
+  [
+   "roi",
+   "Mon trésor ? Je l'ai laissé au bout de la mer. Allez le chercher !",
+   0.3
+  ],
+  [
+   "heros",
+   "Le lendemain, tout le monde était pirate.",
+   0.4
+  ],
+  [
+   "heros",
+   "Le boulanger. Le dentiste. Ma prof de maths a vendu l'école pour s'acheter un bateau.",
+   0.2
+  ],
+  [
+   "heros",
+   "Mais en mer, il y a des fruits bizarres, couverts de spirales.",
+   0.3
+  ],
+  [
+   "heros",
+   "Tu en croques un, tu as un pouvoir. Pour toujours.",
+   0.1
+  ],
+  [
+   "heros",
+   "Le dentiste est devenu une bombe humaine. Plus personne ne va chez le dentiste.",
+   0.3
+  ],
+  [
+   "heros",
+   "Sauf que si tu en manges un, la mer te déteste.",
+   0.3
+  ],
+  [
+   "heros",
+   "Tu tombes à l'eau, tu coules comme un caillou.",
+   0.1
+  ],
+  [
+   "heros",
+   "Des milliers de pirates qui ne savent pas nager.",
+   0.3
+  ],
+  [
+   "heros",
+   "Voilà mon monde.",
+   0.5
+  ],
+  [
+   "heros",
+   "En face, il y a la Marine. Des soldats en manteau blanc, avec écrit « Justice » dans le dos.",
+   0.3
+  ],
+  [
+   "heros",
+   "Le plus fort de tous, c'est mon grand-père.",
+   0.1
+  ],
+  [
+   "heros",
+   "Il lance des boulets de canon. À la main.",
+   0.4
+  ],
+  [
+   "heros",
+   "Lui, il voulait que je devienne soldat.",
+   0.2
+  ],
+  [
+   "heros",
+   "Moi, à sept ans, j'ai mangé un fruit à spirales. Je croyais que c'était le dessert.",
+   0.2
+  ],
+  [
+   "heros",
+   "Résultat : je suis en caoutchouc.",
+   0.3
+  ],
+  [
+   "heros",
+   "Pour m'endurcir, mon grand-père m'a jeté du haut d'une falaise.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai rebondi.",
+   0.5
+  ],
+  [
+   "heros",
+   "Alors à dix-sept ans, j'ai pris mon chapeau de paille, une barque, et j'ai crié :",
+   0.3
+  ],
+  [
+   "heros",
+   "Je serai le roi des pirates !",
+   0.1
+  ],
+  [
+   "heros",
+   "Problème : je me perds tout le temps.",
+   0.2
+  ],
+  [
+   "heros",
+   "Alors j'ai pris un épéiste à trois sabres, dont un dans la bouche. Lui aussi se perd. Même pour aller aux toilettes.",
+   0.3
+  ],
+  [
+   "heros",
+   "Il fallait quelqu'un pour la route. Une navigatrice qui dessine des cartes parfaites. Et qui vole mon argent.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il fallait manger. Un cuisinier qui saigne du nez dès qu'une fille lui dit bonjour.",
+   0.2
+  ],
+  [
+   "heros",
+   "Et un canonnier : un menteur au nez très long. Il dit qu'il commande huit mille hommes. Il a peur des grenouilles.",
+   0.4
+  ],
+  [
+   "heros",
+   "Une semaine plus tard, ma première affiche est arrivée.",
+   0.3
+  ],
+  [
+   "heros",
+   "Avis de recherche. Trente millions.",
+   0.3
+  ],
+  [
+   "heros",
+   "J'étais trop fier. Je l'ai accrochée dans la cuisine.",
+   0.4
+  ],
+  [
+   "heros",
+   "Le lendemain matin, un navire de la Marine nous attendait. Avec une tête de chien à l'avant.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mon équipage a sorti les sabres.",
+   0.2
+  ],
+  [
+   "heros",
+   "Moi, j'ai reconnu le bateau.",
+   0.5
+  ],
+  [
+   "heros",
+   "Mon grand-père a sauté sur le pont.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il a déchiré mon affiche en deux.",
+   0.1
+  ],
+  [
+   "heros",
+   "Et il m'a mis un coup de poing. Même en caoutchouc, ça fait mal.",
+   0.2
+  ],
+  [
+   "grandpere",
+   "Ça, c'est le poing de l'amour !",
+   0.4
+  ],
+  [
+   "heros",
+   "Puis il est reparti. Sans nous arrêter.",
+   0.5
+  ],
+  [
+   "heros",
+   "Sur le pont, il avait laissé un morceau de l'affiche.",
+   0.3
+  ],
+  [
+   "heros",
+   "Au dos, il avait écrit :",
+   0.4
+  ],
+  [
+   "grandpere",
+   "Trente millions ? Ton père, lui, vaut bien plus.",
+   0.6
+  ],
+  [
+   "heros",
+   "Mon père ?",
+   0.4
+  ],
+  [
+   "heros",
+   "Je n'ai jamais connu mon père.",
+   0.1
+  ]
+ ]
+}

@@ -1,0 +1,324 @@
+[
+ {
+  "ligne": 0,
+  "qui": "heros",
+  "texte": "Dans mon monde, un mystérieux tueur en série fait des victimes depuis des années.",
+  "debut": 0.25,
+  "fin": 2.775
+ },
+ {
+  "ligne": 1,
+  "qui": "heros",
+  "texte": "Mais il ne laisse pas que des corps derrière lui.",
+  "debut": 2.855,
+  "fin": 4.129
+ },
+ {
+  "ligne": 2,
+  "qui": "heros",
+  "texte": "Sur chaque scène de crime, il y a le même smiley rouge, peint sur le mur.",
+  "debut": 4.309,
+  "fin": 6.814
+ },
+ {
+  "ligne": 3,
+  "qui": "heros",
+  "texte": "La police a cherché partout, mais personne ne sait qui il est vraiment.",
+  "debut": 7.094,
+  "fin": 9.228
+ },
+ {
+  "ligne": 4,
+  "qui": "heros",
+  "texte": "Et le pire ?",
+  "debut": 9.408,
+  "fin": 9.849
+ },
+ {
+  "ligne": 5,
+  "qui": "heros",
+  "texte": "Il a toujours l'air de savoir quand la police se rapproche.",
+  "debut": 10.029,
+  "fin": 11.834
+ },
+ {
+  "ligne": 6,
+  "qui": "heros",
+  "texte": "Moi, je ne suis pas un détective comme les autres.",
+  "debut": 12.214,
+  "fin": 13.945
+ },
+ {
+  "ligne": 7,
+  "qui": "heros",
+  "texte": "Je lis dans les gens comme dans un livre ouvert.",
+  "debut": 14.125,
+  "fin": 15.575
+ },
+ {
+  "ligne": 8,
+  "qui": "heros",
+  "texte": "Je remarque les petits détails que tout le monde ignore, et je sais quand quelqu'un ment rien qu'en le regardant dans les yeux.",
+  "debut": 15.655,
+  "fin": 19.031
+ },
+ {
+  "ligne": 9,
+  "qui": "heros",
+  "texte": "Je n'ai pas d'arme, et je n'ai pas besoin de gadgets.",
+  "debut": 19.211,
+  "fin": 20.956
+ },
+ {
+  "ligne": 10,
+  "qui": "heros",
+  "texte": "Mon cerveau, c'est ma plus grande arme.",
+  "debut": 21.036,
+  "fin": 22.442
+ },
+ {
+  "ligne": 11,
+  "qui": "heros",
+  "texte": "Un après-midi, je buvais mon thé quand j'ai vu un flash info à la télé.",
+  "debut": 22.822,
+  "fin": 25.215
+ },
+ {
+  "ligne": 12,
+  "qui": "heros",
+  "texte": "Le tueur avait encore frappé, et cette fois, il avait laissé un message à la police.",
+  "debut": 25.295,
+  "fin": 28.221
+ },
+ {
+  "ligne": 13,
+  "qui": "tueur",
+  "texte": "Vous ne m'attraperez jamais.",
+  "debut": 28.451,
+  "fin": 29.795
+ },
+ {
+  "ligne": 14,
+  "qui": "heros",
+  "texte": "J'ai ri, et j'ai dit : défi accepté.",
+  "debut": 30.075,
+  "fin": 31.739
+ },
+ {
+  "ligne": 15,
+  "qui": "heros",
+  "texte": "Le lendemain matin, je suis entré au bureau des enquêtes et je me suis présenté à la cheffe d'équipe, une petite brune très sérieuse.",
+  "debut": 32.119,
+  "fin": 36.2
+ },
+ {
+  "ligne": 16,
+  "qui": "heros",
+  "texte": "J'ai aussi rencontré l'interrogateur qui ne sourit jamais, le grand costaud toujours en train de manger, et la rousse de l'informatique.",
+  "debut": 36.38,
+  "fin": 40.575
+ },
+ {
+  "ligne": 17,
+  "qui": "cheffe",
+  "texte": "Tu crois que tu peux l'attraper ?",
+  "debut": 40.805,
+  "fin": 42.085
+ },
+ {
+  "ligne": 18,
+  "qui": "heros",
+  "texte": "J'ai répondu : non, je sais que je peux.",
+  "debut": 42.265,
+  "fin": 43.824
+ },
+ {
+  "ligne": 19,
+  "qui": "heros",
+  "texte": "Ça ne l'a pas impressionnée, mais elle m'a laissé une chance de le prouver.",
+  "debut": 44.054,
+  "fin": 46.227
+ },
+ {
+  "ligne": 20,
+  "qui": "heros",
+  "texte": "On est arrivés sur la dernière scène de crime, où toute l'équipe cherchait des indices.",
+  "debut": 46.607,
+  "fin": 49.303
+ },
+ {
+  "ligne": 21,
+  "qui": "heros",
+  "texte": "Tout le monde regardait les empreintes, mais moi, j'ai remarqué une petite tache de café sur le bureau de la victime.",
+  "debut": 49.383,
+  "fin": 53.022
+ },
+ {
+  "ligne": 22,
+  "qui": "heros",
+  "texte": "La tasse avait été posée du mauvais côté, et il y avait une trace toute fraîche en dessous.",
+  "debut": 53.202,
+  "fin": 56.0
+ },
+ {
+  "ligne": 23,
+  "qui": "heros",
+  "texte": "J'ai regardé autour de moi et j'ai dit : le tueur n'était pas là pour l'argent.",
+  "debut": 56.23,
+  "fin": 58.63
+ },
+ {
+  "ligne": 24,
+  "qui": "heros",
+  "texte": "Il cherchait quelque chose.",
+  "debut": 58.71,
+  "fin": 59.604
+ },
+ {
+  "ligne": 25,
+  "qui": "cheffe",
+  "texte": "Qu'est-ce qui te rend si sûr ?",
+  "debut": 59.834,
+  "fin": 60.904
+ },
+ {
+  "ligne": 26,
+  "qui": "heros",
+  "texte": "J'ai montré un tiroir vide : parce que quelqu'un a pris un document, mais a laissé tout ce qui avait de la valeur.",
+  "debut": 61.084,
+  "fin": 64.413
+ },
+ {
+  "ligne": 27,
+  "qui": "heros",
+  "texte": "La rousse a fouillé l'ordinateur de la victime et a trouvé trois personnes qui l'avaient contactée récemment.",
+  "debut": 64.793,
+  "fin": 67.897
+ },
+ {
+  "ligne": 28,
+  "qui": "heros",
+  "texte": "La cheffe voulait les interroger séparément, mais moi, j'avais un autre plan.",
+  "debut": 67.977,
+  "fin": 70.627
+ },
+ {
+  "ligne": 29,
+  "qui": "heros",
+  "texte": "J'ai réuni les trois suspects dans la même pièce, et j'ai posé un dossier vide sur la table.",
+  "debut": 70.907,
+  "fin": 73.775
+ },
+ {
+  "ligne": 30,
+  "qui": "heros",
+  "texte": "Puis j'ai dit, l'air de rien : on a retrouvé le document.",
+  "debut": 74.005,
+  "fin": 75.983
+ },
+ {
+  "ligne": 31,
+  "qui": "heros",
+  "texte": "Il dit qui est vraiment le tueur.",
+  "debut": 76.063,
+  "fin": 77.029
+ },
+ {
+  "ligne": 32,
+  "qui": "heros",
+  "texte": "Deux suspects avaient l'air perdus, mais le troisième s'est mis à transpirer.",
+  "debut": 77.509,
+  "fin": 79.851
+ },
+ {
+  "ligne": 33,
+  "qui": "heros",
+  "texte": "J'ai souri et j'ai dit : c'est drôle.",
+  "debut": 80.231,
+  "fin": 81.615
+ },
+ {
+  "ligne": 34,
+  "qui": "heros",
+  "texte": "Je n'ai jamais dit que le tueur était dans cette pièce.",
+  "debut": 81.895,
+  "fin": 83.545
+ },
+ {
+  "ligne": 35,
+  "qui": "heros",
+  "texte": "L'interrogateur qui ne sourit jamais s'est levé d'un coup et lui a bloqué la sortie.",
+  "debut": 83.925,
+  "fin": 86.615
+ },
+ {
+  "ligne": 36,
+  "qui": "heros",
+  "texte": "La cheffe m'a regardé, sans y croire.",
+  "debut": 86.795,
+  "fin": 88.258
+ },
+ {
+  "ligne": 37,
+  "qui": "heros",
+  "texte": "Mais au moment où on pensait enfin tenir une piste, l'ordinateur de la rousse s'est mis à clignoter.",
+  "debut": 88.638,
+  "fin": 91.737
+ },
+ {
+  "ligne": 38,
+  "qui": "heros",
+  "texte": "Un nouveau message venait d'apparaître.",
+  "debut": 91.917,
+  "fin": 93.194
+ },
+ {
+  "ligne": 39,
+  "qui": "heros",
+  "texte": "C'était le smiley rouge, et en dessous, un message.",
+  "debut": 93.424,
+  "fin": 95.492
+ },
+ {
+  "ligne": 40,
+  "qui": "tueur",
+  "texte": "Bien joué, petit génie. Mais tu joues toujours à mon jeu.",
+  "debut": 95.772,
+  "fin": 100.435
+ },
+ {
+  "ligne": 41,
+  "qui": "heros",
+  "texte": "Puis un autre message est apparu.",
+  "debut": 100.815,
+  "fin": 102.015
+ },
+ {
+  "ligne": 42,
+  "qui": "tueur",
+  "texte": "Je sais ce que tu as fait il y a des années.",
+  "debut": 102.395,
+  "fin": 104.651
+ },
+ {
+  "ligne": 43,
+  "qui": "heros",
+  "texte": "Mon sourire a disparu.",
+  "debut": 105.331,
+  "fin": 106.214
+ },
+ {
+  "ligne": 44,
+  "qui": "heros",
+  "texte": "Parce que le tueur ne surveillait pas seulement l'enquête.",
+  "debut": 106.594,
+  "fin": 108.227
+ },
+ {
+  "ligne": 45,
+  "qui": "heros",
+  "texte": "Il me surveillait, moi.",
+  "debut": 108.507,
+  "fin": 109.502
+ }
+]

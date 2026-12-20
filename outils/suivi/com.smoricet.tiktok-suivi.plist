@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.smoricet.tiktok-suivi</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3.9</string>
+    <string>-I</string>
+    <string>/Users/smoricet/Documents/PERSO/Tiktok/outils/suivi/releve.py</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+  <key>StartInterval</key>
+  <integer>10800</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/smoricet/.tiktok-suivi.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/smoricet/.tiktok-suivi.err.log</string>
+</dict>
+</plist>

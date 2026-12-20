@@ -1,0 +1,38 @@
+{
+  "titre": "Avant les réveils, on payait quelqu'un pour taper à ta fenêtre",
+  "legende": "Avant le réveil, ton réveil… c'était une personne ⏰ Dans l'Angleterre des usines, des « knocker-ups » tapaient aux fenêtres avec une perche, et Mary Smith tirait des pois secs à la sarbacane. Et toi, tu aurais payé combien pour ne plus jamais entendre ton réveil ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#angleterre",
+    "#metierdisparu",
+    "#reveil",
+    "#histoirevraie"
+  ],
+  "duree_s": 65.6,
+  "couverture": {
+    "image_s": 1.7,
+    "texte": "TON RÉVEIL ÉTAIT UNE DAME"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipedia « Knocker-up » et « Mary Smith (knocker upper) » ; JSTOR Daily, « Who and What Was a Knocker-Upper? » (2023) ; Mental Floss ; légende Hulton Archive/Getty de la photo de William Crompton (Bolton, 72 ans, « lui-même réveillé par un réveil »). Mary Smith, East London, années 1930 : sarbacane et pois secs, six pence par semaine. 1914 : le Guardian déplore que le réveil américain bon marché tue le métier. Rues, usine et personnages : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6aeb18c3dde3f600e5922c84",
+    "prevue": "2026-11-05T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-04-knocker-up",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793792192/tiktok/fou-mais-vrai/2026-11-04-knocker-up.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-05T18:04:53.302Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7704749603828092193"
+  }
+}

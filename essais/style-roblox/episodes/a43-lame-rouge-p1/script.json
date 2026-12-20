@@ -1,0 +1,171 @@
+{
+ "titre": "La lame rouge — partie 1",
+ "voix_commune": {
+  "narr": "sacha",
+  "yuna": {
+   "voix": "nina",
+   "niveau_db": 0
+  },
+  "darius": {
+   "voix": "come"
+  },
+  "grandpere": {
+   "voix": "grandpere",
+   "niveau_db": 0
+  },
+  "directeur": {
+   "voix": "ombre",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, à quinze ans, ton sabre prend la couleur de ton âme.",
+   0.4
+  ],
+  [
+   "narr",
+   "Yuna avait huit ans quand une lame rouge a tué ses parents.",
+   0.3
+  ],
+  [
+   "narr",
+   "Cette nuit, elle a eu quinze ans. Et sa lame est devenue rouge.",
+   0.5
+  ],
+  [
+   "narr",
+   "Bleu : tu gardes les remparts.",
+   0.3
+  ],
+  [
+   "narr",
+   "Or : tu sers le roi.",
+   0.3
+  ],
+  [
+   "narr",
+   "Rouge : la couleur des assassins. On t'enferme. Et personne ne te revoit.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et chaque fois qu'on arrête un rouge, c'est le directeur de l'école qui vient le chercher. Lui-même.",
+   0.4
+  ],
+  [
+   "narr",
+   "La cérémonie, c'était le lendemain matin. Devant toute l'école.",
+   0
+  ],
+  [
+   "narr",
+   "Yuna a couru à la forge. Chez son grand-père. Le forgeron aveugle.",
+   0
+  ],
+  [
+   "narr",
+   "Il ne voit rien. Mais il reconnaît chaque lame de la ville au son.",
+   0
+  ],
+  [
+   "narr",
+   "Il a fait chanter la sienne. Une seule fois. Et il est devenu tout pâle.",
+   0.3
+  ],
+  [
+   "grandpere",
+   "Ce chant… je l'ai déjà entendu. La nuit où tes parents sont morts.",
+   0.4
+  ],
+  [
+   "narr",
+   "Il n'a rien dit d'autre. Il a passé la nuit à recouvrir la lame d'or.",
+   0
+  ],
+  [
+   "narr",
+   "Un aveugle qui peint à l'or. Il y en avait sur la lame. Sur l'enclume. Et sur ses sourcils.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le matin, dans la cour de l'école, les lames s'allumaient une à une. Bleu. Bleu. Or.",
+   0
+  ],
+  [
+   "narr",
+   "Darius. Le fils du directeur. Lame d'or, évidemment.",
+   0
+  ],
+  [
+   "narr",
+   "Puis Yuna a tiré la sienne. Or.",
+   0.3
+  ],
+  [
+   "darius",
+   "De l'or ? Chez la fille du forgeron ? Prouve-le.",
+   0
+  ],
+  [
+   "narr",
+   "Il a attaqué. Devant tout le monde.",
+   0
+  ],
+  [
+   "narr",
+   "Premier coup : elle a bloqué. Sept ans de marteau, ça fait des bras.",
+   0
+  ],
+  [
+   "narr",
+   "Deuxième coup : un éclat d'or est tombé de sa lame.",
+   0
+  ],
+  [
+   "narr",
+   "Troisième coup : la lame de Darius s'est brisée en deux.",
+   0
+  ],
+  [
+   "narr",
+   "Et toute la peinture est tombée avec.",
+   0.3
+  ],
+  [
+   "narr",
+   "Rouge. Devant toute l'école.",
+   0.3
+  ],
+  [
+   "darius",
+   "Une rouge ! C'est une assassin !",
+   0.2
+  ],
+  [
+   "narr",
+   "Le directeur est descendu de l'estrade. Lui-même. Comme à chaque fois.",
+   0
+  ],
+  [
+   "narr",
+   "Et la lame de Yuna s'est mise à trembler. Elle ne tirait pas vers Darius. Elle tirait vers lui.",
+   0
+  ],
+  [
+   "narr",
+   "Il s'est arrêté à trois pas. Il ne regardait pas Yuna. Il regardait sa lame.",
+   0.5
+  ],
+  [
+   "directeur",
+   "Je connais cette lame.",
+   0
+  ]
+ ]
+}

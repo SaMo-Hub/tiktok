@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tu pouvais copier n'importe quel talent en un seul regard ?",
+  "texte_tiktok": "Et si tu pouvais copier n'importe quel talent en un seul regard ? Piano, cuisine, danse : un coup d'œil et tu es un génie… mais rien n'est à toi, et ta fierté tombe à zéro 🎹 Plutôt doué en tout, ou fier d'un seul truc que tu as appris tout seul ?\n\n#etsitoi #etsi #superpouvoir #talent #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; répliques : fr-FR-DeniseNeural (la mère), fr-FR-RemyMultilingualNeural (l'invité)",
+  "duree_s": 64.9,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "47 TALENTS, 0 FIERTÉ"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af9d14316191f4f5d2b7e3d",
+    "prevue": "2026-11-16T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-14-copier-un-talent",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794756929/tiktok/et-si-toi/2026-11-14-copier-un-talent.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-16T06:31:50.753Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7708652882643438881"
+  },
+  "pret_a_publier": true
+}

@@ -1,0 +1,33 @@
+{
+  "titre": "La zone secrète de ton cerveau qui fabrique les idées",
+  "legende": "Edison faisait la sieste avec une bille d’acier dans chaque main… et en 2021, des chercheurs parisiens ont découvert pourquoi ça marche. 💡😴 Le secret ? S’endormir… juste un tout petit peu. Tu testerais ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#cerveau",
+    "#sommeil",
+    "#edison",
+    "#creativite",
+    "#science"
+  ],
+  "duree_s": 71.6,
+  "couverture": {
+    "image_s": 11.3,
+    "texte": "Edison dormait avec des billes d’acier"
+  },
+  "etiquette_ia": false,
+  "commentaire_sources": "Sources : Lacaux et al., « Sleep onset is a creative sweet spot », Science Advances, 2021 (Institut du cerveau / Inserm) ; Salvador Dalí, 50 Secrets of Magic Craftsmanship, 1948. L’anecdote des billes d’Edison est une tradition, pas un fait attesté.",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae391e3780a8b4918535d13",
+    "prevue": "2026-10-31T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-10-30-sieste-edison",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793298911/tiktok/fou-mais-vrai/2026-10-30-sieste-edison.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-10-31T09:03:24.352Z",
+    "lien": "https://www.tiktok.com/@foumaisvrai1/video/7702754558585441568?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  "pret_a_publier": true
+}

@@ -1,0 +1,1358 @@
+[
+ {
+  "text": "Le",
+  "start": 0.08,
+  "end": 0.16,
+  "line": 0
+ },
+ {
+  "text": "Titanic",
+  "start": 0.22,
+  "end": 0.7,
+  "line": 0
+ },
+ {
+  "text": "n'était",
+  "start": 0.76,
+  "end": 1.04,
+  "line": 0
+ },
+ {
+  "text": "même",
+  "start": 1.06,
+  "end": 1.24,
+  "line": 0
+ },
+ {
+  "text": "pas",
+  "start": 1.3,
+  "end": 1.44,
+  "line": 0
+ },
+ {
+  "text": "son",
+  "start": 1.5,
+  "end": 1.62,
+  "line": 0
+ },
+ {
+  "text": "pire",
+  "start": 1.68,
+  "end": 1.86,
+  "line": 0
+ },
+ {
+  "text": "naufrage.",
+  "start": 1.88,
+  "end": 2.38,
+  "line": 0
+ },
+ {
+  "text": "Cette",
+  "start": 2.6,
+  "end": 2.78,
+  "line": 1
+ },
+ {
+  "text": "femme",
+  "start": 2.8,
+  "end": 3.021,
+  "line": 1
+ },
+ {
+  "text": "a",
+  "start": 3.081,
+  "end": 3.101,
+  "line": 1
+ },
+ {
+  "text": "aussi",
+  "start": 3.161,
+  "end": 3.361,
+  "line": 1
+ },
+ {
+  "text": "survécu",
+  "start": 3.441,
+  "end": 3.901,
+  "line": 1
+ },
+ {
+  "text": "à",
+  "start": 4.001,
+  "end": 4.021,
+  "line": 1
+ },
+ {
+  "text": "ses",
+  "start": 4.101,
+  "end": 4.221,
+  "line": 1
+ },
+ {
+  "text": "deux",
+  "start": 4.281,
+  "end": 4.401,
+  "line": 1
+ },
+ {
+  "text": "navires",
+  "start": 4.421,
+  "end": 4.801,
+  "line": 1
+ },
+ {
+  "text": "jumeaux.",
+  "start": 4.841,
+  "end": 5.201,
+  "line": 1
+ },
+ {
+  "text": "En",
+  "start": 5.421,
+  "end": 5.521,
+  "line": 2
+ },
+ {
+  "text": "1911,",
+  "start": 5.621,
+  "end": 6.541,
+  "line": 2
+ },
+ {
+  "text": "Violet",
+  "start": 6.661,
+  "end": 6.981,
+  "line": 2
+ },
+ {
+  "text": "Jessop",
+  "start": 7.061,
+  "end": 7.441,
+  "line": 2
+ },
+ {
+  "text": "est",
+  "start": 7.561,
+  "end": 7.661,
+  "line": 2
+ },
+ {
+  "text": "hôtesse",
+  "start": 7.681,
+  "end": 8.061,
+  "line": 2
+ },
+ {
+  "text": "sur",
+  "start": 8.101,
+  "end": 8.201,
+  "line": 2
+ },
+ {
+  "text": "l'Olympic,",
+  "start": 8.241,
+  "end": 8.681,
+  "line": 2
+ },
+ {
+  "text": "le",
+  "start": 8.801,
+  "end": 8.881,
+  "line": 2
+ },
+ {
+  "text": "plus",
+  "start": 8.921,
+  "end": 9.101,
+  "line": 2
+ },
+ {
+  "text": "grand",
+  "start": 9.121,
+  "end": 9.382,
+  "line": 2
+ },
+ {
+  "text": "paquebot",
+  "start": 9.462,
+  "end": 9.862,
+  "line": 2
+ },
+ {
+  "text": "du",
+  "start": 9.882,
+  "end": 9.962,
+  "line": 2
+ },
+ {
+  "text": "monde.",
+  "start": 10.002,
+  "end": 10.282,
+  "line": 2
+ },
+ {
+  "text": "Mais",
+  "start": 10.502,
+  "end": 10.642,
+  "line": 3
+ },
+ {
+  "text": "à",
+  "start": 10.682,
+  "end": 10.702,
+  "line": 3
+ },
+ {
+  "text": "peine",
+  "start": 10.782,
+  "end": 10.962,
+  "line": 3
+ },
+ {
+  "text": "sorti",
+  "start": 11.022,
+  "end": 11.242,
+  "line": 3
+ },
+ {
+  "text": "du",
+  "start": 11.322,
+  "end": 11.382,
+  "line": 3
+ },
+ {
+  "text": "port,",
+  "start": 11.482,
+  "end": 11.822,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 11.942,
+  "end": 12.022,
+  "line": 3
+ },
+ {
+  "text": "navire",
+  "start": 12.062,
+  "end": 12.382,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 12.402,
+  "end": 12.462,
+  "line": 3
+ },
+ {
+  "text": "guerre",
+  "start": 12.542,
+  "end": 12.782,
+  "line": 3
+ },
+ {
+  "text": "l'éperonne",
+  "start": 12.802,
+  "end": 13.282,
+  "line": 3
+ },
+ {
+  "text": "en",
+  "start": 13.322,
+  "end": 13.382,
+  "line": 3
+ },
+ {
+  "text": "plein",
+  "start": 13.402,
+  "end": 13.582,
+  "line": 3
+ },
+ {
+  "text": "flanc.",
+  "start": 13.642,
+  "end": 13.882,
+  "line": 3
+ },
+ {
+  "text": "Deux",
+  "start": 14.102,
+  "end": 14.282,
+  "line": 4
+ },
+ {
+  "text": "compartiments",
+  "start": 14.282,
+  "end": 14.922,
+  "line": 4
+ },
+ {
+  "text": "inondés,",
+  "start": 15.023,
+  "end": 15.503,
+  "line": 4
+ },
+ {
+  "text": "et",
+  "start": 15.623,
+  "end": 15.703,
+  "line": 4
+ },
+ {
+  "text": "pas",
+  "start": 15.763,
+  "end": 15.923,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 16.063,
+  "end": 16.163,
+  "line": 4
+ },
+ {
+  "text": "seul",
+  "start": 16.243,
+  "end": 16.403,
+  "line": 4
+ },
+ {
+  "text": "mort.",
+  "start": 16.483,
+  "end": 16.803,
+  "line": 4
+ },
+ {
+  "text": "Donc",
+  "start": 17.023,
+  "end": 17.303,
+  "line": 5
+ },
+ {
+  "text": "l'année",
+  "start": 17.503,
+  "end": 17.763,
+  "line": 5
+ },
+ {
+  "text": "suivante,",
+  "start": 17.803,
+  "end": 18.343,
+  "line": 5
+ },
+ {
+  "text": "elle",
+  "start": 18.463,
+  "end": 18.603,
+  "line": 5
+ },
+ {
+  "text": "embarque",
+  "start": 18.643,
+  "end": 19.023,
+  "line": 5
+ },
+ {
+  "text": "sur",
+  "start": 19.083,
+  "end": 19.203,
+  "line": 5
+ },
+ {
+  "text": "son",
+  "start": 19.263,
+  "end": 19.383,
+  "line": 5
+ },
+ {
+  "text": "jumeau",
+  "start": 19.443,
+  "end": 19.703,
+  "line": 5
+ },
+ {
+  "text": "tout",
+  "start": 19.823,
+  "end": 19.963,
+  "line": 5
+ },
+ {
+  "text": "neuf :",
+  "start": 20.003,
+  "end": 20.223,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 20.343,
+  "end": 20.403,
+  "line": 5
+ },
+ {
+  "text": "Titanic.",
+  "start": 20.484,
+  "end": 20.964,
+  "line": 5
+ },
+ {
+  "text": "La",
+  "start": 21.184,
+  "end": 21.264,
+  "line": 6
+ },
+ {
+  "text": "nuit",
+  "start": 21.364,
+  "end": 21.544,
+  "line": 6
+ },
+ {
+  "text": "de",
+  "start": 21.584,
+  "end": 21.644,
+  "line": 6
+ },
+ {
+  "text": "l'iceberg,",
+  "start": 21.704,
+  "end": 22.304,
+  "line": 6
+ },
+ {
+  "text": "on",
+  "start": 22.424,
+  "end": 22.484,
+  "line": 6
+ },
+ {
+  "text": "lui",
+  "start": 22.524,
+  "end": 22.624,
+  "line": 6
+ },
+ {
+  "text": "ordonne",
+  "start": 22.684,
+  "end": 22.984,
+  "line": 6
+ },
+ {
+  "text": "de",
+  "start": 23.024,
+  "end": 23.064,
+  "line": 6
+ },
+ {
+  "text": "monter",
+  "start": 23.124,
+  "end": 23.424,
+  "line": 6
+ },
+ {
+  "text": "dans",
+  "start": 23.444,
+  "end": 23.544,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 23.564,
+  "end": 23.624,
+  "line": 6
+ },
+ {
+  "text": "canot",
+  "start": 23.684,
+  "end": 23.964,
+  "line": 6
+ },
+ {
+  "text": "seize,",
+  "start": 24.024,
+  "end": 24.364,
+  "line": 6
+ },
+ {
+  "text": "pour",
+  "start": 24.484,
+  "end": 24.604,
+  "line": 6
+ },
+ {
+  "text": "montrer",
+  "start": 24.664,
+  "end": 24.964,
+  "line": 6
+ },
+ {
+  "text": "l'exemple.",
+  "start": 24.984,
+  "end": 25.484,
+  "line": 6
+ },
+ {
+  "text": "Et",
+  "start": 25.704,
+  "end": 25.764,
+  "line": 7
+ },
+ {
+  "text": "un",
+  "start": 25.804,
+  "end": 25.904,
+  "line": 7
+ },
+ {
+  "text": "officier",
+  "start": 25.944,
+  "end": 26.365,
+  "line": 7
+ },
+ {
+  "text": "lui",
+  "start": 26.365,
+  "end": 26.465,
+  "line": 7
+ },
+ {
+  "text": "confie",
+  "start": 26.485,
+  "end": 26.785,
+  "line": 7
+ },
+ {
+  "text": "un",
+  "start": 26.825,
+  "end": 26.885,
+  "line": 7
+ },
+ {
+  "text": "bébé.",
+  "start": 26.905,
+  "end": 27.145,
+  "line": 7
+ },
+ {
+  "text": "Le",
+  "start": 27.365,
+  "end": 27.445,
+  "line": 8
+ },
+ {
+  "text": "lendemain,",
+  "start": 27.505,
+  "end": 27.945,
+  "line": 8
+ },
+ {
+  "text": "une",
+  "start": 28.065,
+  "end": 28.205,
+  "line": 8
+ },
+ {
+  "text": "femme",
+  "start": 28.285,
+  "end": 28.545,
+  "line": 8
+ },
+ {
+  "text": "lui",
+  "start": 28.585,
+  "end": 28.685,
+  "line": 8
+ },
+ {
+  "text": "arrache",
+  "start": 28.745,
+  "end": 29.105,
+  "line": 8
+ },
+ {
+  "text": "l'enfant",
+  "start": 29.145,
+  "end": 29.465,
+  "line": 8
+ },
+ {
+  "text": "des",
+  "start": 29.485,
+  "end": 29.585,
+  "line": 8
+ },
+ {
+  "text": "bras,",
+  "start": 29.605,
+  "end": 29.845,
+  "line": 8
+ },
+ {
+  "text": "sans",
+  "start": 29.965,
+  "end": 30.165,
+  "line": 8
+ },
+ {
+  "text": "un",
+  "start": 30.205,
+  "end": 30.285,
+  "line": 8
+ },
+ {
+  "text": "mot.",
+  "start": 30.305,
+  "end": 30.465,
+  "line": 8
+ },
+ {
+  "text": "Et",
+  "start": 30.685,
+  "end": 30.745,
+  "line": 9
+ },
+ {
+  "text": "ce",
+  "start": 30.785,
+  "end": 30.845,
+  "line": 9
+ },
+ {
+  "text": "qui",
+  "start": 30.865,
+  "end": 30.945,
+  "line": 9
+ },
+ {
+  "text": "lui",
+  "start": 30.985,
+  "end": 31.085,
+  "line": 9
+ },
+ {
+  "text": "manque",
+  "start": 31.105,
+  "end": 31.305,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 31.325,
+  "end": 31.386,
+  "line": 9
+ },
+ {
+  "text": "plus",
+  "start": 31.426,
+  "end": 31.586,
+  "line": 9
+ },
+ {
+  "text": "ensuite ?",
+  "start": 31.646,
+  "end": 31.966,
+  "line": 9
+ },
+ {
+  "text": "Sa",
+  "start": 32.146,
+  "end": 32.226,
+  "line": 9
+ },
+ {
+  "text": "brosse",
+  "start": 32.286,
+  "end": 32.546,
+  "line": 9
+ },
+ {
+  "text": "à",
+  "start": 32.566,
+  "end": 32.586,
+  "line": 9
+ },
+ {
+  "text": "dents.",
+  "start": 32.666,
+  "end": 32.846,
+  "line": 9
+ },
+ {
+  "text": "En",
+  "start": 33.066,
+  "end": 33.146,
+  "line": 10
+ },
+ {
+  "text": "1916,",
+  "start": 33.226,
+  "end": 34.166,
+  "line": 10
+ },
+ {
+  "text": "elle",
+  "start": 34.286,
+  "end": 34.406,
+  "line": 10
+ },
+ {
+  "text": "est",
+  "start": 34.426,
+  "end": 34.526,
+  "line": 10
+ },
+ {
+  "text": "infirmière",
+  "start": 34.566,
+  "end": 35.086,
+  "line": 10
+ },
+ {
+  "text": "sur",
+  "start": 35.126,
+  "end": 35.226,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 35.246,
+  "end": 35.306,
+  "line": 10
+ },
+ {
+  "text": "troisième",
+  "start": 35.346,
+  "end": 35.726,
+  "line": 10
+ },
+ {
+  "text": "jumeau,",
+  "start": 35.766,
+  "end": 36.046,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 36.166,
+  "end": 36.226,
+  "line": 10
+ },
+ {
+  "text": "Britannic,",
+  "start": 36.266,
+  "end": 36.806,
+  "line": 10
+ },
+ {
+  "text": "renforcé",
+  "start": 36.926,
+  "end": 37.406,
+  "line": 10
+ },
+ {
+  "text": "depuis",
+  "start": 37.466,
+  "end": 37.706,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 37.706,
+  "end": 37.766,
+  "line": 10
+ },
+ {
+  "text": "Titanic.",
+  "start": 37.806,
+  "end": 38.246,
+  "line": 10
+ },
+ {
+  "text": "Mais",
+  "start": 38.466,
+  "end": 38.606,
+  "line": 11
+ },
+ {
+  "text": "en",
+  "start": 38.646,
+  "end": 38.686,
+  "line": 11
+ },
+ {
+  "text": "mer",
+  "start": 38.726,
+  "end": 38.906,
+  "line": 11
+ },
+ {
+  "text": "Égée,",
+  "start": 38.946,
+  "end": 39.226,
+  "line": 11
+ },
+ {
+  "text": "il",
+  "start": 39.346,
+  "end": 39.426,
+  "line": 11
+ },
+ {
+  "text": "heurte",
+  "start": 39.546,
+  "end": 39.826,
+  "line": 11
+ },
+ {
+  "text": "une",
+  "start": 39.866,
+  "end": 40.006,
+  "line": 11
+ },
+ {
+  "text": "mine.",
+  "start": 40.026,
+  "end": 40.326,
+  "line": 11
+ },
+ {
+  "text": "En",
+  "start": 40.546,
+  "end": 40.646,
+  "line": 12
+ },
+ {
+  "text": "fait,",
+  "start": 40.726,
+  "end": 40.966,
+  "line": 12
+ },
+ {
+  "text": "des",
+  "start": 41.086,
+  "end": 41.226,
+  "line": 12
+ },
+ {
+  "text": "infirmières",
+  "start": 41.266,
+  "end": 41.806,
+  "line": 12
+ },
+ {
+  "text": "avaient",
+  "start": 41.866,
+  "end": 42.086,
+  "line": 12
+ },
+ {
+  "text": "ouvert",
+  "start": 42.126,
+  "end": 42.407,
+  "line": 12
+ },
+ {
+  "text": "les",
+  "start": 42.447,
+  "end": 42.527,
+  "line": 12
+ },
+ {
+  "text": "hublots",
+  "start": 42.607,
+  "end": 42.967,
+  "line": 12
+ },
+ {
+  "text": "pour",
+  "start": 43.007,
+  "end": 43.147,
+  "line": 12
+ },
+ {
+  "text": "aérer,",
+  "start": 43.247,
+  "end": 43.647,
+  "line": 12
+ },
+ {
+  "text": "et",
+  "start": 43.767,
+  "end": 43.847,
+  "line": 12
+ },
+ {
+  "text": "l'eau",
+  "start": 43.907,
+  "end": 44.047,
+  "line": 12
+ },
+ {
+  "text": "entre",
+  "start": 44.247,
+  "end": 44.507,
+  "line": 12
+ },
+ {
+  "text": "par",
+  "start": 44.587,
+  "end": 44.727,
+  "line": 12
+ },
+ {
+  "text": "là.",
+  "start": 44.807,
+  "end": 44.887,
+  "line": 12
+ },
+ {
+  "text": "C'est",
+  "start": 45.107,
+  "end": 45.267,
+  "line": 13
+ },
+ {
+  "text": "comme",
+  "start": 45.287,
+  "end": 45.467,
+  "line": 13
+ },
+ {
+  "text": "blinder",
+  "start": 45.527,
+  "end": 45.927,
+  "line": 13
+ },
+ {
+  "text": "ta",
+  "start": 45.967,
+  "end": 46.067,
+  "line": 13
+ },
+ {
+  "text": "porte",
+  "start": 46.147,
+  "end": 46.447,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 46.547,
+  "end": 46.607,
+  "line": 13
+ },
+ {
+  "text": "laisser",
+  "start": 46.627,
+  "end": 46.907,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 46.927,
+  "end": 46.967,
+  "line": 13
+ },
+ {
+  "text": "fenêtre",
+  "start": 47.027,
+  "end": 47.347,
+  "line": 13
+ },
+ {
+  "text": "ouverte.",
+  "start": 47.387,
+  "end": 47.767,
+  "line": 13
+ },
+ {
+  "text": "Il",
+  "start": 47.987,
+  "end": 48.068,
+  "line": 14
+ },
+ {
+  "text": "coule",
+  "start": 48.168,
+  "end": 48.428,
+  "line": 14
+ },
+ {
+  "text": "en",
+  "start": 48.588,
+  "end": 48.668,
+  "line": 14
+ },
+ {
+  "text": "cinquante-cinq",
+  "start": 48.788,
+  "end": 49.348,
+  "line": 14
+ },
+ {
+  "text": "minutes.",
+  "start": 49.408,
+  "end": 49.788,
+  "line": 14
+ },
+ {
+  "text": "Bonne",
+  "start": 50.008,
+  "end": 50.248,
+  "line": 15
+ },
+ {
+  "text": "nouvelle :",
+  "start": 50.288,
+  "end": 50.688,
+  "line": 15
+ },
+ {
+  "text": "son",
+  "start": 50.808,
+  "end": 50.928,
+  "line": 15
+ },
+ {
+  "text": "canot",
+  "start": 50.988,
+  "end": 51.308,
+  "line": 15
+ },
+ {
+  "text": "est",
+  "start": 51.408,
+  "end": 51.508,
+  "line": 15
+ },
+ {
+  "text": "déjà",
+  "start": 51.568,
+  "end": 51.808,
+  "line": 15
+ },
+ {
+  "text": "à",
+  "start": 51.928,
+  "end": 51.948,
+  "line": 15
+ },
+ {
+  "text": "l'eau.",
+  "start": 52.008,
+  "end": 52.148,
+  "line": 15
+ },
+ {
+  "text": "Mauvaise",
+  "start": 52.328,
+  "end": 52.728,
+  "line": 15
+ },
+ {
+  "text": "nouvelle :",
+  "start": 52.768,
+  "end": 53.148,
+  "line": 15
+ },
+ {
+  "text": "les",
+  "start": 53.268,
+  "end": 53.408,
+  "line": 15
+ },
+ {
+  "text": "hélices",
+  "start": 53.449,
+  "end": 53.769,
+  "line": 15
+ },
+ {
+  "text": "tournent",
+  "start": 53.789,
+  "end": 54.089,
+  "line": 15
+ },
+ {
+  "text": "encore.",
+  "start": 54.149,
+  "end": 54.529,
+  "line": 15
+ },
+ {
+  "text": "Le",
+  "start": 54.749,
+  "end": 54.829,
+  "line": 16
+ },
+ {
+  "text": "canot",
+  "start": 54.889,
+  "end": 55.169,
+  "line": 16
+ },
+ {
+  "text": "est",
+  "start": 55.229,
+  "end": 55.329,
+  "line": 16
+ },
+ {
+  "text": "aspiré,",
+  "start": 55.369,
+  "end": 55.769,
+  "line": 16
+ },
+ {
+  "text": "elle",
+  "start": 55.889,
+  "end": 56.049,
+  "line": 16
+ },
+ {
+  "text": "saute,",
+  "start": 56.109,
+  "end": 56.449,
+  "line": 16
+ },
+ {
+  "text": "et",
+  "start": 56.569,
+  "end": 56.649,
+  "line": 16
+ },
+ {
+  "text": "l'eau",
+  "start": 56.689,
+  "end": 56.849,
+  "line": 16
+ },
+ {
+  "text": "l'entraîne",
+  "start": 56.909,
+  "end": 57.389,
+  "line": 16
+ },
+ {
+  "text": "sous",
+  "start": 57.449,
+  "end": 57.549,
+  "line": 16
+ },
+ {
+  "text": "la",
+  "start": 57.569,
+  "end": 57.649,
+  "line": 16
+ },
+ {
+  "text": "quille,",
+  "start": 57.709,
+  "end": 58.049,
+  "line": 16
+ },
+ {
+  "text": "qui",
+  "start": 58.169,
+  "end": 58.269,
+  "line": 16
+ },
+ {
+  "text": "lui",
+  "start": 58.309,
+  "end": 58.429,
+  "line": 16
+ },
+ {
+  "text": "frappe",
+  "start": 58.489,
+  "end": 58.729,
+  "line": 16
+ },
+ {
+  "text": "la",
+  "start": 58.769,
+  "end": 58.829,
+  "line": 16
+ },
+ {
+  "text": "tête.",
+  "start": 58.889,
+  "end": 59.21,
+  "line": 16
+ },
+ {
+  "text": "Des",
+  "start": 59.43,
+  "end": 59.61,
+  "line": 17
+ },
+ {
+  "text": "années",
+  "start": 59.65,
+  "end": 59.87,
+  "line": 17
+ },
+ {
+  "text": "plus",
+  "start": 59.87,
+  "end": 60.03,
+  "line": 17
+ },
+ {
+  "text": "tard,",
+  "start": 60.05,
+  "end": 60.35,
+  "line": 17
+ },
+ {
+  "text": "un",
+  "start": 60.47,
+  "end": 60.55,
+  "line": 17
+ },
+ {
+  "text": "médecin",
+  "start": 60.61,
+  "end": 60.99,
+  "line": 17
+ },
+ {
+  "text": "découvre",
+  "start": 61.05,
+  "end": 61.51,
+  "line": 17
+ },
+ {
+  "text": "qu'elle",
+  "start": 61.55,
+  "end": 61.75,
+  "line": 17
+ },
+ {
+  "text": "s'était",
+  "start": 61.77,
+  "end": 62.05,
+  "line": 17
+ },
+ {
+  "text": "fracturé",
+  "start": 62.07,
+  "end": 62.47,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 62.53,
+  "end": 62.57,
+  "line": 17
+ },
+ {
+  "text": "crâne.",
+  "start": 62.63,
+  "end": 62.95,
+  "line": 17
+ },
+ {
+  "text": "Mais",
+  "start": 63.17,
+  "end": 63.29,
+  "line": 18
+ },
+ {
+  "text": "ce",
+  "start": 63.31,
+  "end": 63.39,
+  "line": 18
+ },
+ {
+  "text": "matin-là,",
+  "start": 63.45,
+  "end": 63.83,
+  "line": 18
+ },
+ {
+  "text": "elle",
+  "start": 63.95,
+  "end": 64.09,
+  "line": 18
+ },
+ {
+  "text": "avait",
+  "start": 64.13,
+  "end": 64.331,
+  "line": 18
+ },
+ {
+  "text": "sauvé",
+  "start": 64.351,
+  "end": 64.591,
+  "line": 18
+ },
+ {
+  "text": "l'essentiel :",
+  "start": 64.631,
+  "end": 65.191,
+  "line": 18
+ },
+ {
+  "text": "avant",
+  "start": 65.311,
+  "end": 65.531,
+  "line": 18
+ },
+ {
+  "text": "de",
+  "start": 65.551,
+  "end": 65.611,
+  "line": 18
+ },
+ {
+  "text": "sauter,",
+  "start": 65.671,
+  "end": 66.011,
+  "line": 18
+ },
+ {
+  "text": "elle",
+  "start": 66.131,
+  "end": 66.271,
+  "line": 18
+ },
+ {
+  "text": "avait",
+  "start": 66.311,
+  "end": 66.491,
+  "line": 18
+ },
+ {
+  "text": "pris",
+  "start": 66.511,
+  "end": 66.651,
+  "line": 18
+ },
+ {
+  "text": "sa",
+  "start": 66.711,
+  "end": 66.791,
+  "line": 18
+ },
+ {
+  "text": "brosse",
+  "start": 66.851,
+  "end": 67.111,
+  "line": 18
+ },
+ {
+  "text": "à",
+  "start": 67.131,
+  "end": 67.171,
+  "line": 18
+ },
+ {
+  "text": "dents.",
+  "start": 67.231,
+  "end": 67.391,
+  "line": 18
+ }
+]

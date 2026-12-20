@@ -1,0 +1,369 @@
+{
+ "plans": [
+  {
+   "debut": 0,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.48
+   ],
+   "qui": null,
+   "image": "fixes/0.jpg"
+  },
+  {
+   "debut": 2.598,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": null,
+   "image": "fixes/1.jpg"
+  },
+  {
+   "debut": 4.744,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/2.jpg"
+  },
+  {
+   "debut": 8.221,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/3.jpg"
+  },
+  {
+   "debut": 10.758,
+   "mouvement": "pousse",
+   "zoom": 1.1,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/4.jpg"
+  },
+  {
+   "debut": 13.077,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.42
+   ],
+   "qui": null,
+   "image": "fixes/5.jpg"
+  },
+  {
+   "debut": 14.111,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": null,
+   "image": "fixes/6.jpg"
+  },
+  {
+   "debut": 17.91,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.42
+   ],
+   "qui": null,
+   "image": "fixes/7.jpg"
+  },
+  {
+   "debut": 21.51,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.42
+   ],
+   "qui": null,
+   "image": "fixes/8.jpg"
+  },
+  {
+   "debut": 22.849,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.48
+   ],
+   "qui": null,
+   "image": "fixes/9.jpg"
+  },
+  {
+   "debut": 27.726,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": null,
+   "image": "fixes/10.jpg"
+  },
+  {
+   "debut": 29.343,
+   "mouvement": "rapide",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.55
+   ],
+   "qui": null,
+   "image": "fixes/11.jpg"
+  },
+  {
+   "debut": 30.943,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": null,
+   "image": "fixes/12.jpg"
+  },
+  {
+   "debut": 32.243,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": null,
+   "image": "fixes/13.jpg"
+  },
+  {
+   "debut": 33.67,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/14.jpg"
+  },
+  {
+   "debut": 35.448,
+   "mouvement": "pousse",
+   "zoom": 1.1,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/15.jpg"
+  },
+  {
+   "debut": 37.448,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/16.jpg"
+  },
+  {
+   "debut": 39.781,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/17.jpg"
+  },
+  {
+   "debut": 41.611,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.55
+   ],
+   "qui": null,
+   "image": "fixes/18.jpg"
+  },
+  {
+   "debut": 44.285,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/19.jpg"
+  },
+  {
+   "debut": 47.333,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.48
+   ],
+   "qui": null,
+   "image": "fixes/20.jpg"
+  },
+  {
+   "debut": 49.547,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/21.jpg"
+  },
+  {
+   "debut": 51.356,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": "mere",
+   "image": "fixes/22.jpg",
+   "bouche": "fixes/23.jpg"
+  },
+  {
+   "debut": 53.32,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.42
+   ],
+   "qui": "clemence",
+   "image": "fixes/24.jpg",
+   "bouche": "fixes/25.jpg"
+  },
+  {
+   "debut": 54.607,
+   "mouvement": "fixe",
+   "zoom": 1.04,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/26.jpg"
+  },
+  {
+   "debut": 56.064,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.42
+   ],
+   "qui": null,
+   "image": "fixes/27.jpg"
+  },
+  {
+   "debut": 57.65,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/28.jpg"
+  },
+  {
+   "debut": 62.736,
+   "mouvement": "pousse",
+   "zoom": 1.1,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/29.jpg"
+  },
+  {
+   "debut": 64.683,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": null,
+   "image": "fixes/30.jpg"
+  },
+  {
+   "debut": 66.758,
+   "mouvement": "pousse",
+   "zoom": 1.12,
+   "centre": [
+    0.5,
+    0.45
+   ],
+   "qui": null,
+   "image": "fixes/31.jpg"
+  },
+  {
+   "debut": 68.274,
+   "mouvement": "pousse",
+   "zoom": 1.1,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/32.jpg"
+  },
+  {
+   "debut": 70.877,
+   "mouvement": "pousse",
+   "zoom": 1.1,
+   "centre": [
+    0.5,
+    0.5
+   ],
+   "qui": null,
+   "image": "fixes/33.jpg"
+  },
+  {
+   "debut": 73.304,
+   "mouvement": "rapide",
+   "zoom": 1.15,
+   "centre": [
+    0.5,
+    0.42
+   ],
+   "qui": null,
+   "image": "fixes/34.jpg"
+  }
+ ]
+}

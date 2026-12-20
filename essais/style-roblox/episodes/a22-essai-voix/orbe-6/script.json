@@ -1,0 +1,26 @@
+{
+ "titre": "essai orbe-6",
+ "voix_commune": {
+  "orbe": {
+   "voix": "sacha",
+   "demi_tons": -6,
+   "effet": "orbe"
+  }
+ },
+ "prononcer": {
+  "Violet": "Violait"
+ },
+ "vitesse_commune": 1.15,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "orbe",
+   "Mille ans que personne n'a eu l'ombre."
+  ],
+  [
+   "orbe",
+   "Plus ta lumière brillera… plus ton ombre grandira.",
+   0.45
+  ]
+ ]
+}

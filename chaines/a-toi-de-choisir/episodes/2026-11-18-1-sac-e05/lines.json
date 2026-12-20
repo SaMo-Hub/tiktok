@@ -1,0 +1,128 @@
+[
+ {
+  "text": "Elle range sa carte. Et elle part le rejoindre.",
+  "start": 0.07,
+  "end": 2.437,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Tu as refusé de donner le sac à la capitaine. Alors elle remonte le train. Voiture deux.",
+  "start": 2.717,
+  "end": 6.912,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Par la vitre de la porte, tu la vois s'asseoir en face de lui.",
+  "start": 7.162,
+  "end": 10.436,
+  "bloc": "la vitre"
+ },
+ {
+  "text": "Elle ne l'arrête pas. Elle lui parle.",
+  "start": 10.762,
+  "end": 12.648,
+  "bloc": "la vitre"
+ },
+ {
+  "text": "Ton téléphone vibre. C'est lui.",
+  "start": 12.918,
+  "end": 14.685,
+  "bloc": "le message"
+ },
+ {
+  "text": "« Tu as dit non ? Bonne réponse. »",
+  "start": 15.026,
+  "end": 16.801,
+  "bloc": "le message"
+ },
+ {
+  "text": "Ce « non », tu ne l'as dit qu'à une seule personne. Elle.",
+  "start": 17.002,
+  "end": 19.858,
+  "bloc": "le message"
+ },
+ {
+  "text": "Le haut-parleur grésille. « Contrôle de police. Restez à vos places. »",
+  "start": 20.139,
+  "end": 24.239,
+  "bloc": "le contrôle"
+ },
+ {
+  "text": "Deux millions sans justificatif, ça peut finir en garde à vue.",
+  "start": 24.4,
+  "end": 27.572,
+  "bloc": "4 · la garde à vue"
+ },
+ {
+  "text": "24 heures. Renouvelable une fois : 48 heures.",
+  "start": 27.899,
+  "end": 30.916,
+  "bloc": "4 · la garde à vue"
+ },
+ {
+  "text": "Et si on te prend pour un trafiquant de drogue : jusqu'à 96 heures.",
+  "start": 31.156,
+  "end": 35.096,
+  "bloc": "4 · la garde à vue"
+ },
+ {
+  "text": "Quatre jours. Pour expliquer un sac à 15 €.",
+  "start": 35.316,
+  "end": 37.845,
+  "bloc": "4 · la garde à vue"
+ },
+ {
+  "text": "Les policiers entrent dans la voiture deux. Ils ouvrent les sacs.",
+  "start": 38.144,
+  "end": 41.611,
+  "bloc": "voiture deux"
+ },
+ {
+  "text": "La capitaine leur montre sa carte. Ils la saluent.",
+  "start": 41.923,
+  "end": 44.541,
+  "bloc": "voiture deux"
+ },
+ {
+  "text": "Et lui ? Personne ne lui demande rien.",
+  "start": 44.81,
+  "end": 47.007,
+  "bloc": "voiture deux"
+ },
+ {
+  "text": "Voiture trois. Voiture quatre. Ils fouillent tout.",
+  "start": 47.309,
+  "end": 49.877,
+  "bloc": "voiture cinq"
+ },
+ {
+  "text": "Voiture cinq. Plus qu'une porte entre eux et toi.",
+  "start": 50.226,
+  "end": 53.221,
+  "bloc": "voiture cinq"
+ },
+ {
+  "text": "Trente secondes.",
+  "start": 53.541,
+  "end": 54.246,
+  "bloc": "vote"
+ },
+ {
+  "text": "Cacher, c'est glisser le sac au-dessus d'un inconnu qui dort… et prier.",
+  "start": 54.501,
+  "end": 58.358,
+  "bloc": "vote"
+ },
+ {
+  "text": "Ouvrir, c'est tout leur dire, elle comprise. Et espérer qu'ils te croient, toi.",
+  "start": 58.668,
+  "end": 62.882,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode six.",
+  "start": 63.245,
+  "end": 67.021,
+  "bloc": "vote"
+ }
+]

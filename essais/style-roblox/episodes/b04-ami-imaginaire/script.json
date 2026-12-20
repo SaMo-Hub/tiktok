@@ -1,0 +1,135 @@
+{
+ "titre": "Dans ce monde, chaque enfant a un ami imaginaire.",
+ "serie": "Dans ce monde…",
+ "affichage": {
+  "soixante ans": "60 ans",
+  "huit ans": "8 ans",
+  "deux ans": "2 ans",
+  "trois ans": "3 ans",
+  "quatre ans": "4 ans"
+ },
+ "lignes": [
+  [
+   "jade",
+   "Dans ce monde, chaque enfant a un ami imaginaire."
+  ],
+  [
+   "jade",
+   "Il part le jour où tu n'y crois plus.",
+   0.4
+  ],
+  [
+   "jade",
+   "Celui du boulanger est un croissant géant. Il l'aide à porter la farine.",
+   0.3
+  ],
+  [
+   "jade",
+   "Celui du maire a soixante ans. Il est toujours là. Il vote à sa place.",
+   0.5
+  ],
+  [
+   "jade",
+   "Celui de papi est un chien. Papi n'a jamais su qu'il était imaginaire.",
+   0.5
+  ],
+  [
+   "jade",
+   "Le mien s'appelait Pipo. Bleu. Immense. Il sentait la barbe à papa.",
+   0.3
+  ],
+  [
+   "jade",
+   "Pipo savait tout. Ma couleur préférée. Le nom de mon doudou. Ma peur du noir.",
+   0.3
+  ],
+  [
+   "jade",
+   "Le soir, il chantait. Toujours la même chanson. Trois notes.",
+   0.5
+  ],
+  [
+   "jade",
+   "Moi, c'est Jade. À huit ans, à l'école, on m'a dit que c'était un truc de bébé.",
+   0.3
+  ],
+  [
+   "jade",
+   "Alors j'ai arrêté d'y croire.",
+   0.5
+  ],
+  [
+   "jade",
+   "Et Pipo est parti. Sans dire au revoir.",
+   0.7
+  ],
+  [
+   "jade",
+   "J'ai pleuré trois jours. Puis j'ai grandi.",
+   0.6
+  ],
+  [
+   "jade",
+   "Un an plus tard, maman a eu un bébé. Clémence.",
+   0.4
+  ],
+  [
+   "jade",
+   "Clémence était bizarre.",
+   0.4
+  ],
+  [
+   "jade",
+   "À deux ans, elle connaissait ma couleur préférée.",
+   0.3
+  ],
+  [
+   "jade",
+   "À trois ans, elle a appelé mon doudou par son nom. Je ne l'avais jamais dit à personne.",
+   0.4
+  ],
+  [
+   "jade",
+   "À quatre ans, elle dormait la lumière allumée. Pour moi.",
+   0.5
+  ],
+  [
+   "jade",
+   "Et le soir, elle chante.",
+   0.4
+  ],
+  [
+   "jade",
+   "Trois notes. Toujours les mêmes.",
+   0.8
+  ],
+  [
+   "jade",
+   "Hier, je lui ai demandé où elle avait appris."
+  ],
+  [
+   "clemence",
+   "C'est la chanson de Pipo.",
+   0.9
+  ],
+  [
+   "jade",
+   "Pipo n'était pas parti.",
+   0.4
+  ],
+  [
+   "jade",
+   "Il avait demandé à rester près de moi. Et pour rester, il fallait naître.",
+   0.6
+  ],
+  [
+   "jade",
+   "Maintenant, il s'appelle Clémence.",
+   0.7
+  ],
+  [
+   "jade",
+   "Et il ne sent plus du tout la barbe à papa."
+  ]
+ ]
+}

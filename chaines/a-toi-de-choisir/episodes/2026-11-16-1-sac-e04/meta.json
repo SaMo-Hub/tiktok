@@ -1,0 +1,75 @@
+{
+  "titre": "Le sac · épisode 4 — Voiture deux",
+  "serie": "le-sac",
+  "episode": 4,
+  "composition": "SacE04",
+  "vote_recu": {
+    "episode_precedent": "2026-11-15-1-sac-e03",
+    "gagnant": "GARDER",
+    "regle": "1 vote compté le 16/11/2026 (1 LÂCHER, 0 GARDER), sous le minimum de 20 → si_egalite"
+  },
+  "duree_s": 75.4,
+  "couverture": {
+    "composition": "SacE04Couverture",
+    "texte": "ÉPISODE 4 · VOITURE DEUX",
+    "image_s": 75.2
+  },
+  "vote": {
+    "options": [
+      "DONNER",
+      "REFUSER"
+    ],
+    "synonymes": {
+      "DONNER": [
+        "donne",
+        "donnes",
+        "donnez",
+        "confier",
+        "confie"
+      ],
+      "REFUSER": [
+        "refuse",
+        "refuses",
+        "refusez",
+        "non"
+      ]
+    },
+    "si_egalite": "REFUSER",
+    "minimum": 20
+  },
+  "texte_tiktok": "Vous avez choisi GARDER. Tu as arraché la balise… mais la dame d'en face n'était pas là par hasard. Et lui non plus.\nNouveau ? Commence par l'épisode 1 (épinglé).\nElle veut le sac. Tu le lui donnes ? DONNER ou REFUSER : commente un mot, la majorité écrit l'épisode 5.\n\n#atoidechoisir #lesac #histoireinteractive #storytime",
+  "commentaire_sources": "Sources : à bord d'un train qui fait une liaison internationale, la police peut contrôler l'identité de n'importe qui entre la frontière et le premier arrêt situé au-delà de 20 km (Code de procédure pénale, art. 78-2) — justice.fr (fiche « Contrôle d'identité »), service-public.gouv.fr (fiche F1036). Sur cette même portion, les agents des douanes peuvent, à toute heure, visiter marchandises, moyens de transport et personnes (Code des douanes, art. 60-1, loi du 18 décembre 2023) — senat.fr (projet de loi n° 766, 2022-2023), justice.gouv.fr (circulaire de juillet 2023). « Une annonce à 15 € » : rappel de la fiction (épisode 1). Histoire fictive.",
+  "etiquette_ia": false,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6afaa196a869c35e5bc1597b",
+    "prevue": "2026-11-16T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-16-1-sac-e04",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794810260/tiktok/a-toi-de-choisir/2026-11-16-1-sac-e04.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-16T18:05:38.803Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7708831561839316257"
+  },
+  "pret_a_publier": true,
+  "vote_resultat": {
+    "compte_le": "2026-11-22T05:00",
+    "video": "7708831561839316257",
+    "commentaires_lus": 0,
+    "commentaires_annonces": 0,
+    "votes": {
+      "DONNER": 0,
+      "REFUSER": 0
+    },
+    "total_votes": 0,
+    "pourcentages": {
+      "DONNER": 0,
+      "REFUSER": 0
+    },
+    "gagnant": "REFUSER",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi REFUSER."
+  }
+}

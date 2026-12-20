@@ -1,0 +1,328 @@
+{
+ "toro": {
+  "neutre": {
+   "src": "toro-neutre-h",
+   "box": [
+    0,
+    200,
+    720,
+    920
+   ]
+  },
+  "sourire_leger": {
+   "src": "toro-neutre-e",
+   "box": [
+    0,
+    200,
+    720,
+    920
+   ]
+  },
+  "sourire_coin": {
+   "src": "toro-coin-b",
+   "box": [
+    0,
+    120,
+    680,
+    800
+   ]
+  },
+  "sourire": {
+   "src": "toro-sourire-b",
+   "box": [
+    0,
+    60,
+    720,
+    780
+   ]
+  },
+  "clin": {
+   "src": "toro-clin-a",
+   "box": [
+    0,
+    180,
+    720,
+    900
+   ],
+   "yeux": [
+    [
+     150,
+     500
+    ],
+    [
+     535,
+     522
+    ]
+   ]
+  },
+  "cri": {
+   "src": "toro-cri-a",
+   "box": [
+    0,
+    200,
+    720,
+    920
+   ]
+  },
+  "agace": {
+   "src": "toro-agace-c",
+   "box": [
+    0,
+    260,
+    720,
+    980
+   ]
+  },
+  "moue": {
+   "src": "toro-agace-a",
+   "box": [
+    160,
+    420,
+    680,
+    940
+   ]
+  }
+ },
+ "mia": {
+  "neutre": {
+   "src": "mia-neutre-hd",
+   "box": [
+    100,
+    300,
+    620,
+    900
+   ],
+   "coeurs": true,
+   "coeurs_pts": [
+    [
+     286,
+     565
+    ],
+    [
+     427,
+     578
+    ]
+   ]
+  },
+  "colere": {
+   "src": "mia-colere-hd",
+   "box": [
+    60,
+    470,
+    660,
+    800
+   ],
+   "yeux": [
+    [
+     228,
+     474
+    ],
+    [
+     410,
+     469
+    ]
+   ],
+   "coeurs": true
+  },
+  "choc": {
+   "src": "mia-choc-hd",
+   "box": [
+    0,
+    460,
+    720,
+    900
+   ],
+   "yeux": [
+    [
+     162,
+     556
+    ],
+    [
+     403,
+     540
+    ]
+   ],
+   "coeurs": true
+  },
+  "fermes": {
+   "src": "mia-fermes-hd",
+   "box": [
+    0,
+    230,
+    720,
+    950
+   ],
+   "cibles": [
+    [
+     312,
+     500
+    ],
+    [
+     712,
+     500
+    ]
+   ]
+  },
+  "triste": {
+   "src": "mia-triste-hd",
+   "box": [
+    0,
+    540,
+    720,
+    950
+   ],
+   "yeux": [
+    [
+     134,
+     686
+    ],
+    [
+     443,
+     670
+    ]
+   ],
+   "coeurs": true
+  },
+  "pleurs": {
+   "src": "mia-pleurs-hd",
+   "box": [
+    60,
+    250,
+    620,
+    810
+   ],
+   "coeurs": true,
+   "rayon": 40,
+   "decale": 15,
+   "coeurs_pts": [
+    [
+     271,
+     560
+    ],
+    [
+     436,
+     575
+    ]
+   ]
+  },
+  "clin": {
+   "src": "mia-clin-hd",
+   "box": [
+    40,
+    250,
+    560,
+    770
+   ],
+   "cibles": [
+    [
+     312,
+     470
+    ],
+    [
+     712,
+     470
+    ]
+   ]
+  },
+  "sourire": {
+   "src": "mia-sourire-hd",
+   "box": [
+    60,
+    250,
+    640,
+    830
+   ],
+   "coeurs": true,
+   "rayon": 40,
+   "decale": 15,
+   "coeurs_pts": [
+    [
+     241,
+     563
+    ],
+    [
+     415,
+     585
+    ]
+   ]
+  }
+ },
+ "jade": {
+  "sourire": {
+   "src": "jade-sourire-hd",
+   "box": [
+    40,
+    250,
+    640,
+    850
+   ],
+   "yeux": [
+    [
+     126,
+     536
+    ],
+    [
+     297,
+     550
+    ]
+   ]
+  },
+  "rire": {
+   "src": "jade-rire-hd",
+   "box": [
+    0,
+    150,
+    600,
+    750
+   ],
+   "yeux": [
+    [
+     171,
+     464
+    ],
+    [
+     357,
+     497
+    ]
+   ]
+  },
+  "moue": {
+   "src": "jade-moue-hd",
+   "box": [
+    40,
+    330,
+    640,
+    930
+   ],
+   "yeux": [
+    [
+     204,
+     637
+    ],
+    [
+     447,
+     616
+    ]
+   ]
+  },
+  "suppliant": {
+   "src": "jade-suppliant-hd",
+   "box": [
+    0,
+    330,
+    620,
+    950
+   ],
+   "yeux": [
+    [
+     150,
+     573
+    ],
+    [
+     429,
+     580
+    ]
+   ]
+  }
+ }
+}

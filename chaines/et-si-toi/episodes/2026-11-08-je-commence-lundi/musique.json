@@ -1,0 +1,387 @@
+{
+ "tonalite": "la mineur",
+ "tempo": 104,
+ "graine": 41,
+ "sous_voix_lu": 20,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 3.54,
+   "ambiance": "mystere"
+  },
+  {
+   "debut_s": 3.54,
+   "fin_s": 14.52,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 14.52,
+   "fin_s": 27.09,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 27.09,
+   "fin_s": 36.88,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 36.88,
+   "fin_s": 49.24,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 49.24,
+   "fin_s": 52.33,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 52.33,
+   "fin_s": 58.82,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 58.82,
+   "fin_s": 64.54,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 64.54,
+   "fin_s": 69.72,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 69.72,
+   "fin_s": 74.19,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 2.84,
+   "type": "stab"
+  },
+  {
+   "t_s": 52.33,
+   "type": "stab"
+  },
+  {
+   "t_s": 61.42,
+   "type": "stab"
+  },
+  {
+   "t_s": 68.61,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.35,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 2.84,
+   "type": "tampon"
+  },
+  {
+   "t_s": 3.59,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 5.1,
+   "type": "pop"
+  },
+  {
+   "t_s": 5.24,
+   "type": "pop"
+  },
+  {
+   "t_s": 5.67,
+   "type": "pop"
+  },
+  {
+   "t_s": 8.41,
+   "type": "coulisse",
+   "variante": "descend"
+  },
+  {
+   "t_s": 8.76,
+   "type": "ding"
+  },
+  {
+   "t_s": 9.39,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 10.1,
+   "type": "tampon",
+   "gain_db": -4
+  },
+  {
+   "t_s": 13.11,
+   "type": "pop"
+  },
+  {
+   "t_s": 14.62,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 15.09,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 15.29,
+   "type": "tampon"
+  },
+  {
+   "t_s": 18.2,
+   "type": "pop"
+  },
+  {
+   "t_s": 18.97,
+   "type": "ding"
+  },
+  {
+   "t_s": 21.27,
+   "type": "boing"
+  },
+  {
+   "t_s": 23.07,
+   "type": "pop"
+  },
+  {
+   "t_s": 23.93,
+   "type": "pop"
+  },
+  {
+   "t_s": 25.48,
+   "type": "pop"
+  },
+  {
+   "t_s": 26.29,
+   "type": "foule",
+   "variante": "rires",
+   "gain_db": -6
+  },
+  {
+   "t_s": 27.19,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 27.66,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 27.86,
+   "type": "tampon"
+  },
+  {
+   "t_s": 29.13,
+   "type": "ding",
+   "hz": 1760
+  },
+  {
+   "t_s": 30.2,
+   "type": "pop"
+  },
+  {
+   "t_s": 32.09,
+   "type": "pop"
+  },
+  {
+   "t_s": 32.74,
+   "type": "ding"
+  },
+  {
+   "t_s": 33.2,
+   "type": "grincement"
+  },
+  {
+   "t_s": 36.2,
+   "type": "tampon"
+  },
+  {
+   "t_s": 36.98,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 37.45,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 37.68,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 37.91,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 38.11,
+   "type": "tampon"
+  },
+  {
+   "t_s": 39.24,
+   "type": "pop"
+  },
+  {
+   "t_s": 40.16,
+   "type": "pop"
+  },
+  {
+   "t_s": 41.16,
+   "type": "pop"
+  },
+  {
+   "t_s": 41.69,
+   "type": "tampon"
+  },
+  {
+   "t_s": 42.19,
+   "type": "tampon"
+  },
+  {
+   "t_s": 42.7,
+   "type": "tampon"
+  },
+  {
+   "t_s": 43.1,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 47.99,
+   "type": "pop"
+  },
+  {
+   "t_s": 50.95,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 51.2,
+   "type": "impact"
+  },
+  {
+   "t_s": 53.67,
+   "type": "impact"
+  },
+  {
+   "t_s": 54.47,
+   "type": "tampon"
+  },
+  {
+   "t_s": 55.19,
+   "type": "pop"
+  },
+  {
+   "t_s": 55.52,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 55.75,
+   "type": "pop"
+  },
+  {
+   "t_s": 56.08,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 56.3,
+   "type": "pop"
+  },
+  {
+   "t_s": 56.63,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 56.94,
+   "type": "pop"
+  },
+  {
+   "t_s": 57.27,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 57.6,
+   "type": "tictac"
+  },
+  {
+   "t_s": 60.71,
+   "type": "bip",
+   "duree_s": 0.14,
+   "gain_db": -6
+  },
+  {
+   "t_s": 60.97,
+   "type": "bip",
+   "duree_s": 0.14,
+   "gain_db": -6
+  },
+  {
+   "t_s": 61.23,
+   "type": "bip",
+   "duree_s": 0.14,
+   "gain_db": -6
+  },
+  {
+   "t_s": 61.49,
+   "type": "bip",
+   "duree_s": 0.14,
+   "gain_db": -6
+  },
+  {
+   "t_s": 61.75,
+   "type": "bip",
+   "duree_s": 0.14,
+   "gain_db": -6
+  },
+  {
+   "t_s": 63.94,
+   "type": "foule",
+   "variante": "oh"
+  },
+  {
+   "t_s": 65.11,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 65.79,
+   "type": "impact"
+  },
+  {
+   "t_s": 68.64,
+   "type": "pop"
+  },
+  {
+   "t_s": 69.28,
+   "type": "ding"
+  },
+  {
+   "t_s": 69.92,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 70.78,
+   "type": "foule",
+   "variante": "murmure",
+   "gain_db": -8
+  }
+ ]
+}

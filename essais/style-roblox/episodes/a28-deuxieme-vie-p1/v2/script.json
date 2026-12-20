@@ -1,0 +1,162 @@
+{
+ "titre": "La deuxième vie — partie 1",
+ "voix_commune": {
+  "narr": "sacha",
+  "aurel": {
+   "voix": "sacha",
+   "demi_tons": -2
+  },
+  "varen": {
+   "voix": "come"
+  },
+  "lina": {
+   "voix": "nina",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.15,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Le jour où je suis devenu roi, mon meilleur ami m'a planté une épée dans le dos."
+  ],
+  [
+   "aurel",
+   "Pardon, Kael."
+  ],
+  [
+   "narr",
+   "Puis j'ai ouvert les yeux. Dans mon lit. Trois ans plus tôt."
+  ],
+  [
+   "narr",
+   "Dans ce monde, à seize ans, un cristal te donne ton rang."
+  ],
+  [
+   "narr",
+   "Gris, rang F : tu descends aux mines."
+  ],
+  [
+   "narr",
+   "Bleu, rang B : l'armée te paie."
+  ],
+  [
+   "narr",
+   "Or, rang S : tu gardes le roi."
+  ],
+  [
+   "narr",
+   "La première fois, j'avais eu F."
+  ],
+  [
+   "narr",
+   "Et pendant que j'étais au fond de la mine, mon village a brûlé. Avec ma petite sœur dedans."
+  ],
+  [
+   "lina",
+   "Debout, Votre Majesté !"
+  ],
+  [
+   "narr",
+   "Lina. Vivante. Elle m'avait dessiné une couronne au charbon sur la joue."
+  ],
+  [
+   "narr",
+   "Mais la première fois… elle m'avait dessiné une épée."
+  ],
+  [
+   "narr",
+   "À la cérémonie, tout s'est passé comme la première fois."
+  ],
+  [
+   "narr",
+   "Aurel a posé la main. Or. Rang S. Toute la place a crié son nom."
+  ],
+  [
+   "narr",
+   "Varen, le fils du gouverneur. Le feu. Rang S."
+  ],
+  [
+   "narr",
+   "Puis moi. Le cristal est devenu gris."
+  ],
+  [
+   "varen",
+   "Rang F ! Prends ta pioche, le paysan."
+  ],
+  [
+   "narr",
+   "Mais cette fois, je connaissais une règle que tout le monde oublie."
+  ],
+  [
+   "narr",
+   "Un rang F peut défier n'importe qui. S'il gagne, il prend son rang."
+  ],
+  [
+   "narr",
+   "Personne n'avait jamais gagné."
+  ],
+  [
+   "narr",
+   "J'ai montré Varen du doigt."
+  ],
+  [
+   "varen",
+   "Toi ? Contre moi ?"
+  ],
+  [
+   "narr",
+   "Varen, je l'avais eu sous mes ordres pendant trois ans de guerre. Je connaissais tous ses coups."
+  ],
+  [
+   "narr",
+   "Première boule de feu : à gauche. Toujours à gauche. J'ai fait un pas à droite."
+  ],
+  [
+   "narr",
+   "La deuxième, il la lance en sautant. Je me suis baissé avant qu'il saute."
+  ],
+  [
+   "narr",
+   "Avant la troisième, il hésite. Une seconde. C'est tout ce qu'il me fallait."
+  ],
+  [
+   "narr",
+   "Un coup de balai. Celui de la boulangère. Varen dans la fontaine."
+  ],
+  [
+   "narr",
+   "Silence. Puis le cristal est devenu or. Et celui de Varen… gris."
+  ],
+  [
+   "narr",
+   "Lina hurlait plus fort que toute la place."
+  ],
+  [
+   "narr",
+   "Mais quelque chose clochait. La première fois, Aurel n'avait pas regardé ce duel. Il était déjà parti."
+  ],
+  [
+   "narr",
+   "Là, il était au premier rang. Et il n'avait pas l'air surpris. Pas du tout."
+  ],
+  [
+   "narr",
+   "Il s'est approché. Il m'a tendu la main."
+  ],
+  [
+   "aurel",
+   "Gauche, saut, hésitation. Bien joué, Majesté."
+  ],
+  [
+   "narr",
+   "Majesté. Dans cette vie, personne ne m'avait jamais appelé comme ça."
+  ],
+  [
+   "aurel",
+   "Toi aussi… tu te souviens ?"
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "titre": "Dans cette ville, les soirs de pleine lune, la lune descend regarder par les fenêtres.",
+  "texte_tiktok": "Dans cette ville, les soirs de pleine lune, la lune regarde par les fenêtres 🌕👁️ Tout le monde ferme ses volets… sauf Léo. Toi, tu fermerais les tiens ?\n\n#roblox #robloxstory #dansCetteVille #lune #humour",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 28.5
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/a14b-lune-anime (animé image par image à 30 i/s, studio/A14B.lua), 22/11/2026",
+  "publication": {
+    "buffer_post": "6b03e60424753fd6f6c4d4c0",
+    "prevue": "2026-11-23T09:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-cette-ville/2026-11-23-lune",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795417601/tiktok/dans-cette-ville/2026-11-23-lune.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-23T08:32:05.281Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7711281471616601377"
+  },
+  "statut": "publiée"
+}

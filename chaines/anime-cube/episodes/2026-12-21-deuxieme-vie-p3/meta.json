@@ -1,0 +1,25 @@
+{
+  "titre": "La deuxième vie — partie 3 : La nuit des cendres",
+  "serie": "La deuxième vie",
+  "source": "essais/style-roblox/out/t4/dv3/deuxieme-vie-p3-v3.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "rappel": false,
+  "texte_tiktok": "Partie 3 — La nuit des cendres 🔥\nPourquoi Lina devait mourir cette nuit, selon toi ? 👀\n#anime #animation #roblox #pouvoirs #histoire #fyp #pourtoi",
+  "musique": {
+    "fichier": "essais/style-roblox/episodes/a30-nuit-des-cendres/musique.wav",
+    "attribution": null,
+    "note": "musique originale composée en code (numpy), thème de la série repris de la partie 2 (dans l'esprit de « Numbers » de Temporex, sans aucun échantillon ni suite de notes reprise)"
+  },
+  "note": "Musique intégrée à la vidéo : publication automatique (rappel false), comme la partie 2. Sortie visée lun 21/12/2026 10 h (programmée par la Régie).",
+  "statut": "programmée",
+  "publication": {
+    "buffer_post": "6b27d00fcdca2b4c2a858f21",
+    "prevue": "2026-12-21T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-21-deuxieme-vie-p3",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797771275/tiktok/anime-cube/2026-12-21-deuxieme-vie-p3.mp4"
+    },
+    "statut": "programmée"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "titre": "Le chien qui a retrouvé la Coupe du monde volée",
+  "legende": "Scotland Yard cherche la Coupe du monde pendant une semaine… et c'est un colley qui la trouve en promenade 🐕🏆 Londres, mars 1966 : la Coupe Jules-Rimet disparaît d'une exposition de timbres, quatre mois avant le Mondial. Les voleurs laissent des timbres à trois millions. Sept jours plus tard, Pickles renifle un paquet de papier journal sous une haie. Son maître la rapporte au commissariat… et passe la nuit en interrogatoire. Et toi, tu aurais cru son histoire ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#football",
+    "#coupedumonde",
+    "#chien",
+    "#anecdote"
+  ],
+  "duree_s": 68.5,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "UN CHIEN A BATTU SCOTLAND YARD"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (en), « Pickles (dog) » et « FIFA World Cup Trophy » ; Mental Floss, « The Dog Who Saved the World Cup for England ». Personnages, décors et Coupe : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, colley en 3D, musique composée ; carton de promesse dès l'image 0 ; gabarit « le match »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af2b663223aa16048f2430e",
+    "prevue": "2026-11-10T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-10-chien-coupe-du-monde",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794291297/tiktok/fou-mais-vrai/2026-11-10-chien-coupe-du-monde.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-10T18:04:31.924Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7706604782781271328"
+  }
+}

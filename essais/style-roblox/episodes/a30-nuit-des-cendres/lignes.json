@@ -1,0 +1,219 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, la Bête des cendres se réveille tous les cent ans. Cette fois, elle était en avance. À cause de moi.",
+  "debut": 0.25,
+  "fin": 5.114
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "J'avais changé trop de choses. Varen aux mines. L'épée du fermier. Et le futur avait bougé.",
+  "debut": 5.494,
+  "fin": 9.689
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "À minuit, les cloches ont sonné. Le ciel du nord brûlait.",
+  "debut": 9.969,
+  "fin": 12.578
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Dans ma première vie, cette nuit-là, j'étais au fond de la mine. Au matin, il ne restait que des cendres. Et plus de Lina.",
+  "debut": 12.858,
+  "fin": 17.666
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Cette fois, j'étais là.",
+  "debut": 18.046,
+  "fin": 18.885
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "La Bête faisait la taille de la colline. Chaque pas mettait le feu aux toits.",
+  "debut": 19.365,
+  "fin": 22.485
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Les gardes ont fui. Les rangs S aussi.",
+  "debut": 22.765,
+  "fin": 24.667
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "J'ai caché Lina au fond du puits. Dans le seau.",
+  "debut": 25.047,
+  "fin": 27.092
+ },
+ {
+  "ligne": 8,
+  "qui": "kael",
+  "texte": "Tu ne sors pas. Quoi que tu entendes.",
+  "debut": 27.372,
+  "fin": 28.947
+ },
+ {
+  "ligne": 9,
+  "qui": "lina",
+  "texte": "Tu vas revenir ?",
+  "debut": 29.327,
+  "fin": 30.044
+ },
+ {
+  "ligne": 10,
+  "qui": "kael",
+  "texte": "Cette fois, oui.",
+  "debut": 30.424,
+  "fin": 31.066
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Je connaissais son point faible. Dans ma première vie, il m'avait coûté cent soldats.",
+  "debut": 31.646,
+  "fin": 34.98
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Sous la gorge. Une écaille qui ne brûle pas.",
+  "debut": 35.26,
+  "fin": 37.326
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Mais mon corps avait seize ans. Premier saut : trop court. Sa queue m'a envoyé dans un mur.",
+  "debut": 37.706,
+  "fin": 42.113
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Deuxième saut : je me suis accroché à sa patte. Ma manche a pris feu.",
+  "debut": 42.393,
+  "fin": 45.508
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Troisième : j'ai grimpé sur sa tête pendant qu'elle hurlait.",
+  "debut": 45.788,
+  "fin": 48.157
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "La gorge. L'écaille. L'épée du fermier. Jusqu'à la garde.",
+  "debut": 48.337,
+  "fin": 51.427
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "La Bête s'est effondrée sur la place. Tout le village a tremblé.",
+  "debut": 51.907,
+  "fin": 54.802
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Puis elle a ouvert un œil. Et elle m'a parlé.",
+  "debut": 55.382,
+  "fin": 57.194
+ },
+ {
+  "ligne": 19,
+  "qui": "bete",
+  "texte": "Encore toi.",
+  "debut": 57.674,
+  "fin": 58.328
+ },
+ {
+  "ligne": 20,
+  "qui": "bete",
+  "texte": "Combien de fois, cette fois ?",
+  "debut": 58.908,
+  "fin": 60.546
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Et son œil s'est éteint.",
+  "debut": 61.126,
+  "fin": 62.032
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "J'ai couru au puits. J'ai remonté le seau.",
+  "debut": 62.612,
+  "fin": 64.357
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Lina. Trempée, furieuse, une grenouille sur la tête. Vivante.",
+  "debut": 64.437,
+  "fin": 67.902
+ },
+ {
+  "ligne": 24,
+  "qui": "lina",
+  "texte": "T'as mis trop longtemps !",
+  "debut": 68.182,
+  "fin": 69.119
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Je l'ai serrée si fort qu'elle a râlé.",
+  "debut": 69.499,
+  "fin": 70.946
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Pour la première fois, ma sœur avait passé la nuit des cendres.",
+  "debut": 71.226,
+  "fin": 73.601
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Puis Aurel est arrivé en courant. Il a vu la Bête morte. Il a vu Lina dans mes bras.",
+  "debut": 74.281,
+  "fin": 77.949
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Et il est devenu tout blanc.",
+  "debut": 78.229,
+  "fin": 79.202
+ },
+ {
+  "ligne": 29,
+  "qui": "aurel",
+  "texte": "Qu'est-ce que tu as fait…",
+  "debut": 79.782,
+  "fin": 80.523
+ },
+ {
+  "ligne": 30,
+  "qui": "aurel",
+  "texte": "Elle devait mourir cette nuit.",
+  "debut": 81.103,
+  "fin": 82.111
+ }
+]

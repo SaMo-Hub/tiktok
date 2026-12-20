@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "jade",
+  "texte": "Dans ce monde, chaque enfant a un ami imaginaire.",
+  "debut": 0.25,
+  "fin": 2.158
+ },
+ {
+  "ligne": 1,
+  "qui": "jade",
+  "texte": "Il part le jour où tu n'y crois plus.",
+  "debut": 2.238,
+  "fin": 3.411
+ },
+ {
+  "ligne": 2,
+  "qui": "jade",
+  "texte": "Celui du boulanger est un croissant géant. Il l'aide à porter la farine.",
+  "debut": 3.891,
+  "fin": 6.666
+ },
+ {
+  "ligne": 3,
+  "qui": "jade",
+  "texte": "Celui du maire a soixante ans. Il est toujours là. Il vote à sa place.",
+  "debut": 7.046,
+  "fin": 10.157
+ },
+ {
+  "ligne": 4,
+  "qui": "jade",
+  "texte": "Celui de papi est un chien. Papi n'a jamais su qu'il était imaginaire.",
+  "debut": 10.737,
+  "fin": 13.561
+ },
+ {
+  "ligne": 5,
+  "qui": "jade",
+  "texte": "Le mien s'appelait Pipo. Bleu. Immense. Il sentait la barbe à papa.",
+  "debut": 14.141,
+  "fin": 17.703
+ },
+ {
+  "ligne": 6,
+  "qui": "jade",
+  "texte": "Pipo savait tout. Ma couleur préférée. Le nom de mon doudou. Ma peur du noir.",
+  "debut": 18.083,
+  "fin": 21.861
+ },
+ {
+  "ligne": 7,
+  "qui": "jade",
+  "texte": "Le soir, il chantait. Toujours la même chanson. Trois notes.",
+  "debut": 22.241,
+  "fin": 25.241
+ },
+ {
+  "ligne": 8,
+  "qui": "jade",
+  "texte": "Moi, c'est Jade. À huit ans, à l'école, on m'a dit que c'était un truc de bébé.",
+  "debut": 25.821,
+  "fin": 29.42
+ },
+ {
+  "ligne": 9,
+  "qui": "jade",
+  "texte": "Alors j'ai arrêté d'y croire.",
+  "debut": 29.8,
+  "fin": 30.766
+ },
+ {
+  "ligne": 10,
+  "qui": "jade",
+  "texte": "Et Pipo est parti. Sans dire au revoir.",
+  "debut": 31.346,
+  "fin": 33.136
+ },
+ {
+  "ligne": 11,
+  "qui": "jade",
+  "texte": "J'ai pleuré trois jours. Puis j'ai grandi.",
+  "debut": 33.916,
+  "fin": 35.668
+ },
+ {
+  "ligne": 12,
+  "qui": "jade",
+  "texte": "Un an plus tard, maman a eu un bébé. Clémence.",
+  "debut": 36.348,
+  "fin": 38.682
+ },
+ {
+  "ligne": 13,
+  "qui": "jade",
+  "texte": "Clémence était bizarre.",
+  "debut": 39.162,
+  "fin": 40.067
+ },
+ {
+  "ligne": 14,
+  "qui": "jade",
+  "texte": "À deux ans, elle connaissait ma couleur préférée.",
+  "debut": 40.547,
+  "fin": 42.248
+ },
+ {
+  "ligne": 15,
+  "qui": "jade",
+  "texte": "À trois ans, elle a appelé mon doudou par son nom. Je ne l'avais jamais dit à personne.",
+  "debut": 42.628,
+  "fin": 45.794
+ },
+ {
+  "ligne": 16,
+  "qui": "jade",
+  "texte": "À quatre ans, elle dormait la lumière allumée. Pour moi.",
+  "debut": 46.274,
+  "fin": 48.588
+ },
+ {
+  "ligne": 17,
+  "qui": "jade",
+  "texte": "Et le soir, elle chante.",
+  "debut": 49.168,
+  "fin": 50.293
+ },
+ {
+  "ligne": 18,
+  "qui": "jade",
+  "texte": "Trois notes. Toujours les mêmes.",
+  "debut": 50.773,
+  "fin": 52.235
+ },
+ {
+  "ligne": 19,
+  "qui": "jade",
+  "texte": "Hier, je lui ai demandé où elle avait appris.",
+  "debut": 53.115,
+  "fin": 54.761
+ },
+ {
+  "ligne": 20,
+  "qui": "clemence",
+  "texte": "C'est la chanson de Pipo.",
+  "debut": 54.841,
+  "fin": 56.119
+ },
+ {
+  "ligne": 21,
+  "qui": "jade",
+  "texte": "Pipo n'était pas parti.",
+  "debut": 57.099,
+  "fin": 57.95
+ },
+ {
+  "ligne": 22,
+  "qui": "jade",
+  "texte": "Il avait demandé à rester près de moi. Et pour rester, il fallait naître.",
+  "debut": 58.43,
+  "fin": 61.365
+ },
+ {
+  "ligne": 23,
+  "qui": "jade",
+  "texte": "Maintenant, il s'appelle Clémence.",
+  "debut": 62.045,
+  "fin": 63.598
+ },
+ {
+  "ligne": 24,
+  "qui": "jade",
+  "texte": "Et il ne sent plus du tout la barbe à papa.",
+  "debut": 64.378,
+  "fin": 65.639
+ }
+]

@@ -1,0 +1,762 @@
+{
+ "duree_s": 103.043,
+ "tonalite": "ré mineur",
+ "tempo": 96,
+ "graine": 37,
+ "sous_voix_lu": 21.5,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 103.043,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.0,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.6,
+   "gain_db": -15
+  },
+  {
+   "t_s": 2.196,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -11
+  },
+  {
+   "t_s": 3.024,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -14
+  },
+  {
+   "t_s": 3.774,
+   "type": "ding",
+   "hz": 1976,
+   "gain_db": -14
+  },
+  {
+   "t_s": 4.581,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -14
+  },
+  {
+   "t_s": 4.481,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/pigeon.wav",
+   "gain_db": -13
+  },
+  {
+   "t_s": 5.307,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 6.344,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/bzzt.wav",
+   "gain_db": -6
+  },
+  {
+   "t_s": 6.384,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 7.233,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.4,
+   "gain_db": -17
+  },
+  {
+   "t_s": 9.074,
+   "type": "pop",
+   "gain_db": -16
+  },
+  {
+   "t_s": 10.35,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.4,
+   "gain_db": -14
+  },
+  {
+   "t_s": 11.25,
+   "type": "bois",
+   "gain_db": -16
+  },
+  {
+   "t_s": 11.95,
+   "type": "bois",
+   "gain_db": -16
+  },
+  {
+   "t_s": 12.987,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 13.909,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/rires-foule.wav",
+   "duree_s": 2.2,
+   "gain_db": -5
+  },
+  {
+   "t_s": 14.842,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 16.517,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -8
+  },
+  {
+   "t_s": 16.517,
+   "type": "impact",
+   "gain_db": -12
+  },
+  {
+   "t_s": 17.775,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.0,
+   "gain_db": -12
+  },
+  {
+   "t_s": 19.753,
+   "type": "impact",
+   "gain_db": -7
+  },
+  {
+   "t_s": 19.793,
+   "type": "bois",
+   "gain_db": -6
+  },
+  {
+   "t_s": 19.853,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.9,
+   "gain_db": -13
+  },
+  {
+   "t_s": 20.383,
+   "type": "bip",
+   "gain_db": -14
+  },
+  {
+   "t_s": 20.783,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.0,
+   "gain_db": -12
+  },
+  {
+   "t_s": 21.798,
+   "type": "pop",
+   "gain_db": -14
+  },
+  {
+   "t_s": 22.258,
+   "type": "tictac",
+   "gain_db": -16
+  },
+  {
+   "t_s": 23.373,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -20
+  },
+  {
+   "t_s": 24.69,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.4,
+   "gain_db": -16
+  },
+  {
+   "t_s": 26.245,
+   "type": "coulisse",
+   "variante": "monte",
+   "gain_db": -11
+  },
+  {
+   "t_s": 26.395,
+   "type": "clochettes",
+   "gain_db": -12
+  },
+  {
+   "t_s": 28.349,
+   "type": "pop",
+   "hz": 420,
+   "gain_db": -14
+  },
+  {
+   "t_s": 28.799,
+   "type": "pop",
+   "hz": 380,
+   "gain_db": -14
+  },
+  {
+   "t_s": 29.249,
+   "type": "pop",
+   "hz": 340,
+   "gain_db": -14
+  },
+  {
+   "t_s": 30.807,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.4,
+   "gain_db": -17
+  },
+  {
+   "t_s": 31.861,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -8
+  },
+  {
+   "t_s": 31.861,
+   "type": "coulisse",
+   "variante": "monte",
+   "gain_db": -12
+  },
+  {
+   "t_s": 35.127,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -11
+  },
+  {
+   "t_s": 39.515,
+   "type": "pop",
+   "hz": 420,
+   "gain_db": -14
+  },
+  {
+   "t_s": 39.965,
+   "type": "pop",
+   "hz": 400,
+   "gain_db": -14
+  },
+  {
+   "t_s": 40.302,
+   "type": "raclement",
+   "duree_s": 0.6,
+   "gain_db": -16
+  },
+  {
+   "t_s": 40.552,
+   "type": "pop",
+   "hz": 450,
+   "gain_db": -12
+  },
+  {
+   "t_s": 41.688,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/buzzer.wav",
+   "gain_db": -6
+  },
+  {
+   "t_s": 42.917,
+   "type": "pop",
+   "hz": 380,
+   "gain_db": -16
+  },
+  {
+   "t_s": 44.285,
+   "type": "raclement",
+   "duree_s": 0.8,
+   "gain_db": -14
+  },
+  {
+   "t_s": 46.43,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -9
+  },
+  {
+   "t_s": 47.153,
+   "type": "coulisse",
+   "variante": "monte",
+   "gain_db": -9
+  },
+  {
+   "t_s": 47.203,
+   "type": "clochettes",
+   "gain_db": -8
+  },
+  {
+   "t_s": 48.471,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 48.821,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -13
+  },
+  {
+   "t_s": 49.071,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -13
+  },
+  {
+   "t_s": 50.396,
+   "type": "whoosh",
+   "gain_db": -11
+  },
+  {
+   "t_s": 50.496,
+   "type": "raclement",
+   "duree_s": 0.8,
+   "gain_db": -13
+  },
+  {
+   "t_s": 51.3,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -9
+  },
+  {
+   "t_s": 51.35,
+   "type": "pop",
+   "hz": 500,
+   "gain_db": -17
+  },
+  {
+   "t_s": 51.62,
+   "type": "pop",
+   "hz": 515,
+   "gain_db": -17
+  },
+  {
+   "t_s": 51.89,
+   "type": "pop",
+   "hz": 530,
+   "gain_db": -17
+  },
+  {
+   "t_s": 52.16,
+   "type": "pop",
+   "hz": 545,
+   "gain_db": -17
+  },
+  {
+   "t_s": 52.43,
+   "type": "pop",
+   "hz": 560,
+   "gain_db": -17
+  },
+  {
+   "t_s": 52.7,
+   "type": "pop",
+   "hz": 575,
+   "gain_db": -17
+  },
+  {
+   "t_s": 52.97,
+   "type": "pop",
+   "hz": 590,
+   "gain_db": -17
+  },
+  {
+   "t_s": 53.24,
+   "type": "pop",
+   "hz": 605,
+   "gain_db": -17
+  },
+  {
+   "t_s": 53.51,
+   "type": "pop",
+   "hz": 620,
+   "gain_db": -17
+  },
+  {
+   "t_s": 53.78,
+   "type": "pop",
+   "hz": 635,
+   "gain_db": -17
+  },
+  {
+   "t_s": 51.75,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/pigeon.wav",
+   "gain_db": -15
+  },
+  {
+   "t_s": 52.85,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/pigeon.wav",
+   "gain_db": -16
+  },
+  {
+   "t_s": 54.674,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/pigeon.wav",
+   "gain_db": -11
+  },
+  {
+   "t_s": 54.844,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/tac.wav",
+   "gain_db": -9
+  },
+  {
+   "t_s": 54.874,
+   "type": "impact",
+   "gain_db": -15
+  },
+  {
+   "t_s": 55.274,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -10
+  },
+  {
+   "t_s": 55.541,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -9
+  },
+  {
+   "t_s": 55.791,
+   "type": "tictac",
+   "gain_db": -15
+  },
+  {
+   "t_s": 57.591,
+   "type": "bip",
+   "gain_db": -13
+  },
+  {
+   "t_s": 58.292,
+   "type": "coulisse",
+   "variante": "monte",
+   "gain_db": -11
+  },
+  {
+   "t_s": 58.342,
+   "type": "clochettes",
+   "gain_db": -12
+  },
+  {
+   "t_s": 59.699,
+   "type": "grincement",
+   "gain_db": -9
+  },
+  {
+   "t_s": 60.349,
+   "type": "grincement",
+   "gain_db": -11
+  },
+  {
+   "t_s": 60.699,
+   "type": "impact",
+   "gain_db": -13
+  },
+  {
+   "t_s": 61.668,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.1,
+   "gain_db": -11
+  },
+  {
+   "t_s": 62.018,
+   "type": "bois",
+   "gain_db": -12
+  },
+  {
+   "t_s": 62.238,
+   "type": "bois",
+   "gain_db": -12
+  },
+  {
+   "t_s": 62.458,
+   "type": "bois",
+   "gain_db": -13
+  },
+  {
+   "t_s": 63.566,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/mouche.wav",
+   "gain_db": -9
+  },
+  {
+   "t_s": 64.526,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/tac.wav",
+   "gain_db": -8
+  },
+  {
+   "t_s": 64.566,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.9,
+   "gain_db": -14
+  },
+  {
+   "t_s": 65.553,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/bzzt.wav",
+   "gain_db": -15
+  },
+  {
+   "t_s": 65.403,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.8,
+   "gain_db": -17
+  },
+  {
+   "t_s": 68.751,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 68.901,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 69.351,
+   "type": "chute",
+   "gain_db": -12
+  },
+  {
+   "t_s": 69.701,
+   "type": "verre",
+   "gain_db": -12
+  },
+  {
+   "t_s": 70.001,
+   "type": "chute",
+   "gain_db": -13
+  },
+  {
+   "t_s": 69.101,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.0,
+   "gain_db": -11
+  },
+  {
+   "t_s": 72.908,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 74.454,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 75.524,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -9
+  },
+  {
+   "t_s": 75.674,
+   "type": "bip",
+   "gain_db": -12
+  },
+  {
+   "t_s": 76.024,
+   "type": "bip",
+   "gain_db": -12
+  },
+  {
+   "t_s": 76.374,
+   "type": "bip",
+   "gain_db": -12
+  },
+  {
+   "t_s": 76.474,
+   "type": "whoosh",
+   "gain_db": -11
+  },
+  {
+   "t_s": 76.874,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 77.424,
+   "type": "pop",
+   "hz": 200,
+   "gain_db": -12
+  },
+  {
+   "t_s": 79.822,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/clang.wav",
+   "gain_db": -3
+  },
+  {
+   "t_s": 79.842,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/onde_grave.wav",
+   "gain_db": -5
+  },
+  {
+   "t_s": 79.842,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 79.922,
+   "type": "chute",
+   "gain_db": -10
+  },
+  {
+   "t_s": 79.962,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.2,
+   "gain_db": -8
+  },
+  {
+   "t_s": 82.386,
+   "type": "tremble",
+   "gain_db": -17
+  },
+  {
+   "t_s": 85.805,
+   "type": "pop",
+   "hz": 400,
+   "gain_db": -14
+  },
+  {
+   "t_s": 86.515,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.4,
+   "gain_db": -13
+  },
+  {
+   "t_s": 88.553,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 88.618,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 88.683,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 88.748,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 88.813,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 88.878,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 88.943,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 89.008,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 89.073,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 89.418,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/bzzt.wav",
+   "gain_db": -6
+  },
+  {
+   "t_s": 90.086,
+   "type": "bip",
+   "gain_db": -10
+  },
+  {
+   "t_s": 89.536,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/bzzt.wav",
+   "gain_db": -10
+  },
+  {
+   "t_s": 93.395,
+   "type": "bip",
+   "gain_db": -8
+  },
+  {
+   "t_s": 95.45,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/clang.wav",
+   "gain_db": -5
+  },
+  {
+   "t_s": 95.67,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/clang_rebond.wav",
+   "gain_db": -10
+  },
+  {
+   "t_s": 95.87,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/clang_rebond.wav",
+   "gain_db": -17
+  },
+  {
+   "t_s": 95.45,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/onde_grave.wav",
+   "gain_db": -12
+  },
+  {
+   "t_s": 97.775,
+   "type": "raclement",
+   "duree_s": 0.6,
+   "gain_db": -16
+  },
+  {
+   "t_s": 101.668,
+   "type": "fichier",
+   "fichier": "episodes/a37-systeme-p1/sfx/bzzt.wav",
+   "gain_db": -4
+  },
+  {
+   "t_s": 102.623,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -11
+  }
+ ]
+}

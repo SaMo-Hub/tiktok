@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tu doublais de taille toutes les heures ?",
+  "texte_tiktok": "Et si tu doublais de taille toutes les heures ? 1,75 m à 7 h, 56 m à midi, la Station spatiale devant les yeux à 1 h du matin… et ta mère qui te trouve encore trop maigre 📏 Tu tiendrais jusqu'à quelle heure, toi ?\n\n#etsitoi #etsi #superpouvoir #geant #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; réplique de la mère : fr-FR-DeniseNeural",
+  "duree_s": 68.2,
+  "couverture": {
+    "image_s": 1.3,
+    "texte": "7 000 KM DE HAUT"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af54fd2bc9f3773a1c2b4f0",
+    "prevue": "2026-11-12T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-12-doubler-de-taille",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794461647/tiktok/et-si-toi/2026-11-12-doubler-de-taille.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-12T18:05:16.176Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7707347055529708832"
+  },
+  "pret_a_publier": true
+}

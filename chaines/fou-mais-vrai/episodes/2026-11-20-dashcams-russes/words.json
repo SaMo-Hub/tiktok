@@ -1,0 +1,1424 @@
+[
+ {
+  "text": "Une",
+  "start": 0.08,
+  "end": 0.2,
+  "line": 0
+ },
+ {
+  "text": "météorite",
+  "start": 0.22,
+  "end": 0.78,
+  "line": 0
+ },
+ {
+  "text": "a",
+  "start": 0.9,
+  "end": 0.92,
+  "line": 0
+ },
+ {
+  "text": "été",
+  "start": 1.0,
+  "end": 1.14,
+  "line": 0
+ },
+ {
+  "text": "filmée",
+  "start": 1.22,
+  "end": 1.56,
+  "line": 0
+ },
+ {
+  "text": "grâce",
+  "start": 1.62,
+  "end": 1.941,
+  "line": 0
+ },
+ {
+  "text": "à",
+  "start": 2.021,
+  "end": 2.041,
+  "line": 0
+ },
+ {
+  "text": "des",
+  "start": 2.081,
+  "end": 2.201,
+  "line": 0
+ },
+ {
+  "text": "arnaqueurs.",
+  "start": 2.261,
+  "end": 2.781,
+  "line": 0
+ },
+ {
+  "text": "Pour",
+  "start": 3.001,
+  "end": 3.141,
+  "line": 1
+ },
+ {
+  "text": "comprendre,",
+  "start": 3.181,
+  "end": 3.701,
+  "line": 1
+ },
+ {
+  "text": "monte",
+  "start": 3.821,
+  "end": 4.121,
+  "line": 1
+ },
+ {
+  "text": "dans",
+  "start": 4.181,
+  "end": 4.321,
+  "line": 1
+ },
+ {
+  "text": "une",
+  "start": 4.361,
+  "end": 4.461,
+  "line": 1
+ },
+ {
+  "text": "voiture",
+  "start": 4.481,
+  "end": 4.821,
+  "line": 1
+ },
+ {
+  "text": "russe.",
+  "start": 4.881,
+  "end": 5.182,
+  "line": 1
+ },
+ {
+  "text": "Tu",
+  "start": 5.402,
+  "end": 5.482,
+  "line": 2
+ },
+ {
+  "text": "roules",
+  "start": 5.562,
+  "end": 5.782,
+  "line": 2
+ },
+ {
+  "text": "tranquille,",
+  "start": 5.782,
+  "end": 6.302,
+  "line": 2
+ },
+ {
+  "text": "et",
+  "start": 6.422,
+  "end": 6.482,
+  "line": 2
+ },
+ {
+  "text": "d'un",
+  "start": 6.502,
+  "end": 6.662,
+  "line": 2
+ },
+ {
+  "text": "coup,",
+  "start": 6.702,
+  "end": 6.902,
+  "line": 2
+ },
+ {
+  "text": "un",
+  "start": 7.022,
+  "end": 7.102,
+  "line": 2
+ },
+ {
+  "text": "piéton",
+  "start": 7.162,
+  "end": 7.522,
+  "line": 2
+ },
+ {
+  "text": "se",
+  "start": 7.602,
+  "end": 7.682,
+  "line": 2
+ },
+ {
+  "text": "jette",
+  "start": 7.742,
+  "end": 7.942,
+  "line": 2
+ },
+ {
+  "text": "sur",
+  "start": 7.962,
+  "end": 8.063,
+  "line": 2
+ },
+ {
+  "text": "ton",
+  "start": 8.103,
+  "end": 8.203,
+  "line": 2
+ },
+ {
+  "text": "capot.",
+  "start": 8.243,
+  "end": 8.563,
+  "line": 2
+ },
+ {
+  "text": "Il",
+  "start": 8.783,
+  "end": 8.883,
+  "line": 3
+ },
+ {
+  "text": "hurle,",
+  "start": 9.023,
+  "end": 9.323,
+  "line": 3
+ },
+ {
+  "text": "il",
+  "start": 9.443,
+  "end": 9.503,
+  "line": 3
+ },
+ {
+  "text": "se",
+  "start": 9.563,
+  "end": 9.623,
+  "line": 3
+ },
+ {
+  "text": "tient",
+  "start": 9.683,
+  "end": 9.863,
+  "line": 3
+ },
+ {
+  "text": "la",
+  "start": 9.883,
+  "end": 9.943,
+  "line": 3
+ },
+ {
+  "text": "jambe,",
+  "start": 9.983,
+  "end": 10.263,
+  "line": 3
+ },
+ {
+  "text": "et",
+  "start": 10.383,
+  "end": 10.423,
+  "line": 3
+ },
+ {
+  "text": "des",
+  "start": 10.443,
+  "end": 10.563,
+  "line": 3
+ },
+ {
+  "text": "témoins",
+  "start": 10.583,
+  "end": 10.903,
+  "line": 3
+ },
+ {
+  "text": "sortent",
+  "start": 10.963,
+  "end": 11.264,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 11.264,
+  "end": 11.324,
+  "line": 3
+ },
+ {
+  "text": "nulle",
+  "start": 11.364,
+  "end": 11.524,
+  "line": 3
+ },
+ {
+  "text": "part.",
+  "start": 11.564,
+  "end": 11.844,
+  "line": 3
+ },
+ {
+  "text": "Tous",
+  "start": 12.064,
+  "end": 12.244,
+  "line": 4
+ },
+ {
+  "text": "jurent",
+  "start": 12.304,
+  "end": 12.584,
+  "line": 4
+ },
+ {
+  "text": "que",
+  "start": 12.584,
+  "end": 12.664,
+  "line": 4
+ },
+ {
+  "text": "c'est",
+  "start": 12.704,
+  "end": 12.864,
+  "line": 4
+ },
+ {
+  "text": "toi",
+  "start": 12.884,
+  "end": 12.984,
+  "line": 4
+ },
+ {
+  "text": "qui",
+  "start": 13.044,
+  "end": 13.144,
+  "line": 4
+ },
+ {
+  "text": "l'as",
+  "start": 13.164,
+  "end": 13.264,
+  "line": 4
+ },
+ {
+  "text": "renversé.",
+  "start": 13.304,
+  "end": 13.704,
+  "line": 4
+ },
+ {
+  "text": "Mais",
+  "start": 13.924,
+  "end": 14.044,
+  "line": 5
+ },
+ {
+  "text": "en",
+  "start": 14.084,
+  "end": 14.144,
+  "line": 5
+ },
+ {
+  "text": "Russie,",
+  "start": 14.184,
+  "end": 14.565,
+  "line": 5
+ },
+ {
+  "text": "quand",
+  "start": 14.685,
+  "end": 14.845,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 14.885,
+  "end": 14.965,
+  "line": 5
+ },
+ {
+  "text": "piéton",
+  "start": 14.985,
+  "end": 15.305,
+  "line": 5
+ },
+ {
+  "text": "est",
+  "start": 15.365,
+  "end": 15.445,
+  "line": 5
+ },
+ {
+  "text": "blessé,",
+  "start": 15.465,
+  "end": 15.845,
+  "line": 5
+ },
+ {
+  "text": "c'est",
+  "start": 15.965,
+  "end": 16.125,
+  "line": 5
+ },
+ {
+  "text": "presque",
+  "start": 16.125,
+  "end": 16.425,
+  "line": 5
+ },
+ {
+  "text": "toujours",
+  "start": 16.525,
+  "end": 16.905,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 16.945,
+  "end": 17.005,
+  "line": 5
+ },
+ {
+  "text": "conducteur",
+  "start": 17.065,
+  "end": 17.546,
+  "line": 5
+ },
+ {
+  "text": "qui",
+  "start": 17.606,
+  "end": 17.686,
+  "line": 5
+ },
+ {
+  "text": "paie.",
+  "start": 17.786,
+  "end": 17.946,
+  "line": 5
+ },
+ {
+  "text": "Donc",
+  "start": 18.166,
+  "end": 18.346,
+  "line": 6
+ },
+ {
+  "text": "tu",
+  "start": 18.406,
+  "end": 18.486,
+  "line": 6
+ },
+ {
+  "text": "paies,",
+  "start": 18.606,
+  "end": 18.806,
+  "line": 6
+ },
+ {
+  "text": "sur",
+  "start": 18.926,
+  "end": 19.066,
+  "line": 6
+ },
+ {
+  "text": "place,",
+  "start": 19.126,
+  "end": 19.526,
+  "line": 6
+ },
+ {
+  "text": "en",
+  "start": 19.646,
+  "end": 19.726,
+  "line": 6
+ },
+ {
+  "text": "liquide.",
+  "start": 19.746,
+  "end": 20.206,
+  "line": 6
+ },
+ {
+  "text": "Et",
+  "start": 20.426,
+  "end": 20.486,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 20.526,
+  "end": 20.586,
+  "line": 7
+ },
+ {
+  "text": "police",
+  "start": 20.646,
+  "end": 20.966,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 20.986,
+  "end": 21.026,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 21.066,
+  "end": 21.146,
+  "line": 7
+ },
+ {
+  "text": "route ?",
+  "start": 21.206,
+  "end": 21.486,
+  "line": 7
+ },
+ {
+  "text": "Elle",
+  "start": 21.666,
+  "end": 21.786,
+  "line": 7
+ },
+ {
+  "text": "est",
+  "start": 21.826,
+  "end": 21.906,
+  "line": 7
+ },
+ {
+  "text": "connue",
+  "start": 21.926,
+  "end": 22.246,
+  "line": 7
+ },
+ {
+  "text": "pour",
+  "start": 22.286,
+  "end": 22.406,
+  "line": 7
+ },
+ {
+  "text": "ses",
+  "start": 22.466,
+  "end": 22.566,
+  "line": 7
+ },
+ {
+  "text": "pots-de-vin.",
+  "start": 22.606,
+  "end": 22.986,
+  "line": 7
+ },
+ {
+  "text": "Au",
+  "start": 23.206,
+  "end": 23.266,
+  "line": 8
+ },
+ {
+  "text": "tribunal,",
+  "start": 23.306,
+  "end": 23.787,
+  "line": 8
+ },
+ {
+  "text": "ta",
+  "start": 23.907,
+  "end": 23.987,
+  "line": 8
+ },
+ {
+  "text": "parole",
+  "start": 24.067,
+  "end": 24.427,
+  "line": 8
+ },
+ {
+  "text": "contre",
+  "start": 24.467,
+  "end": 24.707,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 24.767,
+  "end": 24.827,
+  "line": 8
+ },
+ {
+  "text": "leur",
+  "start": 24.907,
+  "end": 25.147,
+  "line": 8
+ },
+ {
+  "text": "ne",
+  "start": 25.247,
+  "end": 25.307,
+  "line": 8
+ },
+ {
+  "text": "vaut",
+  "start": 25.367,
+  "end": 25.527,
+  "line": 8
+ },
+ {
+  "text": "rien.",
+  "start": 25.587,
+  "end": 25.807,
+  "line": 8
+ },
+ {
+  "text": "Alors",
+  "start": 26.027,
+  "end": 26.307,
+  "line": 9
+ },
+ {
+  "text": "en",
+  "start": 26.347,
+  "end": 26.407,
+  "line": 9
+ },
+ {
+  "text": "2009,",
+  "start": 26.447,
+  "end": 26.948,
+  "line": 9
+ },
+ {
+  "text": "un",
+  "start": 27.068,
+  "end": 27.148,
+  "line": 9
+ },
+ {
+  "text": "règlement",
+  "start": 27.188,
+  "end": 27.608,
+  "line": 9
+ },
+ {
+  "text": "autorise",
+  "start": 27.728,
+  "end": 28.168,
+  "line": 9
+ },
+ {
+  "text": "noir",
+  "start": 28.208,
+  "end": 28.428,
+  "line": 9
+ },
+ {
+  "text": "sur",
+  "start": 28.508,
+  "end": 28.648,
+  "line": 9
+ },
+ {
+  "text": "blanc",
+  "start": 28.708,
+  "end": 28.948,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 28.988,
+  "end": 29.088,
+  "line": 9
+ },
+ {
+  "text": "caméras",
+  "start": 29.108,
+  "end": 29.508,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 29.528,
+  "end": 29.568,
+  "line": 9
+ },
+ {
+  "text": "tableau",
+  "start": 29.628,
+  "end": 29.888,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 29.928,
+  "end": 29.988,
+  "line": 9
+ },
+ {
+  "text": "bord.",
+  "start": 30.028,
+  "end": 30.329,
+  "line": 9
+ },
+ {
+  "text": "En",
+  "start": 30.549,
+  "end": 30.629,
+  "line": 10
+ },
+ {
+  "text": "2012,",
+  "start": 30.729,
+  "end": 31.509,
+  "line": 10
+ },
+ {
+  "text": "il",
+  "start": 31.629,
+  "end": 31.689,
+  "line": 10
+ },
+ {
+  "text": "s'en",
+  "start": 31.789,
+  "end": 31.929,
+  "line": 10
+ },
+ {
+  "text": "vend",
+  "start": 31.969,
+  "end": 32.149,
+  "line": 10
+ },
+ {
+  "text": "plus",
+  "start": 32.229,
+  "end": 32.429,
+  "line": 10
+ },
+ {
+  "text": "d'un",
+  "start": 32.529,
+  "end": 32.729,
+  "line": 10
+ },
+ {
+  "text": "million",
+  "start": 32.769,
+  "end": 33.129,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 33.189,
+  "end": 33.229,
+  "line": 10
+ },
+ {
+  "text": "demi.",
+  "start": 33.249,
+  "end": 33.409,
+  "line": 10
+ },
+ {
+  "text": "En",
+  "start": 33.629,
+  "end": 33.709,
+  "line": 11
+ },
+ {
+  "text": "fait,",
+  "start": 33.789,
+  "end": 33.989,
+  "line": 11
+ },
+ {
+  "text": "ce",
+  "start": 34.109,
+  "end": 34.189,
+  "line": 11
+ },
+ {
+  "text": "n'est",
+  "start": 34.209,
+  "end": 34.369,
+  "line": 11
+ },
+ {
+  "text": "pas",
+  "start": 34.409,
+  "end": 34.569,
+  "line": 11
+ },
+ {
+  "text": "une",
+  "start": 34.609,
+  "end": 34.729,
+  "line": 11
+ },
+ {
+  "text": "caméra :",
+  "start": 34.749,
+  "end": 35.109,
+  "line": 11
+ },
+ {
+  "text": "c'est",
+  "start": 35.229,
+  "end": 35.389,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 35.449,
+  "end": 35.529,
+  "line": 11
+ },
+ {
+  "text": "témoin",
+  "start": 35.569,
+  "end": 35.909,
+  "line": 11
+ },
+ {
+  "text": "qui",
+  "start": 35.969,
+  "end": 36.049,
+  "line": 11
+ },
+ {
+  "text": "ne",
+  "start": 36.109,
+  "end": 36.169,
+  "line": 11
+ },
+ {
+  "text": "ment",
+  "start": 36.229,
+  "end": 36.39,
+  "line": 11
+ },
+ {
+  "text": "jamais.",
+  "start": 36.47,
+  "end": 36.75,
+  "line": 11
+ },
+ {
+  "text": "C'est",
+  "start": 36.97,
+  "end": 37.13,
+  "line": 12
+ },
+ {
+  "text": "comme",
+  "start": 37.15,
+  "end": 37.31,
+  "line": 12
+ },
+ {
+  "text": "un",
+  "start": 37.35,
+  "end": 37.43,
+  "line": 12
+ },
+ {
+  "text": "ticket",
+  "start": 37.45,
+  "end": 37.71,
+  "line": 12
+ },
+ {
+  "text": "de",
+  "start": 37.73,
+  "end": 37.77,
+  "line": 12
+ },
+ {
+  "text": "caisse :",
+  "start": 37.83,
+  "end": 38.15,
+  "line": 12
+ },
+ {
+  "text": "sans",
+  "start": 38.27,
+  "end": 38.45,
+  "line": 12
+ },
+ {
+  "text": "lui,",
+  "start": 38.49,
+  "end": 38.63,
+  "line": 12
+ },
+ {
+  "text": "impossible",
+  "start": 38.75,
+  "end": 39.29,
+  "line": 12
+ },
+ {
+  "text": "de",
+  "start": 39.311,
+  "end": 39.371,
+  "line": 12
+ },
+ {
+  "text": "prouver",
+  "start": 39.451,
+  "end": 39.731,
+  "line": 12
+ },
+ {
+  "text": "que",
+  "start": 39.751,
+  "end": 39.831,
+  "line": 12
+ },
+ {
+  "text": "tu",
+  "start": 39.891,
+  "end": 39.971,
+  "line": 12
+ },
+ {
+  "text": "as",
+  "start": 40.031,
+  "end": 40.091,
+  "line": 12
+ },
+ {
+  "text": "payé.",
+  "start": 40.131,
+  "end": 40.371,
+  "line": 12
+ },
+ {
+  "text": "Et",
+  "start": 40.591,
+  "end": 40.651,
+  "line": 13
+ },
+ {
+  "text": "les",
+  "start": 40.691,
+  "end": 40.811,
+  "line": 13
+ },
+ {
+  "text": "faux",
+  "start": 40.851,
+  "end": 41.011,
+  "line": 13
+ },
+ {
+  "text": "piétons",
+  "start": 41.051,
+  "end": 41.411,
+  "line": 13
+ },
+ {
+  "text": "finissent",
+  "start": 41.451,
+  "end": 41.851,
+  "line": 13
+ },
+ {
+  "text": "en",
+  "start": 41.871,
+  "end": 41.931,
+  "line": 13
+ },
+ {
+  "text": "vedettes",
+  "start": 41.971,
+  "end": 42.331,
+  "line": 13
+ },
+ {
+  "text": "sur",
+  "start": 42.351,
+  "end": 42.471,
+  "line": 13
+ },
+ {
+  "text": "Internet.",
+  "start": 42.511,
+  "end": 42.972,
+  "line": 13
+ },
+ {
+  "text": "Alors",
+  "start": 43.192,
+  "end": 43.452,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 43.492,
+  "end": 43.552,
+  "line": 14
+ },
+ {
+  "text": "15",
+  "start": 43.612,
+  "end": 43.852,
+  "line": 14
+ },
+ {
+  "text": "février",
+  "start": 43.872,
+  "end": 44.272,
+  "line": 14
+ },
+ {
+  "text": "2013,",
+  "start": 44.312,
+  "end": 44.952,
+  "line": 14
+ },
+ {
+  "text": "quand",
+  "start": 45.072,
+  "end": 45.212,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 45.232,
+  "end": 45.292,
+  "line": 14
+ },
+ {
+  "text": "ciel",
+  "start": 45.372,
+  "end": 45.592,
+  "line": 14
+ },
+ {
+  "text": "s'allume",
+  "start": 45.692,
+  "end": 46.012,
+  "line": 14
+ },
+ {
+  "text": "au-dessus",
+  "start": 46.092,
+  "end": 46.473,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 46.493,
+  "end": 46.553,
+  "line": 14
+ },
+ {
+  "text": "Tcheliabinsk,",
+  "start": 46.593,
+  "end": 47.273,
+  "line": 14
+ },
+ {
+  "text": "les",
+  "start": 47.393,
+  "end": 47.493,
+  "line": 14
+ },
+ {
+  "text": "caméras",
+  "start": 47.533,
+  "end": 47.973,
+  "line": 14
+ },
+ {
+  "text": "tournent",
+  "start": 47.993,
+  "end": 48.313,
+  "line": 14
+ },
+ {
+  "text": "déjà.",
+  "start": 48.333,
+  "end": 48.533,
+  "line": 14
+ },
+ {
+  "text": "Une",
+  "start": 48.753,
+  "end": 48.893,
+  "line": 15
+ },
+ {
+  "text": "pierre",
+  "start": 48.933,
+  "end": 49.293,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 49.334,
+  "end": 49.414,
+  "line": 15
+ },
+ {
+  "text": "vingt",
+  "start": 49.514,
+  "end": 49.734,
+  "line": 15
+ },
+ {
+  "text": "mètres",
+  "start": 49.754,
+  "end": 50.034,
+  "line": 15
+ },
+ {
+  "text": "explose",
+  "start": 50.114,
+  "end": 50.554,
+  "line": 15
+ },
+ {
+  "text": "à",
+  "start": 50.614,
+  "end": 50.634,
+  "line": 15
+ },
+ {
+  "text": "trente",
+  "start": 50.734,
+  "end": 50.974,
+  "line": 15
+ },
+ {
+  "text": "kilomètres",
+  "start": 51.014,
+  "end": 51.494,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 51.514,
+  "end": 51.574,
+  "line": 15
+ },
+ {
+  "text": "haut :",
+  "start": 51.634,
+  "end": 51.794,
+  "line": 15
+ },
+ {
+  "text": "trente",
+  "start": 51.914,
+  "end": 52.194,
+  "line": 15
+ },
+ {
+  "text": "fois",
+  "start": 52.234,
+  "end": 52.434,
+  "line": 15
+ },
+ {
+  "text": "Hiroshima.",
+  "start": 52.574,
+  "end": 53.095,
+  "line": 15
+ },
+ {
+  "text": "Bonne",
+  "start": 53.315,
+  "end": 53.515,
+  "line": 16
+ },
+ {
+  "text": "nouvelle :",
+  "start": 53.535,
+  "end": 53.915,
+  "line": 16
+ },
+ {
+  "text": "elle",
+  "start": 54.035,
+  "end": 54.175,
+  "line": 16
+ },
+ {
+  "text": "explose",
+  "start": 54.215,
+  "end": 54.675,
+  "line": 16
+ },
+ {
+  "text": "en",
+  "start": 54.735,
+  "end": 54.795,
+  "line": 16
+ },
+ {
+  "text": "l'air.",
+  "start": 54.835,
+  "end": 55.075,
+  "line": 16
+ },
+ {
+  "text": "Mauvaise",
+  "start": 55.255,
+  "end": 55.636,
+  "line": 16
+ },
+ {
+  "text": "nouvelle :",
+  "start": 55.676,
+  "end": 56.056,
+  "line": 16
+ },
+ {
+  "text": "l'onde",
+  "start": 56.176,
+  "end": 56.416,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 56.436,
+  "end": 56.496,
+  "line": 16
+ },
+ {
+  "text": "choc",
+  "start": 56.596,
+  "end": 56.796,
+  "line": 16
+ },
+ {
+  "text": "arrive",
+  "start": 56.936,
+  "end": 57.176,
+  "line": 16
+ },
+ {
+  "text": "deux",
+  "start": 57.256,
+  "end": 57.376,
+  "line": 16
+ },
+ {
+  "text": "minutes",
+  "start": 57.396,
+  "end": 57.656,
+  "line": 16
+ },
+ {
+  "text": "après,",
+  "start": 57.676,
+  "end": 57.936,
+  "line": 16
+ },
+ {
+  "text": "et",
+  "start": 58.056,
+  "end": 58.136,
+  "line": 16
+ },
+ {
+  "text": "souffle",
+  "start": 58.216,
+  "end": 58.476,
+  "line": 16
+ },
+ {
+  "text": "les",
+  "start": 58.536,
+  "end": 58.636,
+  "line": 16
+ },
+ {
+  "text": "vitres.",
+  "start": 58.636,
+  "end": 58.917,
+  "line": 16
+ },
+ {
+  "text": "Près",
+  "start": 59.137,
+  "end": 59.317,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 59.357,
+  "end": 59.417,
+  "line": 17
+ },
+ {
+  "text": "mille",
+  "start": 59.557,
+  "end": 59.797,
+  "line": 17
+ },
+ {
+  "text": "cinq",
+  "start": 59.897,
+  "end": 60.097,
+  "line": 17
+ },
+ {
+  "text": "cents",
+  "start": 60.197,
+  "end": 60.357,
+  "line": 17
+ },
+ {
+  "text": "blessés,",
+  "start": 60.357,
+  "end": 60.817,
+  "line": 17
+ },
+ {
+  "text": "surtout",
+  "start": 60.937,
+  "end": 61.277,
+  "line": 17
+ },
+ {
+  "text": "par",
+  "start": 61.297,
+  "end": 61.417,
+  "line": 17
+ },
+ {
+  "text": "du",
+  "start": 61.457,
+  "end": 61.517,
+  "line": 17
+ },
+ {
+  "text": "verre.",
+  "start": 61.577,
+  "end": 61.837,
+  "line": 17
+ },
+ {
+  "text": "Grâce",
+  "start": 62.057,
+  "end": 62.337,
+  "line": 18
+ },
+ {
+  "text": "aux",
+  "start": 62.377,
+  "end": 62.437,
+  "line": 18
+ },
+ {
+  "text": "vidéos",
+  "start": 62.457,
+  "end": 62.737,
+  "line": 18
+ },
+ {
+  "text": "des",
+  "start": 62.737,
+  "end": 62.837,
+  "line": 18
+ },
+ {
+  "text": "voitures,",
+  "start": 62.837,
+  "end": 63.297,
+  "line": 18
+ },
+ {
+  "text": "les",
+  "start": 63.417,
+  "end": 63.517,
+  "line": 18
+ },
+ {
+  "text": "scientifiques",
+  "start": 63.537,
+  "end": 64.097,
+  "line": 18
+ },
+ {
+  "text": "retracent",
+  "start": 64.117,
+  "end": 64.517,
+  "line": 18
+ },
+ {
+  "text": "toute",
+  "start": 64.537,
+  "end": 64.697,
+  "line": 18
+ },
+ {
+  "text": "sa",
+  "start": 64.717,
+  "end": 64.777,
+  "line": 18
+ },
+ {
+  "text": "trajectoire.",
+  "start": 64.837,
+  "end": 65.417,
+  "line": 18
+ },
+ {
+  "text": "Toutes",
+  "start": 65.637,
+  "end": 65.897,
+  "line": 19
+ },
+ {
+  "text": "ces",
+  "start": 65.917,
+  "end": 66.077,
+  "line": 19
+ },
+ {
+  "text": "images,",
+  "start": 66.137,
+  "end": 66.557,
+  "line": 19
+ },
+ {
+  "text": "on",
+  "start": 66.717,
+  "end": 66.777,
+  "line": 19
+ },
+ {
+  "text": "les",
+  "start": 66.817,
+  "end": 66.937,
+  "line": 19
+ },
+ {
+  "text": "doit",
+  "start": 66.957,
+  "end": 67.137,
+  "line": 19
+ },
+ {
+  "text": "aux",
+  "start": 67.217,
+  "end": 67.297,
+  "line": 19
+ },
+ {
+  "text": "faux",
+  "start": 67.417,
+  "end": 67.577,
+  "line": 19
+ },
+ {
+  "text": "piétons.",
+  "start": 67.597,
+  "end": 67.977,
+  "line": 19
+ }
+]

@@ -1,0 +1,40 @@
+{
+  "slug": "2026-11-07-ecran-en-direct",
+  "title": "Et si tes parents voyaient ton écran de téléphone en direct ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    { "id": "s01", "shot": "ouverture", "text": "Ton écran passe en direct à la télé.", "pause": 0.2 },
+    { "id": "s01b", "shot": "ouverture", "text": "Ton dernier message ? « Mes parents sont relous. »", "pause": 0.35 },
+    { "id": "s02", "shot": "regle", "text": "Nouvelle règle : tout ce que tu fais sur ton téléphone s'affiche sur la télé du salon.", "pause": 0.2 },
+    { "id": "s02b", "shot": "regle", "text": "Messages, recherches, photos. Impossible de couper.", "pause": 0.3 },
+    { "id": "s02c", "shot": "toi", "text": "Et toi, qu'est-ce qu'ils verraient en premier ?", "pause": 0.4 },
+    { "id": "c1", "shot": "carte1", "text": "Direct numéro un : tes recherches.", "pause": 0.3 },
+    { "id": "s03", "shot": "recherche", "text": "Tu tapes : « Comment cacher un quatre en maths. »", "pause": 0.2 },
+    { "id": "s03b", "shot": "recherche", "text": "Ton père se retourne. Très, très lentement.", "pause": 0.15 },
+    { "id": "s03c", "shot": "recherche", "text": "« Quel quatre ? »", "pause": 0.35, "voice": { "name": "fr-FR-HenriNeural", "rate": "-8%", "pitch": "-12Hz" } },
+    { "id": "c2", "shot": "carte2", "text": "Direct numéro deux : ton crush.", "pause": 0.3 },
+    { "id": "s04", "shot": "crush", "text": "Tu écris à Inès : « T'es trop belle. »", "pause": 0.15 },
+    { "id": "s04b", "shot": "crush", "text": "Tu effaces. Trop tard.", "pause": 0.15 },
+    { "id": "s04c", "shot": "crush", "text": "Ta mère applaudit. Ton père lève le pouce.", "pause": 0.25 },
+    { "id": "s04d", "shot": "famille", "text": "Et la capture est déjà dans le groupe « Famille ».", "pause": 0.15 },
+    { "id": "s04e", "shot": "famille", "text": "Mamie a déjà répondu : trois cœurs.", "pause": 0.35 },
+    { "id": "c3", "shot": "carte3", "text": "Direct numéro trois : ton mensonge.", "pause": 0.3 },
+    { "id": "s05", "shot": "mensonge", "text": "Tu écris : « Je suis à la bibliothèque. »", "pause": 0.15 },
+    { "id": "s05b", "shot": "mensonge", "text": "Sur la télé : ta position. Au bowling.", "pause": 0.25 },
+    { "id": "s05c", "shot": "tiroir", "text": "Ton téléphone finit dans le tiroir de la cuisine. Pour une semaine.", "pause": 0.35 },
+    { "id": "s06", "shot": "source", "text": "Alors tu prends la télécommande.", "pause": 0.15 },
+    { "id": "s06b", "shot": "source", "text": "Un bouton que personne n'utilise : « SOURCE ».", "pause": 0.15 },
+    { "id": "s06c", "shot": "source", "text": "Tu appuies.", "pause": 0.3 },
+    { "id": "s07", "shot": "papa", "text": "Sur la télé… l'écran de ton père.", "pause": 0.2 },
+    { "id": "s07b", "shot": "papa", "text": "Ça marche dans les deux sens.", "pause": 0.25 },
+    { "id": "s07c", "shot": "papa", "text": "Son message à ta mère, le soir du bowling : « Grosse réunion, je rentre tard. »", "pause": 0.25 },
+    { "id": "s07d", "shot": "bowling", "text": "Sa position : le même bowling.", "pause": 0.15 },
+    { "id": "s07e", "shot": "bowling", "text": "La piste juste à côté de la tienne.", "pause": 0.35 },
+    { "id": "s08", "shot": "fin", "text": "Ta mère se tourne vers lui.", "pause": 0.2 },
+    { "id": "s08b", "shot": "fin", "text": "Ce soir, c'est son écran qui passe en direct à la télé.", "pause": 0.6 }
+  ]
+}

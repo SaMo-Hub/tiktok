@@ -1,0 +1,29 @@
+{
+  "titre": "Et si ton ex recevait une notification chaque fois que tu penses à lui ?",
+  "texte_tiktok": "Et si ton ex recevait une notification chaque fois que tu penses à lui ? La chanson, son sweat, ses photos… et à minuit, il sonne avec la preuve 📱 Tu en serais à combien, toi ?\n\n#etsitoi #etsi #superpouvoir #ex #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; répliques : fr-FR-RemyMultilingualNeural (le pote), fr-FR-HenriNeural −6 Hz (l'ex)",
+  "duree_s": 68.1,
+  "couverture": {
+    "image_s": 3.0,
+    "texte": "TON EX LE SAIT"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6afaa188ff465c57dad9c16d",
+    "prevue": "2026-11-16T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-16-ex-notification",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794810245/tiktok/et-si-toi/2026-11-16-ex-notification.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-16T18:05:23.950Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7708831634031775008"
+  },
+  "pret_a_publier": true
+}

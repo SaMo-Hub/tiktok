@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tu payais ton loyer en heures de sommeil ?",
+  "texte_tiktok": "Et si tu payais ton loyer en heures de sommeil ? Le studio coûte 4 heures par nuit, les charges en plus, et pendant ce temps ton proprio dort 12 heures… Un trois-pièces à Paris ? 25 heures par nuit 😴 Tu tiendrais combien de nuits, toi ?\n\n#etsitoi #etsi #superpouvoir #loyer #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; réplique de l'agente : fr-FR-VivienneMultilingualNeural",
+  "duree_s": 67.4,
+  "couverture": {
+    "image_s": 2.9,
+    "texte": "IL DORT GRÂCE À TOI"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af2b65c05af22d7260e4373",
+    "prevue": "2026-11-11T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-10-loyer-en-sommeil",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794291290/tiktok/et-si-toi/2026-11-10-loyer-en-sommeil.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-11T06:32:08.173Z",
+    "lien": "https://www.tiktok.com/@etsitoivideo/video/7706797539609054496?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  "pret_a_publier": true
+}

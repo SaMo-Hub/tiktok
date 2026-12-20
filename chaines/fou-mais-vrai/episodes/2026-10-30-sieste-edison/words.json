@@ -1,0 +1,1448 @@
+[
+ {
+  "text": "On",
+  "start": 0.22,
+  "end": 0.28,
+  "line": 0
+ },
+ {
+  "text": "raconte",
+  "start": 0.3,
+  "end": 0.66,
+  "line": 0
+ },
+ {
+  "text": "que",
+  "start": 0.68,
+  "end": 0.74,
+  "line": 0
+ },
+ {
+  "text": "Thomas",
+  "start": 0.8,
+  "end": 1.02,
+  "line": 0
+ },
+ {
+  "text": "Edison",
+  "start": 1.06,
+  "end": 1.42,
+  "line": 0
+ },
+ {
+  "text": "faisait",
+  "start": 1.48,
+  "end": 1.76,
+  "line": 0
+ },
+ {
+  "text": "la",
+  "start": 1.76,
+  "end": 1.8,
+  "line": 0
+ },
+ {
+  "text": "sieste…",
+  "start": 1.88,
+  "end": 2.2,
+  "line": 0
+ },
+ {
+  "text": "avec",
+  "start": 2.44,
+  "end": 2.64,
+  "line": 0
+ },
+ {
+  "text": "une",
+  "start": 2.68,
+  "end": 2.8,
+  "line": 0
+ },
+ {
+  "text": "bille",
+  "start": 2.82,
+  "end": 2.98,
+  "line": 0
+ },
+ {
+  "text": "d’acier",
+  "start": 2.98,
+  "end": 3.28,
+  "line": 0
+ },
+ {
+  "text": "dans",
+  "start": 3.3,
+  "end": 3.4,
+  "line": 0
+ },
+ {
+  "text": "chaque",
+  "start": 3.44,
+  "end": 3.68,
+  "line": 0
+ },
+ {
+  "text": "main.",
+  "start": 3.7,
+  "end": 3.821,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 4.221,
+  "end": 4.301,
+  "line": 1
+ },
+ {
+  "text": "par",
+  "start": 4.341,
+  "end": 4.481,
+  "line": 1
+ },
+ {
+  "text": "terre,",
+  "start": 4.541,
+  "end": 4.821,
+  "line": 1
+ },
+ {
+  "text": "juste",
+  "start": 5.141,
+  "end": 5.381,
+  "line": 1
+ },
+ {
+  "text": "en",
+  "start": 5.421,
+  "end": 5.481,
+  "line": 1
+ },
+ {
+  "text": "dessous…",
+  "start": 5.521,
+  "end": 5.861,
+  "line": 1
+ },
+ {
+  "text": "deux",
+  "start": 6.101,
+  "end": 6.261,
+  "line": 1
+ },
+ {
+  "text": "assiettes",
+  "start": 6.301,
+  "end": 6.621,
+  "line": 1
+ },
+ {
+  "text": "en",
+  "start": 6.621,
+  "end": 6.661,
+  "line": 1
+ },
+ {
+  "text": "métal.",
+  "start": 6.681,
+  "end": 7.021,
+  "line": 1
+ },
+ {
+  "text": "Dès",
+  "start": 7.421,
+  "end": 7.561,
+  "line": 2
+ },
+ {
+  "text": "qu’il",
+  "start": 7.561,
+  "end": 7.721,
+  "line": 2
+ },
+ {
+  "text": "s’endort,",
+  "start": 7.781,
+  "end": 8.221,
+  "line": 2
+ },
+ {
+  "text": "ses",
+  "start": 8.461,
+  "end": 8.581,
+  "line": 2
+ },
+ {
+  "text": "mains",
+  "start": 8.601,
+  "end": 8.741,
+  "line": 2
+ },
+ {
+  "text": "se",
+  "start": 8.781,
+  "end": 8.841,
+  "line": 2
+ },
+ {
+  "text": "relâchent.",
+  "start": 8.901,
+  "end": 9.422,
+  "line": 2
+ },
+ {
+  "text": "Les",
+  "start": 9.772,
+  "end": 9.892,
+  "line": 2
+ },
+ {
+  "text": "billes",
+  "start": 9.912,
+  "end": 10.092,
+  "line": 2
+ },
+ {
+  "text": "tombent…",
+  "start": 10.132,
+  "end": 10.492,
+  "line": 2
+ },
+ {
+  "text": "BANG !",
+  "start": 10.992,
+  "end": 11.272,
+  "line": 2
+ },
+ {
+  "text": "Il",
+  "start": 11.622,
+  "end": 11.702,
+  "line": 2
+ },
+ {
+  "text": "se",
+  "start": 11.782,
+  "end": 11.842,
+  "line": 2
+ },
+ {
+  "text": "réveille",
+  "start": 11.902,
+  "end": 12.182,
+  "line": 2
+ },
+ {
+  "text": "en",
+  "start": 12.202,
+  "end": 12.242,
+  "line": 2
+ },
+ {
+  "text": "sursaut.",
+  "start": 12.302,
+  "end": 12.642,
+  "line": 2
+ },
+ {
+  "text": "Pourquoi",
+  "start": 13.042,
+  "end": 13.342,
+  "line": 3
+ },
+ {
+  "text": "se",
+  "start": 13.422,
+  "end": 13.482,
+  "line": 3
+ },
+ {
+  "text": "réveiller",
+  "start": 13.542,
+  "end": 13.842,
+  "line": 3
+ },
+ {
+  "text": "exprès ?",
+  "start": 13.882,
+  "end": 14.223,
+  "line": 3
+ },
+ {
+  "text": "Parce",
+  "start": 14.573,
+  "end": 14.833,
+  "line": 3
+ },
+ {
+  "text": "qu’il",
+  "start": 14.833,
+  "end": 14.993,
+  "line": 3
+ },
+ {
+  "text": "ne",
+  "start": 15.053,
+  "end": 15.113,
+  "line": 3
+ },
+ {
+  "text": "voulait",
+  "start": 15.153,
+  "end": 15.393,
+  "line": 3
+ },
+ {
+  "text": "pas",
+  "start": 15.413,
+  "end": 15.513,
+  "line": 3
+ },
+ {
+  "text": "dormir.",
+  "start": 15.533,
+  "end": 15.893,
+  "line": 3
+ },
+ {
+  "text": "Il",
+  "start": 16.243,
+  "end": 16.323,
+  "line": 3
+ },
+ {
+  "text": "voulait",
+  "start": 16.363,
+  "end": 16.623,
+  "line": 3
+ },
+ {
+  "text": "attraper",
+  "start": 16.663,
+  "end": 17.023,
+  "line": 3
+ },
+ {
+  "text": "ce",
+  "start": 17.063,
+  "end": 17.143,
+  "line": 3
+ },
+ {
+  "text": "qui",
+  "start": 17.203,
+  "end": 17.283,
+  "line": 3
+ },
+ {
+  "text": "se",
+  "start": 17.343,
+  "end": 17.423,
+  "line": 3
+ },
+ {
+  "text": "passe",
+  "start": 17.483,
+  "end": 17.663,
+  "line": 3
+ },
+ {
+  "text": "juste",
+  "start": 17.703,
+  "end": 17.903,
+  "line": 3
+ },
+ {
+  "text": "avant.",
+  "start": 17.963,
+  "end": 18.183,
+  "line": 3
+ },
+ {
+  "text": "Ce",
+  "start": 18.583,
+  "end": 18.663,
+  "line": 4
+ },
+ {
+  "text": "moment",
+  "start": 18.703,
+  "end": 18.943,
+  "line": 4
+ },
+ {
+  "text": "flou",
+  "start": 18.983,
+  "end": 19.143,
+  "line": 4
+ },
+ {
+  "text": "où",
+  "start": 19.183,
+  "end": 19.223,
+  "line": 4
+ },
+ {
+  "text": "tu",
+  "start": 19.243,
+  "end": 19.343,
+  "line": 4
+ },
+ {
+  "text": "t’endors…",
+  "start": 19.384,
+  "end": 19.804,
+  "line": 4
+ },
+ {
+  "text": "où",
+  "start": 20.024,
+  "end": 20.064,
+  "line": 4
+ },
+ {
+  "text": "les",
+  "start": 20.104,
+  "end": 20.204,
+  "line": 4
+ },
+ {
+  "text": "pensées",
+  "start": 20.224,
+  "end": 20.544,
+  "line": 4
+ },
+ {
+  "text": "partent",
+  "start": 20.564,
+  "end": 20.824,
+  "line": 4
+ },
+ {
+  "text": "dans",
+  "start": 20.844,
+  "end": 20.944,
+  "line": 4
+ },
+ {
+  "text": "tous",
+  "start": 20.984,
+  "end": 21.124,
+  "line": 4
+ },
+ {
+  "text": "les",
+  "start": 21.144,
+  "end": 21.244,
+  "line": 4
+ },
+ {
+  "text": "sens,",
+  "start": 21.284,
+  "end": 21.584,
+  "line": 4
+ },
+ {
+  "text": "et",
+  "start": 21.884,
+  "end": 21.944,
+  "line": 4
+ },
+ {
+  "text": "où",
+  "start": 21.984,
+  "end": 22.044,
+  "line": 4
+ },
+ {
+  "text": "des",
+  "start": 22.064,
+  "end": 22.204,
+  "line": 4
+ },
+ {
+  "text": "images",
+  "start": 22.244,
+  "end": 22.504,
+  "line": 4
+ },
+ {
+  "text": "arrivent",
+  "start": 22.524,
+  "end": 22.784,
+  "line": 4
+ },
+ {
+  "text": "toutes",
+  "start": 22.804,
+  "end": 22.964,
+  "line": 4
+ },
+ {
+  "text": "seules.",
+  "start": 22.984,
+  "end": 23.264,
+  "line": 4
+ },
+ {
+  "text": "Ça",
+  "start": 23.664,
+  "end": 23.704,
+  "line": 5
+ },
+ {
+  "text": "a",
+  "start": 23.724,
+  "end": 23.744,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 23.864,
+  "end": 23.944,
+  "line": 5
+ },
+ {
+  "text": "nom :",
+  "start": 23.984,
+  "end": 24.124,
+  "line": 5
+ },
+ {
+  "text": "l’hypnagogie.",
+  "start": 24.364,
+  "end": 24.984,
+  "line": 5
+ },
+ {
+  "text": "Et",
+  "start": 25.384,
+  "end": 25.464,
+  "line": 6
+ },
+ {
+  "text": "Edison",
+  "start": 25.484,
+  "end": 25.864,
+  "line": 6
+ },
+ {
+  "text": "n’était",
+  "start": 25.904,
+  "end": 26.184,
+  "line": 6
+ },
+ {
+  "text": "pas",
+  "start": 26.184,
+  "end": 26.304,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 26.304,
+  "end": 26.364,
+  "line": 6
+ },
+ {
+  "text": "seul.",
+  "start": 26.444,
+  "end": 26.664,
+  "line": 6
+ },
+ {
+  "text": "Le",
+  "start": 27.014,
+  "end": 27.094,
+  "line": 6
+ },
+ {
+  "text": "peintre",
+  "start": 27.154,
+  "end": 27.394,
+  "line": 6
+ },
+ {
+  "text": "Salvador Dalí",
+  "start": 27.474,
+  "end": 28.134,
+  "line": 6
+ },
+ {
+  "text": "faisait",
+  "start": 28.214,
+  "end": 28.474,
+  "line": 6
+ },
+ {
+  "text": "pareil…",
+  "start": 28.494,
+  "end": 28.794,
+  "line": 6
+ },
+ {
+  "text": "avec",
+  "start": 29.054,
+  "end": 29.254,
+  "line": 6
+ },
+ {
+  "text": "une",
+  "start": 29.314,
+  "end": 29.414,
+  "line": 6
+ },
+ {
+  "text": "grosse",
+  "start": 29.434,
+  "end": 29.714,
+  "line": 6
+ },
+ {
+  "text": "clé,",
+  "start": 29.734,
+  "end": 29.894,
+  "line": 6
+ },
+ {
+  "text": "au-dessus",
+  "start": 30.194,
+  "end": 30.554,
+  "line": 6
+ },
+ {
+  "text": "d’une",
+  "start": 30.554,
+  "end": 30.674,
+  "line": 6
+ },
+ {
+  "text": "assiette.",
+  "start": 30.694,
+  "end": 31.114,
+  "line": 6
+ },
+ {
+  "text": "Une",
+  "start": 31.514,
+  "end": 31.634,
+  "line": 7
+ },
+ {
+  "text": "lubie",
+  "start": 31.654,
+  "end": 31.874,
+  "line": 7
+ },
+ {
+  "text": "d’artistes ?",
+  "start": 31.874,
+  "end": 32.394,
+  "line": 7
+ },
+ {
+  "text": "En",
+  "start": 32.744,
+  "end": 32.824,
+  "line": 7
+ },
+ {
+  "text": "2021,",
+  "start": 32.864,
+  "end": 33.564,
+  "line": 7
+ },
+ {
+  "text": "des",
+  "start": 33.884,
+  "end": 34.024,
+  "line": 7
+ },
+ {
+  "text": "chercheurs",
+  "start": 34.064,
+  "end": 34.464,
+  "line": 7
+ },
+ {
+  "text": "parisiens",
+  "start": 34.504,
+  "end": 34.924,
+  "line": 7
+ },
+ {
+  "text": "ont",
+  "start": 34.924,
+  "end": 35.004,
+  "line": 7
+ },
+ {
+  "text": "voulu",
+  "start": 35.024,
+  "end": 35.204,
+  "line": 7
+ },
+ {
+  "text": "en",
+  "start": 35.264,
+  "end": 35.344,
+  "line": 7
+ },
+ {
+  "text": "avoir",
+  "start": 35.364,
+  "end": 35.564,
+  "line": 7
+ },
+ {
+  "text": "le",
+  "start": 35.604,
+  "end": 35.664,
+  "line": 7
+ },
+ {
+  "text": "cœur",
+  "start": 35.704,
+  "end": 35.864,
+  "line": 7
+ },
+ {
+  "text": "net.",
+  "start": 35.904,
+  "end": 36.144,
+  "line": 7
+ },
+ {
+  "text": "À",
+  "start": 36.544,
+  "end": 36.564,
+  "line": 8
+ },
+ {
+  "text": "l’Institut",
+  "start": 36.604,
+  "end": 37.044,
+  "line": 8
+ },
+ {
+  "text": "du",
+  "start": 37.084,
+  "end": 37.144,
+  "line": 8
+ },
+ {
+  "text": "cerveau,",
+  "start": 37.184,
+  "end": 37.524,
+  "line": 8
+ },
+ {
+  "text": "ils",
+  "start": 37.864,
+  "end": 37.984,
+  "line": 8
+ },
+ {
+  "text": "donnent",
+  "start": 37.984,
+  "end": 38.184,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 38.184,
+  "end": 38.204,
+  "line": 8
+ },
+ {
+  "text": "103",
+  "start": 38.264,
+  "end": 38.584,
+  "line": 8
+ },
+ {
+  "text": "volontaires",
+  "start": 38.624,
+  "end": 39.044,
+  "line": 8
+ },
+ {
+  "text": "des",
+  "start": 39.064,
+  "end": 39.164,
+  "line": 8
+ },
+ {
+  "text": "suites",
+  "start": 39.184,
+  "end": 39.384,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 39.384,
+  "end": 39.444,
+  "line": 8
+ },
+ {
+  "text": "chiffres",
+  "start": 39.524,
+  "end": 39.804,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 39.804,
+  "end": 39.824,
+  "line": 8
+ },
+ {
+  "text": "résoudre…",
+  "start": 39.864,
+  "end": 40.244,
+  "line": 8
+ },
+ {
+  "text": "avec",
+  "start": 40.444,
+  "end": 40.644,
+  "line": 8
+ },
+ {
+  "text": "une",
+  "start": 40.684,
+  "end": 40.784,
+  "line": 8
+ },
+ {
+  "text": "astuce",
+  "start": 40.824,
+  "end": 41.144,
+  "line": 8
+ },
+ {
+  "text": "cachée",
+  "start": 41.164,
+  "end": 41.484,
+  "line": 8
+ },
+ {
+  "text": "qui",
+  "start": 41.504,
+  "end": 41.604,
+  "line": 8
+ },
+ {
+  "text": "permet",
+  "start": 41.664,
+  "end": 41.944,
+  "line": 8
+ },
+ {
+  "text": "d’aller",
+  "start": 41.964,
+  "end": 42.164,
+  "line": 8
+ },
+ {
+  "text": "beaucoup",
+  "start": 42.184,
+  "end": 42.444,
+  "line": 8
+ },
+ {
+  "text": "plus",
+  "start": 42.464,
+  "end": 42.604,
+  "line": 8
+ },
+ {
+  "text": "vite.",
+  "start": 42.624,
+  "end": 42.904,
+  "line": 8
+ },
+ {
+  "text": "Puis",
+  "start": 43.304,
+  "end": 43.484,
+  "line": 9
+ },
+ {
+  "text": "ils",
+  "start": 43.544,
+  "end": 43.624,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 43.644,
+  "end": 43.724,
+  "line": 9
+ },
+ {
+  "text": "font",
+  "start": 43.764,
+  "end": 43.904,
+  "line": 9
+ },
+ {
+  "text": "se",
+  "start": 43.964,
+  "end": 44.024,
+  "line": 9
+ },
+ {
+  "text": "reposer",
+  "start": 44.084,
+  "end": 44.484,
+  "line": 9
+ },
+ {
+  "text": "vingt",
+  "start": 44.504,
+  "end": 44.644,
+  "line": 9
+ },
+ {
+  "text": "minutes,",
+  "start": 44.664,
+  "end": 45.024,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 45.364,
+  "end": 45.484,
+  "line": 9
+ },
+ {
+  "text": "yeux",
+  "start": 45.524,
+  "end": 45.644,
+  "line": 9
+ },
+ {
+  "text": "fermés…",
+  "start": 45.664,
+  "end": 46.004,
+  "line": 9
+ },
+ {
+  "text": "un",
+  "start": 46.264,
+  "end": 46.364,
+  "line": 9
+ },
+ {
+  "text": "objet",
+  "start": 46.404,
+  "end": 46.644,
+  "line": 9
+ },
+ {
+  "text": "dans",
+  "start": 46.664,
+  "end": 46.744,
+  "line": 9
+ },
+ {
+  "text": "la",
+  "start": 46.764,
+  "end": 46.824,
+  "line": 9
+ },
+ {
+  "text": "main.",
+  "start": 46.884,
+  "end": 47.004,
+  "line": 9
+ },
+ {
+  "text": "Comme",
+  "start": 47.354,
+  "end": 47.534,
+  "line": 9
+ },
+ {
+  "text": "Edison.",
+  "start": 47.554,
+  "end": 47.994,
+  "line": 9
+ },
+ {
+  "text": "Résultat :",
+  "start": 48.394,
+  "end": 48.895,
+  "line": 10
+ },
+ {
+  "text": "ceux",
+  "start": 49.155,
+  "end": 49.295,
+  "line": 10
+ },
+ {
+  "text": "qui",
+  "start": 49.295,
+  "end": 49.375,
+  "line": 10
+ },
+ {
+  "text": "ont",
+  "start": 49.435,
+  "end": 49.535,
+  "line": 10
+ },
+ {
+  "text": "somnolé",
+  "start": 49.555,
+  "end": 49.915,
+  "line": 10
+ },
+ {
+  "text": "au",
+  "start": 49.975,
+  "end": 50.015,
+  "line": 10
+ },
+ {
+  "text": "moins",
+  "start": 50.035,
+  "end": 50.215,
+  "line": 10
+ },
+ {
+  "text": "quinze",
+  "start": 50.235,
+  "end": 50.455,
+  "line": 10
+ },
+ {
+  "text": "secondes",
+  "start": 50.475,
+  "end": 50.835,
+  "line": 10
+ },
+ {
+  "text": "ont",
+  "start": 50.835,
+  "end": 50.915,
+  "line": 10
+ },
+ {
+  "text": "trois",
+  "start": 50.935,
+  "end": 51.115,
+  "line": 10
+ },
+ {
+  "text": "fois",
+  "start": 51.135,
+  "end": 51.315,
+  "line": 10
+ },
+ {
+  "text": "plus",
+  "start": 51.335,
+  "end": 51.515,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 51.575,
+  "end": 51.635,
+  "line": 10
+ },
+ {
+  "text": "chances",
+  "start": 51.735,
+  "end": 51.995,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 52.015,
+  "end": 52.075,
+  "line": 10
+ },
+ {
+  "text": "trouver",
+  "start": 52.115,
+  "end": 52.375,
+  "line": 10
+ },
+ {
+  "text": "l’astuce.",
+  "start": 52.395,
+  "end": 52.875,
+  "line": 10
+ },
+ {
+  "text": "83 %",
+  "start": 53.275,
+  "end": 54.195,
+  "line": 11
+ },
+ {
+  "text": "d’entre",
+  "start": 54.215,
+  "end": 54.415,
+  "line": 11
+ },
+ {
+  "text": "eux",
+  "start": 54.435,
+  "end": 54.495,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 54.495,
+  "end": 54.535,
+  "line": 11
+ },
+ {
+  "text": "trouvent,",
+  "start": 54.595,
+  "end": 54.935,
+  "line": 11
+ },
+ {
+  "text": "contre",
+  "start": 55.175,
+  "end": 55.436,
+  "line": 11
+ },
+ {
+  "text": "30 %",
+  "start": 55.496,
+  "end": 56.056,
+  "line": 11
+ },
+ {
+  "text": "chez",
+  "start": 56.076,
+  "end": 56.216,
+  "line": 11
+ },
+ {
+  "text": "ceux",
+  "start": 56.236,
+  "end": 56.376,
+  "line": 11
+ },
+ {
+  "text": "qui",
+  "start": 56.396,
+  "end": 56.476,
+  "line": 11
+ },
+ {
+  "text": "sont",
+  "start": 56.536,
+  "end": 56.676,
+  "line": 11
+ },
+ {
+  "text": "restés",
+  "start": 56.696,
+  "end": 56.976,
+  "line": 11
+ },
+ {
+  "text": "éveillés.",
+  "start": 56.996,
+  "end": 57.336,
+  "line": 11
+ },
+ {
+  "text": "Mais",
+  "start": 57.736,
+  "end": 57.876,
+  "line": 12
+ },
+ {
+  "text": "ceux",
+  "start": 57.916,
+  "end": 58.056,
+  "line": 12
+ },
+ {
+  "text": "qui",
+  "start": 58.056,
+  "end": 58.156,
+  "line": 12
+ },
+ {
+  "text": "ont",
+  "start": 58.216,
+  "end": 58.296,
+  "line": 12
+ },
+ {
+  "text": "glissé",
+  "start": 58.296,
+  "end": 58.576,
+  "line": 12
+ },
+ {
+  "text": "dans",
+  "start": 58.636,
+  "end": 58.756,
+  "line": 12
+ },
+ {
+  "text": "un",
+  "start": 58.796,
+  "end": 58.876,
+  "line": 12
+ },
+ {
+  "text": "sommeil",
+  "start": 58.916,
+  "end": 59.176,
+  "line": 12
+ },
+ {
+  "text": "plus",
+  "start": 59.216,
+  "end": 59.356,
+  "line": 12
+ },
+ {
+  "text": "profond",
+  "start": 59.376,
+  "end": 59.716,
+  "line": 12
+ },
+ {
+  "text": "ont",
+  "start": 59.736,
+  "end": 59.816,
+  "line": 12
+ },
+ {
+  "text": "perdu",
+  "start": 59.836,
+  "end": 60.076,
+  "line": 12
+ },
+ {
+  "text": "l’avantage :",
+  "start": 60.116,
+  "end": 60.696,
+  "line": 12
+ },
+ {
+  "text": "14 %",
+  "start": 60.956,
+  "end": 61.616,
+  "line": 12
+ },
+ {
+  "text": "seulement.",
+  "start": 61.656,
+  "end": 61.937,
+  "line": 12
+ },
+ {
+  "text": "Le",
+  "start": 62.337,
+  "end": 62.417,
+  "line": 13
+ },
+ {
+  "text": "secret,",
+  "start": 62.477,
+  "end": 62.857,
+  "line": 13
+ },
+ {
+  "text": "c’est",
+  "start": 63.177,
+  "end": 63.317,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 63.317,
+  "end": 63.377,
+  "line": 13
+ },
+ {
+  "text": "s’endormir…",
+  "start": 63.457,
+  "end": 63.937,
+  "line": 13
+ },
+ {
+  "text": "juste",
+  "start": 64.177,
+  "end": 64.417,
+  "line": 13
+ },
+ {
+  "text": "un",
+  "start": 64.437,
+  "end": 64.497,
+  "line": 13
+ },
+ {
+  "text": "tout",
+  "start": 64.537,
+  "end": 64.677,
+  "line": 13
+ },
+ {
+  "text": "petit",
+  "start": 64.697,
+  "end": 64.937,
+  "line": 13
+ },
+ {
+  "text": "peu.",
+  "start": 64.977,
+  "end": 65.097,
+  "line": 13
+ },
+ {
+  "text": "Alors",
+  "start": 65.497,
+  "end": 65.717,
+  "line": 14
+ },
+ {
+  "text": "la",
+  "start": 65.737,
+  "end": 65.797,
+  "line": 14
+ },
+ {
+  "text": "prochaine",
+  "start": 65.837,
+  "end": 66.177,
+  "line": 14
+ },
+ {
+  "text": "fois",
+  "start": 66.197,
+  "end": 66.377,
+  "line": 14
+ },
+ {
+  "text": "que",
+  "start": 66.397,
+  "end": 66.477,
+  "line": 14
+ },
+ {
+  "text": "tu",
+  "start": 66.537,
+  "end": 66.637,
+  "line": 14
+ },
+ {
+  "text": "bloques",
+  "start": 66.677,
+  "end": 66.917,
+  "line": 14
+ },
+ {
+  "text": "sur",
+  "start": 66.937,
+  "end": 67.037,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 67.077,
+  "end": 67.137,
+  "line": 14
+ },
+ {
+  "text": "problème…",
+  "start": 67.157,
+  "end": 67.538,
+  "line": 14
+ },
+ {
+  "text": "fais",
+  "start": 67.798,
+  "end": 67.938,
+  "line": 14
+ },
+ {
+  "text": "comme",
+  "start": 67.958,
+  "end": 68.118,
+  "line": 14
+ },
+ {
+  "text": "Thomas",
+  "start": 68.158,
+  "end": 68.378,
+  "line": 14
+ },
+ {
+  "text": "Edison :",
+  "start": 68.398,
+  "end": 68.838,
+  "line": 14
+ },
+ {
+  "text": "une",
+  "start": 69.098,
+  "end": 69.218,
+  "line": 14
+ },
+ {
+  "text": "sieste…",
+  "start": 69.258,
+  "end": 69.578,
+  "line": 14
+ },
+ {
+  "text": "avec",
+  "start": 69.818,
+  "end": 69.998,
+  "line": 14
+ },
+ {
+  "text": "une",
+  "start": 70.058,
+  "end": 70.158,
+  "line": 14
+ },
+ {
+  "text": "bille",
+  "start": 70.178,
+  "end": 70.338,
+  "line": 14
+ },
+ {
+  "text": "d’acier",
+  "start": 70.358,
+  "end": 70.658,
+  "line": 14
+ },
+ {
+  "text": "dans",
+  "start": 70.678,
+  "end": 70.798,
+  "line": 14
+ },
+ {
+  "text": "chaque",
+  "start": 70.838,
+  "end": 71.058,
+  "line": 14
+ },
+ {
+  "text": "main.",
+  "start": 71.078,
+  "end": 71.198,
+  "line": 14
+ }
+]

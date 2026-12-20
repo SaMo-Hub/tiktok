@@ -1,0 +1,330 @@
+{
+ "tonalite": "la mineur",
+ "tempo": 100,
+ "graine": 1119,
+ "sous_voix_lu": 20,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 7.84,
+   "ambiance": "mystere"
+  },
+  {
+   "debut_s": 7.84,
+   "fin_s": 12.17,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 12.17,
+   "fin_s": 15.15,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 15.15,
+   "fin_s": 25.62,
+   "ambiance": "comique",
+   "instrument": "fifre"
+  },
+  {
+   "debut_s": 25.62,
+   "fin_s": 41.01,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 41.01,
+   "fin_s": 50.82,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 50.82,
+   "fin_s": 57.91,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 57.91,
+   "fin_s": 63.47,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 63.47,
+   "fin_s": 65.64,
+   "ambiance": "mystere",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 1.38,
+   "type": "stab"
+  },
+  {
+   "t_s": 50.42,
+   "type": "stab"
+  },
+  {
+   "t_s": 53.9,
+   "type": "stab"
+  },
+  {
+   "t_s": 59.12,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 1.38,
+   "type": "impact"
+  },
+  {
+   "t_s": 2.18,
+   "type": "pop",
+   "hauteur": 0.6,
+   "gain_db": -6
+  },
+  {
+   "t_s": 4.17,
+   "type": "pop",
+   "hauteur": 0.8,
+   "gain_db": -6
+  },
+  {
+   "t_s": 4.69,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 5.32,
+   "type": "impact",
+   "gain_db": -7
+  },
+  {
+   "t_s": 6.88,
+   "type": "impact",
+   "gain_db": -7
+  },
+  {
+   "t_s": 7.94,
+   "type": "pop",
+   "hauteur": 0.6,
+   "gain_db": -6
+  },
+  {
+   "t_s": 11.46,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 13.78,
+   "type": "pop",
+   "hauteur": 0.9,
+   "gain_db": -6
+  },
+  {
+   "t_s": 14.81,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 15.15,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 15.35,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 19.71,
+   "type": "pop",
+   "hauteur": 0.6,
+   "gain_db": -6
+  },
+  {
+   "t_s": 20.7,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 21.25,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 22.51,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 23.71,
+   "type": "foule",
+   "duree_s": 2.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 25.62,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 25.82,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 28.63,
+   "type": "pop",
+   "hauteur": 0.7,
+   "gain_db": -6
+  },
+  {
+   "t_s": 30.2,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 30.41,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 31.85,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 31.9,
+   "type": "sirene",
+   "duree_s": 1.2,
+   "gain_db": -14
+  },
+  {
+   "t_s": 32.9,
+   "type": "ding",
+   "hz": 1320,
+   "gain_db": -10
+  },
+  {
+   "t_s": 33.17,
+   "type": "ding",
+   "hz": 1100,
+   "gain_db": -10
+  },
+  {
+   "t_s": 35.67,
+   "type": "pop",
+   "hauteur": 0.5,
+   "gain_db": -7
+  },
+  {
+   "t_s": 36.08,
+   "type": "pop",
+   "hauteur": 0.65,
+   "gain_db": -7
+  },
+  {
+   "t_s": 36.49,
+   "type": "pop",
+   "hauteur": 0.8,
+   "gain_db": -7
+  },
+  {
+   "t_s": 37.0,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 39.46,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 40.3,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 40.35,
+   "type": "ding",
+   "hz": 1320,
+   "gain_db": -8
+  },
+  {
+   "t_s": 41.01,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 41.21,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 45.51,
+   "type": "pop",
+   "hauteur": 0.5,
+   "gain_db": -6
+  },
+  {
+   "t_s": 48.63,
+   "type": "pop",
+   "hauteur": 0.6,
+   "gain_db": -6
+  },
+  {
+   "t_s": 50.42,
+   "type": "tampon",
+   "gain_db": -2
+  },
+  {
+   "t_s": 50.95,
+   "type": "clic",
+   "gain_db": -4
+  },
+  {
+   "t_s": 51.02,
+   "type": "grincement",
+   "gain_db": -8
+  },
+  {
+   "t_s": 53.9,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 54.03,
+   "type": "tampon",
+   "gain_db": -4
+  },
+  {
+   "t_s": 55.67,
+   "type": "tampon",
+   "gain_db": -6
+  },
+  {
+   "t_s": 56.81,
+   "type": "ding",
+   "hz": 1320,
+   "gain_db": -6
+  },
+  {
+   "t_s": 59.12,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 60.08,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 61.17,
+   "type": "pop",
+   "hauteur": 0.9,
+   "gain_db": -8
+  }
+ ]
+}

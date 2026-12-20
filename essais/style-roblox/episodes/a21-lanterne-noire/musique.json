@@ -1,0 +1,42 @@
+{
+  "duree_s": 69.7,
+  "tonalite": "ré mineur",
+  "tempo": 100,
+  "graine": 21,
+  "sous_voix_lu": 19,
+  "remontee_db": 4,
+  "sections": [
+    {"debut_s": 0, "fin_s": 13.5, "ambiance": "tension"},
+    {"debut_s": 13.5, "fin_s": 21.9, "ambiance": "calme"},
+    {"debut_s": 21.9, "fin_s": 26.3, "ambiance": "mystere"},
+    {"debut_s": 26.3, "fin_s": 30.7, "ambiance": "revelation", "cale": false},
+    {"debut_s": 30.7, "fin_s": 34.4, "ambiance": "enquete"},
+    {"debut_s": 34.4, "fin_s": 44.8, "ambiance": "tension", "niveau_db": 2},
+    {"debut_s": 44.8, "fin_s": 45.25, "ambiance": "silence"},
+    {"debut_s": 45.25, "fin_s": 58.9, "ambiance": "mystere", "niveau_db": 1},
+    {"debut_s": 58.9, "fin_s": 65.5, "ambiance": "tension"},
+    {"debut_s": 65.5, "fin_s": 69.7, "ambiance": "final", "cale": false}
+  ],
+  "evenements": [
+    {"t_s": 26.4, "type": "montee", "duree_s": 1.4, "accent": true, "cale": false},
+    {"t_s": 34.5, "type": "stab"},
+    {"t_s": 36.85, "type": "stop", "reprise_s": 39.8},
+    {"t_s": 44.8, "type": "stop", "reprise_s": 45.25},
+    {"t_s": 66.7, "type": "stab", "force": 1.2}
+  ],
+  "bruitages": [
+    {"t_s": 0.05, "type": "impact"},
+    {"t_s": 0.9, "type": "whoosh", "sens": "gauche"},
+    {"t_s": 1.6, "type": "whoosh", "sens": "droite"},
+    {"t_s": 7.9, "type": "whoosh"},
+    {"t_s": 9.3, "type": "whoosh"},
+    {"t_s": 26.4, "type": "impact"},
+    {"t_s": 26.6, "type": "foule", "variante": "acclamation", "duree_s": 2.0},
+    {"t_s": 29.9, "type": "impact", "gain_db": -6},
+    {"t_s": 36.9, "type": "foule", "variante": "oh", "duree_s": 1.2},
+    {"t_s": 39.9, "type": "foule", "variante": "rires", "duree_s": 2.4},
+    {"t_s": 45.25, "type": "whoosh", "sens": "droite"},
+    {"t_s": 61.6, "type": "foule", "variante": "rires", "duree_s": 1.4},
+    {"t_s": 66.7, "type": "impact"}
+  ]
+}

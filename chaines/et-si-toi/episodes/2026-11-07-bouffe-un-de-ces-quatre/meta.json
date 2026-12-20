@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque « on se fait une bouffe un de ces quatre » devenait un vrai rendez-vous ?",
+  "texte_tiktok": "Et si chaque « on se fait une bouffe un de ces quatre » devenait un vrai rendez-vous ? Kévin du lycée, ton ex, son nouveau copain… 47 dîners impossibles à annuler 🍽️ Tu l'as dit à combien de gens, toi ?\n\n#etsitoi #etsi #superpouvoir #onsefaitunebouffe #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; répliques de Kévin : fr-FR-HenriNeural +8 %, +10 Hz ; de Léo : fr-FR-RemyMultilingualNeural +8 %",
+  "duree_s": 65.8,
+  "couverture": {
+    "image_s": 3.6,
+    "texte": "47 DÎNERS"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aeec0b5d6bbae6fa16b4bcd",
+    "prevue": "2026-11-08T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-07-bouffe-un-de-ces-quatre",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794031794/tiktok/et-si-toi/2026-11-07-bouffe-un-de-ces-quatre.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-08T18:03:31.697Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7705862557973613856"
+  },
+  "pret_a_publier": true
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "ligne": 0,
+  "qui": "jade",
+  "texte": "Dans ce monde, chaque mensonge te fait perdre un centimètre.",
+  "debut": 0.25,
+  "fin": 2.518
+ },
+ {
+  "ligne": 1,
+  "qui": "jade",
+  "texte": "Un vrai centimètre. Pour toujours.",
+  "debut": 2.598,
+  "fin": 4.264
+ },
+ {
+  "ligne": 2,
+  "qui": "jade",
+  "texte": "Le maire mesure quarante centimètres. Il fait ses discours debout sur un tabouret.",
+  "debut": 4.744,
+  "fin": 7.841
+ },
+ {
+  "ligne": 3,
+  "qui": "jade",
+  "texte": "Les vendeurs de voitures d'occasion habitent dans des maisons de poupée.",
+  "debut": 8.221,
+  "fin": 10.378
+ },
+ {
+  "ligne": 4,
+  "qui": "jade",
+  "texte": "Mon père dit chaque hiver à ma mère qu'il adore sa raclette.",
+  "debut": 10.758,
+  "fin": 12.697
+ },
+ {
+  "ligne": 5,
+  "qui": "jade",
+  "texte": "Moins trois.",
+  "debut": 13.077,
+  "fin": 13.531
+ },
+ {
+  "ligne": 6,
+  "qui": "jade",
+  "texte": "Au collège, on nous mesure tous les lundis. Celui qui a rétréci n'a pas fait ses devoirs.",
+  "debut": 14.111,
+  "fin": 17.43
+ },
+ {
+  "ligne": 7,
+  "qui": "jade",
+  "texte": "Moi, c'est Jade. Un mètre cinquante-deux. Je ne mens jamais. Enfin, presque.",
+  "debut": 17.91,
+  "fin": 22.369
+ },
+ {
+  "ligne": 8,
+  "qui": "jade",
+  "texte": "Ma petite sœur, Clémence, a sept ans. Un mètre vingt. Elle marche toujours sur la pointe des pieds.",
+  "debut": 22.849,
+  "fin": 27.146
+ },
+ {
+  "ligne": 9,
+  "qui": "jade",
+  "texte": "Ce printemps-là, j'ai fait trois bêtises.",
+  "debut": 27.726,
+  "fin": 29.263
+ },
+ {
+  "ligne": 10,
+  "qui": "jade",
+  "texte": "J'ai cassé le vase de mamie. J'ai séché la piscine. Et je suis sortie la nuit, pour un concert.",
+  "debut": 29.343,
+  "fin": 33.29
+ },
+ {
+  "ligne": 11,
+  "qui": "jade",
+  "texte": "Et personne ne m'a jamais grondée.",
+  "debut": 33.67,
+  "fin": 34.768
+ },
+ {
+  "ligne": 12,
+  "qui": "jade",
+  "texte": "Le même mois, Clémence a commencé à rapetisser.",
+  "debut": 35.448,
+  "fin": 37.368
+ },
+ {
+  "ligne": 13,
+  "qui": "jade",
+  "texte": "Un mardi, elle ne touchait plus la poignée de la porte.",
+  "debut": 37.448,
+  "fin": 39.501
+ },
+ {
+  "ligne": 14,
+  "qui": "jade",
+  "texte": "Le jeudi, son vélo était trop grand.",
+  "debut": 39.781,
+  "fin": 41.331
+ },
+ {
+  "ligne": 15,
+  "qui": "jade",
+  "texte": "Le samedi, elle portait mes chaussures de quand j'avais cinq ans.",
+  "debut": 41.611,
+  "fin": 43.705
+ },
+ {
+  "ligne": 16,
+  "qui": "jade",
+  "texte": "Les docteurs ne comprenaient pas. Une enfant de sept ans, ça ne ment pas.",
+  "debut": 44.285,
+  "fin": 46.953
+ },
+ {
+  "ligne": 17,
+  "qui": "jade",
+  "texte": "Moins douze centimètres. En un mois.",
+  "debut": 47.333,
+  "fin": 48.967
+ },
+ {
+  "ligne": 18,
+  "qui": "jade",
+  "texte": "Le soir, j'ai entendu maman dans la cuisine.",
+  "debut": 49.547,
+  "fin": 51.276
+ },
+ {
+  "ligne": 19,
+  "qui": "mere",
+  "texte": "Qui a cassé le vase de mamie ?",
+  "debut": 51.356,
+  "fin": 52.84
+ },
+ {
+  "ligne": 20,
+  "qui": "clemence",
+  "texte": "C'est le chat.",
+  "debut": 53.32,
+  "fin": 53.927
+ },
+ {
+  "ligne": 21,
+  "qui": "jade",
+  "texte": "On n'a pas de chat.",
+  "debut": 54.607,
+  "fin": 55.184
+ },
+ {
+  "ligne": 22,
+  "qui": "jade",
+  "texte": "Elle mentait. Pour moi.",
+  "debut": 56.064,
+  "fin": 57.17
+ },
+ {
+  "ligne": 23,
+  "qui": "jade",
+  "texte": "Le vase. La piscine. Le concert. Douze mensonges. Douze centimètres.",
+  "debut": 57.65,
+  "fin": 62.056
+ },
+ {
+  "ligne": 24,
+  "qui": "jade",
+  "texte": "Le lendemain, j'ai tout avoué. Tout.",
+  "debut": 62.736,
+  "fin": 64.603
+ },
+ {
+  "ligne": 25,
+  "qui": "jade",
+  "texte": "J'ai été privée de sortie jusqu'à mes trente ans.",
+  "debut": 64.683,
+  "fin": 66.178
+ },
+ {
+  "ligne": 26,
+  "qui": "jade",
+  "texte": "Clémence n'a jamais regrandi.",
+  "debut": 66.758,
+  "fin": 67.894
+ },
+ {
+  "ligne": 27,
+  "qui": "jade",
+  "texte": "Alors maintenant, je la porte. Partout.",
+  "debut": 68.274,
+  "fin": 70.297
+ },
+ {
+  "ligne": 28,
+  "qui": "jade",
+  "texte": "Et quand on me demande si elle est lourde, je dis non.",
+  "debut": 70.877,
+  "fin": 72.524
+ },
+ {
+  "ligne": 29,
+  "qui": "jade",
+  "texte": "Moins un.",
+  "debut": 73.304,
+  "fin": 73.742
+ }
+]

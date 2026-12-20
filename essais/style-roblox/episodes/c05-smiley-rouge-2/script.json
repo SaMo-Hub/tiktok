@@ -1,0 +1,164 @@
+{
+ "titre": "Dans mon monde, le tueur au smiley rouge travaille peut-être avec nous (partie 2).",
+ "serie": "Dans mon monde…",
+ "oeuvre": "Le Mentaliste, jamais nommé",
+ "version": "v1 (26/11/2026) : adaptation française presque mot pour mot de la partie 2 de cyro7223 (Instagram DfscNxTodfn), validée par Sacha. Retouches : faux noms remplacés par les signes, smiley rouge (et non noir), surnom « petit génie » repris de la partie 1.",
+ "personnages": {
+  "heros": "notre héros récurrent (cheveux roses, Tech Fleece noir) + gilet de costume gris, tasse de thé",
+  "cheffe": "la cheffe d'équipe : petite, cheveux bruns, veste sombre, badge à la ceinture",
+  "cho": "l'interrogateur : cheveux noirs courts, costume noir, visage impassible",
+  "rigsby": "le grand costaud : brun, chemise, toujours un sandwich",
+  "vanpelt": "la rousse de l'informatique : longs cheveux roux, chemisier",
+  "tueur": "jamais vu : seulement le smiley rouge et les messages",
+  "suspects": "trois suspects (un qui transpire)",
+  "suspect": "le suspect qui transpirait (partie 1) : cheveux bruns, pull vert"
+ },
+ "affichage": {},
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, le tueur au smiley rouge court toujours.",
+   0.1
+  ],
+  [
+   "heros",
+   "Et depuis son dernier message, je savais que cette enquête était devenue personnelle.",
+   0.2
+  ],
+  [
+   "heros",
+   "On venait d'arrêter un suspect, mais je n'étais pas convaincu que c'était le vrai tueur.",
+   0.3
+  ],
+  [
+   "heros",
+   "Le lendemain matin, la cheffe l'a fait entrer dans la salle d'interrogatoire.",
+   0.1
+  ],
+  [
+   "heros",
+   "L'interrogateur qui ne sourit jamais l'a questionné pendant des heures, mais l'homme refusait de dire un mot.",
+   0.2
+  ],
+  [
+   "heros",
+   "Alors j'ai essayé autre chose.",
+   0.1
+  ],
+  [
+   "heros",
+   "Je suis entré, j'ai posé une photo sur la table, et je lui ai dit :",
+   0.1
+  ],
+  [
+   "heros",
+   "le tueur sait que tu l'as trahi. Il nous a déjà envoyé ton nom.",
+   0.3
+  ],
+  [
+   "heros",
+   "Le suspect s'est mis à transpirer.",
+   0.15
+  ],
+  [
+   "heros",
+   "La cheffe ne comprenait rien, mais j'ai continué.",
+   0.1
+  ],
+  [
+   "heros",
+   "Je lui ai dit qu'on avait trouvé un message secret du tueur, et qu'il parlait de quelqu'un dans nos propres bureaux.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le suspect a tout de suite regardé vers la vitre sans tain.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai souri.",
+   0.1
+  ],
+  [
+   "heros",
+   "Il venait de nous avouer qu'il savait que quelqu'un nous observait.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mais avant qu'on puisse continuer, les lumières se sont éteintes d'un coup.",
+   0.4
+  ],
+  [
+   "heros",
+   "Quand elles se sont rallumées, le suspect avait disparu.",
+   0.15
+  ],
+  [
+   "heros",
+   "Et un nouveau smiley rouge était dessiné sur le mur.",
+   0.3
+  ],
+  [
+   "heros",
+   "La rousse a vérifié les caméras : quelqu'un avait coupé à distance toute la sécurité du bâtiment.",
+   0.15
+  ],
+  [
+   "heros",
+   "Puis elle a trouvé quelque chose d'encore plus bizarre.",
+   0.1
+  ],
+  [
+   "heros",
+   "Le système avait été ouvert avec le code personnel d'un employé.",
+   0.2
+  ],
+  [
+   "heros",
+   "La cheffe a aussitôt fait fermer le bâtiment. Personne ne sortait.",
+   0.3
+  ],
+  [
+   "heros",
+   "En regardant les images, j'ai remarqué un tout petit détail.",
+   0.1
+  ],
+  [
+   "heros",
+   "Juste avant la coupure, quelqu'un avait posé une petite enveloppe noire devant mon bureau.",
+   0.2
+  ],
+  [
+   "heros",
+   "Dedans, il y avait une vieille photo de moi.",
+   0.15
+  ],
+  [
+   "heros",
+   "Au dos, le tueur avait écrit :",
+   0.1
+  ],
+  [
+   "tueur",
+   "Tu te rapproches, petit génie.",
+   0.3
+  ],
+  [
+   "heros",
+   "J'ai retourné la photo, et j'ai vu quelqu'un debout derrière moi.",
+   0.2
+  ],
+  [
+   "heros",
+   "Quelqu'un que je connaissais très bien.",
+   0.4
+  ],
+  [
+   "heros",
+   "Et c'est là que j'ai compris : le tueur travaillait peut-être avec nous depuis le début.",
+   0.4
+  ]
+ ]
+}

@@ -1,0 +1,247 @@
+[
+ {
+  "ligne": 0,
+  "qui": "lucas",
+  "texte": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière.",
+  "debut": 0.25,
+  "fin": 2.585
+ },
+ {
+  "ligne": 1,
+  "qui": "lucas",
+  "texte": "Cette nuit-là, toute la ville était dans le noir. Et le cauchemar s'était assis au pied du lit de Clémence.",
+  "debut": 2.665,
+  "fin": 6.403
+ },
+ {
+  "ligne": 2,
+  "qui": "lucas",
+  "texte": "Il attendait la suite du chevalier qui avait peur des poules.",
+  "debut": 6.783,
+  "fin": 8.616
+ },
+ {
+  "ligne": 3,
+  "qui": "lucas",
+  "texte": "Alors j'ai continué. Le chevalier a fui une poule. Puis deux. Puis tout un poulailler.",
+  "debut": 8.996,
+  "fin": 12.968
+ },
+ {
+  "ligne": 4,
+  "qui": "lucas",
+  "texte": "Le cauchemar a ri. Ça faisait le bruit d'un frigo.",
+  "debut": 13.348,
+  "fin": 15.362
+ },
+ {
+  "ligne": 5,
+  "qui": "lucas",
+  "texte": "Dehors, toute la ville se battait dans le noir.",
+  "debut": 15.942,
+  "fin": 17.628
+ },
+ {
+  "ligne": 6,
+  "qui": "lucas",
+  "texte": "Papi a raconté son service militaire. Son cauchemar est parti en courant.",
+  "debut": 17.908,
+  "fin": 20.934
+ },
+ {
+  "ligne": 7,
+  "qui": "lucas",
+  "texte": "Le principal a lu le règlement intérieur à voix haute. Le sien s'est endormi.",
+  "debut": 21.414,
+  "fin": 24.492
+ },
+ {
+  "ligne": 8,
+  "qui": "lucas",
+  "texte": "Hugo a crié. Son cauchemar a crié plus fort. Ils ont crié jusqu'à deux heures.",
+  "debut": 24.972,
+  "fin": 28.516
+ },
+ {
+  "ligne": 9,
+  "qui": "lucas",
+  "texte": "Les jumelles de la boulangerie ont chanté. Leurs deux cauchemars ont dansé.",
+  "debut": 29.096,
+  "fin": 31.701
+ },
+ {
+  "ligne": 10,
+  "qui": "lucas",
+  "texte": "Moi, j'ai raconté. Une histoire. Puis une autre.",
+  "debut": 32.181,
+  "fin": 34.961
+ },
+ {
+  "ligne": 11,
+  "qui": "lucas",
+  "texte": "Le dragon allergique au feu. La sorcière qui avait le mal de mer sur son balai. Le chevalier, encore.",
+  "debut": 35.241,
+  "fin": 39.592
+ },
+ {
+  "ligne": 12,
+  "qui": "lucas",
+  "texte": "Chaque fois que je bâillais, le cauchemar grognait.",
+  "debut": 39.972,
+  "fin": 41.651
+ },
+ {
+  "ligne": 13,
+  "qui": "lucas",
+  "texte": "À trois heures, il m'a apporté un verre d'eau.",
+  "debut": 42.031,
+  "fin": 43.513
+ },
+ {
+  "ligne": 14,
+  "qui": "lucas",
+  "texte": "Avec une paille.",
+  "debut": 44.093,
+  "fin": 44.705
+ },
+ {
+  "ligne": 15,
+  "qui": "lucas",
+  "texte": "Clémence, elle, dormait. Enfin, je croyais.",
+  "debut": 45.185,
+  "fin": 47.596
+ },
+ {
+  "ligne": 16,
+  "qui": "lucas",
+  "texte": "Chaque fois que je m'arrêtais, sous la couverture, une petite voix disait :",
+  "debut": 47.976,
+  "fin": 50.409
+ },
+ {
+  "ligne": 17,
+  "qui": "clemence",
+  "texte": "Et après ?",
+  "debut": 50.689,
+  "fin": 51.179
+ },
+ {
+  "ligne": 18,
+  "qui": "lucas",
+  "texte": "Quarante-sept histoires. Je n'en avais fini aucune.",
+  "debut": 51.759,
+  "fin": 53.755
+ },
+ {
+  "ligne": 19,
+  "qui": "lucas",
+  "texte": "À sept heures, la lumière est revenue. Clic. Toute la ville s'est rallumée.",
+  "debut": 54.135,
+  "fin": 57.397
+ },
+ {
+  "ligne": 20,
+  "qui": "lucas",
+  "texte": "Papi a retrouvé son match. Hugo a retrouvé sa voix.",
+  "debut": 57.877,
+  "fin": 60.253
+ },
+ {
+  "ligne": 21,
+  "qui": "lucas",
+  "texte": "Le cauchemar n'est pas parti.",
+  "debut": 60.733,
+  "fin": 61.714
+ },
+ {
+  "ligne": 22,
+  "qui": "lucas",
+  "texte": "Il était toujours là, au pied du lit. En pleine lumière.",
+  "debut": 62.194,
+  "fin": 64.39
+ },
+ {
+  "ligne": 23,
+  "qui": "lucas",
+  "texte": "Il n'avait jamais eu peur de la lumière. Il avait peur de rater la fin.",
+  "debut": 64.97,
+  "fin": 67.439
+ },
+ {
+  "ligne": 24,
+  "qui": "lucas",
+  "texte": "Une seule chose ne s'était pas rallumée. Le lapin.",
+  "debut": 68.119,
+  "fin": 70.184
+ },
+ {
+  "ligne": 25,
+  "qui": "lucas",
+  "texte": "Il n'était pas en panne. Il était débranché.",
+  "debut": 70.664,
+  "fin": 72.39
+ },
+ {
+  "ligne": 26,
+  "qui": "lucas",
+  "texte": "Clémence n'a jamais eu peur du noir.",
+  "debut": 73.07,
+  "fin": 74.257
+ },
+ {
+  "ligne": 27,
+  "qui": "lucas",
+  "texte": "Elle avait peur que je m'endorme avant la fin.",
+  "debut": 74.737,
+  "fin": 76.066
+ },
+ {
+  "ligne": 28,
+  "qui": "lucas",
+  "texte": "Maintenant, tous les soirs, elle débranche le lapin.",
+  "debut": 76.946,
+  "fin": 78.879
+ },
+ {
+  "ligne": 29,
+  "qui": "lucas",
+  "texte": "Le cauchemar arrive à neuf heures. Avec des biscuits.",
+  "debut": 79.159,
+  "fin": 81.317
+ },
+ {
+  "ligne": 30,
+  "qui": "lucas",
+  "texte": "Clémence lui a appris à les tremper dans le lait.",
+  "debut": 81.697,
+  "fin": 83.177
+ },
+ {
+  "ligne": 31,
+  "qui": "lucas",
+  "texte": "Et quand je m'arrête, ils disent tous les deux :",
+  "debut": 83.557,
+  "fin": 84.905
+ },
+ {
+  "ligne": 32,
+  "qui": "clemence",
+  "texte": "Et après ?",
+  "debut": 85.185,
+  "fin": 85.674
+ },
+ {
+  "ligne": 33,
+  "qui": "cauchemar",
+  "texte": "Et après ?",
+  "debut": 85.804,
+  "fin": 86.402
+ },
+ {
+  "ligne": 34,
+  "qui": "lucas",
+  "texte": "Je n'ai toujours pas de fin.",
+  "debut": 87.082,
+  "fin": 87.887
+ }
+]

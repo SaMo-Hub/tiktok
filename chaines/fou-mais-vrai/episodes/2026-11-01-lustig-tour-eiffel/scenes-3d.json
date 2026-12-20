@@ -1,0 +1,284 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "salon du Crillon, Victor en bout de table annonce la démolition"
+ },
+ {
+  "id": "demolie",
+  "line": 0,
+  "word": "démolie",
+  "transition": "cut",
+  "action": "les ferrailleurs sursautent : DÉMOLIE ?!"
+ },
+ {
+  "id": "vendre",
+  "line": 0,
+  "word": "vendre",
+  "transition": "cut",
+  "action": "gros plan Victor, clin d'œil"
+ },
+ {
+  "id": "paris",
+  "line": 1,
+  "transition": "fade",
+  "action": "Paris 1925, le Champ-de-Mars et la tour"
+ },
+ {
+  "id": "crillon",
+  "line": 1,
+  "word": "salon",
+  "transition": "cut",
+  "action": "plongée sous le lustre : HÔTEL DE CRILLON"
+ },
+ {
+  "id": "oreilles",
+  "line": 1,
+  "word": "ferrailleurs",
+  "transition": "cut",
+  "action": "les ferrailleurs n'en croient pas leurs oreilles"
+ },
+ {
+  "id": "fonctionnaire",
+  "line": 2,
+  "transition": "cut",
+  "action": "contre-plongée sur Victor, étiquette LE DIRECTEUR ADJOINT"
+ },
+ {
+  "id": "ministere",
+  "line": 2,
+  "word": "ministère",
+  "transition": "cut",
+  "action": "macro sur la lettre à en-tête du ministère"
+ },
+ {
+  "id": "vrai",
+  "line": 3,
+  "transition": "cut",
+  "action": "gros plan : VICTOR LUSTIG"
+ },
+ {
+  "id": "escroc",
+  "line": 3,
+  "word": "et",
+  "transition": "cut",
+  "action": "clin d'œil : ESCROC !"
+ },
+ {
+  "id": "journal",
+  "line": 4,
+  "transition": "fade",
+  "action": "le journal : la tour coûte une fortune"
+ },
+ {
+  "id": "fortune",
+  "line": 4,
+  "word": "tour",
+  "transition": "whip",
+  "action": "la tour : UNE FORTUNE À ENTRETENIR"
+ },
+ {
+  "id": "papier",
+  "line": 5,
+  "transition": "cut",
+  "action": "le tampon s'abat sur le faux papier"
+ },
+ {
+  "id": "entete",
+  "line": 5,
+  "word": "l'en-tête",
+  "transition": "cut",
+  "action": "très gros plan sur l'en-tête"
+ },
+ {
+  "id": "convoque",
+  "line": 5,
+  "word": "convoque",
+  "transition": "cut",
+  "action": "les ferrailleurs entrent dans le salon"
+ },
+ {
+  "id": "disparaitre",
+  "line": 6,
+  "transition": "cut",
+  "action": "la maquette de la tour tombe sur la table"
+ },
+ {
+  "id": "tonnes",
+  "line": 6,
+  "word": "sept",
+  "transition": "whip",
+  "action": "contre-plongée sur la tour : 7 000 TONNES"
+ },
+ {
+  "id": "chut",
+  "line": 6,
+  "word": "mais",
+  "transition": "cut",
+  "action": "Victor, doigt sur la bouche : CHUT !"
+ },
+ {
+  "id": "cible",
+  "line": 7,
+  "transition": "cut",
+  "action": "vue subjective de Victor : la cible"
+ },
+ {
+  "id": "andre",
+  "line": 7,
+  "word": "andré",
+  "transition": "cut",
+  "action": "André Poisson, étiquette"
+ },
+ {
+  "id": "nom",
+  "line": 7,
+  "word": "rêve",
+  "transition": "cut",
+  "action": "André rêve de se faire un nom"
+ },
+ {
+  "id": "femme",
+  "line": 8,
+  "transition": "fade",
+  "action": "chez les Poisson : Mme Poisson méfiante"
+ },
+ {
+  "id": "louche",
+  "line": 8,
+  "word": "fonctionnaire",
+  "transition": "cut",
+  "action": "gros plan : LOUCHE…"
+ },
+ {
+  "id": "confidence",
+  "line": 9,
+  "transition": "fade",
+  "action": "près de la fenêtre, Victor se penche vers André"
+ },
+ {
+  "id": "malpaye",
+  "line": 9,
+  "word": "très",
+  "transition": "cut",
+  "action": "Victor, mine triste : TRÈS MAL PAYÉ"
+ },
+ {
+  "id": "potdevin",
+  "line": 9,
+  "word": "accepterait",
+  "transition": "cut",
+  "action": "clin d'œil : UN POT-DE-VIN ?"
+ },
+ {
+  "id": "rassure",
+  "line": 10,
+  "transition": "cut",
+  "action": "André soulagé : OUF !"
+ },
+ {
+  "id": "forcement",
+  "line": 10,
+  "word": "c'est",
+  "transition": "cut",
+  "action": "André triomphe : FORCÉMENT UN VRAI !"
+ },
+ {
+  "id": "paie",
+  "line": 11,
+  "transition": "cut",
+  "action": "macro : l'enveloppe et les billets glissent sur la table"
+ },
+ {
+  "id": "file",
+  "line": 11,
+  "word": "victor",
+  "transition": "whip",
+  "action": "train de nuit Paris – Vienne, Victor à la fenêtre"
+ },
+ {
+  "id": "semaines",
+  "line": 12,
+  "transition": "fade",
+  "action": "Vienne : Victor lit les journaux, les piles montent"
+ },
+ {
+  "id": "rien",
+  "line": 12,
+  "word": "et",
+  "transition": "cut",
+  "action": "Victor blasé : RIEN."
+ },
+ {
+  "id": "plainte",
+  "line": 13,
+  "transition": "fade",
+  "action": "André se cache la tête, sa femme le regarde"
+ },
+ {
+  "id": "honte",
+  "line": 13,
+  "word": "trop",
+  "transition": "cut",
+  "action": "gros plan André rouge de honte"
+ },
+ {
+  "id": "revient",
+  "line": 14,
+  "transition": "fade",
+  "action": "Paris au crépuscule : Victor revient, valise à la main"
+ },
+ {
+  "id": "recommence",
+  "line": 14,
+  "word": "recommence",
+  "transition": "cut",
+  "action": "même salon, même cadrage, d'autres ferrailleurs"
+ },
+ {
+  "id": "police",
+  "line": 15,
+  "transition": "whip",
+  "action": "le second acheteur au commissariat"
+ },
+ {
+  "id": "fuite",
+  "line": 15,
+  "word": "victor",
+  "transition": "whip",
+  "action": "un paquebot dans la nuit : L'AMÉRIQUE"
+ },
+ {
+  "id": "billets",
+  "line": 16,
+  "transition": "fade",
+  "action": "Victor et ses faux billets"
+ },
+ {
+  "id": "prison",
+  "line": 16,
+  "word": "termine",
+  "transition": "cut",
+  "action": "Alcatraz la nuit, le phare"
+ },
+ {
+  "id": "livre",
+  "line": 17,
+  "transition": "fade",
+  "action": "le livre de l'agent : The Man Who Sold the Eiffel Tower"
+ },
+ {
+  "id": "agent",
+  "line": 17,
+  "word": "l'agent",
+  "transition": "cut",
+  "action": "l'agent des services secrets écrit"
+ },
+ {
+  "id": "fin",
+  "line": 18,
+  "transition": "cut",
+  "action": "retour au salon : Victor revient en bout de table (même cadrage que l'ouverture)"
+ }
+]

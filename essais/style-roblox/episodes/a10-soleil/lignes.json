@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, quand quelqu'un dit « soleil », tout le monde se fige.",
+  "debut": 0.25,
+  "fin": 2.655
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Pendant une minute. Même en plein saut.",
+  "debut": 2.935,
+  "fin": 4.556
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Au foot, on ne marque jamais. Le gardien crie « soleil » à chaque tir.",
+  "debut": 5.036,
+  "fin": 8.194
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le boulanger a dit « soleil » en sortant un gâteau. Le gâteau, lui, a continué.",
+  "debut": 8.674,
+  "fin": 12.271
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Les mariages finissent toujours bizarrement. « Vous pouvez embrasser la mariée, sous ce beau soleil. »",
+  "debut": 12.851,
+  "fin": 16.171
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le maire s'en sert pour doubler aux caisses du supermarché.",
+  "debut": 16.751,
+  "fin": 18.605
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "On dit qu'il a gagné ses six élections comme ça.",
+  "debut": 19.185,
+  "fin": 20.649
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Moi, je ne me fige pas. Personne ne sait pourquoi.",
+  "debut": 21.129,
+  "fin": 24.305
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Je pourrais en profiter. Mais je suis quelqu'un de bien.",
+  "debut": 24.785,
+  "fin": 26.961
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Presque.",
+  "debut": 27.441,
+  "fin": 27.82
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Jeudi, à la météo de vingt heures, la présentatrice a dit :",
+  "debut": 28.4,
+  "fin": 30.799
+ },
+ {
+  "ligne": 11,
+  "qui": "mere",
+  "texte": "Demain, grand soleil sur toute la région.",
+  "debut": 31.079,
+  "fin": 33.433
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Et la chaîne météo l'a répété. En boucle. Toute la nuit.",
+  "debut": 34.113,
+  "fin": 36.768
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Toute la ville s'est figée. Sauf moi.",
+  "debut": 37.248,
+  "fin": 38.794
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "La ville entière, immobile. Même les pigeons.",
+  "debut": 39.374,
+  "fin": 41.499
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "J'ai foncé vers le frigo. Pour finir les desserts.",
+  "debut": 41.979,
+  "fin": 44.04
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Le frigo était vide.",
+  "debut": 44.52,
+  "fin": 45.412
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Quelqu'un était passé avant moi. J'ai suivi les miettes.",
+  "debut": 46.092,
+  "fin": 48.194
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Jusqu'à la chambre de papi.",
+  "debut": 48.574,
+  "fin": 49.527
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Papi ne se fige pas non plus. Depuis mille neuf cent soixante-deux.",
+  "debut": 50.207,
+  "fin": 52.612
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Et la présentatrice de la météo…",
+  "debut": 53.092,
+  "fin": 54.296
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "C'est sa copine.",
+  "debut": 54.876,
+  "fin": 55.494
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Ils s'offrent un grand soleil tous les jeudis.",
+  "debut": 56.174,
+  "fin": 57.421
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Ils pique-niquent au milieu de l'autoroute.",
+  "debut": 58.001,
+  "fin": 59.244
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Depuis, j'ai la moitié des desserts.",
+  "debut": 59.824,
+  "fin": 61.192
+ }
+]

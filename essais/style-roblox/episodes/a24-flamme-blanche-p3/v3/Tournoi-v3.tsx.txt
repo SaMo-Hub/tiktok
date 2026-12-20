@@ -1,0 +1,599 @@
+// « La flamme blanche » partie 3 : « Le tournoi » (a24, 17/12/2026). Même technique que a23 (PrixOmbre.tsx) : un plan = {n, t, lieu, vue (repère LOCAL du lieu), jeu},
+// une seule horloge (la voix : lignes.json / mots.json de a24), Eclairage4 + ECL_REF, FX5, poses/animations Anim4, visages animés.
+// Objets propres à l'épisode : ObjetsTournoi.tsx (rochers, soleil concentré, sable → verre, barrière, gong, tableau des combats, cachot, ombre qui rit)
+// et la prop `fantome` de Perso4 (mains qui s'effacent). Relecture : RelectureTournoi (3 instants par plan, `liste`, `sansTexte`).
+import React from "react";
+import {AbsoluteFill, Audio, getInputProps, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
+import {ThreeCanvas} from "@remotion/three";
+import * as THREE from "three";
+import {Angles4, Perso4Props, repereMain4, usePret4} from "./Perso4";
+import {PersoVif4, Vif, propsVif} from "./PersoVif4";
+import {Partie, VIF, mix, lancerTerre, lancerFoudre, rireVif, recul, coudre as coudreA} from "./Anim4";
+import {Champs, LanterneRue5} from "./Ville5";
+import {Cam4, V, V3, Vue4, cibleVue, Flamme} from "./Decor4";
+import {COME, DIRECTRICE4, BASTIEN, ZEPHINE, MERE4, MILO, figurant} from "./Troupe4";
+import {Eclairage4, Eclairage4Props} from "./Eclairage4";
+import {ECL_REF, PEAU_FONCEE} from "./EclRef";
+import {LIEUX} from "./Decors4";
+import {Vide} from "./Lieux4";
+import {Etincelles5, Feu5, Lumiere5, Poussiere5, Eclats5, Foudre5, Anneau5, Terre5} from "./FX5";
+import {EpeeLumiere, TraineeEpee} from "./EpeeLumiere";
+import {GrandOeil5} from "./FX5Extra";
+import {OmbrePlate} from "./Ombre5";
+import {combiner, miroir, pose, poser} from "./Poses4";
+import {Arene} from "./LieuArene";
+import {ChaumiereNuit} from "./LieuChaumiere";
+import mots from "../../episodes/a24-flamme-blanche-p3/mots.json";
+import bouches from "../../episodes/a24-flamme-blanche-p3/bouche.json";
+import lignesVoix from "../../episodes/a24-flamme-blanche-p3/lignes.json";
+import {
+	ALLUMEUR, ELEVE_FEU, MERE_C, Plan, Etoffe, accel, choc, gros, k01, lis, mx, vif, paume, OmbreDebout, SolLueur,
+} from "./FlammeBlanche";
+import {SansOmbre} from "./ObjetsPrixOmbre";
+import {
+	BarriereBois, Cachot, Cuillere, Gong, OmbreRieuse, OmbreSeule, VagueDalles, PlaqueSable, Roc, RocCoupe, SoleilCiel, SoleilConcentre, TableauCombats, VerrePlaque, MAT_BOIS,
+} from "./ObjetsTournoi";
+import {SautBlanc} from "./ObjetsPrixOmbre";
+
+const SLUG = "a24-flamme-blanche-p3";
+// ---------------------------------------------------------------- horloge : la voix de a24
+const LG = lignesVoix as {debut: number; fin: number}[];
+const MT = (mots as {mots: {mot: string; debut: number; fin: number; ligne: number}[]}).mots;
+const L = (i: number, k = 0) => LG[i].debut + k * (LG[i].fin - LG[i].debut);
+const M = (i: number, m: string, k = 0, n = 0) => {const w = MT.filter((q) => q.ligne === i && q.mot === m)[n]; if (!w) throw new Error(`mot absent : ${i} ${m}`); return w.debut + k * (w.fin - w.debut);};
+export const FIN_TOURNOI = LG[LG.length - 1].fin + 0.3;
+export const DUREE_TOURNOI = Math.round(FIN_TOURNOI * 30) / 30;
+const B = bouches as unknown as Record<string, string>;
+const brut = (s: string, i: number) => (i >= 0 && i < s.length ? (s.charCodeAt(i) - 48) / 9 : 0);
+const en = (qui: string, t: number) => {
+	const s = B[qui]; if (!s) return 0;
+	const i = Math.round(t * 30), m = (j: number) => Math.max(brut(s, j - 2), brut(s, j - 1), brut(s, j), brut(s, j + 1), brut(s, j + 2));
+	return (m(i - 1) + 2 * m(i) + m(i + 1)) / 4;
+};
+type Pi = Perso4Props["expr"];
+const VG = "village" as const, CH = "chaumiere" as const, AR = "arene" as const, VI = "vide" as const;
+const S3 = Math.sin;
+
+// ---------------------------------------------------------------- lumières
+const NUIT_RUE: Partial<Eclairage4Props> = {...ECL_REF.toitNuit, hemi: ["#8a94e8", "#222a5a", 1.5]};
+/** Soleil de l'arène : la caméra est toujours du côté du soleil (visages éclairés de face). */
+const SOL_PLUS: Partial<Eclairage4Props> = {soleil: {c: "#ffc884", i: 4.4, dir: [-26, 21, 20], ombre: 66}};
+const SOL_MOINS: Partial<Eclairage4Props> = {soleil: {c: "#ffc884", i: 4.4, dir: [-26, 21, -20], ombre: 66}};
+const SOL_COTE: Partial<Eclairage4Props> = {soleil: {c: "#ffc884", i: 4.4, dir: [-8, 21, 30], ombre: 66}};
+const SOL_G: Partial<Eclairage4Props> = {soleil: {c: "#ffc884", i: 4.4, dir: [-30, 21, -4], ombre: 66}};
+const SOL_HAUT: Partial<Eclairage4Props> = {soleil: {c: "#ffd49a", i: 4.6, dir: [-12, 34, -8], ombre: 66}};
+const SOL_D: Partial<Eclairage4Props> = {soleil: {c: "#ffc884", i: 4.4, dir: [30, 21, -4], ombre: 66}};
+const DIR_SOL: V3 = [-26, 21, 20];
+
+// ---------------------------------------------------------------- repères de l'arène (locaux)
+const MZ = -22, BZ = -6, TAILLE_B = 1.75, MZ2 = -27, MF = -9;
+const BAST_P: V3 = [0, 0, BZ];
+const PODIUM_Y = 7.6;
+const COME_P: V3 = [0, PODIUM_Y, 38.7], AMI_P: V3[] = [[-3.5, PODIUM_Y, 38.5], [3.7, PODIUM_Y, 38.5]];
+const LOGE_P: V3 = [0, 11.8, -45.8];
+const PORTE: V3 = [2.4, 0, 36.2];
+const MUR_Z = -36.6;
+const BARR_Z = 24;
+
+// ---------------------------------------------------------------- distribution
+const BAST = {...BASTIEN, taille: TAILLE_B};
+const AMI_A = figurant(5201, {maison: "feu", genre: "garcon"}), AMI_B = figurant(5207, {maison: "feu", genre: "garcon"});
+const FOULE_F = [0, 1, 2, 3, 4, 5].map((i) => figurant(5400 + i * 13, {maison: (["feu", "eau", "terre", "foudre", "air", "feu"] as const)[i], genre: i % 3 === 2 ? "fille" : "garcon"}));
+const VICTIME = {...figurant(4829, {maison: "air", genre: "garcon"}), taille: 1.1};
+
+type Ex = Perso4Props["expr"];
+const MiloA: React.FC<{t: number; p?: V3; lacet?: number; expr?: Ex; a?: Angles4; regard?: [number, number]; humeur?: Vif["humeur"]; vif?: number; parties?: readonly Partie[]; parle?: number; nom?: string; objetD?: React.ReactNode}> = ({t, p = [0, 0, MZ], lacet = 0, expr = "determine", a, regard, humeur = "tendu", vif = 1, parties, nom = "Mi", objetD}) => (
+	<PersoVif4 nom={nom} {...MILO} pos={p} lacet={lacet} t={t} ampl={0.4} expr={expr} a={a ?? pose("repos", t)} regard={regard} humeur={humeur} vif={vif} parties={parties} objetD={objetD} />
+);
+const aBast = (t: number): Angles4 => ({...pose("repos", t), brasD: [40, 16, 112 + 6 * S3(t * 9), 0, 0], brasG: [40, 16, 112 + 6 * S3(t * 9 + 2), 0, 0], jambeD: [-4, 6, 0, 10], jambeG: [-4, 6, 0, 10], taille: [6, 0, 0]});
+const Bast: React.FC<{t: number; p?: V3; lacet?: number; expr?: Ex; a?: Angles4; humeur?: Vif["humeur"]; parties?: readonly Partie[]; vif?: number; nom?: string}> = ({t, p = BAST_P, lacet = 180, expr = "determine", a, humeur = "fier", parties, vif = 0.6, nom = "Ba"}) => (
+	<PersoVif4 nom={nom} {...BAST} pos={p} lacet={lacet} t={t} ampl={0.4} expr={expr} a={a ?? aBast(t)} humeur={humeur} vif={vif} parties={parties} />
+);
+const Come: React.FC<{t: number; p?: V3; expr?: Ex; a?: Angles4; parle?: boolean; regard?: [number, number]}> = ({t, p = COME_P, expr = "mepris", a, parle, regard}) => (
+	<PersoVif4 nom="Come" {...COME} pos={p} lacet={180} t={t} ampl={0.3} expr={expr} parle={parle ? en("come", t) : 0} a={a ?? pose("brasCroises", t)} regard={regard} humeur="fier" vif={0.6} parties={VIF.tete} />
+);
+const Amis: React.FC<{t: number; rire?: boolean; debout?: boolean}> = ({t, rire, debout}) => <>
+	<PersoVif4 nom="Ami1" {...AMI_A} pos={AMI_P[0]} lacet={176} t={t + 1} ampl={0.4} expr={rire ? "rire" : "moqueur"} a={rire ? poser(rireVif(t, 6.1)) : pose("repos", t)} humeur="joyeux" vif={0.6} parties={debout ? VIF.haut : VIF.tete} />
+	<PersoVif4 nom="Ami2" {...AMI_B} pos={AMI_P[1]} lacet={186} t={t + 2} ampl={0.4} expr={rire ? "rire" : "moqueur"} a={rire ? poser(rireVif(t, 8.3, {manière: "genou"})) : pose("repos", t)} humeur="joyeux" vif={0.6} parties={debout ? VIF.haut : VIF.tete} />
+</>;
+const Dir: React.FC<{t: number; p?: V3; expr?: Ex; parle?: boolean}> = ({t, p = LOGE_P, expr = "mepris", parle}) => (
+	<PersoVif4 nom="Dir" {...DIRECTRICE4} pos={p} lacet={0} t={t} ampl={0.4} expr={expr} parle={parle ? en("directrice", t) : 0} a={{...pose("repos", t), brasG: [24, 4, 82, 70, 10], brasD: [24, 4, 82, 70, 10], cou: [4, 0, 0]}} humeur="fier" vif={0.6} parties={VIF.debout} />
+);
+
+// ---------------------------------------------------------------- temps clés
+const T_FRAP1 = M(9, "sol");
+const T_EPEE = L(10) - 0.12, T_C1 = M(10, "rocher") + 0.02, T_C2 = M(10, "autre") + 0.02, T_LANCE = M(10, "lançait") - 0.2;
+const T_ECRASE = M(11, "écrasé") - 0.02, T_MUR = M(11, "contre") + 0.1;
+const T_SOLEIL = M(13, "soleil"), T_SERRE = M(13, "serré"), T_POINT = M(13, "point");
+const T_ROUGE0 = L(14) + 0.1, T_ROUGE = M(14, "rouge"), T_BLANC = M(14, "blanc"), T_VERRE = M(14, "verre");
+const T_FRAP2 = M(15, "sol");
+const T_GLISSE = M(16, "glissé"), T_DASH = M(16, "Un") - 0.16, T_COUP2 = M(16, "coup") + 0.07, T_BAR = M(16, "traversé") - 0.2;
+const T_GONG = M(6, "Premier") + 0.05;
+const T_CUILLERE = M(21, "tenir") + 0.12;
+const T_ECLAIR = M(25, "seconde") - 0.05;
+const H15: V3 = (() => {const p: Perso4Props = {nom: "Ba", ...BAST, pos: BAST_P, lacet: 180, t: 0, ampl: 0.3, a: lancerTerre(0.04, {variante: "frappe"})}; return paume(p, 0.1, -0.2);})();
+
+// ---------------------------------------------------------------- animations
+/** Coup d'épée de Milo vers le bas-gauche : bras armé puis frappe à `tc` (repris de a23 `propsCoup`). */
+const angCoup = (tt: number, tc: number): Angles4 => {
+	const t = tt - tc + 1.0, arme = lis(k01(t, 0.1, 0.88)), coup = k01(t, 0.88, 1.08), cc = 1 - Math.pow(1 - coup, 2.4), r = lis(k01(t, 1.3, 1.9));
+	const lever = coup > 0 ? mx(160, 28, cc) : mx(40, 160, arme), ecart = coup > 0 ? mx(30, -34, cc) : mx(0, 30, arme), coude = coup > 0 ? mx(50, 6, cc) : mx(60, 50, arme);
+	return {...pose("repos", tt), brasD: [mx(lever, 40, r * 0.3), mx(ecart, -20, r * 0.3), coude, 0, 0], brasG: [mx(14, 30, cc), mx(8, 20, cc), 40], taille: [mx(-6 * arme, 16, cc), mx(-10 * arme, 14, cc), 0], cou: [mx(0, 10, cc), 0, 0], racine: [0, mx(0, 6, cc), 0]};
+};
+const angDeuxCoups = (t: number): Angles4 => mix(angCoup(t, T_C1), angCoup(t, T_C2), lis(k01(t, T_C1 + 0.2, T_C1 + 0.46)));
+const propsMiloCoups = (t: number, p: V3 = [0, 0, MZ], lacet = 0): Perso4Props => ({nom: "Mi", ...MILO, pos: p, lacet, t, ampl: 0.3, expr: "colere", a: angDeuxCoups(t)});
+/** Milo qui se prépare à l'épée : poing serré devant la poitrine, la lame jaillit à `T_EPEE`. */
+const angNaissance = (t: number): Angles4 => {const k = lis(k01(t, T_EPEE - 0.6, T_EPEE - 0.05)); return {...pose("repos", t), brasD: [mx(22, 14, k), mx(16, 56, k), mx(84, 74, k), mx(6, -24, k), 0], brasG: [12, 8, 20], taille: [mx(4, 0, k), 0, 0], cou: [mx(10, 4, k), mx(0, -14, k), 0]};};
+
+// ---------------------------------------------------------------- mère : mains qui s'effacent
+const MERE_A = (t: number, o: {cuillere?: boolean}): Angles4 => {
+	const base: Angles4 = {...pose("assis", t, {sol: false}), brasD: [28, -10, 56, 18, 0], brasG: [28, 10, 56, 18, 0], cou: [-6, -14, 0]};
+	if (o.cuillere) return {...base, brasD: [40 + 2.5 * S3(t * 23), -16, 72 + 4 * S3(t * 19), 8, -5], cou: [-4, -12, 0]};
+	return base;
+};
+const Mere: React.FC<{t: number; k?: number; long?: number; cuillere?: boolean; expr?: Ex; parle?: boolean; sansOmbre?: boolean; cuillTombe?: number; regard?: [number, number]; grains?: boolean}> = ({t, k = 0, long = 0.5, cuillere, expr = "calme", parle, sansOmbre = true, cuillTombe, regard = [0, -0.5], grains}) => {
+	const pm: Perso4Props & Vif = {nom: "Mere", ...MERE4, pos: MERE_C, lacet: 10, t, ampl: 0.5, parle: parle ? en("mere", t) : 0, a: MERE_A(t, {cuillere: cuillere && (cuillTombe === undefined || t < cuillTombe)}), expr, regard, vif: 0.6, parties: VIF.souffle,
+		fantome: k > 0 ? {k, long} : undefined, objetD: cuillere && (cuillTombe === undefined || t < cuillTombe) ? <Cuillere /> : undefined};
+	const pv = propsVif(pm);
+	const main = new THREE.Vector3(0, 0, 0.2).applyMatrix4(repereMain4(propsVif({...pm, t: cuillTombe ?? t, a: MERE_A(cuillTombe ?? t, {cuillere: true})}), -1));
+	const u = cuillTombe === undefined ? -1 : t - cuillTombe, y = Math.max(3.38, main.y - 0.5 * 26 * u * u);
+	const E = <SansOmbre actif={sansOmbre}><PersoVif4 {...pm} /></SansOmbre>;
+	void pv;
+	return <>{E}<Etoffe />
+		{cuillTombe !== undefined && u >= 0 && <group position={[main.x + 0.05 * u, y, main.z + 0.15 * u]} rotation={[0.5 + u * 5, 0.3, y <= 3.4 ? 1.3 : u * 3]}><Cuillere /></group>}
+		{grains && k > 0.1 && [0, 1, 2].map((i) => <Etincelles5 key={i} p={paume(pv, 0.2, -0.2)} age={((t * 1.1 + i * 0.37) % 1.3)} n={5} vitesse={0.8} dur={1.3} c="#a8d0ff" seed={i + 4} haut={1} />)}
+	</>;
+};
+/** Mère assise à sa table (21-22) : `cuiller` = avant-bras sur la table, la main droite tient la cuillère ; `mains` = les deux mains levées de part et d'autre du buste, paumes vers elle ; `bas` = bras le long du corps. */
+type ModeT = "cuiller" | "mains" | "bas";
+const aTable = (t: number, mode: ModeT, tient: boolean): Angles4 => {
+	const b: Angles4 = {...pose("assis", t, {sol: false}), taille: [4, 0, 0]};
+	if (mode === "cuiller") return {...b, brasD: [52 + (tient ? 3 * S3(t * 21) : 0), -10, 18 + (tient ? 4 * S3(t * 17) : 0), 8, -6], brasG: [50, 10, 20, -8, 6], cou: [-4, -12, 0]};
+	if (mode === "mains") return {...b, brasD: [24, -40, 98, 20, 0], brasG: [24, 40, 98, -20, 0], cou: [2, -6, 0], taille: [-2, 0, 0]};
+	return {...b, brasD: [8, -6, 12, 0, 0], brasG: [8, 6, 12, 0, 0], cou: [0, -8, 0]};
+};
+const propsTable = (t: number, mode: ModeT, tient: boolean, o: {k?: number; long?: number; net?: boolean} = {}): Perso4Props & Vif => ({nom: "Mere", ...MERE4, pos: MERE_C, lacet: 10, t, ampl: 0.5, a: aTable(t, mode, tient), vif: 0.8, humeur: "nerveux", parties: VIF.souffle, fantome: o.k ? {k: o.k, long: o.long ?? 0.65, net: o.net} : undefined});
+const S_CUIL = 0.85, T_TOMBE = 0.28, Y_TABLE = 3.46;
+const MereTable: React.FC<{t: number; sansMere?: boolean; mode?: ModeT; k?: number; long?: number; net?: boolean; expr?: Ex; parle?: boolean; regard?: [number, number]; grains?: boolean}> = ({t, sansMere, mode = "cuiller", k = 0, long = 0.65, net, expr = "malheureux", parle, regard = [0.1, -0.2], grains}) => {
+	const tient = mode === "cuiller" && t < T_CUILLERE;
+	const pm = {...propsTable(t, mode, tient, {k, long, net}), expr, regard, parle: parle ? en("mere", t) : 0, objetD: tient ? <Cuillere s={S_CUIL} /> : undefined};
+	const pv = propsVif(pm);
+	const hm = new THREE.Vector3(0, 0, 0.3).applyMatrix4(repereMain4(propsVif(propsTable(T_CUILLERE, "cuiller", true)), -1)), u = t - T_CUILLERE;
+	let y = hm.y, rz = 0.2;
+	if (u >= 0) {
+		if (u < T_TOMBE) {y = hm.y - (hm.y - Y_TABLE) * Math.pow(u / T_TOMBE, 2); rz = 0.2 + u * 6;}
+		else {const v = u - T_TOMBE, hop = v < 0.32 ? 0.35 * 4 * (v / 0.32) * (1 - v / 0.32) : 0; y = Y_TABLE + hop; rz = 1.5 + (v < 0.32 ? v * 3 : 0.9);}
+	}
+	const main = (c: -1 | 1) => paume({...pv, a: {...pv.a}}, 0.2, -0.2) && new THREE.Vector3(0, -0.2, 0.2).applyMatrix4(repereMain4(pv, c)).toArray() as V3;
+	return <>
+		{!sansMere && <SansOmbre><PersoVif4 {...pm} /></SansOmbre>}<Etoffe />
+		{mode === "cuiller" && u >= 0 && <group position={[hm.x + 0.1 * Math.min(u, T_TOMBE), y, hm.z + 0.3 * Math.min(u, T_TOMBE)]} rotation={[0.35 + (u < T_TOMBE ? u * 3 : 0), 0.4, rz]}><Cuillere s={S_CUIL} /></group>}
+		{grains && k > 0.1 && ([-1, 1] as const).flatMap((c) => [0, 1, 2].map((i) => <Etincelles5 key={`${c}${i}`} p={main(c)} age={((t * 1.1 + i * 0.4 + (c > 0 ? 0.5 : 0)) % 1.3)} n={6} vitesse={1.1} dur={1.3} c="#bfe0ff" seed={i + 4 + c} haut={1.3} />))}
+	</>;
+};
+const POS_CUILLERE: V3 = (() => {const m = new THREE.Vector3(0, 0, 0.3).applyMatrix4(repereMain4(propsVif(propsTable(T_CUILLERE, "cuiller", true)), -1)); return [m.x + 0.1 * T_TOMBE, Y_TABLE, m.z + 0.3 * T_TOMBE];})();
+const mainMere = (t: number, o: {cuillere?: boolean} = {}): V3 => paume(propsVif({nom: "Mere", ...MERE4, pos: MERE_C, lacet: 10, t, ampl: 0.5, a: MERE_A(t, o), vif: 0.6, parties: VIF.souffle}), 0.1, -0.2);
+
+// ---------------------------------------------------------------- l'orbe (vide)
+const MiloVideA: React.FC<{t: number; lacet: number; expr: Pi; regard?: [number, number]; reflet?: boolean}> = ({t, lacet, expr, regard, reflet = true}) => {
+	const p: Perso4Props = {nom: "Mi", ...MILO, pos: [0, 0, 0], lacet, t, a: {...pose("repos", t), brasD: [6, 14, 10], brasG: [6, 14, 10]}};
+	return <><PersoVif4 {...p} expr={expr} regard={regard} vif={0} />{reflet && <group position={[0, -0.4, 0]} scale={[1, -1, 1]}><PersoVif4 {...p} expr={expr} regard={regard} vif={0} /></group>}</>;
+};
+const SixYeux: React.FC<{t: number; t0: number; pulse: number; ferme?: number}> = ({t, t0, pulse, ferme = 0}) => {
+	const P: V3[] = [[-9, 10.5, -26], [0, 14.5, -27], [9, 10.5, -26], [-5.5, 5.2, -25], [5.5, 5.2, -25], [0, 9.2, -24.6]];
+	return <>{P.map((p, i) => <GrandOeil5 key={i} p={p} s={2.1} ouvre={lis(k01(t, t0 + i * 0.07, t0 + i * 0.07 + 0.28)) * (1 - ferme)} t={t + i * 0.7} pulse={pulse} regard={[0, -0.3]} />)}</>;
+};
+
+// ---------------------------------------------------------------- l'arène : décors de jeu
+const Foule6: React.FC<{t: number; z?: number; expr?: Ex; rire?: boolean; gel?: boolean}> = ({t, z = 10, expr = "surpris", rire, gel}) => <>
+	{FOULE_F.map((f, i) => <PersoVif4 key={i} nom={"Fg" + i} {...f} pos={[-7.5 + i * 3.0, 0, z + (i % 2) * 1.2]} lacet={180 + (i - 2.5) * 8} t={gel ? 17 + i : t + i * 0.7} ampl={gel ? 0 : 0.4} expr={rire ? "rire" : expr} a={rire ? poser(rireVif(t, i * 1.9)) : pose("repos", gel ? 17 : t)} humeur="nerveux" vif={gel ? 0 : 0.6} ouverts={gel} />)}
+</>;
+/** Rochers de Bastien lancés vers Milo : arc de (0,y0,BZ) à (xf,y1,zf), `u` 0…1 ; plusieurs numérotés. */
+const arc = (de: V3, vers: V3, u: number, h = 9): V3 => [mx(de[0], vers[0], u), mx(de[1], vers[1], u) + h * 4 * u * (1 - u), mx(de[2], vers[2], u)];
+const ROCS_10 = Array.from({length: 10}, (_, i) => ({t0: T_LANCE + i * 0.075, de: [S3(i * 2.1) * 1.6, 6.0 + (i % 3) * 0.6, BZ - 1.5] as V3, vers: [S3(i * 1.7 + 1) * 5.5, 1.6 + (i % 4) * 0.9, MZ + 1.5 - (i % 3) * 3] as V3, s: 0.95 + (i % 4) * 0.25, seed: 3 + i}));
+const Volee: React.FC<{t: number; durVol?: number}> = ({t, durVol = 0.55}) => <>
+	{ROCS_10.map((r, i) => {const u = (t - r.t0) / durVol; if (u < 0 || u > 1.15) return null; return <Roc key={i} p={arc(r.de, r.vers, Math.min(u, 1), 7)} s={r.s} seed={r.seed} rot={[u * 6, u * 4 + i, i]} />;})}
+</>;
+/** Une paire de rochers de la partie 10 : arrive vers Milo, tranché à `tc`. */
+const RocheVersMilo: React.FC<{t: number; tc: number; seed: number; de: V3; vers: V3; incl?: number; s?: number; dur?: number}> = ({t, tc, seed, de, vers, incl = -25, s = 1.5, dur = 0.8}) => {
+	const u = (t - (tc - dur)) / dur;
+	if (u < 0) return null;
+	const k = k01(t, tc, tc + 0.9);
+	if (u <= 1) return <Roc p={arc(de, vers, u, 3.5)} s={s} seed={seed} rot={[u * 5, u * 3, 0.3]} />;
+	return <RocCoupe p={[vers[0] + 0.4 * (t - tc), vers[1] - 2.5 * Math.pow(t - tc, 2), vers[2] + 1.5 * (t - tc)]} s={s} seed={seed} k={Math.max(k, 0.001)} incl={incl} ry={0.6} />;
+};
+const ENVOL_MILO = (t: number): V3 => {const u = k01(t, T_FRAP1 + 0.12, T_FRAP1 + 1.0); return [0, 0.1 + 11 * 4 * u * (1 - u), MZ - 7 * u];};
+
+// ---------------------------------------------------------------- plans
+const PLANS: (Plan & {gel?: number; foule?: boolean})[] = [
+	// ======================================== A. rafale d'ouverture (ligne 0, 0.25-2.77) : quatre inserts
+	{n: "o1", t: 0, lieu: VG, vue: gros([-4.3, 4.6, 47.7], -30, 9.4, {flou: 3, pas: 0.9, fov: 36, dy: 0.2}), sujet: [-4.3, 4.6, 47.7], rayon: 3, ecl: {...ECL_REF.villeSoir, ...PEAU_FONCEE, forcePerso: 1.5},
+		jeu: ({t}) => <>
+			<PersoVif4 nom="Al" {...ALLUMEUR} pos={[-4.3, 0, 47.7]} lacet={-30} t={t} ampl={0.3} expr={[[0, "vide"], [0.4, "triste"]]} a={{...pose("repos", t), brasD: [60, 6, 50, 0, 0], brasG: [20, 8, 30], cou: [8, 0, 0]}} humeur="las" vif={0.6} parties={VIF.souffle} />
+			<PersoVif4 nom="Fe" {...ELEVE_FEU} pos={[-1.6, 0, 52.4]} lacet={205} t={t} ampl={0.4} expr="rire" a={{...pose("repos", t), taille: [10, 0, 0], brasG: [86, 8, 10, 0, 0], brasD: [20, 10, 20]}} humeur="joyeux" vif={0.6} parties={VIF.haut} />
+			<LanterneRue5 p={[-7.2, 0, 50]} on={0} t={t} />
+		</>},
+	{n: "o2", t: 0.55, lieu: AR, vue: {de: [1.0, 10.4, 24], vers: [5.5, 11.6, 38.4], a: [3.4, 10.6, 26], aVers: [5.9, 11.6, 38.4], fov: 32, flou: 1}, sujet: [5.6, 11.6, 38], rayon: 3, ecl: {...SOL_MOINS, forcePerso: 1.5},
+		jeu: ({t}) => {
+			const T = 0.55 + 0.7, close = lis(k01(t, T - 0.2, T + 0.12)), p: Perso4Props = {nom: "Come", ...COME, pos: [5.6, PODIUM_Y, 38.2], lacet: 195, t, ampl: 0.3, a: {...pose("repos", t), brasD: [64, -10, mx(84, 118, close), 0, 0], brasG: [20, 8, 20], taille: [4, 0, 0]}};
+			return <><PersoVif4 {...p} expr="rire" humeur="fier" vif={0.5} parties={VIF.haut} />
+				{t < T + 0.12 && <Lumiere5 p={paume(p, 0.42, 0.55)} age={t + 0.5} dur={3} forme="etoile" s={0.17 * (1 - 0.7 * close)} lumiere={8} />}
+				{t > T && <Feu5 p={paume(p, 0.4, 0.5)} age={t - T} dur={0.7} forme="nappe" s={0.18} long={3} lumiere={20} />}</>;
+		}},
+	{n: "o3", t: 1.2, lieu: AR, vue: {de: [-8.5, 5.6, 3.0], vers: [-1.5, 5.4, 16], a: [-7.5, 5.7, 4.5], aVers: [-1.5, 5.5, 16], fov: 40, flou: 2}, sujet: [-1.5, 4.7, 14], rayon: 6, ecl: {...SOL_MOINS, forcePerso: 1.4},
+		jeu: ({t}) => <Foule6 t={t + 3} z={14} rire />},
+	{n: "o4", t: 1.8, lieu: AR, vue: {de: [2.4, 4.6, 24], vers: [2.4, 4.7, 37], a: [2.4, 4.7, 26], aVers: [2.4, 4.7, 37], fov: 38, flou: 0}, sujet: [2.4, 4.7, 36.4], rayon: 3, ecl: {...SOL_MOINS, forcePerso: 1.5},
+		jeu: ({t}) => <MiloA t={t} p={[PORTE[0], 0, 37.0]} lacet={180} expr="determine" humeur="tendu" regard={[0, 0]} parties={VIF.souffle} />},
+	// ======================================== B. la mère qui s'efface (ligne 1, 2.85-5.98)
+	{n: "1a", t: L(1) - 0.04, lieu: CH, vue: gros([MERE_C[0], 5.0, MERE_C[2]], -48, 10.5, {flou: 5, pas: 1.3, dy: 0.2, fov: 34}), sujet: [MERE_C[0], 5.0, MERE_C[2]], rayon: 2.4, ecl: {...ECL_REF.bougie, forcePerso: 0.75},
+		jeu: ({t}) => <Mere t={t} expr="triste" regard={[0, -0.4]} />},
+	{n: "1b", t: M(1, "Et") - 0.1, lieu: CH, vue: gros([MERE_C[0], 3.9, MERE_C[2]], -22, 8.6, {flou: 3, pas: 0.8, fov: 38, dy: 1.3}), sujet: [MERE_C[0], 3.9, MERE_C[2]], rayon: 2.6, ecl: {...ECL_REF.bougie, forcePerso: 0.9},
+		jeu: ({t}) => <Mere t={t} k={lis(k01(t, M(1, "bout"), M(1, "doigts") + 0.3))} long={0.8} grains expr="triste" regard={[0, -0.5]} />},
+	{n: "1c", t: M(1, "transparent") - 0.05, lieu: CH, vue: gros([-6.9, 5.4, -3.2], 40, 9.0, {flou: 5, pas: 1.0, dy: 0.1, fov: 34}), sujet: [-6.9, 5.4, -3.2], rayon: 2.4, ecl: {...ECL_REF.bougie, forcePerso: 1.0},
+		jeu: ({t}) => <><Mere t={t} k={1} long={0.65} /><PersoVif4 nom="Mi" {...MILO} pos={[-6.9, 0.8, -3.2]} lacet={55} t={t} ampl={0.4} expr={[[0, "surpris"], [M(1, "transparent"), "horreur"]]} a={{...pose("assis", t, {sol: false}), cou: [-2, 0, 0]}} humeur="tendu" vif={0.5} parties={VIF.haut} /></>},
+	// ======================================== C. l'Orbe (lignes 2-3)
+	{n: "2a", t: L(2) - 0.05, lieu: VI, videRose: 0.5, vue: {de: [0.6, 5.6, 12.5], vers: [0, 7.6, -26], a: [0.3, 5.9, 10], aVers: [0, 8.2, -26], fov: 46, flou: 0}, sujet: [0, 4.7, 0], rayon: 2.6, ecl: {contre: {c: "#d0a0ff", i: 5}, forcePerso: 1.2},
+		jeu: ({t}) => <><MiloVideA t={t} lacet={180} expr="peur" /><SixYeux t={t} t0={L(2) - 0.1} pulse={en("orbe", t)} /></>},
+	{n: "2b", t: M(2, "s'efface") - 0.1, lieu: VI, videRose: 0, vue: gros([0.3, 4.4, 1.0], 212, 10.5, {flou: 4, pas: 1.3, fov: 38, tourne: 4}), sujet: [0, 4.7, 0], rayon: 3, ecl: {contre: {c: "#b080ff", i: 7}, forcePerso: 1.7, cleAuto: false, cle: {c: "#ece4ff", i: 4.4, az: 25, el: 15}},
+		jeu: ({t}) => <><SolLueur /><MiloVideA t={t} lacet={180} expr={[[0, "peur"], [M(2, "Elle"), "triste"]]} regard={[0.3, 0.2]} reflet={false} /></>},
+	{n: "3a", t: L(3) - 0.05, lieu: VI, videRose: 0.5, vue: {de: [0.6, 6.4, 12.5], vers: [0, 8.2, -26], a: [0.3, 6.2, 10], aVers: [0, 8.2, -26], fov: 46, flou: 0}, sujet: [0, 4.7, 0], rayon: 2.6, ecl: {contre: {c: "#d0a0ff", i: 5}, forcePerso: 1.2},
+		jeu: ({t}) => <><MiloVideA t={t} lacet={180} expr="surpris" /><SixYeux t={t} t0={-9} pulse={en("orbe", t)} /></>},
+	{n: "3b", t: M(3, "et") - 0.2, lieu: VI, videRose: 0, vue: gros([0.3, 4.4, 1.0], 212, 10.5, {flou: 4, pas: 1.3, fov: 38, tourne: 4}), sujet: [0, 4.7, 0], rayon: 3, ecl: {contre: {c: "#b080ff", i: 7}, forcePerso: 1.7, cleAuto: false, cle: {c: "#ece4ff", i: 4.4, az: 25, el: 15}},
+		jeu: ({t}) => <><SolLueur /><MiloVideA t={t} lacet={180} expr={[[0, "surpris"], [M(3, "rends") + 0.2, "triste"]]} regard={[0.3, 0.2]} reflet={false} /><OmbreDebout t={t} lv={lis(k01(t, M(3, "rends") - 0.3, M(3, "rends") + 0.3))} />
+			<sprite position={[0.7, 6.0, 3.6]} scale={[14, 14, 1]}><spriteMaterial color="#6a38e8" transparent opacity={0.4} depthWrite={false} toneMapped={false} /></sprite></>},
+	// ======================================== D. la directrice, le cachot, la mère seule (ligne 4)
+	{n: "4a", t: L(4) - 0.05, lieu: AR, vue: gros([LOGE_P[0], LOGE_P[1] + 4.8, LOGE_P[2]], 0, 11.5, {flou: 5, pas: 1.4, dy: 0.0, fov: 34}), sujet: [LOGE_P[0], LOGE_P[1] + 4.8, LOGE_P[2]], rayon: 2.6, ecl: {...SOL_PLUS, forcePerso: 1.7},
+		jeu: ({t}) => <Dir t={t} expr={[[0, "mepris"], [M(4, "voit"), "colere"]]} />},
+	{n: "4b", t: M(4, "finis") - 0.1, lieu: VI, videRose: 0, vue: {de: [-1.0, 4.6, 12], vers: [1.6, 5.4, -2.5], a: [0, 4.8, 10], aVers: [2.0, 5.4, -2.5], fov: 34, flou: 0}, sujet: null, ecl: {force: 1.1},
+		jeu: ({t}) => <Cachot t={t} />},
+	{n: "4c", t: M(4, "Et") - 0.05, lieu: CH, vue: {de: [4.8, 8.2, 3.5], vers: [-3.2, 3.8, -5.2], a: [4.0, 7.6, 3.0], aVers: [-3.2, 3.8, -5.2], fov: 46, flou: 0}, sujet: [-2.8, 4.6, -5.8], rayon: 5, ecl: {...ECL_REF.bougie, forcePerso: 0.8},
+		jeu: ({t}) => <><Mere t={t} k={0.8} long={0.65} expr="triste" regard={[0, -0.5]} /></>},
+	// ======================================== E. Milo serre le poing (ligne 5)
+	{n: "5a", t: L(5) - 0.04, lieu: AR, vue: gros([PORTE[0], 4.6, 36.2], 180, 8.6, {flou: 5, pas: 1.0, fov: 34, dy: 0.1}), sujet: [PORTE[0], 4.6, 36.2], rayon: 2.4, ecl: {...SOL_MOINS, forcePerso: 1.7},
+		jeu: ({t}) => <MiloA t={t} p={[PORTE[0], 0, 36.2]} lacet={180} expr={[[0, "calme"], [M(5, "gagner") - 0.1, "determine"]]} a={{...pose("repos", t), cou: [4, 0, 0]}} parties={VIF.souffle} />},
+	{n: "5b", t: M(5, "Seulement") - 0.1, lieu: AR, vue: gros([PORTE[0], 3.6, 36.2], 208, 8.4, {flou: 4, pas: 0.9, fov: 34, dy: 0.4}), sujet: [PORTE[0], 3.8, 36.2], rayon: 2.6, ecl: {...SOL_MOINS, forcePerso: 1.4},
+		jeu: ({t}) => {const p: Perso4Props = {nom: "Mi", ...MILO, pos: [PORTE[0], 0, 36.2], lacet: 180, t, ampl: 0.3, a: {...pose("repos", t), brasD: [54, -16, 88, 16, -50], brasG: [6, 6, 10]}};
+			const k = lis(k01(t, M(5, "Seulement"), M(5, "Seulement") + 0.5));
+			return <><PersoVif4 {...p} expr="determine" humeur="tendu" vif={0.4} parties={VIF.haut} /><Lumiere5 p={paume(p, 0.45, 0.3)} age={t + 2} dur={20} forme="etoile" s={0.1 + 0.12 * k} lumiere={9 + 6 * k} /></>;}},
+	// ======================================== F. l'arène : présentation (lignes 6-8)
+	{n: "6a", t: L(6) - 0.02, lieu: AR, vue: {de: [-24, 17, -28], vers: [4, 6, 14], a: [-14, 14, -22], aVers: [3, 6, 14], fov: 56, flou: 0}, sujet: null, ecl: {...SOL_MOINS, force: 1.05},
+		jeu: ({t}) => <MiloA t={t} p={[PORTE[0] - 2, 0, 33]} lacet={180} expr="determine" a={pose("marcher", t, {vitesse: 0.9})} />, foule: true},
+	{n: "6b", t: M(6, "Vingt") - 0.1, lieu: AR, vue: {de: [-3, 3.2, 12], vers: [3, 14, 44], a: [-2, 3.6, 14], aVers: [3, 15, 44], fov: 52, flou: 0}, sujet: null, ecl: {...SOL_MOINS, force: 1.05},
+		jeu: ({t}) => <Foule6 t={t} z={18} expr="joie" rire />},
+	{n: "6c", t: M(6, "Premier") - 0.35, lieu: AR, vue: {de: [-5.5, 4.6, -2], vers: [-5.5, 5.2, 24], a: [-5.5, 4.8, 0], aVers: [-5.5, 5.2, 24], fov: 36, flou: 1}, sujet: [-5.5, 5, 23], rayon: 6, ecl: {...SOL_MOINS, forcePerso: 1.3},
+		jeu: ({t}) => <Gong p={[-5.5, 0, 24]} ry={0} age={t - T_GONG} />},
+	{n: "7a", t: L(7) - 0.04, lieu: AR, vue: {de: [4.5, 1.4, -14.5], vers: [0.4, 6.4, -4.6], a: [3.0, 1.2, -13.4], aVers: [0.4, 6.8, -4.6], fov: 46, flou: 0}, sujet: [0, 6.0, -5], rayon: 4, ecl: {...SOL_MOINS, forcePerso: 1.6},
+		jeu: ({t}) => <><PlaqueSable p={BAST_P} /><Bast t={t} p={[0, 0, mx(1.5, -5, k01(t, L(7), L(7, 0.5)))]} expr={[[0, "calme"], [M(7, "La"), "mepris"]]} a={{...aBast(t), brasD: [40 + 20 * S3(t * 5), 16, 100 + 24 * Math.abs(S3(t * 4.5)), 0, 0]}} /></>},
+	{n: "7b", t: M(7, "Deux") - 0.12, lieu: AR, vue: {de: [0, 5.6, -22.5], vers: [0, 5.3, -3.2], a: [0, 5.8, -20.5], aVers: [0, 5.3, -3.2], fov: 42, flou: 0}, sujet: [0, 5.2, -3.2], rayon: 6, ecl: {...SOL_MOINS, forcePerso: 1.5},
+		jeu: ({t}) => <><PlaqueSable p={[0, 0, -3.2]} />
+			<Bast t={t} p={[2.8, 0, -3.2]} expr="mepris" />
+			<MiloA t={t} p={[-2.2, 0, -3.2]} lacet={180} expr="peur" regard={[0.6, 0.5]} a={{...pose("repos", t), cou: [-6, 0, 0]}} parties={VIF.souffle} /></>},
+	{n: "8a", t: L(8) - 0.04, lieu: AR, vue: gros([COME_P[0], COME_P[1] + 4.8, COME_P[2]], 180, 10.0, {flou: 5, pas: 1.3, fov: 34, dy: 0.1, tourne: 6}), sujet: [COME_P[0], COME_P[1] + 4.8, COME_P[2]], rayon: 2.6, ecl: {...SOL_MOINS, forcePerso: 1.6},
+		jeu: ({t}) => <Come t={t} parle expr={[[0, "moqueur"], [M(8, "tient"), "rire"]]} a={{...pose("repos", t), brasD: [96, -4, 120, 0, 0], brasG: [96, 4, 120, 0, 0], cou: [-4, 0, 0]}} />},
+	{n: "8b", t: M(8, "trois") - 0.06, lieu: AR, vue: {de: [0, 10.0, 24.5], vers: [0, 11.0, 38.6], a: [0, 10.4, 26], aVers: [0, 11.0, 38.6], fov: 40, flou: 0}, sujet: [0, 11.2, 38.6], rayon: 5, ecl: {...SOL_MOINS, forcePerso: 1.4},
+		jeu: ({t}) => <><Come t={t} expr="rire" a={poser(rireVif(t, 4.4, {manière: "pointe"}))} /><Amis t={t} rire /></>},
+	// ======================================== G. Bastien frappe, rochers (lignes 9-11)
+	{n: "9a", t: L(9) - 0.04, lieu: AR, vue: {de: [27, 7.5, -9], vers: [0, 4.4, -9], a: [26, 7.8, -9], aVers: [0, 4.8, -9], fov: 62, flou: 0}, sujet: null, ecl: {...SOL_D, force: 1.05}, chocs: [T_FRAP1],
+		jeu: ({t}) => {const BZ9 = -5, MZ9 = -13, u = k01(t, T_FRAP1 + 0.4, T_FRAP1 + 1.15), py = 8 * 4 * u * (1 - u);
+			return <><PlaqueSable p={[0, 0, BZ9]} />
+				<PersoVif4 nom="Ba" {...BAST} pos={[0, 0, BZ9]} lacet={180} t={t} ampl={0.3} expr="colere" a={lancerTerre(t - T_FRAP1, {variante: "frappe"})} humeur="tendu" vif={0.3} parties={VIF.souffle} />
+				<PersoVif4 nom="Mi" {...MILO} pos={[0, py, MZ9 - 2.2 * u]} lacet={0} t={t} ampl={0.3} expr={u > 0 ? "peur" : "determine"} a={u > 0 ? {...pose("repos", t), brasD: [150, 20, 20], brasG: [150, 20, 20], jambeD: [-30, 40], jambeG: [10, 30], racine: [0, mx(-10, 30, u), 0]} : {...pose("repos", t), brasD: [30, 10, 40], brasG: [30, 10, 40]}} vif={0.2} parties={VIF.souffle} />
+				<VagueDalles z0={BZ9 - 2} z1={MZ9} age={t - T_FRAP1} />
+				{t > T_FRAP1 && <Poussiere5 p={[0, 0.3, BZ9 - 3]} age={t - T_FRAP1} rayon={3} n={6} taille={0.8} c="#d8c090" />}
+				{t > T_FRAP1 + 0.3 && <Poussiere5 p={[0, 0.3, MZ9]} age={t - T_FRAP1 - 0.3} rayon={4} n={8} taille={1.0} c="#d8c090" />}</>;}},
+	{n: "9b", t: M(9, "soulevée") - 0.2, lieu: AR, vue: {de: [-22, 7, MZ - 3], vers: [0, 8, MZ - 3], a: [-21, 7.5, MZ - 3], aVers: [0, 9, MZ - 3], fov: 44, flou: 0}, sujet: null, ecl: {...SOL_G, force: 1.05}, chocs: [T_FRAP1 + 0.3],
+		jeu: ({t}) => {const pv = ENVOL_MILO(t), air = k01(t, T_FRAP1 + 0.12, T_FRAP1 + 1.0);
+			return <>
+				<PersoVif4 nom="Mi" {...MILO} pos={pv} lacet={0} t={t} ampl={0.2} expr="peur" a={{...pose("repos", t), brasD: [150, 20, 20], brasG: [150, 20, 20], jambeD: [-30, 40], jambeG: [10, 30], racine: [0, mx(-20, 30, air), 0]}} vif={0.2} parties={VIF.souffle} />
+				<Terre5 p={[0, 0, MZ + 0.5]} age={t - T_FRAP1 - 0.05} n={4} taille={1.4} dur={2.0} lumiere={20} seed={6} />
+				{[-4, 4].map((x) => <Poussiere5 key={x} p={[x, 0.2, MZ]} age={t - T_FRAP1} rayon={3} n={6} taille={1.0} c="#d8c090" />)}</>;}},
+	{n: "10a", t: T_EPEE - 0.14, lieu: AR, vue: gros([0.9, 4.9, MZ], 0, 12.4, {fov: 42, flou: 4, pas: 1.0, dy: -0.4, tourne: 10, vy: 1.9}), sujet: [0, 4.7, MZ], rayon: 3, ecl: {...SOL_PLUS, forcePerso: 1.5},
+		jeu: ({t}) => {const p: Perso4Props = {nom: "Mi", ...MILO, pos: [0, 0, MZ], lacet: 0, t, ampl: 0.3, ouverts: true, expr: t < T_EPEE ? "determine" : "colere", a: angNaissance(t)};
+			return <PersoVif4 {...p} humeur="tendu" vif={0.4} parties={VIF.souffle} objetD={<EpeeLumiere age={t - T_EPEE} variante="etoile" angle={0} roule={90} tourne={-22} lumiere={18} />} />;}},
+	{n: "10b", t: T_C1 - 0.2, lieu: AR, vue: {de: [-16, 6.4, MZ - 5.5], vers: [0, 5.0, MZ + 1.6], a: [-15.4, 6.6, MZ - 5.0], aVers: [0, 5.0, MZ + 1.6], fov: 44, flou: 0}, sujet: [0, 5.2, MZ + 1], rayon: 5, ecl: {...SOL_G, forcePerso: 1.4}, chocs: [T_C1],
+		jeu: ({t}) => <>
+			<PersoVif4 {...propsMiloCoups(t)} humeur="tendu" vif={0.3} parties={VIF.haut} objetD={<EpeeLumiere age={Math.max(t - T_EPEE, 0.6)} variante="etoile" angle={30} />} />
+			<TraineeEpee histoire={(dt) => repereMain4(propsVif({...propsMiloCoups(t - dt), humeur: "tendu", parties: VIF.haut, vif: 0.3}), -1)} t={t} variante="etoile" angle={30} />
+			<RocheVersMilo t={t} tc={T_C1} seed={4} de={[0.8, 7, BZ - 1]} vers={[0.7, 4.9, MZ + 1.6]} incl={30} s={1.7} dur={0.9} />
+			{t > T_C1 - 0.02 && <><Etincelles5 p={[0.7, 4.9, MZ + 1.6]} age={t - T_C1} n={30} vitesse={10} c="#ffe08a" /><Poussiere5 p={[0.7, 4.6, MZ + 1.6]} age={t - T_C1} rayon={1.8} n={6} taille={0.5} c="#d8c890" /></>}</>},
+	{n: "10c", t: M(10, "Puis") - 0.1, lieu: AR, vue: {de: [5.0, 2.4, MZ + 9.5], vers: [0.2, 4.8, MZ + 0.5], a: [4.2, 2.8, MZ + 8.8], aVers: [0.2, 4.8, MZ + 0.5], fov: 46, flou: 0}, sujet: [0, 4.6, MZ], rayon: 4, ecl: {...SOL_PLUS, forcePerso: 1.4}, chocs: [T_C2],
+		jeu: ({t}) => <>
+			<PersoVif4 {...propsMiloCoups(t)} humeur="tendu" vif={0.3} parties={VIF.haut} objetD={<EpeeLumiere age={Math.max(t - T_EPEE, 0.6)} variante="etoile" angle={30} />} />
+			<TraineeEpee histoire={(dt) => repereMain4(propsVif({...propsMiloCoups(t - dt), humeur: "tendu", parties: VIF.haut, vif: 0.3}), -1)} t={t} variante="etoile" angle={30} />
+			<RocheVersMilo t={t} tc={T_C2} seed={7} de={[-0.8, 7, BZ - 1]} vers={[-0.7, 4.8, MZ + 1.6]} incl={-35} s={1.6} dur={0.7} />
+			{t > T_C2 - 0.02 && <><Etincelles5 p={[-0.7, 4.8, MZ + 1.6]} age={t - T_C2} n={30} vitesse={10} c="#ffe08a" /><Poussiere5 p={[-0.7, 4.6, MZ + 1.6]} age={t - T_C2} rayon={1.8} n={6} taille={0.5} c="#d8c890" /></>}</>},
+	{n: "10d", t: M(10, "Il") - 0.1, lieu: AR, vue: {de: [3, 9, -34], vers: [0, 5, -10], a: [2, 8, -32], aVers: [0, 5.5, -10], fov: 54, flou: 0}, sujet: null, ecl: {...SOL_MOINS, force: 1.05}, chocs: [T_LANCE + 0.5],
+		jeu: ({t}) => <><PlaqueSable p={BAST_P} />
+			<PersoVif4 nom="Ba" {...BAST} pos={BAST_P} lacet={180} t={t} ampl={0.3} expr="colere" a={{...pose("repos", t), brasD: [160 + 20 * S3(t * 20), 10, 40], brasG: [160 - 20 * S3(t * 20), 10, 40], racine: [0, -8, 0]}} humeur="tendu" vif={0.3} parties={VIF.souffle} />
+			<MiloA t={t} p={[0, 0, MZ]} lacet={0} expr="colere" a={angCoup(t, T_C2)} humeur="tendu" parties={VIF.haut} vif={0.3} objetD={<EpeeLumiere age={Math.max(t - T_EPEE, 0.6)} variante="etoile" angle={30} />} />
+			<Volee t={t} /></>},
+	{n: "11a", t: L(11) - 0.1, lieu: AR, vue: {de: [-17, 5.6, -27], vers: [0, 4.6, -32.5], a: [-16, 5.6, -28], aVers: [0, 4.4, -33], fov: 46, flou: 0}, sujet: null, ecl: {...SOL_G, force: 1.05}, chocs: [T_ECRASE],
+		jeu: ({t}) => {const u = k01(t, T_LANCE + 0.5, T_ECRASE); const pos: V3 = arc([0.3, 7.5, BZ - 1], [0, 3.6, MUR_Z + 1.9], u, 5);
+			const m = lis(k01(t, T_ECRASE, T_MUR)), py = mx(0, 0, m);
+			return <><MiloA t={t} p={[0, py, mx(-30, MUR_Z, m)]} lacet={0} expr={t < T_ECRASE ? "peur" : "douleur"} a={t < T_ECRASE ? {...pose("repos", t), brasD: [80, 10, 20], brasG: [80, 10, 20]} : {...pose("repos", t), brasD: [60, 40, 30], brasG: [60, 40, 30], taille: [20, 0, 0]}} parties={VIF.souffle} vif={0.2} />
+				<Roc p={t < T_ECRASE ? pos : [0, 3.6, mx(MUR_Z + 1.9, MUR_Z + 1.9, m)]} s={2.5} seed={12} rot={[t * 5, t * 3, 0.4]} />
+				{t > T_ECRASE && <Poussiere5 p={[0, 1, MUR_Z + 1]} age={t - T_ECRASE} rayon={4} n={10} taille={1.2} c="#cdbf9e" />}</>;}},
+	{n: "11b", t: M(11, "écrasé") - 0.04, lieu: AR, vue: {de: [-12.5, 4.8, MUR_Z + 6.0], vers: [0, 3.8, MUR_Z + 0.8], a: [-11.5, 4.7, MUR_Z + 5.5], aVers: [0, 3.7, MUR_Z + 0.8], fov: 40, flou: 0}, sujet: [0, 4.0, MUR_Z + 1.2], rayon: 3.4, ecl: {...SOL_G, forcePerso: 1.5}, chocs: [T_MUR],
+		jeu: ({t}) => {const k = lis(k01(t, T_MUR - 0.15, T_MUR + 0.35));
+			return <>
+				<MiloA t={t} p={[0, mx(0.6, 0, k), MUR_Z]} lacet={0} expr={[[0, "choque"], [T_MUR, "douleur"]]} a={{...pose("repos", t), brasD: [60, 34, 40], brasG: [60, 34, 40], taille: [mx(18, 10, k), 0, 0], jambeD: [-14, 30], jambeG: [-14, 30], racine: [mx(0, 0.9, k), 0, 0]}} parties={VIF.souffle} vif={0.2} />
+				<Roc p={[0, 3.4 - 0.5 * k, MUR_Z + 2.7]} s={2.0} seed={12} />
+				<Poussiere5 p={[0, 1.2, MUR_Z + 1]} age={t - T_ECRASE} rayon={3} n={7} taille={0.7} c="#cdbf9e" dur={2.6} /></>;}},
+	// ======================================== H. le soleil dans un point (lignes 12-14)
+	{n: "12a", t: L(12) - 0.04, lieu: AR, vue: gros([0, 3.6, MUR_Z + 2.4], 0, 9.5, {flou: 5, pas: 1.0, fov: 34, dy: 0.5}), sujet: [0, 3.9, MUR_Z + 2.4], rayon: 2.6, ecl: {...SOL_PLUS, forcePerso: 1.6},
+		jeu: ({t}) => <><MiloA t={t} p={[0, 0, MUR_Z + 2.4]} lacet={0} expr="determine" a={{...pose("aGenoux", t), taille: [4, 0, 0], cou: [-16, 0, 0]}} parties={VIF.souffle} vif={0.3} />
+		</>},
+	{n: "12b", t: M(12, "Mais") - 0.08, lieu: AR, vue: gros([0, 3.8, -30], -62, 9.0, {flou: 5, pas: 0.9, fov: 34, dy: -1.0, vy: -0.1}), sujet: [0, 4.4, -30], rayon: 2.4, ecl: {...SOL_PLUS, forcePerso: 1.8},
+		jeu: ({t}) => <><MiloA t={t} p={[0, 0, -30]} lacet={-52} expr={[[0, "determine"], [M(12, "chauffer") - 0.2, "colere"]]} a={{...pose("repos", t), cou: [-24 * lis(k01(t, M(12, "Mais"), M(12, "Mais") + 0.4)), 0, 0], brasD: [20, 10, 20], brasG: [20, 10, 20]}} parties={VIF.souffle} vif={0.3} /></>},
+	{n: "13a", t: L(13) - 0.04, lieu: AR, vue: {de: [10, 2.0, MZ2 - 6.5], vers: [0, 6.4, MZ2 + 2], a: [8.5, 2.2, MZ2 - 5.8], aVers: [0, 6.8, MZ2 + 2], fov: 50, flou: 0}, sujet: null, ecl: {...SOL_PLUS, force: 1.05}, chocs: [T_SERRE],
+		jeu: ({t}) => <Milo13 t={t} vis={lis(k01(t, T_SOLEIL - 0.6, T_SOLEIL))} conv={lis(k01(t, T_SOLEIL + 0.2, T_SERRE))} fais={0} />},
+	{n: "13b", t: M(13, "serré") - 0.25, lieu: AR, vue: {de: [3.5, 4.4, MZ2 + 15.5], vers: [0, 5.4, MZ2], a: [3.0, 4.6, MZ2 + 14], aVers: [0, 5.6, MZ2], fov: 42, flou: 0}, sujet: null, ecl: {...SOL_MOINS, force: 1.0}, chocs: [T_SERRE],
+		jeu: ({t}) => <Milo13 t={t} vis={1} conv={lis(k01(t, T_SOLEIL + 0.2, T_SERRE))} fais={lis(k01(t, M(13, "seul"), M(13, "seul") + 0.3))} face />},
+	{n: "13c", t: M(13, "point") - 0.28, lieu: AR, vue: {de: [-5.5, 9.0, -34], vers: [0.5, 3.0, -8], a: [-4.5, 8.4, -32], aVers: [0.5, 2.6, -8], fov: 46, flou: 0}, sujet: null, ecl: {...SOL_HAUT, force: 1.05},
+		jeu: ({t}) => <><PlaqueSable p={BAST_P} /><Milo13 t={t} vis={1} conv={1} fais={1} /><Bast t={t} expr="surpris" a={{...aBast(t), brasD: [20, 16, 40], brasG: [20, 16, 40]}} /></>},
+	{n: "14a", t: L(14) - 0.04, lieu: AR, vue: {de: [9, 8.5, BZ - 18], vers: [0, 3.2, BZ], a: [7, 7.5, BZ - 15], aVers: [0, 3.0, BZ], fov: 42, flou: 0}, sujet: null, ecl: {...SOL_HAUT, force: 1.05},
+		jeu: ({t}) => <Verre14 t={t} gros={false} />},
+	{n: "14b", t: M(14, "pieds") - 0.12, lieu: AR, vue: {de: [3.2, 2.6, BZ - 7.5], vers: [0, 0.9, BZ], a: [2.6, 2.2, BZ - 6.4], aVers: [0, 0.7, BZ], fov: 40, flou: 3}, sujet: [0, 1.6, BZ], rayon: 3, ecl: {...SOL_HAUT, forcePerso: 1.3},
+		jeu: ({t}) => <Verre14 t={t} gros />},
+	{n: "14c", t: M(14, "Puis") - 0.12, lieu: AR, vue: gros([0, 4.8 * TAILLE_B * 0.85, BZ], 180, 11.5, {flou: 5, pas: 1.2, fov: 36, dy: -1.0}), sujet: [0, 7.6, BZ], rayon: 3.6, ecl: {...SOL_HAUT, forcePerso: 1.6},
+		jeu: ({t}) => <><Verre14 t={t} gros={false} sansBast /><Bast t={t} expr={[[0, "surpris"], [T_BLANC + 0.3, "choque"]]} a={{...aBast(t), taille: [18 * lis(k01(t, T_ROUGE, T_BLANC)), 0, 0], cou: [24 * lis(k01(t, T_ROUGE, T_BLANC)), 0, 0], brasD: [24, 16, 30], brasG: [24, 16, 30]}} /></>},
+	{n: "14d", t: M(14, "du") - 0.1, lieu: AR, vue: {de: [-5.0, 15, BZ - 20], vers: [0, 2.6, BZ], a: [-3.6, 13.4, BZ - 17], aVers: [0, 2.4, BZ], fov: 46, flou: 0}, sujet: null, ecl: {...SOL_HAUT, force: 1.05},
+		jeu: ({t}) => <><Verre14 t={t} gros={false} sansBast /><Bast t={t} expr="choque" a={{...aBast(t), taille: [12, 0, 0], cou: [18, 0, 0], brasD: [24, 16, 30], brasG: [24, 16, 30]}} /></>},
+	// ======================================== I. il n'y a plus de terre (lignes 15-16)
+	{n: "15a", t: L(15) - 0.04, lieu: AR, vue: {de: [-11, 5.5, BZ - 11], vers: [0, 5.0, BZ], a: [-9.6, 5.5, BZ - 9.5], aVers: [0, 4.6, BZ], fov: 42, flou: 0}, sujet: [0, 5, BZ], rayon: 5, ecl: {...SOL_HAUT, forcePerso: 1.4}, chocs: [T_FRAP2],
+		jeu: ({t}) => <><Verre15 t={t} /><PersoVif4 nom="Ba" {...BAST} pos={BAST_P} lacet={180} t={t} ampl={0.3} expr={[[0, "colere"], [T_FRAP2 + 0.1, "surpris"]]} a={lancerTerre(t - T_FRAP2, {variante: "frappe"})} humeur="tendu" vif={0.3} parties={VIF.souffle} /></>},
+	{n: "15b", t: T_FRAP2 - 0.1, lieu: AR, vue: {de: [-17, 7.5, BZ + 2.0], vers: [0, 2.6, BZ - 0.8], a: [-16, 7.0, BZ + 1.8], aVers: [0, 2.4, BZ - 0.8], fov: 52, flou: 0}, sujet: null, ecl: {...SOL_G, force: 1.05}, chocs: [T_FRAP2],
+		jeu: ({t}) => <><PlaqueSable p={BAST_P} /><VerrePlaque p={BAST_P} rouge={1} blanc={1} verre={1} chaud={0} miroir fissure={lis(k01(t, T_FRAP2, T_FRAP2 + 0.25))} fp={[H15[0], H15[2]]} />
+			<PersoVif4 nom="Ba" {...BAST} pos={BAST_P} lacet={180} t={t} ampl={0.3} expr={[[0, "colere"], [T_FRAP2 + 0.05, "surpris"]]} a={lancerTerre(t - T_FRAP2, {variante: "frappe"})} humeur="tendu" vif={0.3} parties={VIF.souffle} /></>},
+	{n: "15c", t: M(15, "Rien") + 0.2, lieu: AR, vue: gros([0, 7.2, BZ], 180, 11.0, {flou: 5, pas: 1.1, fov: 36, dy: -1.2}), sujet: [0, 7.6, BZ], rayon: 3.6, ecl: {...SOL_HAUT, forcePerso: 1.7},
+		jeu: ({t}) => <><Verre15 t={t} /><Bast t={t} expr="choque" a={{...aBast(t), taille: [10, 0, 0], cou: [6, 0, 0], brasD: [30, 20, 40], brasG: [30, 20, 40]}} /></>},
+	{n: "16a", t: L(16) - 0.04, lieu: AR, vue: {de: [-5.5, 3.0, BZ - 10], vers: [0, 3.0, BZ], a: [-4.5, 3.2, BZ - 9], aVers: [0, 3.2, BZ], fov: 44, flou: 0}, sujet: [0, 3.5, BZ], rayon: 4, ecl: {...SOL_HAUT, forcePerso: 1.3},
+		jeu: ({t}) => <><Verre15 t={t} />
+			<Bast t={t} a={{...pose("repos", t), racine: [0, 0, 0], jambeD: [mx(-4, -50, lis(k01(t, T_GLISSE - 0.1, T_GLISSE + 0.2))), 6, 0, 20 * lis(k01(t, T_GLISSE - 0.1, T_GLISSE + 0.2))], jambeG: [mx(-4, 30, lis(k01(t, T_GLISSE - 0.1, T_GLISSE + 0.2))), 6, 0, 30 * lis(k01(t, T_GLISSE - 0.1, T_GLISSE + 0.2))], brasD: [90 * lis(k01(t, T_GLISSE, T_GLISSE + 0.3)), 30, 20], brasG: [90 * lis(k01(t, T_GLISSE, T_GLISSE + 0.3)), 30, 20], taille: [-8 * lis(k01(t, T_GLISSE, T_GLISSE + 0.3)), 0, 0]}} expr={[[0, "surpris"], [T_GLISSE, "peur"]]} /></>},
+	{n: "16b", t: M(16, "Un") - 0.2, lieu: AR, vue: {de: [-9.5, 5.2, -14], vers: [0, 4.6, BZ - 3], a: [-8.5, 5.4, -13], aVers: [0, 4.6, BZ - 3], fov: 44, flou: 0}, sujet: null, ecl: {...SOL_G, force: 1.05}, chocs: [T_COUP2],
+		jeu: ({t}) => <Coup16 t={t} />},
+	{n: "16c", t: M(16, "et") - 0.18, lieu: AR, vue: {de: [-4.5, 6.0, BARR_Z + 15], vers: [0, 4.0, BARR_Z - 3], a: [-3.8, 5.4, BARR_Z + 12], aVers: [0, 4.0, BARR_Z - 3], fov: 46, flou: 0}, sujet: null, ecl: {...SOL_PLUS, force: 1.05}, chocs: [T_BAR],
+		jeu: ({t}) => <Coup16 t={t} lointain />},
+	// ======================================== J. silence, Côme applaudit (lignes 17-19)
+	{n: "17a", t: L(17) - 0.04, lieu: AR, vue: {de: [-8, 4.2, -2.0], vers: [4, 3.6, 22], a: [-7, 4.4, -1], aVers: [4, 3.6, 23], fov: 54, flou: 0}, sujet: null, ecl: {...SOL_MOINS, force: 1.05}, gel: L(17) - 0.1,
+		jeu: ({t}) => <Fige t={L(17) - 0.1} />},
+	{n: "17b", t: M(17, "Ils") - 0.02, lieu: AR, vue: {de: [-3, 4.4, 4], vers: [-1.5, 4.5, 12], a: [-2, 4.5, 5], aVers: [-1.5, 4.5, 12], fov: 40, flou: 0}, sujet: null, ecl: {...SOL_MOINS, force: 1.05}, gel: L(17) - 0.1,
+		jeu: () => <Foule6 t={0} z={11.5} expr="choque" gel />},
+	{n: "18a", t: L(18) - 0.04, lieu: AR, vue: {de: [-4.5, 9.0, 23], vers: [0, 11.2, 38.4], a: [-3.5, 9.4, 25], aVers: [0, 11.6, 38.4], fov: 40, flou: 0}, sujet: [0, 11.2, 38.6], rayon: 5, ecl: {...SOL_MOINS, forcePerso: 1.4},
+		jeu: ({t}) => <><Come t={t} expr={[[0, "mepris"], [M(18, "applaudi") - 0.2, "moqueur"]]} a={{...pose("repos", t), brasD: [60, -10, 100, 0, 0], brasG: [60, 10, 100, 0, 0]}} /><Amis t={t} /></>},
+	{n: "18b", t: M(18, "Et") - 0.08, lieu: AR, vue: gros([COME_P[0], COME_P[1] + 4.7, COME_P[2]], 180, 9.0, {flou: 5, pas: 1.0, fov: 34, dy: 0.1, tourne: -6}), sujet: [COME_P[0], COME_P[1] + 4.7, COME_P[2]], rayon: 2.6, ecl: {...SOL_MOINS, forcePerso: 1.6},
+		jeu: ({t}) => {const c = Math.max(0, S3((t - M(18, "applaudi")) * 5.2)), a = 1 - lis(k01(t, M(18, "Lentement") - 0.1, M(18, "Lentement") + 0.5));
+			return <Come t={t} expr="mepris" a={{...pose("repos", t), brasD: [mx(70, 62 - 6 * c, a), mx(-12, 2, a), 112, 0, 0], brasG: [mx(70, 62 - 6 * c, a), mx(12, -2, a), 112, 0, 0]}} regard={[-0.4, -0.2]} />;}},
+	{n: "19a", t: L(19) - 0.04, lieu: AR, vue: gros([COME_P[0], COME_P[1] + 4.8, COME_P[2]], 180, 10.0, {flou: 5, pas: 1.3, fov: 34, dy: 0.0, tourne: 6}), sujet: [COME_P[0], COME_P[1] + 4.8, COME_P[2]], rayon: 2.6, ecl: {...SOL_MOINS, forcePerso: 1.7},
+		jeu: ({t}) => <Come t={t} parle expr={[[0, "moqueur"], [M(19, "ton") - 0.1, "mepris"]]} a={{...pose("repos", t), brasD: [10, 16, 16], brasG: [10, 16, 16], cou: [2, mx(0, 10, k01(t, L(19), L(19, 0.5))), 0]}} />},
+	{n: "19b", t: M(19, "en") - 0.12, lieu: AR, vue: {de: [-3, 14, -14], vers: [4.2, 0, -3.4], a: [-2, 12.5, -12.5], aVers: [4.2, 0, -3.4], fov: 40, flou: 0}, sujet: null, ecl: {...SOL_COTE, force: 1.05},
+		jeu: ({t}) => <Ombre19 t={t} />},
+	// ======================================== K. Milo baisse les yeux (ligne 20)
+	{n: "20a", t: L(20) - 0.04, lieu: AR, vue: gros([0, 4.5, MF], 0, 8.8, {flou: 5, pas: 1.2, fov: 34, dy: -0.8}), sujet: [0, 4.6, MF], rayon: 2.4, ecl: {...SOL_PLUS, forcePerso: 1.7},
+		jeu: ({t}) => <MiloA t={t} p={[0, 0, MF]} lacet={0} expr={[[0, "determine"], [M(20, "yeux") - 0.1, "peur"]]} a={{...pose("repos", t), cou: [mx(-2, 14, lis(k01(t, M(20, "baissé"), M(20, "yeux")))), 0, 0], brasD: [10, 10, 20], brasG: [10, 10, 20]}} parties={VIF.souffle} vif={0.3} />},
+	{n: "20b", t: M(20, "Il") - 0.1, lieu: AR, vue: {de: [9, 6.5, -10.5], vers: [4.2, 0.2, -3.4], a: [8, 5.6, -9.5], aVers: [4.2, 0.2, -3.4], fov: 40, flou: 0}, sujet: null, ecl: {...SOL_COTE, force: 1.05},
+		jeu: ({t}) => <Ombre19 t={t + 0.6} />},
+	// ======================================== L. la mère le soir (lignes 21-22)
+	{n: "21a", t: L(21) - 0.04, lieu: CH, vue: gros([MERE_C[0] - 0.4, 4.3, MERE_C[2] + 1.0], -45, 9.2, {flou: 2, pas: 1.2, dy: 0.7, fov: 40, vy: 0.0}), sujet: [MERE_C[0], 4.6, MERE_C[2] + 0.5], rayon: 4, ecl: {...ECL_REF.bougie, forcePerso: 1.3},
+		jeu: ({t}) => <><pointLight position={[3, 8, 2]} color="#ffd8a8" intensity={40} distance={24} decay={1.5} /><MereTable t={t} mode="cuiller" expr={[[0, "malheureux"], [T_CUILLERE - 0.2, "peur"]]} regard={[0.15, -0.15]} /></>},
+	{n: "21i", t: T_CUILLERE + 0.16, lieu: CH, vue: {de: [POS_CUILLERE[0] + 1.0, POS_CUILLERE[1] + 2.6, POS_CUILLERE[2] + 5.0], vers: [POS_CUILLERE[0], POS_CUILLERE[1] + 0.1, POS_CUILLERE[2]], a: [POS_CUILLERE[0] + 0.8, POS_CUILLERE[1] + 2.2, POS_CUILLERE[2] + 4.4], aVers: [POS_CUILLERE[0], POS_CUILLERE[1] + 0.1, POS_CUILLERE[2]], fov: 32, flou: 0}, sujet: [POS_CUILLERE[0], POS_CUILLERE[1], POS_CUILLERE[2]], rayon: 2.5, ecl: {...ECL_REF.bougie, forcePerso: 1.0}, chocs: [T_CUILLERE + T_TOMBE],
+		jeu: ({t}) => <><pointLight position={[3, 8, 2]} color="#ffd8a8" intensity={40} distance={24} decay={1.5} /><MereTable t={t} sansMere mode="cuiller" /></>},
+	{n: "21b", t: M(21, "Ses") - 0.1, lieu: CH, vue: gros([MERE_C[0] - 0.2, 4.5, MERE_C[2] + 0.6], -42, 8.4, {flou: 2, pas: 1.0, dy: 0.5, fov: 42}), sujet: [MERE_C[0], 4.6, MERE_C[2] + 0.5], rayon: 4, ecl: {...ECL_REF.bougie, forcePerso: 1.3},
+		jeu: ({t}) => <><pointLight position={[3, 8, 2]} color="#ffd8a8" intensity={40} distance={24} decay={1.5} /><MereTable t={t} mode="mains" net k={lis(k01(t, M(21, "s'effaçaient") - 0.2, M(21, "coudes")))} long={1.0} expr="peur" regard={[0.0, -0.1]} grains /></>},
+	{n: "22a", t: L(22) - 0.04, lieu: CH, vue: gros([MERE_C[0], 5.3, MERE_C[2]], -30, 8.4, {flou: 5, pas: 1.0, dy: 0.1, fov: 32}), sujet: [MERE_C[0], 5.2, MERE_C[2]], rayon: 2.4, ecl: {...ECL_REF.bougie, forcePerso: 0.9},
+		jeu: ({t}) => <MereTable t={t} mode="bas" parle expr={[[0, "joie"], [M(22, "Gagne"), "sourire"]]} regard={[0.3, 0]} />},
+	// ======================================== M. minuit : le tableau des combats (lignes 23-24)
+	{n: "23a", t: L(23) - 0.05, lieu: VG, vue: {de: [-8, 6.4, 33], vers: [5.4, 5.6, 40], a: [-6.5, 6.2, 34], aVers: [5.4, 5.6, 40], fov: 44, flou: 0}, sujet: [5.4, 5.4, 40], rayon: 5, ecl: {...NUIT_RUE, forcePerso: 1.4},
+		jeu: ({t}) => <Tableau t={t} />},
+	{n: "23b", t: M(23, "affiché") - 0.05, lieu: VG, vue: {de: [-3.0, 6.0, 34.0], vers: [5.4, 5.4, 40], a: [-1.0, 5.8, 35.5], aVers: [5.4, 5.4, 40], fov: 26, flou: 0}, st: 1560, sujet: [5.4, 5.4, 40], rayon: 3, ecl: {...NUIT_RUE, forcePerso: 1.4},
+		jeu: ({t}) => <Tableau t={t} />},
+	{n: "24a", t: L(24) - 0.04, lieu: VG, vue: {de: [-5.0, 6.8, 30.5], vers: [5.4, 6.0, 40], a: [-3.4, 6.6, 32.5], aVers: [5.4, 6.0, 40], fov: 27, flou: 0}, st: 1560, sujet: [5.4, 6.1, 40], rayon: 3, ecl: {...NUIT_RUE, forcePerso: 1.3},
+		jeu: ({t}) => <Tableau t={t} />},
+	{n: "24b", t: M(24, "Zéphine") - 0.1, lieu: VG, vue: gros([0, 4.8, 64], 180, 9.6, {flou: 5, pas: 1.2, fov: 34, dy: 0.2}), sujet: [0, 4.8, 64], rayon: 2.6, ecl: {...NUIT_RUE, forcePerso: 1.8},
+		jeu: ({t}) => <><PersoVif4 nom="Ze" {...ZEPHINE} pos={[0, 0, 64]} lacet={180} t={t} ampl={0.4} expr="moqueur" a={{...pose("repos", t), brasD: [20, 16, 40], brasG: [20, 16, 40], cou: [0, 8, 0]}} humeur="fier" vif={0.6} parties={VIF.tete} />
+			<Foudre5 p={[0, 0, 64]} age={t - M(24, "Zéphine") + 0.5} dur={30} forme="sphere" r={1.45} seed={4} lumiere={24} />
+			{[0, 1, 2].map((i) => <Foudre5 key={i} p={[S3(i * 2.4) * 3.2, 0, 64 + Math.cos(i * 2.4) * 1.6]} age={((t * 1.7 + i * 0.37) % 0.9)} dur={0.9} forme="eclair" h={13} seed={i + 2} lumiere={50} />)}</>},
+	{n: "24c", t: M(24, "foudre") - 0.1, lieu: VG, vue: gros([0, 4.4, 64], 160, 8.4, {flou: 5, pas: 1.0, fov: 34, dy: -0.2}), sujet: [0, 4.6, 64], rayon: 2.6, ecl: {...NUIT_RUE, forcePerso: 1.8},
+		jeu: ({t}) => <><PersoVif4 nom="Ze" {...ZEPHINE} pos={[0, 0, 64]} lacet={180} t={t} ampl={0.4} expr="moqueur" a={{...pose("repos", t), brasD: [20, 16, 40], brasG: [20, 16, 40], cou: [0, 8, 0]}} humeur="fier" vif={0.6} parties={VIF.tete} />
+			<Foudre5 p={[0, 0, 64]} age={t - M(24, "foudre") + 0.5} dur={30} forme="sphere" r={1.45} seed={4} lumiere={24} /></>},
+	// ======================================== N. personne n'avait tenu (ligne 25)
+	{n: "25a", t: L(25) - 0.04, lieu: AR, vue: {de: [2.0, 6.5, 8], vers: [0, 4.2, -14], a: [1.6, 6.0, 4], aVers: [0, 4.2, -16], fov: 46, flou: 0}, sujet: [0, 4.6, -6], rayon: 5, ecl: {...SOL_PLUS, forcePerso: 1.3},
+		jeu: ({t}) => <Eclair25 t={t} />},
+	{n: "25b", t: T_ECLAIR - 0.12, lieu: AR, vue: {de: [-3.0, 5.4, -4], vers: [0, 4.6, -14], a: [-2.6, 5.2, -6], aVers: [0, 4.6, -14.5], fov: 40, flou: 0}, sujet: [0, 4.4, -14], rayon: 4, ecl: {...SOL_PLUS, forcePerso: 1.3}, chocs: [T_ECLAIR],
+		jeu: ({t}) => <Eclair25 t={t} />},
+	{n: "25c", t: T_ECLAIR + 0.35, lieu: AR, vue: gros([0, 3.0, -13.6], 20, 9, {flou: 5, pas: 1.0, fov: 34, dy: 1.0}), sujet: [0, 3.2, -13.6], rayon: 3, ecl: {...SOL_PLUS, forcePerso: 1.4},
+		jeu: ({t}) => <Eclair25 t={t} />},
+	// ======================================== O. sous le lit (ligne 26)
+	{n: "26a", t: L(26) - 0.04, lieu: CH, vue: {de: [9.6, 7.4, 4.0], vers: [8.3, 2.6, -4.6], a: [9.2, 7.0, 3.2], aVers: [8.3, 2.6, -4.6], fov: 46, flou: 0}, sujet: [8.3, 3.0, -4.4], rayon: 4, ecl: {forcePerso: 0.9, force: 0.7, etal: {expo: 1.0}},
+		jeu: ({t}) => <ChambreNuit t={t} />},
+	{n: "26b", t: M(26, "noir") - 0.1, lieu: CH, vue: {de: [8.3, 1.9, 3.4], vers: [8.3, 0.9, -2.7], a: [8.3, 1.6, 2.2], aVers: [8.3, 0.9, -2.7], fov: 34, flou: 0}, sujet: null, ecl: {force: 0.55, etal: {expo: 1.0}},
+		jeu: ({t}) => <><ChambreNuit t={t} /><OmbreRieuse p={[8.3, 0.85, -2.62]} ry={0} t={t} t0={M(26, "noir") + 0.1} rire={lis(k01(t, M(26, "ombre") + 0.15, M(26, "riait") + 0.1))} s={0.7} /></>},
+];
+
+// ---------------------------------------------------------------- scènes réutilisées par plusieurs plans
+/** Milo, bras droit levé vers le ciel (13-14) : les rayons convergent dans sa paume, puis un fin faisceau vers le sable sous Bastien. */
+const miloLeve = (t: number): Perso4Props => ({nom: "Mi", ...MILO, pos: [0, 0, MZ2], lacet: 0, t, ampl: 0.3, a: {...pose("repos", t), brasD: [mx(40, 160, lis(k01(t, L(13), T_SOLEIL))), 10, 20], brasG: [20, 10, 20], cou: [-10, 0, 0]}});
+const MAIN_LEVEE: V3 = paume(propsVif({...miloLeve(0), a: {...pose("repos", 0), brasD: [160, 10, 20], brasG: [20, 10, 20], cou: [-10, 0, 0]}}), 0.1, -0.2);
+const Milo13: React.FC<{t: number; vis: number; conv: number; fais: number; face?: boolean}> = ({t, vis, conv, fais, face}) => <>
+	<PersoVif4 {...miloLeve(t)} expr={face ? "colere" : "determine"} humeur="tendu" vif={0.2} parties={VIF.souffle} />
+	{!(getInputProps() as {noSol?: boolean}).noSol && <SoleilConcentre main={MAIN_LEVEE} cible={[0, 0.2, BZ]} vis={vis} conv={conv} fais={fais} dir={DIR_SOL} />}
+</>;
+/** 14 : sable → braise → blanc → verre. `gros` : cadrage serré sur les pieds. */
+const Verre14: React.FC<{t: number; gros: boolean; sansBast?: boolean}> = ({t, gros: g, sansBast}) => {
+	const rouge = lis(k01(t, T_ROUGE0, T_ROUGE + 0.2)), blanc = lis(k01(t, T_BLANC - 0.2, T_BLANC + 0.3)), verre = lis(k01(t, T_VERRE - 0.15, T_VERRE + 0.25));
+	return <>
+		<PlaqueSable p={BAST_P} /><VerrePlaque p={BAST_P} rouge={rouge} blanc={blanc} verre={verre} chaud={1 - lis(k01(t, T_VERRE + 0.1, T_VERRE + 1.0))} />
+		{!sansBast && <Bast t={t} expr="surpris" a={{...aBast(t), brasD: [20, 16, 40], brasG: [20, 16, 40], jambeD: [-8, 14, 0, 12], jambeG: [-8, 14, 0, 12]}} />}
+		{!g && <PersoVif4 {...miloLeve(t)} expr="colere" humeur="tendu" vif={0.2} parties={VIF.souffle} />}
+		<SoleilConcentre main={MAIN_LEVEE} cible={[0, 0.2, BZ]} vis={1} conv={1} fais={1 - lis(k01(t, T_VERRE, T_VERRE + 0.5)) * 0.2} dir={DIR_SOL} />
+		{rouge > 0.1 && <Etincelles5 p={[0, 0.3, BZ]} age={(t - T_ROUGE0) % 0.9} n={14} vitesse={4} dur={0.9} c="#ff9a40" seed={3} />}
+		{rouge > 0.2 && !g && <Poussiere5 p={[0, 0.3, BZ]} age={t - T_ROUGE0} rayon={3.5} n={5} taille={0.7} c="#fff0e0" dur={4} />}
+	</>;
+};
+/** Verre refroidi (plans 15-16). */
+const Verre15: React.FC<{t: number}> = ({t}) => <><PlaqueSable p={BAST_P} /><VerrePlaque p={BAST_P} rouge={1} blanc={1} verre={1} chaud={0.05} fissure={t > M(15, "Rien") ? 1 : 0} /></>;
+/** 16 : Bastien glisse, Milo jaillit (traînée blanche), un seul coup, Bastien traverse la barrière. */
+const BAST_FIN = (t: number): {p: V3; a: Angles4} => {
+	const u = t - T_COUP2, k = lis(k01(u, 0, T_BAR - T_COUP2 + 0.4));
+	const z = u < 0 ? BZ : BZ + 33 * Math.pow(k01(u, 0, 1.25), 0.82);
+	return {p: [0, u < 0 ? 0 : 1.6 * Math.sin(Math.min(1, k01(u, 0, 0.6)) * Math.PI) + (u > 1.1 ? -1.2 * k01(u, 1.1, 1.4) : 0), z], a: u < 0 ? {...pose("repos", t), brasD: [90, 30, 20], brasG: [90, 30, 20], taille: [-8, 0, 0]} : pose("chuteArriere", u)};
+};
+const Coup16: React.FC<{t: number; lointain?: boolean}> = ({t, lointain}) => {
+	const b = BAST_FIN(t), enplace = t < T_DASH + 0.2, zm = enplace ? MZ2 : BZ - 3.6;
+	const age = t - T_COUP2;
+	const a: Angles4 = enplace ? {...pose("repos", t), brasD: [60, 20, 50], taille: [14, 0, 0], jambeD: [-26, 40], jambeG: [10, 30]} : angCoup(t, T_COUP2);
+	return <>
+		<Verre15 t={t} />
+		<BarriereBois p={[0, 0, BARR_Z]} age={t > T_BAR ? t - T_BAR : -1} />
+		<PersoVif4 nom="Ba" {...BAST} pos={b.p} lacet={180} t={t} ampl={0.1} a={b.a} expr={age > 0 ? "douleur" : "peur"} vif={0} />
+		<PersoVif4 nom="Mi" {...MILO} pos={[0, 0, zm]} lacet={0} t={t} ampl={0.3} expr="colere" a={a} vif={0.2} parties={VIF.haut} objetD={<EpeeLumiere age={Math.max(t - T_EPEE, 0.6)} variante="etoile" angle={30} />} />
+		{!lointain && <SautBlanc a={[0, 3.2, MZ2]} b={[0, 3.2, BZ - 3.6]} age={t - T_DASH} seed={4} />}
+		{age > -0.02 && age < 0.9 && <><Etincelles5 p={[0, 4.4, BZ - 1]} age={age} n={34} vitesse={12} c="#ffe08a" /><Anneau5 p={[0, 4.4, BZ - 1]} age={age} rayon={9} c="#ffffff" vertical /></>}
+		{age > 0 && age < 1.5 && <TraineeEpee histoire={(dt) => repereMain4(propsVif({nom: "Mi", ...MILO, pos: [0, 0, BZ - 3.6], lacet: 0, t: t - dt, a: angCoup(t - dt, T_COUP2), vif: 0.2, parties: VIF.haut}), -1)} t={t} variante="etoile" angle={30} />}
+	</>;
+};
+/** 17 : la foule figée (les gradins ne bougent plus). */
+const Fige: React.FC<{t: number}> = ({t}) => <><Verre15 t={t} />
+	<MiloA t={t} p={[0, 0, MF]} lacet={0} expr="calme" a={{...pose("repos", t), brasD: [8, 10, 20], brasG: [8, 10, 20]}} parties={VIF.souffle} vif={0.1} />
+	<BarriereBois p={[0, 0, BARR_Z]} age={9} />
+	<PersoVif4 nom="Ba" {...BAST} pos={[0, 0.3, BARR_Z + 7]} lacet={180} t={t} ampl={0} a={pose("chuteArriere", 3)} expr="fermes" vif={0} /></>;
+const T_SHAD = M(19, "ombre");
+/** 19b : Milo bouge ; son ombre (plaque bleutée) le suit avec 0,3 s de retard. */
+const xMilo = (t: number) => 2.0 * S3((t - L(19)) * 3.2);
+const bras19 = (t: number): Angles4 => ({...pose("repos", t), brasD: [60 + 50 * S3((t - L(19)) * 4.4), 20, 20], brasG: [10, 10, 20], jambeD: [-10 * S3((t - L(19)) * 6.4), 10], jambeG: [10 * S3((t - L(19)) * 6.4), 10]});
+const Ombre19: React.FC<{t: number}> = ({t}) => <>
+	<SansOmbre><MiloA t={t} p={[xMilo(t) + 4.2, 0, -3.4]} lacet={90} expr="peur" a={bras19(t)} humeur="tendu" parties={VIF.souffle} vif={0.1} /></SansOmbre>
+	<OmbreSeule><MiloA t={t - 0.3} nom="MiRetard" p={[xMilo(t - 0.3) + 4.2, 0, -3.4]} lacet={90} a={bras19(t - 0.3)} vif={0} /></OmbreSeule>
+</>;
+/** 23-24 : tableau des combats dans la rue la nuit (deux torches). */
+const AVIS: V3 = [5.4, 0, 40];
+const Tableau: React.FC<{t: number}> = ({t}) => <>
+	<TableauCombats p={AVIS} ry={-Math.PI / 2} t={t} />
+	{[-4.4, 4.4].map((dz, i) => <group key={i} position={[AVIS[0] - 0.4, 0, AVIS[2] + dz]}><mesh position={[0, 3.1, 0]}><cylinderGeometry args={[0.1, 0.12, 6.2, 6]} /><meshStandardMaterial color="#5a3a20" roughness={0.9} /></mesh>
+		<pointLight position={[-0.6, 6.7, 0]} color="#ffa850" intensity={55 * (1 + 0.08 * S3(t * 11 + i))} distance={20} decay={1.6} />
+		<Flamme p={[-0.6, 6.5, 0]} s={1.6} t={t} g={i} /></group>)}
+</>;
+/** 25 : Zéphine et sa victime ; l'éclair tombe à `T_ECLAIR`. */
+const Eclair25: React.FC<{t: number}> = ({t}) => {
+	const u = t - T_ECLAIR, vz = -14;
+	return <>
+		<PersoVif4 nom="Ze" {...ZEPHINE} pos={[0, 0, -4]} lacet={0} t={t} ampl={0.3} expr="moqueur" a={lancerFoudre(u, {})} humeur="fier" vif={0.2} parties={VIF.souffle} />
+		<PersoVif4 nom="Vi" {...VICTIME} pos={[0, u < 0 ? 0 : 0.5 * Math.sin(Math.min(1, u * 3) * Math.PI), u < 0 ? vz : vz + 4 * k01(u, 0, 0.6)]} lacet={180} t={t} ampl={0.3} expr={u < 0 ? "determine" : "choque"} a={u < 0 ? {...pose("garde", t)} : pose("chuteArriere", u)} humeur="tendu" vif={0.2} parties={VIF.haut} />
+		{u > -0.03 && u < 1.5 && <Foudre5 p={[0, 0, vz]} age={u + 0.03} dur={1.2} forme="eclair" h={22} seed={5} lumiere={120} />}
+	</>;
+};
+/** 26 : la chambre dans le noir, Milo endormi dans le lit (têtes vers -z), une faible lueur bleue de lune. */
+const ChambreNuit: React.FC<{t: number}> = ({t}) => <>
+	<group position={[8.3, 2.7, -3.9]} rotation={[0, Math.PI, 0]}><group rotation={[Math.PI / 2, 0, 0]}>
+		<PersoVif4 nom="MiL" {...MILO} pos={[0, -2.1, 0]} lacet={180} t={t} ampl={0.25} expr="endormi" a={{...pose("repos", t), brasD: [14, 24, 26, 0, 0], brasG: [18, 26, 20, 0, 0], cou: [-6, -34, 0]}} vif={0.3} parties={VIF.souffle} />
+	</group></group>
+	<pointLight position={[6.0, 6.5, -1.0]} color="#7a8cff" intensity={46} distance={16} decay={1.5} />
+</>;
+
+// ---------------------------------------------------------------- scène
+const Scene: React.FC<{t: number; repere?: boolean}> = ({t: tv, repere}) => {
+	const pret = usePret4();
+	const t = Math.min(tv, FIN_TOURNOI - 0.02);
+	let i = 0; for (let j = 0; j < PLANS.length; j++) if (t >= PLANS[j].t) i = j;
+	const p = PLANS[i], fin = i + 1 < PLANS.length ? PLANS[i + 1].t : FIN_TOURNOI, d = t - p.t, k = d / (fin - p.t);
+	const Lx = LIEUX[p.lieu], O = Lx.O;
+	const w = (q: V3) => V(q[0] + O[0], q[1] + O[1], q[2] + O[2]);
+	const vue: Vue4 = {de: w(p.vue.de), vers: w(p.vue.vers), a: p.vue.a ? w(p.vue.a) : undefined, aVers: p.vue.aVers ? w(p.vue.aVers) : undefined, fov: p.vue.fov, flou: p.vue.flou, penche: p.vue.penche, secousse: choc(t, p.chocs)};
+	const kc = (p.kf ?? vif)(k);
+	const cam = cibleVue(vue, kc);
+	const sujet = p.sujet === null ? null : p.sujet ? w(p.sujet) : cam;
+	const net = sujet ?? cam;
+	let decor: React.ReactNode = null, ecl: Partial<Eclairage4Props> = {};
+	const tAr = p.gel ?? t;
+	if (p.lieu === "chaumiere") {decor = <ChaumiereNuit t={t} bougie={0.9} ouvrage />; ecl = ECL_REF.bougie;}
+	else if (p.lieu === "arene") {decor = <Arene t={tAr} exalte={p.gel ? 0 : t > M(6, "Vingt") - 0.2 && t < L(8) ? 0.7 : 0.3} />; ecl = {};}
+	else if (p.lieu !== "vide") {decor = <Lx.Comp t={t} />;}
+	return (<>
+		<Cam4 v={vue} k={kc} t={t} />
+		<Eclairage4 amb="salle" {...Lx.ecl} {...ecl} cible={(sujet ?? cam).toArray() as V3} sujets={sujet ? [sujet] : []} rayon={p.rayon ?? 3} flou={p.vue.flou ?? 0} net={net} {...p.ecl}
+			etal={{...(ecl.etal ?? {}), ...(p.ecl?.etal ?? {})}} />
+		{p.lieu === "vide" ? <><Vide t={t} rose={p.videRose ?? 1} /><Vide t={t} rose={p.videRose ?? 1} anneaux={false} /></> : null}
+		{repere && sujet && p.sujet && p.sujet[1] > 3 ? <mesh position={sujet} renderOrder={999}><sphereGeometry args={[0.72, 24, 16]} /><meshBasicMaterial color="#ff00ff" depthTest={false} toneMapped={false} /></mesh> : null}
+		<group position={O}>
+			{decor}
+			{pret && p.jeu({t, d, k, dur: fin - p.t})}
+		</group>
+	</>);
+};
+
+// ---------------------------------------------------------------- sous-titres, voiles, compositions
+type Mot = {mot: string; debut: number; fin: number; ligne: number};
+const MOTS = (mots as {mots: Mot[]}).mots;
+type Bloc = {m: string; debut: number; fin: number};
+const BLOCS: Bloc[] = (() => {
+	const out: Bloc[] = [];
+	for (let i = 0; i < MOTS.length; i++) {
+		const a = MOTS[i], b = MOTS[i + 1];
+		if (b && b.ligne === a.ligne && a.mot.length + b.mot.length <= 10 && b.debut - a.fin < 0.25) {out.push({m: `${a.mot} ${b.mot}`, debut: a.debut, fin: b.fin}); i++;}
+		else out.push({m: a.mot, debut: a.debut, fin: a.fin});
+	}
+	return out;
+})();
+const COUL: [RegExp, string][] = [[/flamme|feu/i, "#ff6a4a"], [/ombre|noir/i, "#9b8cff"], [/lumière|lame|étincelle|éclair|soleil|verre|foudre/i, "#fff4c8"], [/tournoi|combat|oui|non|Zéphine|Bastien|rocher|arène/i, "#ffd93b"]];
+const SousTitres: React.FC<{f: number}> = ({f}) => {
+	const t = f / 30;
+	let j = -1; for (let q = 0; q < BLOCS.length; q++) if (t >= BLOCS[q].debut - 0.03) j = q; else break;
+	if (j < 0) return null;
+	const b = BLOCS[j], suiv = BLOCS[j + 1];
+	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
+	if (t > T_SILENCE0 && t < T_SILENCE1) return null;
+	let pi = 0; for (let q = 0; q < PLANS.length; q++) if (t >= PLANS[q].t) pi = q;
+	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
+	const c = COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
+	return (
+		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1250}}>
+			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>
+		</AbsoluteFill>
+	);
+};
+const T_SILENCE0 = 99999, T_SILENCE1 = 99999;
+const Voiles: React.FC<{t: number}> = ({t}) => {
+	const fl = (t0: number, f = 0.55, d = 0.3) => t >= t0 && t < t0 + d ? f * (1 - (t - t0) / d) : 0;
+	const flash = fl(T_EPEE - 0.02, 0.2, 0.12) + fl(T_C1, 0.12, 0.1) + fl(T_C2, 0.12, 0.1) + fl(T_SERRE, 0.3, 0.2) + fl(T_COUP2, 0.4, 0.14) + (t >= T_ECLAIR && t < T_ECLAIR + 0.1 ? 0.95 : 0) + fl(T_ECLAIR + 0.1, 0.5, 0.2);
+	const noir = t >= FIN_TOURNOI - 0.02 ? 1 : 0;
+	return <>{flash > 0 && <AbsoluteFill style={{backgroundColor: "#fffaf0", opacity: Math.min(1, flash)}} />}{noir > 0 && <AbsoluteFill style={{backgroundColor: "#000", opacity: noir}} />}</>;
+};
+const rendu = (t: number, repere = false) => (
+	<ThreeCanvas width={1080} height={1920} shadows dpr={1} gl={{antialias: false}}>
+		<Scene t={t} repere={repere} />
+	</ThreeCanvas>
+);
+export const Tournoi: React.FC = () => {
+	const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps;
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(t)}
+			<Voiles t={t} />
+			<SousTitres f={f} />
+			<Audio src={staticFile(`ep/${SLUG}/voice.mp3`)} />
+			{!(getInputProps() as {sansBruitages?: boolean}).sansBruitages && <Audio src={staticFile(`ep/${SLUG}/bruitages.mp3`)} />}
+		</AbsoluteFill>
+	);
+};
+export const N_RELECTURE_TOURNOI = PLANS.length * 3;
+export const PLANS_TOURNOI = PLANS.map((p) => ({n: p.n, t: p.t}));
+const POS3 = [0.12, 0.5, 0.92];
+export const RelectureTournoi: React.FC<{pos?: number; liste?: [string, number][]; pas?: number; repere?: boolean; sansTexte?: boolean}> = ({pos, liste, pas, repere, sansTexte}) => {
+	const f = useCurrentFrame(), N = PLANS.length;
+	let i = f % N, u = pos ?? POS3[Math.floor(f / N) % 3];
+	if (liste) {const e = liste[Math.min(f, liste.length - 1)]; i = Math.max(0, PLANS.findIndex((q) => q.n === e[0])); u = e[1];}
+	let t = 0;
+	if (pas) {t = Math.min(f * pas, FIN_TOURNOI - 0.02); i = 0; for (let j = 0; j < N; j++) if (t >= PLANS[j].t) i = j; u = (t - PLANS[i].t) / ((i + 1 < N ? PLANS[i + 1].t : FIN_TOURNOI) - PLANS[i].t);}
+	else {const a = PLANS[i].t, b = i + 1 < N ? PLANS[i + 1].t : FIN_TOURNOI; t = a + (b - a) * u;}
+	if (repere) return <AbsoluteFill style={{backgroundColor: "#000"}}>{rendu(t, true)}</AbsoluteFill>;
+	if (sansTexte) return <AbsoluteFill style={{backgroundColor: "#000"}}>{rendu(t)}<Voiles t={t} /></AbsoluteFill>;
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(t)}
+			<Voiles t={t} />
+			<SousTitres f={Math.round(t * 30)} />
+			<div style={{position: "absolute", top: 40, left: 40, fontSize: 90, fontFamily: "Outfit", fontWeight: 900, color: "#fff", WebkitTextStroke: "8px #000", paintOrder: "stroke fill"}}>{PLANS[i].n}<span style={{fontSize: 50}}> {Math.round(u * 100)}%</span></div>
+		</AbsoluteFill>
+	);
+};
+void [Champs, GrandOeil5, accel, miroir, combiner, recul, Eclats5, MAT_BOIS, Lumiere5, SoleilCiel, COUL];

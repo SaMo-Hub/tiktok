@@ -1,0 +1,145 @@
+{
+ "titre": "Le mur d'eau — partie 2",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "nina": {
+   "voix": "nina",
+   "niveau_db": 0,
+   "par_ligne": true
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0,
+   "par_ligne": true
+  }
+ },
+ "affichage": {
+  "mille cinq cent vingt-six": "1526"
+ },
+ "vitesse_commune": 1.15,
+ "lignes": [
+  [
+   "narr",
+   "On a touché le mur. Et pendant une seconde… rien.",
+   1.0
+  ],
+  [
+   "narr",
+   "Puis ma main est passée à travers. Comme dans de l'eau tiède.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et j'ai senti sa main. Elle était chaude.",
+   0.3
+  ],
+  [
+   "nina",
+   "Elle est chaude…",
+   0.7,
+   {
+    "emotion": "chuchote"
+   }
+  ],
+  [
+   "narr",
+   "Main dans la main, on a traversé. Et j'ai respiré… de l'eau. Sans me noyer.",
+   0.5
+  ],
+  [
+   "narr",
+   "Tant qu'on se tenait la main, j'étais comme elle. Et elle, comme moi.",
+   0.4
+  ],
+  [
+   "narr",
+   "Elle m'a montré sa ville. Les maisons de corail. Les méduses qui s'allument. Son école, où on apprend à nager avant de marcher.",
+   0.3
+  ],
+  [
+   "narr",
+   "Les pompiers s'entraînaient toujours sur le homard. Il dormait.",
+   0.35
+  ],
+  [
+   "narr",
+   "Puis on est passés de mon côté. Et pour la première fois, elle a senti le vent.",
+   0.35
+  ],
+  [
+   "nina",
+   "C'est ça, le vent ? Ça chatouille !",
+   0.4,
+   {
+    "emotion": "excitee"
+   }
+  ],
+  [
+   "narr",
+   "Elle a vu le désert sous la lune. Elle a goûté un grain de sable. Elle a dit que c'était nul.",
+   0.5
+  ],
+  [
+   "narr",
+   "Toute la nuit, on ne s'est pas lâché la main.",
+   1.4
+  ],
+  [
+   "narr",
+   "Mais à l'aube, il y a eu un bruit. Un grondement. Toute la ville l'a entendu.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le mur avait avancé. D'un mètre. Pour la première fois en cinq cents ans.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le maire a pointé son doigt sur moi. Toute la ville s'est tournée.",
+   0.5
+  ],
+  [
+   "narr",
+   "Papi m'a regardé. Il n'était pas fâché. Il avait l'air triste. Comme s'il savait.",
+   0.8
+  ],
+  [
+   "narr",
+   "De l'autre côté, la mère de Nina est arrivée. Elle a vu nos mains.",
+   0.5
+  ],
+  [
+   "mere",
+   "Pas encore… Pas comme en mille cinq cent vingt-six.",
+   0.5,
+   {
+    "emotion": "terrifiee"
+   }
+  ],
+  [
+   "nina",
+   "Maman… Qu'est-ce qui s'est passé en mille cinq cent vingt-six ?",
+   0.7,
+   {
+    "emotion": "inquiete"
+   }
+  ],
+  [
+   "narr",
+   "Sa mère n'a pas répondu. Elle a regardé tout en haut du mur.",
+   0.5
+  ],
+  [
+   "narr",
+   "Là-haut, là où personne ne regarde jamais, une fissure est apparue.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et elle grandissait.",
+   1.0
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque « à tes souhaits » exauçait vraiment le vœu de celui qui éternue ?",
+  "texte_tiktok": "Et si chaque « à tes souhaits » exauçait vraiment le vœu de celui qui éternue ? Le rhume des foins devient le pouvoir absolu… jusqu'à ce que ton petit frère s'achète un kilo de poivre 🤧 Ton premier vœu, ce serait quoi ?\n\n#etsitoi #etsi #superpouvoir #atessouhaits #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; passant : fr-FR-RemyMultilingualNeural −2 % ; mère : fr-FR-DeniseNeural −4 % ; Mamie : fr-FR-VivienneMultilingualNeural −6 %",
+  "duree_s": 66.4,
+  "couverture": {
+    "image_s": 2.4,
+    "texte": "ATCHOUM = 1 VŒU"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6b001d13e0dc26301ccd062a",
+    "prevue": "2026-11-20T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-20-a-tes-souhaits",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795169553/tiktok/et-si-toi/2026-11-20-a-tes-souhaits.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-20T18:04:07.554Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7710315597816548641"
+  },
+  "pret_a_publier": true
+}

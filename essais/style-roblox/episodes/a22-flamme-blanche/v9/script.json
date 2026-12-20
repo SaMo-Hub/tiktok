@@ -1,0 +1,184 @@
+{
+ "titre": "La flamme blanche — partie 1",
+ "voix_commune": {
+  "narr": "sacha",
+  "come": {
+   "voix": "sacha",
+   "demi_tons": 2
+  },
+  "orbe": {
+   "voix": "sacha",
+   "demi_tons": -6,
+   "effet": "orbe"
+  }
+ },
+ "prononcer": {
+  "Violet": "Violait"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, à quinze ans, une orbe choisit ton pouvoir."
+  ],
+  [
+   "narr",
+   "Rouge, le feu : tu commandes l'armée."
+  ],
+  [
+   "narr",
+   "Bleu, l'eau : tu remplis les fontaines du roi."
+  ],
+  [
+   "narr",
+   "Vert, la terre : tu bâtis ses remparts."
+  ],
+  [
+   "narr",
+   "Violet, la foudre : une chance sur mille."
+  ],
+  [
+   "narr",
+   "Et blanc, la lumière… tu allumes les lanternes. Comme presque tout le monde.",
+   0.2
+  ],
+  [
+   "narr",
+   "Et si l'orbe reste vide… on te jette hors des murs.",
+   0.3
+  ],
+  [
+   "narr",
+   "Moi, c'est Milo. Ma mère recoud les habits des riches, avec une seule bougie."
+  ],
+  [
+   "narr",
+   "Son seul pouvoir : faire danser des ombres sur le mur.",
+   0.35
+  ],
+  [
+   "narr",
+   "Mais cet hiver, elle tousse de plus en plus. Et les guérisseurs ne soignent que les familles de l'académie.",
+   0.3
+  ],
+  [
+   "mere",
+   "Entre à l'académie, Milo. Pour nous deux.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le jour de la cérémonie, toute l'académie était là."
+  ],
+  [
+   "narr",
+   "Naïa a fait monter une vague jusqu'aux vitraux."
+  ],
+  [
+   "narr",
+   "Bastien a fendu le sol en deux."
+  ],
+  [
+   "narr",
+   "Puis Côme, le fils du gouverneur. Sa flamme a léché le plafond."
+  ],
+  [
+   "narr",
+   "Toute la salle s'est levée d'un bond."
+  ],
+  [
+   "come",
+   "Dépêche-toi, le paysan.",
+   0.25
+  ],
+  [
+   "narr",
+   "J'ai posé la main. J'ai pensé à ma mère.",
+   0.2
+  ],
+  [
+   "narr",
+   "L'orbe est devenue sombre. Tout le monde a cru qu'elle était vide.",
+   0.45
+  ],
+  [
+   "directrice",
+   "Aucun pouvoir. Sortez-le.",
+   0.2
+  ],
+  [
+   "narr",
+   "Deux gardes m'ont attrapé par les bras."
+  ],
+  [
+   "come",
+   "Pas d'académie, pas de guérisseur. Dommage pour ta mère.",
+   0.2
+  ],
+  [
+   "narr",
+   "Ils m'ont traîné devant toute l'académie… et jeté dehors, sous la pluie.",
+   0.7
+  ],
+  [
+   "narr",
+   "Tout le monde riait. Personne n'a vu que mon ombre était restée devant l'orbe."
+  ],
+  [
+   "narr",
+   "Ni que dedans, quelque chose venait d'ouvrir les yeux.",
+   0.3
+  ],
+  [
+   "orbe",
+   "Mille ans que personne n'a eu l'ombre."
+  ],
+  [
+   "orbe",
+   "Ta mère, je peux la sauver… si tu me laisses sortir.",
+   0.45
+  ],
+  [
+   "narr",
+   "Je ne l'ai dit à personne. Pas même à ma mère."
+  ],
+  [
+   "narr",
+   "Cette nuit-là, sur le toit, j'ai ouvert la main."
+  ],
+  [
+   "narr",
+   "Et toutes les flammes de la ville se sont éteintes d'un coup.",
+   0.3
+  ],
+  [
+   "narr",
+   "Il ne restait qu'une lumière. La mienne."
+  ],
+  [
+   "narr",
+   "Et derrière moi, sur les toits, mon ombre faisait la taille de la ville.",
+   0.3
+  ],
+  [
+   "narr",
+   "Et là-haut, dans la tour de la directrice, une fenêtre s'est rallumée.",
+   0.3
+  ],
+  [
+   "directrice",
+   "La dernière fois qu'un élève a eu l'ombre…",
+   0.35
+  ],
+  [
+   "directrice",
+   "il a fallu reconstruire la ville.",
+   0.5
+  ],
+  [
+   "directrice",
+   "Trouvez-le. Avant le tournoi."
+  ]
+ ],
+ "vitesse_commune": 1.15,
+ "vitesse_edge": 1.1
+}

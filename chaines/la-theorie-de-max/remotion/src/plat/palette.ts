@@ -1,0 +1,22 @@
+// Palette de La Théorie de Max (2D plat). Distincte des autres chaînes : encre bleu nuit,
+// rose des cœurs comme couleur du pouvoir, moutarde de Max comme accent.
+export const P = {
+	encre: '#1E2148',
+	encreDouce: '#3A3D6E',
+	creme: '#FFF4E0',
+	papier: '#FFFCF5',
+	rose: '#FF4F86',
+	roseClair: '#FFD3E2',
+	moutarde: '#F4A22D',
+	moutardeFonce: '#D5841A',
+	turquoise: '#2FB3A6',
+	bleu: '#3A7FD8',
+	ciel: '#9AD4FF',
+	lavande: '#B79CF0',
+	nuit: '#232650',
+	mur: '#FCE6C8',
+	murOmbre: '#F2D2AC',
+	sol: '#E7CFA6',
+	bois: '#D99B5B',
+	boisFonce: '#B5763C',
+};

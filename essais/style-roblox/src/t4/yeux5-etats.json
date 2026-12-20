@@ -1,0 +1,294 @@
+{
+ "_doc": "Réglages des yeux par état (outils/yeux2/expressions.py et src/t4/Yeux5.ts les lisent tous les deux). ferme 0→1 ; pente + = plus fermé côté nez ; ouvre = écarquillé ; bas = paupière du bas qui remonte ; arc = ligne fermée ∩ (+) / ∪ (−) ; incl = ligne fermée inclinée ; tasse = masse des cils plus tassée ; iris = échelle ; pupille fente|point ; regard = décalage propre de l'iris ; bas_op = opacité du contour du bas. plis = plis de douleur autour de la ligne fermée ; pale = iris voilé (regard vide). Œil fermé (ferme > 0,8) : la masse des cils laisse place à une seule ligne (lignes_fermees / lignesFermees).",
+ "etats": {
+  "neutre": {
+   "ferme": 0,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "sourire": {
+   "ferme": 0.06,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0.22,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "surpris": {
+   "ferme": 0,
+   "pente": 0,
+   "ouvre": 0.75,
+   "bas": 0,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 0.8,
+   "pupille": "point",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "choque": {
+   "ferme": 0,
+   "pente": 0,
+   "ouvre": 1.05,
+   "bas": 0,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 0.62,
+   "pupille": "point",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "horreur": {
+   "ferme": 0,
+   "pente": 0,
+   "ouvre": 1.15,
+   "bas": 0.04,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 0.46,
+   "pupille": "point",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "peur": {
+   "ferme": 0,
+   "pente": -0.28,
+   "ouvre": 0.45,
+   "bas": 0,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 0.74,
+   "pupille": "point",
+   "regard": [
+    0,
+    0.12
+   ],
+   "bas_op": 1.0
+  },
+  "colere": {
+   "ferme": 0.22,
+   "pente": 0.42,
+   "ouvre": 0,
+   "bas": 0.12,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 0.92,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "determine": {
+   "ferme": 0.16,
+   "pente": 0.24,
+   "ouvre": 0,
+   "bas": 0.16,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "triste": {
+   "ferme": 0.24,
+   "pente": -0.34,
+   "ouvre": 0,
+   "bas": 0.05,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0.22
+   ],
+   "bas_op": 1.0
+  },
+  "malheureux": {
+   "ferme": 0.2,
+   "pente": -0.38,
+   "ouvre": 0,
+   "bas": 0.1,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0.28
+   ],
+   "bas_op": 1.0
+  },
+  "mepris": {
+   "ferme": 0.44,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0.1,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    -0.1
+   ],
+   "bas_op": 1.0
+  },
+  "moqueur": {
+   "ferme": 0.34,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0.24,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "ferme_heureux": {
+   "ferme": 1,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0.25,
+   "arc": 1.3,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 0
+  },
+  "ferme": {
+   "ferme": 1,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0,
+   "arc": -0.45,
+   "incl": 0,
+   "tasse": 0.1,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 0
+  },
+  "endormi": {
+   "ferme": 1,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0,
+   "arc": -0.3,
+   "incl": 0,
+   "tasse": 0.3,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 0
+  },
+  "douleur": {
+   "ferme": 1,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0,
+   "arc": 0.35,
+   "incl": 0.5,
+   "tasse": 0.4,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 0,
+   "plis": 1
+  },
+  "cligne_mi": {
+   "ferme": 0.55,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0.08,
+   "arc": 0,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 1.0
+  },
+  "cligne": {
+   "ferme": 1,
+   "pente": 0,
+   "ouvre": 0,
+   "bas": 0,
+   "arc": -0.25,
+   "incl": 0,
+   "tasse": 0,
+   "iris": 1.0,
+   "pupille": "fente",
+   "regard": [
+    0,
+    0
+   ],
+   "bas_op": 0
+  }
+ }
+}

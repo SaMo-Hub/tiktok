@@ -1,0 +1,39 @@
+{
+  "titre": "La ville construite autour d'un bouton",
+  "legende": "Des boutons de chemise ont vidé le Mississippi 🐚 En 1891, John Boepple ouvre un atelier d'une seule pièce à Muscatine, dans l'Iowa, et découpe des boutons dans les moules du fleuve. Dix ans plus tard, la ville est la capitale mondiale du bouton de nacre… jusqu'à ce que le fleuve se vide. Et la fin de Boepple est d'une ironie folle. Tu savais d'où venaient les vieux boutons de nacre ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#anecdote",
+    "#lesaviezvous",
+    "#mississippi",
+    "#boutons"
+  ],
+  "duree_s": 68.5,
+  "couverture": {
+    "image_s": 0.5,
+    "texte": "DES BOUTONS ONT VIDÉ UN FLEUVE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Biographical Dictionary of Iowa (University of Iowa Press), notice John F. Boepple ; Iowa PBS, « The Pearl Button Story » ; PieceWork, « The Pearl Button Fever » ; Atlas Obscura, « A Sift Through the Remnants of Iowa's Forgotten Fashion Scene ». Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « la ruée et la facture »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af05f9c004e4879a7b3dd8f",
+    "prevue": "2026-11-09T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-08-ville-bouton",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794138010/tiktok/fou-mais-vrai/2026-11-08-ville-bouton.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-09T06:31:54.849Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7706055329980615969"
+  }
+}

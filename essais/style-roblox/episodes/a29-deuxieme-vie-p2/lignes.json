@@ -1,0 +1,219 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Le jour où je suis devenu roi, mon meilleur ami m'a tué. Et je me suis réveillé trois ans plus tôt.",
+  "debut": 0.25,
+  "fin": 4.195
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Je croyais être le seul à m'en souvenir.",
+  "debut": 4.575,
+  "fin": 6.154
+ },
+ {
+  "ligne": 2,
+  "qui": "aurel",
+  "texte": "Toi aussi… tu te souviens ?",
+  "debut": 6.434,
+  "fin": 7.495
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "J'ai eu envie de le frapper, devant toute la place. Je l'ai juste regardé.",
+  "debut": 8.075,
+  "fin": 11.117
+ },
+ {
+  "ligne": 4,
+  "qui": "kael",
+  "texte": "Tu m'as tué.",
+  "debut": 11.397,
+  "fin": 11.931
+ },
+ {
+  "ligne": 5,
+  "qui": "aurel",
+  "texte": "Oui. Et je recommencerai, s'il le faut.",
+  "debut": 12.411,
+  "fin": 13.924
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Le soir, il m'attendait à la fontaine. La place était vide.",
+  "debut": 14.604,
+  "fin": 16.857
+ },
+ {
+  "ligne": 7,
+  "qui": "aurel",
+  "texte": "Toi, tu te souviens d'une vie. Moi, de sept.",
+  "debut": 17.137,
+  "fin": 19.356
+ },
+ {
+  "ligne": 8,
+  "qui": "aurel",
+  "texte": "Et les sept finissent pareil. Toi sur le trône… et le royaume en cendres.",
+  "debut": 19.736,
+  "fin": 22.939
+ },
+ {
+  "ligne": 9,
+  "qui": "kael",
+  "texte": "Pourquoi tu m'as tué ?",
+  "debut": 23.419,
+  "fin": 24.237
+ },
+ {
+  "ligne": 10,
+  "qui": "aurel",
+  "texte": "Demande-toi plutôt pourquoi Lina est morte.",
+  "debut": 24.617,
+  "fin": 26.377
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Lina. Ma petite sœur. Dans ma première vie, il ne l'avait jamais vue.",
+  "debut": 26.957,
+  "fin": 30.454
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Je ne lui faisais plus confiance. Alors j'ai suivi mon plan.",
+  "debut": 30.834,
+  "fin": 33.361
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Dans six mois, un monstre allait brûler mon village. La Bête des cendres.",
+  "debut": 33.441,
+  "fin": 36.98
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Dans ma première vie, je l'avais tuée trois ans trop tard. Avec une vieille épée. Et je savais où la trouver.",
+  "debut": 37.36,
+  "fin": 42.087
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Au fond du marais. Dans la cuisine d'un vieux fermier.",
+  "debut": 42.167,
+  "fin": 44.324
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Il s'en servait pour touiller sa soupe.",
+  "debut": 44.404,
+  "fin": 45.776
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Je la lui ai échangée contre une louche. Il était ravi.",
+  "debut": 46.156,
+  "fin": 48.808
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Chaque nuit, je m'entraînais dans la forêt. Ma tête avait dix-neuf ans. Mon corps, seize.",
+  "debut": 49.288,
+  "fin": 53.422
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Le premier soir, je suis tombé trois fois.",
+  "debut": 53.502,
+  "fin": 55.551
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Au bout d'un mois, je coupais les feuilles avant qu'elles touchent le sol.",
+  "debut": 55.831,
+  "fin": 58.234
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Et chaque matin, Lina me redessinait une couronne sur la joue.",
+  "debut": 58.714,
+  "fin": 60.917
+ },
+ {
+  "ligne": 22,
+  "qui": "kael",
+  "texte": "Pourquoi une couronne, Lina ? Pourquoi pas une épée ?",
+  "debut": 60.997,
+  "fin": 62.941
+ },
+ {
+  "ligne": 23,
+  "qui": "lina",
+  "texte": "Je sais pas. Je l'ai vue en rêve.",
+  "debut": 63.221,
+  "fin": 65.033
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Une nuit, je l'ai entendue se lever. Elle dormait debout, un charbon à la main.",
+  "debut": 65.613,
+  "fin": 68.974
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Sur le mur, elle avait dessiné mon couronnement. Le trône. La couronne. Et Aurel derrière moi, l'épée levée.",
+  "debut": 69.354,
+  "fin": 74.213
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Mais le jour de mon couronnement, Lina était morte depuis deux ans. Elle ne l'avait jamais vu.",
+  "debut": 74.793,
+  "fin": 78.749
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Et sur le dessin, derrière Aurel… il y avait quelqu'un d'autre. Une main posée sur son épaule.",
+  "debut": 79.229,
+  "fin": 83.497
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Le lendemain matin, Lina ne se souvenait de rien. Et le mur avait été lavé.",
+  "debut": 84.177,
+  "fin": 87.901
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Ce soir-là, le ciel du nord est devenu rouge. Comme la nuit où mon village avait brûlé.",
+  "debut": 88.481,
+  "fin": 92.498
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Cinq mois trop tôt.",
+  "debut": 92.978,
+  "fin": 93.904
+ }
+]

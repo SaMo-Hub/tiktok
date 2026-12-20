@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+/* Régie — jetons de design. Seule source des couleurs, rayons, tailles et courbes.
+   Référence : Buffer mobile (calme, cartes, accent vert sauge) et Orca (liste vivante).
+   Le thème suit le système (prefers-color-scheme). Aucune valeur en dur dans les composants. */
+
+:root {
+  color-scheme: light dark;
+
+  /* clair */
+  --fond: oklch(0.975 0.004 120);
+  --surface: oklch(1 0 0);
+  --surface-2: oklch(0.945 0.005 120); /* pilules, champs, contrôles */
+  --surface-3: oklch(0.91 0.006 120); /* appuyé */
+  --ligne: oklch(0.2 0.01 120 / 0.09);
+  --ligne-forte: oklch(0.2 0.01 120 / 0.16);
+  --texte: oklch(0.2 0.01 120);
+  --texte-2: oklch(0.47 0.01 120);
+  --texte-3: oklch(0.62 0.01 120);
+  --accent: oklch(0.5 0.12 145);
+  --accent-fond: oklch(0.93 0.05 145);
+  --accent-plein: oklch(0.55 0.13 145);
+  --sur-accent: oklch(0.99 0 0);
+  --rappel: oklch(0.6 0.16 50);
+  --rappel-fond: oklch(0.94 0.05 60);
+  --erreur: oklch(0.55 0.19 27);
+  --erreur-fond: oklch(0.95 0.035 27);
+  --succes: oklch(0.52 0.12 150);
+  --succes-fond: oklch(0.94 0.045 150);
+  --attention: oklch(0.62 0.14 75);
+  --attention-fond: oklch(0.95 0.05 85);
+  --vivant: oklch(0.72 0.16 70); /* arc des sessions en cours (Orca) */
+  --verre: oklch(0.99 0.003 120 / 0.78);
+  --voile: oklch(0.15 0 0 / 0.38);
+  --ombre-flottante: 0 1px 2px oklch(0 0 0 / 0.06), 0 10px 30px oklch(0 0 0 / 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: oklch(0.17 0.003 120);
+    --surface: oklch(0.215 0.004 120);
+    --surface-2: oklch(0.265 0.005 120);
+    --surface-3: oklch(0.31 0.006 120);
+    --ligne: oklch(1 0 0 / 0.07);
+    --ligne-forte: oklch(1 0 0 / 0.13);
+    --texte: oklch(0.96 0.003 120);
+    --texte-2: oklch(0.72 0.006 120);
+    --texte-3: oklch(0.56 0.006 120);
+    --accent: oklch(0.86 0.11 145);
+    --accent-fond: oklch(0.36 0.06 145);
+    --accent-plein: oklch(0.87 0.12 145);
+    --sur-accent: oklch(0.2 0.03 145);
+    --rappel: oklch(0.72 0.15 50);
+    --rappel-fond: oklch(0.6 0.15 45);
+    --erreur: oklch(0.72 0.16 25);
+    --erreur-fond: oklch(0.32 0.07 25);
+    --succes: oklch(0.82 0.12 150);
+    --succes-fond: oklch(0.32 0.06 150);
+    --attention: oklch(0.82 0.13 80);
+    --attention-fond: oklch(0.34 0.06 75);
+    --vivant: oklch(0.8 0.15 75);
+    --verre: oklch(0.25 0.005 120 / 0.72);
+    --voile: oklch(0 0 0 / 0.55);
+    --ombre-flottante: 0 1px 2px oklch(0 0 0 / 0.3), 0 12px 32px oklch(0 0 0 / 0.45);
+  }
+}
+
+@theme inline {
+  --color-fond: var(--fond);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ligne: var(--ligne);
+  --color-ligne-forte: var(--ligne-forte);
+  --color-texte: var(--texte);
+  --color-texte-2: var(--texte-2);
+  --color-texte-3: var(--texte-3);
+  --color-accent: var(--accent);
+  --color-accent-fond: var(--accent-fond);
+  --color-accent-plein: var(--accent-plein);
+  --color-sur-accent: var(--sur-accent);
+  --color-rappel: var(--rappel);
+  --color-rappel-fond: var(--rappel-fond);
+  --color-erreur: var(--erreur);
+  --color-erreur-fond: var(--erreur-fond);
+  --color-succes: var(--succes);
+  --color-succes-fond: var(--succes-fond);
+  --color-attention: var(--attention);
+  --color-attention-fond: var(--attention-fond);
+  --color-vivant: var(--vivant);
+  --color-verre: var(--verre);
+  --color-voile: var(--voile);
+  --shadow-flottante: var(--ombre-flottante);
+}
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+
+  /* échelle typographique (iOS) : taille / interligne */
+  --text-grand-titre: 2.125rem; /* 34 */
+  --text-grand-titre--line-height: 2.5rem;
+  --text-grand-titre--letter-spacing: -0.02em;
+  --text-titre: 1.375rem; /* 22 : en-têtes de jour, de section */
+  --text-titre--line-height: 1.75rem;
+  --text-titre--letter-spacing: -0.01em;
+  --text-corps: 1.0625rem; /* 17 */
+  --text-corps--line-height: 1.5rem;
+  --text-corps-2: 0.9375rem; /* 15 */
+  --text-corps-2--line-height: 1.25rem;
+  --text-legende: 0.8125rem; /* 13 */
+  --text-legende--line-height: 1.125rem;
+
+  /* rayons emboîtés : carte 22 − marge 8 = vignette 14 */
+  --radius-carte: 1.375rem;
+  --radius-vignette: 0.875rem;
+  --radius-feuille: 1.75rem;
+  --radius-controle: 9999px;
+
+  /* courbes et durées */
+  --ease-sortie: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-deplacement: cubic-bezier(0.77, 0, 0.175, 1);
+  --duree-appui: 140ms;
+  --duree-courte: 180ms;
+  --duree-moyenne: 260ms;
+
+  /* hauteurs utiles */
+  --spacing-barre: 4.5rem; /* barre d'onglets flottante + marge */
+  --spacing-cible: 2.75rem; /* 44 px */
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background: var(--fond);
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--fond);
+    color: var(--texte);
+    font-family: var(--font-sans);
+    font-size: var(--text-corps);
+    line-height: var(--text-corps--line-height);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+  button,
+  [role="button"],
+  [role="tab"],
+  a {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+  }
+  input,
+  textarea,
+  select {
+    font-size: max(16px, 1rem); /* sous 16 px, iOS zoome */
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .chiffres {
+    font-variant-numeric: tabular-nums;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+/* arc vivant des sessions en cours (référence Orca) : mouvement continu = linéaire */
+@keyframes regie-tourne {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes regie-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}

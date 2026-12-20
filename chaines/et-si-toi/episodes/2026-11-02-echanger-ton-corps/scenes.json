@@ -1,0 +1,129 @@
+{
+  "slug": "2026-11-02-echanger-ton-corps",
+  "title": "Et si tu pouvais échanger ton corps avec n'importe qui pour une journée ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ça, c'est toi.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Sauf que tu n'es plus dedans.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02",
+      "shot": "poignee",
+      "text": "Tu serres la main de n'importe qui, et vous échangez vos corps.",
+      "pause": 0.1
+    },
+    {
+      "id": "s02b",
+      "shot": "poignee",
+      "text": "Vingt-quatre heures dans la peau d'un autre.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03",
+      "shot": "regle",
+      "text": "À minuit, une deuxième poignée de main, et chacun reprend sa vie.",
+      "pause": 0.1
+    },
+    {
+      "id": "s03b",
+      "shot": "regle",
+      "text": "Enfin… si l'autre est d'accord.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Échange numéro un : ton patron.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "patron",
+      "text": "Une poignée de main, et c'est toi le chef. Grand bureau, réunions annulées, et tu t'augmentes de trente pour cent.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05",
+      "shot": "photocopies",
+      "text": "Pendant ce temps, lui est coincé dans ton corps, à faire tes photocopies… pour ton salaire.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Échange numéro deux : une star.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06",
+      "shot": "scene",
+      "text": "Une chanteuse célèbre te serre la main, et te voilà sur scène, devant cinquante mille personnes.",
+      "pause": 0.25
+    },
+    {
+      "id": "s07",
+      "shot": "paroles",
+      "text": "Seul problème : tu ne connais aucune parole. Tu chantes faux devant tout le monde. Le lendemain, Internet entier se moque d'elle.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Échange numéro trois : un inconnu.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "inconnu",
+      "text": "Un soir, un inconnu te tend la main. Il sourit un peu trop. Tu acceptes quand même.",
+      "pause": 0.3
+    },
+    {
+      "id": "s09",
+      "shot": "minuit",
+      "text": "Minuit sonne. Tu lui tends la main pour revenir… mais lui garde les siennes dans les poches.",
+      "pause": 0.2
+    },
+    {
+      "id": "s10",
+      "shot": "minuit",
+      "text": "Ta vie me plaît bien. Je la garde.",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s11",
+      "shot": "vole",
+      "text": "Il a ton visage, ta voix, tes amis, et même tes mots de passe.",
+      "pause": 0.15
+    },
+    {
+      "id": "s11b",
+      "shot": "famille",
+      "text": "Tu préviens ta famille… personne ne te croit. Pour eux, le vrai toi, c'est lui.",
+      "pause": 0.3
+    },
+    {
+      "id": "s12",
+      "shot": "fin",
+      "text": "Alors tu restes là, à regarder ton propre corps s'en aller…",
+      "pause": 0.1
+    }
+  ]
+}

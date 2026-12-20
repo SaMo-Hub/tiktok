@@ -1,0 +1,51 @@
+<svg width="464" height="242" viewBox="0 0 464 242" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="ouverture"><path d="M36 196 C62 174 96 158 132 147 C176 135 236 129 300 127 C328 126 352 127 372 128 C362 160 344 190 320 212 C313 219 306 222 298 224 C210 222 120 219 36 212 Z"/></clipPath>
+<clipPath id="disque"><ellipse cx="217" cy="170" rx="81" ry="64"/></clipPath>
+<radialGradient id="g-iris" cx="0.5" cy="0.62" r="0.6"><stop offset="0" stop-color="#E0121A"/><stop offset="0.45" stop-color="#C2030B"/><stop offset="0.75" stop-color="#6A0101"/><stop offset="1" stop-color="#2C0000"/></radialGradient>
+</defs>
+<g id="01 Fond - masse des cils">
+<path d="M22 164 C52 138 86 120 126 110 C170 100 214 100 262 97 C304 92 350 82 384 68 C398 62 410 54 419 46 C408 66 392 86 372 102 C404 104 436 100 463 95 C424 128 388 164 352 200 C338 214 326 228 312 240 C300 238 292 232 286 224 C300 222 310 218 320 210 C342 190 360 160 372 128 C300 126 236 128 176 136 C122 146 78 166 44 190 C38 194 34 198 30 204 C26 196 22 190 24 182 C20 176 18 170 22 164 Z" fill="#070708"/>
+</g>
+<g id="02 Blanc de l'oeil">
+<path d="M36 196 C62 174 96 158 132 147 C176 135 236 129 300 127 C328 126 352 127 372 128 C362 160 344 190 320 212 C313 219 306 222 298 224 C210 222 120 219 36 212 C34 206 34 200 36 196 Z" fill="#F4F4F4"/>
+</g>
+<g id="03 Ombre du blanc" clip-path="url(#ouverture)">
+<path d="M30 200 C70 168 130 148 200 138 C260 131 320 128 376 128 L376 142 C316 140 258 143 202 151 C140 161 84 180 44 208 Z" fill="#B9B6C4" fill-opacity="0.55"/>
+</g>
+<g id="04 Iris" clip-path="url(#ouverture)">
+<ellipse id="iris - fond" cx="217" cy="170" rx="81" ry="64" fill="url(#g-iris)"/>
+<path id="iris - anneau sombre" d="M136 170 A81 64 0 0 0 298 170 A81 64 0 0 0 136 170 Z M148 170 A69 54 0 0 1 286 170 A69 54 0 0 1 148 170 Z" fill="#300100" fill-rule="evenodd"/>
+<g id="iris - ombre du haut" clip-path="url(#disque)"><path d="M132 100 H302 V158 C270 150 244 150 217 152 C190 150 162 152 132 160 Z" fill="#2A0000" fill-opacity="0.85"/></g>
+<path id="iris - coeur clair" d="M168 206 C176 190 196 182 216 184 C238 182 256 192 262 206 C256 222 238 230 216 230 C194 230 174 222 168 206 Z" fill="#FC1518"/>
+<path id="iris - tache droite" d="M276 144 C288 142 296 150 296 164 C296 176 290 186 280 188 C274 180 276 170 272 162 C270 154 270 148 276 144 Z" fill="#190000" fill-opacity="0.8"/>
+</g>
+<g id="05 Pupille" clip-path="url(#ouverture)">
+<path d="M198 122 C204 120 226 120 232 122 C234 150 228 178 216 200 C204 178 196 150 198 122 Z" fill="#070708"/>
+<circle id="pupille - point" cx="251" cy="185" r="4" fill="#070708"/>
+</g>
+<g id="06 Reflets">
+<ellipse id="reflet principal" cx="275" cy="136" rx="17" ry="9.5" transform="rotate(-8 275 136)" fill="#F4F4F4"/>
+<path id="reflet en coin" d="M150 190 C160 188 170 188 178 189 C172 194 166 198 158 202 C156 198 154 194 150 190 Z" fill="#F4F4F4"/>
+</g>
+<g id="07 Contour du bas">
+<path d="M34 211 C120 220 210 224 298 224 C304 228 308 234 312 240 C300 240 290 240 280 239 C196 236 114 230 34 214 Z" fill="#4C0000"/>
+<path id="contour - eclat rouge" d="M292 226 C300 224 312 224 320 226 C318 232 314 236 308 237 C302 234 296 230 292 226 Z" fill="#CD0710"/>
+</g>
+<g id="08 Coin interne">
+<path id="coin - rose" d="M24 204 C28 194 36 186 46 184 C40 192 36 200 36 210 C32 210 28 208 24 204 Z" fill="#E78285"/>
+<path id="coin - rose clair" d="M30 208 C36 206 44 208 52 212 C50 218 44 222 36 222 C32 218 30 214 30 208 Z" fill="#FCDDDE"/>
+<path id="coin - pointe" d="M26 196 C22 206 12 218 0 228 C8 214 16 204 22 196 Z" fill="#4C0000"/>
+</g>
+<g id="09 Coin externe">
+<path d="M463 96 C428 130 392 166 356 202 C342 216 328 230 314 241 L312 238 C332 222 350 204 368 186 C398 156 430 124 463 96 Z" fill="#360000"/>
+<path id="coin externe - cil du bas" d="M356 180 C366 178 376 174 384 170 C376 180 366 188 354 192 C352 188 354 184 356 180 Z" fill="#300100"/>
+</g>
+<g id="10 Brillance de la paupiere">
+<path d="M24 164 C60 136 104 118 150 110 C196 103 240 102 286 96 C330 90 370 78 402 60 C372 80 332 94 288 100 C242 107 198 108 152 115 C108 123 66 140 30 166 Z" fill="#363638"/>
+<path id="brillance - cil" d="M390 104 C414 106 440 102 462 96 C440 106 414 110 392 108 Z" fill="#363638"/>
+</g>
+<g id="11 Sourcil">
+<path d="M375 1 C340 8 304 16 268 24 C212 37 156 50 104 68 C74 88 44 114 10 147 C16 152 22 156 24 162 C40 148 58 134 76 122 C72 120 70 118 70 114 C88 110 104 104 120 98 C176 72 236 52 292 30 C318 20 346 12 376 4 Z" fill="#070708"/>
+</g>
+</svg>

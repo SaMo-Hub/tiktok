@@ -1,0 +1,156 @@
+[
+ {
+  "ligne": 0,
+  "qui": "jade",
+  "texte": "Dans ce monde, on peut vendre ses souvenirs à la boutique de la place.",
+  "debut": 0.25,
+  "fin": 2.556
+ },
+ {
+  "ligne": 1,
+  "qui": "jade",
+  "texte": "Ding ! Vendu. Il disparaît de ta tête. Pour toujours.",
+  "debut": 2.936,
+  "fin": 6.006
+ },
+ {
+  "ligne": 2,
+  "qui": "jade",
+  "texte": "Le maire a vendu tous ses discours ratés. Il croit qu'il n'en a jamais raté.",
+  "debut": 6.586,
+  "fin": 9.336
+ },
+ {
+  "ligne": 3,
+  "qui": "jade",
+  "texte": "Papi a vendu le jour où il a perdu son dentier dans la mer. Mamie le lui raconte. Il rit à chaque fois.",
+  "debut": 9.816,
+  "fin": 13.436
+ },
+ {
+  "ligne": 4,
+  "qui": "jade",
+  "texte": "Le boulanger revend ses dimanches chez sa belle-mère. Vingt euros pièce. Il en a vendu deux cents.",
+  "debut": 14.016,
+  "fin": 17.838
+ },
+ {
+  "ligne": 5,
+  "qui": "jade",
+  "texte": "Moi, c'est Jade. Et j'avais un souvenir que je détestais.",
+  "debut": 18.418,
+  "fin": 20.969
+ },
+ {
+  "ligne": 6,
+  "qui": "jade",
+  "texte": "Un mercredi, Clémence avait cassé ma console. Sans faire exprès.",
+  "debut": 21.549,
+  "fin": 24.468
+ },
+ {
+  "ligne": 7,
+  "qui": "jade",
+  "texte": "Et moi, j'avais crié. Des choses horribles. Qu'elle n'était pas ma vraie sœur.",
+  "debut": 24.948,
+  "fin": 28.238
+ },
+ {
+  "ligne": 8,
+  "qui": "jade",
+  "texte": "Elle n'a pas pleuré. Elle est juste partie dans sa chambre.",
+  "debut": 28.918,
+  "fin": 31.001
+ },
+ {
+  "ligne": 9,
+  "qui": "jade",
+  "texte": "Ce souvenir me suivait partout. Alors je suis allée à la boutique.",
+  "debut": 31.681,
+  "fin": 34.233
+ },
+ {
+  "ligne": 10,
+  "qui": "jade",
+  "texte": "Ding ! Le vendeur l'a mis dans un bocal. Vingt euros. Une petite lumière rouge.",
+  "debut": 34.713,
+  "fin": 38.576
+ },
+ {
+  "ligne": 11,
+  "qui": "jade",
+  "texte": "En sortant, je ne savais plus pourquoi j'étais triste. C'était parfait.",
+  "debut": 39.156,
+  "fin": 41.984
+ },
+ {
+  "ligne": 12,
+  "qui": "jade",
+  "texte": "Le lendemain, Clémence est rentrée avec sa tirelire. Vide.",
+  "debut": 42.664,
+  "fin": 45.296
+ },
+ {
+  "ligne": 13,
+  "qui": "jade",
+  "texte": "Et un bocal. Avec une petite lumière rouge.",
+  "debut": 45.776,
+  "fin": 47.709
+ },
+ {
+  "ligne": 14,
+  "qui": "clemence",
+  "texte": "Je l'ai racheté. Vingt euros.",
+  "debut": 48.289,
+  "fin": 50.398
+ },
+ {
+  "ligne": 15,
+  "qui": "jade",
+  "texte": "Je ne comprenais pas. Pourquoi racheter un souvenir horrible ?",
+  "debut": 50.978,
+  "fin": 53.158
+ },
+ {
+  "ligne": 16,
+  "qui": "clemence",
+  "texte": "Si tu l'oublies, tu ne sauras jamais que je t'ai pardonné.",
+  "debut": 53.638,
+  "fin": 56.334
+ },
+ {
+  "ligne": 17,
+  "qui": "jade",
+  "texte": "Ding. Elle a ouvert le bocal.",
+  "debut": 57.214,
+  "fin": 58.672
+ },
+ {
+  "ligne": 18,
+  "qui": "jade",
+  "texte": "Tout est revenu. Les cris. La console. Sa porte fermée.",
+  "debut": 59.252,
+  "fin": 62.451
+ },
+ {
+  "ligne": 19,
+  "qui": "jade",
+  "texte": "Et juste après, un souvenir que je n'avais jamais vu.",
+  "debut": 63.031,
+  "fin": 65.0
+ },
+ {
+  "ligne": 20,
+  "qui": "jade",
+  "texte": "Elle, ce soir-là, derrière sa porte, en train de recoller ma console. Avec du scotch.",
+  "debut": 65.48,
+  "fin": 69.348
+ },
+ {
+  "ligne": 21,
+  "qui": "jade",
+  "texte": "La console ne marche toujours pas. Le scotch, si.",
+  "debut": 70.028,
+  "fin": 72.504
+ }
+]

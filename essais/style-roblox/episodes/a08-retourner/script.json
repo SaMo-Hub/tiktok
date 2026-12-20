@@ -1,0 +1,146 @@
+{
+ "titre": "Dans cette ville, personne n'a le droit de se retourner. Sauf moi.",
+ "serie": "Dans cette ville…",
+ "affichage": {
+  "mille neuf cent soixante-quatorze": "1974",
+  "quatre kilomètres": "4 km",
+  "cinquante ans": "50 ans",
+  "vingt": "20",
+  "douze mille quatre cent trois": "12 403"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, personne n'a le droit de se retourner. Sauf moi.",
+   0.2
+  ],
+  [
+   "narr",
+   "Ce qu'il y a derrière toi ? Personne ne sait. Personne n'a essayé.",
+   0.4
+  ],
+  [
+   "narr",
+   "Les gens font leurs créneaux à l'aveugle. Il y a beaucoup de bosses.",
+   0.3
+  ],
+  [
+   "narr",
+   "Les chiens, eux, ont le droit. C'est pour ça qu'ils sont toujours contents.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le prof écrit au tableau dans son dos. On a tous vingt en écriture miroir.",
+   0.3
+  ],
+  [
+   "narr",
+   "Papi n'a pas vu son dos depuis mille neuf cent soixante-quatorze. Il dit qu'il est très beau.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Je suis né avec un torticolis.",
+   0.3
+  ],
+  [
+   "narr",
+   "Ma tête regarde derrière. Depuis toujours.",
+   0.4
+  ],
+  [
+   "narr",
+   "Je suis le seul à savoir ce qu'il y a derrière tout le monde. Et je n'ai jamais rien dit.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mardi, le maire a fait une annonce."
+  ],
+  [
+   "maire",
+   "Celui qui se retourne ira en prison.",
+   0.5
+  ],
+  [
+   "narr",
+   "Personne n'a bougé. Même pas un sourcil.",
+   0.4
+  ],
+  [
+   "narr",
+   "Alors j'ai décidé de tout dire. Devant toute la ville.",
+   0.3
+  ],
+  [
+   "narr",
+   "J'ai pris le micro. Derrière vous, il y a…",
+   0.8
+  ],
+  [
+   "narr",
+   "La file de la boulangerie.",
+   0.6
+  ],
+  [
+   "narr",
+   "Quatre kilomètres. Depuis mille neuf cent soixante-quatorze.",
+   0.4
+  ],
+  [
+   "narr",
+   "Toute la ville attend son pain. Sans le savoir.",
+   0.4
+  ],
+  [
+   "narr",
+   "Et tout devant, juste au comptoir…",
+   0.5
+  ],
+  [
+   "narr",
+   "Le maire.",
+   0.6
+  ],
+  [
+   "narr",
+   "C'est lui qui a inventé la règle. Pour passer premier.",
+   0.6
+  ],
+  [
+   "narr",
+   "Ce jour-là, toute la ville s'est retournée. Pour la première fois en cinquante ans.",
+   0.4
+  ],
+  [
+   "narr",
+   "Papi a vu son dos. Il a été déçu.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le maire a dû aller au bout de la file.",
+   0.3
+  ],
+  [
+   "narr",
+   "Il y est encore.",
+   0.6
+  ],
+  [
+   "narr",
+   "Numéro douze mille quatre cent trois.",
+   0.6
+  ],
+  [
+   "narr",
+   "Moi, j'ai toujours mon torticolis. Mais maintenant, je suis payé.",
+   0.4
+  ],
+  [
+   "narr",
+   "Je suis rétroviseur."
+  ]
+ ]
+}

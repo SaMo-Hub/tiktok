@@ -1,0 +1,169 @@
+{
+  "slug": "2026-11-05-nez-qui-pousse",
+  "title": "Et si chaque mensonge te faisait pousser le nez d'un centimètre ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Midi. Ton nez mesure un mètre vingt.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et tu ne passes plus les portes.",
+      "pause": 0.4
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : chaque mensonge fait pousser ton nez d'un centimètre.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Tu te dis : « Facile, je ne mens jamais. »",
+      "pause": 0.25
+    },
+    {
+      "id": "s02c",
+      "shot": "regle",
+      "text": "Un centimètre.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Mensonge numéro un : « Je suis en bas. »",
+      "pause": 0.25
+    },
+    {
+      "id": "s03",
+      "shot": "douche",
+      "text": "Tu es encore sous la douche. Léo attend en bas depuis vingt minutes.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03b",
+      "shot": "douche",
+      "text": "« J'arrive dans deux minutes ! » Trois centimètres.",
+      "pause": 0.4
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Mensonge numéro deux : « Ça va, et toi ? »",
+      "pause": 0.25
+    },
+    {
+      "id": "s04",
+      "shot": "bureau",
+      "text": "Au bureau, tout le monde te demande si ça va. Tu as dormi trois heures.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04b",
+      "shot": "bureau",
+      "text": "Tu réponds « ça va » vingt-trois fois.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04c",
+      "shot": "bebe",
+      "text": "Et devant la photo du bébé de ta collègue : « Trop mignon. »",
+      "pause": 0.4
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Mensonge numéro trois : « J'ai pas vu ton mail. »",
+      "pause": 0.25
+    },
+    {
+      "id": "s05",
+      "shot": "mail",
+      "text": "Tu as lu mon mail ?",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s05b",
+      "shot": "mail",
+      "text": "Tu l'as lu trois fois. « Non, j'ai pas vu. »",
+      "pause": 0.3
+    },
+    {
+      "id": "s05c",
+      "shot": "reunion",
+      "text": "Puis une heure de réunion à répéter : « Excellente idée, chef. »",
+      "pause": 0.4
+    },
+    {
+      "id": "s06",
+      "shot": "midi",
+      "text": "Midi. Un mètre vingt. Coincé dans la porte de la cantine.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06b",
+      "shot": "midi",
+      "text": "Une seule façon de rétrécir : dire la vérité. Un centimètre par vérité.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "v1",
+      "text": "Au chef : « Votre idée est nulle. »",
+      "pause": 0.15
+    },
+    {
+      "id": "s07b",
+      "shot": "v2",
+      "text": "À ta collègue : « Ton bébé ressemble à une patate. »",
+      "pause": 0.15
+    },
+    {
+      "id": "s07c",
+      "shot": "v3",
+      "text": "À Léo : « Ta casquette est horrible. »",
+      "pause": 0.3
+    },
+    {
+      "id": "s07d",
+      "shot": "seul",
+      "text": "Cent vingt vérités plus tard, ton nez est redevenu normal. Plus personne ne te parle.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08",
+      "shot": "maman",
+      "text": "Le soir, ta mère t'appelle.",
+      "pause": 0.1
+    },
+    {
+      "id": "s08m",
+      "shot": "maman",
+      "text": "Ça va, mon chéri ?",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s08b",
+      "shot": "maman",
+      "text": "« Ça va. »",
+      "pause": 0.9
+    }
+  ]
+}

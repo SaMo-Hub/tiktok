@@ -1,0 +1,26 @@
+{"duree_s": 68.3, "tonalite": "ré mineur", "tempo": 104, "graine": 1414, "sous_voix_lu": 17, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 19.9, "ambiance": "mystere"},
+  {"debut_s": 19.9, "fin_s": 24.8, "ambiance": "comique"},
+  {"debut_s": 24.8, "fin_s": 30.4, "ambiance": "tension"},
+  {"debut_s": 30.4, "fin_s": 36.2, "ambiance": "enquete"},
+  {"debut_s": 36.2, "fin_s": 48.6, "ambiance": "revers"},
+  {"debut_s": 48.6, "fin_s": 52.4, "ambiance": "enquete"},
+  {"debut_s": 53.5, "fin_s": 56.1, "ambiance": "calme", "cale": false},
+  {"debut_s": 56.1, "fin_s": 63.6, "ambiance": "comique"},
+  {"debut_s": 64.1, "fin_s": 68.3, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 52.4, "type": "stop", "reprise_s": 53.5},
+  {"t_s": 63.6, "type": "stop", "reprise_s": 64.1},
+  {"t_s": 65.4, "type": "stab"}
+ ],
+ "bruitages": [
+  {"t_s": 3.55, "type": "clic"}, {"t_s": 3.85, "type": "clic"}, {"t_s": 6.3, "type": "grincement"}, {"t_s": 9.4, "type": "boing"},
+  {"t_s": 12.2, "type": "tampon"}, {"t_s": 14.5, "type": "pop"}, {"t_s": 17.2, "type": "papier", "variante": "feuille"},
+  {"t_s": 23.5, "type": "boing"}, {"t_s": 25.1, "type": "whoosh"}, {"t_s": 28.05, "type": "clic"}, {"t_s": 28.35, "type": "clic"},
+  {"t_s": 31.0, "type": "whoosh", "sens": "gauche"}, {"t_s": 36.6, "type": "papier", "variante": "feuille"}, {"t_s": 40.4, "type": "ding"},
+  {"t_s": 44.2, "type": "tictac"}, {"t_s": 49.0, "type": "whoosh", "sens": "droite"}, {"t_s": 54.0, "type": "whoosh"},
+  {"t_s": 57.0, "type": "grincement"}, {"t_s": 59.6, "type": "clic"}, {"t_s": 62.2, "type": "ding"},
+  {"t_s": 64.15, "type": "clic"}, {"t_s": 64.45, "type": "clic"}, {"t_s": 65.5, "type": "impact"}
+ ]}

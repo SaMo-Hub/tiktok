@@ -1,0 +1,254 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, à quinze ans, une orbe choisit ton pouvoir.",
+  "debut": 0.25,
+  "fin": 2.603
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Rouge, le feu : tu commandes l'armée.",
+  "debut": 2.683,
+  "fin": 4.355
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Bleu, l'eau : tu remplis les fontaines du roi.",
+  "debut": 4.435,
+  "fin": 6.384
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Vert, la terre : tu bâtis ses remparts.",
+  "debut": 6.464,
+  "fin": 8.289
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Violet, la foudre : une chance sur mille.",
+  "debut": 8.369,
+  "fin": 10.042
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Et blanc, la lumière… tu allumes les lanternes. Comme presque tout le monde.",
+  "debut": 10.122,
+  "fin": 12.824
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Et si l'orbe reste vide… on te jette hors des murs.",
+  "debut": 13.104,
+  "fin": 15.126
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Moi, c'est Milo. Ma mère recoud les habits des riches, avec une seule bougie.",
+  "debut": 15.506,
+  "fin": 18.642
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Son seul pouvoir : faire danser des ombres sur le mur.",
+  "debut": 18.722,
+  "fin": 20.955
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Mais cet hiver, elle tousse de plus en plus. Et les guérisseurs ne soignent que les familles de l'académie.",
+  "debut": 21.385,
+  "fin": 25.043
+ },
+ {
+  "ligne": 10,
+  "qui": "mere",
+  "texte": "Entre à l'académie, Milo. Pour nous deux.",
+  "debut": 25.423,
+  "fin": 28.349
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Le jour de la cérémonie, toute l'académie était là.",
+  "debut": 28.729,
+  "fin": 30.666
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Naïa a fait monter une vague jusqu'aux vitraux.",
+  "debut": 30.746,
+  "fin": 32.346
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Bastien a fendu le sol en deux.",
+  "debut": 32.426,
+  "fin": 33.739
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Puis Côme, le fils du gouverneur. Sa flamme a léché le plafond.",
+  "debut": 33.819,
+  "fin": 36.707
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Toute la salle s'est levée d'un bond.",
+  "debut": 36.787,
+  "fin": 37.963
+ },
+ {
+  "ligne": 16,
+  "qui": "come",
+  "texte": "Dépêche-toi, le paysan.",
+  "debut": 38.043,
+  "fin": 38.735
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "J'ai posé la main. J'ai pensé à ma mère.",
+  "debut": 39.065,
+  "fin": 40.528
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "L'orbe est devenue sombre. Tout le monde a cru qu'elle était vide.",
+  "debut": 40.808,
+  "fin": 43.156
+ },
+ {
+  "ligne": 19,
+  "qui": "directrice",
+  "texte": "Aucun pouvoir. Sortez-le.",
+  "debut": 43.686,
+  "fin": 45.685
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Deux gardes m'ont attrapé par les bras.",
+  "debut": 45.965,
+  "fin": 47.206
+ },
+ {
+  "ligne": 21,
+  "qui": "come",
+  "texte": "Pas d'académie, pas de guérisseur. Dommage pour ta mère.",
+  "debut": 47.286,
+  "fin": 49.683
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Ils m'ont traîné devant toute l'académie… et jeté dehors, sous la pluie.",
+  "debut": 49.963,
+  "fin": 52.796
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Tout le monde riait. Personne n'a vu que mon ombre était restée devant l'orbe.",
+  "debut": 53.576,
+  "fin": 56.228
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Ni que dedans, quelque chose venait d'ouvrir les yeux.",
+  "debut": 56.308,
+  "fin": 58.18
+ },
+ {
+  "ligne": 25,
+  "qui": "orbe",
+  "texte": "Mille ans que personne n'a eu l'ombre.",
+  "debut": 58.56,
+  "fin": 59.85
+ },
+ {
+  "ligne": 26,
+  "qui": "orbe",
+  "texte": "Ta mère, je peux la sauver… si tu me laisses sortir.",
+  "debut": 60.096,
+  "fin": 62.043
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Je ne l'ai dit à personne. Pas même à ma mère.",
+  "debut": 62.723,
+  "fin": 64.441
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Cette nuit-là, sur le toit, j'ai ouvert la main.",
+  "debut": 64.521,
+  "fin": 66.268
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Et toutes les flammes de la ville se sont éteintes d'un coup.",
+  "debut": 66.348,
+  "fin": 68.349
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Il ne restait qu'une lumière. La mienne.",
+  "debut": 68.729,
+  "fin": 70.389
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Et derrière moi, sur les toits, mon ombre faisait la taille de la ville.",
+  "debut": 70.469,
+  "fin": 73.262
+ },
+ {
+  "ligne": 32,
+  "qui": "narr",
+  "texte": "Et là-haut, dans la tour de la directrice, une fenêtre s'est rallumée.",
+  "debut": 73.642,
+  "fin": 75.931
+ },
+ {
+  "ligne": 33,
+  "qui": "directrice",
+  "texte": "La dernière fois qu'un élève a eu l'ombre…",
+  "debut": 76.311,
+  "fin": 77.899
+ },
+ {
+  "ligne": 34,
+  "qui": "directrice",
+  "texte": "il a fallu reconstruire la ville.",
+  "debut": 78.329,
+  "fin": 79.625
+ },
+ {
+  "ligne": 35,
+  "qui": "directrice",
+  "texte": "Trouvez-le. Avant le tournoi.",
+  "debut": 80.205,
+  "fin": 82.176
+ }
+]

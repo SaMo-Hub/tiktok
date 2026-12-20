@@ -1,0 +1,28 @@
+{
+  "titre": "Dans mon monde, j'ai démasqué le tueur au smiley rouge… ou pas (partie 3)",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 66.5
+  },
+  "musique": {
+    "fichier": "TEMPOREX « Numbers » (essais/style-roblox/musique-gta/, même musique que les autres vidéos Roblox), posée par outils/musique_coupee.py",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/c06-smiley-rouge-3",
+  "texte_tiktok": "Dans mon monde, j'ai enfin démasqué le tueur au smiley rouge… ou pas 🔴 Partie 3. Qui est le vrai tueur selon toi ? 👀 #roblox #robloxstory #dansmonmonde #enquete #thriller",
+  "statut": "publiée",
+  "blocage": "attente de la validation de Sacha",
+  "publication": {
+    "buffer_post": "6b0950e2049983dcfba8c6fd",
+    "prevue": "2026-11-28T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-mon-monde/2026-11-28-smiley-rouge-3",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795772637/tiktok/dans-mon-monde/2026-11-28-smiley-rouge-3.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-28T09:03:31.660Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7713144930805255457"
+  }
+}

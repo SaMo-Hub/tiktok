@@ -1,0 +1,215 @@
+{
+ "titre": "Dans cette ville, tout le monde joue à GTA 6. Sauf moi.",
+ "affichage": {
+  "GTA six": "GTA 6",
+  "cent quatre": "104",
+  "deux": "2",
+  "vingt": "20",
+  "treize": "13",
+  "trois": "3"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, tout le monde joue à GTA six. Sauf moi."
+  ],
+  [
+   "narr",
+   "Ce matin, personne n'est allé travailler."
+  ],
+  [
+   "narr",
+   "Le maire a marié deux personnes. Manette à la main."
+  ],
+  [
+   "narr",
+   "Le prof a mis toute la classe en pause."
+  ],
+  [
+   "narr",
+   "Même papi. Cent quatre ans. Trois manettes cassées.",
+   0.2
+  ],
+  [
+   "narr",
+   "Eux, ils jouent pour les missions."
+  ],
+  [
+   "narr",
+   "Moi, je joue pour une seule petite icône sur la carte."
+  ],
+  [
+   "narr",
+   "Le talon rose.",
+   0.6
+  ],
+  [
+   "mere",
+   "C'est quoi, ça ?",
+   0.5
+  ],
+  [
+   "narr",
+   "Le magasin de chaussures, maman.",
+   0.5
+  ],
+  [
+   "narr",
+   "Essai numéro un. J'ai volé une voiture."
+  ],
+  [
+   "narr",
+   "Flashé à deux kilomètres-heure au-dessus de la limite.",
+   0.2
+  ],
+  [
+   "narr",
+   "Le radar, c'était le maire.",
+   0.3
+  ],
+  [
+   "narr",
+   "Caché dans une poubelle.",
+   0.5
+  ],
+  [
+   "narr",
+   "Essai numéro deux. J'ai couru."
+  ],
+  [
+   "narr",
+   "Le prof de maths m'a rattrapé.",
+   0.2
+  ],
+  [
+   "narr",
+   "Pour me rendre ma copie.",
+   0.35
+  ],
+  [
+   "narr",
+   "Zéro.",
+   0.5
+  ],
+  [
+   "narr",
+   "Essai numéro trois. J'ai pris un hélicoptère.",
+   0.2
+  ],
+  [
+   "narr",
+   "Une roquette, depuis le toit.",
+   0.3
+  ],
+  [
+   "narr",
+   "Papi. Cent quatre ans. Ancien militaire.",
+   0.2
+  ],
+  [
+   "papi",
+   "J'ai attendu ce jeu treize ans, petit.",
+   0.5
+  ],
+  [
+   "narr",
+   "Essai numéro quatre. Déguisé en buisson.",
+   0.2
+  ],
+  [
+   "narr",
+   "Le jardinier m'a taillé.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le jardinier, c'était encore le maire.",
+   0.5
+  ],
+  [
+   "narr",
+   "Essai numéro cinq. Mon voisin m'a filmé en direct."
+  ],
+  [
+   "narr",
+   "Le tchat a écrit :",
+   0.2
+  ],
+  [
+   "narr",
+   "« Le magasin de chaussures. Mais oui. »",
+   0.5
+  ],
+  [
+   "narr",
+   "Essai numéro six. J'ai fait le truc le plus fou de tout GTA.",
+   0.3
+  ],
+  [
+   "narr",
+   "J'ai attendu le bus.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le chauffeur, c'était le maire. Il ne m'a même pas regardé.",
+   0.4
+  ],
+  [
+   "narr",
+   "La porte était là. Rose. Elle brillait."
+  ],
+  [
+   "narr",
+   "Et là, je les ai vus. Le maire. Le prof. Papi. Même maman."
+  ],
+  [
+   "narr",
+   "Tous en train de courir vers la même porte."
+  ],
+  [
+   "narr",
+   "Ils ne voulaient pas m'arrêter. Ils faisaient la course.",
+   0.2
+  ],
+  [
+   "narr",
+   "Alors j'ai foncé.",
+   0.1
+  ],
+  [
+   "narr",
+   "Hush. Hush. Hush.",
+   0.3
+  ],
+  [
+   "narr",
+   "J'ai poussé la porte le premier.",
+   0.5
+  ],
+  [
+   "narr",
+   "Papi était déjà au premier rang.",
+   0.3
+  ],
+  [
+   "papi",
+   "Trop lent, petit.",
+   0.5
+  ],
+  [
+   "narr",
+   "Maman est arrivée deuxième. Elle m'a regardé.",
+   0.4
+  ],
+  [
+   "mere",
+   "C'est quoi, ça ?",
+   0.5
+  ],
+  [
+   "narr",
+   "Le magasin de chaussures, maman."
+  ]
+ ]
+}

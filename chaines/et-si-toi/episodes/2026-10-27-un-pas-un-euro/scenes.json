@@ -1,0 +1,251 @@
+{
+  "slug": "2026-10-27-un-pas-un-euro",
+  "title": "Et si chaque pas te rapportait un euro ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "pas",
+      "text": "Un pas…",
+      "pause": 0.05
+    },
+    {
+      "id": "s01b",
+      "shot": "pas",
+      "text": "",
+      "pause": 0.45,
+      "sfx": "piece"
+    },
+    {
+      "id": "s02",
+      "shot": "pas",
+      "text": "Un euro.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03",
+      "shot": "compte",
+      "text": "Depuis ce matin, chaque pas que tu fais te rapporte un euro.",
+      "pause": 0.1
+    },
+    {
+      "id": "s03b",
+      "shot": "compte",
+      "text": "Directement sur ton compte.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04",
+      "shot": "boulangerie",
+      "text": "Tu vas chercher le pain : six cents euros.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05",
+      "shot": "detour",
+      "text": "Tu rentres par le chemin le plus long.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "soir",
+      "text": "Le soir, ton compte affiche dix-huit mille euros.",
+      "pause": 0.1
+    },
+    {
+      "id": "s06b",
+      "shot": "soir",
+      "text": "Tes pieds te brûlent. Tu t'en fiches.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "tagPlus",
+      "text": "Les avantages.",
+      "pause": 0.07
+    },
+    {
+      "id": "s08",
+      "shot": "escalier",
+      "text": "Tu ne prends plus jamais l'ascenseur.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09",
+      "shot": "tapis",
+      "text": "Tu achètes un tapis de course.",
+      "pause": 0.05
+    },
+    {
+      "id": "s09b",
+      "shot": "tapis",
+      "text": "Tu marches en mangeant, en téléphonant, devant la télé.",
+      "pause": 0.25
+    },
+    {
+      "id": "s09c",
+      "shot": "chiens",
+      "text": "Tu promènes les chiens de tout l'immeuble.",
+      "pause": 0.25
+    },
+    {
+      "id": "s10",
+      "shot": "cine",
+      "text": "Ton pote :",
+      "pause": 0.05
+    },
+    {
+      "id": "s10b",
+      "shot": "cine",
+      "text": "« On se fait un ciné ? »",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s10c",
+      "shot": "cine",
+      "text": "Deux heures assis ? Zéro euro. Non merci.",
+      "pause": 0.25
+    },
+    {
+      "id": "s11",
+      "shot": "marathon",
+      "text": "Tu cours un marathon. Pas pour la médaille…",
+      "pause": 0.05
+    },
+    {
+      "id": "s11b",
+      "shot": "marathon",
+      "text": "pour les cinquante-cinq mille euros.",
+      "pause": 0.25
+    },
+    {
+      "id": "s12",
+      "shot": "million",
+      "text": "Au bout d'un mois : plus d'un million.",
+      "pause": 0.35
+    },
+    {
+      "id": "s13",
+      "shot": "tagMoins",
+      "text": "Le revers.",
+      "pause": 0.07
+    },
+    {
+      "id": "s14",
+      "shot": "recul",
+      "text": "Un matin, tu fais un pas en arrière.",
+      "pause": 0.05
+    },
+    {
+      "id": "s14b",
+      "shot": "recul",
+      "text": "",
+      "pause": 0.5,
+      "sfx": "erreur"
+    },
+    {
+      "id": "s14c",
+      "shot": "recul",
+      "text": "Moins un euro.",
+      "pause": 0.2
+    },
+    {
+      "id": "s15",
+      "shot": "prevenu",
+      "text": "Personne ne t'avait prévenu.",
+      "pause": 0.25
+    },
+    {
+      "id": "s16",
+      "shot": "recule",
+      "text": "Alors tu ne recules plus jamais.",
+      "pause": 0.05
+    },
+    {
+      "id": "s16b",
+      "shot": "recule",
+      "text": "Ni dans la foule, ni au bord du trottoir…",
+      "pause": 0.05
+    },
+    {
+      "id": "s17",
+      "shot": "velo",
+      "text": "ni quand un vélo fonce droit sur toi.",
+      "pause": 0.05
+    },
+    {
+      "id": "s17b",
+      "shot": "velo",
+      "text": "",
+      "pause": 0.55,
+      "sfx": "impact"
+    },
+    {
+      "id": "s18",
+      "shot": "medecin",
+      "text": "Le médecin :",
+      "pause": 0.05
+    },
+    {
+      "id": "s18b",
+      "shot": "medecin",
+      "text": "« Jambe cassée. Six semaines sans marcher. »",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+0%"
+      }
+    },
+    {
+      "id": "s19",
+      "shot": "zero",
+      "text": "Zéro pas. Zéro euro.",
+      "pause": 0.3
+    },
+    {
+      "id": "s20",
+      "shot": "fenetre",
+      "text": "De ta fenêtre, tu regardes les gens marcher…",
+      "pause": 0.05
+    },
+    {
+      "id": "s20b",
+      "shot": "fenetre",
+      "text": "Ils jettent des fortunes par terre sans le savoir.",
+      "pause": 0.35
+    },
+    {
+      "id": "s21",
+      "shot": "platre",
+      "text": "Le jour où on t'enlève le plâtre, tu poses un pied par terre…",
+      "pause": 0.15
+    },
+    {
+      "id": "s22",
+      "shot": "pasFin",
+      "text": "Un pas…",
+      "pause": 0.05
+    },
+    {
+      "id": "s22b",
+      "shot": "pasFin",
+      "text": "",
+      "pause": 0.45,
+      "sfx": "piece"
+    },
+    {
+      "id": "s22c",
+      "shot": "pasFin",
+      "text": "Un euro.",
+      "pause": 0.4
+    }
+  ]
+}

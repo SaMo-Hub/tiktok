@@ -1,0 +1,76 @@
+{
+  "titre": "Zone rouge · épisode 2 — Pas de chat",
+  "serie": "zone-rouge",
+  "episode": 2,
+  "composition": "ZoneRougeE02",
+  "vote_recu": {
+    "episode_precedent": "2026-11-12-2-zone-rouge-e01",
+    "gagnant": "OUVRIR",
+    "regle": "trop peu de votes (recompté le 16/11/2026 : 2 votes, 1 OUVRIR, 1 LAISSER) → si_egalite",
+    "phrase": "Vous avez choisi OUVRIR."
+  },
+  "vote": {
+    "options": [
+      "DESCENDRE",
+      "ENVOYER"
+    ],
+    "synonymes": {
+      "DESCENDRE": [
+        "descends",
+        "descend",
+        "descendez",
+        "descente"
+      ],
+      "ENVOYER": [
+        "envoie",
+        "envoies",
+        "envoyez",
+        "envoi"
+      ]
+    },
+    "si_egalite": "DESCENDRE",
+    "minimum": 20
+  },
+  "couverture": {
+    "composition": "ZoneRougeE02Couverture",
+    "texte": "ÉPISODE 2 · PAS DE CHAT",
+    "image_s": 71.6
+  },
+  "texte_tiktok": "Vous avez choisi OUVRIR. Dans sa poche, pas une morsure : quarante clés… et un pansement qu'elle cache.\nNouveau ? Commence par l'épisode 1 (épinglé).\nQuelqu'un doit descendre au 3ᵉ : DESCENDRE ou ENVOYER ? Commente un mot, la majorité écrit l'épisode 3.\n\n#atoidechoisir #zonerouge #zombie #histoireinteractive",
+  "commentaire_sources": "Sources : le guide « Tous responsables » (SGDSN, 2025) conseille 6 litres d'eau en bouteille par personne pour tenir 72 heures — selectra.info, rci.fm. « 12 litres, 8 bouteilles » : calcul (6 L × 2 ; 12 ÷ 1,5 L). Histoire fictive.",
+  "etiquette_ia": false,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6afa9250a869c35e5bbc890a",
+    "prevue": "2026-11-16T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-15-2-zone-rouge-e02",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794806350/tiktok/a-toi-de-choisir/2026-11-15-2-zone-rouge-e02.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-16T06:31:48.432Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7708652893804547361"
+  },
+  "pret_a_publier": true,
+  "duree_s": 71.8,
+  "produit_le": "2026-11-16",
+  "vote_resultat": {
+    "compte_le": "2026-11-19T11:23",
+    "video": "7708652893804547361",
+    "commentaires_lus": 2,
+    "commentaires_annonces": 2,
+    "votes": {
+      "DESCENDRE": 2,
+      "ENVOYER": 0
+    },
+    "total_votes": 2,
+    "pourcentages": {
+      "DESCENDRE": 100,
+      "ENVOYER": 0
+    },
+    "gagnant": "DESCENDRE",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi DESCENDRE."
+  }
+}

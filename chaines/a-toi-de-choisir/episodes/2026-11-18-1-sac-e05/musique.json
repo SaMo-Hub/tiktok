@@ -1,0 +1,166 @@
+{
+ "duree_s": 70.26666666666667,
+ "tonalite": "la mineur",
+ "tempo": 100,
+ "graine": 53,
+ "sous_voix_lu": 13,
+ "remontee_db": 3,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 12.918,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 12.918,
+   "fin_s": 20.139,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 20.139,
+   "fin_s": 24.4,
+   "ambiance": "tension",
+   "niveau_db": 1
+  },
+  {
+   "debut_s": 24.4,
+   "fin_s": 38.144,
+   "ambiance": "enquete",
+   "niveau_db": -2,
+   "melodie": false
+  },
+  {
+   "debut_s": 38.144,
+   "fin_s": 47.309,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 47.309,
+   "fin_s": 53.541,
+   "ambiance": "tension",
+   "niveau_db": 2
+  },
+  {
+   "debut_s": 53.541,
+   "fin_s": 70.26666666666667,
+   "ambiance": "revelation"
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 15.995,
+   "type": "stab"
+  },
+  {
+   "t_s": 19.387,
+   "type": "stop",
+   "reprise_s": 19.637
+  },
+  {
+   "t_s": 19.637,
+   "type": "stab",
+   "accord": "V7"
+  },
+  {
+   "t_s": 21.789,
+   "type": "stab"
+  },
+  {
+   "t_s": 44.219,
+   "type": "stab",
+   "accord": "V7"
+  },
+  {
+   "t_s": 53.541,
+   "type": "montee",
+   "duree_s": 1.0
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.471,
+   "type": "papier"
+  },
+  {
+   "t_s": 1.333,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 13.018,
+   "type": "bip",
+   "n": 2,
+   "hz": 1300
+  },
+  {
+   "t_s": 15.995,
+   "type": "ding",
+   "hz": 1500
+  },
+  {
+   "t_s": 19.637,
+   "type": "impact"
+  },
+  {
+   "t_s": 20.239,
+   "type": "gratte",
+   "duree_s": 0.8
+  },
+  {
+   "t_s": 24.4,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 35.416,
+   "type": "tictac",
+   "duree_s": 1.2
+  },
+  {
+   "t_s": 38.144,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 42.79,
+   "type": "papier"
+  },
+  {
+   "t_s": 46.826,
+   "type": "impact"
+  },
+  {
+   "t_s": 47.691,
+   "type": "pop",
+   "hauteur": 0
+  },
+  {
+   "t_s": 48.573,
+   "type": "pop",
+   "hauteur": 1
+  },
+  {
+   "t_s": 50.688,
+   "type": "pop",
+   "hauteur": 2
+  },
+  {
+   "t_s": 51.893,
+   "type": "toc"
+  },
+  {
+   "t_s": 52.243,
+   "type": "toc"
+  },
+  {
+   "t_s": 53.541,
+   "type": "tictac",
+   "duree_s": 1.0
+  },
+  {
+   "t_s": 54.501,
+   "type": "whoosh",
+   "sens": "gauche"
+  }
+ ]
+}

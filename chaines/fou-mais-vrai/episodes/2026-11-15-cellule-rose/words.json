@@ -1,0 +1,1430 @@
+[
+ {
+  "text": "Ce",
+  "start": 0.1,
+  "end": 0.18,
+  "line": 0
+ },
+ {
+  "text": "rose",
+  "start": 0.24,
+  "end": 0.48,
+  "line": 0
+ },
+ {
+  "text": "bonbon",
+  "start": 0.52,
+  "end": 0.88,
+  "line": 0
+ },
+ {
+  "text": "a",
+  "start": 1.06,
+  "end": 1.08,
+  "line": 0
+ },
+ {
+  "text": "été",
+  "start": 1.18,
+  "end": 1.34,
+  "line": 0
+ },
+ {
+  "text": "inventé",
+  "start": 1.48,
+  "end": 1.94,
+  "line": 0
+ },
+ {
+  "text": "pour",
+  "start": 2.04,
+  "end": 2.16,
+  "line": 0
+ },
+ {
+  "text": "les",
+  "start": 2.2,
+  "end": 2.3,
+  "line": 0
+ },
+ {
+  "text": "prisons.",
+  "start": 2.3,
+  "end": 2.681,
+  "line": 0
+ },
+ {
+  "text": "Il",
+  "start": 2.901,
+  "end": 2.981,
+  "line": 1
+ },
+ {
+  "text": "devait",
+  "start": 3.041,
+  "end": 3.281,
+  "line": 1
+ },
+ {
+  "text": "calmer",
+  "start": 3.301,
+  "end": 3.581,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 3.601,
+  "end": 3.701,
+  "line": 1
+ },
+ {
+  "text": "pires",
+  "start": 3.741,
+  "end": 3.941,
+  "line": 1
+ },
+ {
+  "text": "détenus…",
+  "start": 3.961,
+  "end": 4.341,
+  "line": 1
+ },
+ {
+  "text": "en",
+  "start": 4.641,
+  "end": 4.701,
+  "line": 1
+ },
+ {
+  "text": "quinze",
+  "start": 4.741,
+  "end": 4.961,
+  "line": 1
+ },
+ {
+  "text": "minutes.",
+  "start": 5.001,
+  "end": 5.341,
+  "line": 1
+ },
+ {
+  "text": "Un",
+  "start": 5.561,
+  "end": 5.641,
+  "line": 2
+ },
+ {
+  "text": "chercheur",
+  "start": 5.701,
+  "end": 6.041,
+  "line": 2
+ },
+ {
+  "text": "américain",
+  "start": 6.081,
+  "end": 6.502,
+  "line": 2
+ },
+ {
+  "text": "montre",
+  "start": 6.562,
+  "end": 6.822,
+  "line": 2
+ },
+ {
+  "text": "une",
+  "start": 6.842,
+  "end": 6.942,
+  "line": 2
+ },
+ {
+  "text": "carte",
+  "start": 6.962,
+  "end": 7.242,
+  "line": 2
+ },
+ {
+  "text": "rose",
+  "start": 7.302,
+  "end": 7.482,
+  "line": 2
+ },
+ {
+  "text": "à",
+  "start": 7.522,
+  "end": 7.542,
+  "line": 2
+ },
+ {
+  "text": "des",
+  "start": 7.562,
+  "end": 7.702,
+  "line": 2
+ },
+ {
+  "text": "hommes,",
+  "start": 7.742,
+  "end": 7.962,
+  "line": 2
+ },
+ {
+  "text": "puis",
+  "start": 8.082,
+  "end": 8.282,
+  "line": 2
+ },
+ {
+  "text": "appuie",
+  "start": 8.322,
+  "end": 8.662,
+  "line": 2
+ },
+ {
+  "text": "sur",
+  "start": 8.742,
+  "end": 8.842,
+  "line": 2
+ },
+ {
+  "text": "leur",
+  "start": 8.882,
+  "end": 9.002,
+  "line": 2
+ },
+ {
+  "text": "bras",
+  "start": 9.062,
+  "end": 9.282,
+  "line": 2
+ },
+ {
+  "text": "tendu.",
+  "start": 9.322,
+  "end": 9.582,
+  "line": 2
+ },
+ {
+  "text": "Devant",
+  "start": 9.802,
+  "end": 10.142,
+  "line": 3
+ },
+ {
+  "text": "le",
+  "start": 10.182,
+  "end": 10.242,
+  "line": 3
+ },
+ {
+  "text": "rose,",
+  "start": 10.322,
+  "end": 10.723,
+  "line": 3
+ },
+ {
+  "text": "ils",
+  "start": 10.843,
+  "end": 10.963,
+  "line": 3
+ },
+ {
+  "text": "résistent",
+  "start": 11.023,
+  "end": 11.503,
+  "line": 3
+ },
+ {
+  "text": "moins",
+  "start": 11.543,
+  "end": 11.743,
+  "line": 3
+ },
+ {
+  "text": "fort.",
+  "start": 11.783,
+  "end": 12.063,
+  "line": 3
+ },
+ {
+  "text": "Donc",
+  "start": 12.283,
+  "end": 12.563,
+  "line": 4
+ },
+ {
+  "text": "en",
+  "start": 12.683,
+  "end": 12.743,
+  "line": 4
+ },
+ {
+  "text": "1979,",
+  "start": 12.803,
+  "end": 14.183,
+  "line": 4
+ },
+ {
+  "text": "il",
+  "start": 14.303,
+  "end": 14.383,
+  "line": 4
+ },
+ {
+  "text": "convainc",
+  "start": 14.443,
+  "end": 14.783,
+  "line": 4
+ },
+ {
+  "text": "une",
+  "start": 14.823,
+  "end": 14.903,
+  "line": 4
+ },
+ {
+  "text": "prison",
+  "start": 14.943,
+  "end": 15.243,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 15.303,
+  "end": 15.343,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 15.383,
+  "end": 15.443,
+  "line": 4
+ },
+ {
+  "text": "Marine,",
+  "start": 15.503,
+  "end": 15.863,
+  "line": 4
+ },
+ {
+  "text": "à",
+  "start": 15.983,
+  "end": 16.003,
+  "line": 4
+ },
+ {
+  "text": "Seattle,",
+  "start": 16.143,
+  "end": 16.703,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 16.823,
+  "end": 16.883,
+  "line": 4
+ },
+ {
+  "text": "repeindre",
+  "start": 16.963,
+  "end": 17.403,
+  "line": 4
+ },
+ {
+  "text": "des",
+  "start": 17.443,
+  "end": 17.543,
+  "line": 4
+ },
+ {
+  "text": "cellules.",
+  "start": 17.583,
+  "end": 18.003,
+  "line": 4
+ },
+ {
+  "text": "La",
+  "start": 18.223,
+  "end": 18.303,
+  "line": 5
+ },
+ {
+  "text": "recette :",
+  "start": 18.363,
+  "end": 18.804,
+  "line": 5
+ },
+ {
+  "text": "huit",
+  "start": 18.924,
+  "end": 19.084,
+  "line": 5
+ },
+ {
+  "text": "pots",
+  "start": 19.164,
+  "end": 19.344,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 19.344,
+  "end": 19.424,
+  "line": 5
+ },
+ {
+  "text": "blanc",
+  "start": 19.484,
+  "end": 19.724,
+  "line": 5
+ },
+ {
+  "text": "pour",
+  "start": 19.764,
+  "end": 19.884,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 19.924,
+  "end": 20.004,
+  "line": 5
+ },
+ {
+  "text": "pot",
+  "start": 20.044,
+  "end": 20.204,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 20.224,
+  "end": 20.304,
+  "line": 5
+ },
+ {
+  "text": "rouge.",
+  "start": 20.384,
+  "end": 20.704,
+  "line": 5
+ },
+ {
+  "text": "Le",
+  "start": 20.924,
+  "end": 21.004,
+  "line": 6
+ },
+ {
+  "text": "rose",
+  "start": 21.104,
+  "end": 21.404,
+  "line": 6
+ },
+ {
+  "text": "prend",
+  "start": 21.444,
+  "end": 21.624,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 21.664,
+  "end": 21.724,
+  "line": 6
+ },
+ {
+  "text": "nom",
+  "start": 21.784,
+  "end": 21.924,
+  "line": 6
+ },
+ {
+  "text": "des",
+  "start": 21.984,
+  "end": 22.104,
+  "line": 6
+ },
+ {
+  "text": "deux",
+  "start": 22.144,
+  "end": 22.304,
+  "line": 6
+ },
+ {
+  "text": "directeurs :",
+  "start": 22.324,
+  "end": 22.885,
+  "line": 6
+ },
+ {
+  "text": "Baker",
+  "start": 23.005,
+  "end": 23.465,
+  "line": 6
+ },
+ {
+  "text": "et",
+  "start": 23.605,
+  "end": 23.665,
+  "line": 6
+ },
+ {
+  "text": "Miller.",
+  "start": 23.705,
+  "end": 24.065,
+  "line": 6
+ },
+ {
+  "text": "Résultat,",
+  "start": 24.285,
+  "end": 24.825,
+  "line": 7
+ },
+ {
+  "text": "d'après",
+  "start": 24.845,
+  "end": 25.125,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 25.145,
+  "end": 25.185,
+  "line": 7
+ },
+ {
+  "text": "Marine :",
+  "start": 25.245,
+  "end": 25.645,
+  "line": 7
+ },
+ {
+  "text": "aucun",
+  "start": 25.765,
+  "end": 26.025,
+  "line": 7
+ },
+ {
+  "text": "incident",
+  "start": 26.085,
+  "end": 26.506,
+  "line": 7
+ },
+ {
+  "text": "violent",
+  "start": 26.546,
+  "end": 26.906,
+  "line": 7
+ },
+ {
+  "text": "au",
+  "start": 26.926,
+  "end": 26.986,
+  "line": 7
+ },
+ {
+  "text": "début",
+  "start": 27.026,
+  "end": 27.246,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 27.266,
+  "end": 27.306,
+  "line": 7
+ },
+ {
+  "text": "l'essai.",
+  "start": 27.346,
+  "end": 27.666,
+  "line": 7
+ },
+ {
+  "text": "Du",
+  "start": 27.886,
+  "end": 27.966,
+  "line": 8
+ },
+ {
+  "text": "coup,",
+  "start": 28.046,
+  "end": 28.226,
+  "line": 8
+ },
+ {
+  "text": "tout",
+  "start": 28.346,
+  "end": 28.486,
+  "line": 8
+ },
+ {
+  "text": "le",
+  "start": 28.506,
+  "end": 28.566,
+  "line": 8
+ },
+ {
+  "text": "monde",
+  "start": 28.586,
+  "end": 28.746,
+  "line": 8
+ },
+ {
+  "text": "repeint.",
+  "start": 28.786,
+  "end": 29.106,
+  "line": 8
+ },
+ {
+  "text": "Des",
+  "start": 29.326,
+  "end": 29.466,
+  "line": 9
+ },
+ {
+  "text": "prisons,",
+  "start": 29.486,
+  "end": 29.927,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 30.047,
+  "end": 30.167,
+  "line": 9
+ },
+ {
+  "text": "cellules",
+  "start": 30.207,
+  "end": 30.527,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 30.547,
+  "end": 30.587,
+  "line": 9
+ },
+ {
+  "text": "dégrisement,",
+  "start": 30.627,
+  "end": 31.167,
+  "line": 9
+ },
+ {
+  "text": "et",
+  "start": 31.287,
+  "end": 31.367,
+  "line": 9
+ },
+ {
+  "text": "même",
+  "start": 31.407,
+  "end": 31.567,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 31.607,
+  "end": 31.647,
+  "line": 9
+ },
+ {
+  "text": "vestiaire",
+  "start": 31.687,
+  "end": 32.027,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 32.067,
+  "end": 32.167,
+  "line": 9
+ },
+ {
+  "text": "adversaires",
+  "start": 32.207,
+  "end": 32.687,
+  "line": 9
+ },
+ {
+  "text": "d'une",
+  "start": 32.707,
+  "end": 32.847,
+  "line": 9
+ },
+ {
+  "text": "équipe",
+  "start": 32.867,
+  "end": 33.147,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 33.167,
+  "end": 33.227,
+  "line": 9
+ },
+ {
+  "text": "foot",
+  "start": 33.287,
+  "end": 33.447,
+  "line": 9
+ },
+ {
+  "text": "américain.",
+  "start": 33.507,
+  "end": 33.947,
+  "line": 9
+ },
+ {
+  "text": "Là-bas,",
+  "start": 34.167,
+  "end": 34.527,
+  "line": 10
+ },
+ {
+  "text": "même",
+  "start": 34.647,
+  "end": 34.867,
+  "line": 10
+ },
+ {
+  "text": "les",
+  "start": 34.907,
+  "end": 35.047,
+  "line": 10
+ },
+ {
+  "text": "urinoirs",
+  "start": 35.147,
+  "end": 35.607,
+  "line": 10
+ },
+ {
+  "text": "sont",
+  "start": 35.647,
+  "end": 35.787,
+  "line": 10
+ },
+ {
+  "text": "roses.",
+  "start": 35.847,
+  "end": 36.207,
+  "line": 10
+ },
+ {
+  "text": "En",
+  "start": 36.427,
+  "end": 36.507,
+  "line": 11
+ },
+ {
+  "text": "Suisse,",
+  "start": 36.587,
+  "end": 36.927,
+  "line": 11
+ },
+ {
+  "text": "une",
+  "start": 37.067,
+  "end": 37.187,
+  "line": 11
+ },
+ {
+  "text": "prison",
+  "start": 37.207,
+  "end": 37.567,
+  "line": 11
+ },
+ {
+  "text": "ou",
+  "start": 37.647,
+  "end": 37.687,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 37.748,
+  "end": 37.828,
+  "line": 11
+ },
+ {
+  "text": "poste",
+  "start": 37.888,
+  "end": 38.148,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 38.188,
+  "end": 38.248,
+  "line": 11
+ },
+ {
+  "text": "police",
+  "start": 38.288,
+  "end": 38.568,
+  "line": 11
+ },
+ {
+  "text": "sur",
+  "start": 38.608,
+  "end": 38.728,
+  "line": 11
+ },
+ {
+  "text": "cinq",
+  "start": 38.788,
+  "end": 38.968,
+  "line": 11
+ },
+ {
+  "text": "en",
+  "start": 39.028,
+  "end": 39.068,
+  "line": 11
+ },
+ {
+  "text": "a",
+  "start": 39.128,
+  "end": 39.148,
+  "line": 11
+ },
+ {
+  "text": "une.",
+  "start": 39.248,
+  "end": 39.408,
+  "line": 11
+ },
+ {
+  "text": "En",
+  "start": 39.628,
+  "end": 39.708,
+  "line": 12
+ },
+ {
+  "text": "fait,",
+  "start": 39.748,
+  "end": 39.948,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 40.068,
+  "end": 40.148,
+  "line": 12
+ },
+ {
+  "text": "test",
+  "start": 40.228,
+  "end": 40.488,
+  "line": 12
+ },
+ {
+  "text": "du",
+  "start": 40.588,
+  "end": 40.668,
+  "line": 12
+ },
+ {
+  "text": "bras",
+  "start": 40.728,
+  "end": 40.948,
+  "line": 12
+ },
+ {
+  "text": "avait",
+  "start": 41.048,
+  "end": 41.248,
+  "line": 12
+ },
+ {
+  "text": "un",
+  "start": 41.288,
+  "end": 41.348,
+  "line": 12
+ },
+ {
+  "text": "défaut :",
+  "start": 41.368,
+  "end": 41.708,
+  "line": 12
+ },
+ {
+  "text": "celui",
+  "start": 41.828,
+  "end": 42.089,
+  "line": 12
+ },
+ {
+  "text": "qui",
+  "start": 42.129,
+  "end": 42.209,
+  "line": 12
+ },
+ {
+  "text": "appuyait",
+  "start": 42.269,
+  "end": 42.689,
+  "line": 12
+ },
+ {
+  "text": "voyait",
+  "start": 42.869,
+  "end": 43.129,
+  "line": 12
+ },
+ {
+  "text": "la",
+  "start": 43.149,
+  "end": 43.189,
+  "line": 12
+ },
+ {
+  "text": "carte.",
+  "start": 43.249,
+  "end": 43.569,
+  "line": 12
+ },
+ {
+  "text": "C'est",
+  "start": 43.789,
+  "end": 43.929,
+  "line": 13
+ },
+ {
+  "text": "comme",
+  "start": 43.949,
+  "end": 44.109,
+  "line": 13
+ },
+ {
+  "text": "arbitrer",
+  "start": 44.189,
+  "end": 44.609,
+  "line": 13
+ },
+ {
+  "text": "un",
+  "start": 44.629,
+  "end": 44.689,
+  "line": 13
+ },
+ {
+  "text": "bras",
+  "start": 44.709,
+  "end": 44.889,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 44.909,
+  "end": 44.969,
+  "line": 13
+ },
+ {
+  "text": "fer",
+  "start": 45.029,
+  "end": 45.189,
+  "line": 13
+ },
+ {
+  "text": "en",
+  "start": 45.249,
+  "end": 45.309,
+  "line": 13
+ },
+ {
+  "text": "sachant",
+  "start": 45.349,
+  "end": 45.649,
+  "line": 13
+ },
+ {
+  "text": "qui",
+  "start": 45.669,
+  "end": 45.749,
+  "line": 13
+ },
+ {
+  "text": "tu",
+  "start": 45.809,
+  "end": 45.869,
+  "line": 13
+ },
+ {
+  "text": "veux",
+  "start": 45.929,
+  "end": 46.049,
+  "line": 13
+ },
+ {
+  "text": "voir",
+  "start": 46.069,
+  "end": 46.229,
+  "line": 13
+ },
+ {
+  "text": "gagner.",
+  "start": 46.29,
+  "end": 46.61,
+  "line": 13
+ },
+ {
+  "text": "Mais",
+  "start": 46.83,
+  "end": 47.03,
+  "line": 14
+ },
+ {
+  "text": "à",
+  "start": 47.07,
+  "end": 47.09,
+  "line": 14
+ },
+ {
+  "text": "San",
+  "start": 47.21,
+  "end": 47.35,
+  "line": 14
+ },
+ {
+  "text": "José,",
+  "start": 47.41,
+  "end": 47.71,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 47.83,
+  "end": 47.91,
+  "line": 14
+ },
+ {
+  "text": "chef",
+  "start": 48.03,
+  "end": 48.21,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 48.27,
+  "end": 48.33,
+  "line": 14
+ },
+ {
+  "text": "prison",
+  "start": 48.37,
+  "end": 48.71,
+  "line": 14
+ },
+ {
+  "text": "sort",
+  "start": 48.81,
+  "end": 49.01,
+  "line": 14
+ },
+ {
+  "text": "son",
+  "start": 49.07,
+  "end": 49.15,
+  "line": 14
+ },
+ {
+  "text": "chronomètre.",
+  "start": 49.19,
+  "end": 49.73,
+  "line": 14
+ },
+ {
+  "text": "Quinze",
+  "start": 49.95,
+  "end": 50.231,
+  "line": 15
+ },
+ {
+  "text": "minutes :",
+  "start": 50.271,
+  "end": 50.671,
+  "line": 15
+ },
+ {
+  "text": "les",
+  "start": 50.791,
+  "end": 50.931,
+  "line": 15
+ },
+ {
+  "text": "détenus",
+  "start": 50.971,
+  "end": 51.351,
+  "line": 15
+ },
+ {
+  "text": "se",
+  "start": 51.391,
+  "end": 51.471,
+  "line": 15
+ },
+ {
+  "text": "calment.",
+  "start": 51.551,
+  "end": 51.951,
+  "line": 15
+ },
+ {
+  "text": "Vingt",
+  "start": 52.171,
+  "end": 52.331,
+  "line": 16
+ },
+ {
+  "text": "minutes :",
+  "start": 52.371,
+  "end": 52.751,
+  "line": 16
+ },
+ {
+  "text": "ils",
+  "start": 52.871,
+  "end": 52.991,
+  "line": 16
+ },
+ {
+  "text": "s'énervent.",
+  "start": 53.051,
+  "end": 53.551,
+  "line": 16
+ },
+ {
+  "text": "Trois",
+  "start": 53.771,
+  "end": 54.051,
+  "line": 17
+ },
+ {
+  "text": "heures :",
+  "start": 54.091,
+  "end": 54.351,
+  "line": 17
+ },
+ {
+  "text": "certains",
+  "start": 54.471,
+  "end": 54.851,
+  "line": 17
+ },
+ {
+  "text": "arrachent",
+  "start": 54.851,
+  "end": 55.191,
+  "line": 17
+ },
+ {
+  "text": "la",
+  "start": 55.211,
+  "end": 55.251,
+  "line": 17
+ },
+ {
+  "text": "peinture",
+  "start": 55.291,
+  "end": 55.651,
+  "line": 17
+ },
+ {
+  "text": "des",
+  "start": 55.671,
+  "end": 55.771,
+  "line": 17
+ },
+ {
+  "text": "murs.",
+  "start": 55.811,
+  "end": 56.111,
+  "line": 17
+ },
+ {
+  "text": "Bonne",
+  "start": 56.331,
+  "end": 56.531,
+  "line": 18
+ },
+ {
+  "text": "nouvelle :",
+  "start": 56.571,
+  "end": 56.931,
+  "line": 18
+ },
+ {
+  "text": "le",
+  "start": 57.051,
+  "end": 57.151,
+  "line": 18
+ },
+ {
+  "text": "rose",
+  "start": 57.231,
+  "end": 57.472,
+  "line": 18
+ },
+ {
+  "text": "calme.",
+  "start": 57.512,
+  "end": 57.872,
+  "line": 18
+ },
+ {
+  "text": "Mauvaise",
+  "start": 58.052,
+  "end": 58.452,
+  "line": 18
+ },
+ {
+  "text": "nouvelle :",
+  "start": 58.472,
+  "end": 58.872,
+  "line": 18
+ },
+ {
+  "text": "quinze",
+  "start": 58.992,
+  "end": 59.272,
+  "line": 18
+ },
+ {
+  "text": "minutes.",
+  "start": 59.312,
+  "end": 59.712,
+  "line": 18
+ },
+ {
+  "text": "En",
+  "start": 59.932,
+  "end": 60.012,
+  "line": 19
+ },
+ {
+  "text": "2014,",
+  "start": 60.112,
+  "end": 60.933,
+  "line": 19
+ },
+ {
+  "text": "des",
+  "start": 61.053,
+  "end": 61.173,
+  "line": 19
+ },
+ {
+  "text": "chercheurs",
+  "start": 61.213,
+  "end": 61.653,
+  "line": 19
+ },
+ {
+  "text": "tirent",
+  "start": 61.693,
+  "end": 61.973,
+  "line": 19
+ },
+ {
+  "text": "enfin",
+  "start": 62.013,
+  "end": 62.253,
+  "line": 19
+ },
+ {
+  "text": "au",
+  "start": 62.313,
+  "end": 62.373,
+  "line": 19
+ },
+ {
+  "text": "sort :",
+  "start": 62.433,
+  "end": 62.773,
+  "line": 19
+ },
+ {
+  "text": "cinquante-neuf",
+  "start": 62.893,
+  "end": 63.473,
+  "line": 19
+ },
+ {
+  "text": "détenus",
+  "start": 63.553,
+  "end": 63.913,
+  "line": 19
+ },
+ {
+  "text": "suisses,",
+  "start": 63.973,
+  "end": 64.333,
+  "line": 19
+ },
+ {
+  "text": "cellule",
+  "start": 64.453,
+  "end": 64.754,
+  "line": 19
+ },
+ {
+  "text": "rose",
+  "start": 64.814,
+  "end": 65.054,
+  "line": 19
+ },
+ {
+  "text": "ou",
+  "start": 65.094,
+  "end": 65.134,
+  "line": 19
+ },
+ {
+  "text": "blanche.",
+  "start": 65.154,
+  "end": 65.554,
+  "line": 19
+ },
+ {
+  "text": "Trois",
+  "start": 65.774,
+  "end": 65.974,
+  "line": 20
+ },
+ {
+  "text": "jours",
+  "start": 65.994,
+  "end": 66.174,
+  "line": 20
+ },
+ {
+  "text": "plus",
+  "start": 66.174,
+  "end": 66.314,
+  "line": 20
+ },
+ {
+  "text": "tard,",
+  "start": 66.334,
+  "end": 66.654,
+  "line": 20
+ },
+ {
+  "text": "tous",
+  "start": 66.774,
+  "end": 66.954,
+  "line": 20
+ },
+ {
+  "text": "sont",
+  "start": 67.054,
+  "end": 67.194,
+  "line": 20
+ },
+ {
+  "text": "plus",
+  "start": 67.214,
+  "end": 67.354,
+  "line": 20
+ },
+ {
+  "text": "calmes.",
+  "start": 67.374,
+  "end": 67.754,
+  "line": 20
+ },
+ {
+  "text": "Aucune",
+  "start": 67.934,
+  "end": 68.194,
+  "line": 20
+ },
+ {
+  "text": "différence.",
+  "start": 68.214,
+  "end": 68.755,
+  "line": 20
+ },
+ {
+  "text": "Le",
+  "start": 68.975,
+  "end": 69.055,
+  "line": 21
+ },
+ {
+  "text": "rose",
+  "start": 69.135,
+  "end": 69.355,
+  "line": 21
+ },
+ {
+  "text": "a",
+  "start": 69.395,
+  "end": 69.415,
+  "line": 21
+ },
+ {
+  "text": "peut-être",
+  "start": 69.455,
+  "end": 69.795,
+  "line": 21
+ },
+ {
+  "text": "bien",
+  "start": 69.855,
+  "end": 70.055,
+  "line": 21
+ },
+ {
+  "text": "adouci",
+  "start": 70.115,
+  "end": 70.435,
+  "line": 21
+ },
+ {
+  "text": "quelqu'un…",
+  "start": 70.495,
+  "end": 70.855,
+  "line": 21
+ },
+ {
+  "text": "celui",
+  "start": 71.155,
+  "end": 71.395,
+  "line": 21
+ },
+ {
+  "text": "qui",
+  "start": 71.435,
+  "end": 71.515,
+  "line": 21
+ },
+ {
+  "text": "appuyait",
+  "start": 71.595,
+  "end": 71.955,
+  "line": 21
+ },
+ {
+  "text": "sur",
+  "start": 71.975,
+  "end": 72.075,
+  "line": 21
+ },
+ {
+  "text": "le",
+  "start": 72.095,
+  "end": 72.155,
+  "line": 21
+ },
+ {
+  "text": "bras.",
+  "start": 72.175,
+  "end": 72.375,
+  "line": 21
+ }
+]

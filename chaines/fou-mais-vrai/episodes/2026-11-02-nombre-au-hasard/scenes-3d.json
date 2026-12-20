@@ -1,0 +1,312 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "stand forain de nuit, plan moyen : Hugo pose un billet de 10 € sur le comptoir, la foraine en haut-de-forme derrière, grande roue au fond"
+ },
+ {
+  "id": "personne",
+  "line": 0,
+  "transition": "cut",
+  "action": "gros plan de Hugo, sourire en coin, doigt sur la tempe",
+  "word": "personne"
+ },
+ {
+  "id": "tableau",
+  "line": 0,
+  "transition": "whip",
+  "action": "le tableau des nombres 1 à 10 au fond du stand, travelling latéral",
+  "word": "entre"
+ },
+ {
+  "id": "foraine",
+  "line": 1,
+  "transition": "cut",
+  "action": "gros plan de la foraine, malin, la carte dos tourné dans la main",
+  "word": "foraine"
+ },
+ {
+  "id": "carte",
+  "line": 1,
+  "transition": "cut",
+  "action": "macro : la carte se retourne, un 7 rouge qui brille",
+  "word": "7"
+ },
+ {
+  "id": "perdu",
+  "line": 1,
+  "transition": "cut",
+  "action": "Hugo sous le choc, yeux ronds, secousse",
+  "word": "hugo"
+ },
+ {
+  "id": "magie",
+  "line": 1,
+  "transition": "cut",
+  "action": "plan large en contre-plongée derrière Hugo : la foraine fait un clin d'œil, le 7 s'allume au tableau",
+  "word": "magie"
+ },
+ {
+  "id": "monde",
+  "line": 2,
+  "transition": "fade",
+  "action": "studio : une foule de personnages, chacun avec un 7 au-dessus de la tête",
+  "word": "presque"
+ },
+ {
+  "id": "yale",
+  "line": 3,
+  "transition": "fade",
+  "action": "salle de Yale (1976) : le chercheur interroge une passante, carton YALE 1976"
+ },
+ {
+  "id": "sondes",
+  "line": 3,
+  "transition": "cut",
+  "action": "plan d'échelle : 558 petites silhouettes en rangs, la caméra monte",
+  "word": "558"
+ },
+ {
+  "id": "chiffre",
+  "line": 3,
+  "transition": "cut",
+  "action": "gros plan de la sondée qui réfléchit, main au menton",
+  "word": "chiffre"
+ },
+ {
+  "id": "dix",
+  "line": 4,
+  "transition": "fade",
+  "action": "studio : dix colonnes égales de 0 à 9 (une fois sur dix)"
+ },
+ {
+  "id": "quatre",
+  "line": 4,
+  "transition": "cut",
+  "action": "la colonne du 7 jaillit, 28 %, secousse",
+  "word": "7"
+ },
+ {
+  "id": "explication",
+  "line": 5,
+  "transition": "cut",
+  "action": "le chercheur au tableau noir : 0 1 2 … 9, il réfléchit"
+ },
+ {
+  "id": "pair",
+  "line": 5,
+  "transition": "cut",
+  "action": "le tableau change : pas pair, pas rond, pas au bord → 7",
+  "word": "pas"
+ },
+ {
+  "id": "revanche",
+  "line": 6,
+  "transition": "fade",
+  "action": "retour au stand : Hugo tape un nouveau billet sur le comptoir, colère"
+ },
+ {
+  "id": "choisit",
+  "line": 6,
+  "transition": "cut",
+  "action": "gros plan de Hugo qui réfléchit puis sourit : 37 apparaît",
+  "word": "choisit"
+ },
+ {
+  "id": "rate",
+  "line": 7,
+  "transition": "cut",
+  "action": "la foraine retourne sa carte : 37 ; Hugo au premier plan, choc"
+ },
+ {
+  "id": "sondage",
+  "line": 7,
+  "transition": "fade",
+  "action": "studio : grille des nombres 1 à 100, vue en plongée, la caméra descend",
+  "word": "vidéaste"
+ },
+ {
+  "id": "favoris",
+  "line": 7,
+  "transition": "cut",
+  "action": "les dalles 37, 73, 77 (et 7) montent en colonnes dorées, travelling",
+  "word": "37"
+ },
+ {
+  "id": "invente",
+  "line": 8,
+  "transition": "cut",
+  "action": "au stand : Hugo, malin, aligne des pièces sur le comptoir, la foraine blasée"
+ },
+ {
+  "id": "pieces",
+  "line": 8,
+  "transition": "cut",
+  "action": "macro : pile, face, face, pile, face, les pièces tombent une à une",
+  "word": "pile"
+ },
+ {
+  "id": "mauvaise",
+  "line": 9,
+  "transition": "cut",
+  "action": "gros plan de la foraine qui agite le doigt"
+ },
+ {
+  "id": "hill",
+  "line": 9,
+  "transition": "fade",
+  "action": "amphithéâtre : le professeur Hill devant le tableau, étiquette de nom, étudiants au premier plan",
+  "word": "professeur"
+ },
+ {
+  "id": "lancer",
+  "line": 10,
+  "transition": "cut",
+  "action": "un étudiant lance une pièce qui tourne en l'air"
+ },
+ {
+  "id": "semblant",
+  "line": 10,
+  "transition": "cut",
+  "action": "une étudiante écrit en douce, clin d'œil",
+  "word": "faire"
+ },
+ {
+  "id": "lendemain",
+  "line": 11,
+  "transition": "fade",
+  "action": "le lendemain : Hill lit une copie, les étudiants attendent"
+ },
+ {
+  "id": "demasque",
+  "line": 11,
+  "transition": "cut",
+  "action": "Hill pointe la tricheuse, qui rougit ; whip",
+  "word": "tricheurs"
+ },
+ {
+  "id": "astuce",
+  "line": 12,
+  "transition": "fade",
+  "action": "studio : longue rangée de pièces, la caméra la longe"
+ },
+ {
+  "id": "six",
+  "line": 12,
+  "transition": "cut",
+  "action": "six piles d'affilée s'illuminent en or et se soulèvent",
+  "word": "six"
+ },
+ {
+  "id": "osent",
+  "line": 13,
+  "transition": "cut",
+  "action": "l'étudiante tricheuse inquiète, goutte de sueur, devant le tableau"
+ },
+ {
+  "id": "alternent",
+  "line": 13,
+  "transition": "cut",
+  "action": "rangée de pièces qui alternent parfaitement, trop régulière",
+  "word": "alors"
+ },
+ {
+  "id": "enqueteurs",
+  "line": 14,
+  "transition": "fade",
+  "action": "bureau des enquêtes : l'enquêteur lit un dossier, sourire en coin"
+ },
+ {
+  "id": "arizona",
+  "line": 15,
+  "transition": "fade",
+  "action": "tribunal de l'Arizona, 1993 : la juge, carton ARIZONA 1993"
+ },
+ {
+  "id": "condamne",
+  "line": 15,
+  "transition": "cut",
+  "action": "le responsable des finances, gêné, au banc",
+  "word": "condamné"
+ },
+ {
+  "id": "millions",
+  "line": 15,
+  "transition": "cut",
+  "action": "studio : piles de billets verts qui montent, ≈ 2 MILLIONS $",
+  "word": "près"
+ },
+ {
+  "id": "cheques",
+  "line": 16,
+  "transition": "fade",
+  "action": "bureau des finances de l'Arizona (1992) : le responsable signe des chèques, malin"
+ },
+ {
+  "id": "vingttrois",
+  "line": 16,
+  "transition": "cut",
+  "action": "plongée sur le bureau : les chèques étalés",
+  "word": "23"
+ },
+ {
+  "id": "centimes",
+  "line": 16,
+  "transition": "cut",
+  "action": "macro sur un chèque : 97 328,42 $",
+  "word": "montants"
+ },
+ {
+  "id": "seuil",
+  "line": 17,
+  "transition": "cut",
+  "action": "studio : 23 colonnes qui frôlent une barre rouge à 100 000 $"
+ },
+ {
+  "id": "premiers",
+  "line": 17,
+  "transition": "cut",
+  "action": "macro : les chèques, le premier chiffre entouré en rouge (7, 8, 9)",
+  "word": "neuf"
+ },
+ {
+  "id": "benford",
+  "line": 18,
+  "transition": "fade",
+  "action": "studio : colonnes de Benford 1 à 9, le 1 domine"
+ },
+ {
+  "id": "loi",
+  "line": 18,
+  "transition": "cut",
+  "action": "grand titre LOI DE BENFORD, la caméra recule",
+  "word": "c'est"
+ },
+ {
+  "id": "bizarre",
+  "line": 19,
+  "transition": "cut",
+  "action": "la vraie rangée de pièces, avec sa série de six en or"
+ },
+ {
+  "id": "parfait",
+  "line": 19,
+  "transition": "whip",
+  "action": "la fausse rangée trop régulière, l'enquêteur pointe le doigt",
+  "word": "faux"
+ },
+ {
+  "id": "fete",
+  "line": 20,
+  "transition": "fade",
+  "action": "plan large de la fête foraine : grande roue, guirlandes, le stand au centre"
+ },
+ {
+  "id": "boucle",
+  "line": 20,
+  "transition": "cut",
+  "action": "retour au cadrage de l'ouverture : Hugo arrive au comptoir avec son billet",
+  "word": "ne"
+ }
+]

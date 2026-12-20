@@ -1,0 +1,331 @@
+[
+ {
+  "ligne": 0,
+  "qui": "heros",
+  "texte": "Dans mon monde, un renard à neuf queues a détruit tout un village.",
+  "debut": 0.25,
+  "fin": 2.382
+ },
+ {
+  "ligne": 1,
+  "qui": "heros",
+  "texte": "Les maisons brûlaient. Les rues se fendaient. Les gens couraient.",
+  "debut": 2.462,
+  "fin": 5.0
+ },
+ {
+  "ligne": 2,
+  "qui": "heros",
+  "texte": "Seules deux personnes pouvaient l'arrêter. Mon père, aux cheveux jaunes, et ma mère, aux longs cheveux rouges.",
+  "debut": 5.28,
+  "fin": 9.166
+ },
+ {
+  "ligne": 3,
+  "qui": "heros",
+  "texte": "Ils ont enfermé le renard dans le ventre de leur bébé. Moi.",
+  "debut": 9.446,
+  "fin": 11.755
+ },
+ {
+  "ligne": 4,
+  "qui": "heros",
+  "texte": "Et ils sont morts en le faisant.",
+  "debut": 12.135,
+  "fin": 12.977
+ },
+ {
+  "ligne": 5,
+  "qui": "heros",
+  "texte": "J'ai grandi dans le village qu'ils avaient sauvé. Mais personne ne voulait de moi.",
+  "debut": 13.557,
+  "fin": 16.246
+ },
+ {
+  "ligne": 6,
+  "qui": "heros",
+  "texte": "Quand je m'approchais de la balançoire, les parents attrapaient leurs enfants et partaient en courant.",
+  "debut": 16.526,
+  "fin": 19.343
+ },
+ {
+  "ligne": 7,
+  "qui": "heros",
+  "texte": "Les jeux s'arrêtaient. Les portes se fermaient. Tout le monde voyait le monstre en moi.",
+  "debut": 19.623,
+  "fin": 22.792
+ },
+ {
+  "ligne": 8,
+  "qui": "heros",
+  "texte": "Alors chaque soir, je regardais le village du haut de la falaise aux visages, et je me suis fait une promesse.",
+  "debut": 23.272,
+  "fin": 26.79
+ },
+ {
+  "ligne": 9,
+  "qui": "heros",
+  "texte": "Un jour, je serai le chef de ce village. Et mon visage sera sur cette falaise.",
+  "debut": 27.07,
+  "fin": 30.377
+ },
+ {
+  "ligne": 10,
+  "qui": "heros",
+  "texte": "Pas pour le pouvoir. Pour que les gens me fassent confiance. Pour que plus personne ne me fuie.",
+  "debut": 30.657,
+  "fin": 33.979
+ },
+ {
+  "ligne": 11,
+  "qui": "heros",
+  "texte": "Puis j'en ai rencontré deux autres, comme moi.",
+  "debut": 34.459,
+  "fin": 35.943
+ },
+ {
+  "ligne": 12,
+  "qui": "heros",
+  "texte": "Le garçon à la gourde de sable. Lui, il avait le monstre à une queue.",
+  "debut": 36.223,
+  "fin": 39.023
+ },
+ {
+  "ligne": 13,
+  "qui": "heros",
+  "texte": "Et le grand à lunettes noires qui rappait tout le temps. Lui, il avait celui à huit queues.",
+  "debut": 39.303,
+  "fin": 42.432
+ },
+ {
+  "ligne": 14,
+  "qui": "heros",
+  "texte": "Des monstres différents. La même vie, tout seul.",
+  "debut": 42.712,
+  "fin": 44.78
+ },
+ {
+  "ligne": 15,
+  "qui": "heros",
+  "texte": "Pour la première fois, je n'étais plus seul.",
+  "debut": 45.16,
+  "fin": 46.668
+ },
+ {
+  "ligne": 16,
+  "qui": "heros",
+  "texte": "On s'entraînait tous les jours. Courir, tomber, se relever, frapper, esquiver. Encore.",
+  "debut": 47.048,
+  "fin": 51.602
+ },
+ {
+  "ligne": 17,
+  "qui": "heros",
+  "texte": "Et petit à petit, on est devenus plus forts.",
+  "debut": 51.882,
+  "fin": 53.378
+ },
+ {
+  "ligne": 18,
+  "qui": "heros",
+  "texte": "Mais il restait un dernier garçon comme nous. Le garçon au masque orange en spirale.",
+  "debut": 53.858,
+  "fin": 56.846
+ },
+ {
+  "ligne": 19,
+  "qui": "heros",
+  "texte": "En lui vivait le monstre à dix queues.",
+  "debut": 57.126,
+  "fin": 58.185
+ },
+ {
+  "ligne": 20,
+  "qui": "heros",
+  "texte": "On lui avait fait du mal toute sa vie. Maintenant, il voulait contrôler le monde entier, pour que plus personne ne puisse lui faire de mal.",
+  "debut": 58.565,
+  "fin": 63.073
+ },
+ {
+  "ligne": 21,
+  "qui": "heros",
+  "texte": "Une nuit, il est venu dans notre village.",
+  "debut": 63.553,
+  "fin": 65.004
+ },
+ {
+  "ligne": 22,
+  "qui": "heros",
+  "texte": "Dix queues géantes se sont levées au-dessus des toits.",
+  "debut": 65.284,
+  "fin": 66.944
+ },
+ {
+  "ligne": 23,
+  "qui": "heros",
+  "texte": "Crac ! La grande tour est tombée. Les maisons se cassaient. Les gens couraient.",
+  "debut": 67.224,
+  "fin": 70.688
+ },
+ {
+  "ligne": 24,
+  "qui": "heros",
+  "texte": "Le garçon au sable a attaqué le premier. Le rappeur par-derrière.",
+  "debut": 71.068,
+  "fin": 73.747
+ },
+ {
+  "ligne": 25,
+  "qui": "heros",
+  "texte": "Une queue. Huit queues.",
+  "debut": 74.027,
+  "fin": 75.075
+ },
+ {
+  "ligne": 26,
+  "qui": "heros",
+  "texte": "Mais le garçon masqué les a écrasés tous les deux par terre.",
+  "debut": 75.355,
+  "fin": 77.099
+ },
+ {
+  "ligne": 27,
+  "qui": "heros",
+  "texte": "Puis il s'est tourné vers moi.",
+  "debut": 77.479,
+  "fin": 78.324
+ },
+ {
+  "ligne": 28,
+  "qui": "masque",
+  "texte": "Ils te détestaient ! Pourquoi tu les sauves ?",
+  "debut": 78.504,
+  "fin": 80.524
+ },
+ {
+  "ligne": 29,
+  "qui": "heros",
+  "texte": "Une seconde, je me suis figé. Parce que c'était vrai.",
+  "debut": 81.004,
+  "fin": 83.164
+ },
+ {
+  "ligne": 30,
+  "qui": "heros",
+  "texte": "Puis j'ai vu un petit garçon coincé sous un toit tombé.",
+  "debut": 83.744,
+  "fin": 85.531
+ },
+ {
+  "ligne": 31,
+  "qui": "heros",
+  "texte": "Le même petit garçon que sa mère avait éloigné de moi, la veille.",
+  "debut": 85.811,
+  "fin": 88.171
+ },
+ {
+  "ligne": 32,
+  "qui": "heros",
+  "texte": "J'ai couru vers lui.",
+  "debut": 88.551,
+  "fin": 89.233
+ },
+ {
+  "ligne": 33,
+  "qui": "heros",
+  "texte": "Le renard s'est réveillé dans mon ventre. Des flammes orange m'ont recouvert.",
+  "debut": 89.513,
+  "fin": 92.309
+ },
+ {
+  "ligne": 34,
+  "qui": "heros",
+  "texte": "Les villageois ont hurlé. Ils croyaient que le monstre était revenu.",
+  "debut": 92.589,
+  "fin": 94.971
+ },
+ {
+  "ligne": 35,
+  "qui": "heros",
+  "texte": "Mais cette fois, je ne me suis pas battu contre le renard. Je me suis battu avec lui.",
+  "debut": 95.351,
+  "fin": 98.462
+ },
+ {
+  "ligne": 36,
+  "qui": "heros",
+  "texte": "Neuf queues énormes ont jailli.",
+  "debut": 98.942,
+  "fin": 99.86
+ },
+ {
+  "ligne": 37,
+  "qui": "heros",
+  "texte": "Une a soulevé le toit. Deux ont protégé les enfants. Les autres ont frappé le garçon masqué.",
+  "debut": 100.14,
+  "fin": 103.764
+ },
+ {
+  "ligne": 38,
+  "qui": "heros",
+  "texte": "Le garçon au sable s'est relevé. Le rappeur, à côté de lui.",
+  "debut": 104.144,
+  "fin": 106.864
+ },
+ {
+  "ligne": 39,
+  "qui": "heros",
+  "texte": "Une queue. Huit queues. Neuf queues.",
+  "debut": 107.144,
+  "fin": 108.896
+ },
+ {
+  "ligne": 40,
+  "qui": "heros",
+  "texte": "Une dernière attaque. Une boule bleue, grosse comme une maison.",
+  "debut": 109.176,
+  "fin": 111.653
+ },
+ {
+  "ligne": 41,
+  "qui": "heros",
+  "texte": "Boum !",
+  "debut": 111.933,
+  "fin": 112.248
+ },
+ {
+  "ligne": 42,
+  "qui": "heros",
+  "texte": "Le garçon masqué est tombé. Les dix queues ont disparu. Le village était sauvé.",
+  "debut": 112.728,
+  "fin": 116.156
+ },
+ {
+  "ligne": 43,
+  "qui": "heros",
+  "texte": "Le lendemain matin, je suis passé devant la balançoire.",
+  "debut": 116.736,
+  "fin": 118.712
+ },
+ {
+  "ligne": 44,
+  "qui": "heros",
+  "texte": "Personne n'est parti en courant.",
+  "debut": 118.992,
+  "fin": 119.983
+ },
+ {
+  "ligne": 45,
+  "qui": "heros",
+  "texte": "Et le même petit garçon a couru vers moi.",
+  "debut": 120.363,
+  "fin": 121.623
+ },
+ {
+  "ligne": 46,
+  "qui": "heros",
+  "texte": "Pour la première fois, quelqu'un voulait jouer avec moi.",
+  "debut": 122.003,
+  "fin": 123.752
+ }
+]

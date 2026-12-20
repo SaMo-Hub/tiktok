@@ -1,0 +1,39 @@
+{
+  "titre": "La cellule rose censée calmer les prisonniers",
+  "legende": "En 1979, une prison de la Marine américaine repeint ses cellules en rose bonbon : le « rose Baker-Miller » devait calmer les détenus violents en quinze minutes. Prisons, cellules de dégrisement, vestiaire de foot dans l'Iowa (jusqu'aux urinoirs)… tout le monde s'y met. Sauf qu'à San José, après vingt minutes, les détenus s'énervent. Et en 2014, un vrai test tiré au sort ne trouve aucune différence 🎨 Tu repeindrais ta chambre en rose, toi ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#prison",
+    "#psychologie",
+    "#couleur",
+    "#anecdote"
+  ],
+  "duree_s": 72.7,
+  "couverture": {
+    "image_s": 2.5,
+    "texte": "LA CELLULE ROSE ANTI-VIOLENCE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (en) « Baker–Miller pink » ; TIME, « Pink Clink », 26/11/1979 (Lt. Paul Becker, San José) ; BPS Research Digest, 02/12/2014, sur Genschow et al., Psychology, Crime & Law (59 détenus suisses, cellule rose ou blanche, aucune différence) ; Sports Illustrated, 24/09/2015 (vestiaire rose de l'Iowa). Recette d'origine : une pinte de rouge pour un gallon de blanc. Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « le nuancier »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af9d14be5a113497af767f5",
+    "prevue": "2026-11-16T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-15-cellule-rose",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794756936/tiktok/fou-mais-vrai/2026-11-15-cellule-rose.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-16T06:31:57.351Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7708652898275708193"
+  }
+}

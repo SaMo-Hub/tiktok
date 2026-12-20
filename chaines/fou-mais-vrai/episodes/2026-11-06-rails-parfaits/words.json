@@ -1,0 +1,1586 @@
+[
+ {
+  "text": "Des",
+  "start": 0.24,
+  "end": 0.34,
+  "line": 0
+ },
+ {
+  "text": "rails",
+  "start": 0.36,
+  "end": 0.54,
+  "line": 0
+ },
+ {
+  "text": "parfaits",
+  "start": 0.56,
+  "end": 0.88,
+  "line": 0
+ },
+ {
+  "text": "font",
+  "start": 0.9,
+  "end": 1.04,
+  "line": 0
+ },
+ {
+  "text": "dérailler",
+  "start": 1.06,
+  "end": 1.38,
+  "line": 0
+ },
+ {
+  "text": "les",
+  "start": 1.4,
+  "end": 1.48,
+  "line": 0
+ },
+ {
+  "text": "trains.",
+  "start": 1.5,
+  "end": 1.74,
+  "line": 0
+ },
+ {
+  "text": "Alors",
+  "start": 1.96,
+  "end": 2.2,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 2.22,
+  "end": 2.32,
+  "line": 1
+ },
+ {
+  "text": "ingénieurs",
+  "start": 2.36,
+  "end": 2.78,
+  "line": 1
+ },
+ {
+  "text": "ont",
+  "start": 2.78,
+  "end": 2.86,
+  "line": 1
+ },
+ {
+  "text": "trouvé",
+  "start": 2.88,
+  "end": 3.101,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 3.161,
+  "end": 3.201,
+  "line": 1
+ },
+ {
+  "text": "parade :",
+  "start": 3.261,
+  "end": 3.661,
+  "line": 1
+ },
+ {
+  "text": "étirer",
+  "start": 3.781,
+  "end": 4.101,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 4.121,
+  "end": 4.201,
+  "line": 1
+ },
+ {
+  "text": "rails",
+  "start": 4.221,
+  "end": 4.421,
+  "line": 1
+ },
+ {
+  "text": "comme",
+  "start": 4.441,
+  "end": 4.601,
+  "line": 1
+ },
+ {
+  "text": "des",
+  "start": 4.641,
+  "end": 4.741,
+  "line": 1
+ },
+ {
+  "text": "élastiques.",
+  "start": 4.781,
+  "end": 5.361,
+  "line": 1
+ },
+ {
+  "text": "Plan",
+  "start": 5.581,
+  "end": 5.761,
+  "line": 2
+ },
+ {
+  "text": "A :",
+  "start": 5.801,
+  "end": 5.821,
+  "line": 2
+ },
+ {
+  "text": "des",
+  "start": 5.941,
+  "end": 6.061,
+  "line": 2
+ },
+ {
+  "text": "rails",
+  "start": 6.081,
+  "end": 6.261,
+  "line": 2
+ },
+ {
+  "text": "d'acier",
+  "start": 6.261,
+  "end": 6.541,
+  "line": 2
+ },
+ {
+  "text": "collés",
+  "start": 6.581,
+  "end": 6.801,
+  "line": 2
+ },
+ {
+  "text": "bout",
+  "start": 6.801,
+  "end": 6.941,
+  "line": 2
+ },
+ {
+  "text": "à",
+  "start": 7.021,
+  "end": 7.041,
+  "line": 2
+ },
+ {
+  "text": "bout.",
+  "start": 7.081,
+  "end": 7.221,
+  "line": 2
+ },
+ {
+  "text": "Une",
+  "start": 7.441,
+  "end": 7.561,
+  "line": 3
+ },
+ {
+  "text": "voie",
+  "start": 7.581,
+  "end": 7.721,
+  "line": 3
+ },
+ {
+  "text": "parfaite,",
+  "start": 7.741,
+  "end": 8.201,
+  "line": 3
+ },
+ {
+  "text": "lisse,",
+  "start": 8.321,
+  "end": 8.661,
+  "line": 3
+ },
+ {
+  "text": "silencieuse.",
+  "start": 8.781,
+  "end": 9.421,
+  "line": 3
+ },
+ {
+  "text": "Mais",
+  "start": 9.641,
+  "end": 9.761,
+  "line": 4
+ },
+ {
+  "text": "au",
+  "start": 9.801,
+  "end": 9.861,
+  "line": 4
+ },
+ {
+  "text": "soleil,",
+  "start": 9.901,
+  "end": 10.241,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 10.361,
+  "end": 10.441,
+  "line": 4
+ },
+ {
+  "text": "rail",
+  "start": 10.481,
+  "end": 10.601,
+  "line": 4
+ },
+ {
+  "text": "chauffe",
+  "start": 10.661,
+  "end": 10.881,
+  "line": 4
+ },
+ {
+  "text": "jusqu'à",
+  "start": 10.921,
+  "end": 11.181,
+  "line": 4
+ },
+ {
+  "text": "vingt",
+  "start": 11.241,
+  "end": 11.381,
+  "line": 4
+ },
+ {
+  "text": "degrés",
+  "start": 11.381,
+  "end": 11.681,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 11.681,
+  "end": 11.741,
+  "line": 4
+ },
+ {
+  "text": "plus",
+  "start": 11.801,
+  "end": 11.981,
+  "line": 4
+ },
+ {
+  "text": "que",
+  "start": 12.021,
+  "end": 12.101,
+  "line": 4
+ },
+ {
+  "text": "l'air.",
+  "start": 12.141,
+  "end": 12.401,
+  "line": 4
+ },
+ {
+  "text": "Et",
+  "start": 12.621,
+  "end": 12.681,
+  "line": 5
+ },
+ {
+  "text": "l'acier",
+  "start": 12.701,
+  "end": 13.001,
+  "line": 5
+ },
+ {
+  "text": "chaud",
+  "start": 13.021,
+  "end": 13.181,
+  "line": 5
+ },
+ {
+  "text": "s'allonge :",
+  "start": 13.221,
+  "end": 13.641,
+  "line": 5
+ },
+ {
+  "text": "presque",
+  "start": 13.761,
+  "end": 14.061,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 14.081,
+  "end": 14.141,
+  "line": 5
+ },
+ {
+  "text": "demi-mètre",
+  "start": 14.161,
+  "end": 14.582,
+  "line": 5
+ },
+ {
+  "text": "par",
+  "start": 14.642,
+  "end": 14.782,
+  "line": 5
+ },
+ {
+  "text": "kilomètre",
+  "start": 14.822,
+  "end": 15.242,
+  "line": 5
+ },
+ {
+  "text": "entre",
+  "start": 15.302,
+  "end": 15.462,
+  "line": 5
+ },
+ {
+  "text": "l'hiver",
+  "start": 15.502,
+  "end": 15.762,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 15.802,
+  "end": 15.842,
+  "line": 5
+ },
+ {
+  "text": "l'été.",
+  "start": 15.862,
+  "end": 16.102,
+  "line": 5
+ },
+ {
+  "text": "Coincé,",
+  "start": 16.322,
+  "end": 16.682,
+  "line": 6
+ },
+ {
+  "text": "il",
+  "start": 16.802,
+  "end": 16.862,
+  "line": 6
+ },
+ {
+  "text": "pousse",
+  "start": 16.922,
+  "end": 17.102,
+  "line": 6
+ },
+ {
+  "text": "sur",
+  "start": 17.142,
+  "end": 17.222,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 17.242,
+  "end": 17.302,
+  "line": 6
+ },
+ {
+  "text": "côté…",
+  "start": 17.342,
+  "end": 17.642,
+  "line": 6
+ },
+ {
+  "text": "et",
+  "start": 17.962,
+  "end": 18.022,
+  "line": 6
+ },
+ {
+  "text": "la",
+  "start": 18.062,
+  "end": 18.102,
+  "line": 6
+ },
+ {
+  "text": "voie",
+  "start": 18.162,
+  "end": 18.302,
+  "line": 6
+ },
+ {
+  "text": "se",
+  "start": 18.342,
+  "end": 18.402,
+  "line": 6
+ },
+ {
+  "text": "tord",
+  "start": 18.462,
+  "end": 18.622,
+  "line": 6
+ },
+ {
+  "text": "d'un",
+  "start": 18.642,
+  "end": 18.762,
+  "line": 6
+ },
+ {
+  "text": "coup.",
+  "start": 18.802,
+  "end": 18.962,
+  "line": 6
+ },
+ {
+  "text": "En",
+  "start": 19.182,
+  "end": 19.262,
+  "line": 7
+ },
+ {
+  "text": "Floride,",
+  "start": 19.282,
+  "end": 19.702,
+  "line": 7
+ },
+ {
+  "text": "en",
+  "start": 19.822,
+  "end": 19.882,
+  "line": 7
+ },
+ {
+  "text": "2002,",
+  "start": 19.922,
+  "end": 20.383,
+  "line": 7
+ },
+ {
+  "text": "un",
+  "start": 20.503,
+  "end": 20.563,
+  "line": 7
+ },
+ {
+  "text": "train",
+  "start": 20.583,
+  "end": 20.763,
+  "line": 7
+ },
+ {
+  "text": "a",
+  "start": 20.823,
+  "end": 20.843,
+  "line": 7
+ },
+ {
+  "text": "déraillé",
+  "start": 20.883,
+  "end": 21.183,
+  "line": 7
+ },
+ {
+  "text": "sur",
+  "start": 21.263,
+  "end": 21.383,
+  "line": 7
+ },
+ {
+  "text": "une",
+  "start": 21.403,
+  "end": 21.503,
+  "line": 7
+ },
+ {
+  "text": "voie",
+  "start": 21.523,
+  "end": 21.663,
+  "line": 7
+ },
+ {
+  "text": "tordue",
+  "start": 21.703,
+  "end": 21.963,
+  "line": 7
+ },
+ {
+  "text": "par",
+  "start": 21.983,
+  "end": 22.103,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 22.123,
+  "end": 22.183,
+  "line": 7
+ },
+ {
+  "text": "chaleur.",
+  "start": 22.243,
+  "end": 22.603,
+  "line": 7
+ },
+ {
+  "text": "Quatre",
+  "start": 22.823,
+  "end": 23.103,
+  "line": 8
+ },
+ {
+  "text": "morts.",
+  "start": 23.143,
+  "end": 23.463,
+  "line": 8
+ },
+ {
+  "text": "Plan",
+  "start": 23.683,
+  "end": 23.843,
+  "line": 9
+ },
+ {
+  "text": "B :",
+  "start": 23.883,
+  "end": 23.903,
+  "line": 9
+ },
+ {
+  "text": "un",
+  "start": 24.023,
+  "end": 24.103,
+  "line": 9
+ },
+ {
+  "text": "petit",
+  "start": 24.123,
+  "end": 24.383,
+  "line": 9
+ },
+ {
+  "text": "trou",
+  "start": 24.403,
+  "end": 24.563,
+  "line": 9
+ },
+ {
+  "text": "entre",
+  "start": 24.623,
+  "end": 24.763,
+  "line": 9
+ },
+ {
+  "text": "deux",
+  "start": 24.823,
+  "end": 24.923,
+  "line": 9
+ },
+ {
+  "text": "rails,",
+  "start": 24.943,
+  "end": 25.223,
+  "line": 9
+ },
+ {
+  "text": "tous",
+  "start": 25.343,
+  "end": 25.484,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 25.504,
+  "end": 25.584,
+  "line": 9
+ },
+ {
+  "text": "dix-huit",
+  "start": 25.604,
+  "end": 25.864,
+  "line": 9
+ },
+ {
+  "text": "mètres.",
+  "start": 25.884,
+  "end": 26.204,
+  "line": 9
+ },
+ {
+  "text": "L'été,",
+  "start": 26.424,
+  "end": 26.684,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 26.804,
+  "end": 26.884,
+  "line": 10
+ },
+ {
+  "text": "rail",
+  "start": 26.924,
+  "end": 27.084,
+  "line": 10
+ },
+ {
+  "text": "s'allonge",
+  "start": 27.124,
+  "end": 27.444,
+  "line": 10
+ },
+ {
+  "text": "dans",
+  "start": 27.464,
+  "end": 27.564,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 27.584,
+  "end": 27.644,
+  "line": 10
+ },
+ {
+  "text": "vide.",
+  "start": 27.684,
+  "end": 27.964,
+  "line": 10
+ },
+ {
+  "text": "Mais",
+  "start": 28.184,
+  "end": 28.324,
+  "line": 11
+ },
+ {
+  "text": "chaque",
+  "start": 28.384,
+  "end": 28.604,
+  "line": 11
+ },
+ {
+  "text": "roue",
+  "start": 28.624,
+  "end": 28.744,
+  "line": 11
+ },
+ {
+  "text": "cogne",
+  "start": 28.764,
+  "end": 28.944,
+  "line": 11
+ },
+ {
+  "text": "dans",
+  "start": 28.984,
+  "end": 29.104,
+  "line": 11
+ },
+ {
+  "text": "chaque",
+  "start": 29.144,
+  "end": 29.344,
+  "line": 11
+ },
+ {
+  "text": "trou :",
+  "start": 29.364,
+  "end": 29.524,
+  "line": 11
+ },
+ {
+  "text": "tac-tac,",
+  "start": 29.644,
+  "end": 30.064,
+  "line": 11
+ },
+ {
+  "text": "tac-tac.",
+  "start": 30.184,
+  "end": 30.664,
+  "line": 11
+ },
+ {
+  "text": "Bonne",
+  "start": 30.884,
+  "end": 31.084,
+  "line": 12
+ },
+ {
+  "text": "nouvelle :",
+  "start": 31.124,
+  "end": 31.464,
+  "line": 12
+ },
+ {
+  "text": "la",
+  "start": 31.584,
+  "end": 31.664,
+  "line": 12
+ },
+ {
+  "text": "voie",
+  "start": 31.724,
+  "end": 31.864,
+  "line": 12
+ },
+ {
+  "text": "ne",
+  "start": 31.884,
+  "end": 31.944,
+  "line": 12
+ },
+ {
+  "text": "se",
+  "start": 32.004,
+  "end": 32.084,
+  "line": 12
+ },
+ {
+  "text": "tord",
+  "start": 32.144,
+  "end": 32.344,
+  "line": 12
+ },
+ {
+  "text": "plus.",
+  "start": 32.364,
+  "end": 32.564,
+  "line": 12
+ },
+ {
+  "text": "Mauvaise",
+  "start": 32.784,
+  "end": 33.124,
+  "line": 13
+ },
+ {
+  "text": "nouvelle :",
+  "start": 33.144,
+  "end": 33.504,
+  "line": 13
+ },
+ {
+  "text": "chaque",
+  "start": 33.624,
+  "end": 33.844,
+  "line": 13
+ },
+ {
+  "text": "choc",
+  "start": 33.864,
+  "end": 34.024,
+  "line": 13
+ },
+ {
+  "text": "abîme",
+  "start": 34.104,
+  "end": 34.324,
+  "line": 13
+ },
+ {
+  "text": "les",
+  "start": 34.364,
+  "end": 34.444,
+  "line": 13
+ },
+ {
+  "text": "rails",
+  "start": 34.464,
+  "end": 34.644,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 34.644,
+  "end": 34.704,
+  "line": 13
+ },
+ {
+  "text": "les",
+  "start": 34.704,
+  "end": 34.784,
+  "line": 13
+ },
+ {
+  "text": "roues.",
+  "start": 34.804,
+  "end": 34.984,
+  "line": 13
+ },
+ {
+  "text": "Plan",
+  "start": 35.204,
+  "end": 35.384,
+  "line": 14
+ },
+ {
+  "text": "C :",
+  "start": 35.444,
+  "end": 35.464,
+  "line": 14
+ },
+ {
+  "text": "souder",
+  "start": 35.584,
+  "end": 35.824,
+  "line": 14
+ },
+ {
+  "text": "tous",
+  "start": 35.884,
+  "end": 36.024,
+  "line": 14
+ },
+ {
+  "text": "les",
+  "start": 36.024,
+  "end": 36.124,
+  "line": 14
+ },
+ {
+  "text": "rails",
+  "start": 36.144,
+  "end": 36.324,
+  "line": 14
+ },
+ {
+  "text": "en",
+  "start": 36.324,
+  "end": 36.384,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 36.424,
+  "end": 36.504,
+  "line": 14
+ },
+ {
+  "text": "seul,",
+  "start": 36.564,
+  "end": 36.784,
+  "line": 14
+ },
+ {
+  "text": "long",
+  "start": 36.904,
+  "end": 37.024,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 37.044,
+  "end": 37.104,
+  "line": 14
+ },
+ {
+  "text": "plusieurs",
+  "start": 37.164,
+  "end": 37.524,
+  "line": 14
+ },
+ {
+  "text": "kilomètres.",
+  "start": 37.544,
+  "end": 38.104,
+  "line": 14
+ },
+ {
+  "text": "Retour",
+  "start": 38.324,
+  "end": 38.624,
+  "line": 15
+ },
+ {
+  "text": "au",
+  "start": 38.664,
+  "end": 38.704,
+  "line": 15
+ },
+ {
+  "text": "plan",
+  "start": 38.744,
+  "end": 38.944,
+  "line": 15
+ },
+ {
+  "text": "A ?",
+  "start": 38.984,
+  "end": 39.004,
+  "line": 15
+ },
+ {
+  "text": "En",
+  "start": 39.224,
+  "end": 39.284,
+  "line": 16
+ },
+ {
+  "text": "fait,",
+  "start": 39.344,
+  "end": 39.564,
+  "line": 16
+ },
+ {
+  "text": "avant",
+  "start": 39.684,
+  "end": 39.904,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 39.924,
+  "end": 39.984,
+  "line": 16
+ },
+ {
+  "text": "le",
+  "start": 40.004,
+  "end": 40.064,
+  "line": 16
+ },
+ {
+  "text": "fixer,",
+  "start": 40.124,
+  "end": 40.544,
+  "line": 16
+ },
+ {
+  "text": "on",
+  "start": 40.664,
+  "end": 40.744,
+  "line": 16
+ },
+ {
+  "text": "le",
+  "start": 40.764,
+  "end": 40.824,
+  "line": 16
+ },
+ {
+  "text": "tire.",
+  "start": 40.884,
+  "end": 41.184,
+  "line": 16
+ },
+ {
+  "text": "Par",
+  "start": 41.404,
+  "end": 41.544,
+  "line": 17
+ },
+ {
+  "text": "temps",
+  "start": 41.584,
+  "end": 41.744,
+  "line": 17
+ },
+ {
+  "text": "frais,",
+  "start": 41.764,
+  "end": 42.044,
+  "line": 17
+ },
+ {
+  "text": "des",
+  "start": 42.164,
+  "end": 42.284,
+  "line": 17
+ },
+ {
+  "text": "vérins",
+  "start": 42.284,
+  "end": 42.564,
+  "line": 17
+ },
+ {
+  "text": "étirent",
+  "start": 42.564,
+  "end": 42.844,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 42.844,
+  "end": 42.884,
+  "line": 17
+ },
+ {
+  "text": "rail",
+  "start": 42.924,
+  "end": 43.064,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 43.124,
+  "end": 43.164,
+  "line": 17
+ },
+ {
+  "text": "plusieurs",
+  "start": 43.224,
+  "end": 43.584,
+  "line": 17
+ },
+ {
+  "text": "centimètres.",
+  "start": 43.604,
+  "end": 44.204,
+  "line": 17
+ },
+ {
+  "text": "Puis",
+  "start": 44.424,
+  "end": 44.624,
+  "line": 18
+ },
+ {
+  "text": "on",
+  "start": 44.664,
+  "end": 44.704,
+  "line": 18
+ },
+ {
+  "text": "le",
+  "start": 44.744,
+  "end": 44.804,
+  "line": 18
+ },
+ {
+  "text": "bloque",
+  "start": 44.864,
+  "end": 45.104,
+  "line": 18
+ },
+ {
+  "text": "sur",
+  "start": 45.144,
+  "end": 45.244,
+  "line": 18
+ },
+ {
+  "text": "les",
+  "start": 45.264,
+  "end": 45.364,
+  "line": 18
+ },
+ {
+  "text": "traverses.",
+  "start": 45.384,
+  "end": 45.944,
+  "line": 18
+ },
+ {
+  "text": "C'est",
+  "start": 46.164,
+  "end": 46.324,
+  "line": 19
+ },
+ {
+  "text": "comme",
+  "start": 46.324,
+  "end": 46.484,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 46.504,
+  "end": 46.564,
+  "line": 19
+ },
+ {
+  "text": "drap",
+  "start": 46.584,
+  "end": 46.724,
+  "line": 19
+ },
+ {
+  "text": "bien",
+  "start": 46.764,
+  "end": 46.904,
+  "line": 19
+ },
+ {
+  "text": "tendu",
+  "start": 46.944,
+  "end": 47.144,
+  "line": 19
+ },
+ {
+  "text": "sur",
+  "start": 47.244,
+  "end": 47.364,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 47.384,
+  "end": 47.464,
+  "line": 19
+ },
+ {
+  "text": "lit :",
+  "start": 47.484,
+  "end": 47.624,
+  "line": 19
+ },
+ {
+  "text": "il",
+  "start": 47.744,
+  "end": 47.824,
+  "line": 19
+ },
+ {
+  "text": "ne",
+  "start": 47.864,
+  "end": 47.924,
+  "line": 19
+ },
+ {
+  "text": "fait",
+  "start": 47.964,
+  "end": 48.124,
+  "line": 19
+ },
+ {
+  "text": "aucun",
+  "start": 48.124,
+  "end": 48.364,
+  "line": 19
+ },
+ {
+  "text": "pli.",
+  "start": 48.404,
+  "end": 48.544,
+  "line": 19
+ },
+ {
+  "text": "En",
+  "start": 48.764,
+  "end": 48.824,
+  "line": 20
+ },
+ {
+  "text": "France,",
+  "start": 48.884,
+  "end": 49.304,
+  "line": 20
+ },
+ {
+  "text": "il",
+  "start": 49.424,
+  "end": 49.504,
+  "line": 20
+ },
+ {
+  "text": "ne",
+  "start": 49.544,
+  "end": 49.584,
+  "line": 20
+ },
+ {
+  "text": "commence",
+  "start": 49.644,
+  "end": 49.964,
+  "line": 20
+ },
+ {
+  "text": "à",
+  "start": 50.024,
+  "end": 50.044,
+  "line": 20
+ },
+ {
+  "text": "pousser",
+  "start": 50.084,
+  "end": 50.364,
+  "line": 20
+ },
+ {
+  "text": "qu'au-delà",
+  "start": 50.404,
+  "end": 50.704,
+  "line": 20
+ },
+ {
+  "text": "de",
+  "start": 50.744,
+  "end": 50.804,
+  "line": 20
+ },
+ {
+  "text": "vingt-cinq",
+  "start": 50.864,
+  "end": 51.204,
+  "line": 20
+ },
+ {
+  "text": "degrés",
+  "start": 51.244,
+  "end": 51.524,
+  "line": 20
+ },
+ {
+  "text": "environ.",
+  "start": 51.544,
+  "end": 51.864,
+  "line": 20
+ },
+ {
+  "text": "Et",
+  "start": 52.084,
+  "end": 52.144,
+  "line": 21
+ },
+ {
+  "text": "là,",
+  "start": 52.204,
+  "end": 52.264,
+  "line": 21
+ },
+ {
+  "text": "des",
+  "start": 52.384,
+  "end": 52.504,
+  "line": 21
+ },
+ {
+  "text": "traverses",
+  "start": 52.524,
+  "end": 52.904,
+  "line": 21
+ },
+ {
+  "text": "en",
+  "start": 52.924,
+  "end": 52.984,
+  "line": 21
+ },
+ {
+  "text": "béton",
+  "start": 53.004,
+  "end": 53.284,
+  "line": 21
+ },
+ {
+  "text": "et",
+  "start": 53.344,
+  "end": 53.384,
+  "line": 21
+ },
+ {
+  "text": "des",
+  "start": 53.404,
+  "end": 53.504,
+  "line": 21
+ },
+ {
+  "text": "tonnes",
+  "start": 53.524,
+  "end": 53.744,
+  "line": 21
+ },
+ {
+  "text": "de",
+  "start": 53.764,
+  "end": 53.804,
+  "line": 21
+ },
+ {
+  "text": "cailloux",
+  "start": 53.864,
+  "end": 54.144,
+  "line": 21
+ },
+ {
+  "text": "le",
+  "start": 54.164,
+  "end": 54.204,
+  "line": 21
+ },
+ {
+  "text": "tiennent",
+  "start": 54.264,
+  "end": 54.524,
+  "line": 21
+ },
+ {
+  "text": "comme",
+  "start": 54.524,
+  "end": 54.684,
+  "line": 21
+ },
+ {
+  "text": "un",
+  "start": 54.704,
+  "end": 54.764,
+  "line": 21
+ },
+ {
+  "text": "étau.",
+  "start": 54.824,
+  "end": 55.044,
+  "line": 21
+ },
+ {
+  "text": "Il",
+  "start": 55.264,
+  "end": 55.344,
+  "line": 22
+ },
+ {
+  "text": "veut",
+  "start": 55.404,
+  "end": 55.524,
+  "line": 22
+ },
+ {
+  "text": "s'allonger.",
+  "start": 55.544,
+  "end": 56.004,
+  "line": 22
+ },
+ {
+  "text": "Il",
+  "start": 56.184,
+  "end": 56.244,
+  "line": 22
+ },
+ {
+  "text": "ne",
+  "start": 56.284,
+  "end": 56.364,
+  "line": 22
+ },
+ {
+  "text": "peut",
+  "start": 56.424,
+  "end": 56.564,
+  "line": 22
+ },
+ {
+  "text": "pas.",
+  "start": 56.584,
+  "end": 56.724,
+  "line": 22
+ },
+ {
+  "text": "Par",
+  "start": 56.944,
+  "end": 57.084,
+  "line": 23
+ },
+ {
+  "text": "grosse",
+  "start": 57.124,
+  "end": 57.384,
+  "line": 23
+ },
+ {
+  "text": "chaleur,",
+  "start": 57.404,
+  "end": 57.744,
+  "line": 23
+ },
+ {
+  "text": "les",
+  "start": 57.864,
+  "end": 57.964,
+  "line": 23
+ },
+ {
+  "text": "trains",
+  "start": 57.984,
+  "end": 58.184,
+  "line": 23
+ },
+ {
+  "text": "ralentissent",
+  "start": 58.204,
+  "end": 58.684,
+  "line": 23
+ },
+ {
+  "text": "quand",
+  "start": 58.684,
+  "end": 58.784,
+  "line": 23
+ },
+ {
+  "text": "même,",
+  "start": 58.804,
+  "end": 59.064,
+  "line": 23
+ },
+ {
+  "text": "et",
+  "start": 59.184,
+  "end": 59.264,
+  "line": 23
+ },
+ {
+  "text": "au",
+  "start": 59.284,
+  "end": 59.344,
+  "line": 23
+ },
+ {
+  "text": "Royaume-Uni,",
+  "start": 59.384,
+  "end": 59.824,
+  "line": 23
+ },
+ {
+  "text": "on",
+  "start": 59.944,
+  "end": 60.004,
+  "line": 23
+ },
+ {
+  "text": "peint",
+  "start": 60.064,
+  "end": 60.204,
+  "line": 23
+ },
+ {
+  "text": "certains",
+  "start": 60.244,
+  "end": 60.544,
+  "line": 23
+ },
+ {
+  "text": "rails",
+  "start": 60.564,
+  "end": 60.744,
+  "line": 23
+ },
+ {
+  "text": "en",
+  "start": 60.744,
+  "end": 60.804,
+  "line": 23
+ },
+ {
+  "text": "blanc.",
+  "start": 60.824,
+  "end": 61.044,
+  "line": 23
+ },
+ {
+  "text": "Jusqu'à",
+  "start": 61.264,
+  "end": 61.584,
+  "line": 24
+ },
+ {
+  "text": "dix",
+  "start": 61.644,
+  "end": 61.764,
+  "line": 24
+ },
+ {
+  "text": "degrés",
+  "start": 61.784,
+  "end": 62.064,
+  "line": 24
+ },
+ {
+  "text": "de",
+  "start": 62.064,
+  "end": 62.124,
+  "line": 24
+ },
+ {
+  "text": "moins.",
+  "start": 62.184,
+  "end": 62.384,
+  "line": 24
+ },
+ {
+  "text": "Les",
+  "start": 62.604,
+  "end": 62.704,
+  "line": 25
+ },
+ {
+  "text": "rails",
+  "start": 62.724,
+  "end": 62.904,
+  "line": 25
+ },
+ {
+  "text": "parfaits",
+  "start": 62.924,
+  "end": 63.244,
+  "line": 25
+ },
+ {
+  "text": "existent",
+  "start": 63.244,
+  "end": 63.604,
+  "line": 25
+ },
+ {
+  "text": "enfin.",
+  "start": 63.624,
+  "end": 63.864,
+  "line": 25
+ },
+ {
+  "text": "Il",
+  "start": 64.084,
+  "end": 64.164,
+  "line": 26
+ },
+ {
+  "text": "a",
+  "start": 64.204,
+  "end": 64.224,
+  "line": 26
+ },
+ {
+  "text": "juste",
+  "start": 64.284,
+  "end": 64.524,
+  "line": 26
+ },
+ {
+  "text": "fallu",
+  "start": 64.584,
+  "end": 64.784,
+  "line": 26
+ },
+ {
+  "text": "les",
+  "start": 64.844,
+  "end": 64.924,
+  "line": 26
+ },
+ {
+  "text": "mettre",
+  "start": 64.944,
+  "end": 65.144,
+  "line": 26
+ },
+ {
+  "text": "sous",
+  "start": 65.204,
+  "end": 65.324,
+  "line": 26
+ },
+ {
+  "text": "tension.",
+  "start": 65.364,
+  "end": 65.704,
+  "line": 26
+ }
+]

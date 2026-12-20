@@ -1,0 +1,1448 @@
+[
+ {
+  "text": "L'Australie",
+  "start": 0.1,
+  "end": 0.68,
+  "line": 0
+ },
+ {
+  "text": "a",
+  "start": 0.74,
+  "end": 0.76,
+  "line": 0
+ },
+ {
+  "text": "perdu",
+  "start": 0.82,
+  "end": 1.06,
+  "line": 0
+ },
+ {
+  "text": "une",
+  "start": 1.14,
+  "end": 1.26,
+  "line": 0
+ },
+ {
+  "text": "guerre",
+  "start": 1.3,
+  "end": 1.58,
+  "line": 0
+ },
+ {
+  "text": "contre",
+  "start": 1.62,
+  "end": 1.86,
+  "line": 0
+ },
+ {
+  "text": "des",
+  "start": 1.921,
+  "end": 2.021,
+  "line": 0
+ },
+ {
+  "text": "oiseaux.",
+  "start": 2.081,
+  "end": 2.381,
+  "line": 0
+ },
+ {
+  "text": "Elle",
+  "start": 2.601,
+  "end": 2.741,
+  "line": 1
+ },
+ {
+  "text": "avait",
+  "start": 2.781,
+  "end": 2.961,
+  "line": 1
+ },
+ {
+  "text": "des",
+  "start": 2.981,
+  "end": 3.081,
+  "line": 1
+ },
+ {
+  "text": "mitrailleuses,",
+  "start": 3.101,
+  "end": 3.781,
+  "line": 1
+ },
+ {
+  "text": "et",
+  "start": 3.901,
+  "end": 3.981,
+  "line": 1
+ },
+ {
+  "text": "eux",
+  "start": 4.081,
+  "end": 4.181,
+  "line": 1
+ },
+ {
+  "text": "ne",
+  "start": 4.221,
+  "end": 4.281,
+  "line": 1
+ },
+ {
+  "text": "savent",
+  "start": 4.381,
+  "end": 4.681,
+  "line": 1
+ },
+ {
+  "text": "même",
+  "start": 4.721,
+  "end": 4.921,
+  "line": 1
+ },
+ {
+  "text": "pas",
+  "start": 4.981,
+  "end": 5.121,
+  "line": 1
+ },
+ {
+  "text": "voler.",
+  "start": 5.161,
+  "end": 5.442,
+  "line": 1
+ },
+ {
+  "text": "Australie",
+  "start": 5.662,
+  "end": 6.122,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 6.142,
+  "end": 6.202,
+  "line": 2
+ },
+ {
+  "text": "l'Ouest,",
+  "start": 6.222,
+  "end": 6.562,
+  "line": 2
+ },
+ {
+  "text": "1932 :",
+  "start": 6.682,
+  "end": 7.742,
+  "line": 2
+ },
+ {
+  "text": "d'anciens",
+  "start": 7.862,
+  "end": 8.303,
+  "line": 2
+ },
+ {
+  "text": "soldats",
+  "start": 8.343,
+  "end": 8.703,
+  "line": 2
+ },
+ {
+  "text": "sont",
+  "start": 8.743,
+  "end": 8.883,
+  "line": 2
+ },
+ {
+  "text": "devenus",
+  "start": 8.903,
+  "end": 9.243,
+  "line": 2
+ },
+ {
+  "text": "fermiers.",
+  "start": 9.303,
+  "end": 9.703,
+  "line": 2
+ },
+ {
+  "text": "Mais",
+  "start": 9.923,
+  "end": 10.103,
+  "line": 3
+ },
+ {
+  "text": "vingt",
+  "start": 10.243,
+  "end": 10.483,
+  "line": 3
+ },
+ {
+  "text": "mille",
+  "start": 10.523,
+  "end": 10.723,
+  "line": 3
+ },
+ {
+  "text": "émeus",
+  "start": 10.863,
+  "end": 11.263,
+  "line": 3
+ },
+ {
+  "text": "envahissent",
+  "start": 11.423,
+  "end": 12.024,
+  "line": 3
+ },
+ {
+  "text": "leurs",
+  "start": 12.024,
+  "end": 12.184,
+  "line": 3
+ },
+ {
+  "text": "champs",
+  "start": 12.284,
+  "end": 12.504,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 12.524,
+  "end": 12.584,
+  "line": 3
+ },
+ {
+  "text": "blé.",
+  "start": 12.664,
+  "end": 12.824,
+  "line": 3
+ },
+ {
+  "text": "Ils",
+  "start": 13.044,
+  "end": 13.164,
+  "line": 4
+ },
+ {
+  "text": "mangent",
+  "start": 13.204,
+  "end": 13.504,
+  "line": 4
+ },
+ {
+  "text": "tout,",
+  "start": 13.524,
+  "end": 13.704,
+  "line": 4
+ },
+ {
+  "text": "et",
+  "start": 13.824,
+  "end": 13.884,
+  "line": 4
+ },
+ {
+  "text": "défoncent",
+  "start": 13.944,
+  "end": 14.384,
+  "line": 4
+ },
+ {
+  "text": "les",
+  "start": 14.384,
+  "end": 14.464,
+  "line": 4
+ },
+ {
+  "text": "clôtures.",
+  "start": 14.484,
+  "end": 15.025,
+  "line": 4
+ },
+ {
+  "text": "Alors",
+  "start": 15.245,
+  "end": 15.505,
+  "line": 5
+ },
+ {
+  "text": "les",
+  "start": 15.525,
+  "end": 15.625,
+  "line": 5
+ },
+ {
+  "text": "fermiers",
+  "start": 15.645,
+  "end": 16.025,
+  "line": 5
+ },
+ {
+  "text": "demandent",
+  "start": 16.045,
+  "end": 16.365,
+  "line": 5
+ },
+ {
+  "text": "au",
+  "start": 16.365,
+  "end": 16.425,
+  "line": 5
+ },
+ {
+  "text": "ministre",
+  "start": 16.445,
+  "end": 16.845,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 16.885,
+  "end": 16.945,
+  "line": 5
+ },
+ {
+  "text": "la",
+  "start": 16.965,
+  "end": 17.025,
+  "line": 5
+ },
+ {
+  "text": "Défense",
+  "start": 17.065,
+  "end": 17.485,
+  "line": 5
+ },
+ {
+  "text": "d'envoyer",
+  "start": 17.525,
+  "end": 17.905,
+  "line": 5
+ },
+ {
+  "text": "des",
+  "start": 17.925,
+  "end": 17.985,
+  "line": 5
+ },
+ {
+  "text": "mitrailleuses.",
+  "start": 18.005,
+  "end": 18.626,
+  "line": 5
+ },
+ {
+  "text": "Et",
+  "start": 18.846,
+  "end": 18.926,
+  "line": 6
+ },
+ {
+  "text": "il",
+  "start": 18.986,
+  "end": 19.066,
+  "line": 6
+ },
+ {
+  "text": "dit",
+  "start": 19.106,
+  "end": 19.286,
+  "line": 6
+ },
+ {
+  "text": "oui.",
+  "start": 19.346,
+  "end": 19.466,
+  "line": 6
+ },
+ {
+  "text": "Le",
+  "start": 19.686,
+  "end": 19.766,
+  "line": 7
+ },
+ {
+  "text": "major",
+  "start": 19.806,
+  "end": 20.146,
+  "line": 7
+ },
+ {
+  "text": "Meredith",
+  "start": 20.226,
+  "end": 20.706,
+  "line": 7
+ },
+ {
+  "text": "part",
+  "start": 20.766,
+  "end": 20.966,
+  "line": 7
+ },
+ {
+  "text": "avec",
+  "start": 21.006,
+  "end": 21.186,
+  "line": 7
+ },
+ {
+  "text": "deux",
+  "start": 21.266,
+  "end": 21.406,
+  "line": 7
+ },
+ {
+  "text": "artilleurs,",
+  "start": 21.466,
+  "end": 22.047,
+  "line": 7
+ },
+ {
+  "text": "deux",
+  "start": 22.167,
+  "end": 22.287,
+  "line": 7
+ },
+ {
+  "text": "mitrailleuses",
+  "start": 22.307,
+  "end": 22.927,
+  "line": 7
+ },
+ {
+  "text": "et",
+  "start": 23.087,
+  "end": 23.167,
+  "line": 7
+ },
+ {
+  "text": "dix",
+  "start": 23.247,
+  "end": 23.387,
+  "line": 7
+ },
+ {
+  "text": "mille",
+  "start": 23.407,
+  "end": 23.547,
+  "line": 7
+ },
+ {
+  "text": "cartouches.",
+  "start": 23.567,
+  "end": 24.067,
+  "line": 7
+ },
+ {
+  "text": "Premier",
+  "start": 24.287,
+  "end": 24.647,
+  "line": 8
+ },
+ {
+  "text": "jour :",
+  "start": 24.707,
+  "end": 24.947,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 25.067,
+  "end": 25.227,
+  "line": 8
+ },
+ {
+  "text": "émeus",
+  "start": 25.307,
+  "end": 25.547,
+  "line": 8
+ },
+ {
+  "text": "se",
+  "start": 25.587,
+  "end": 25.647,
+  "line": 8
+ },
+ {
+  "text": "dispersent",
+  "start": 25.727,
+  "end": 26.247,
+  "line": 8
+ },
+ {
+  "text": "en",
+  "start": 26.267,
+  "end": 26.327,
+  "line": 8
+ },
+ {
+  "text": "petits",
+  "start": 26.387,
+  "end": 26.667,
+  "line": 8
+ },
+ {
+  "text": "groupes,",
+  "start": 26.667,
+  "end": 26.987,
+  "line": 8
+ },
+ {
+  "text": "hors",
+  "start": 27.107,
+  "end": 27.307,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 27.327,
+  "end": 27.387,
+  "line": 8
+ },
+ {
+  "text": "portée.",
+  "start": 27.427,
+  "end": 27.787,
+  "line": 8
+ },
+ {
+  "text": "Deux",
+  "start": 28.007,
+  "end": 28.147,
+  "line": 9
+ },
+ {
+  "text": "jours",
+  "start": 28.187,
+  "end": 28.347,
+  "line": 9
+ },
+ {
+  "text": "plus",
+  "start": 28.367,
+  "end": 28.527,
+  "line": 9
+ },
+ {
+  "text": "tard,",
+  "start": 28.547,
+  "end": 28.887,
+  "line": 9
+ },
+ {
+  "text": "embuscade",
+  "start": 29.007,
+  "end": 29.527,
+  "line": 9
+ },
+ {
+  "text": "près",
+  "start": 29.607,
+  "end": 29.787,
+  "line": 9
+ },
+ {
+  "text": "d'un",
+  "start": 29.807,
+  "end": 29.927,
+  "line": 9
+ },
+ {
+  "text": "point",
+  "start": 29.967,
+  "end": 30.167,
+  "line": 9
+ },
+ {
+  "text": "d'eau :",
+  "start": 30.187,
+  "end": 30.307,
+  "line": 9
+ },
+ {
+  "text": "plus",
+  "start": 30.427,
+  "end": 30.647,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 30.667,
+  "end": 30.727,
+  "line": 9
+ },
+ {
+  "text": "mille",
+  "start": 30.848,
+  "end": 31.028,
+  "line": 9
+ },
+ {
+  "text": "émeus.",
+  "start": 31.088,
+  "end": 31.428,
+  "line": 9
+ },
+ {
+  "text": "La",
+  "start": 31.648,
+  "end": 31.708,
+  "line": 10
+ },
+ {
+  "text": "mitrailleuse",
+  "start": 31.768,
+  "end": 32.348,
+  "line": 10
+ },
+ {
+  "text": "tire,",
+  "start": 32.408,
+  "end": 32.728,
+  "line": 10
+ },
+ {
+  "text": "une",
+  "start": 32.848,
+  "end": 32.968,
+  "line": 10
+ },
+ {
+  "text": "douzaine",
+  "start": 33.028,
+  "end": 33.408,
+  "line": 10
+ },
+ {
+  "text": "tombent,",
+  "start": 33.488,
+  "end": 33.828,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 33.948,
+  "end": 34.008,
+  "line": 10
+ },
+ {
+  "text": "elle",
+  "start": 34.048,
+  "end": 34.208,
+  "line": 10
+ },
+ {
+  "text": "s'enraye.",
+  "start": 34.268,
+  "end": 34.608,
+  "line": 10
+ },
+ {
+  "text": "Alors",
+  "start": 34.828,
+  "end": 35.088,
+  "line": 11
+ },
+ {
+  "text": "le",
+  "start": 35.128,
+  "end": 35.168,
+  "line": 11
+ },
+ {
+  "text": "major",
+  "start": 35.228,
+  "end": 35.548,
+  "line": 11
+ },
+ {
+  "text": "fixe",
+  "start": 35.628,
+  "end": 35.868,
+  "line": 11
+ },
+ {
+  "text": "une",
+  "start": 35.908,
+  "end": 36.008,
+  "line": 11
+ },
+ {
+  "text": "mitrailleuse",
+  "start": 36.008,
+  "end": 36.588,
+  "line": 11
+ },
+ {
+  "text": "sur",
+  "start": 36.628,
+  "end": 36.748,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 36.788,
+  "end": 36.868,
+  "line": 11
+ },
+ {
+  "text": "camion.",
+  "start": 36.888,
+  "end": 37.188,
+  "line": 11
+ },
+ {
+  "text": "Mais",
+  "start": 37.408,
+  "end": 37.548,
+  "line": 12
+ },
+ {
+  "text": "les",
+  "start": 37.588,
+  "end": 37.708,
+  "line": 12
+ },
+ {
+  "text": "émeus",
+  "start": 37.788,
+  "end": 38.108,
+  "line": 12
+ },
+ {
+  "text": "courent",
+  "start": 38.188,
+  "end": 38.428,
+  "line": 12
+ },
+ {
+  "text": "à",
+  "start": 38.428,
+  "end": 38.468,
+  "line": 12
+ },
+ {
+  "text": "cinquante",
+  "start": 38.528,
+  "end": 38.868,
+  "line": 12
+ },
+ {
+  "text": "kilomètres",
+  "start": 38.908,
+  "end": 39.348,
+  "line": 12
+ },
+ {
+  "text": "à",
+  "start": 39.368,
+  "end": 39.388,
+  "line": 12
+ },
+ {
+  "text": "l'heure.",
+  "start": 39.428,
+  "end": 39.668,
+  "line": 12
+ },
+ {
+  "text": "Et",
+  "start": 39.888,
+  "end": 39.948,
+  "line": 13
+ },
+ {
+  "text": "le",
+  "start": 39.968,
+  "end": 40.028,
+  "line": 13
+ },
+ {
+  "text": "camion",
+  "start": 40.048,
+  "end": 40.308,
+  "line": 13
+ },
+ {
+  "text": "secoue",
+  "start": 40.368,
+  "end": 40.689,
+  "line": 13
+ },
+ {
+  "text": "tellement",
+  "start": 40.769,
+  "end": 41.109,
+  "line": 13
+ },
+ {
+  "text": "que",
+  "start": 41.129,
+  "end": 41.209,
+  "line": 13
+ },
+ {
+  "text": "personne",
+  "start": 41.309,
+  "end": 41.729,
+  "line": 13
+ },
+ {
+  "text": "ne",
+  "start": 41.749,
+  "end": 41.809,
+  "line": 13
+ },
+ {
+  "text": "peut",
+  "start": 41.849,
+  "end": 41.969,
+  "line": 13
+ },
+ {
+  "text": "viser.",
+  "start": 41.989,
+  "end": 42.269,
+  "line": 13
+ },
+ {
+  "text": "En",
+  "start": 42.489,
+  "end": 42.569,
+  "line": 14
+ },
+ {
+  "text": "fait,",
+  "start": 42.629,
+  "end": 42.829,
+  "line": 14
+ },
+ {
+  "text": "une",
+  "start": 42.949,
+  "end": 43.069,
+  "line": 14
+ },
+ {
+  "text": "mitrailleuse",
+  "start": 43.089,
+  "end": 43.649,
+  "line": 14
+ },
+ {
+  "text": "est",
+  "start": 43.729,
+  "end": 43.809,
+  "line": 14
+ },
+ {
+  "text": "faite",
+  "start": 43.849,
+  "end": 44.07,
+  "line": 14
+ },
+ {
+  "text": "pour",
+  "start": 44.11,
+  "end": 44.23,
+  "line": 14
+ },
+ {
+  "text": "une",
+  "start": 44.27,
+  "end": 44.39,
+  "line": 14
+ },
+ {
+  "text": "foule",
+  "start": 44.45,
+  "end": 44.67,
+  "line": 14
+ },
+ {
+  "text": "serrée,",
+  "start": 44.71,
+  "end": 45.03,
+  "line": 14
+ },
+ {
+  "text": "et",
+  "start": 45.15,
+  "end": 45.21,
+  "line": 14
+ },
+ {
+  "text": "les",
+  "start": 45.23,
+  "end": 45.35,
+  "line": 14
+ },
+ {
+  "text": "émeus",
+  "start": 45.41,
+  "end": 45.65,
+  "line": 14
+ },
+ {
+  "text": "ne",
+  "start": 45.67,
+  "end": 45.73,
+  "line": 14
+ },
+ {
+  "text": "restent",
+  "start": 45.79,
+  "end": 46.09,
+  "line": 14
+ },
+ {
+  "text": "jamais",
+  "start": 46.11,
+  "end": 46.37,
+  "line": 14
+ },
+ {
+  "text": "groupés.",
+  "start": 46.39,
+  "end": 46.77,
+  "line": 14
+ },
+ {
+  "text": "C'est",
+  "start": 46.99,
+  "end": 47.13,
+  "line": 15
+ },
+ {
+  "text": "comme",
+  "start": 47.15,
+  "end": 47.311,
+  "line": 15
+ },
+ {
+  "text": "renverser",
+  "start": 47.371,
+  "end": 47.831,
+  "line": 15
+ },
+ {
+  "text": "un",
+  "start": 47.851,
+  "end": 47.931,
+  "line": 15
+ },
+ {
+  "text": "sac",
+  "start": 47.991,
+  "end": 48.151,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 48.231,
+  "end": 48.311,
+  "line": 15
+ },
+ {
+  "text": "billes",
+  "start": 48.391,
+  "end": 48.711,
+  "line": 15
+ },
+ {
+  "text": "et",
+  "start": 48.811,
+  "end": 48.871,
+  "line": 15
+ },
+ {
+  "text": "vouloir",
+  "start": 48.911,
+  "end": 49.211,
+  "line": 15
+ },
+ {
+  "text": "toutes",
+  "start": 49.291,
+  "end": 49.471,
+  "line": 15
+ },
+ {
+  "text": "les",
+  "start": 49.491,
+  "end": 49.591,
+  "line": 15
+ },
+ {
+  "text": "attraper",
+  "start": 49.611,
+  "end": 49.991,
+  "line": 15
+ },
+ {
+  "text": "d'une",
+  "start": 50.011,
+  "end": 50.191,
+  "line": 15
+ },
+ {
+  "text": "seule",
+  "start": 50.231,
+  "end": 50.411,
+  "line": 15
+ },
+ {
+  "text": "main.",
+  "start": 50.431,
+  "end": 50.571,
+  "line": 15
+ },
+ {
+  "text": "Le",
+  "start": 50.791,
+  "end": 50.851,
+  "line": 16
+ },
+ {
+  "text": "major",
+  "start": 50.891,
+  "end": 51.171,
+  "line": 16
+ },
+ {
+  "text": "écrit",
+  "start": 51.231,
+  "end": 51.491,
+  "line": 16
+ },
+ {
+  "text": "que",
+  "start": 51.491,
+  "end": 51.591,
+  "line": 16
+ },
+ {
+  "text": "ces",
+  "start": 51.631,
+  "end": 51.771,
+  "line": 16
+ },
+ {
+  "text": "oiseaux",
+  "start": 51.811,
+  "end": 52.131,
+  "line": 16
+ },
+ {
+  "text": "encaissent",
+  "start": 52.251,
+  "end": 52.691,
+  "line": 16
+ },
+ {
+  "text": "les",
+  "start": 52.711,
+  "end": 52.791,
+  "line": 16
+ },
+ {
+  "text": "balles",
+  "start": 52.851,
+  "end": 53.131,
+  "line": 16
+ },
+ {
+  "text": "comme",
+  "start": 53.171,
+  "end": 53.351,
+  "line": 16
+ },
+ {
+  "text": "des",
+  "start": 53.391,
+  "end": 53.491,
+  "line": 16
+ },
+ {
+  "text": "chars",
+  "start": 53.531,
+  "end": 53.731,
+  "line": 16
+ },
+ {
+  "text": "d'assaut.",
+  "start": 53.731,
+  "end": 54.091,
+  "line": 16
+ },
+ {
+  "text": "Au",
+  "start": 54.311,
+  "end": 54.391,
+  "line": 17
+ },
+ {
+  "text": "bout",
+  "start": 54.471,
+  "end": 54.631,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 54.651,
+  "end": 54.711,
+  "line": 17
+ },
+ {
+  "text": "six",
+  "start": 54.851,
+  "end": 54.991,
+  "line": 17
+ },
+ {
+  "text": "jours,",
+  "start": 55.031,
+  "end": 55.331,
+  "line": 17
+ },
+ {
+  "text": "l'armée",
+  "start": 55.451,
+  "end": 55.791,
+  "line": 17
+ },
+ {
+  "text": "se",
+  "start": 55.851,
+  "end": 55.911,
+  "line": 17
+ },
+ {
+  "text": "retire.",
+  "start": 55.971,
+  "end": 56.391,
+  "line": 17
+ },
+ {
+  "text": "Au",
+  "start": 56.611,
+  "end": 56.671,
+  "line": 18
+ },
+ {
+  "text": "Parlement,",
+  "start": 56.711,
+  "end": 57.171,
+  "line": 18
+ },
+ {
+  "text": "un",
+  "start": 57.291,
+  "end": 57.371,
+  "line": 18
+ },
+ {
+  "text": "sénateur",
+  "start": 57.431,
+  "end": 57.811,
+  "line": 18
+ },
+ {
+  "text": "surnomme",
+  "start": 57.871,
+  "end": 58.231,
+  "line": 18
+ },
+ {
+  "text": "le",
+  "start": 58.271,
+  "end": 58.311,
+  "line": 18
+ },
+ {
+  "text": "ministre",
+  "start": 58.351,
+  "end": 58.711,
+  "line": 18
+ },
+ {
+  "text": "« ministre",
+  "start": 58.871,
+  "end": 59.251,
+  "line": 18
+ },
+ {
+  "text": "de",
+  "start": 59.291,
+  "end": 59.331,
+  "line": 18
+ },
+ {
+  "text": "la",
+  "start": 59.371,
+  "end": 59.411,
+  "line": 18
+ },
+ {
+  "text": "guerre",
+  "start": 59.471,
+  "end": 59.651,
+  "line": 18
+ },
+ {
+  "text": "des",
+  "start": 59.651,
+  "end": 59.751,
+  "line": 18
+ },
+ {
+  "text": "émeus ».",
+  "start": 59.811,
+  "end": 60.051,
+  "line": 18
+ },
+ {
+  "text": "Mais",
+  "start": 60.271,
+  "end": 60.391,
+  "line": 19
+ },
+ {
+  "text": "les",
+  "start": 60.411,
+  "end": 60.511,
+  "line": 19
+ },
+ {
+  "text": "fermiers",
+  "start": 60.531,
+  "end": 60.912,
+  "line": 19
+ },
+ {
+  "text": "insistent,",
+  "start": 61.012,
+  "end": 61.552,
+  "line": 19
+ },
+ {
+  "text": "et",
+  "start": 61.672,
+  "end": 61.732,
+  "line": 19
+ },
+ {
+  "text": "l'armée",
+  "start": 61.772,
+  "end": 62.132,
+  "line": 19
+ },
+ {
+  "text": "revient.",
+  "start": 62.232,
+  "end": 62.652,
+  "line": 19
+ },
+ {
+  "text": "Bonne",
+  "start": 62.872,
+  "end": 63.112,
+  "line": 20
+ },
+ {
+  "text": "nouvelle :",
+  "start": 63.172,
+  "end": 63.572,
+  "line": 20
+ },
+ {
+  "text": "le",
+  "start": 63.692,
+  "end": 63.752,
+  "line": 20
+ },
+ {
+  "text": "major",
+  "start": 63.812,
+  "end": 64.132,
+  "line": 20
+ },
+ {
+  "text": "annonce",
+  "start": 64.192,
+  "end": 64.552,
+  "line": 20
+ },
+ {
+  "text": "près",
+  "start": 64.592,
+  "end": 64.732,
+  "line": 20
+ },
+ {
+  "text": "de",
+  "start": 64.772,
+  "end": 64.832,
+  "line": 20
+ },
+ {
+  "text": "mille",
+  "start": 64.932,
+  "end": 65.112,
+  "line": 20
+ },
+ {
+  "text": "émeus",
+  "start": 65.152,
+  "end": 65.392,
+  "line": 20
+ },
+ {
+  "text": "abattus.",
+  "start": 65.452,
+  "end": 65.852,
+  "line": 20
+ },
+ {
+  "text": "Mauvaise",
+  "start": 66.072,
+  "end": 66.552,
+  "line": 21
+ },
+ {
+  "text": "nouvelle :",
+  "start": 66.592,
+  "end": 67.033,
+  "line": 21
+ },
+ {
+  "text": "il",
+  "start": 67.153,
+  "end": 67.233,
+  "line": 21
+ },
+ {
+  "text": "lui",
+  "start": 67.273,
+  "end": 67.373,
+  "line": 21
+ },
+ {
+  "text": "a",
+  "start": 67.413,
+  "end": 67.433,
+  "line": 21
+ },
+ {
+  "text": "fallu",
+  "start": 67.513,
+  "end": 67.713,
+  "line": 21
+ },
+ {
+  "text": "dix",
+  "start": 67.853,
+  "end": 68.013,
+  "line": 21
+ },
+ {
+  "text": "balles",
+  "start": 68.033,
+  "end": 68.273,
+  "line": 21
+ },
+ {
+  "text": "pour",
+  "start": 68.293,
+  "end": 68.433,
+  "line": 21
+ },
+ {
+  "text": "chacun.",
+  "start": 68.493,
+  "end": 68.833,
+  "line": 21
+ },
+ {
+  "text": "Les",
+  "start": 69.053,
+  "end": 69.173,
+  "line": 22
+ },
+ {
+  "text": "fermiers",
+  "start": 69.213,
+  "end": 69.633,
+  "line": 22
+ },
+ {
+  "text": "redemanderont",
+  "start": 69.673,
+  "end": 70.234,
+  "line": 22
+ },
+ {
+  "text": "l'armée",
+  "start": 70.274,
+  "end": 70.614,
+  "line": 22
+ },
+ {
+  "text": "trois",
+  "start": 70.674,
+  "end": 70.874,
+  "line": 22
+ },
+ {
+  "text": "fois.",
+  "start": 70.914,
+  "end": 71.114,
+  "line": 22
+ },
+ {
+  "text": "Le",
+  "start": 71.334,
+  "end": 71.414,
+  "line": 23
+ },
+ {
+  "text": "gouvernement",
+  "start": 71.474,
+  "end": 71.954,
+  "line": 23
+ },
+ {
+  "text": "a",
+  "start": 71.994,
+  "end": 72.014,
+  "line": 23
+ },
+ {
+  "text": "toujours",
+  "start": 72.094,
+  "end": 72.374,
+  "line": 23
+ },
+ {
+  "text": "refusé",
+  "start": 72.414,
+  "end": 72.754,
+  "line": 23
+ },
+ {
+  "text": "la",
+  "start": 72.814,
+  "end": 72.854,
+  "line": 23
+ },
+ {
+  "text": "revanche.",
+  "start": 72.914,
+  "end": 73.334,
+  "line": 23
+ }
+]

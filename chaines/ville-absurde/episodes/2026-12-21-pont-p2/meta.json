@@ -1,0 +1,25 @@
+{
+  "titre": "Le pont d'une seule fois — partie 2 (fin)",
+  "serie": "Le pont d'une seule fois",
+  "source": "essais/style-roblox/out/t4/pont2/pont-p2-v4.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Partie 2 (fin) ❄️☀️ Personne n'avait dit qu'il n'y avait qu'un seul pont… Et toi, tu traverserais pour qui ? 👇 #histoire #animation #roblox #partie2",
+  "couverture": {
+    "image_s": 63.37
+  },
+  "note": "v4 (20/12/2026), validée par Sacha le 20/12/2026. v4 = v3 + plan 8c refait (contrechamp depuis la fenêtre : caméra dans l'embrasure, devant l'ouverture, le pont au loin, sans parasols ; en v3 elle était prise dans l'avancée de façade et ne filmait qu'un mur) ; sortie prévue lundi 21/12 à 13 h. Corrections v3 d'après RETOURS.md : tremblement des têtes supprimé (couche vivante à poids continus au lieu d'un seuil sur l'angle du bras posé par IK, humeur constante par plan, IK sans seuil, rire et course adoucis, saccades de regard réduites ; sauts de tête mesurés sur la vidéo : 147 pics → 34, aucun dû à un tremblement) ; 8a : Léo et maman sur la berge, maman un pas derrière, main posée sur l'épaule de Léo, corps séparés (0,18 au plus près) ; 8b-9b : vraie fenêtre en alcôve, Léo derrière l'appui, avant-bras posés dessus, il se redresse sur place en poussant sur l'appui ; ponts qui coupaient les têtes : caméras recadrées (3a, 3b, 10a, 10e, 10f, 12a, 12c, 12d, 13b, 14a, 15c, 16b, 16c), aucun bord de pont dans une tête ; 15c-16c : étreinte refaite (corps qui se touchent sans se traverser, têtes au contact, bras croisés dans les dos, écharpe nouée autour des deux cous) ; 6a filmé de 3/4 face (bras qui cachait le visage), 18b recadré (tête coupée), 1a mains écartées. Couverture refaite (16b). Texte de couverture à ajouter dans l'appli : ELLE A ENFIN TRAVERSÉ. Sans musique (voix + bruitages).",
+  "rappel": true,
+  "duree_s": 77.4,
+  "publication": {
+    "buffer_post": "6b27f645c7a6e541bd465ddb",
+    "prevue": "2026-12-21T13:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-21-pont-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797781058/tiktok/ville-absurde/2026-12-21-pont-p2.mp4"
+    },
+    "statut": "programmée",
+    "notification": "2026-12-21T12:00:00+01:00"
+  },
+  "statut": "programmée"
+}

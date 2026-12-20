@@ -1,0 +1,251 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "vue depuis l'intérieur de la machine : billes, Kenji triomphe"
+ },
+ {
+  "id": "bacs",
+  "line": 0,
+  "word": "milliers",
+  "transition": "cut",
+  "action": "grue le long des bacs de billes, Kenji rit"
+ },
+ {
+  "id": "non",
+  "line": 0,
+  "word": "mais",
+  "transition": "cut",
+  "action": "l'employée fait non du doigt, Kenji au premier plan, « 0 ¥ »"
+ },
+ {
+  "id": "japon",
+  "line": 1,
+  "transition": "fade",
+  "action": "rue de nuit, un agent : jeux d'argent interdits"
+ },
+ {
+  "id": "sauf",
+  "line": 1,
+  "word": "sauf",
+  "transition": "cut",
+  "action": "affiche des courses puis kiosque de loterie"
+ },
+ {
+  "id": "divertissement",
+  "line": 2,
+  "transition": "fade",
+  "action": "la salle entière en plongée, foule de joueurs"
+ },
+ {
+  "id": "clin",
+  "line": 2,
+  "word": "C'est",
+  "transition": "cut",
+  "action": "clin d'œil de Kenji, carton DIVERTISSEMENT"
+ },
+ {
+  "id": "comptoir",
+  "line": 3,
+  "transition": "cut",
+  "action": "Kenji traverse l'allée avec ses bacs"
+ },
+ {
+  "id": "lot",
+  "line": 3,
+  "word": "donne",
+  "transition": "cut",
+  "action": "l'employée tend la plaque par-dessus le comptoir"
+ },
+ {
+  "id": "plaque",
+  "line": 3,
+  "word": "une",
+  "transition": "cut",
+  "action": "macro sur la plaque d'or"
+ },
+ {
+  "id": "legal",
+  "line": 4,
+  "transition": "cut",
+  "action": "Kenji perplexe, l'employée complice, 100 % LÉGAL"
+ },
+ {
+  "id": "sortie",
+  "line": 5,
+  "transition": "fade",
+  "action": "Kenji sort dans la rue aux néons"
+ },
+ {
+  "id": "coin",
+  "line": 5,
+  "word": "tourne",
+  "transition": "cut",
+  "action": "la fenêtre éclairée au premier plan, Kenji arrive"
+ },
+ {
+  "id": "toc",
+  "line": 5,
+  "word": "frappe",
+  "transition": "cut",
+  "action": "TOC TOC"
+ },
+ {
+  "id": "main",
+  "line": 6,
+  "transition": "cut",
+  "action": "macro : une main sort et prend la plaque"
+ },
+ {
+  "id": "rend",
+  "line": 6,
+  "word": "rend",
+  "transition": "cut",
+  "action": "la main ressort avec des billets"
+ },
+ {
+  "id": "separe",
+  "line": 7,
+  "transition": "cut",
+  "action": "grue : la salle et le guichet, deux commerces"
+ },
+ {
+  "id": "officiel",
+  "line": 7,
+  "word": "Officiellement",
+  "transition": "whip",
+  "action": "l'employée regarde ailleurs en sifflotant"
+ },
+ {
+  "id": "grossiste",
+  "line": 8,
+  "transition": "fade",
+  "action": "maquette : la plaque va du guichet au grossiste"
+ },
+ {
+  "id": "retour",
+  "line": 8,
+  "word": "qui",
+  "transition": "cut",
+  "action": "du grossiste à la salle"
+ },
+ {
+  "id": "boucle",
+  "line": 8,
+  "word": "Et",
+  "transition": "cut",
+  "action": "vue du dessus, la plaque tourne de plus en plus vite"
+ },
+ {
+  "id": "trois",
+  "line": 9,
+  "transition": "cut",
+  "action": "les trois maquettes sautent"
+ },
+ {
+  "id": "systeme",
+  "line": 9,
+  "word": "c'est",
+  "transition": "cut",
+  "action": "carton 3 BOUTIQUES"
+ },
+ {
+  "id": "fou",
+  "line": 10,
+  "transition": "fade",
+  "action": "Kenji réfléchit sous le lampadaire"
+ },
+ {
+  "id": "yakuzas",
+  "line": 11,
+  "transition": "fade",
+  "action": "Osaka après-guerre : yakuzas à la sortie de la salle"
+ },
+ {
+  "id": "rachat",
+  "line": 11,
+  "word": "rachat",
+  "transition": "cut",
+  "action": "le yakuza rachète le lot"
+ },
+ {
+  "id": "mizushima",
+  "line": 12,
+  "transition": "cut",
+  "action": "1961 : M. Mizushima, ancien policier"
+ },
+ {
+  "id": "parade",
+  "line": 12,
+  "word": "imagine",
+  "transition": "cut",
+  "action": "l'idée : ampoule"
+ },
+ {
+  "id": "veuves",
+  "line": 12,
+  "word": "confier",
+  "transition": "cut",
+  "action": "le guichet confié à l'association"
+ },
+ {
+  "id": "rates",
+  "line": 13,
+  "transition": "cut",
+  "action": "les yakuzas furieux devant le guichet"
+ },
+ {
+  "id": "carte",
+  "line": 13,
+  "word": "et",
+  "transition": "fade",
+  "action": "la carte du Japon s'allume depuis Osaka"
+ },
+ {
+  "id": "doc",
+  "line": 14,
+  "transition": "fade",
+  "action": "2015 : le document et le tampon"
+ },
+ {
+  "id": "fonctionnaire",
+  "line": 14,
+  "word": "qu'une",
+  "transition": "cut",
+  "action": "le fonctionnaire explique, PAS ILLÉGAL"
+ },
+ {
+  "id": "presse",
+  "line": 15,
+  "transition": "fade",
+  "action": "2014 : l'agent devant le guichet, Kenji derrière"
+ },
+ {
+  "id": "siffle",
+  "line": 15,
+  "word": "police",
+  "transition": "cut",
+  "action": "l'agent regarde ailleurs en sifflotant"
+ },
+ {
+  "id": "rien",
+  "line": 15,
+  "word": "ne",
+  "transition": "cut",
+  "action": "l'agent hausse les épaules, rouge"
+ },
+ {
+  "id": "fenetre",
+  "line": 16,
+  "transition": "fade",
+  "action": "la rue vide, la caméra s'approche de la fenêtre"
+ },
+ {
+  "id": "fin",
+  "line": 16,
+  "word": "sais",
+  "transition": "cut",
+  "action": "retour au cadrage de l'accroche (boucle)"
+ }
+]

@@ -1,0 +1,1400 @@
+[
+ {
+  "text": "En",
+  "start": 0.08,
+  "end": 0.18,
+  "line": 0
+ },
+ {
+  "text": "Angleterre,",
+  "start": 0.22,
+  "end": 0.78,
+  "line": 0
+ },
+ {
+  "text": "les",
+  "start": 0.9,
+  "end": 1.0,
+  "line": 0
+ },
+ {
+  "text": "voitures",
+  "start": 1.02,
+  "end": 1.34,
+  "line": 0
+ },
+ {
+  "text": "devaient",
+  "start": 1.36,
+  "end": 1.6,
+  "line": 0
+ },
+ {
+  "text": "suivre",
+  "start": 1.62,
+  "end": 1.821,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 1.861,
+  "end": 1.921,
+  "line": 0
+ },
+ {
+  "text": "piéton.",
+  "start": 1.921,
+  "end": 2.241,
+  "line": 0
+ },
+ {
+  "text": "Un",
+  "start": 2.461,
+  "end": 2.561,
+  "line": 1
+ },
+ {
+  "text": "homme",
+  "start": 2.601,
+  "end": 2.761,
+  "line": 1
+ },
+ {
+  "text": "à",
+  "start": 2.801,
+  "end": 2.821,
+  "line": 1
+ },
+ {
+  "text": "pied,",
+  "start": 2.901,
+  "end": 3.181,
+  "line": 1
+ },
+ {
+  "text": "un",
+  "start": 3.301,
+  "end": 3.381,
+  "line": 1
+ },
+ {
+  "text": "drapeau",
+  "start": 3.421,
+  "end": 3.801,
+  "line": 1
+ },
+ {
+  "text": "rouge",
+  "start": 3.901,
+  "end": 4.121,
+  "line": 1
+ },
+ {
+  "text": "à",
+  "start": 4.161,
+  "end": 4.181,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 4.221,
+  "end": 4.281,
+  "line": 1
+ },
+ {
+  "text": "main :",
+  "start": 4.341,
+  "end": 4.521,
+  "line": 1
+ },
+ {
+  "text": "c'était",
+  "start": 4.641,
+  "end": 5.042,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 5.082,
+  "end": 5.142,
+  "line": 1
+ },
+ {
+  "text": "loi.",
+  "start": 5.262,
+  "end": 5.502,
+  "line": 1
+ },
+ {
+  "text": "Tout",
+  "start": 5.722,
+  "end": 5.842,
+  "line": 2
+ },
+ {
+  "text": "commence",
+  "start": 5.862,
+  "end": 6.202,
+  "line": 2
+ },
+ {
+  "text": "en",
+  "start": 6.262,
+  "end": 6.302,
+  "line": 2
+ },
+ {
+  "text": "1865,",
+  "start": 6.302,
+  "end": 7.422,
+  "line": 2
+ },
+ {
+  "text": "avec",
+  "start": 7.542,
+  "end": 7.722,
+  "line": 2
+ },
+ {
+  "text": "les",
+  "start": 7.742,
+  "end": 7.822,
+  "line": 2
+ },
+ {
+  "text": "locomotives",
+  "start": 7.842,
+  "end": 8.342,
+  "line": 2
+ },
+ {
+  "text": "routières,",
+  "start": 8.362,
+  "end": 8.823,
+  "line": 2
+ },
+ {
+  "text": "des",
+  "start": 8.943,
+  "end": 9.043,
+  "line": 2
+ },
+ {
+  "text": "machines",
+  "start": 9.063,
+  "end": 9.423,
+  "line": 2
+ },
+ {
+  "text": "à",
+  "start": 9.443,
+  "end": 9.463,
+  "line": 2
+ },
+ {
+  "text": "vapeur",
+  "start": 9.503,
+  "end": 9.823,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 9.883,
+  "end": 9.943,
+  "line": 2
+ },
+ {
+  "text": "plusieurs",
+  "start": 10.003,
+  "end": 10.323,
+  "line": 2
+ },
+ {
+  "text": "tonnes.",
+  "start": 10.343,
+  "end": 10.623,
+  "line": 2
+ },
+ {
+  "text": "Mais",
+  "start": 10.843,
+  "end": 10.963,
+  "line": 3
+ },
+ {
+  "text": "sur",
+  "start": 11.003,
+  "end": 11.103,
+  "line": 3
+ },
+ {
+  "text": "la",
+  "start": 11.143,
+  "end": 11.203,
+  "line": 3
+ },
+ {
+  "text": "route,",
+  "start": 11.263,
+  "end": 11.483,
+  "line": 3
+ },
+ {
+  "text": "elles",
+  "start": 11.603,
+  "end": 11.743,
+  "line": 3
+ },
+ {
+  "text": "font",
+  "start": 11.763,
+  "end": 11.904,
+  "line": 3
+ },
+ {
+  "text": "peur",
+  "start": 11.924,
+  "end": 12.064,
+  "line": 3
+ },
+ {
+  "text": "aux",
+  "start": 12.104,
+  "end": 12.184,
+  "line": 3
+ },
+ {
+  "text": "chevaux.",
+  "start": 12.204,
+  "end": 12.504,
+  "line": 3
+ },
+ {
+  "text": "Donc",
+  "start": 12.724,
+  "end": 12.944,
+  "line": 4
+ },
+ {
+  "text": "le",
+  "start": 13.004,
+  "end": 13.064,
+  "line": 4
+ },
+ {
+  "text": "Parlement",
+  "start": 13.124,
+  "end": 13.544,
+  "line": 4
+ },
+ {
+  "text": "vote",
+  "start": 13.624,
+  "end": 13.824,
+  "line": 4
+ },
+ {
+  "text": "une",
+  "start": 13.864,
+  "end": 13.984,
+  "line": 4
+ },
+ {
+  "text": "loi :",
+  "start": 14.024,
+  "end": 14.204,
+  "line": 4
+ },
+ {
+  "text": "six",
+  "start": 14.324,
+  "end": 14.484,
+  "line": 4
+ },
+ {
+  "text": "kilomètres",
+  "start": 14.504,
+  "end": 14.984,
+  "line": 4
+ },
+ {
+  "text": "à",
+  "start": 14.984,
+  "end": 15.004,
+  "line": 4
+ },
+ {
+  "text": "l'heure",
+  "start": 15.044,
+  "end": 15.205,
+  "line": 4
+ },
+ {
+  "text": "à",
+  "start": 15.225,
+  "end": 15.245,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 15.285,
+  "end": 15.325,
+  "line": 4
+ },
+ {
+  "text": "campagne,",
+  "start": 15.385,
+  "end": 15.845,
+  "line": 4
+ },
+ {
+  "text": "trois",
+  "start": 15.965,
+  "end": 16.245,
+  "line": 4
+ },
+ {
+  "text": "en",
+  "start": 16.305,
+  "end": 16.365,
+  "line": 4
+ },
+ {
+  "text": "ville.",
+  "start": 16.405,
+  "end": 16.665,
+  "line": 4
+ },
+ {
+  "text": "Et",
+  "start": 16.885,
+  "end": 16.945,
+  "line": 5
+ },
+ {
+  "text": "trois",
+  "start": 17.005,
+  "end": 17.285,
+  "line": 5
+ },
+ {
+  "text": "hommes",
+  "start": 17.325,
+  "end": 17.525,
+  "line": 5
+ },
+ {
+  "text": "pour",
+  "start": 17.525,
+  "end": 17.645,
+  "line": 5
+ },
+ {
+  "text": "conduire :",
+  "start": 17.685,
+  "end": 18.185,
+  "line": 5
+ },
+ {
+  "text": "deux",
+  "start": 18.305,
+  "end": 18.506,
+  "line": 5
+ },
+ {
+  "text": "à",
+  "start": 18.566,
+  "end": 18.586,
+  "line": 5
+ },
+ {
+  "text": "bord,",
+  "start": 18.646,
+  "end": 18.946,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 19.066,
+  "end": 19.166,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 19.366,
+  "end": 19.466,
+  "line": 5
+ },
+ {
+  "text": "à",
+  "start": 19.546,
+  "end": 19.566,
+  "line": 5
+ },
+ {
+  "text": "pied,",
+  "start": 19.646,
+  "end": 19.906,
+  "line": 5
+ },
+ {
+  "text": "cinquante-cinq",
+  "start": 20.026,
+  "end": 20.566,
+  "line": 5
+ },
+ {
+  "text": "mètres",
+  "start": 20.626,
+  "end": 20.866,
+  "line": 5
+ },
+ {
+  "text": "devant,",
+  "start": 20.886,
+  "end": 21.186,
+  "line": 5
+ },
+ {
+  "text": "avec",
+  "start": 21.306,
+  "end": 21.526,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 21.566,
+  "end": 21.646,
+  "line": 5
+ },
+ {
+  "text": "drapeau",
+  "start": 21.667,
+  "end": 21.947,
+  "line": 5
+ },
+ {
+  "text": "rouge.",
+  "start": 22.027,
+  "end": 22.327,
+  "line": 5
+ },
+ {
+  "text": "Interdit",
+  "start": 22.547,
+  "end": 22.987,
+  "line": 6
+ },
+ {
+  "text": "même",
+  "start": 23.007,
+  "end": 23.147,
+  "line": 6
+ },
+ {
+  "text": "de",
+  "start": 23.167,
+  "end": 23.207,
+  "line": 6
+ },
+ {
+  "text": "siffler,",
+  "start": 23.287,
+  "end": 23.667,
+  "line": 6
+ },
+ {
+  "text": "pour",
+  "start": 23.787,
+  "end": 23.907,
+  "line": 6
+ },
+ {
+  "text": "ne",
+  "start": 23.947,
+  "end": 24.027,
+  "line": 6
+ },
+ {
+  "text": "pas",
+  "start": 24.087,
+  "end": 24.227,
+  "line": 6
+ },
+ {
+  "text": "effrayer",
+  "start": 24.267,
+  "end": 24.607,
+  "line": 6
+ },
+ {
+  "text": "les",
+  "start": 24.627,
+  "end": 24.707,
+  "line": 6
+ },
+ {
+  "text": "chevaux.",
+  "start": 24.747,
+  "end": 25.067,
+  "line": 6
+ },
+ {
+  "text": "En",
+  "start": 25.287,
+  "end": 25.387,
+  "line": 7
+ },
+ {
+  "text": "1878,",
+  "start": 25.487,
+  "end": 26.827,
+  "line": 7
+ },
+ {
+  "text": "bonne",
+  "start": 26.947,
+  "end": 27.127,
+  "line": 7
+ },
+ {
+  "text": "nouvelle :",
+  "start": 27.147,
+  "end": 27.507,
+  "line": 7
+ },
+ {
+  "text": "le",
+  "start": 27.627,
+  "end": 27.687,
+  "line": 7
+ },
+ {
+  "text": "drapeau",
+  "start": 27.747,
+  "end": 28.107,
+  "line": 7
+ },
+ {
+  "text": "n'est",
+  "start": 28.167,
+  "end": 28.307,
+  "line": 7
+ },
+ {
+  "text": "plus",
+  "start": 28.327,
+  "end": 28.507,
+  "line": 7
+ },
+ {
+  "text": "obligatoire.",
+  "start": 28.568,
+  "end": 29.208,
+  "line": 7
+ },
+ {
+  "text": "Mauvaise",
+  "start": 29.428,
+  "end": 29.808,
+  "line": 8
+ },
+ {
+  "text": "nouvelle :",
+  "start": 29.828,
+  "end": 30.228,
+  "line": 8
+ },
+ {
+  "text": "le",
+  "start": 30.348,
+  "end": 30.428,
+  "line": 8
+ },
+ {
+  "text": "piéton,",
+  "start": 30.508,
+  "end": 30.948,
+  "line": 8
+ },
+ {
+  "text": "lui,",
+  "start": 31.068,
+  "end": 31.208,
+  "line": 8
+ },
+ {
+  "text": "marche",
+  "start": 31.328,
+  "end": 31.609,
+  "line": 8
+ },
+ {
+  "text": "toujours",
+  "start": 31.629,
+  "end": 31.929,
+  "line": 8
+ },
+ {
+  "text": "devant.",
+  "start": 31.949,
+  "end": 32.229,
+  "line": 8
+ },
+ {
+  "text": "Sauf",
+  "start": 32.449,
+  "end": 32.689,
+  "line": 9
+ },
+ {
+  "text": "que",
+  "start": 32.769,
+  "end": 32.829,
+  "line": 9
+ },
+ {
+  "text": "dans",
+  "start": 32.869,
+  "end": 32.989,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 32.989,
+  "end": 33.109,
+  "line": 9
+ },
+ {
+  "text": "années",
+  "start": 33.129,
+  "end": 33.369,
+  "line": 9
+ },
+ {
+  "text": "1890,",
+  "start": 33.369,
+  "end": 34.409,
+  "line": 9
+ },
+ {
+  "text": "arrivent",
+  "start": 34.529,
+  "end": 34.87,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 34.87,
+  "end": 34.95,
+  "line": 9
+ },
+ {
+  "text": "premières",
+  "start": 34.97,
+  "end": 35.33,
+  "line": 9
+ },
+ {
+  "text": "voitures",
+  "start": 35.35,
+  "end": 35.69,
+  "line": 9
+ },
+ {
+  "text": "à",
+  "start": 35.71,
+  "end": 35.75,
+  "line": 9
+ },
+ {
+  "text": "essence.",
+  "start": 35.79,
+  "end": 36.23,
+  "line": 9
+ },
+ {
+  "text": "En",
+  "start": 36.45,
+  "end": 36.51,
+  "line": 10
+ },
+ {
+  "text": "fait,",
+  "start": 36.55,
+  "end": 36.75,
+  "line": 10
+ },
+ {
+  "text": "pour",
+  "start": 36.87,
+  "end": 37.01,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 37.05,
+  "end": 37.11,
+  "line": 10
+ },
+ {
+  "text": "loi,",
+  "start": 37.17,
+  "end": 37.31,
+  "line": 10
+ },
+ {
+  "text": "une",
+  "start": 37.43,
+  "end": 37.55,
+  "line": 10
+ },
+ {
+  "text": "petite",
+  "start": 37.59,
+  "end": 37.85,
+  "line": 10
+ },
+ {
+  "text": "voiture",
+  "start": 37.87,
+  "end": 38.251,
+  "line": 10
+ },
+ {
+  "text": "est",
+  "start": 38.291,
+  "end": 38.371,
+  "line": 10
+ },
+ {
+  "text": "une",
+  "start": 38.411,
+  "end": 38.511,
+  "line": 10
+ },
+ {
+  "text": "locomotive",
+  "start": 38.531,
+  "end": 39.031,
+  "line": 10
+ },
+ {
+  "text": "comme",
+  "start": 39.071,
+  "end": 39.211,
+  "line": 10
+ },
+ {
+  "text": "les",
+  "start": 39.231,
+  "end": 39.351,
+  "line": 10
+ },
+ {
+  "text": "autres.",
+  "start": 39.391,
+  "end": 39.631,
+  "line": 10
+ },
+ {
+  "text": "C'est",
+  "start": 39.851,
+  "end": 40.031,
+  "line": 11
+ },
+ {
+  "text": "comme",
+  "start": 40.051,
+  "end": 40.251,
+  "line": 11
+ },
+ {
+  "text": "exiger",
+  "start": 40.351,
+  "end": 40.831,
+  "line": 11
+ },
+ {
+  "text": "le",
+  "start": 40.851,
+  "end": 40.911,
+  "line": 11
+ },
+ {
+  "text": "permis",
+  "start": 41.011,
+  "end": 41.351,
+  "line": 11
+ },
+ {
+  "text": "poids",
+  "start": 41.431,
+  "end": 41.692,
+  "line": 11
+ },
+ {
+  "text": "lourd",
+  "start": 41.752,
+  "end": 42.012,
+  "line": 11
+ },
+ {
+  "text": "pour",
+  "start": 42.052,
+  "end": 42.172,
+  "line": 11
+ },
+ {
+  "text": "une",
+  "start": 42.232,
+  "end": 42.352,
+  "line": 11
+ },
+ {
+  "text": "trottinette.",
+  "start": 42.372,
+  "end": 42.912,
+  "line": 11
+ },
+ {
+  "text": "Janvier",
+  "start": 43.132,
+  "end": 43.532,
+  "line": 12
+ },
+ {
+  "text": "1896,",
+  "start": 43.612,
+  "end": 44.892,
+  "line": 12
+ },
+ {
+  "text": "dans",
+  "start": 45.012,
+  "end": 45.153,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 45.173,
+  "end": 45.233,
+  "line": 12
+ },
+ {
+  "text": "Kent :",
+  "start": 45.293,
+  "end": 45.553,
+  "line": 12
+ },
+ {
+  "text": "Walter",
+  "start": 45.673,
+  "end": 46.013,
+  "line": 12
+ },
+ {
+  "text": "Arnold",
+  "start": 46.073,
+  "end": 46.433,
+  "line": 12
+ },
+ {
+  "text": "roule",
+  "start": 46.613,
+  "end": 46.793,
+  "line": 12
+ },
+ {
+  "text": "à",
+  "start": 46.853,
+  "end": 46.873,
+  "line": 12
+ },
+ {
+  "text": "treize",
+  "start": 46.933,
+  "end": 47.173,
+  "line": 12
+ },
+ {
+  "text": "kilomètres",
+  "start": 47.193,
+  "end": 47.633,
+  "line": 12
+ },
+ {
+  "text": "à",
+  "start": 47.653,
+  "end": 47.673,
+  "line": 12
+ },
+ {
+  "text": "l'heure,",
+  "start": 47.733,
+  "end": 47.993,
+  "line": 12
+ },
+ {
+  "text": "sans",
+  "start": 48.113,
+  "end": 48.273,
+  "line": 12
+ },
+ {
+  "text": "personne",
+  "start": 48.273,
+  "end": 48.593,
+  "line": 12
+ },
+ {
+  "text": "devant.",
+  "start": 48.633,
+  "end": 48.874,
+  "line": 12
+ },
+ {
+  "text": "Un",
+  "start": 49.094,
+  "end": 49.194,
+  "line": 13
+ },
+ {
+  "text": "policier",
+  "start": 49.234,
+  "end": 49.634,
+  "line": 13
+ },
+ {
+  "text": "le",
+  "start": 49.654,
+  "end": 49.714,
+  "line": 13
+ },
+ {
+  "text": "poursuit",
+  "start": 49.754,
+  "end": 50.094,
+  "line": 13
+ },
+ {
+  "text": "à",
+  "start": 50.114,
+  "end": 50.134,
+  "line": 13
+ },
+ {
+  "text": "vélo",
+  "start": 50.174,
+  "end": 50.394,
+  "line": 13
+ },
+ {
+  "text": "pendant",
+  "start": 50.474,
+  "end": 50.754,
+  "line": 13
+ },
+ {
+  "text": "huit",
+  "start": 50.794,
+  "end": 50.914,
+  "line": 13
+ },
+ {
+  "text": "kilomètres,",
+  "start": 50.934,
+  "end": 51.474,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 51.594,
+  "end": 51.674,
+  "line": 13
+ },
+ {
+  "text": "finit",
+  "start": 51.714,
+  "end": 52.014,
+  "line": 13
+ },
+ {
+  "text": "par",
+  "start": 52.054,
+  "end": 52.174,
+  "line": 13
+ },
+ {
+  "text": "le",
+  "start": 52.214,
+  "end": 52.274,
+  "line": 13
+ },
+ {
+  "text": "rattraper.",
+  "start": 52.294,
+  "end": 52.735,
+  "line": 13
+ },
+ {
+  "text": "Amende",
+  "start": 52.955,
+  "end": 53.355,
+  "line": 14
+ },
+ {
+  "text": "pour",
+  "start": 53.395,
+  "end": 53.515,
+  "line": 14
+ },
+ {
+  "text": "excès",
+  "start": 53.555,
+  "end": 53.815,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 53.835,
+  "end": 53.895,
+  "line": 14
+ },
+ {
+  "text": "vitesse :",
+  "start": 53.915,
+  "end": 54.395,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 54.515,
+  "end": 54.615,
+  "line": 14
+ },
+ {
+  "text": "shilling.",
+  "start": 54.695,
+  "end": 55.095,
+  "line": 14
+ },
+ {
+  "text": "Mais",
+  "start": 55.315,
+  "end": 55.435,
+  "line": 15
+ },
+ {
+  "text": "les",
+  "start": 55.435,
+  "end": 55.535,
+  "line": 15
+ },
+ {
+  "text": "constructeurs",
+  "start": 55.535,
+  "end": 56.076,
+  "line": 15
+ },
+ {
+  "text": "font",
+  "start": 56.096,
+  "end": 56.236,
+  "line": 15
+ },
+ {
+  "text": "pression,",
+  "start": 56.256,
+  "end": 56.636,
+  "line": 15
+ },
+ {
+  "text": "et",
+  "start": 56.756,
+  "end": 56.816,
+  "line": 15
+ },
+ {
+  "text": "en",
+  "start": 56.876,
+  "end": 56.936,
+  "line": 15
+ },
+ {
+  "text": "novembre,",
+  "start": 56.976,
+  "end": 57.436,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 57.556,
+  "end": 57.636,
+  "line": 15
+ },
+ {
+  "text": "loi",
+  "start": 57.696,
+  "end": 57.876,
+  "line": 15
+ },
+ {
+  "text": "change",
+  "start": 58.036,
+  "end": 58.316,
+  "line": 15
+ },
+ {
+  "text": "enfin.",
+  "start": 58.416,
+  "end": 58.716,
+  "line": 15
+ },
+ {
+  "text": "Plus",
+  "start": 58.936,
+  "end": 59.156,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 59.176,
+  "end": 59.256,
+  "line": 16
+ },
+ {
+  "text": "piéton,",
+  "start": 59.336,
+  "end": 59.736,
+  "line": 16
+ },
+ {
+  "text": "et",
+  "start": 59.856,
+  "end": 59.936,
+  "line": 16
+ },
+ {
+  "text": "la",
+  "start": 59.956,
+  "end": 60.016,
+  "line": 16
+ },
+ {
+  "text": "vitesse",
+  "start": 60.076,
+  "end": 60.476,
+  "line": 16
+ },
+ {
+  "text": "limite",
+  "start": 60.536,
+  "end": 60.876,
+  "line": 16
+ },
+ {
+  "text": "plus",
+  "start": 60.936,
+  "end": 61.136,
+  "line": 16
+ },
+ {
+  "text": "que",
+  "start": 61.196,
+  "end": 61.276,
+  "line": 16
+ },
+ {
+  "text": "triplée.",
+  "start": 61.316,
+  "end": 61.696,
+  "line": 16
+ },
+ {
+  "text": "Pour",
+  "start": 61.916,
+  "end": 62.036,
+  "line": 17
+ },
+ {
+  "text": "fêter",
+  "start": 62.096,
+  "end": 62.377,
+  "line": 17
+ },
+ {
+  "text": "ça,",
+  "start": 62.437,
+  "end": 62.537,
+  "line": 17
+ },
+ {
+  "text": "trente-trois",
+  "start": 62.657,
+  "end": 63.177,
+  "line": 17
+ },
+ {
+  "text": "automobilistes",
+  "start": 63.257,
+  "end": 63.957,
+  "line": 17
+ },
+ {
+  "text": "partent",
+  "start": 64.057,
+  "end": 64.357,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 64.377,
+  "end": 64.417,
+  "line": 17
+ },
+ {
+  "text": "Londres",
+  "start": 64.477,
+  "end": 64.777,
+  "line": 17
+ },
+ {
+  "text": "pour",
+  "start": 64.817,
+  "end": 64.937,
+  "line": 17
+ },
+ {
+  "text": "Brighton.",
+  "start": 64.977,
+  "end": 65.417,
+  "line": 17
+ },
+ {
+  "text": "Seulement",
+  "start": 65.637,
+  "end": 65.998,
+  "line": 18
+ },
+ {
+  "text": "dix-sept",
+  "start": 66.098,
+  "end": 66.538,
+  "line": 18
+ },
+ {
+  "text": "arrivent",
+  "start": 66.678,
+  "end": 66.998,
+  "line": 18
+ },
+ {
+  "text": "au",
+  "start": 67.058,
+  "end": 67.098,
+  "line": 18
+ },
+ {
+  "text": "bout.",
+  "start": 67.138,
+  "end": 67.278,
+  "line": 18
+ },
+ {
+  "text": "Mais",
+  "start": 67.498,
+  "end": 67.638,
+  "line": 19
+ },
+ {
+  "text": "avant",
+  "start": 67.658,
+  "end": 67.838,
+  "line": 19
+ },
+ {
+  "text": "le",
+  "start": 67.858,
+  "end": 67.918,
+  "line": 19
+ },
+ {
+  "text": "départ,",
+  "start": 67.938,
+  "end": 68.358,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 68.478,
+  "end": 68.558,
+  "line": 19
+ },
+ {
+  "text": "lord",
+  "start": 68.598,
+  "end": 68.818,
+  "line": 19
+ },
+ {
+  "text": "avait",
+  "start": 68.878,
+  "end": 69.038,
+  "line": 19
+ },
+ {
+  "text": "pris",
+  "start": 69.058,
+  "end": 69.219,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 69.259,
+  "end": 69.319,
+  "line": 19
+ },
+ {
+  "text": "drapeau",
+  "start": 69.339,
+  "end": 69.719,
+  "line": 19
+ },
+ {
+  "text": "rouge,",
+  "start": 69.799,
+  "end": 70.139,
+  "line": 19
+ },
+ {
+  "text": "et",
+  "start": 70.259,
+  "end": 70.319,
+  "line": 19
+ },
+ {
+  "text": "l'avait",
+  "start": 70.339,
+  "end": 70.599,
+  "line": 19
+ },
+ {
+  "text": "déchiré",
+  "start": 70.659,
+  "end": 71.119,
+  "line": 19
+ },
+ {
+  "text": "en",
+  "start": 71.219,
+  "end": 71.279,
+  "line": 19
+ },
+ {
+  "text": "deux.",
+  "start": 71.319,
+  "end": 71.479,
+  "line": 19
+ }
+]

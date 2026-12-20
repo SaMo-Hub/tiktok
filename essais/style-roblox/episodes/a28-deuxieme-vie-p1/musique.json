@@ -1,0 +1,600 @@
+{
+ "duree_s": 109.216,
+ "tonalite": "ré mineur",
+ "tempo": 96,
+ "graine": 28,
+ "sous_voix_lu": 21.5,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 109.216,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.0,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.4,
+   "gain_db": -14
+  },
+  {
+   "t_s": 0.05,
+   "type": "ombre",
+   "duree_s": 2.2,
+   "gain_db": -14
+  },
+  {
+   "t_s": 1.006,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -12
+  },
+  {
+   "t_s": 1.397,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -10
+  },
+  {
+   "t_s": 2.665,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 2.765,
+   "type": "impact",
+   "gain_db": -2
+  },
+  {
+   "t_s": 2.785,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -8
+  },
+  {
+   "t_s": 3.265,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 3.865,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 3.71,
+   "type": "chute",
+   "gain_db": -6
+  },
+  {
+   "t_s": 3.81,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.2,
+   "gain_db": -8
+  },
+  {
+   "t_s": 4.021,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -12
+  },
+  {
+   "t_s": 5.783,
+   "type": "pieces",
+   "n": 2,
+   "gain_db": -8
+  },
+  {
+   "t_s": 7.231,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -14
+  },
+  {
+   "t_s": 7.281,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -9
+  },
+  {
+   "t_s": 9.097,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -14
+  },
+  {
+   "t_s": 11.497,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.4,
+   "gain_db": -13
+  },
+  {
+   "t_s": 12.739,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -10
+  },
+  {
+   "t_s": 13.77,
+   "type": "ding",
+   "hz": 1175,
+   "gain_db": -8
+  },
+  {
+   "t_s": 13.81,
+   "type": "ombre",
+   "duree_s": 1.0,
+   "gain_db": -12
+  },
+  {
+   "t_s": 15.466,
+   "type": "roche",
+   "duree_s": 0.5,
+   "gain_db": -10
+  },
+  {
+   "t_s": 15.716,
+   "type": "impact",
+   "gain_db": -12
+  },
+  {
+   "t_s": 16.016,
+   "type": "impact",
+   "gain_db": -12
+  },
+  {
+   "t_s": 16.316,
+   "type": "impact",
+   "gain_db": -12
+  },
+  {
+   "t_s": 15.878,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -8
+  },
+  {
+   "t_s": 16.86,
+   "type": "pieces",
+   "n": 4,
+   "gain_db": -4
+  },
+  {
+   "t_s": 17.658,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -6
+  },
+  {
+   "t_s": 17.718,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 1.4,
+   "gain_db": -14
+  },
+  {
+   "t_s": 18.871,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 18.891,
+   "type": "gong",
+   "gain_db": -14
+  },
+  {
+   "t_s": 19.918,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rires-village-v10.wav",
+   "duree_s": 1.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 22.718,
+   "type": "roche",
+   "duree_s": 0.5,
+   "gain_db": -8
+  },
+  {
+   "t_s": 23.018,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 23.468,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 23.769,
+   "type": "forge",
+   "gain_db": -10
+  },
+  {
+   "t_s": 24.18,
+   "type": "foudre",
+   "duree_s": 1.4,
+   "gain_db": -12
+  },
+  {
+   "t_s": 25.582,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -8
+  },
+  {
+   "t_s": 30.218,
+   "type": "boing",
+   "gain_db": -8
+  },
+  {
+   "t_s": 30.368,
+   "type": "chute",
+   "gain_db": -8
+  },
+  {
+   "t_s": 33.509,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -12
+  },
+  {
+   "t_s": 35.276,
+   "type": "pieces",
+   "n": 1,
+   "gain_db": -14
+  },
+  {
+   "t_s": 36.187,
+   "type": "ombre",
+   "duree_s": 1.4,
+   "gain_db": -12
+  },
+  {
+   "t_s": 39.546,
+   "type": "ding",
+   "hz": 1175,
+   "gain_db": -12
+  },
+  {
+   "t_s": 40.327,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 3.0,
+   "gain_db": -12
+  },
+  {
+   "t_s": 42.053,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 1.2,
+   "gain_db": -16
+  },
+  {
+   "t_s": 44.906,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -6
+  },
+  {
+   "t_s": 45.319,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 2.2,
+   "gain_db": -6
+  },
+  {
+   "t_s": 46.072,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 48.003,
+   "type": "forge",
+   "gain_db": -12
+  },
+  {
+   "t_s": 48.103,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -8
+  },
+  {
+   "t_s": 51.188,
+   "type": "ding",
+   "hz": 880,
+   "gain_db": -7
+  },
+  {
+   "t_s": 51.268,
+   "type": "extinction",
+   "gain_db": -8
+  },
+  {
+   "t_s": 53.936,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rires-foule-v10-a.wav",
+   "duree_s": 1.8,
+   "gain_db": -6
+  },
+  {
+   "t_s": 54.96,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 55.44,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 55.46,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rires-foule-v10-b.wav",
+   "duree_s": 1.6,
+   "gain_db": -5
+  },
+  {
+   "t_s": 59.896,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -9
+  },
+  {
+   "t_s": 61.717,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.4,
+   "gain_db": -11
+  },
+  {
+   "t_s": 63.153,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.2,
+   "gain_db": -16
+  },
+  {
+   "t_s": 64.537,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 64.737,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 1.2,
+   "gain_db": -8
+  },
+  {
+   "t_s": 66.431,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rire-come-v10.wav",
+   "gain_db": -4
+  },
+  {
+   "t_s": 65.983,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rires-foule-v10-c.wav",
+   "duree_s": 1.6,
+   "gain_db": -8
+  },
+  {
+   "t_s": 67.441,
+   "type": "claps",
+   "n": 2,
+   "pas_s": 0.3,
+   "gain_db": -16
+  },
+  {
+   "t_s": 73.996,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -12
+  },
+  {
+   "t_s": 74.046,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 74.613,
+   "type": "forge",
+   "gain_db": -12
+  },
+  {
+   "t_s": 74.983,
+   "type": "whoosh",
+   "gain_db": -3
+  },
+  {
+   "t_s": 75.673,
+   "type": "impact",
+   "gain_db": -2
+  },
+  {
+   "t_s": 75.693,
+   "type": "roche",
+   "duree_s": 0.8,
+   "gain_db": -6
+  },
+  {
+   "t_s": 78.383,
+   "type": "whoosh",
+   "sens": "gauche",
+   "gain_db": -14
+  },
+  {
+   "t_s": 78.783,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 78.703,
+   "type": "forge",
+   "gain_db": -14
+  },
+  {
+   "t_s": 79.073,
+   "type": "whoosh",
+   "gain_db": -3
+  },
+  {
+   "t_s": 79.603,
+   "type": "impact",
+   "gain_db": -2
+  },
+  {
+   "t_s": 79.623,
+   "type": "roche",
+   "duree_s": 0.8,
+   "gain_db": -6
+  },
+  {
+   "t_s": 80.284,
+   "type": "ombre",
+   "duree_s": 0.9,
+   "gain_db": -14
+  },
+  {
+   "t_s": 81.495,
+   "type": "raclement",
+   "duree_s": 0.25,
+   "gain_db": -8
+  },
+  {
+   "t_s": 81.545,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.8,
+   "gain_db": -14
+  },
+  {
+   "t_s": 82.917,
+   "type": "whoosh",
+   "gain_db": -2
+  },
+  {
+   "t_s": 83.097,
+   "type": "impact",
+   "gain_db": 0
+  },
+  {
+   "t_s": 83.117,
+   "type": "bois",
+   "gain_db": -6
+  },
+  {
+   "t_s": 83.417,
+   "type": "eau",
+   "duree_s": 1.6,
+   "gain_db": -2
+  },
+  {
+   "t_s": 83.467,
+   "type": "chute",
+   "gain_db": -8
+  },
+  {
+   "t_s": 84.317,
+   "type": "toux",
+   "n": 3,
+   "gain_db": -8
+  },
+  {
+   "t_s": 85.612,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rires-foule-v10-a.wav",
+   "duree_s": 1.4,
+   "gain_db": -8
+  },
+  {
+   "t_s": 87.429,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -5
+  },
+  {
+   "t_s": 87.489,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 1.5,
+   "gain_db": -12
+  },
+  {
+   "t_s": 88.374,
+   "type": "ding",
+   "hz": 880,
+   "gain_db": -8
+  },
+  {
+   "t_s": 88.464,
+   "type": "extinction",
+   "gain_db": -10
+  },
+  {
+   "t_s": 90.751,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 3.0,
+   "gain_db": -4
+  },
+  {
+   "t_s": 93.804,
+   "type": "ombre",
+   "duree_s": 2.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 94.817,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -14
+  },
+  {
+   "t_s": 93.351,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 2.4,
+   "gain_db": -15
+  },
+  {
+   "t_s": 96.646,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -8
+  },
+  {
+   "t_s": 98.151,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.2,
+   "gain_db": -16
+  },
+  {
+   "t_s": 99.1,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -12
+  },
+  {
+   "t_s": 103.204,
+   "type": "ombre",
+   "duree_s": 2.4,
+   "gain_db": -9
+  },
+  {
+   "t_s": 108.489,
+   "type": "impact",
+   "gain_db": -6
+  }
+ ]
+}

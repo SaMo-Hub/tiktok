@@ -1,0 +1,240 @@
+{
+ "titre": "Dans mon monde, un tueur signe chacun de ses crimes d'un smiley rouge (partie 1).",
+ "serie": "Dans mon monde…",
+ "oeuvre": "Le Mentaliste, jamais nommé",
+ "version": "v1 (26/11/2026) : adaptation française presque mot pour mot du script de cyro7223 (Instagram DfnGfRioISC), choix de Sacha. Retouches : faux noms remplacés par les signes (tueur au smiley rouge, cheffe brune, interrogateur qui ne sourit jamais, grand costaud qui mange, rousse de l'informatique), thé du héros, « bureau des enquêtes », piège des suspects rendu logique.",
+ "personnages": {
+  "heros": "notre héros récurrent (cheveux roses, Tech Fleece noir) + gilet de costume gris, tasse de thé",
+  "cheffe": "la cheffe d'équipe : petite, cheveux bruns, veste sombre, badge à la ceinture",
+  "cho": "l'interrogateur : cheveux noirs courts, costume noir, visage impassible",
+  "rigsby": "le grand costaud : brun, chemise, toujours un sandwich",
+  "vanpelt": "la rousse de l'informatique : longs cheveux roux, chemisier",
+  "tueur": "jamais vu : seulement le smiley rouge et les messages",
+  "suspects": "trois suspects (un qui transpire)"
+ },
+ "affichage": {},
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, un mystérieux tueur en série fait des victimes depuis des années."
+  ],
+  [
+   "heros",
+   "Mais il ne laisse pas que des corps derrière lui.",
+   0.1
+  ],
+  [
+   "heros",
+   "Sur chaque scène de crime, il y a le même smiley rouge, peint sur le mur.",
+   0.2
+  ],
+  [
+   "heros",
+   "La police a cherché partout, mais personne ne sait qui il est vraiment.",
+   0.1
+  ],
+  [
+   "heros",
+   "Et le pire ?",
+   0.1
+  ],
+  [
+   "heros",
+   "Il a toujours l'air de savoir quand la police se rapproche.",
+   0.3
+  ],
+  [
+   "heros",
+   "Moi, je ne suis pas un détective comme les autres.",
+   0.1
+  ],
+  [
+   "heros",
+   "Je lis dans les gens comme dans un livre ouvert."
+  ],
+  [
+   "heros",
+   "Je remarque les petits détails que tout le monde ignore, et je sais quand quelqu'un ment rien qu'en le regardant dans les yeux.",
+   0.1
+  ],
+  [
+   "heros",
+   "Je n'ai pas d'arme, et je n'ai pas besoin de gadgets."
+  ],
+  [
+   "heros",
+   "Mon cerveau, c'est ma plus grande arme.",
+   0.3
+  ],
+  [
+   "heros",
+   "Un après-midi, je buvais mon thé quand j'ai vu un flash info à la télé."
+  ],
+  [
+   "heros",
+   "Le tueur avait encore frappé, et cette fois, il avait laissé un message à la police.",
+   0.15
+  ],
+  [
+   "tueur",
+   "Vous ne m'attraperez jamais.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai ri, et j'ai dit : défi accepté.",
+   0.3
+  ],
+  [
+   "heros",
+   "Le lendemain matin, je suis entré au bureau des enquêtes et je me suis présenté à la cheffe d'équipe, une petite brune très sérieuse.",
+   0.1
+  ],
+  [
+   "heros",
+   "J'ai aussi rencontré l'interrogateur qui ne sourit jamais, le grand costaud toujours en train de manger, et la rousse de l'informatique.",
+   0.15
+  ],
+  [
+   "cheffe",
+   "Tu crois que tu peux l'attraper ?",
+   0.1
+  ],
+  [
+   "heros",
+   "J'ai répondu : non, je sais que je peux.",
+   0.15
+  ],
+  [
+   "heros",
+   "Ça ne l'a pas impressionnée, mais elle m'a laissé une chance de le prouver.",
+   0.3
+  ],
+  [
+   "heros",
+   "On est arrivés sur la dernière scène de crime, où toute l'équipe cherchait des indices."
+  ],
+  [
+   "heros",
+   "Tout le monde regardait les empreintes, mais moi, j'ai remarqué une petite tache de café sur le bureau de la victime.",
+   0.1
+  ],
+  [
+   "heros",
+   "La tasse avait été posée du mauvais côté, et il y avait une trace toute fraîche en dessous.",
+   0.15
+  ],
+  [
+   "heros",
+   "J'ai regardé autour de moi et j'ai dit : le tueur n'était pas là pour l'argent."
+  ],
+  [
+   "heros",
+   "Il cherchait quelque chose.",
+   0.15
+  ],
+  [
+   "cheffe",
+   "Qu'est-ce qui te rend si sûr ?",
+   0.1
+  ],
+  [
+   "heros",
+   "J'ai montré un tiroir vide : parce que quelqu'un a pris un document, mais a laissé tout ce qui avait de la valeur.",
+   0.3
+  ],
+  [
+   "heros",
+   "La rousse a fouillé l'ordinateur de la victime et a trouvé trois personnes qui l'avaient contactée récemment."
+  ],
+  [
+   "heros",
+   "La cheffe voulait les interroger séparément, mais moi, j'avais un autre plan.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai réuni les trois suspects dans la même pièce, et j'ai posé un dossier vide sur la table.",
+   0.15
+  ],
+  [
+   "heros",
+   "Puis j'ai dit, l'air de rien : on a retrouvé le document."
+  ],
+  [
+   "heros",
+   "Il dit qui est vraiment le tueur.",
+   0.4
+  ],
+  [
+   "heros",
+   "Deux suspects avaient l'air perdus, mais le troisième s'est mis à transpirer.",
+   0.3
+  ],
+  [
+   "heros",
+   "J'ai souri et j'ai dit : c'est drôle.",
+   0.2
+  ],
+  [
+   "heros",
+   "Je n'ai jamais dit que le tueur était dans cette pièce.",
+   0.3
+  ],
+  [
+   "heros",
+   "L'interrogateur qui ne sourit jamais s'est levé d'un coup et lui a bloqué la sortie.",
+   0.1
+  ],
+  [
+   "heros",
+   "La cheffe m'a regardé, sans y croire.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mais au moment où on pensait enfin tenir une piste, l'ordinateur de la rousse s'est mis à clignoter.",
+   0.1
+  ],
+  [
+   "heros",
+   "Un nouveau message venait d'apparaître.",
+   0.15
+  ],
+  [
+   "heros",
+   "C'était le smiley rouge, et en dessous, un message.",
+   0.2
+  ],
+  [
+   "tueur",
+   "Bien joué, petit génie. Mais tu joues toujours à mon jeu.",
+   0.3
+  ],
+  [
+   "heros",
+   "Puis un autre message est apparu.",
+   0.3
+  ],
+  [
+   "tueur",
+   "Je sais ce que tu as fait il y a des années.",
+   0.6
+  ],
+  [
+   "heros",
+   "Mon sourire a disparu.",
+   0.3
+  ],
+  [
+   "heros",
+   "Parce que le tueur ne surveillait pas seulement l'enquête.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il me surveillait, moi.",
+   0.3
+  ]
+ ]
+}

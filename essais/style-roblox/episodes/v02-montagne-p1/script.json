@@ -1,0 +1,149 @@
+{
+ "titre": "La montagne de cadeaux — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha"
+ },
+ "vitesse_commune": 1.15,
+ "affichage": {
+  "mille neuf cent quatre-vingt-dix": "1990",
+  "mille neuf cent soixante": "1960",
+  "mille neuf cent trente": "1930",
+  "Mille neuf cent cinquante et un": "1951",
+  "mille neuf cent quatre-vingt-huit": "1988",
+  "Deux mille dix-neuf": "2019",
+  "Mille neuf cent vingt-quatre": "1924",
+  "Mille neuf cent quatre-vingt-dix": "1990",
+  "Trois mille": "3 000",
+  "douze pelleteuses": "12 pelleteuses"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, il y a une montagne de cadeaux. Et chaque année, elle grossit.",
+   0.3
+  ],
+  [
+   "narr",
+   "Chacun a le droit d'en ouvrir un par jour.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le boulanger a eu un four en or. Le maire, un deuxième château. Maman, sa quarante-septième plancha.",
+   0.3
+  ],
+  [
+   "narr",
+   "Mais tout au fond, il y a un cadeau spécial. Celui qui le trouve fait un vœu. N'importe lequel.",
+   0.3
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Douze ans de cadeaux. Trois mille gommes. Un pull taille XXXL. Et un caillou. Je l'ai appelé Kevin.",
+   0.3
+  ],
+  [
+   "narr",
+   "Cette année, la montagne a avalé la rue de la boulangerie. Le mois prochain, ce sera notre maison.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le maire a dit : pas de panique. Et il a acheté douze pelleteuses. Pour trouver le cadeau spécial avant tout le monde.",
+   0.4
+  ],
+  [
+   "narr",
+   "Alors papi a mis son bonnet. Il a pris une lampe. Et il a dit : « Suis-moi. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Papi connaissait un passage. Un trou minuscule, derrière le sapin de la place. Comme s'il l'avait déjà pris.",
+   0.4
+  ],
+  [
+   "narr",
+   "Dedans, il faisait chaud. Ça sentait le papier cadeau et la mandarine.",
+   0.3
+  ],
+  [
+   "narr",
+   "Plus on descendait, plus les cadeaux étaient vieux. Mille neuf cent quatre-vingt-dix. Mille neuf cent soixante. Mille neuf cent trente.",
+   0.3
+  ],
+  [
+   "narr",
+   "Au-dessus de nous, on entendait les pelleteuses du maire. De plus en plus près.",
+   0.3
+  ],
+  [
+   "narr",
+   "Et puis, tout au fond, une petite boîte brillait.",
+   0.3
+  ],
+  [
+   "narr",
+   "Dessus, il y avait une liste. Tous les vœux d'avant.",
+   0.4
+  ],
+  [
+   "narr",
+   "Mille neuf cent cinquante et un : « Plus de cadeaux. » Mille neuf cent quatre-vingt-huit : « Encore plus de cadeaux. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Deux mille dix-neuf, signé le maire : « Une infinité de cadeaux. »",
+   0.3
+  ],
+  [
+   "narr",
+   "La montagne, c'était nous. Chaque gagnant l'avait fait grandir.",
+   0.3
+  ],
+  [
+   "narr",
+   "Tout en haut de la liste, le tout premier vœu. Mille neuf cent vingt-quatre. Pas de nom. Juste une petite étoile dessinée. Et le vœu avait été effacé.",
+   0.5
+  ],
+  [
+   "narr",
+   "J'ai su tout de suite quoi souhaiter. Un seul cadeau par personne. Celui dont il a vraiment besoin.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mais au-dessus de nous, le plafond s'est ouvert.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le maire a sauté dans le trou. Il a attrapé la boîte. Moi aussi.",
+   0.3
+  ],
+  [
+   "narr",
+   "Sur le couvercle, une nouvelle ligne est apparue.",
+   0.3
+  ],
+  [
+   "narr",
+   "« Un seul vœu. Celui qui parle en premier. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Le maire m'a regardé. Je l'ai regardé.",
+   0.6
+  ],
+  [
+   "narr",
+   "Et on a ouvert la bouche. En même temps."
+  ]
+ ],
+ "prononcer": {
+  "XXXL": "triple XL"
+ }
+}

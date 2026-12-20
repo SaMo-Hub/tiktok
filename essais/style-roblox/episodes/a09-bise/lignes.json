@@ -1,0 +1,170 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, pour dire bonjour, tout le monde se fait la bise. Tout le monde.",
+  "debut": 0.25,
+  "fin": 3.259
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Le boulanger. Le contrôleur du bus. Le dentiste, juste avant de t'arracher une dent.",
+  "debut": 3.639,
+  "fin": 7.374
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le problème, c'est le nombre.",
+  "debut": 7.854,
+  "fin": 9.004
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Rue du Nord, on en fait deux. Rue du Sud, quatre.",
+  "debut": 9.484,
+  "fin": 11.964
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Deux voisins se sont croisés sur le pont, au milieu. Ils y sont encore.",
+  "debut": 12.344,
+  "fin": 15.146
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le maire en fait trois, pour ne fâcher personne. Ça fâche tout le monde.",
+  "debut": 15.726,
+  "fin": 18.436
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Deux bises. Comme papa.",
+  "debut": 19.016,
+  "fin": 21.375
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Maman en fait quatre. Mamie, cinq. Papi, zéro. Il serre la main. On le surveille.",
+  "debut": 21.755,
+  "fin": 26.751
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Lundi, mon correspondant anglais est arrivé. Oliver.",
+  "debut": 27.331,
+  "fin": 29.707
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Oliver ne fait pas la bise. Oliver dit « hello ».",
+  "debut": 30.087,
+  "fin": 32.136
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Il tend la main. Comme papi.",
+  "debut": 32.616,
+  "fin": 33.89
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "À la gare, maman lui a fait quatre bises.",
+  "debut": 34.37,
+  "fin": 35.922
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Oliver a reculé. Droit dans les bras du maire. Trois bises.",
+  "debut": 36.302,
+  "fin": 39.068
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Le soir, à table, on était douze. Quatre bises chacun.",
+  "debut": 39.648,
+  "fin": 42.299
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Quarante-huit bises.",
+  "debut": 42.779,
+  "fin": 43.481
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Mercredi, il a croisé toute ma classe. Vingt-huit élèves. Deux bises.",
+  "debut": 44.061,
+  "fin": 47.414
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Cinquante-six.",
+  "debut": 47.894,
+  "fin": 48.874
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Jeudi matin, Oliver avait pris le premier train.",
+  "debut": 49.554,
+  "fin": 51.489
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Il a laissé un mot : « Trop de joues. »",
+  "debut": 51.969,
+  "fin": 53.142
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Et il n'est pas parti seul.",
+  "debut": 53.822,
+  "fin": 54.651
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Papi est parti avec lui. À Londres.",
+  "debut": 55.231,
+  "fin": 57.0
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Là-bas, personne ne le surveille.",
+  "debut": 57.48,
+  "fin": 58.78
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Il nous envoie des cartes postales. Sans bisous.",
+  "debut": 59.36,
+  "fin": 61.278
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Et chez toi, c'est combien ?",
+  "debut": 62.158,
+  "fin": 63.174
+ }
+]

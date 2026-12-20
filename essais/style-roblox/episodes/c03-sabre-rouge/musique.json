@@ -1,0 +1,142 @@
+{
+ "duree_s": 109.5,
+ "tonalite": "ré mineur",
+ "tempo": 108,
+ "graine": 5303,
+ "sous_voix_lu": 17,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0.0,
+   "fin_s": 22.5,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 22.5,
+   "fin_s": 41.6,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 41.6,
+   "fin_s": 65.8,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 65.8,
+   "fin_s": 92.5,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 92.5,
+   "fin_s": 109.5,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 61.72,
+   "type": "stab"
+  },
+  {
+   "t_s": 95.0,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 1.4,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 2.6,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 2.9,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 3.2,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 7.7,
+   "type": "coulisse"
+  },
+  {
+   "t_s": 17.85,
+   "type": "impact"
+  },
+  {
+   "t_s": 24.9,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 25.65,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 26.02,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 26.42,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 27.0,
+   "type": "impact"
+  },
+  {
+   "t_s": 31.85,
+   "type": "pop"
+  },
+  {
+   "t_s": 33.1,
+   "type": "pop"
+  },
+  {
+   "t_s": 37.0,
+   "type": "coulisse"
+  },
+  {
+   "t_s": 55.1,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 61.45,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 61.72,
+   "type": "impact"
+  },
+  {
+   "t_s": 63.15,
+   "type": "impact"
+  },
+  {
+   "t_s": 92.6,
+   "type": "coulisse"
+  },
+  {
+   "t_s": 95.25,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 96.25,
+   "type": "impact"
+  },
+  {
+   "t_s": 103.5,
+   "type": "pop"
+  },
+  {
+   "t_s": 107.45,
+   "type": "whoosh"
+  }
+ ]
+}

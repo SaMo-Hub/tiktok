@@ -1,0 +1,39 @@
+{
+  "titre": "La forme qui a sauvé les montagnes russes",
+  "legende": "Coney Island, 1895 : le Flip Flap, un des premiers loopings d'Amérique, est un cercle parfait… et les passagers ressortent avec le coup du lapin 🎢 Il a fallu attendre 1976 et l'ingénieur Werner Stengel pour qu'une autre forme, la clothoïde, rende le looping supportable. Tu l'avais déjà remarquée, cette forme ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#montagnesrusses",
+    "#looping",
+    "#physique",
+    "#anecdote"
+  ],
+  "duree_s": 67.3,
+  "couverture": {
+    "image_s": 0.6,
+    "texte": "CE CERCLE CASSAIT LES COUS"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (en) « Flip Flap Railway », « Loop the Loop (Coney Island) », « Revolution (Six Flags Magic Mountain) », « Werner Stengel », « Euler spiral » ; Université de Göteborg / Liseberg, « Roller Coaster Loop Shapes ». Le chiffre de 12 g souvent cité pour le Flip Flap est contesté (6 à 8 g selon une analyse récente). Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « le banc d'essai »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6afee0b156a8bceaa908cd2a",
+    "prevue": "2026-11-20T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-19-looping-goutte",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795088558/tiktok/fou-mais-vrai/2026-11-19-looping-goutte.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-20T06:32:02.838Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7710137287375473953"
+  }
+}

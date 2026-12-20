@@ -1,0 +1,2138 @@
+[
+ {
+  "text": "Hugo",
+  "start": 0.22,
+  "end": 0.42,
+  "line": 0
+ },
+ {
+  "text": "parie",
+  "start": 0.52,
+  "end": 0.78,
+  "line": 0
+ },
+ {
+  "text": "dix",
+  "start": 0.8,
+  "end": 0.94,
+  "line": 0
+ },
+ {
+  "text": "euros",
+  "start": 1.0,
+  "end": 1.18,
+  "line": 0
+ },
+ {
+  "text": "que",
+  "start": 1.18,
+  "end": 1.28,
+  "line": 0
+ },
+ {
+  "text": "personne",
+  "start": 1.34,
+  "end": 1.72,
+  "line": 0
+ },
+ {
+  "text": "ne",
+  "start": 1.76,
+  "end": 1.8,
+  "line": 0
+ },
+ {
+  "text": "devinera",
+  "start": 1.86,
+  "end": 2.2,
+  "line": 0
+ },
+ {
+  "text": "le",
+  "start": 2.26,
+  "end": 2.32,
+  "line": 0
+ },
+ {
+  "text": "nombre",
+  "start": 2.36,
+  "end": 2.62,
+  "line": 0
+ },
+ {
+  "text": "qu'il",
+  "start": 2.68,
+  "end": 2.84,
+  "line": 0
+ },
+ {
+  "text": "a",
+  "start": 2.88,
+  "end": 2.9,
+  "line": 0
+ },
+ {
+  "text": "en",
+  "start": 2.96,
+  "end": 3.02,
+  "line": 0
+ },
+ {
+  "text": "tête,",
+  "start": 3.08,
+  "end": 3.38,
+  "line": 0
+ },
+ {
+  "text": "entre",
+  "start": 3.64,
+  "end": 3.82,
+  "line": 0
+ },
+ {
+  "text": "1",
+  "start": 3.84,
+  "end": 3.9,
+  "line": 0
+ },
+ {
+  "text": "et",
+  "start": 3.94,
+  "end": 4.0,
+  "line": 0
+ },
+ {
+  "text": "10.",
+  "start": 4.02,
+  "end": 4.3,
+  "line": 0
+ },
+ {
+  "text": "La",
+  "start": 4.7,
+  "end": 4.78,
+  "line": 1
+ },
+ {
+  "text": "foraine",
+  "start": 4.86,
+  "end": 5.16,
+  "line": 1
+ },
+ {
+  "text": "retourne",
+  "start": 5.2,
+  "end": 5.52,
+  "line": 1
+ },
+ {
+  "text": "sa",
+  "start": 5.58,
+  "end": 5.66,
+  "line": 1
+ },
+ {
+  "text": "carte :",
+  "start": 5.72,
+  "end": 6.04,
+  "line": 1
+ },
+ {
+  "text": "7.",
+  "start": 6.26,
+  "end": 6.501,
+  "line": 1
+ },
+ {
+  "text": "Hugo",
+  "start": 6.851,
+  "end": 7.071,
+  "line": 1
+ },
+ {
+  "text": "a",
+  "start": 7.171,
+  "end": 7.191,
+  "line": 1
+ },
+ {
+  "text": "perdu…",
+  "start": 7.251,
+  "end": 7.511,
+  "line": 1
+ },
+ {
+  "text": "et",
+  "start": 7.771,
+  "end": 7.831,
+  "line": 1
+ },
+ {
+  "text": "ce",
+  "start": 7.891,
+  "end": 7.951,
+  "line": 1
+ },
+ {
+  "text": "n'est",
+  "start": 7.991,
+  "end": 8.131,
+  "line": 1
+ },
+ {
+  "text": "pas",
+  "start": 8.151,
+  "end": 8.271,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 8.271,
+  "end": 8.331,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 8.371,
+  "end": 8.431,
+  "line": 1
+ },
+ {
+  "text": "magie.",
+  "start": 8.471,
+  "end": 8.791,
+  "line": 1
+ },
+ {
+  "text": "Car",
+  "start": 9.191,
+  "end": 9.351,
+  "line": 2
+ },
+ {
+  "text": "le",
+  "start": 9.391,
+  "end": 9.451,
+  "line": 2
+ },
+ {
+  "text": "7,",
+  "start": 9.551,
+  "end": 9.771,
+  "line": 2
+ },
+ {
+  "text": "c'est",
+  "start": 10.071,
+  "end": 10.211,
+  "line": 2
+ },
+ {
+  "text": "le",
+  "start": 10.211,
+  "end": 10.271,
+  "line": 2
+ },
+ {
+  "text": "nombre",
+  "start": 10.311,
+  "end": 10.551,
+  "line": 2
+ },
+ {
+  "text": "que",
+  "start": 10.611,
+  "end": 10.691,
+  "line": 2
+ },
+ {
+  "text": "presque",
+  "start": 10.771,
+  "end": 11.091,
+  "line": 2
+ },
+ {
+  "text": "tout",
+  "start": 11.131,
+  "end": 11.271,
+  "line": 2
+ },
+ {
+  "text": "le",
+  "start": 11.271,
+  "end": 11.331,
+  "line": 2
+ },
+ {
+  "text": "monde",
+  "start": 11.371,
+  "end": 11.531,
+  "line": 2
+ },
+ {
+  "text": "choisit.",
+  "start": 11.551,
+  "end": 11.911,
+  "line": 2
+ },
+ {
+  "text": "En",
+  "start": 12.311,
+  "end": 12.391,
+  "line": 3
+ },
+ {
+  "text": "1976,",
+  "start": 12.411,
+  "end": 13.511,
+  "line": 3
+ },
+ {
+  "text": "des",
+  "start": 13.811,
+  "end": 13.931,
+  "line": 3
+ },
+ {
+  "text": "chercheurs",
+  "start": 13.971,
+  "end": 14.391,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 14.411,
+  "end": 14.471,
+  "line": 3
+ },
+ {
+  "text": "l'université",
+  "start": 14.491,
+  "end": 15.071,
+  "line": 3
+ },
+ {
+  "text": "Yale",
+  "start": 15.171,
+  "end": 15.331,
+  "line": 3
+ },
+ {
+  "text": "demandent",
+  "start": 15.371,
+  "end": 15.671,
+  "line": 3
+ },
+ {
+  "text": "à",
+  "start": 15.691,
+  "end": 15.711,
+  "line": 3
+ },
+ {
+  "text": "558",
+  "start": 15.791,
+  "end": 16.591,
+  "line": 3
+ },
+ {
+  "text": "personnes",
+  "start": 16.631,
+  "end": 17.011,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 17.031,
+  "end": 17.091,
+  "line": 3
+ },
+ {
+  "text": "choisir",
+  "start": 17.171,
+  "end": 17.511,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 17.551,
+  "end": 17.631,
+  "line": 3
+ },
+ {
+  "text": "chiffre,",
+  "start": 17.671,
+  "end": 18.011,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 18.271,
+  "end": 18.351,
+  "line": 3
+ },
+ {
+  "text": "0",
+  "start": 18.411,
+  "end": 18.632,
+  "line": 3
+ },
+ {
+  "text": "à",
+  "start": 18.712,
+  "end": 18.732,
+  "line": 3
+ },
+ {
+  "text": "9.",
+  "start": 18.792,
+  "end": 18.992,
+  "line": 3
+ },
+ {
+  "text": "Au",
+  "start": 19.392,
+  "end": 19.432,
+  "line": 4
+ },
+ {
+  "text": "hasard,",
+  "start": 19.472,
+  "end": 19.832,
+  "line": 4
+ },
+ {
+  "text": "chaque",
+  "start": 20.132,
+  "end": 20.352,
+  "line": 4
+ },
+ {
+  "text": "chiffre",
+  "start": 20.372,
+  "end": 20.632,
+  "line": 4
+ },
+ {
+  "text": "devrait",
+  "start": 20.692,
+  "end": 20.992,
+  "line": 4
+ },
+ {
+  "text": "sortir",
+  "start": 21.012,
+  "end": 21.332,
+  "line": 4
+ },
+ {
+  "text": "une",
+  "start": 21.392,
+  "end": 21.492,
+  "line": 4
+ },
+ {
+  "text": "fois",
+  "start": 21.512,
+  "end": 21.672,
+  "line": 4
+ },
+ {
+  "text": "sur",
+  "start": 21.712,
+  "end": 21.852,
+  "line": 4
+ },
+ {
+  "text": "dix.",
+  "start": 21.892,
+  "end": 22.172,
+  "line": 4
+ },
+ {
+  "text": "Le",
+  "start": 22.522,
+  "end": 22.582,
+  "line": 4
+ },
+ {
+  "text": "7,",
+  "start": 22.682,
+  "end": 22.902,
+  "line": 4
+ },
+ {
+  "text": "lui,",
+  "start": 23.202,
+  "end": 23.322,
+  "line": 4
+ },
+ {
+  "text": "sort",
+  "start": 23.622,
+  "end": 23.822,
+  "line": 4
+ },
+ {
+  "text": "plus",
+  "start": 23.842,
+  "end": 23.982,
+  "line": 4
+ },
+ {
+  "text": "d'une",
+  "start": 23.982,
+  "end": 24.142,
+  "line": 4
+ },
+ {
+  "text": "fois",
+  "start": 24.162,
+  "end": 24.342,
+  "line": 4
+ },
+ {
+  "text": "sur",
+  "start": 24.382,
+  "end": 24.502,
+  "line": 4
+ },
+ {
+  "text": "quatre.",
+  "start": 24.542,
+  "end": 24.882,
+  "line": 4
+ },
+ {
+  "text": "Une",
+  "start": 25.282,
+  "end": 25.382,
+  "line": 5
+ },
+ {
+  "text": "explication :",
+  "start": 25.422,
+  "end": 26.042,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 26.262,
+  "end": 26.322,
+  "line": 5
+ },
+ {
+  "text": "7",
+  "start": 26.402,
+  "end": 26.562,
+  "line": 5
+ },
+ {
+  "text": "a",
+  "start": 26.602,
+  "end": 26.622,
+  "line": 5
+ },
+ {
+  "text": "l'air",
+  "start": 26.662,
+  "end": 26.782,
+  "line": 5
+ },
+ {
+  "text": "plus",
+  "start": 26.862,
+  "end": 27.042,
+  "line": 5
+ },
+ {
+  "text": "« au",
+  "start": 27.222,
+  "end": 27.282,
+  "line": 5
+ },
+ {
+  "text": "hasard »",
+  "start": 27.322,
+  "end": 27.702,
+  "line": 5
+ },
+ {
+  "text": "que",
+  "start": 27.962,
+  "end": 28.042,
+  "line": 5
+ },
+ {
+  "text": "les",
+  "start": 28.102,
+  "end": 28.222,
+  "line": 5
+ },
+ {
+  "text": "autres.",
+  "start": 28.282,
+  "end": 28.562,
+  "line": 5
+ },
+ {
+  "text": "Pas",
+  "start": 28.912,
+  "end": 29.052,
+  "line": 5
+ },
+ {
+  "text": "pair,",
+  "start": 29.092,
+  "end": 29.332,
+  "line": 5
+ },
+ {
+  "text": "pas",
+  "start": 29.653,
+  "end": 29.753,
+  "line": 5
+ },
+ {
+  "text": "rond,",
+  "start": 29.813,
+  "end": 29.973,
+  "line": 5
+ },
+ {
+  "text": "pas",
+  "start": 30.273,
+  "end": 30.433,
+  "line": 5
+ },
+ {
+  "text": "au",
+  "start": 30.493,
+  "end": 30.553,
+  "line": 5
+ },
+ {
+  "text": "bord.",
+  "start": 30.593,
+  "end": 30.873,
+  "line": 5
+ },
+ {
+  "text": "Hugo",
+  "start": 31.273,
+  "end": 31.493,
+  "line": 6
+ },
+ {
+  "text": "veut",
+  "start": 31.573,
+  "end": 31.693,
+  "line": 6
+ },
+ {
+  "text": "sa",
+  "start": 31.733,
+  "end": 31.793,
+  "line": 6
+ },
+ {
+  "text": "revanche :",
+  "start": 31.873,
+  "end": 32.333,
+  "line": 6
+ },
+ {
+  "text": "entre",
+  "start": 32.533,
+  "end": 32.713,
+  "line": 6
+ },
+ {
+  "text": "1",
+  "start": 32.733,
+  "end": 32.793,
+  "line": 6
+ },
+ {
+  "text": "et",
+  "start": 32.833,
+  "end": 32.893,
+  "line": 6
+ },
+ {
+  "text": "100,",
+  "start": 32.953,
+  "end": 33.213,
+  "line": 6
+ },
+ {
+  "text": "cette",
+  "start": 33.513,
+  "end": 33.693,
+  "line": 6
+ },
+ {
+  "text": "fois.",
+  "start": 33.713,
+  "end": 33.933,
+  "line": 6
+ },
+ {
+  "text": "Et",
+  "start": 34.283,
+  "end": 34.343,
+  "line": 6
+ },
+ {
+  "text": "il",
+  "start": 34.383,
+  "end": 34.463,
+  "line": 6
+ },
+ {
+  "text": "choisit…",
+  "start": 34.523,
+  "end": 34.903,
+  "line": 6
+ },
+ {
+  "text": "37.",
+  "start": 35.143,
+  "end": 35.643,
+  "line": 6
+ },
+ {
+  "text": "Raté",
+  "start": 36.043,
+  "end": 36.263,
+  "line": 7
+ },
+ {
+  "text": "encore :",
+  "start": 36.363,
+  "end": 36.743,
+  "line": 7
+ },
+ {
+  "text": "quand",
+  "start": 37.003,
+  "end": 37.163,
+  "line": 7
+ },
+ {
+  "text": "un",
+  "start": 37.243,
+  "end": 37.303,
+  "line": 7
+ },
+ {
+  "text": "vidéaste",
+  "start": 37.323,
+  "end": 37.803,
+  "line": 7
+ },
+ {
+  "text": "scientifique",
+  "start": 37.843,
+  "end": 38.423,
+  "line": 7
+ },
+ {
+  "text": "a",
+  "start": 38.463,
+  "end": 38.483,
+  "line": 7
+ },
+ {
+  "text": "sondé",
+  "start": 38.543,
+  "end": 38.783,
+  "line": 7
+ },
+ {
+  "text": "deux",
+  "start": 38.843,
+  "end": 38.983,
+  "line": 7
+ },
+ {
+  "text": "cent",
+  "start": 39.003,
+  "end": 39.143,
+  "line": 7
+ },
+ {
+  "text": "mille",
+  "start": 39.143,
+  "end": 39.283,
+  "line": 7
+ },
+ {
+  "text": "personnes,",
+  "start": 39.303,
+  "end": 39.823,
+  "line": 7
+ },
+ {
+  "text": "37,",
+  "start": 40.123,
+  "end": 40.603,
+  "line": 7
+ },
+ {
+  "text": "73",
+  "start": 40.903,
+  "end": 41.504,
+  "line": 7
+ },
+ {
+  "text": "et",
+  "start": 41.524,
+  "end": 41.584,
+  "line": 7
+ },
+ {
+  "text": "77",
+  "start": 41.604,
+  "end": 42.244,
+  "line": 7
+ },
+ {
+  "text": "étaient",
+  "start": 42.304,
+  "end": 42.504,
+  "line": 7
+ },
+ {
+  "text": "parmi",
+  "start": 42.504,
+  "end": 42.724,
+  "line": 7
+ },
+ {
+  "text": "les",
+  "start": 42.784,
+  "end": 42.884,
+  "line": 7
+ },
+ {
+  "text": "plus",
+  "start": 42.904,
+  "end": 43.044,
+  "line": 7
+ },
+ {
+  "text": "choisis.",
+  "start": 43.064,
+  "end": 43.424,
+  "line": 7
+ },
+ {
+  "text": "Alors",
+  "start": 43.824,
+  "end": 44.064,
+  "line": 8
+ },
+ {
+  "text": "Hugo",
+  "start": 44.084,
+  "end": 44.244,
+  "line": 8
+ },
+ {
+  "text": "change",
+  "start": 44.364,
+  "end": 44.624,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 44.664,
+  "end": 44.724,
+  "line": 8
+ },
+ {
+  "text": "jeu :",
+  "start": 44.824,
+  "end": 44.984,
+  "line": 8
+ },
+ {
+  "text": "il",
+  "start": 45.244,
+  "end": 45.324,
+  "line": 8
+ },
+ {
+  "text": "invente",
+  "start": 45.364,
+  "end": 45.624,
+  "line": 8
+ },
+ {
+  "text": "une",
+  "start": 45.664,
+  "end": 45.784,
+  "line": 8
+ },
+ {
+  "text": "suite",
+  "start": 45.804,
+  "end": 46.004,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 46.024,
+  "end": 46.084,
+  "line": 8
+ },
+ {
+  "text": "pile",
+  "start": 46.144,
+  "end": 46.304,
+  "line": 8
+ },
+ {
+  "text": "ou",
+  "start": 46.324,
+  "end": 46.364,
+  "line": 8
+ },
+ {
+  "text": "face.",
+  "start": 46.424,
+  "end": 46.824,
+  "line": 8
+ },
+ {
+  "text": "Pile,",
+  "start": 47.174,
+  "end": 47.414,
+  "line": 8
+ },
+ {
+  "text": "face,",
+  "start": 47.694,
+  "end": 48.034,
+  "line": 8
+ },
+ {
+  "text": "face,",
+  "start": 48.294,
+  "end": 48.654,
+  "line": 8
+ },
+ {
+  "text": "pile,",
+  "start": 48.874,
+  "end": 49.114,
+  "line": 8
+ },
+ {
+  "text": "face…",
+  "start": 49.394,
+  "end": 49.794,
+  "line": 8
+ },
+ {
+  "text": "Mauvaise",
+  "start": 50.294,
+  "end": 50.614,
+  "line": 9
+ },
+ {
+  "text": "idée.",
+  "start": 50.654,
+  "end": 50.874,
+  "line": 9
+ },
+ {
+  "text": "Aux",
+  "start": 51.224,
+  "end": 51.344,
+  "line": 9
+ },
+ {
+  "text": "États-Unis,",
+  "start": 51.404,
+  "end": 51.884,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 52.184,
+  "end": 52.264,
+  "line": 9
+ },
+ {
+  "text": "professeur",
+  "start": 52.324,
+  "end": 52.804,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 52.844,
+  "end": 52.885,
+  "line": 9
+ },
+ {
+  "text": "maths",
+  "start": 52.925,
+  "end": 53.105,
+  "line": 9
+ },
+ {
+  "text": "Theodore",
+  "start": 53.105,
+  "end": 53.505,
+  "line": 9
+ },
+ {
+  "text": "Hill",
+  "start": 53.505,
+  "end": 53.625,
+  "line": 9
+ },
+ {
+  "text": "donnait",
+  "start": 53.645,
+  "end": 53.925,
+  "line": 9
+ },
+ {
+  "text": "ce",
+  "start": 53.945,
+  "end": 54.005,
+  "line": 9
+ },
+ {
+  "text": "devoir",
+  "start": 54.065,
+  "end": 54.345,
+  "line": 9
+ },
+ {
+  "text": "à",
+  "start": 54.405,
+  "end": 54.425,
+  "line": 9
+ },
+ {
+  "text": "ses",
+  "start": 54.485,
+  "end": 54.625,
+  "line": 9
+ },
+ {
+  "text": "étudiants.",
+  "start": 54.665,
+  "end": 55.085,
+  "line": 9
+ },
+ {
+  "text": "Lancer",
+  "start": 55.485,
+  "end": 55.805,
+  "line": 10
+ },
+ {
+  "text": "une",
+  "start": 55.825,
+  "end": 55.925,
+  "line": 10
+ },
+ {
+  "text": "vraie",
+  "start": 55.965,
+  "end": 56.145,
+  "line": 10
+ },
+ {
+  "text": "pièce",
+  "start": 56.165,
+  "end": 56.405,
+  "line": 10
+ },
+ {
+  "text": "deux",
+  "start": 56.445,
+  "end": 56.565,
+  "line": 10
+ },
+ {
+  "text": "cents",
+  "start": 56.585,
+  "end": 56.765,
+  "line": 10
+ },
+ {
+  "text": "fois…",
+  "start": 56.785,
+  "end": 57.005,
+  "line": 10
+ },
+ {
+  "text": "ou",
+  "start": 57.245,
+  "end": 57.305,
+  "line": 10
+ },
+ {
+  "text": "faire",
+  "start": 57.365,
+  "end": 57.565,
+  "line": 10
+ },
+ {
+  "text": "semblant,",
+  "start": 57.605,
+  "end": 57.985,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 58.285,
+  "end": 58.365,
+  "line": 10
+ },
+ {
+  "text": "tout",
+  "start": 58.405,
+  "end": 58.565,
+  "line": 10
+ },
+ {
+  "text": "inventer.",
+  "start": 58.605,
+  "end": 59.025,
+  "line": 10
+ },
+ {
+  "text": "Le",
+  "start": 59.425,
+  "end": 59.485,
+  "line": 11
+ },
+ {
+  "text": "lendemain,",
+  "start": 59.525,
+  "end": 59.905,
+  "line": 11
+ },
+ {
+  "text": "il",
+  "start": 60.205,
+  "end": 60.285,
+  "line": 11
+ },
+ {
+  "text": "démasquait",
+  "start": 60.325,
+  "end": 60.765,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 60.765,
+  "end": 60.825,
+  "line": 11
+ },
+ {
+  "text": "plupart",
+  "start": 60.885,
+  "end": 61.205,
+  "line": 11
+ },
+ {
+  "text": "des",
+  "start": 61.225,
+  "end": 61.325,
+  "line": 11
+ },
+ {
+  "text": "tricheurs",
+  "start": 61.345,
+  "end": 61.745,
+  "line": 11
+ },
+ {
+  "text": "d'un",
+  "start": 61.745,
+  "end": 61.885,
+  "line": 11
+ },
+ {
+  "text": "seul",
+  "start": 61.925,
+  "end": 62.085,
+  "line": 11
+ },
+ {
+  "text": "coup",
+  "start": 62.125,
+  "end": 62.265,
+  "line": 11
+ },
+ {
+  "text": "d'œil.",
+  "start": 62.265,
+  "end": 62.505,
+  "line": 11
+ },
+ {
+  "text": "Son",
+  "start": 62.905,
+  "end": 63.065,
+  "line": 12
+ },
+ {
+  "text": "astuce :",
+  "start": 63.105,
+  "end": 63.545,
+  "line": 12
+ },
+ {
+  "text": "en",
+  "start": 63.745,
+  "end": 63.805,
+  "line": 12
+ },
+ {
+  "text": "deux",
+  "start": 63.865,
+  "end": 64.005,
+  "line": 12
+ },
+ {
+  "text": "cents",
+  "start": 64.025,
+  "end": 64.165,
+  "line": 12
+ },
+ {
+  "text": "vrais",
+  "start": 64.185,
+  "end": 64.345,
+  "line": 12
+ },
+ {
+  "text": "lancers,",
+  "start": 64.365,
+  "end": 64.766,
+  "line": 12
+ },
+ {
+  "text": "huit",
+  "start": 65.066,
+  "end": 65.206,
+  "line": 12
+ },
+ {
+  "text": "fois",
+  "start": 65.246,
+  "end": 65.406,
+  "line": 12
+ },
+ {
+  "text": "sur",
+  "start": 65.466,
+  "end": 65.586,
+  "line": 12
+ },
+ {
+  "text": "dix,",
+  "start": 65.626,
+  "end": 65.886,
+  "line": 12
+ },
+ {
+  "text": "il",
+  "start": 66.186,
+  "end": 66.246,
+  "line": 12
+ },
+ {
+  "text": "y",
+  "start": 66.286,
+  "end": 66.326,
+  "line": 12
+ },
+ {
+  "text": "a",
+  "start": 66.346,
+  "end": 66.366,
+  "line": 12
+ },
+ {
+  "text": "six",
+  "start": 66.466,
+  "end": 66.586,
+  "line": 12
+ },
+ {
+  "text": "piles",
+  "start": 66.626,
+  "end": 66.806,
+  "line": 12
+ },
+ {
+  "text": "ou",
+  "start": 66.806,
+  "end": 66.866,
+  "line": 12
+ },
+ {
+  "text": "six",
+  "start": 66.906,
+  "end": 67.046,
+  "line": 12
+ },
+ {
+  "text": "faces",
+  "start": 67.066,
+  "end": 67.306,
+  "line": 12
+ },
+ {
+  "text": "d'affilée.",
+  "start": 67.306,
+  "end": 67.726,
+  "line": 12
+ },
+ {
+  "text": "Les",
+  "start": 68.126,
+  "end": 68.226,
+  "line": 13
+ },
+ {
+  "text": "tricheurs",
+  "start": 68.266,
+  "end": 68.646,
+  "line": 13
+ },
+ {
+  "text": "n'osent",
+  "start": 68.646,
+  "end": 68.866,
+  "line": 13
+ },
+ {
+  "text": "jamais :",
+  "start": 68.866,
+  "end": 69.166,
+  "line": 13
+ },
+ {
+  "text": "six",
+  "start": 69.486,
+  "end": 69.626,
+  "line": 13
+ },
+ {
+  "text": "fois",
+  "start": 69.646,
+  "end": 69.806,
+  "line": 13
+ },
+ {
+  "text": "pareil,",
+  "start": 69.846,
+  "end": 70.166,
+  "line": 13
+ },
+ {
+  "text": "ça",
+  "start": 70.466,
+  "end": 70.546,
+  "line": 13
+ },
+ {
+  "text": "n'a",
+  "start": 70.586,
+  "end": 70.666,
+  "line": 13
+ },
+ {
+  "text": "pas",
+  "start": 70.726,
+  "end": 70.826,
+  "line": 13
+ },
+ {
+  "text": "l'air",
+  "start": 70.846,
+  "end": 70.966,
+  "line": 13
+ },
+ {
+  "text": "du",
+  "start": 70.986,
+  "end": 71.066,
+  "line": 13
+ },
+ {
+  "text": "hasard.",
+  "start": 71.106,
+  "end": 71.486,
+  "line": 13
+ },
+ {
+  "text": "Alors",
+  "start": 71.836,
+  "end": 72.076,
+  "line": 13
+ },
+ {
+  "text": "ils",
+  "start": 72.116,
+  "end": 72.216,
+  "line": 13
+ },
+ {
+  "text": "alternent.",
+  "start": 72.276,
+  "end": 72.816,
+  "line": 13
+ },
+ {
+  "text": "Et",
+  "start": 73.216,
+  "end": 73.296,
+  "line": 14
+ },
+ {
+  "text": "les",
+  "start": 73.316,
+  "end": 73.416,
+  "line": 14
+ },
+ {
+  "text": "enquêteurs",
+  "start": 73.476,
+  "end": 73.896,
+  "line": 14
+ },
+ {
+  "text": "anti-fraude",
+  "start": 73.956,
+  "end": 74.416,
+  "line": 14
+ },
+ {
+  "text": "connaissent",
+  "start": 74.456,
+  "end": 74.776,
+  "line": 14
+ },
+ {
+  "text": "très",
+  "start": 74.796,
+  "end": 74.956,
+  "line": 14
+ },
+ {
+  "text": "bien",
+  "start": 74.976,
+  "end": 75.136,
+  "line": 14
+ },
+ {
+  "text": "ce",
+  "start": 75.196,
+  "end": 75.276,
+  "line": 14
+ },
+ {
+  "text": "piège.",
+  "start": 75.336,
+  "end": 75.716,
+  "line": 14
+ },
+ {
+  "text": "En",
+  "start": 76.116,
+  "end": 76.176,
+  "line": 15
+ },
+ {
+  "text": "1993,",
+  "start": 76.216,
+  "end": 77.396,
+  "line": 15
+ },
+ {
+  "text": "en",
+  "start": 77.656,
+  "end": 77.756,
+  "line": 15
+ },
+ {
+  "text": "Arizona,",
+  "start": 77.796,
+  "end": 78.216,
+  "line": 15
+ },
+ {
+  "text": "un",
+  "start": 78.516,
+  "end": 78.596,
+  "line": 15
+ },
+ {
+  "text": "responsable",
+  "start": 78.636,
+  "end": 79.216,
+  "line": 15
+ },
+ {
+  "text": "des",
+  "start": 79.256,
+  "end": 79.376,
+  "line": 15
+ },
+ {
+  "text": "finances",
+  "start": 79.396,
+  "end": 79.776,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 79.776,
+  "end": 79.836,
+  "line": 15
+ },
+ {
+  "text": "l'État",
+  "start": 79.856,
+  "end": 80.156,
+  "line": 15
+ },
+ {
+  "text": "est",
+  "start": 80.196,
+  "end": 80.256,
+  "line": 15
+ },
+ {
+  "text": "condamné",
+  "start": 80.296,
+  "end": 80.636,
+  "line": 15
+ },
+ {
+  "text": "pour",
+  "start": 80.736,
+  "end": 80.876,
+  "line": 15
+ },
+ {
+  "text": "avoir",
+  "start": 80.916,
+  "end": 81.116,
+  "line": 15
+ },
+ {
+  "text": "détourné",
+  "start": 81.156,
+  "end": 81.536,
+  "line": 15
+ },
+ {
+  "text": "près",
+  "start": 81.636,
+  "end": 81.796,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 81.816,
+  "end": 81.876,
+  "line": 15
+ },
+ {
+  "text": "deux",
+  "start": 81.936,
+  "end": 82.056,
+  "line": 15
+ },
+ {
+  "text": "millions",
+  "start": 82.056,
+  "end": 82.336,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 82.336,
+  "end": 82.396,
+  "line": 15
+ },
+ {
+  "text": "dollars.",
+  "start": 82.436,
+  "end": 82.856,
+  "line": 15
+ },
+ {
+  "text": "L'argent",
+  "start": 83.256,
+  "end": 83.576,
+  "line": 16
+ },
+ {
+  "text": "était",
+  "start": 83.616,
+  "end": 83.796,
+  "line": 16
+ },
+ {
+  "text": "parti",
+  "start": 83.816,
+  "end": 84.076,
+  "line": 16
+ },
+ {
+  "text": "en",
+  "start": 84.156,
+  "end": 84.216,
+  "line": 16
+ },
+ {
+  "text": "23",
+  "start": 84.236,
+  "end": 84.576,
+  "line": 16
+ },
+ {
+  "text": "chèques",
+  "start": 84.636,
+  "end": 84.856,
+  "line": 16
+ },
+ {
+  "text": "vers",
+  "start": 84.856,
+  "end": 85.016,
+  "line": 16
+ },
+ {
+  "text": "une",
+  "start": 85.016,
+  "end": 85.116,
+  "line": 16
+ },
+ {
+  "text": "fausse",
+  "start": 85.156,
+  "end": 85.376,
+  "line": 16
+ },
+ {
+  "text": "entreprise,",
+  "start": 85.416,
+  "end": 85.996,
+  "line": 16
+ },
+ {
+  "text": "avec",
+  "start": 86.316,
+  "end": 86.496,
+  "line": 16
+ },
+ {
+  "text": "des",
+  "start": 86.536,
+  "end": 86.636,
+  "line": 16
+ },
+ {
+  "text": "montants",
+  "start": 86.656,
+  "end": 86.976,
+  "line": 16
+ },
+ {
+  "text": "bien",
+  "start": 86.996,
+  "end": 87.236,
+  "line": 16
+ },
+ {
+  "text": "« au",
+  "start": 87.456,
+  "end": 87.496,
+  "line": 16
+ },
+ {
+  "text": "hasard » :",
+  "start": 87.536,
+  "end": 87.936,
+  "line": 16
+ },
+ {
+  "text": "rien",
+  "start": 88.176,
+  "end": 88.336,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 88.376,
+  "end": 88.436,
+  "line": 16
+ },
+ {
+  "text": "rond,",
+  "start": 88.496,
+  "end": 88.676,
+  "line": 16
+ },
+ {
+  "text": "des",
+  "start": 89.016,
+  "end": 89.156,
+  "line": 16
+ },
+ {
+  "text": "centimes",
+  "start": 89.176,
+  "end": 89.537,
+  "line": 16
+ },
+ {
+  "text": "partout.",
+  "start": 89.557,
+  "end": 89.917,
+  "line": 16
+ },
+ {
+  "text": "Mais",
+  "start": 90.317,
+  "end": 90.437,
+  "line": 17
+ },
+ {
+  "text": "presque",
+  "start": 90.477,
+  "end": 90.797,
+  "line": 17
+ },
+ {
+  "text": "tous",
+  "start": 90.857,
+  "end": 91.017,
+  "line": 17
+ },
+ {
+  "text": "juste",
+  "start": 91.077,
+  "end": 91.317,
+  "line": 17
+ },
+ {
+  "text": "en",
+  "start": 91.377,
+  "end": 91.417,
+  "line": 17
+ },
+ {
+  "text": "dessous",
+  "start": 91.457,
+  "end": 91.757,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 91.757,
+  "end": 91.817,
+  "line": 17
+ },
+ {
+  "text": "100 000 dollars…",
+  "start": 91.917,
+  "end": 92.597,
+  "line": 17
+ },
+ {
+  "text": "et",
+  "start": 92.797,
+  "end": 92.857,
+  "line": 17
+ },
+ {
+  "text": "plus",
+  "start": 92.897,
+  "end": 93.097,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 93.157,
+  "end": 93.217,
+  "line": 17
+ },
+ {
+  "text": "neuf",
+  "start": 93.277,
+  "end": 93.417,
+  "line": 17
+ },
+ {
+  "text": "sur",
+  "start": 93.477,
+  "end": 93.597,
+  "line": 17
+ },
+ {
+  "text": "dix",
+  "start": 93.637,
+  "end": 93.797,
+  "line": 17
+ },
+ {
+  "text": "commençaient",
+  "start": 93.857,
+  "end": 94.317,
+  "line": 17
+ },
+ {
+  "text": "par",
+  "start": 94.337,
+  "end": 94.457,
+  "line": 17
+ },
+ {
+  "text": "7,",
+  "start": 94.537,
+  "end": 94.757,
+  "line": 17
+ },
+ {
+  "text": "8",
+  "start": 95.057,
+  "end": 95.217,
+  "line": 17
+ },
+ {
+  "text": "ou",
+  "start": 95.277,
+  "end": 95.337,
+  "line": 17
+ },
+ {
+  "text": "9.",
+  "start": 95.377,
+  "end": 95.597,
+  "line": 17
+ },
+ {
+  "text": "Or",
+  "start": 95.997,
+  "end": 96.097,
+  "line": 18
+ },
+ {
+  "text": "dans",
+  "start": 96.137,
+  "end": 96.277,
+  "line": 18
+ },
+ {
+  "text": "de",
+  "start": 96.277,
+  "end": 96.337,
+  "line": 18
+ },
+ {
+  "text": "vrais",
+  "start": 96.397,
+  "end": 96.597,
+  "line": 18
+ },
+ {
+  "text": "comptes,",
+  "start": 96.617,
+  "end": 96.957,
+  "line": 18
+ },
+ {
+  "text": "près",
+  "start": 97.257,
+  "end": 97.397,
+  "line": 18
+ },
+ {
+  "text": "d'un",
+  "start": 97.417,
+  "end": 97.517,
+  "line": 18
+ },
+ {
+  "text": "montant",
+  "start": 97.537,
+  "end": 97.837,
+  "line": 18
+ },
+ {
+  "text": "sur",
+  "start": 97.877,
+  "end": 97.997,
+  "line": 18
+ },
+ {
+  "text": "trois",
+  "start": 98.037,
+  "end": 98.237,
+  "line": 18
+ },
+ {
+  "text": "commence",
+  "start": 98.257,
+  "end": 98.557,
+  "line": 18
+ },
+ {
+  "text": "par",
+  "start": 98.597,
+  "end": 98.717,
+  "line": 18
+ },
+ {
+  "text": "un",
+  "start": 98.737,
+  "end": 98.777,
+  "line": 18
+ },
+ {
+  "text": "1.",
+  "start": 98.777,
+  "end": 98.857,
+  "line": 18
+ },
+ {
+  "text": "C'est",
+  "start": 99.207,
+  "end": 99.347,
+  "line": 18
+ },
+ {
+  "text": "la",
+  "start": 99.367,
+  "end": 99.407,
+  "line": 18
+ },
+ {
+  "text": "loi",
+  "start": 99.447,
+  "end": 99.587,
+  "line": 18
+ },
+ {
+  "text": "de",
+  "start": 99.627,
+  "end": 99.687,
+  "line": 18
+ },
+ {
+  "text": "Benford.",
+  "start": 99.727,
+  "end": 100.267,
+  "line": 18
+ },
+ {
+  "text": "Le",
+  "start": 100.667,
+  "end": 100.747,
+  "line": 19
+ },
+ {
+  "text": "vrai",
+  "start": 100.787,
+  "end": 100.967,
+  "line": 19
+ },
+ {
+  "text": "hasard",
+  "start": 100.987,
+  "end": 101.267,
+  "line": 19
+ },
+ {
+  "text": "a",
+  "start": 101.287,
+  "end": 101.307,
+  "line": 19
+ },
+ {
+  "text": "l'air",
+  "start": 101.347,
+  "end": 101.467,
+  "line": 19
+ },
+ {
+  "text": "bizarre.",
+  "start": 101.507,
+  "end": 101.927,
+  "line": 19
+ },
+ {
+  "text": "Le",
+  "start": 102.277,
+  "end": 102.357,
+  "line": 19
+ },
+ {
+  "text": "faux",
+  "start": 102.437,
+  "end": 102.617,
+  "line": 19
+ },
+ {
+  "text": "a",
+  "start": 102.637,
+  "end": 102.657,
+  "line": 19
+ },
+ {
+  "text": "l'air…",
+  "start": 102.717,
+  "end": 102.937,
+  "line": 19
+ },
+ {
+  "text": "trop",
+  "start": 103.217,
+  "end": 103.397,
+  "line": 19
+ },
+ {
+  "text": "parfait.",
+  "start": 103.437,
+  "end": 103.797,
+  "line": 19
+ },
+ {
+  "text": "Alors",
+  "start": 104.197,
+  "end": 104.457,
+  "line": 20
+ },
+ {
+  "text": "si",
+  "start": 104.477,
+  "end": 104.557,
+  "line": 20
+ },
+ {
+  "text": "un",
+  "start": 104.657,
+  "end": 104.717,
+  "line": 20
+ },
+ {
+  "text": "jour,",
+  "start": 104.757,
+  "end": 105.017,
+  "line": 20
+ },
+ {
+  "text": "à",
+  "start": 105.317,
+  "end": 105.337,
+  "line": 20
+ },
+ {
+  "text": "la",
+  "start": 105.397,
+  "end": 105.457,
+  "line": 20
+ },
+ {
+  "text": "fête",
+  "start": 105.517,
+  "end": 105.697,
+  "line": 20
+ },
+ {
+  "text": "foraine,",
+  "start": 105.717,
+  "end": 106.117,
+  "line": 20
+ },
+ {
+  "text": "on",
+  "start": 106.357,
+  "end": 106.417,
+  "line": 20
+ },
+ {
+  "text": "te",
+  "start": 106.457,
+  "end": 106.537,
+  "line": 20
+ },
+ {
+  "text": "parie",
+  "start": 106.617,
+  "end": 106.857,
+  "line": 20
+ },
+ {
+  "text": "qu'on",
+  "start": 106.877,
+  "end": 107.037,
+  "line": 20
+ },
+ {
+  "text": "devinera",
+  "start": 107.057,
+  "end": 107.357,
+  "line": 20
+ },
+ {
+  "text": "ton",
+  "start": 107.437,
+  "end": 107.557,
+  "line": 20
+ },
+ {
+  "text": "nombre…",
+  "start": 107.597,
+  "end": 107.877,
+  "line": 20
+ },
+ {
+  "text": "ne",
+  "start": 108.097,
+  "end": 108.157,
+  "line": 20
+ },
+ {
+  "text": "fais",
+  "start": 108.217,
+  "end": 108.357,
+  "line": 20
+ },
+ {
+  "text": "pas",
+  "start": 108.397,
+  "end": 108.517,
+  "line": 20
+ },
+ {
+  "text": "comme",
+  "start": 108.557,
+  "end": 108.717,
+  "line": 20
+ },
+ {
+  "text": "Hugo.",
+  "start": 108.717,
+  "end": 108.917,
+  "line": 20
+ }
+]

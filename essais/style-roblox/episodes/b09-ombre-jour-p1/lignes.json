@@ -1,0 +1,198 @@
+[
+ {
+  "ligne": 0,
+  "qui": "lucas",
+  "texte": "Dans ce monde, un jour par an, ton ombre vit ta vie à ta place.",
+  "debut": 0.25,
+  "fin": 2.577
+ },
+ {
+  "ligne": 1,
+  "qui": "lucas",
+  "texte": "Ce jour-là, c'est toi qui restes collé par terre. Tout plat. Et tu regardes.",
+  "debut": 2.657,
+  "fin": 5.958
+ },
+ {
+  "ligne": 2,
+  "qui": "lucas",
+  "texte": "À minuit, elle te rend ton corps. Sauf si quelqu'un de ta famille la préfère.",
+  "debut": 6.338,
+  "fin": 9.311
+ },
+ {
+  "ligne": 3,
+  "qui": "lucas",
+  "texte": "L'ombre du boulanger a fait des croissants en forme de cœur. Il les a jetés le lendemain.",
+  "debut": 9.791,
+  "fin": 12.99
+ },
+ {
+  "ligne": 4,
+  "qui": "lucas",
+  "texte": "L'ombre du principal a annulé tous les contrôles. Le lendemain, il s'est collé deux heures.",
+  "debut": 13.37,
+  "fin": 16.884
+ },
+ {
+  "ligne": 5,
+  "qui": "lucas",
+  "texte": "L'ombre de Papi a fait la vaisselle. À minuit, Mamie a hésité. Longtemps.",
+  "debut": 17.264,
+  "fin": 20.775
+ },
+ {
+  "ligne": 6,
+  "qui": "lucas",
+  "texte": "Et l'ombre de Hugo a dit merci. Trois fois. Le prof a appelé ses parents.",
+  "debut": 21.255,
+  "fin": 24.452
+ },
+ {
+  "ligne": 7,
+  "qui": "lucas",
+  "texte": "Moi, c'est Lucas. Mon ombre a rangé ma chambre. Ma mère a pleuré.",
+  "debut": 25.032,
+  "fin": 28.229
+ },
+ {
+  "ligne": 8,
+  "qui": "lucas",
+  "texte": "Cette année, c'était le jour de Clémence. Ma petite sœur. Sept ans.",
+  "debut": 28.709,
+  "fin": 31.921
+ },
+ {
+  "ligne": 9,
+  "qui": "lucas",
+  "texte": "Le matin, elle s'est retrouvée collée au sol de sa chambre. Toute plate. Et son ombre s'est levée.",
+  "debut": 32.201,
+  "fin": 36.214
+ },
+ {
+  "ligne": 10,
+  "qui": "lucas",
+  "texte": "Elle était parfaite.",
+  "debut": 36.694,
+  "fin": 37.381
+ },
+ {
+  "ligne": 11,
+  "qui": "lucas",
+  "texte": "Elle a mangé ses brocolis. Elle a dit bonjour à la voisine. Elle m'a fait un bisou sans que je demande.",
+  "debut": 37.861,
+  "fin": 41.637
+ },
+ {
+  "ligne": 12,
+  "qui": "lucas",
+  "texte": "Maman l'a filmée toute la journée.",
+  "debut": 42.117,
+  "fin": 43.202
+ },
+ {
+  "ligne": 13,
+  "qui": "lucas",
+  "texte": "Papa a dit : enfin une enfant calme.",
+  "debut": 43.682,
+  "fin": 45.062
+ },
+ {
+  "ligne": 14,
+  "qui": "lucas",
+  "texte": "Par terre, la vraie Clémence me suivait partout. Plate. Sur les murs, sous les tables.",
+  "debut": 45.542,
+  "fin": 49.415
+ },
+ {
+  "ligne": 15,
+  "qui": "lucas",
+  "texte": "Elle tapait sur le carrelage. Je croyais qu'elle jouait.",
+  "debut": 49.795,
+  "fin": 51.828
+ },
+ {
+  "ligne": 16,
+  "qui": "lucas",
+  "texte": "L'ombre, elle, évitait toutes les lampes.",
+  "debut": 52.308,
+  "fin": 53.821
+ },
+ {
+  "ligne": 17,
+  "qui": "lucas",
+  "texte": "À minuit moins cinq, toute la famille attendait dans le salon.",
+  "debut": 54.401,
+  "fin": 56.462
+ },
+ {
+  "ligne": 18,
+  "qui": "lucas",
+  "texte": "Minuit. Dans toute la ville, les ombres sont retournées par terre.",
+  "debut": 56.842,
+  "fin": 59.527
+ },
+ {
+  "ligne": 19,
+  "qui": "lucas",
+  "texte": "Pas celle de Clémence.",
+  "debut": 59.907,
+  "fin": 60.741
+ },
+ {
+  "ligne": 20,
+  "qui": "lucas",
+  "texte": "Maman a hésité. Papa aussi. Ils regardaient la vidéo des brocolis.",
+  "debut": 61.421,
+  "fin": 64.608
+ },
+ {
+  "ligne": 21,
+  "qui": "lucas",
+  "texte": "Par terre, la vraie Clémence a écrit avec son doigt, sur le carrelage. Mon prénom.",
+  "debut": 65.188,
+  "fin": 68.523
+ },
+ {
+  "ligne": 22,
+  "qui": "lucas",
+  "texte": "L'ombre m'a pris la main. Elle était froide. Elle a dit :",
+  "debut": 69.003,
+  "fin": 71.393
+ },
+ {
+  "ligne": 23,
+  "qui": "ombre",
+  "texte": "Eux, ils ont hésité. Il reste toi. Choisis.",
+  "debut": 71.773,
+  "fin": 76.327
+ },
+ {
+  "ligne": 24,
+  "qui": "lucas",
+  "texte": "Une seule pourrait être ma sœur demain matin.",
+  "debut": 77.007,
+  "fin": 78.473
+ },
+ {
+  "ligne": 25,
+  "qui": "lucas",
+  "texte": "A, la vraie. Celle qui pleure, qui triche au Uno, et qui me pince.",
+  "debut": 78.953,
+  "fin": 82.196
+ },
+ {
+  "ligne": 26,
+  "qui": "lucas",
+  "texte": "B, l'ombre. Parfaite. Pour toujours.",
+  "debut": 82.576,
+  "fin": 84.953
+ },
+ {
+  "ligne": 27,
+  "qui": "lucas",
+  "texte": "Toi, tu choisis laquelle ?",
+  "debut": 85.633,
+  "fin": 86.757
+ }
+]

@@ -1,0 +1,331 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "dépanneur, par-dessus l'épaule de Bob : il tend deux tickets à la caissière"
+ },
+ {
+  "id": "verdict",
+  "line": 0,
+  "transition": "cut",
+  "action": "gros plan caissière, l'écran du terminal (côté caisse) clignote GAGNANT",
+  "word": "verdict"
+ },
+ {
+  "id": "gratuit",
+  "line": 0,
+  "transition": "cut",
+  "action": "Bob ravi, ticket gratuit en main ; derrière, la caissière glisse l'autre ticket",
+  "word": "gratuit"
+ },
+ {
+  "id": "ecran",
+  "line": 1,
+  "transition": "cut",
+  "action": "macro sur l'écran du terminal : GAGNANT ! 250 000 $"
+ },
+ {
+  "id": "garde",
+  "line": 1,
+  "transition": "cut",
+  "action": "contre-plongée depuis l'intérieur du comptoir : le ticket descend dans la poche, clin d'œil",
+  "word": "et"
+ },
+ {
+  "id": "village",
+  "line": 2,
+  "transition": "fade",
+  "action": "Coboconk, l'été : la façade du magasin, carton COBOCONK"
+ },
+ {
+  "id": "ontario",
+  "line": 2,
+  "transition": "cut",
+  "action": "plan d'échelle : le village, les pins, le lac ; carton ONTARIO, CANADA",
+  "word": "un"
+ },
+ {
+  "id": "numeros",
+  "line": 3,
+  "transition": "cut",
+  "action": "macro du ticket : toujours les mêmes numéros, Bob flou derrière"
+ },
+ {
+  "id": "verifier",
+  "line": 3,
+  "transition": "cut",
+  "action": "plan large du magasin : Bob tend ses tickets, clients au fond",
+  "word": "il"
+ },
+ {
+  "id": "plustard",
+  "line": 4,
+  "transition": "fade",
+  "action": "devant le magasin : la voisine raconte, Bob écoute"
+ },
+ {
+  "id": "groslot",
+  "line": 4,
+  "transition": "cut",
+  "action": "la caissière brandit un chèque géant de 250 000 $",
+  "word": "touché"
+ },
+ {
+  "id": "comprend",
+  "line": 4,
+  "transition": "cut",
+  "action": "gros plan Bob : il comprend, choc puis colère",
+  "word": "et"
+ },
+ {
+  "id": "loterie",
+  "line": 5,
+  "transition": "whip",
+  "action": "bureau LOTERIE DE L'ONTARIO : Bob devant l'employé blasé"
+ },
+ {
+  "id": "police",
+  "line": 5,
+  "transition": "cut",
+  "action": "bureau POLICE PROVINCIALE : le policier prend la plainte",
+  "word": "police"
+ },
+ {
+  "id": "tribunal",
+  "line": 5,
+  "transition": "cut",
+  "action": "tribunal : la juge sur l'estrade, Bob debout",
+  "word": "jusqu"
+ },
+ {
+  "id": "accord",
+  "line": 6,
+  "transition": "cut",
+  "action": "tribunal : l'avocat de la loterie pose l'accord, carton 2005"
+ },
+ {
+  "id": "secret",
+  "line": 6,
+  "transition": "cut",
+  "action": "gros plan avocat : chut, document CONFIDENTIEL",
+  "word": "à"
+ },
+ {
+  "id": "redaction",
+  "line": 7,
+  "transition": "whip",
+  "action": "salle de rédaction de la télé : deux journalistes"
+ },
+ {
+  "id": "seul",
+  "line": 7,
+  "transition": "cut",
+  "action": "gros plan journaliste devant le tableau de l'enquête : et si… ?",
+  "word": "et"
+ },
+ {
+  "id": "chiffres",
+  "line": 8,
+  "transition": "cut",
+  "action": "macro : le listing des gros lots arrive sur le bureau"
+ },
+ {
+  "id": "annees",
+  "line": 8,
+  "transition": "cut",
+  "action": "la journaliste lit, carton 1999 → 2006",
+  "word": "1999"
+ },
+ {
+  "id": "champ",
+  "line": 8,
+  "transition": "cut",
+  "action": "studio : champ de 5 700 tickets dorés, caméra qui survole",
+  "word": "l'ontario"
+ },
+ {
+  "id": "rouges",
+  "line": 9,
+  "transition": "cut",
+  "action": "200 tickets deviennent rouges et se soulèvent"
+ },
+ {
+  "id": "vendeurs",
+  "line": 9,
+  "transition": "cut",
+  "action": "derrière le comptoir : caissière, gérant, patron, chèques en main",
+  "word": "gens"
+ },
+ {
+  "id": "rosenthal",
+  "line": 10,
+  "transition": "whip",
+  "action": "bureau du statisticien : Rosenthal au tableau noir, étiquette"
+ },
+ {
+  "id": "question",
+  "line": 11,
+  "transition": "cut",
+  "action": "gros plan Rosenthal, COMBIEN ? au tableau"
+ },
+ {
+  "id": "chance",
+  "line": 11,
+  "transition": "cut",
+  "action": "macro : un dé roule sur le bureau",
+  "word": "avec"
+ },
+ {
+  "id": "compte",
+  "line": 12,
+  "transition": "cut",
+  "action": "Rosenthal compte au tableau : vendeurs × dépenses"
+ },
+ {
+  "id": "trouve",
+  "line": 12,
+  "transition": "cut",
+  "action": "macro tableau : ≈ 57 entouré",
+  "word": "et"
+ },
+ {
+  "id": "attendus",
+  "line": 13,
+  "transition": "cut",
+  "action": "studio : la pile des 57 attendus monte"
+ },
+ {
+  "id": "gagnes",
+  "line": 13,
+  "transition": "cut",
+  "action": "la pile des 200 gagnés jaillit, caméra qui lève les yeux",
+  "word": "200"
+ },
+ {
+  "id": "proba",
+  "line": 14,
+  "transition": "cut",
+  "action": "Rosenthal, malin : la probabilité ?"
+ },
+ {
+  "id": "zeros",
+  "line": 14,
+  "transition": "cut",
+  "action": "studio : le ruban de 48 zéros se déroule, caméra au ras du sol",
+  "word": "moins"
+ },
+ {
+  "id": "olg",
+  "line": 15,
+  "transition": "cut",
+  "action": "bureau de la loterie : le patron tend SES chiffres"
+ },
+ {
+  "id": "milliards",
+  "line": 15,
+  "transition": "cut",
+  "action": "tableau : 1 sur 7 milliards, Rosenthal triomphe",
+  "word": "moins"
+ },
+ {
+  "id": "autrement",
+  "line": 16,
+  "transition": "cut",
+  "action": "gros plan Rosenthal : PAS DE LA CHANCE"
+ },
+ {
+  "id": "gardaient",
+  "line": 16,
+  "transition": "cut",
+  "action": "dépanneur, le soir : une caissière empoche un ticket gagnant",
+  "word": "des"
+ },
+ {
+  "id": "emission",
+  "line": 17,
+  "transition": "fade",
+  "action": "dépanneur, nuit : la télé annonce le scandale, la caissière a peur"
+ },
+ {
+  "id": "scandale",
+  "line": 17,
+  "transition": "cut",
+  "action": "studio : les journaux tombent en pluie, SCANDALE",
+  "word": "c'est"
+ },
+ {
+  "id": "ombudsman",
+  "line": 17,
+  "transition": "cut",
+  "action": "bureau de l'ombudsman : il lit le dossier",
+  "word": "l'ombudsman"
+ },
+ {
+  "id": "renvoye",
+  "line": 17,
+  "transition": "cut",
+  "action": "le patron de la loterie part avec son carton : RENVOYÉ",
+  "word": "patron"
+ },
+ {
+  "id": "depuis",
+  "line": 18,
+  "transition": "whip",
+  "action": "dépanneur aujourd'hui : l'écran est tourné vers le client"
+ },
+ {
+  "id": "sonne",
+  "line": 18,
+  "transition": "cut",
+  "action": "macro terminal : GAGNANT, DING DING",
+  "word": "la"
+ },
+ {
+  "id": "signe",
+  "line": 18,
+  "transition": "cut",
+  "action": "macro : on signe son ticket",
+  "word": "et"
+ },
+ {
+  "id": "salon",
+  "line": 19,
+  "transition": "fade",
+  "action": "chez Bob, le soir : il lit une lettre dans son fauteuil"
+ },
+ {
+  "id": "lettre",
+  "line": 19,
+  "transition": "cut",
+  "action": "macro : la lettre d'excuses",
+  "word": "lettre"
+ },
+ {
+  "id": "adieu",
+  "line": 19,
+  "transition": "cut",
+  "action": "plan large, la lampe, la caméra recule doucement ; carton 2007",
+  "word": "quelques"
+ },
+ {
+  "id": "toi",
+  "line": 20,
+  "transition": "fade",
+  "action": "dépanneur aujourd'hui : « toi » au comptoir"
+ },
+ {
+  "id": "regarde",
+  "line": 20,
+  "transition": "cut",
+  "action": "par-dessus l'épaule : tu regardes l'écran toi-même",
+  "word": "regarde"
+ },
+ {
+  "id": "boucle",
+  "line": 20,
+  "transition": "cut",
+  "action": "même cadrage que l'ouverture : Bob arrive au comptoir (boucle)",
+  "word": "parce"
+ }
+]

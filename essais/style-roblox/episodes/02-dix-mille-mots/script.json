@@ -1,0 +1,120 @@
+{
+ "titre": "Dans cette ville, tu as 10 000 mots pour toute ta vie",
+ "affichage": {
+  "dix mille": "10 000",
+  "cent": "100",
+  "mille": "1 000",
+  "vingt": "20",
+  "Trois.": "3."
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, tu as dix mille mots pour toute ta vie."
+  ],
+  [
+   "narr",
+   "Après le dernier, plus un son. Jamais."
+  ],
+  [
+   "narr",
+   "Ton compteur flotte au-dessus de ta tête."
+  ],
+  [
+   "narr",
+   "Le boulanger dit bonjour ? Moins un."
+  ],
+  [
+   "narr",
+   "Mon prof de maths est à zéro. Il fait cours avec des pancartes."
+  ],
+  [
+   "narr",
+   "Les couples, eux, se disputent par écrit."
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Je ne parle presque jamais."
+  ],
+  [
+   "narr",
+   "Pas parce que je suis timide."
+  ],
+  [
+   "narr",
+   "Parce que dans cette ville, on peut aussi donner ses mots."
+  ],
+  [
+   "narr",
+   "Chaque dimanche, j'en glissais vingt dans une enveloppe, sous la porte de Rose."
+  ],
+  [
+   "narr",
+   "Rose chante. Tout le temps."
+  ],
+  [
+   "narr",
+   "À la cantine. En classe. Sous la pluie."
+  ],
+  [
+   "narr",
+   "À douze ans, il lui restait déjà moins de mille mots."
+  ],
+  [
+   "narr",
+   "Elle n'a jamais su d'où venaient les enveloppes."
+  ],
+  [
+   "narr",
+   "Au collège, on m'appelait « le muet ». Je m'en fichais."
+  ],
+  [
+   "narr",
+   "À dix-sept ans, mon compteur est passé sous les cent."
+  ],
+  [
+   "narr",
+   "Ma mère pleurait chaque fois que je lui disais bonsoir."
+  ],
+  [
+   "narr",
+   "Six ans plus tard, elle chantait encore."
+  ],
+  [
+   "narr",
+   "Hier, c'était la fête de la ville. Rose a chanté devant tout le monde."
+  ],
+  [
+   "narr",
+   "Moi, j'étais au fond. Mon compteur ?",
+   0.4
+  ],
+  [
+   "narr",
+   "Trois.",
+   0.5
+  ],
+  [
+   "narr",
+   "Elle est descendue de la scène. Elle est venue droit sur moi."
+  ],
+  [
+   "rose",
+   "C'était toi, les enveloppes ?"
+  ],
+  [
+   "narr",
+   "Il me restait trois mots.",
+   0.4
+  ],
+  [
+   "narr",
+   "Je les ai dits.",
+   0.6
+  ],
+  [
+   "narr",
+   "Toi, tu aurais dit quoi ?"
+  ]
+ ]
+}

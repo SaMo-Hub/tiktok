@@ -1,0 +1,27 @@
+{
+  "titre": "Dans mon monde, un renard à neuf queues a détruit tout un village.",
+  "texte_tiktok": "Dans mon monde, un renard à neuf queues a détruit tout un village 🦊 Et il dort dans mon ventre. Toi, tu aurais fait quoi à ma place ?\n\n#roblox #robloxstory #dansmonmonde #ninja #anime",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 99.5
+  },
+  "musique": {
+    "fichier": "TEMPOREX « Numbers » (essais/style-roblox/musique-gta/, même musique que les autres vidéos Roblox), posée par outils/musique_coupee.py",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/c02-mille-clones (tournage Roblox Studio image par image à 30 i/s, studio/C02.lua + C02Plans.lua), adaptation française du script de la vidéo Naruto de craftee_films (Instagram DfRyPOQj03F), décision de Sacha du 23/11/2026",
+  "publication": {
+    "buffer_post": "6b053971b34a1444db92c0ad",
+    "prevue": "2026-11-24T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-mon-monde/2026-11-24-renard-a-neuf-queues",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795504494/tiktok/dans-mon-monde/2026-11-24-renard-a-neuf-queues.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-24T18:04:13.734Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7711800075374103847"
+  },
+  "statut": "publiée"
+}

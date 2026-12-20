@@ -1,0 +1,32 @@
+{
+ "titre": "Dans ce monde, on peut vendre ses souvenirs à la boutique de la place.",
+ "serie": "Dans ce monde…",
+ "affichage": {
+  "vingt euros": "20 €",
+  "deux cents": "200"
+ },
+ "lignes": [
+  ["jade", "Dans ce monde, on peut vendre ses souvenirs à la boutique de la place.", 0.3],
+  ["jade", "Ding ! Vendu. Il disparaît de ta tête. Pour toujours.", 0.5],
+  ["jade", "Le maire a vendu tous ses discours ratés. Il croit qu'il n'en a jamais raté.", 0.4],
+  ["jade", "Papi a vendu le jour où il a perdu son dentier dans la mer. Mamie le lui raconte. Il rit à chaque fois.", 0.5],
+  ["jade", "Le boulanger revend ses dimanches chez sa belle-mère. Vingt euros pièce. Il en a vendu deux cents.", 0.5],
+  ["jade", "Moi, c'est Jade. Et j'avais un souvenir que je détestais.", 0.5],
+  ["jade", "Un mercredi, Clémence avait cassé ma console. Sans faire exprès.", 0.4],
+  ["jade", "Et moi, j'avais crié. Des choses horribles. Qu'elle n'était pas ma vraie sœur.", 0.6],
+  ["jade", "Elle n'a pas pleuré. Elle est juste partie dans sa chambre.", 0.6],
+  ["jade", "Ce souvenir me suivait partout. Alors je suis allée à la boutique.", 0.4],
+  ["jade", "Ding ! Le vendeur l'a mis dans un bocal. Vingt euros. Une petite lumière rouge.", 0.5],
+  ["jade", "En sortant, je ne savais plus pourquoi j'étais triste. C'était parfait.", 0.6],
+  ["jade", "Le lendemain, Clémence est rentrée avec sa tirelire. Vide.", 0.4],
+  ["jade", "Et un bocal. Avec une petite lumière rouge.", 0.5],
+  ["clemence", "Je l'ai racheté. Vingt euros.", 0.5],
+  ["jade", "Je ne comprenais pas. Pourquoi racheter un souvenir horrible ?", 0.4],
+  ["clemence", "Si tu l'oublies, tu ne sauras jamais que je t'ai pardonné.", 0.8],
+  ["jade", "Ding. Elle a ouvert le bocal.", 0.5],
+  ["jade", "Tout est revenu. Les cris. La console. Sa porte fermée.", 0.5],
+  ["jade", "Et juste après, un souvenir que je n'avais jamais vu.", 0.4],
+  ["jade", "Elle, ce soir-là, derrière sa porte, en train de recoller ma console. Avec du scotch.", 0.6],
+  ["jade", "La console ne marche toujours pas. Le scotch, si."]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "titre": "Et si ta batterie de téléphone était ta propre énergie ?",
+  "texte_tiktok": "Et si ta batterie de téléphone était ta propre énergie ? À 20 % tu bâilles en réunion, à 1 % tu t'effondres dans le métro… et celui qui a le bon câble devient ton héros 🔋 Tu es à combien, là ?\n\n#etsitoi #etsi #superpouvoir #batterie #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 %",
+  "duree_s": 62.2,
+  "couverture": {
+    "image_s": 52.6,
+    "texte": "BATTERIE = ÉNERGIE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "quirky-talking-cute.mp3",
+    "titre": "Talking Cute (Chiptune)",
+    "auteur": "josepharaoh99",
+    "licence": "CC0 1.0",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae9798d64e1ad8ea2e8e094",
+    "prevue": "2026-11-04T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-03-batterie-ton-energie",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793685897/tiktok/et-si-toi/2026-11-03-batterie-ton-energie.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-04T18:06:10.193Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7704378826788293921"
+  },
+  "pret_a_publier": true
+}

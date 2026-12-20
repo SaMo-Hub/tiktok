@@ -1,0 +1,191 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, tout le monde joue à GTA six. Sauf moi.",
+  "debut": 0.25,
+  "fin": 3.099
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ce matin, personne n'est allé travailler. Le maire, le prof, même papi. Cent quatre ans.",
+  "debut": 3.179,
+  "fin": 8.042
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Eux, ils jouent pour les missions.",
+  "debut": 8.122,
+  "fin": 9.341
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Moi, je joue pour une seule petite icône sur la carte. Le talon rose.",
+  "debut": 9.421,
+  "fin": 12.606
+ },
+ {
+  "ligne": 4,
+  "qui": "mere",
+  "texte": "C'est quoi, ça ?",
+  "debut": 12.686,
+  "fin": 13.848
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le magasin de chaussures, maman.",
+  "debut": 13.928,
+  "fin": 15.444
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Essai numéro un. J'ai volé une voiture.",
+  "debut": 15.524,
+  "fin": 17.493
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Flashé à deux kilomètres-heure au-dessus de la limite. Le radar, c'était le maire. Caché dans une poubelle.",
+  "debut": 17.573,
+  "fin": 22.736
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Essai numéro deux. J'ai couru.",
+  "debut": 22.816,
+  "fin": 24.499
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le prof de maths m'a rattrapé. Pour me rendre ma copie. Zéro.",
+  "debut": 24.579,
+  "fin": 27.877
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Essai numéro trois. J'ai pris un hélicoptère.",
+  "debut": 27.957,
+  "fin": 30.147
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Une roquette, depuis le toit. Papi. Cent quatre ans. Lance-roquettes.",
+  "debut": 30.227,
+  "fin": 34.246
+ },
+ {
+  "ligne": 12,
+  "qui": "papi",
+  "texte": "J'ai attendu ce jeu treize ans, petit.",
+  "debut": 34.326,
+  "fin": 36.472
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Essai numéro quatre. Déguisé en buisson.",
+  "debut": 36.552,
+  "fin": 38.778
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Le jardinier de la mairie m'a taillé. Le jardinier, c'était encore le maire.",
+  "debut": 38.858,
+  "fin": 42.183
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Essai numéro cinq. Mon voisin m'a filmé en direct.",
+  "debut": 42.263,
+  "fin": 44.836
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Le tchat a écrit : « Le magasin de chaussures. Mais oui. »",
+  "debut": 44.916,
+  "fin": 47.567
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Essai numéro six. J'ai fait le truc le plus fou de tout GTA.",
+  "debut": 47.647,
+  "fin": 50.387
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "J'ai attendu le bus. Vingt minutes. Personne ne cherche quelqu'un qui attend le bus.",
+  "debut": 50.467,
+  "fin": 54.357
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "La porte était là. Rose. Elle brillait.",
+  "debut": 54.437,
+  "fin": 56.771
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Et là, je les ai vus. Le maire. Le prof. Papi. Même maman.",
+  "debut": 56.851,
+  "fin": 60.565
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Tous en train de courir vers la même porte.",
+  "debut": 60.645,
+  "fin": 62.252
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Ils ne voulaient pas m'arrêter. Ils faisaient la course.",
+  "debut": 62.332,
+  "fin": 64.415
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "J'ai poussé la porte le premier.",
+  "debut": 64.495,
+  "fin": 65.663
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Papi était déjà au premier rang.",
+  "debut": 66.043,
+  "fin": 67.295
+ },
+ {
+  "ligne": 25,
+  "qui": "papi",
+  "texte": "Trop lent, petit.",
+  "debut": 67.375,
+  "fin": 68.423
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Bon. Encore un essai.",
+  "debut": 68.803,
+  "fin": 70.075
+ }
+]

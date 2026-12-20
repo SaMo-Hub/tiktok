@@ -1,0 +1,184 @@
+{
+  "slug": "2026-11-06-scroller-vieillir",
+  "title": "Et si chaque minute passée à scroller te faisait vieillir d'une heure ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton petit frère a douze ans.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et des cheveux blancs.",
+      "pause": 0.4
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "La règle : chaque minute passée à scroller te fait vieillir d'une heure.",
+      "pause": 0.25
+    },
+    {
+      "id": "s02a",
+      "shot": "regle",
+      "text": "Une heure de scroll ? Deux jours et demi.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Et toi, tu scrolles combien par jour ?",
+      "pause": 0.45
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Scroll numéro un : aux toilettes.",
+      "pause": 0.35
+    },
+    {
+      "id": "s03",
+      "shot": "toilettes",
+      "text": "Tu t'assois cinq minutes. Juste une vidéo.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03b",
+      "shot": "toilettes",
+      "text": "Tu ressors une heure et quart plus tard…",
+      "pause": 0.1
+    },
+    {
+      "id": "s03c",
+      "shot": "toilettes",
+      "text": "avec une barbe de trois jours.",
+      "pause": 0.45
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Scroll numéro deux : au lit.",
+      "pause": 0.35
+    },
+    {
+      "id": "s04",
+      "shot": "lit",
+      "text": "Vingt-deux heures. Une dernière vidéo.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04b",
+      "shot": "lit",
+      "text": "Tu relèves la tête : il est une heure du matin.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04c",
+      "shot": "lit",
+      "text": "Trois heures de scroll. Une semaine de vie.",
+      "pause": 0.35
+    },
+    {
+      "id": "s05",
+      "shot": "chien",
+      "text": "Tous les soirs comme ça ? Sept ans de plus par an.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05a",
+      "shot": "chien",
+      "text": "À trente ans, ton corps en aura plus de cent.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05b",
+      "shot": "chien",
+      "text": "Tu vieillis comme un chien.",
+      "pause": 0.45
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Scroll numéro trois : ton petit frère.",
+      "pause": 0.35
+    },
+    {
+      "id": "s06",
+      "shot": "frere",
+      "text": "Lui, c'est neuf heures de vidéos par jour.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06b",
+      "shot": "frere",
+      "text": "Trois semaines de vie. Chaque jour.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06c",
+      "shot": "frere",
+      "text": "Douze ans, une canne, un dentier… et il râle :",
+      "pause": 0.1
+    },
+    {
+      "id": "s06d",
+      "shot": "frere",
+      "text": "« De mon temps, les vidéos duraient quinze secondes ! »",
+      "pause": 0.45,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "-4%",
+        "pitch": "-12Hz"
+      }
+    },
+    {
+      "id": "s07",
+      "shot": "pose",
+      "text": "Alors toi, tu poses ton téléphone. Pour de bon.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07b",
+      "shot": "ennui",
+      "text": "Sauf que sans lui, tu t'ennuies tellement…",
+      "pause": 0.1
+    },
+    {
+      "id": "s07c",
+      "shot": "ennui",
+      "text": "que chaque minute te paraît durer une heure.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07d",
+      "shot": "ennui",
+      "text": "Tu comptes les secondes. Une par une.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "ennui",
+      "text": "Alors tu le reprends.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08b",
+      "shot": "video",
+      "text": "Et cette vidéo ? Elle dure une minute.",
+      "pause": 0.25
+    },
+    {
+      "id": "s08c",
+      "shot": "video",
+      "text": "Tu viens de vieillir d'une heure.",
+      "pause": 1.1
+    }
+  ]
+}

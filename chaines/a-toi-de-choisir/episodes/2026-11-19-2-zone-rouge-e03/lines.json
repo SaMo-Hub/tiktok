@@ -1,0 +1,146 @@
+[
+ {
+  "text": "Tu descends. Seul, avec la clé du troisième.",
+  "start": 0.07,
+  "end": 2.735,
+  "bloc": "accroche"
+ },
+ {
+  "text": "La porte s'ouvre sur le noir.",
+  "start": 3.066,
+  "end": 4.504,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Et ce qui reniflait fonce sur toi.",
+  "start": 4.857,
+  "end": 6.491,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Deux petits yeux. Quatre petites pattes.",
+  "start": 6.957,
+  "end": 9.17,
+  "bloc": "le carlin"
+ },
+ {
+  "text": "C'est un carlin. En pull. Il s'appelle Biscotte, c'est écrit sur sa gamelle.",
+  "start": 9.45,
+  "end": 13.404,
+  "bloc": "le carlin"
+ },
+ {
+  "text": "Il n'a rien d'un zombie. Il a juste faim. Comme toi.",
+  "start": 13.868,
+  "end": 16.562,
+  "bloc": "le carlin"
+ },
+ {
+  "text": "Le placard est là. Plein.",
+  "start": 16.939,
+  "end": 18.242,
+  "bloc": "le placard"
+ },
+ {
+  "text": "Des packs d'eau, des conserves. Et tout au fond, une radio à manivelle.",
+  "start": 18.608,
+  "end": 22.486,
+  "bloc": "le placard"
+ },
+ {
+  "text": "Tu remplis ton sac. Vous avez de quoi tenir 5 jours.",
+  "start": 22.753,
+  "end": 25.209,
+  "bloc": "le placard"
+ },
+ {
+  "text": "Et cette radio, c'est le vrai trésor.",
+  "start": 25.471,
+  "end": 27.327,
+  "bloc": "1 · la radio"
+ },
+ {
+  "text": "Pendant une alerte, l'État parle à la radio. Sur ici, l'ancien France Bleu. Et sur France Info.",
+  "start": 27.623,
+  "end": 32.974,
+  "bloc": "1 · la radio"
+ },
+ {
+  "text": "Plus de courant ? Plus de réseau ? Un poste à piles suffit. Ou à manivelle.",
+  "start": 33.3,
+  "end": 37.967,
+  "bloc": "1 · la radio"
+ },
+ {
+  "text": "Tu tournes la manivelle. Une voix grésille.",
+  "start": 38.259,
+  "end": 40.594,
+  "bloc": "le message"
+ },
+ {
+  "text": "Personnes griffées : fièvre en 24 heures. Isolez-les.",
+  "start": 41.168,
+  "end": 45.025,
+  "bloc": "le message"
+ },
+ {
+  "text": "Griffées. Comme le poignet de Madame Morel. Qui t'attend chez toi.",
+  "start": 45.284,
+  "end": 48.57,
+  "bloc": "le message"
+ },
+ {
+  "text": "Biscotte aboie. Une fois. Très fort.",
+  "start": 49.012,
+  "end": 51.565,
+  "bloc": "l'escalier"
+ },
+ {
+  "text": "En bas, la porte de l'immeuble claque.",
+  "start": 51.845,
+  "end": 53.882,
+  "bloc": "l'escalier"
+ },
+ {
+  "text": "Des pas montent l'escalier. Et un snif.",
+  "start": 54.199,
+  "end": 56.433,
+  "bloc": "l'escalier"
+ },
+ {
+  "text": "C'est le voisin du troisième. Il revient de son jogging, comme tous les matins.",
+  "start": 56.894,
+  "end": 60.738,
+  "bloc": "l'escalier"
+ },
+ {
+  "text": "Il rentre chez lui.",
+  "start": 61.055,
+  "end": 61.869,
+  "bloc": "l'escalier"
+ },
+ {
+  "text": "Tu as dix secondes.",
+  "start": 62.194,
+  "end": 63.048,
+  "bloc": "vote"
+ },
+ {
+  "text": "Monter, c'est courir chez toi avec le sac. Mais il suivra ton odeur jusqu'à ta porte.",
+  "start": 63.354,
+  "end": 67.45,
+  "bloc": "vote"
+ },
+ {
+  "text": "Cacher, c'est rester ici, dans le noir. Chez lui.",
+  "start": 67.69,
+  "end": 70.66,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode quatre.",
+  "start": 71.033,
+  "end": 74.484,
+  "bloc": "vote"
+ }
+]

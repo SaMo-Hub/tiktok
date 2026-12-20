@@ -1,0 +1,5 @@
+{
+  "name": "essai-style-pixel",
+  "private": true,
+  "description": "Essai de style (jeu indé low-poly, textures pixel). Pas un workspace : utilise le node_modules de la racine sans installation."
+}

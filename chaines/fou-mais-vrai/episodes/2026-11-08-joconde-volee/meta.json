@@ -1,0 +1,39 @@
+{
+  "titre": "Le voleur qui a rendu la Joconde célèbre",
+  "legende": "Ils faisaient la queue pour regarder un mur vide 🖼️ Le 21 août 1911, le vitrier Vincenzo Peruggia sort la Joconde du Louvre, et pendant deux ans les foules viennent fixer les quatre crochets. Même Kafka. Le tableau, jusque-là connu surtout des amateurs, devient le plus célèbre du monde… grâce à un voleur. Tu savais que sa célébrité venait d'un vol ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#joconde",
+    "#louvre",
+    "#art",
+    "#lesaviezvous"
+  ],
+  "duree_s": 68.9,
+  "couverture": {
+    "image_s": 4.0,
+    "texte": "UN VOL L'A RENDUE CÉLÈBRE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia, « Vincenzo Peruggia » ; AP / The Spokesman-Review, « How the 1911 theft of the Mona Lisa made it the world's most famous painting » (2019) ; NPR, « The Theft That Made The Mona Lisa A Masterpiece » (2011) ; Encyclopædia Universalis, « La Joconde ». Personnages, unes de journaux et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « le montage alterné »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af07228229bf05dafb10c20",
+    "prevue": "2026-11-09T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-08-joconde-volee",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794142757/tiktok/fou-mais-vrai/2026-11-08-joconde-volee.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-09T18:06:25.288Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7706234037546913056"
+  }
+}

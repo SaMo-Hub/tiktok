@@ -1,0 +1,25 @@
+{
+  "slug": "2026-11-04-message-en-vu",
+  "title": "Et si chaque message laissé en « vu » te faisait perdre un cheveu ?",
+  "voice": { "engine": "edge-tts", "name": "fr-FR-HenriNeural", "rate": "+5%" },
+  "scenes": [
+    { "id": "s01", "shot": "ouverture", "text": "Tu laisses ta mère en vu.", "pause": 0.1 },
+    { "id": "s01b", "shot": "ouverture", "text": "Un cheveu tombe.", "pause": 0.35 },
+    { "id": "s02", "shot": "regle", "text": "Depuis ce matin, chaque message lu sans réponse t'arrache un cheveu.", "pause": 0.3 },
+    { "id": "s03", "shot": "fier", "text": "Pas de panique : tu en as cent mille. La pub de pizza ? En vu. Ton ex ? En vu.", "pause": 0.3 },
+    { "id": "s04", "shot": "groupe", "text": "Sauf que tu es dans le groupe de la famille.", "pause": 0.1 },
+    { "id": "s04b", "shot": "groupe", "text": "Tata Martine envoie quarante photos de son chat. Mamie souhaite bonne nuit… à dix heures du matin.", "pause": 0.3 },
+    { "id": "s05", "shot": "quitte", "text": "Tu quittes le groupe. Ta tante te rajoute dans la minute.", "pause": 0.3 },
+    { "id": "s06", "shot": "miroir", "text": "Le premier soir, ta frange recule. Le deuxième, un trou. Le troisième : chauve comme une boule de bowling.", "pause": 0.35 },
+    { "id": "s07", "shot": "bureau", "text": "Sauf qu'au bureau, tu n'es pas le seul chauve. La règle vaut pour tout le monde.", "pause": 0.15 },
+    { "id": "s07b", "shot": "bureau", "text": "Un crâne chauve, c'est quelqu'un qui laisse en vu. Alors qui te laisse en vu, toi ?", "pause": 0.35 },
+    { "id": "c1", "shot": "carte1", "text": "Suspect numéro un : ton crush.", "pause": 0.25 },
+    { "id": "s08", "shot": "crush", "text": "Tu lui as écrit il y a trois jours. Elle a tous ses cheveux. Bonne nouvelle ? Non : elle n'a même pas ouvert ton message.", "pause": 0.35 },
+    { "id": "c2", "shot": "carte2", "text": "Suspect numéro deux : Léo, ton meilleur pote.", "pause": 0.25 },
+    { "id": "s09", "shot": "leo", "text": "Il garde sa casquette. Tu la lui enlèves : chauve comme un œuf. Il lit tout… et ne répond jamais.", "pause": 0.35 },
+    { "id": "c3", "shot": "carte3", "text": "Suspect numéro trois : ta mère.", "pause": 0.25 },
+    { "id": "s10", "shot": "maman", "text": "Elle a plus de cheveux que jamais. Elle répond à tout, en quatre secondes, avec onze émojis.", "pause": 0.2 },
+    { "id": "s10b", "shot": "maman", "text": "De toute ta vie, elle ne t'a jamais laissé en vu. Pas une seule fois.", "pause": 0.3 },
+    { "id": "s11", "shot": "fin", "text": "Elle t'écrit : « Tu rentres quand ? »", "pause": 0.6 }
+  ]
+}

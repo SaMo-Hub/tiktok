@@ -1,0 +1,215 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "le téléphone de campagne sonne au fond du gouffre gelé, Michel sursaute"
+ },
+ {
+  "id": "appel",
+  "line": 0,
+  "word": "michel",
+  "transition": "cut",
+  "action": "en haut, l'équipe annonce la fin, tout sourire"
+ },
+ {
+  "id": "croit",
+  "line": 1,
+  "transition": "cut",
+  "action": "gros plan Michel au combiné : 20 AOÛT ?"
+ },
+ {
+  "id": "vrai",
+  "line": 1,
+  "word": "pas",
+  "transition": "cut",
+  "action": "le calendrier de l'équipe : 14 SEPTEMBRE"
+ },
+ {
+  "id": "perdu",
+  "line": 2,
+  "transition": "cut",
+  "action": "Michel sous le choc, les feuilles du calendrier s'envolent : − 25 JOURS"
+ },
+ {
+  "id": "juillet",
+  "line": 3,
+  "transition": "fade",
+  "action": "retour en arrière : juillet 1962, Michel marche vers l'entrée, l'équipe salue"
+ },
+ {
+  "id": "nom",
+  "line": 4,
+  "transition": "cut",
+  "action": "étiquette MICHEL SIFFRE, géologue, 23 ans"
+ },
+ {
+  "id": "descente",
+  "line": 4,
+  "word": "descend",
+  "transition": "whip",
+  "action": "la montagne en coupe : on suit Michel dans le boyau, compteur de profondeur"
+ },
+ {
+  "id": "scarasson",
+  "line": 4,
+  "word": "scarasson",
+  "transition": "cut",
+  "action": "recul sur la coupe entière : GOUFFRE DE SCARASSON"
+ },
+ {
+  "id": "glacier",
+  "line": 5,
+  "transition": "cut",
+  "action": "orbite dans la salle : glacier, stalactites de glace"
+ },
+ {
+  "id": "tente",
+  "line": 5,
+  "word": "tente",
+  "transition": "cut",
+  "action": "la tente, Michel assis ; la lampe s'allume (CLIC)"
+ },
+ {
+  "id": "montre",
+  "line": 5,
+  "word": "montre",
+  "transition": "cut",
+  "action": "il regarde son poignet nu"
+ },
+ {
+  "id": "rien",
+  "line": 6,
+  "transition": "cut",
+  "action": "recul : Michel tout petit dans le noir"
+ },
+ {
+  "id": "froid",
+  "line": 6,
+  "word": "froid",
+  "transition": "cut",
+  "action": "il grelotte (BRRR), descente sur ses pieds dans la flaque"
+ },
+ {
+  "id": "fil",
+  "line": 7,
+  "transition": "cut",
+  "action": "on suit le câble du téléphone qui remonte dans le noir"
+ },
+ {
+  "id": "equipe",
+  "line": 7,
+  "word": "équipe",
+  "transition": "whip",
+  "action": "le camp à l'entrée : l'équipe, la table, le câble qui entre dans la roche"
+ },
+ {
+  "id": "reveil",
+  "line": 8,
+  "word": "réveille",
+  "transition": "cut",
+  "action": "dans la tente : il se réveille et appelle"
+ },
+ {
+  "id": "mange",
+  "line": 8,
+  "word": "mange",
+  "transition": "cut",
+  "action": "il mange une conserve au téléphone"
+ },
+ {
+  "id": "dormir",
+  "line": 8,
+  "word": "dormir",
+  "transition": "cut",
+  "action": "il s'endort, la lampe s'éteint"
+ },
+ {
+  "id": "interdit",
+  "line": 9,
+  "transition": "whip",
+  "action": "l'équipe cache la montre : L'HEURE ? INTERDIT !"
+ },
+ {
+  "id": "compte",
+  "line": 10,
+  "transition": "cut",
+  "action": "Michel compte sur ses doigts, les nombres défilent jusqu'à 120"
+ },
+ {
+  "id": "chrono",
+  "line": 11,
+  "transition": "cut",
+  "action": "en haut, le chronomètre : 5 MINUTES"
+ },
+ {
+  "id": "deux",
+  "line": 11,
+  "word": "lui",
+  "transition": "cut",
+  "action": "Michel, fier : 2 MINUTES ?"
+ },
+ {
+  "id": "dort",
+  "line": 12,
+  "transition": "cut",
+  "action": "il dort, l'horloge tourne : 2 HEURES puis 18 HEURES"
+ },
+ {
+  "id": "sieste",
+  "line": 13,
+  "transition": "cut",
+  "action": "il se réveille en s'étirant : PETITE SIESTE !"
+ },
+ {
+  "id": "jours",
+  "line": 13,
+  "word": "jours",
+  "transition": "cut",
+  "action": "le calendrier s'effeuille tout seul"
+ },
+ {
+  "id": "notes",
+  "line": 14,
+  "transition": "whip",
+  "action": "en haut, l'équipe relit les notes : surprise"
+ },
+ {
+  "id": "tableau",
+  "line": 14,
+  "word": "corps",
+  "transition": "cut",
+  "action": "le tableau des relevés : ses couchers se décalent"
+ },
+ {
+  "id": "decalage",
+  "line": 15,
+  "transition": "cut",
+  "action": "gros plan sur le tableau : + 30 MIN PAR JOUR, 1 JOURNÉE = 24 H 30"
+ },
+ {
+  "id": "horloge",
+  "line": 16,
+  "transition": "cut",
+  "action": "Michel, une horloge qui brille dans la poitrine ; clin d'œil sur « mesurer »"
+ },
+ {
+  "id": "nasa",
+  "line": 17,
+  "transition": "fade",
+  "action": "la nuit, une fusée monte au loin : LA NASA S'Y INTÉRESSE"
+ },
+ {
+  "id": "sixmois",
+  "line": 17,
+  "word": "dix",
+  "transition": "whip",
+  "action": "1972 : Michel redescend, 6 MOIS SOUS TERRE"
+ },
+ {
+  "id": "fin",
+  "line": 18,
+  "transition": "cut",
+  "action": "retour dans la grotte : le téléphone sonne à nouveau (même cadrage que l'ouverture)"
+ }
+]

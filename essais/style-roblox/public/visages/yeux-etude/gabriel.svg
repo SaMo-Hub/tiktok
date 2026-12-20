@@ -1,0 +1,44 @@
+<svg width="1100" height="350" viewBox="0 0 1100 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="ga-iris"><path d="M487 250 C487 172 530 132 625 132 C720 132 763 172 763 250 C763 286 750 309 725 309 L525 310 C500 310 487 286 487 250 Z"/></clipPath>
+<linearGradient id="ga-reflet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1010"/><stop offset="0.35" stop-color="#6e5550"/><stop offset="1" stop-color="#b9a7a2"/></linearGradient>
+<linearGradient id="ga-joue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b4b0" stop-opacity="0.15"/><stop offset="0.6" stop-color="#e7a09c" stop-opacity="0.85"/><stop offset="1" stop-color="#e7a09c" stop-opacity="0.2"/></linearGradient>
+</defs>
+<g id="09 Plis de paupiere" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#1d1a1c" stroke-width="4.5">
+<path d="M237 36 C290 18 360 12 430 21"/>
+<path d="M496 32 L738 40 C790 62 835 95 868 131"/>
+</g>
+<g id="08 Rouge sous le coin externe"><path d="M266 222 C290 262 340 296 400 310 C420 316 440 320 452 318 C420 326 385 322 350 306 C310 288 280 256 266 222 Z" fill="url(#ga-joue)"/></g>
+<g id="02 Blanc de l'oeil"><path d="M262 140 L570 136 L570 312 L440 310 C400 300 370 285 350 268 L305 236 Z" fill="#ffffff"/></g>
+<g id="03 Ombre du blanc">
+<path d="M262 140 L570 136 L570 196 L300 214 Z" fill="#a593a6"/>
+<path d="M300 214 L570 196 L570 222 L306 236 Z" fill="#dcbcc4"/>
+</g>
+<g id="04 Regard" clip-path="url(#ga-iris)">
+<g id="Pupille + iris">
+<rect id="iris - fond clair" x="480" y="130" width="290" height="190" fill="#8fd3ee"/>
+<path id="iris - bleu moyen" d="M480 130 H770 V250 C735 232 700 228 668 250 C650 262 610 262 592 250 C560 228 520 232 480 258 Z" fill="#4f8fd6"/>
+<path id="iris - bleu sombre" d="M480 130 H770 V214 C735 196 700 190 664 214 C650 224 612 224 598 214 C562 190 522 196 480 226 Z" fill="#2c3f8c"/>
+<path id="iris - reflet violet" d="M640 130 H770 V196 C740 180 700 172 660 178 Z" fill="#6b3d8f" fill-opacity="0.75"/>
+<path id="iris - rayons sombres" d="M520 150 L540 200 L528 204 L506 156 Z M556 142 L572 190 L560 192 L544 146 Z M700 150 L716 196 L704 200 L690 154 Z" fill="#1d2a66"/>
+<g id="iris - arcs" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#2f6fc0" stroke-width="6">
+<path d="M522 232 C526 262 540 284 562 296"/><path d="M546 228 C552 250 562 266 578 276"/>
+<path d="M708 226 C706 252 696 272 680 286"/><path d="M730 236 C730 262 720 282 704 296"/>
+</g>
+<path id="iris - lueur du bas" d="M560 312 C580 296 606 290 632 290 C660 290 690 296 706 312 Z" fill="#c4ecf6"/>
+<path id="iris - anneau clair" d="M588 268 C610 258 660 258 684 268 C660 276 612 276 588 268 Z" fill="#b6e6f4"/>
+<ellipse id="pupille" cx="628" cy="206" rx="20" ry="33" fill="#5a2a6c" stroke="#e9d8f2" stroke-width="3"/>
+<circle id="lumiere blanche" cx="662" cy="192" r="12" fill="#ffffff"/>
+</g>
+</g>
+<g id="05 Contour de l'iris"><path d="M487 250 C487 172 530 132 625 132 C720 132 763 172 763 250 C763 286 750 309 725 309 L525 310 C500 310 487 286 487 250 Z" fill="none" stroke="#1c2752" stroke-width="5"/></g>
+<g id="06 Reflet sur le bord"><ellipse cx="490" cy="286" rx="17" ry="8" fill="#ffffff"/></g>
+<g id="07 Contour du bas" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#1d1a1c" stroke-width="5"><path d="M350 268 C378 290 410 306 444 310 L752 306"/></g>
+<g id="01 Masse des cils">
+<path id="aile - dessous" d="M82 64 L262 140 L306 238 L298 240 L212 128 Z" fill="#7a4d55"/>
+<path id="cils violets" d="M690 132 C750 140 800 160 836 200 C856 224 870 248 878 272 C850 236 818 210 780 190 C750 174 720 164 690 158 Z" fill="#5d3a6e"/>
+<path id="masse noire" d="M80 62 C200 70 380 70 500 68 C600 70 690 86 760 112 C820 138 858 168 886 202 C846 176 800 152 748 136 C700 138 600 140 500 136 L262 140 L212 128 Z" fill="#0c0a0c"/>
+<path id="reflet des cils" d="M392 132 C410 112 440 102 470 100 L680 108 C706 116 726 126 742 136 L500 136 Z" fill="url(#ga-reflet)"/>
+<path id="stries" d="M506 100 L560 136 L544 136 L492 100 Z M546 102 L600 136 L586 136 L534 102 Z M590 104 L640 136 L628 136 L578 104 Z" fill="#0c0a0c"/>
+</g>
+</svg>

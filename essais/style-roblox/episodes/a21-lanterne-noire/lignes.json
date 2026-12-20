@@ -1,0 +1,198 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, à quinze ans, tu allumes une lanterne.",
+  "debut": 0.25,
+  "fin": 2.209
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Et la couleur de ta flamme décide de toute ta vie.",
+  "debut": 2.289,
+  "fin": 3.776
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Rouge, tu commandes le feu. Bleu, la glace. Violet, la foudre.",
+  "debut": 3.856,
+  "fin": 7.841
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Les flammes rouges deviennent généraux. Les bleues, capitaines de navire.",
+  "debut": 7.921,
+  "fin": 10.809
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Et ceux dont la lanterne reste éteinte balaient les rues. Pour toujours.",
+  "debut": 10.889,
+  "fin": 13.392
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Moi, c'est Milo. Ma mère recoud les habits des autres, la nuit, à la lueur d'une seule bougie.",
+  "debut": 13.722,
+  "fin": 17.661
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Chaque soir, elle me disait :",
+  "debut": 17.741,
+  "fin": 18.803
+ },
+ {
+  "ligne": 7,
+  "qui": "mere",
+  "texte": "Tu verras. Ta flamme sera la plus belle.",
+  "debut": 18.883,
+  "fin": 21.646
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Le jour de mes quinze ans, toute la ville était dans la grande salle.",
+  "debut": 22.026,
+  "fin": 24.025
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Côme, le fils du gouverneur, est passé juste avant moi.",
+  "debut": 24.105,
+  "fin": 26.27
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Sa lanterne a craché une colonne de feu jusqu'au plafond. Tout le monde a hurlé de joie.",
+  "debut": 26.35,
+  "fin": 29.541
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "En revenant, il m'a bousculé.",
+  "debut": 29.621,
+  "fin": 30.723
+ },
+ {
+  "ligne": 12,
+  "qui": "come",
+  "texte": "À toi, le rapiécé.",
+  "debut": 30.803,
+  "fin": 31.901
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "J'ai posé la main sur la lanterne.",
+  "debut": 32.231,
+  "fin": 33.341
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Elle ne s'est pas allumée.",
+  "debut": 33.421,
+  "fin": 34.123
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Elle est devenue noire. Une flamme noire.",
+  "debut": 34.553,
+  "fin": 36.475
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Et là, toutes les bougies de la salle se sont éteintes. Une par une.",
+  "debut": 36.855,
+  "fin": 39.736
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Dans le noir, j'ai entendu rire. Puis la voix de la directrice.",
+  "debut": 39.816,
+  "fin": 42.616
+ },
+ {
+  "ligne": 18,
+  "qui": "directrice",
+  "texte": "Aucun pouvoir. Emmenez-le.",
+  "debut": 42.696,
+  "fin": 44.759
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Mais moi, je n'étais plus dans la salle.",
+  "debut": 45.189,
+  "fin": 46.485
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "J'étais debout dans le vide. Et devant moi, quelque chose a ouvert les yeux. Des dizaines d'yeux.",
+  "debut": 46.565,
+  "fin": 50.709
+ },
+ {
+  "ligne": 21,
+  "qui": "nuit",
+  "texte": "Mille ans que personne ne m'a allumée.",
+  "debut": 50.789,
+  "fin": 52.759
+ },
+ {
+  "ligne": 22,
+  "qui": "nuit",
+  "texte": "Toi, tu n'as pas eu peur du noir.",
+  "debut": 52.839,
+  "fin": 55.226
+ },
+ {
+  "ligne": 23,
+  "qui": "nuit",
+  "texte": "Alors tout ce que la lumière touche, je te le donne.",
+  "debut": 55.306,
+  "fin": 58.511
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Quand j'ai rouvert les yeux, les gardes me tiraient déjà vers la porte.",
+  "debut": 58.991,
+  "fin": 61.121
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Côme riait tellement qu'il en est tombé de sa chaise.",
+  "debut": 61.201,
+  "fin": 62.696
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Personne n'a remarqué que les bougies se rallumaient toutes seules. En noir.",
+  "debut": 62.776,
+  "fin": 65.515
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Ni que derrière moi, mon ombre s'était levée.",
+  "debut": 65.595,
+  "fin": 67.16
+ }
+]

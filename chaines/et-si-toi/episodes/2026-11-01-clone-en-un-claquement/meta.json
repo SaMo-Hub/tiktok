@@ -1,0 +1,36 @@
+{
+  "titre": "Et si tu pouvais te cloner en un claquement de doigts ?",
+  "legende": "Ton clone va au boulot, déjeune chez ta mère, fait rire tes amis… et il le fait mieux que toi 😬 Tu te clonerais quand même ?\n\nMusique : « Sneaky Snitch » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#clone",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Rémy (le chef), Denise (ta mère), Vivienne (l'amie)",
+  "duree_s": 63.9,
+  "couverture": {
+    "image_s": 3.4,
+    "texte": "Ton clone fait ta vie mieux que toi"
+  },
+  "etiquette_ia": false,
+  "musique": "Sneaky Snitch — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "texte_tiktok": "Ton clone va au boulot, déjeune chez ta mère, fait rire tes amis… et il le fait mieux que toi 😬 Tu te clonerais quand même ?\n\n#etsitoi #etsi #superpouvoir #clone #stickman #animation #pourtoi\n\nMusique : « Sneaky Snitch » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae79804b7d22b897a0c771f",
+    "prevue": "2026-11-02T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-01-clone-en-un-claquement",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793562625/tiktok/et-si-toi/2026-11-01-clone-en-un-claquement.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-02T18:09:04.919Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7703637017204182304"
+  },
+  "pret_a_publier": true
+}

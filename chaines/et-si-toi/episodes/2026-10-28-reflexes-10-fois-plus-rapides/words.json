@@ -1,0 +1,1481 @@
+{
+ "duration": 73.846,
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.099
+  },
+  {
+   "id": "s01b",
+   "start": 2.099,
+   "end": 4.329
+  },
+  {
+   "id": "s01c",
+   "start": 4.329,
+   "end": 6.098
+  },
+  {
+   "id": "s02",
+   "start": 6.098,
+   "end": 8.365
+  },
+  {
+   "id": "s03",
+   "start": 8.365,
+   "end": 11.346
+  },
+  {
+   "id": "s03b",
+   "start": 11.346,
+   "end": 14.273
+  },
+  {
+   "id": "c1",
+   "start": 14.273,
+   "end": 16.596
+  },
+  {
+   "id": "s05",
+   "start": 16.596,
+   "end": 22.147
+  },
+  {
+   "id": "s06",
+   "start": 22.147,
+   "end": 24.518
+  },
+  {
+   "id": "s07",
+   "start": 24.518,
+   "end": 28.194
+  },
+  {
+   "id": "s07b",
+   "start": 28.194,
+   "end": 29.503
+  },
+  {
+   "id": "c2",
+   "start": 29.503,
+   "end": 31.801
+  },
+  {
+   "id": "s09",
+   "start": 31.801,
+   "end": 33.748
+  },
+  {
+   "id": "s09b",
+   "start": 33.748,
+   "end": 36.43
+  },
+  {
+   "id": "s09c",
+   "start": 36.43,
+   "end": 38.301
+  },
+  {
+   "id": "s09d",
+   "start": 38.301,
+   "end": 40.969
+  },
+  {
+   "id": "s09e",
+   "start": 40.969,
+   "end": 46.001
+  },
+  {
+   "id": "s10",
+   "start": 46.001,
+   "end": 49.947
+  },
+  {
+   "id": "c3",
+   "start": 49.947,
+   "end": 52.043
+  },
+  {
+   "id": "s12",
+   "start": 52.043,
+   "end": 54.854
+  },
+  {
+   "id": "s12b",
+   "start": 54.854,
+   "end": 57.475
+  },
+  {
+   "id": "s13",
+   "start": 57.475,
+   "end": 62.211
+  },
+  {
+   "id": "s14",
+   "start": 62.211,
+   "end": 66.344
+  },
+  {
+   "id": "s15",
+   "start": 66.344,
+   "end": 69.54
+  },
+  {
+   "id": "s15b",
+   "start": 69.54,
+   "end": 71.344
+  },
+  {
+   "id": "s15c",
+   "start": 71.344,
+   "end": 73.846
+  }
+ ],
+ "words": [
+  {
+   "text": "Ce",
+   "start": 0.03,
+   "end": 0.244,
+   "scene": "s01"
+  },
+  {
+   "text": "ballon",
+   "start": 0.256,
+   "end": 0.482,
+   "scene": "s01"
+  },
+  {
+   "text": "fonce",
+   "start": 0.494,
+   "end": 0.756,
+   "scene": "s01"
+  },
+  {
+   "text": "droit",
+   "start": 0.768,
+   "end": 0.982,
+   "scene": "s01"
+  },
+  {
+   "text": "sur",
+   "start": 0.994,
+   "end": 1.173,
+   "scene": "s01"
+  },
+  {
+   "text": "ton",
+   "start": 1.185,
+   "end": 1.316,
+   "scene": "s01"
+  },
+  {
+   "text": "visage.",
+   "start": 1.328,
+   "end": 1.899,
+   "scene": "s01"
+  },
+  {
+   "text": "N'importe",
+   "start": 2.129,
+   "end": 2.605,
+   "scene": "s01b"
+  },
+  {
+   "text": "qui",
+   "start": 2.617,
+   "end": 2.748,
+   "scene": "s01b"
+  },
+  {
+   "text": "se",
+   "start": 2.76,
+   "end": 2.855,
+   "scene": "s01b"
+  },
+  {
+   "text": "le",
+   "start": 2.867,
+   "end": 2.962,
+   "scene": "s01b"
+  },
+  {
+   "text": "prendrait",
+   "start": 2.974,
+   "end": 3.308,
+   "scene": "s01b"
+  },
+  {
+   "text": "en",
+   "start": 3.32,
+   "end": 3.403,
+   "scene": "s01b"
+  },
+  {
+   "text": "pleine",
+   "start": 3.415,
+   "end": 3.665,
+   "scene": "s01b"
+  },
+  {
+   "text": "tête.",
+   "start": 3.677,
+   "end": 4.129,
+   "scene": "s01b"
+  },
+  {
+   "text": "Toi ?",
+   "start": 4.359,
+   "end": 4.692,
+   "scene": "s01c"
+  },
+  {
+   "text": "Tu",
+   "start": 4.912,
+   "end": 5.103,
+   "scene": "s01c"
+  },
+  {
+   "text": "as",
+   "start": 5.115,
+   "end": 5.162,
+   "scene": "s01c"
+  },
+  {
+   "text": "le",
+   "start": 5.174,
+   "end": 5.281,
+   "scene": "s01c"
+  },
+  {
+   "text": "temps",
+   "start": 5.293,
+   "end": 5.436,
+   "scene": "s01c"
+  },
+  {
+   "text": "de",
+   "start": 5.448,
+   "end": 5.555,
+   "scene": "s01c"
+  },
+  {
+   "text": "bâiller.",
+   "start": 5.567,
+   "end": 5.948,
+   "scene": "s01c"
+  },
+  {
+   "text": "Et",
+   "start": 6.128,
+   "end": 6.271,
+   "scene": "s02"
+  },
+  {
+   "text": "de",
+   "start": 6.283,
+   "end": 6.378,
+   "scene": "s02"
+  },
+  {
+   "text": "le",
+   "start": 6.39,
+   "end": 6.45,
+   "scene": "s02"
+  },
+  {
+   "text": "rattraper.",
+   "start": 6.461,
+   "end": 7.033,
+   "scene": "s02"
+  },
+  {
+   "text": "D'une",
+   "start": 7.253,
+   "end": 7.527,
+   "scene": "s02"
+  },
+  {
+   "text": "seule",
+   "start": 7.539,
+   "end": 7.753,
+   "scene": "s02"
+  },
+  {
+   "text": "main.",
+   "start": 7.765,
+   "end": 8.015,
+   "scene": "s02"
+  },
+  {
+   "text": "Depuis",
+   "start": 8.395,
+   "end": 8.788,
+   "scene": "s03"
+  },
+  {
+   "text": "ce",
+   "start": 8.8,
+   "end": 8.907,
+   "scene": "s03"
+  },
+  {
+   "text": "matin,",
+   "start": 8.919,
+   "end": 9.311,
+   "scene": "s03"
+  },
+  {
+   "text": "tes",
+   "start": 9.431,
+   "end": 9.55,
+   "scene": "s03"
+  },
+  {
+   "text": "réflexes",
+   "start": 9.562,
+   "end": 9.931,
+   "scene": "s03"
+  },
+  {
+   "text": "sont",
+   "start": 9.943,
+   "end": 10.051,
+   "scene": "s03"
+  },
+  {
+   "text": "dix",
+   "start": 10.062,
+   "end": 10.205,
+   "scene": "s03"
+  },
+  {
+   "text": "fois",
+   "start": 10.217,
+   "end": 10.396,
+   "scene": "s03"
+  },
+  {
+   "text": "plus",
+   "start": 10.408,
+   "end": 10.574,
+   "scene": "s03"
+  },
+  {
+   "text": "rapides.",
+   "start": 10.586,
+   "end": 11.146,
+   "scene": "s03"
+  },
+  {
+   "text": "Ton",
+   "start": 11.376,
+   "end": 11.542,
+   "scene": "s03b"
+  },
+  {
+   "text": "cerveau",
+   "start": 11.554,
+   "end": 11.876,
+   "scene": "s03b"
+  },
+  {
+   "text": "va",
+   "start": 11.888,
+   "end": 12.019,
+   "scene": "s03b"
+  },
+  {
+   "text": "si",
+   "start": 12.031,
+   "end": 12.197,
+   "scene": "s03b"
+  },
+  {
+   "text": "vite",
+   "start": 12.209,
+   "end": 12.388,
+   "scene": "s03b"
+  },
+  {
+   "text": "que",
+   "start": 12.4,
+   "end": 12.507,
+   "scene": "s03b"
+  },
+  {
+   "text": "le",
+   "start": 12.519,
+   "end": 12.59,
+   "scene": "s03b"
+  },
+  {
+   "text": "monde",
+   "start": 12.602,
+   "end": 12.804,
+   "scene": "s03b"
+  },
+  {
+   "text": "entier",
+   "start": 12.816,
+   "end": 13.054,
+   "scene": "s03b"
+  },
+  {
+   "text": "tourne",
+   "start": 13.066,
+   "end": 13.304,
+   "scene": "s03b"
+  },
+  {
+   "text": "au",
+   "start": 13.316,
+   "end": 13.376,
+   "scene": "s03b"
+  },
+  {
+   "text": "ralenti.",
+   "start": 13.388,
+   "end": 13.923,
+   "scene": "s03b"
+  },
+  {
+   "text": "Une",
+   "start": 14.303,
+   "end": 14.494,
+   "scene": "c1"
+  },
+  {
+   "text": "seconde…",
+   "start": 14.506,
+   "end": 15.041,
+   "scene": "c1"
+  },
+  {
+   "text": "Pour",
+   "start": 15.261,
+   "end": 15.452,
+   "scene": "c1"
+  },
+  {
+   "text": "toi,",
+   "start": 15.464,
+   "end": 15.738,
+   "scene": "c1"
+  },
+  {
+   "text": "dix.",
+   "start": 15.858,
+   "end": 16.346,
+   "scene": "c1"
+  },
+  {
+   "text": "Ton",
+   "start": 16.626,
+   "end": 16.78,
+   "scene": "s05"
+  },
+  {
+   "text": "téléphone",
+   "start": 16.792,
+   "end": 17.245,
+   "scene": "s05"
+  },
+  {
+   "text": "glisse",
+   "start": 17.257,
+   "end": 17.483,
+   "scene": "s05"
+  },
+  {
+   "text": "de",
+   "start": 17.495,
+   "end": 17.614,
+   "scene": "s05"
+  },
+  {
+   "text": "ta",
+   "start": 17.626,
+   "end": 17.757,
+   "scene": "s05"
+  },
+  {
+   "text": "poche.",
+   "start": 17.769,
+   "end": 18.28,
+   "scene": "s05"
+  },
+  {
+   "text": "Tu",
+   "start": 18.5,
+   "end": 18.655,
+   "scene": "s05"
+  },
+  {
+   "text": "le",
+   "start": 18.667,
+   "end": 18.75,
+   "scene": "s05"
+  },
+  {
+   "text": "regardes",
+   "start": 18.762,
+   "end": 19.108,
+   "scene": "s05"
+  },
+  {
+   "text": "tomber…",
+   "start": 19.12,
+   "end": 19.477,
+   "scene": "s05"
+  },
+  {
+   "text": "puis",
+   "start": 19.667,
+   "end": 19.822,
+   "scene": "s05"
+  },
+  {
+   "text": "tu",
+   "start": 19.834,
+   "end": 19.941,
+   "scene": "s05"
+  },
+  {
+   "text": "le",
+   "start": 19.953,
+   "end": 20.024,
+   "scene": "s05"
+  },
+  {
+   "text": "rattrapes,",
+   "start": 20.036,
+   "end": 20.453,
+   "scene": "s05"
+  },
+  {
+   "text": "à",
+   "start": 20.573,
+   "end": 20.632,
+   "scene": "s05"
+  },
+  {
+   "text": "un",
+   "start": 20.644,
+   "end": 20.716,
+   "scene": "s05"
+  },
+  {
+   "text": "centimètre",
+   "start": 20.728,
+   "end": 21.287,
+   "scene": "s05"
+  },
+  {
+   "text": "du",
+   "start": 21.299,
+   "end": 21.418,
+   "scene": "s05"
+  },
+  {
+   "text": "sol.",
+   "start": 21.43,
+   "end": 21.847,
+   "scene": "s05"
+  },
+  {
+   "text": "Une",
+   "start": 22.177,
+   "end": 22.355,
+   "scene": "s06"
+  },
+  {
+   "text": "mouche ?",
+   "start": 22.367,
+   "end": 22.808,
+   "scene": "s06"
+  },
+  {
+   "text": "Tu",
+   "start": 23.028,
+   "end": 23.182,
+   "scene": "s06"
+  },
+  {
+   "text": "l'attrapes",
+   "start": 23.194,
+   "end": 23.551,
+   "scene": "s06"
+  },
+  {
+   "text": "entre",
+   "start": 23.563,
+   "end": 23.766,
+   "scene": "s06"
+  },
+  {
+   "text": "deux",
+   "start": 23.778,
+   "end": 23.909,
+   "scene": "s06"
+  },
+  {
+   "text": "doigts.",
+   "start": 23.92,
+   "end": 24.218,
+   "scene": "s06"
+  },
+  {
+   "text": "Un",
+   "start": 24.548,
+   "end": 24.715,
+   "scene": "s07"
+  },
+  {
+   "text": "vélo",
+   "start": 24.727,
+   "end": 24.965,
+   "scene": "s07"
+  },
+  {
+   "text": "te",
+   "start": 24.977,
+   "end": 25.108,
+   "scene": "s07"
+  },
+  {
+   "text": "fonce",
+   "start": 25.119,
+   "end": 25.358,
+   "scene": "s07"
+  },
+  {
+   "text": "dessus ?",
+   "start": 25.369,
+   "end": 25.798,
+   "scene": "s07"
+  },
+  {
+   "text": "Tu",
+   "start": 26.018,
+   "end": 26.161,
+   "scene": "s07"
+  },
+  {
+   "text": "l'esquives",
+   "start": 26.173,
+   "end": 26.542,
+   "scene": "s07"
+  },
+  {
+   "text": "sans",
+   "start": 26.554,
+   "end": 26.697,
+   "scene": "s07"
+  },
+  {
+   "text": "renverser",
+   "start": 26.709,
+   "end": 27.125,
+   "scene": "s07"
+  },
+  {
+   "text": "une",
+   "start": 27.137,
+   "end": 27.244,
+   "scene": "s07"
+  },
+  {
+   "text": "goutte",
+   "start": 27.256,
+   "end": 27.423,
+   "scene": "s07"
+  },
+  {
+   "text": "de",
+   "start": 27.435,
+   "end": 27.53,
+   "scene": "s07"
+  },
+  {
+   "text": "café.",
+   "start": 27.542,
+   "end": 27.994,
+   "scene": "s07"
+  },
+  {
+   "text": "Tu",
+   "start": 28.224,
+   "end": 28.403,
+   "scene": "s07b"
+  },
+  {
+   "text": "es",
+   "start": 28.415,
+   "end": 28.462,
+   "scene": "s07b"
+  },
+  {
+   "text": "intouchable.",
+   "start": 28.474,
+   "end": 29.153,
+   "scene": "s07b"
+  },
+  {
+   "text": "Une",
+   "start": 29.533,
+   "end": 29.711,
+   "scene": "c2"
+  },
+  {
+   "text": "minute…",
+   "start": 29.723,
+   "end": 30.247,
+   "scene": "c2"
+  },
+  {
+   "text": "Pour",
+   "start": 30.467,
+   "end": 30.658,
+   "scene": "c2"
+  },
+  {
+   "text": "toi,",
+   "start": 30.669,
+   "end": 30.943,
+   "scene": "c2"
+  },
+  {
+   "text": "dix.",
+   "start": 31.063,
+   "end": 31.551,
+   "scene": "c2"
+  },
+  {
+   "text": "Ta",
+   "start": 31.831,
+   "end": 31.998,
+   "scene": "s09"
+  },
+  {
+   "text": "collègue",
+   "start": 32.01,
+   "end": 32.296,
+   "scene": "s09"
+  },
+  {
+   "text": "te",
+   "start": 32.308,
+   "end": 32.427,
+   "scene": "s09"
+  },
+  {
+   "text": "raconte",
+   "start": 32.438,
+   "end": 32.784,
+   "scene": "s09"
+  },
+  {
+   "text": "son",
+   "start": 32.796,
+   "end": 32.915,
+   "scene": "s09"
+  },
+  {
+   "text": "week-end.",
+   "start": 32.927,
+   "end": 33.498,
+   "scene": "s09"
+  },
+  {
+   "text": "« Alors…",
+   "start": 33.778,
+   "end": 34.596,
+   "scene": "s09b"
+  },
+  {
+   "text": "samedi… »",
+   "start": 34.816,
+   "end": 35.93,
+   "scene": "s09b"
+  },
+  {
+   "text": "« on",
+   "start": 36.46,
+   "end": 36.687,
+   "scene": "s09c"
+  },
+  {
+   "text": "est",
+   "start": 36.71,
+   "end": 36.96,
+   "scene": "s09c"
+  },
+  {
+   "text": "allés… »",
+   "start": 36.983,
+   "end": 37.801,
+   "scene": "s09c"
+  },
+  {
+   "text": "« chez…",
+   "start": 38.331,
+   "end": 38.967,
+   "scene": "s09d"
+  },
+  {
+   "text": "ma",
+   "start": 39.187,
+   "end": 39.414,
+   "scene": "s09d"
+  },
+  {
+   "text": "belle-mère… »",
+   "start": 39.437,
+   "end": 40.619,
+   "scene": "s09d"
+  },
+  {
+   "text": "Chaque",
+   "start": 40.999,
+   "end": 41.332,
+   "scene": "s09e"
+  },
+  {
+   "text": "mot",
+   "start": 41.344,
+   "end": 41.475,
+   "scene": "s09e"
+  },
+  {
+   "text": "met",
+   "start": 41.487,
+   "end": 41.606,
+   "scene": "s09e"
+  },
+  {
+   "text": "une",
+   "start": 41.618,
+   "end": 41.725,
+   "scene": "s09e"
+  },
+  {
+   "text": "éternité",
+   "start": 41.737,
+   "end": 42.201,
+   "scene": "s09e"
+  },
+  {
+   "text": "à",
+   "start": 42.213,
+   "end": 42.285,
+   "scene": "s09e"
+  },
+  {
+   "text": "sortir.",
+   "start": 42.297,
+   "end": 42.868,
+   "scene": "s09e"
+  },
+  {
+   "text": "Tu",
+   "start": 43.088,
+   "end": 43.267,
+   "scene": "s09e"
+  },
+  {
+   "text": "as",
+   "start": 43.278,
+   "end": 43.314,
+   "scene": "s09e"
+  },
+  {
+   "text": "le",
+   "start": 43.326,
+   "end": 43.433,
+   "scene": "s09e"
+  },
+  {
+   "text": "temps",
+   "start": 43.445,
+   "end": 43.588,
+   "scene": "s09e"
+  },
+  {
+   "text": "de",
+   "start": 43.6,
+   "end": 43.707,
+   "scene": "s09e"
+  },
+  {
+   "text": "compter",
+   "start": 43.719,
+   "end": 44.005,
+   "scene": "s09e"
+  },
+  {
+   "text": "les",
+   "start": 44.017,
+   "end": 44.1,
+   "scene": "s09e"
+  },
+  {
+   "text": "dalles",
+   "start": 44.112,
+   "end": 44.29,
+   "scene": "s09e"
+  },
+  {
+   "text": "du",
+   "start": 44.302,
+   "end": 44.409,
+   "scene": "s09e"
+  },
+  {
+   "text": "plafond.",
+   "start": 44.421,
+   "end": 44.85,
+   "scene": "s09e"
+  },
+  {
+   "text": "Deux",
+   "start": 45.07,
+   "end": 45.344,
+   "scene": "s09e"
+  },
+  {
+   "text": "fois.",
+   "start": 45.356,
+   "end": 45.701,
+   "scene": "s09e"
+  },
+  {
+   "text": "Alors",
+   "start": 46.031,
+   "end": 46.328,
+   "scene": "s10"
+  },
+  {
+   "text": "tu",
+   "start": 46.34,
+   "end": 46.471,
+   "scene": "s10"
+  },
+  {
+   "text": "finis",
+   "start": 46.483,
+   "end": 46.745,
+   "scene": "s10"
+  },
+  {
+   "text": "ses",
+   "start": 46.757,
+   "end": 46.888,
+   "scene": "s10"
+  },
+  {
+   "text": "phrases",
+   "start": 46.9,
+   "end": 47.162,
+   "scene": "s10"
+  },
+  {
+   "text": "à",
+   "start": 47.174,
+   "end": 47.221,
+   "scene": "s10"
+  },
+  {
+   "text": "sa",
+   "start": 47.233,
+   "end": 47.364,
+   "scene": "s10"
+  },
+  {
+   "text": "place.",
+   "start": 47.376,
+   "end": 47.9,
+   "scene": "s10"
+  },
+  {
+   "text": "Depuis,",
+   "start": 48.12,
+   "end": 48.644,
+   "scene": "s10"
+  },
+  {
+   "text": "elle",
+   "start": 48.764,
+   "end": 48.883,
+   "scene": "s10"
+  },
+  {
+   "text": "ne",
+   "start": 48.895,
+   "end": 48.978,
+   "scene": "s10"
+  },
+  {
+   "text": "te",
+   "start": 48.99,
+   "end": 49.109,
+   "scene": "s10"
+  },
+  {
+   "text": "parle",
+   "start": 49.121,
+   "end": 49.335,
+   "scene": "s10"
+  },
+  {
+   "text": "plus.",
+   "start": 49.347,
+   "end": 49.597,
+   "scene": "s10"
+  },
+  {
+   "text": "Une",
+   "start": 49.977,
+   "end": 50.167,
+   "scene": "c3"
+  },
+  {
+   "text": "heure…",
+   "start": 50.179,
+   "end": 50.489,
+   "scene": "c3"
+  },
+  {
+   "text": "Pour",
+   "start": 50.709,
+   "end": 50.899,
+   "scene": "c3"
+  },
+  {
+   "text": "toi,",
+   "start": 50.911,
+   "end": 51.185,
+   "scene": "c3"
+  },
+  {
+   "text": "dix.",
+   "start": 51.305,
+   "end": 51.793,
+   "scene": "c3"
+  },
+  {
+   "text": "Un",
+   "start": 52.073,
+   "end": 52.252,
+   "scene": "s12"
+  },
+  {
+   "text": "film",
+   "start": 52.264,
+   "end": 52.502,
+   "scene": "s12"
+  },
+  {
+   "text": "de",
+   "start": 52.514,
+   "end": 52.621,
+   "scene": "s12"
+  },
+  {
+   "text": "deux",
+   "start": 52.633,
+   "end": 52.776,
+   "scene": "s12"
+  },
+  {
+   "text": "heures ?",
+   "start": 52.788,
+   "end": 53.157,
+   "scene": "s12"
+  },
+  {
+   "text": "Pour",
+   "start": 53.377,
+   "end": 53.567,
+   "scene": "s12"
+  },
+  {
+   "text": "toi,",
+   "start": 53.579,
+   "end": 53.865,
+   "scene": "s12"
+  },
+  {
+   "text": "il",
+   "start": 53.985,
+   "end": 54.104,
+   "scene": "s12"
+  },
+  {
+   "text": "en",
+   "start": 54.116,
+   "end": 54.151,
+   "scene": "s12"
+  },
+  {
+   "text": "dure",
+   "start": 54.163,
+   "end": 54.342,
+   "scene": "s12"
+  },
+  {
+   "text": "vingt.",
+   "start": 54.354,
+   "end": 54.604,
+   "scene": "s12"
+  },
+  {
+   "text": "Un",
+   "start": 54.884,
+   "end": 55.038,
+   "scene": "s12b"
+  },
+  {
+   "text": "repas",
+   "start": 55.05,
+   "end": 55.3,
+   "scene": "s12b"
+  },
+  {
+   "text": "de",
+   "start": 55.312,
+   "end": 55.419,
+   "scene": "s12b"
+  },
+  {
+   "text": "famille ?",
+   "start": 55.431,
+   "end": 55.919,
+   "scene": "s12b"
+  },
+  {
+   "text": "Une",
+   "start": 56.139,
+   "end": 56.306,
+   "scene": "s12b"
+  },
+  {
+   "text": "journée",
+   "start": 56.318,
+   "end": 56.616,
+   "scene": "s12b"
+  },
+  {
+   "text": "entière.",
+   "start": 56.628,
+   "end": 57.175,
+   "scene": "s12b"
+  },
+  {
+   "text": "Les",
+   "start": 57.505,
+   "end": 57.707,
+   "scene": "s13"
+  },
+  {
+   "text": "feux",
+   "start": 57.719,
+   "end": 57.862,
+   "scene": "s13"
+  },
+  {
+   "text": "rouges,",
+   "start": 57.874,
+   "end": 58.219,
+   "scene": "s13"
+  },
+  {
+   "text": "les",
+   "start": 58.339,
+   "end": 58.482,
+   "scene": "s13"
+  },
+  {
+   "text": "files",
+   "start": 58.494,
+   "end": 58.673,
+   "scene": "s13"
+  },
+  {
+   "text": "d'attente,",
+   "start": 58.685,
+   "end": 59.149,
+   "scene": "s13"
+  },
+  {
+   "text": "les",
+   "start": 59.269,
+   "end": 59.376,
+   "scene": "s13"
+  },
+  {
+   "text": "vidéos",
+   "start": 59.388,
+   "end": 59.709,
+   "scene": "s13"
+  },
+  {
+   "text": "qui",
+   "start": 59.721,
+   "end": 59.876,
+   "scene": "s13"
+  },
+  {
+   "text": "chargent…",
+   "start": 59.888,
+   "end": 60.364,
+   "scene": "s13"
+  },
+  {
+   "text": "Tout",
+   "start": 60.584,
+   "end": 60.751,
+   "scene": "s13"
+  },
+  {
+   "text": "est",
+   "start": 60.763,
+   "end": 60.906,
+   "scene": "s13"
+  },
+  {
+   "text": "lent.",
+   "start": 60.918,
+   "end": 61.144,
+   "scene": "s13"
+  },
+  {
+   "text": "Tout",
+   "start": 61.364,
+   "end": 61.507,
+   "scene": "s13"
+  },
+  {
+   "text": "le",
+   "start": 61.518,
+   "end": 61.638,
+   "scene": "s13"
+  },
+  {
+   "text": "temps.",
+   "start": 61.649,
+   "end": 61.911,
+   "scene": "s13"
+  },
+  {
+   "text": "Le",
+   "start": 62.241,
+   "end": 62.456,
+   "scene": "s14"
+  },
+  {
+   "text": "soir,",
+   "start": 62.468,
+   "end": 62.837,
+   "scene": "s14"
+  },
+  {
+   "text": "tu",
+   "start": 62.957,
+   "end": 63.111,
+   "scene": "s14"
+  },
+  {
+   "text": "es",
+   "start": 63.123,
+   "end": 63.171,
+   "scene": "s14"
+  },
+  {
+   "text": "épuisé.",
+   "start": 63.183,
+   "end": 63.79,
+   "scene": "s14"
+  },
+  {
+   "text": "Pas",
+   "start": 64.01,
+   "end": 64.165,
+   "scene": "s14"
+  },
+  {
+   "text": "d'avoir",
+   "start": 64.177,
+   "end": 64.474,
+   "scene": "s14"
+  },
+  {
+   "text": "couru.",
+   "start": 64.486,
+   "end": 64.855,
+   "scene": "s14"
+  },
+  {
+   "text": "D'avoir",
+   "start": 65.075,
+   "end": 65.48,
+   "scene": "s14"
+  },
+  {
+   "text": "attendu.",
+   "start": 65.492,
+   "end": 65.944,
+   "scene": "s14"
+  },
+  {
+   "text": "Un",
+   "start": 66.374,
+   "end": 66.529,
+   "scene": "s15"
+  },
+  {
+   "text": "dimanche,",
+   "start": 66.541,
+   "end": 67.088,
+   "scene": "s15"
+  },
+  {
+   "text": "ton",
+   "start": 67.208,
+   "end": 67.339,
+   "scene": "s15"
+  },
+  {
+   "text": "petit",
+   "start": 67.351,
+   "end": 67.589,
+   "scene": "s15"
+  },
+  {
+   "text": "frère",
+   "start": 67.601,
+   "end": 67.828,
+   "scene": "s15"
+  },
+  {
+   "text": "te",
+   "start": 67.839,
+   "end": 67.947,
+   "scene": "s15"
+  },
+  {
+   "text": "lance",
+   "start": 67.958,
+   "end": 68.161,
+   "scene": "s15"
+  },
+  {
+   "text": "son",
+   "start": 68.173,
+   "end": 68.292,
+   "scene": "s15"
+  },
+  {
+   "text": "ballon,",
+   "start": 68.304,
+   "end": 68.613,
+   "scene": "s15"
+  },
+  {
+   "text": "tout",
+   "start": 68.733,
+   "end": 68.864,
+   "scene": "s15"
+  },
+  {
+   "text": "fier.",
+   "start": 68.876,
+   "end": 69.34,
+   "scene": "s15"
+  },
+  {
+   "text": "Tu",
+   "start": 69.57,
+   "end": 69.725,
+   "scene": "s15b"
+  },
+  {
+   "text": "pourrais",
+   "start": 69.737,
+   "end": 69.963,
+   "scene": "s15b"
+  },
+  {
+   "text": "l'attraper",
+   "start": 69.975,
+   "end": 70.368,
+   "scene": "s15b"
+  },
+  {
+   "text": "les",
+   "start": 70.38,
+   "end": 70.475,
+   "scene": "s15b"
+  },
+  {
+   "text": "yeux",
+   "start": 70.487,
+   "end": 70.642,
+   "scene": "s15b"
+  },
+  {
+   "text": "fermés.",
+   "start": 70.654,
+   "end": 71.094,
+   "scene": "s15b"
+  },
+  {
+   "text": "Mais",
+   "start": 71.374,
+   "end": 71.577,
+   "scene": "s15c"
+  },
+  {
+   "text": "pour",
+   "start": 71.588,
+   "end": 71.743,
+   "scene": "s15c"
+  },
+  {
+   "text": "une",
+   "start": 71.755,
+   "end": 71.85,
+   "scene": "s15c"
+  },
+  {
+   "text": "fois…",
+   "start": 71.862,
+   "end": 72.148,
+   "scene": "s15c"
+  },
+  {
+   "text": "tu",
+   "start": 72.327,
+   "end": 72.457,
+   "scene": "s15c"
+  },
+  {
+   "text": "le",
+   "start": 72.469,
+   "end": 72.529,
+   "scene": "s15c"
+  },
+  {
+   "text": "laisses",
+   "start": 72.541,
+   "end": 72.707,
+   "scene": "s15c"
+  },
+  {
+   "text": "venir.",
+   "start": 72.719,
+   "end": 73.196,
+   "scene": "s15c"
+  }
+ ]
+}

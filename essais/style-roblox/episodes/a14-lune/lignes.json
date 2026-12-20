@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, les soirs de pleine lune, la lune descend regarder par les fenêtres.",
+  "debut": 0.25,
+  "fin": 3.133
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Toc toc. Un œil géant contre ta vitre.",
+  "debut": 3.513,
+  "fin": 5.46
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Alors tout le monde ferme ses volets. À vingt heures pile.",
+  "debut": 6.04,
+  "fin": 8.053
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le boulanger dort dans son four. Éteint, quand même.",
+  "debut": 8.533,
+  "fin": 10.741
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le maire dort dans son coffre-fort. Avec ses médailles.",
+  "debut": 11.321,
+  "fin": 13.521
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Les chats rentrent tout seuls. Les pigeons aussi.",
+  "debut": 14.101,
+  "fin": 15.947
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Et la lune regarde. Elle prend des notes. Personne ne sait lesquelles.",
+  "debut": 16.527,
+  "fin": 19.365
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Et moi, je ne ferme jamais mes volets.",
+  "debut": 19.945,
+  "fin": 22.444
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Pas par courage. Par flemme.",
+  "debut": 22.824,
+  "fin": 24.247
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Ce soir-là, la lune est descendue. Juste devant ma fenêtre.",
+  "debut": 24.927,
+  "fin": 27.518
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Toc toc. Un œil gros comme un bus.",
+  "debut": 27.998,
+  "fin": 29.777
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Elle ne m'a pas mangé. Elle a regardé sous mon lit. Dans mes tiroirs. Dans mon cartable.",
+  "debut": 30.457,
+  "fin": 34.275
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Elle cherchait quelque chose.",
+  "debut": 34.755,
+  "fin": 35.65
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Elle m'a montré un dessin. Une télécommande grise, avec un gros bouton rouge.",
+  "debut": 36.23,
+  "fin": 39.185
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Elle l'avait perdue en mille neuf cent soixante-neuf, le jour où des gens étaient venus la visiter.",
+  "debut": 39.665,
+  "fin": 42.484
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Sans elle, impossible de s'éteindre. Elle n'a pas dormi depuis cinquante ans.",
+  "debut": 42.964,
+  "fin": 45.801
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Alors, depuis, elle fouille toutes les fenêtres.",
+  "debut": 46.381,
+  "fin": 48.223
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "J'ai cherché avec elle. Le grenier. La cave. Le garage.",
+  "debut": 48.703,
+  "fin": 51.935
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Rien.",
+  "debut": 52.515,
+  "fin": 52.868
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Elle a soupiré. Toutes les marées de la planète ont bougé.",
+  "debut": 53.548,
+  "fin": 55.613
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Et puis papi est descendu en pyjama. Il a allumé la télé.",
+  "debut": 56.193,
+  "fin": 58.583
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Avec une télécommande grise. Un gros bouton rouge.",
+  "debut": 59.063,
+  "fin": 61.213
+ },
+ {
+  "ligne": 22,
+  "qui": "papi",
+  "texte": "Elle marche super bien, celle-là.",
+  "debut": 61.593,
+  "fin": 63.447
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Toc toc.",
+  "debut": 64.127,
+  "fin": 64.712
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Papi l'avait. Depuis mille neuf cent soixante-neuf.",
+  "debut": 65.392,
+  "fin": 67.434
+ }
+]

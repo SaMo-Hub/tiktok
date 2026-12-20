@@ -1,0 +1,147 @@
+{
+  "slug": "2026-11-02-figer-le-temps",
+  "title": "Et si tu pouvais figer le temps autour de toi ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "fige",
+      "text": "Tout le monde est figé. Le passant, la voiture, même le café qui tombe.",
+      "pause": 0.2
+    },
+    {
+      "id": "s01b",
+      "shot": "fige",
+      "text": "Sauf toi.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02",
+      "shot": "poing",
+      "text": "Tu serres le poing, et le temps s'arrête.",
+      "pause": 0.1
+    },
+    {
+      "id": "s02b",
+      "shot": "poing",
+      "text": "Aussi longtemps que tu veux.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03",
+      "shot": "bus",
+      "text": "Ton bus démarre sous ton nez ? Tu figes tout, et tu montes tranquille.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "piege",
+      "text": "Sauf qu'il y a un piège. Pendant que le monde est en pause…",
+      "pause": 0.05
+    },
+    {
+      "id": "s04b",
+      "shot": "piege",
+      "text": "toi, tu continues de vieillir. Tout seul.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "pause1",
+      "text": "Pause numéro un : les examens.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "revise",
+      "text": "La veille de chaque exam, tu figes tout et tu révises une semaine entière. Vingt sur vingt partout.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "diplome",
+      "text": "Mais une semaine par-ci, un mois par-là… au diplôme, tu as déjà un an de plus que tes amis.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "pause2",
+      "text": "Pause numéro deux : le travail.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "bureau",
+      "text": "Ton patron veut le dossier pour demain ? Tu figes tout, et tu y passes trois semaines.",
+      "pause": 0.25
+    },
+    {
+      "id": "s08",
+      "shot": "vole",
+      "text": "Tu deviens le plus rapide de la boîte. Mais chaque dossier urgent te vole un bout de vie.",
+      "pause": 0.1
+    },
+    {
+      "id": "s08b",
+      "shot": "vole",
+      "text": "Six ans, sans que personne ne le voie.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "pause3",
+      "text": "Pause numéro trois : le plus beau moment.",
+      "pause": 0.3
+    },
+    {
+      "id": "s09",
+      "shot": "soir",
+      "text": "Un soir, elle te dit « je t'aime ». Tu veux que cet instant dure toujours.",
+      "pause": 0.15
+    },
+    {
+      "id": "s09b",
+      "shot": "soir",
+      "text": "Alors tu figes tout… et tu restes là, des années, à la regarder sourire.",
+      "pause": 0.3
+    },
+    {
+      "id": "s10",
+      "shot": "relache",
+      "text": "Quand tu relâches le poing, elle a toujours vingt ans. Toi, tu en as quarante et un.",
+      "pause": 0.2
+    },
+    {
+      "id": "s11",
+      "shot": "relache",
+      "text": "Pourquoi t'as des cheveux blancs ?",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s12",
+      "shot": "jure",
+      "text": "Alors tu te jures : plus jamais de pause.",
+      "pause": 0.25
+    },
+    {
+      "id": "s13",
+      "shot": "bouscule",
+      "text": "Le lendemain, un passant te bouscule, ton café tombe…",
+      "pause": 0.05
+    },
+    {
+      "id": "s13b",
+      "shot": "bouscule",
+      "text": "et par réflexe, tu serres le poing.",
+      "pause": 0.35
+    }
+  ]
+}

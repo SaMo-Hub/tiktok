@@ -1,0 +1,74 @@
+{
+  "titre": "Le sac · épisode 2 — Il savait",
+  "serie": "le-sac",
+  "episode": 2,
+  "composition": "SacE02",
+  "vote_recu": {
+    "episode_precedent": "2026-11-12-1-sac-e01",
+    "gagnant": "MENTIR",
+    "regle": "trop peu de votes (1 vote : AVOUER) → si_egalite"
+  },
+  "duree_s": 68.8,
+  "couverture": {
+    "composition": "SacE02Couverture",
+    "texte": "ÉPISODE 2 · IL SAVAIT",
+    "image_s": 68.6
+  },
+  "vote": {
+    "options": [
+      "APPELER",
+      "FUIR"
+    ],
+    "synonymes": {
+      "APPELER": [
+        "appelle",
+        "appelles",
+        "appelez",
+        "appel"
+      ],
+      "FUIR": [
+        "fuis",
+        "fuit",
+        "fuyez",
+        "fuite"
+      ]
+    },
+    "si_egalite": "FUIR",
+    "minimum": 20
+  },
+  "texte_tiktok": "Vous avez choisi MENTIR. Il a souri, il est reparti… puis une carte de police a glissé sous ta porte.\nNouveau ? Commence par l'épisode 1 (épinglé).\nLui en bas, la police à ta porte : APPELER ou FUIR ? Commente un mot, la majorité écrit l'épisode 3.\n\n#atoidechoisir #lesac #histoireinteractive #storytime",
+  "commentaire_sources": "Sources : le recel (garder une chose en sachant qu'elle vient d'un crime ou d'un délit) est puni de 5 ans de prison et 375 000 € d'amende (Code pénal, art. 321-1), amende pouvant aller jusqu'à la moitié de la valeur des biens recelés (art. 321-3) — cabinetaci.com, kohenavocats.com. « Un million » : calcul (moitié de 2 000 000 €), maximum encouru. Histoire fictive.",
+  "etiquette_ia": false,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af8641fc5b364e062f390e3",
+    "prevue": "2026-11-14T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-14-1-sac-e02",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794663454/tiktok/a-toi-de-choisir/2026-11-14-1-sac-e02.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-14T18:02:03.726Z",
+    "lien": "https://www.tiktok.com/@flagrantdelire/video/7708088709903650080?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  "pret_a_publier": true,
+  "vote_resultat": {
+    "compte_le": "2026-11-15T15:06",
+    "video": "7708088709903650080",
+    "commentaires_lus": 0,
+    "commentaires_annonces": 0,
+    "votes": {
+      "APPELER": 0,
+      "FUIR": 0
+    },
+    "total_votes": 0,
+    "pourcentages": {
+      "APPELER": 0,
+      "FUIR": 0
+    },
+    "gagnant": "FUIR",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi FUIR."
+  }
+}

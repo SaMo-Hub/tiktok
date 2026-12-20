@@ -1,0 +1,33 @@
+{
+  "titre": "L'escroc qui a vendu la tour Eiffel",
+  "legende": "Paris, 1925 : un « haut fonctionnaire » réunit en secret des ferrailleurs à l'hôtel de Crillon et leur annonce que la tour Eiffel va être démolie 🗼 Il s'appelle Victor Lustig… et c'est un escroc. Le plus fou ? Ce qui a convaincu sa victime, c'est le pot-de-vin 🤫💸",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#toureiffel",
+    "#paris",
+    "#arnaque",
+    "#culturegenerale"
+  ],
+  "duree_s": 87.4,
+  "couverture": {
+    "image_s": 2.6,
+    "texte": "Il a vendu la tour Eiffel"
+  },
+  "etiquette_ia": false,
+  "commentaire_sources": "Sources : Wikipédia (EN et FR), « Victor Lustig » ; Mental Floss, « How Con Man Victor Lustig Sold the Eiffel Tower » ; Smithsonian Magazine ; livre de l'agent James F. Johnson et Floyd Miller, « The Man Who Sold the Eiffel Tower » (1961), principale source du récit. Le nombre de ferrailleurs et le montant varient selon les récits : la vidéo ne les donne pas. Les visages, Mme Poisson, les autres ferrailleurs, le journal et la lettre sont des illustrations.",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae79822026a1294e55ce583",
+    "prevue": "2026-11-02T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-01-lustig-tour-eiffel",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793562656/tiktok/fou-mais-vrai/2026-11-01-lustig-tour-eiffel.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-02T18:10:07.431Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7703637114298174752"
+  },
+  "pret_a_publier": true
+}

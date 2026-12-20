@@ -1,0 +1,191 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, personne n'a le droit de se retourner. Sauf moi.",
+  "debut": 0.25,
+  "fin": 2.836
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ce qu'il y a derrière toi ? Personne ne sait. Personne n'a essayé.",
+  "debut": 3.116,
+  "fin": 5.907
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Les gens font leurs créneaux à l'aveugle. Il y a beaucoup de bosses.",
+  "debut": 6.387,
+  "fin": 8.669
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Les chiens, eux, ont le droit. C'est pour ça qu'ils sont toujours contents.",
+  "debut": 9.049,
+  "fin": 11.634
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le prof écrit au tableau dans son dos. On a tous vingt en écriture miroir.",
+  "debut": 12.114,
+  "fin": 15.006
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Papi n'a pas vu son dos depuis mille neuf cent soixante-quatorze. Il dit qu'il est très beau.",
+  "debut": 15.386,
+  "fin": 18.366
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Je suis né avec un torticolis.",
+  "debut": 18.946,
+  "fin": 21.246
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Ma tête regarde derrière. Depuis toujours.",
+  "debut": 21.626,
+  "fin": 23.504
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Je suis le seul à savoir ce qu'il y a derrière tout le monde. Et je n'ai jamais rien dit.",
+  "debut": 23.984,
+  "fin": 26.777
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Mardi, le maire a fait une annonce.",
+  "debut": 27.357,
+  "fin": 28.857
+ },
+ {
+  "ligne": 10,
+  "qui": "maire",
+  "texte": "Celui qui se retourne ira en prison.",
+  "debut": 28.937,
+  "fin": 30.7
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Personne n'a bougé. Même pas un sourcil.",
+  "debut": 31.28,
+  "fin": 32.979
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Alors j'ai décidé de tout dire. Devant toute la ville.",
+  "debut": 33.459,
+  "fin": 35.51
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "J'ai pris le micro. Derrière vous, il y a…",
+  "debut": 35.89,
+  "fin": 37.785
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "La file de la boulangerie.",
+  "debut": 38.665,
+  "fin": 39.704
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Quatre kilomètres. Depuis mille neuf cent soixante-quatorze.",
+  "debut": 40.384,
+  "fin": 42.811
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Toute la ville attend son pain. Sans le savoir.",
+  "debut": 43.291,
+  "fin": 45.07
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Et tout devant, juste au comptoir…",
+  "debut": 45.55,
+  "fin": 46.809
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Le maire.",
+  "debut": 47.389,
+  "fin": 47.814
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "C'est lui qui a inventé la règle. Pour passer premier.",
+  "debut": 48.494,
+  "fin": 50.533
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Ce jour-là, toute la ville s'est retournée. Pour la première fois en cinquante ans.",
+  "debut": 51.213,
+  "fin": 54.137
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Papi a vu son dos. Il a été déçu.",
+  "debut": 54.617,
+  "fin": 56.271
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Le maire a dû aller au bout de la file.",
+  "debut": 56.851,
+  "fin": 58.155
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Il y est encore.",
+  "debut": 58.535,
+  "fin": 59.106
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Numéro douze mille quatre cent trois.",
+  "debut": 59.786,
+  "fin": 61.1
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Moi, j'ai toujours mon torticolis. Mais maintenant, je suis payé.",
+  "debut": 61.78,
+  "fin": 64.512
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Je suis rétroviseur.",
+  "debut": 64.992,
+  "fin": 65.855
+ }
+]

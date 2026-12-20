@@ -1,0 +1,22 @@
+{"duree_s": 66.5, "tonalite": "mi majeur", "tempo": 96, "graine": 1414, "sous_voix_lu": 17, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 14.1, "ambiance": "comique"},
+  {"debut_s": 14.1, "fin_s": 29.8, "ambiance": "calme"},
+  {"debut_s": 29.8, "fin_s": 36.3, "ambiance": "calme", "melodie": false},
+  {"debut_s": 36.3, "fin_s": 49.1, "ambiance": "mystere"},
+  {"debut_s": 49.1, "fin_s": 54.7, "ambiance": "tension"},
+  {"debut_s": 56.6, "fin_s": 64.3, "ambiance": "revelation", "cale": false},
+  {"debut_s": 64.3, "fin_s": 66.5, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 54.7, "type": "stop", "reprise_s": 56.6},
+  {"t_s": 62.0, "type": "stab"}
+ ],
+ "bruitages": [
+  {"t_s": 0.3, "type": "whoosh"}, {"t_s": 2.3, "type": "coulisse", "variante": "descend"}, {"t_s": 3.9, "type": "pop"},
+  {"t_s": 7.1, "type": "tampon"}, {"t_s": 10.8, "type": "boing"}, {"t_s": 14.2, "type": "ding"}, {"t_s": 22.3, "type": "ding"},
+  {"t_s": 26.0, "type": "foule", "variante": "rires", "gain_db": -4}, {"t_s": 31.4, "type": "coulisse", "variante": "descend"},
+  {"t_s": 36.4, "type": "pop"}, {"t_s": 40.6, "type": "pop"}, {"t_s": 42.7, "type": "pop"}, {"t_s": 46.3, "type": "pop"},
+  {"t_s": 49.2, "type": "ding"}, {"t_s": 50.8, "type": "ding"}, {"t_s": 57.1, "type": "whoosh"}, {"t_s": 62.1, "type": "ding"},
+  {"t_s": 64.4, "type": "boing"}
+ ]}

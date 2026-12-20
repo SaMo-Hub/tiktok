@@ -1,0 +1,1316 @@
+[
+ {
+  "text": "Au",
+  "start": 0.24,
+  "end": 0.3,
+  "line": 0
+ },
+ {
+  "text": "Japon,",
+  "start": 0.34,
+  "end": 0.68,
+  "line": 0
+ },
+ {
+  "text": "il",
+  "start": 0.98,
+  "end": 1.04,
+  "line": 0
+ },
+ {
+  "text": "existe",
+  "start": 1.1,
+  "end": 1.4,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 1.44,
+  "end": 1.52,
+  "line": 0
+ },
+ {
+  "text": "travail…",
+  "start": 1.54,
+  "end": 1.92,
+  "line": 0
+ },
+ {
+  "text": "où",
+  "start": 2.16,
+  "end": 2.22,
+  "line": 0
+ },
+ {
+  "text": "on",
+  "start": 2.28,
+  "end": 2.32,
+  "line": 0
+ },
+ {
+  "text": "te",
+  "start": 2.36,
+  "end": 2.44,
+  "line": 0
+ },
+ {
+  "text": "paie",
+  "start": 2.52,
+  "end": 2.64,
+  "line": 0
+ },
+ {
+  "text": "pour",
+  "start": 2.66,
+  "end": 2.78,
+  "line": 0
+ },
+ {
+  "text": "ne",
+  "start": 2.82,
+  "end": 2.88,
+  "line": 0
+ },
+ {
+  "text": "rien",
+  "start": 2.92,
+  "end": 3.1,
+  "line": 0
+ },
+ {
+  "text": "faire.",
+  "start": 3.16,
+  "end": 3.46,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 3.81,
+  "end": 3.89,
+  "line": 0
+ },
+ {
+  "text": "personne",
+  "start": 3.93,
+  "end": 4.29,
+  "line": 0
+ },
+ {
+  "text": "n’en",
+  "start": 4.31,
+  "end": 4.43,
+  "line": 0
+ },
+ {
+  "text": "veut.",
+  "start": 4.47,
+  "end": 4.65,
+  "line": 0
+ },
+ {
+  "text": "Shusaku Tani",
+  "start": 5.05,
+  "end": 5.75,
+  "line": 1
+ },
+ {
+  "text": "est",
+  "start": 5.85,
+  "end": 5.95,
+  "line": 1
+ },
+ {
+  "text": "ingénieur",
+  "start": 5.99,
+  "end": 6.37,
+  "line": 1
+ },
+ {
+  "text": "chez",
+  "start": 6.43,
+  "end": 6.57,
+  "line": 1
+ },
+ {
+  "text": "Sony.",
+  "start": 6.59,
+  "end": 6.83,
+  "line": 1
+ },
+ {
+  "text": "32",
+  "start": 7.18,
+  "end": 7.56,
+  "line": 1
+ },
+ {
+  "text": "ans",
+  "start": 7.62,
+  "end": 7.7,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 7.7,
+  "end": 7.76,
+  "line": 1
+ },
+ {
+  "text": "maison.",
+  "start": 7.8,
+  "end": 8.08,
+  "line": 1
+ },
+ {
+  "text": "Un",
+  "start": 8.48,
+  "end": 8.56,
+  "line": 2
+ },
+ {
+  "text": "jour,",
+  "start": 8.62,
+  "end": 8.84,
+  "line": 2
+ },
+ {
+  "text": "son",
+  "start": 9.14,
+  "end": 9.24,
+  "line": 2
+ },
+ {
+  "text": "poste",
+  "start": 9.3,
+  "end": 9.54,
+  "line": 2
+ },
+ {
+  "text": "est",
+  "start": 9.58,
+  "end": 9.66,
+  "line": 2
+ },
+ {
+  "text": "supprimé.",
+  "start": 9.68,
+  "end": 10.06,
+  "line": 2
+ },
+ {
+  "text": "On",
+  "start": 10.41,
+  "end": 10.49,
+  "line": 2
+ },
+ {
+  "text": "lui",
+  "start": 10.51,
+  "end": 10.61,
+  "line": 2
+ },
+ {
+  "text": "propose",
+  "start": 10.67,
+  "end": 11.05,
+  "line": 2
+ },
+ {
+  "text": "une",
+  "start": 11.09,
+  "end": 11.19,
+  "line": 2
+ },
+ {
+  "text": "retraite",
+  "start": 11.21,
+  "end": 11.53,
+  "line": 2
+ },
+ {
+  "text": "anticipée.",
+  "start": 11.57,
+  "end": 12.09,
+  "line": 2
+ },
+ {
+  "text": "Il",
+  "start": 12.44,
+  "end": 12.52,
+  "line": 2
+ },
+ {
+  "text": "refuse.",
+  "start": 12.62,
+  "end": 13.08,
+  "line": 2
+ },
+ {
+  "text": "Alors",
+  "start": 13.48,
+  "end": 13.72,
+  "line": 3
+ },
+ {
+  "text": "on",
+  "start": 13.72,
+  "end": 13.8,
+  "line": 3
+ },
+ {
+  "text": "l’installe",
+  "start": 13.8,
+  "end": 14.2,
+  "line": 3
+ },
+ {
+  "text": "dans",
+  "start": 14.22,
+  "end": 14.36,
+  "line": 3
+ },
+ {
+  "text": "une",
+  "start": 14.4,
+  "end": 14.52,
+  "line": 3
+ },
+ {
+  "text": "petite",
+  "start": 14.52,
+  "end": 14.82,
+  "line": 3
+ },
+ {
+  "text": "pièce.",
+  "start": 14.84,
+  "end": 15.26,
+  "line": 3
+ },
+ {
+  "text": "Pas",
+  "start": 15.61,
+  "end": 15.75,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 15.77,
+  "end": 15.83,
+  "line": 3
+ },
+ {
+  "text": "mission.",
+  "start": 15.89,
+  "end": 16.23,
+  "line": 3
+ },
+ {
+  "text": "Rien",
+  "start": 16.58,
+  "end": 16.78,
+  "line": 3
+ },
+ {
+  "text": "à",
+  "start": 16.82,
+  "end": 16.84,
+  "line": 3
+ },
+ {
+  "text": "faire.",
+  "start": 16.92,
+  "end": 17.24,
+  "line": 3
+ },
+ {
+  "text": "Ses",
+  "start": 17.64,
+  "end": 17.76,
+  "line": 4
+ },
+ {
+  "text": "journées ?",
+  "start": 17.78,
+  "end": 18.14,
+  "line": 4
+ },
+ {
+  "text": "Il",
+  "start": 18.49,
+  "end": 18.57,
+  "line": 4
+ },
+ {
+  "text": "lit",
+  "start": 18.63,
+  "end": 18.75,
+  "line": 4
+ },
+ {
+  "text": "le",
+  "start": 18.77,
+  "end": 18.81,
+  "line": 4
+ },
+ {
+  "text": "journal.",
+  "start": 18.87,
+  "end": 19.25,
+  "line": 4
+ },
+ {
+  "text": "Il",
+  "start": 19.6,
+  "end": 19.7,
+  "line": 4
+ },
+ {
+  "text": "surfe",
+  "start": 19.78,
+  "end": 20.0,
+  "line": 4
+ },
+ {
+  "text": "sur",
+  "start": 20.04,
+  "end": 20.16,
+  "line": 4
+ },
+ {
+  "text": "internet.",
+  "start": 20.2,
+  "end": 20.66,
+  "line": 4
+ },
+ {
+  "text": "Il",
+  "start": 21.01,
+  "end": 21.09,
+  "line": 4
+ },
+ {
+  "text": "révise",
+  "start": 21.19,
+  "end": 21.49,
+  "line": 4
+ },
+ {
+  "text": "des",
+  "start": 21.51,
+  "end": 21.61,
+  "line": 4
+ },
+ {
+  "text": "manuels",
+  "start": 21.63,
+  "end": 21.99,
+  "line": 4
+ },
+ {
+  "text": "d’ingénieur.",
+  "start": 21.99,
+  "end": 22.55,
+  "line": 4
+ },
+ {
+  "text": "Et",
+  "start": 22.95,
+  "end": 23.03,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 23.07,
+  "end": 23.131,
+  "line": 5
+ },
+ {
+  "text": "soir,",
+  "start": 23.191,
+  "end": 23.491,
+  "line": 5
+ },
+ {
+  "text": "il",
+  "start": 23.791,
+  "end": 23.871,
+  "line": 5
+ },
+ {
+  "text": "doit",
+  "start": 23.911,
+  "end": 24.111,
+  "line": 5
+ },
+ {
+  "text": "écrire",
+  "start": 24.151,
+  "end": 24.431,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 24.451,
+  "end": 24.511,
+  "line": 5
+ },
+ {
+  "text": "rapport…",
+  "start": 24.531,
+  "end": 24.931,
+  "line": 5
+ },
+ {
+  "text": "sur",
+  "start": 25.171,
+  "end": 25.311,
+  "line": 5
+ },
+ {
+  "text": "ce",
+  "start": 25.351,
+  "end": 25.431,
+  "line": 5
+ },
+ {
+  "text": "qu’il",
+  "start": 25.471,
+  "end": 25.631,
+  "line": 5
+ },
+ {
+  "text": "a",
+  "start": 25.671,
+  "end": 25.691,
+  "line": 5
+ },
+ {
+  "text": "fait",
+  "start": 25.771,
+  "end": 25.911,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 25.931,
+  "end": 25.971,
+  "line": 5
+ },
+ {
+  "text": "sa",
+  "start": 26.051,
+  "end": 26.131,
+  "line": 5
+ },
+ {
+  "text": "journée.",
+  "start": 26.191,
+  "end": 26.531,
+  "line": 5
+ },
+ {
+  "text": "Ça",
+  "start": 26.931,
+  "end": 27.011,
+  "line": 6
+ },
+ {
+  "text": "dure",
+  "start": 27.071,
+  "end": 27.251,
+  "line": 6
+ },
+ {
+  "text": "plus",
+  "start": 27.291,
+  "end": 27.451,
+  "line": 6
+ },
+ {
+  "text": "de",
+  "start": 27.451,
+  "end": 27.511,
+  "line": 6
+ },
+ {
+  "text": "deux",
+  "start": 27.571,
+  "end": 27.751,
+  "line": 6
+ },
+ {
+  "text": "ans.",
+  "start": 27.831,
+  "end": 27.951,
+  "line": 6
+ },
+ {
+  "text": "Le",
+  "start": 28.351,
+  "end": 28.431,
+  "line": 7
+ },
+ {
+  "text": "Japon",
+  "start": 28.491,
+  "end": 28.792,
+  "line": 7
+ },
+ {
+  "text": "a",
+  "start": 28.852,
+  "end": 28.872,
+  "line": 7
+ },
+ {
+  "text": "même",
+  "start": 28.932,
+  "end": 29.092,
+  "line": 7
+ },
+ {
+  "text": "un",
+  "start": 29.112,
+  "end": 29.172,
+  "line": 7
+ },
+ {
+  "text": "nom",
+  "start": 29.212,
+  "end": 29.312,
+  "line": 7
+ },
+ {
+  "text": "pour",
+  "start": 29.372,
+  "end": 29.512,
+  "line": 7
+ },
+ {
+  "text": "ça :",
+  "start": 29.572,
+  "end": 29.672,
+  "line": 7
+ },
+ {
+  "text": "l’oidashi-beya.",
+  "start": 29.952,
+  "end": 30.732,
+  "line": 7
+ },
+ {
+  "text": "La",
+  "start": 31.082,
+  "end": 31.162,
+  "line": 7
+ },
+ {
+  "text": "« chambre",
+  "start": 31.482,
+  "end": 31.762,
+  "line": 7
+ },
+ {
+  "text": "d’expulsion ».",
+  "start": 31.802,
+  "end": 32.382,
+  "line": 7
+ },
+ {
+  "text": "Parce",
+  "start": 32.782,
+  "end": 33.022,
+  "line": 8
+ },
+ {
+  "text": "qu’au",
+  "start": 33.042,
+  "end": 33.182,
+  "line": 8
+ },
+ {
+  "text": "Japon,",
+  "start": 33.202,
+  "end": 33.542,
+  "line": 8
+ },
+ {
+  "text": "licencier",
+  "start": 33.842,
+  "end": 34.322,
+  "line": 8
+ },
+ {
+  "text": "un",
+  "start": 34.342,
+  "end": 34.402,
+  "line": 8
+ },
+ {
+  "text": "salarié",
+  "start": 34.442,
+  "end": 34.823,
+  "line": 8
+ },
+ {
+  "text": "permanent",
+  "start": 34.883,
+  "end": 35.303,
+  "line": 8
+ },
+ {
+  "text": "est",
+  "start": 35.323,
+  "end": 35.403,
+  "line": 8
+ },
+ {
+  "text": "très",
+  "start": 35.423,
+  "end": 35.583,
+  "line": 8
+ },
+ {
+  "text": "difficile :",
+  "start": 35.583,
+  "end": 36.123,
+  "line": 8
+ },
+ {
+  "text": "l’entreprise",
+  "start": 36.343,
+  "end": 36.903,
+  "line": 8
+ },
+ {
+  "text": "doit",
+  "start": 36.923,
+  "end": 37.063,
+  "line": 8
+ },
+ {
+  "text": "prouver",
+  "start": 37.103,
+  "end": 37.383,
+  "line": 8
+ },
+ {
+  "text": "devant",
+  "start": 37.403,
+  "end": 37.623,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 37.643,
+  "end": 37.723,
+  "line": 8
+ },
+ {
+  "text": "juges",
+  "start": 37.743,
+  "end": 37.963,
+  "line": 8
+ },
+ {
+  "text": "qu’elle",
+  "start": 37.983,
+  "end": 38.143,
+  "line": 8
+ },
+ {
+  "text": "n’avait",
+  "start": 38.183,
+  "end": 38.403,
+  "line": 8
+ },
+ {
+  "text": "pas",
+  "start": 38.423,
+  "end": 38.523,
+  "line": 8
+ },
+ {
+  "text": "le",
+  "start": 38.543,
+  "end": 38.603,
+  "line": 8
+ },
+ {
+  "text": "choix.",
+  "start": 38.663,
+  "end": 38.883,
+  "line": 8
+ },
+ {
+  "text": "Alors",
+  "start": 39.283,
+  "end": 39.523,
+  "line": 9
+ },
+ {
+  "text": "certaines",
+  "start": 39.563,
+  "end": 39.923,
+  "line": 9
+ },
+ {
+  "text": "entreprises",
+  "start": 39.963,
+  "end": 40.423,
+  "line": 9
+ },
+ {
+  "text": "font",
+  "start": 40.423,
+  "end": 40.583,
+  "line": 9
+ },
+ {
+  "text": "autrement :",
+  "start": 40.603,
+  "end": 41.003,
+  "line": 9
+ },
+ {
+  "text": "elles",
+  "start": 41.183,
+  "end": 41.344,
+  "line": 9
+ },
+ {
+  "text": "retirent",
+  "start": 41.364,
+  "end": 41.704,
+  "line": 9
+ },
+ {
+  "text": "tout…",
+  "start": 41.724,
+  "end": 41.904,
+  "line": 9
+ },
+ {
+  "text": "et",
+  "start": 42.164,
+  "end": 42.224,
+  "line": 9
+ },
+ {
+  "text": "elles",
+  "start": 42.244,
+  "end": 42.404,
+  "line": 9
+ },
+ {
+  "text": "attendent",
+  "start": 42.444,
+  "end": 42.764,
+  "line": 9
+ },
+ {
+  "text": "que",
+  "start": 42.764,
+  "end": 42.844,
+  "line": 9
+ },
+ {
+  "text": "tu",
+  "start": 42.904,
+  "end": 42.984,
+  "line": 9
+ },
+ {
+  "text": "démissionnes",
+  "start": 43.044,
+  "end": 43.524,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 43.544,
+  "end": 43.584,
+  "line": 9
+ },
+ {
+  "text": "toi-même.",
+  "start": 43.644,
+  "end": 44.064,
+  "line": 9
+ },
+ {
+  "text": "En",
+  "start": 44.464,
+  "end": 44.544,
+  "line": 10
+ },
+ {
+  "text": "2013,",
+  "start": 44.584,
+  "end": 45.244,
+  "line": 10
+ },
+ {
+  "text": "selon",
+  "start": 45.544,
+  "end": 45.764,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 45.804,
+  "end": 45.844,
+  "line": 10
+ },
+ {
+  "text": "presse",
+  "start": 45.904,
+  "end": 46.144,
+  "line": 10
+ },
+ {
+  "text": "japonaise,",
+  "start": 46.164,
+  "end": 46.764,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 47.104,
+  "end": 47.184,
+  "line": 10
+ },
+ {
+  "text": "ministère",
+  "start": 47.204,
+  "end": 47.664,
+  "line": 10
+ },
+ {
+  "text": "du",
+  "start": 47.684,
+  "end": 47.744,
+  "line": 10
+ },
+ {
+  "text": "Travail",
+  "start": 47.804,
+  "end": 48.105,
+  "line": 10
+ },
+ {
+  "text": "enquête",
+  "start": 48.165,
+  "end": 48.425,
+  "line": 10
+ },
+ {
+  "text": "sur",
+  "start": 48.465,
+  "end": 48.585,
+  "line": 10
+ },
+ {
+  "text": "plusieurs",
+  "start": 48.625,
+  "end": 49.005,
+  "line": 10
+ },
+ {
+  "text": "géants",
+  "start": 49.045,
+  "end": 49.285,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 49.305,
+  "end": 49.345,
+  "line": 10
+ },
+ {
+  "text": "l’électronique,",
+  "start": 49.365,
+  "end": 50.045,
+  "line": 10
+ },
+ {
+  "text": "dont",
+  "start": 50.385,
+  "end": 50.545,
+  "line": 10
+ },
+ {
+  "text": "Sony",
+  "start": 50.565,
+  "end": 50.785,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 50.865,
+  "end": 50.945,
+  "line": 10
+ },
+ {
+  "text": "Panasonic.",
+  "start": 50.945,
+  "end": 51.525,
+  "line": 10
+ },
+ {
+  "text": "Et",
+  "start": 51.925,
+  "end": 52.005,
+  "line": 11
+ },
+ {
+  "text": "en",
+  "start": 52.045,
+  "end": 52.105,
+  "line": 11
+ },
+ {
+  "text": "2024,",
+  "start": 52.145,
+  "end": 52.925,
+  "line": 11
+ },
+ {
+  "text": "environ",
+  "start": 53.225,
+  "end": 53.505,
+  "line": 11
+ },
+ {
+  "text": "200",
+  "start": 53.585,
+  "end": 53.885,
+  "line": 11
+ },
+ {
+  "text": "employés",
+  "start": 53.945,
+  "end": 54.325,
+  "line": 11
+ },
+ {
+  "text": "d’un",
+  "start": 54.325,
+  "end": 54.445,
+  "line": 11
+ },
+ {
+  "text": "grand",
+  "start": 54.485,
+  "end": 54.686,
+  "line": 11
+ },
+ {
+  "text": "studio",
+  "start": 54.726,
+  "end": 55.006,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 55.066,
+  "end": 55.126,
+  "line": 11
+ },
+ {
+  "text": "jeux",
+  "start": 55.206,
+  "end": 55.366,
+  "line": 11
+ },
+ {
+  "text": "vidéo",
+  "start": 55.386,
+  "end": 55.666,
+  "line": 11
+ },
+ {
+  "text": "y",
+  "start": 55.766,
+  "end": 55.786,
+  "line": 11
+ },
+ {
+  "text": "auraient",
+  "start": 55.846,
+  "end": 56.086,
+  "line": 11
+ },
+ {
+  "text": "été",
+  "start": 56.126,
+  "end": 56.266,
+  "line": 11
+ },
+ {
+  "text": "envoyés.",
+  "start": 56.346,
+  "end": 56.726,
+  "line": 11
+ },
+ {
+  "text": "Près",
+  "start": 57.076,
+  "end": 57.236,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 57.256,
+  "end": 57.316,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 57.356,
+  "end": 57.396,
+  "line": 11
+ },
+ {
+  "text": "moitié",
+  "start": 57.456,
+  "end": 57.716,
+  "line": 11
+ },
+ {
+  "text": "seraient",
+  "start": 57.796,
+  "end": 58.036,
+  "line": 11
+ },
+ {
+  "text": "partis.",
+  "start": 58.036,
+  "end": 58.416,
+  "line": 11
+ },
+ {
+  "text": "L’entreprise",
+  "start": 58.816,
+  "end": 59.376,
+  "line": 12
+ },
+ {
+  "text": "dément.",
+  "start": 59.396,
+  "end": 59.696,
+  "line": 12
+ },
+ {
+  "text": "D’ailleurs,",
+  "start": 60.096,
+  "end": 60.536,
+  "line": 13
+ },
+ {
+  "text": "chez",
+  "start": 60.836,
+  "end": 60.976,
+  "line": 13
+ },
+ {
+  "text": "Sony,",
+  "start": 60.996,
+  "end": 61.216,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 61.516,
+  "end": 61.596,
+  "line": 13
+ },
+ {
+  "text": "pièce",
+  "start": 61.656,
+  "end": 61.876,
+  "line": 13
+ },
+ {
+  "text": "avait",
+  "start": 61.916,
+  "end": 62.116,
+  "line": 13
+ },
+ {
+  "text": "un",
+  "start": 62.136,
+  "end": 62.196,
+  "line": 13
+ },
+ {
+  "text": "nom",
+  "start": 62.236,
+  "end": 62.336,
+  "line": 13
+ },
+ {
+  "text": "officiel…",
+  "start": 62.376,
+  "end": 62.836,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 63.156,
+  "end": 63.256,
+  "line": 13
+ },
+ {
+  "text": "« salle",
+  "start": 63.576,
+  "end": 63.776,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 63.796,
+  "end": 63.856,
+  "line": 13
+ },
+ {
+  "text": "conception",
+  "start": 63.896,
+  "end": 64.376,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 64.416,
+  "end": 64.496,
+  "line": 13
+ },
+ {
+  "text": "carrière ».",
+  "start": 64.556,
+  "end": 65.016,
+  "line": 13
+ },
+ {
+  "text": "Alors",
+  "start": 65.416,
+  "end": 65.656,
+  "line": 14
+ },
+ {
+  "text": "si",
+  "start": 65.696,
+  "end": 65.776,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 65.856,
+  "end": 65.916,
+  "line": 14
+ },
+ {
+  "text": "jour",
+  "start": 65.956,
+  "end": 66.116,
+  "line": 14
+ },
+ {
+  "text": "ton",
+  "start": 66.197,
+  "end": 66.317,
+  "line": 14
+ },
+ {
+  "text": "patron",
+  "start": 66.357,
+  "end": 66.637,
+  "line": 14
+ },
+ {
+  "text": "te",
+  "start": 66.697,
+  "end": 66.777,
+  "line": 14
+ },
+ {
+  "text": "dit,",
+  "start": 66.837,
+  "end": 66.997,
+  "line": 14
+ },
+ {
+  "text": "avec",
+  "start": 67.297,
+  "end": 67.497,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 67.557,
+  "end": 67.637,
+  "line": 14
+ },
+ {
+  "text": "grand",
+  "start": 67.657,
+  "end": 67.857,
+  "line": 14
+ },
+ {
+  "text": "sourire,",
+  "start": 67.877,
+  "end": 68.257,
+  "line": 14
+ },
+ {
+  "text": "que",
+  "start": 68.577,
+  "end": 68.677,
+  "line": 14
+ },
+ {
+  "text": "tu",
+  "start": 68.737,
+  "end": 68.817,
+  "line": 14
+ },
+ {
+  "text": "n’as",
+  "start": 68.877,
+  "end": 68.997,
+  "line": 14
+ },
+ {
+  "text": "plus",
+  "start": 69.017,
+  "end": 69.177,
+  "line": 14
+ },
+ {
+  "text": "rien",
+  "start": 69.197,
+  "end": 69.377,
+  "line": 14
+ },
+ {
+  "text": "à",
+  "start": 69.417,
+  "end": 69.437,
+  "line": 14
+ },
+ {
+  "text": "faire…",
+  "start": 69.517,
+  "end": 69.797,
+  "line": 14
+ },
+ {
+  "text": "méfie-toi.",
+  "start": 69.997,
+  "end": 70.477,
+  "line": 14
+ }
+]

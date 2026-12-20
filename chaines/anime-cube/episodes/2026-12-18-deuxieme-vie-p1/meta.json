@@ -1,0 +1,23 @@
+{
+  "titre": "La deuxième vie — partie 1",
+  "serie": "La deuxième vie",
+  "source": "essais/style-roblox/out/t4/dv1/deuxieme-vie-p1-v3c.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "rappel": false,
+  "texte_tiktok": "Partie 1 — La deuxième vie ⏳\nQuel rang le cristal t'aurait donné ? ⚪🔵🟡\n#anime #animation #roblox #pouvoirs #histoire #fyp #pourtoi",
+  "note": "Sacha voulait la musique « Number (instrumental) » : impossible par l'API Buffer (son TikTok), publiée sans.",
+  "publication": {
+    "buffer_post": "6b2474374487d8c9690ad99d",
+    "prevue": "2026-12-18T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-18-deuxieme-vie-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797551156/tiktok/anime-cube/2026-12-18-deuxieme-vie-p1.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-18T06:31:59.997Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7720527620579855655"
+  },
+  "statut": "publiée"
+}

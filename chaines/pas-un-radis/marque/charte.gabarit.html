@@ -1,0 +1,298 @@
+<title>Charte Pas un Radis</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+/* Mise en page : la charte est elle-même aux couleurs de la marque (papier et encre),
+   sections pleine largeur, planches du radis en grilles. En sombre : fond nuit, texte papier. */
+:root{
+  --papier:#EEF2EC; --encre:#1D1E3A; --radis:#FF3D7F; --radis-f:#D92A66; --radis-p:#B8174F;
+  --fane:#12A150; --fane-p:#0D7A3C; --btc:#F7931A; --nuit:#14152E; --gris:#5B5F7A;
+  --bg:var(--papier); --fg:var(--encre); --muted:var(--gris); --line:rgba(29,30,58,.14); --card:#F7F9F5; --rose-txt:var(--radis-p);
+  --f-titre:"Bricolage Grotesque","DM Sans",system-ui,sans-serif; --f-texte:"DM Sans",system-ui,sans-serif; --f-mono:"DM Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:var(--nuit);--fg:var(--papier);--muted:#A7ADC9;--line:rgba(238,242,236,.14);--card:#1C1D3A;--rose-txt:var(--radis);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:var(--nuit);--fg:var(--papier);--muted:#A7ADC9;--line:rgba(238,242,236,.14);--card:#1C1D3A;--rose-txt:var(--radis);color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.55 var(--f-texte)}
+.wrap{max-width:1120px;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{text-wrap:pretty;margin:0}
+a{color:inherit}
+.eyebrow{font:500 12px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono)}
+
+/* Couverture */
+.cover{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.cover .logo{width:100%;height:auto;max-width:640px}
+.cover .masc{width:min(300px,100%);height:auto;justify-self:center}
+.cover .lede{margin-top:20px;max-width:58ch;color:var(--muted)}
+.logo-sombre{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo-clair{display:none}:root:not([data-theme="light"]) .logo-sombre{display:block}}
+:root[data-theme="dark"] .logo-clair{display:none}
+:root[data-theme="dark"] .logo-sombre{display:block}
+
+section{padding-top:56px}
+.sec-head{display:grid;gap:6px;margin-bottom:22px}
+.sec-head h2{font:800 clamp(30px,4vw,44px)/1 var(--f-titre);letter-spacing:-.025em}
+.sec-head p{color:var(--muted);max-width:68ch}
+
+/* Plateforme */
+.plat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.plat > div{display:grid;gap:6px;align-content:start;border-top:3px solid var(--fg);padding-top:12px;min-width:0}
+.plat b{font:600 18px/1.25 var(--f-titre)}
+.plat .q{font-size:15px;color:var(--muted)}
+.plat .ex{font-size:15px;font-style:italic}
+
+/* Logo */
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tile{border-radius:16px;padding:22px;display:grid;gap:12px;align-content:space-between;min-height:220px;border:1px solid var(--line);min-width:0}
+.tile svg{width:100%;height:auto;max-height:150px}
+.tile .cap{font:500 12px var(--f-mono);letter-spacing:.04em}
+.t-papier{background:#EEF2EC;color:#1D1E3A}
+.t-nuit{background:#14152E;color:#EEF2EC}
+.t-radis{background:#FF3D7F;color:#1D1E3A}
+.t-blanc{background:#FFFFFF;color:#1D1E3A}
+.tile.sq svg{max-height:170px;width:auto;justify-self:center}
+.tile .av{width:150px;height:150px;border-radius:50%;overflow:hidden;justify-self:center}
+.tile .av svg{width:100%;height:100%;max-height:none}
+
+.sizes{display:flex;gap:22px;align-items:flex-end;flex-wrap:wrap;margin-top:18px;padding:20px;border-radius:16px;background:#EEF2EC;color:#1D1E3A;border:1px solid var(--line)}
+.sizes figure{margin:0;display:grid;gap:6px;justify-items:center}
+.sizes figcaption{font:400 12px var(--f-mono);color:#5B5F7A}
+.sizes .r{border-radius:50%;overflow:hidden}
+.sizes .r svg{width:100%;height:100%;display:block}
+
+.rules2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.protect{background:#EEF2EC;border-radius:16px;padding:26px;display:grid;place-items:center;border:1px solid var(--line)}
+.protect .box{outline:2px dashed #FF3D7F;outline-offset:0;padding:34px;position:relative}
+.protect .box svg{width:min(300px,60vw);height:auto;display:block}
+.protect .x{position:absolute;font:500 12px var(--f-mono);color:#B8174F}
+.donts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dont{border-radius:14px;padding:16px;display:grid;gap:10px;background:#EEF2EC;color:#1D1E3A;border:1px solid var(--line);overflow:hidden}
+.dont svg{width:100%;height:auto;max-height:60px}
+.dont .cap{font:500 12.5px/1.35 var(--f-texte)}
+.dont .cap::before{content:"✕ ";color:#B8174F;font-weight:700}
+.st{transform:scaleX(1.35);transform-origin:left}
+.hue{filter:hue-rotate(150deg)}
+.busy{background:repeating-linear-gradient(45deg,#FF3D7F 0 14px,#F7931A 14px 28px,#12A150 28px 42px)}
+.noshadow path:first-child{display:none}
+
+/* Couleurs */
+.colors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.col{border-radius:14px;overflow:hidden;border:1px solid var(--line);display:grid;background:var(--card);min-width:0}
+.col .chip{height:96px;display:flex;align-items:flex-end;padding:10px 12px;font:800 22px/1 var(--f-titre)}
+.col .meta{padding:12px;display:grid;gap:3px;font-size:14px}
+.col .meta b{font-weight:700}
+.col .meta span{font:400 12px/1.45 var(--f-mono);color:var(--muted);overflow-wrap:anywhere}
+.ratio{display:flex;height:44px;border-radius:12px;overflow:hidden;margin-top:16px;border:1px solid var(--line)}
+.ratio div{display:flex;align-items:center;padding-left:10px;font:500 12px var(--f-mono);white-space:nowrap;overflow:hidden}
+
+/* Typographie */
+.type{display:grid;gap:0;border-top:1px solid var(--line)}
+.trow{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.trow .spec{font:400 12.5px/1.5 var(--f-mono);color:var(--muted)}
+.trow .spec b{display:block;color:var(--fg);font:500 13px var(--f-mono)}
+.d1{font:800 clamp(40px,6vw,72px)/.95 var(--f-titre);letter-spacing:-.03em}
+.d2{font:800 clamp(28px,3.6vw,40px)/1.05 var(--f-titre);letter-spacing:-.02em}
+.d3{font:600 24px/1.2 var(--f-titre);letter-spacing:-.01em}
+.d4{font:400 17px/1.6 var(--f-texte);max-width:62ch}
+.d5{font:400 14px/1.5 var(--f-mono)}
+.d5 .n{color:var(--btc);font-weight:500}
+
+/* Radis */
+.sheet{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}
+.panel h3{font:500 12px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.constr{position:relative;background:#EEF2EC;border-radius:12px}
+.constr svg{width:100%;height:auto;display:block}
+.constr svg.guides{position:absolute;inset:0;height:100%}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cell{display:grid;gap:6px;justify-items:center;background:#EEF2EC;border-radius:12px;padding:10px 6px 8px;color:#1D1E3A}
+.cell svg{width:100%;height:auto;max-height:220px}
+.cell span{font:500 12px var(--f-mono)}
+.expr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.poses{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}
+.drules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;margin:18px 0 0;padding:0;list-style:none}
+.drules li{border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.drules b{font-weight:700}
+
+.files{font:400 13.5px/1.7 var(--f-mono);overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;white-space:pre}
+
+@media (max-width:900px){
+  .cover,.sheet,.rules2{grid-template-columns:minmax(0,1fr)}
+  .logos,.plat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .colors{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .poses{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .trow{grid-template-columns:minmax(0,1fr);gap:6px}
+}
+@media (max-width:520px){
+  .logos,.plat,.donts,.drules{grid-template-columns:minmax(0,1fr)}
+  .expr{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .poses{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+
+<div class="wrap">
+  <header class="cover">
+    <div>
+      <p class="eyebrow">Charte de marque · version 1 · 14 décembre 2026</p>
+      <div style="margin-top:18px">
+        <span class="logo-clair">{{logo-ligne|logo|Pas un Radis}}</span>
+        <span class="logo-sombre">{{logo-ligne-sombre|logo|Pas un Radis}}</span>
+      </div>
+      <p class="lede">Les plus grandes histoires de l’argent et de la crypto, racontées en dessin animé par un radis qui a tout vu. Cette charte fixe le logo, les couleurs, les typos et le personnage. Tout ce qui sort de la chaîne en découle.</p>
+    </div>
+    {{pose-explique|masc|Le radis qui lève le doigt pour expliquer}}
+  </header>
+
+  <section aria-labelledby="s-plat">
+    <div class="sec-head"><p class="eyebrow">01</p><h2 id="s-plat">La marque en bref</h2></div>
+    <div class="plat">
+      <div><b>Positionnement</b><p class="q">Pour les 18-35 ans curieux de crypto qui ont peur de se faire avoir, Pas un Radis raconte les plus grandes histoires de l’argent en dessin animé drôle. Chaque épisode est vrai et sourcé.</p></div>
+      <div><b>Promesse</b><p class="q">Tu passes un bon moment, et tu ressors plus malin que l’arnaqueur.</p></div>
+      <div><b>Personnalité</b><p class="q">Le Bouffon (insolent, drôle), avec un peu du Sage (il explique). Il se moque des arnaqueurs et des gourous, jamais du public.</p></div>
+      <div><b>Insolent, pas méchant</b><p class="ex">« Sam a perdu 8 milliards. Pas les siens, évidemment. »</p></div>
+      <div><b>Captivant, pas racoleur</b><p class="ex">« Le 6 novembre, tout va bien. Le 11, c’est fini. »</p></div>
+      <div><b>Clair, pas scolaire</b><p class="ex">« Une blockchain, c’est un cahier que tout le monde peut lire, mais que personne ne peut gommer. »</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-logo">
+    <div class="sec-head"><p class="eyebrow">02</p><h2 id="s-logo">Le logo</h2><p>Le nom s’écrit en Bricolage Grotesque ExtraBold, vectorisé. Deux détails le signent : l’ombre rose décalée, comme une impression en risographie mal calée, et le point du « i » remplacé par un petit radis.</p></div>
+    <div class="logos">
+      <div class="tile t-papier">{{logo-ligne||Logo sur papier}}<span class="cap">Ligne · sur papier (version principale)</span></div>
+      <div class="tile t-nuit">{{logo-ligne-sombre||Logo sur nuit}}<span class="cap">Ligne · sur nuit</span></div>
+      <div class="tile t-blanc">{{logo-ligne||Logo sur blanc}}<span class="cap">Ligne · sur blanc</span></div>
+      <div class="tile t-papier sq">{{logo-empile||Logo empilé}}<span class="cap">Empilé · bannière, génériques</span></div>
+      <div class="tile t-nuit"><div class="av">{{avatar-nuit||Avatar sur nuit}}</div><span class="cap">Avatar · nuit (miniatures sombres)</span></div>
+      <div class="tile t-papier"><div class="av">{{avatar||Avatar sur papier}}</div><span class="cap">Avatar · papier (version principale)</span></div>
+    </div>
+    <div class="sizes" aria-label="Le logo et l’avatar en petit">
+      <figure><div class="r" style="width:16px;height:16px">{{avatar}}</div><figcaption>16 px</figcaption></figure>
+      <figure><div class="r" style="width:32px;height:32px">{{avatar}}</div><figcaption>32 px</figcaption></figure>
+      <figure><div class="r" style="width:48px;height:48px">{{avatar}}</div><figcaption>48 px</figcaption></figure>
+      <figure><div class="r" style="width:96px;height:96px">{{avatar}}</div><figcaption>96 px</figcaption></figure>
+      <figure><div style="width:120px">{{logo-ligne}}</div><figcaption>120 px, taille minimale</figcaption></figure>
+      <figure><div style="width:240px">{{logo-ligne}}</div><figcaption>240 px</figcaption></figure>
+    </div>
+    <div class="rules2">
+      <div class="protect">
+        <div class="box">{{logo-empile||Zone de protection du logo}}<span class="x" style="top:8px;left:10px">marge = hauteur du petit radis</span></div>
+      </div>
+      <div class="donts">
+        <div class="dont"><div class="noshadow">{{logo-ligne}}</div><p class="cap">Retirer l’ombre rose</p></div>
+        <div class="dont"><div class="st">{{logo-ligne}}</div><p class="cap">Étirer ou tasser</p></div>
+        <div class="dont"><div class="hue">{{logo-ligne}}</div><p class="cap">Changer les couleurs</p></div>
+        <div class="dont busy">{{logo-ligne}}<p class="cap" style="background:#EEF2EC;padding:2px 6px;border-radius:4px;justify-self:start">Poser sur un fond chargé</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-col">
+    <div class="sec-head"><p class="eyebrow">03</p><h2 id="s-col">Les couleurs</h2><p>Le papier et l’encre font le gros du travail. Le rose signe, le vert accompagne, l’orange bitcoin ne sert qu’aux chiffres. Les teintes profondes servent au texte quand le rose ou le vert vif ne sont pas assez lisibles.</p></div>
+    <div class="colors">
+      <div class="col"><div class="chip" style="background:#EEF2EC;color:#1D1E3A">Aa</div><div class="meta"><b>Papier</b><span>#EEF2EC · RVB 238 242 236</span><span>Fond principal</span></div></div>
+      <div class="col"><div class="chip" style="background:#1D1E3A;color:#EEF2EC">Aa</div><div class="meta"><b>Encre</b><span>#1D1E3A · RVB 29 30 58</span><span>Texte, contours · 14,3:1 sur papier</span></div></div>
+      <div class="col"><div class="chip" style="background:#FF3D7F;color:#1D1E3A">Aa</div><div class="meta"><b>Radis</b><span>#FF3D7F · RVB 255 61 127</span><span>Signature, ombre du logo · encre dessus 4,8:1</span></div></div>
+      <div class="col"><div class="chip" style="background:#12A150;color:#1D1E3A">Aa</div><div class="meta"><b>Fane</b><span>#12A150 · RVB 18 161 80</span><span>Feuilles, gains · encre dessus 4,8:1</span></div></div>
+      <div class="col"><div class="chip" style="background:#F7931A;color:#1D1E3A">Aa</div><div class="meta"><b>Bitcoin</b><span>#F7931A · RVB 247 147 26</span><span>Chiffres seulement · encre dessus 7,0:1</span></div></div>
+      <div class="col"><div class="chip" style="background:#14152E;color:#EEF2EC">Aa</div><div class="meta"><b>Nuit</b><span>#14152E · RVB 20 21 46</span><span>Fonds sombres, miniatures · papier dessus 15,8:1</span></div></div>
+      <div class="col"><div class="chip" style="background:#B8174F;color:#EEF2EC">Aa</div><div class="meta"><b>Radis profond</b><span>#B8174F · RVB 184 23 79</span><span>Texte rose sur papier · 5,7:1</span></div></div>
+      <div class="col"><div class="chip" style="background:#0D7A3C;color:#EEF2EC">Aa</div><div class="meta"><b>Fane profonde</b><span>#0D7A3C · RVB 13 122 60</span><span>Texte vert sur papier · 4,8:1</span></div></div>
+    </div>
+    <div class="ratio" aria-label="Proportions conseillées : papier 60 %, encre 20 %, radis 12 %, fane 5 %, bitcoin 3 %">
+      <div style="flex:60;background:#EEF2EC;color:#1D1E3A">Papier 60 %</div>
+      <div style="flex:20;background:#1D1E3A;color:#EEF2EC">Encre 20 %</div>
+      <div style="flex:12;background:#FF3D7F;color:#1D1E3A">Radis 12 %</div>
+      <div style="flex:5;background:#12A150;color:#1D1E3A">5 %</div>
+      <div style="flex:3;background:#F7931A;color:#1D1E3A"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-typo">
+    <div class="sec-head"><p class="eyebrow">04</p><h2 id="s-typo">Les typographies</h2><p>Deux familles libres (licence OFL), disponibles sur Google Fonts. Bricolage Grotesque pour la voix forte, DM Sans pour lire, DM Mono pour les chiffres et les sources.</p></div>
+    <div class="type">
+      <div class="trow"><p class="spec"><b>Titre 1</b>Bricolage Grotesque ExtraBold · approche −3 %</p><p class="d1">Il a payé deux pizzas 10 000 bitcoins.</p></div>
+      <div class="trow"><p class="spec"><b>Titre 2</b>Bricolage Grotesque ExtraBold · approche −2 %</p><p class="d2">Le 6 novembre, tout va bien.</p></div>
+      <div class="trow"><p class="spec"><b>Titre 3</b>Bricolage Grotesque SemiBold</p><p class="d3">Comment FTX a fait disparaître 8 milliards</p></div>
+      <div class="trow"><p class="spec"><b>Texte</b>DM Sans Regular · 16 à 18 px · interligne 1,6</p><p class="d4">Le 22 mai 2010, un programmeur de Floride échange 10 000 bitcoins contre deux pizzas. Personne ne rit encore. Le radis, lui, a déjà compris.</p></div>
+      <div class="trow"><p class="spec"><b>Chiffres et sources</b>DM Mono · chiffres en orange bitcoin</p><p class="d5"><span class="n">10 000 ₿</span> · 22/05/2010 · source : forum bitcointalk.org</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-radis">
+    <div class="sec-head"><p class="eyebrow">05</p><h2 id="s-radis">Le radis</h2><p>Un seul personnage, toujours dessiné de la même façon. Il est fait de pièces simples (corps, trois fanes, yeux, sourcils, bouche, bras « tuyau », jambes), pour l’animer facilement. Son nom reste à choisir.</p></div>
+    <div class="sheet">
+      <div class="panel">
+        <h3>Construction</h3>
+        <div class="constr">
+          {{vue-face||Radis de face}}
+          <svg class="guides" viewBox="-14 0 228 270" aria-hidden="true">
+            <g stroke="#B8174F" stroke-width="1.2" stroke-dasharray="4 4" fill="none">
+              <line x1="-14" y1="74" x2="214" y2="74"/><line x1="-14" y1="136" x2="214" y2="136"/><line x1="-14" y1="242" x2="214" y2="242"/>
+              <line x1="27" y1="60" x2="27" y2="250"/><line x1="173" y1="60" x2="173" y2="250"/>
+            </g>
+            <g font-family="DM Mono, monospace" font-size="8" fill="#B8174F">
+              <text x="-11" y="70">haut du corps</text><text x="-11" y="132">ligne des yeux</text><text x="-11" y="238">pointe</text>
+              <text x="30" y="266">largeur du corps = 146</text>
+            </g>
+          </svg>
+        </div>
+        <ul class="drules" style="grid-template-columns:minmax(0,1fr)">
+          <li><b>Contour décalé</b> : le trait d’encre est toujours décalé vers le haut à gauche (−6, −4 sur un corps de 200).</li>
+          <li><b>Trois fanes</b>, la plus courte rabattue sur le côté comme une mèche.</li>
+          <li><b>Quatre taches</b> roses foncées, toujours aux mêmes places.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Vues</h3>
+        <div class="views">
+          <div class="cell">{{vue-face||Face}}<span>Face</span></div>
+          <div class="cell">{{vue-trois-quarts||Trois quarts}}<span>Trois quarts</span></div>
+          <div class="cell">{{vue-dos||Dos}}<span>Dos</span></div>
+        </div>
+        <h3 style="margin-top:20px">Expressions</h3>
+        <div class="expr" style="margin-top:0">
+          <div class="cell">{{radis-sceptique||Sceptique}}<span>Sceptique · signature</span></div>
+          <div class="cell">{{radis-malin||Malin}}<span>Malin</span></div>
+          <div class="cell">{{radis-ravi||Ravi}}<span>Ravi</span></div>
+          <div class="cell">{{radis-neutre||Neutre}}<span>Neutre</span></div>
+          <div class="cell">{{radis-choque||Choqué}}<span>Choqué</span></div>
+          <div class="cell">{{radis-panique||Paniqué}}<span>Paniqué</span></div>
+          <div class="cell">{{radis-triste||Triste}}<span>Triste</span></div>
+          <div class="cell">{{radis-colere||En colère}}<span>En colère</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:16px">
+      <h3>Poses</h3>
+      <div class="poses" style="margin-top:0">
+        <div class="cell">{{pose-debout||Debout}}<span>Debout</span></div>
+        <div class="cell">{{pose-explique||Explique}}<span>Explique</span></div>
+        <div class="cell">{{pose-bras-croises||Je te l’avais dit}}<span>Je te l’avais dit</span></div>
+        <div class="cell">{{pose-panique||Panique}}<span>Panique</span></div>
+        <div class="cell">{{pose-fauche||Fauché}}<span>Fauché (le nom de la chaîne)</span></div>
+      </div>
+      <ul class="drules">
+        <li><b>Le regard porte l’émotion.</b> Paupières, sourcils et bouche suffisent ; jamais de nez, jamais de dents sauf en colère.</li>
+        <li><b>Bras « tuyau »</b> sans coude ni doigts, main ronde ; un seul doigt levé quand il explique.</li>
+        <li><b>Jambes fines à l’encre</b>, petites chaussures rondes ; la pointe du radis reste visible entre les deux.</li>
+        <li><b>Couleurs fixes</b> : corps radis, fanes vertes, encre ; jamais d’autre vêtement que des accessoires d’histoire (portefeuille, pancarte…).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-fichiers">
+    <div class="sec-head"><p class="eyebrow">06</p><h2 id="s-fichiers">Les fichiers</h2><p>Tout est sur le Mac, dans le dossier de la chaîne. Les PNG ont un fond transparent, pour les poser directement dans les miniatures.</p></div>
+    <div class="files">chaines/pas-un-radis/marque/
+  svg/   logos, avatar, symbole, radis (8 expressions, 5 poses, 3 vues), en vectoriel
+  png/   les mêmes en PNG détouré : radis 2000 px de haut, logos 3000 px de large, avatars 800 × 800
+  polices/BricolageGrotesque.ttf (OFL)
+  build_marque.py   refait tous les SVG (uv run -q --with fonttools --with uharfbuzz python build_marque.py)
+  export_png.py     refait les PNG (python3 export_png.py)
+  build_charte.py   refait cette charte (python3 build_charte.py)</div>
+  </section>
+</div>

@@ -1,0 +1,175 @@
+{
+ "titre": "La deuxième vie — partie 2",
+ "voix_commune": {
+  "narr": "sacha",
+  "kael": "sacha",
+  "aurel": {
+   "voix": "sacha",
+   "demi_tons": -1
+  },
+  "lina": {
+   "voix": "nina",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.0,
+ "lignes": [
+  [
+   "narr",
+   "Le jour où je suis devenu roi, mon meilleur ami m'a tué. Et je me suis réveillé trois ans plus tôt.",
+   0.3
+  ],
+  [
+   "narr",
+   "Je croyais être le seul à m'en souvenir.",
+   0.2
+  ],
+  [
+   "aurel",
+   "Toi aussi… tu te souviens ?",
+   0.5
+  ],
+  [
+   "narr",
+   "J'ai eu envie de le frapper, devant toute la place. Je l'ai juste regardé.",
+   0.2
+  ],
+  [
+   "kael",
+   "Tu m'as tué.",
+   0.4
+  ],
+  [
+   "aurel",
+   "Oui. Et je recommencerai, s'il le faut.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le soir, il m'attendait à la fontaine. La place était vide.",
+   0.2
+  ],
+  [
+   "aurel",
+   "Toi, tu te souviens d'une vie. Moi, de sept.",
+   0.3
+  ],
+  [
+   "aurel",
+   "Et les sept finissent pareil. Toi sur le trône… et le royaume en cendres.",
+   0.4
+  ],
+  [
+   "kael",
+   "Pourquoi tu m'as tué ?",
+   0.3
+  ],
+  [
+   "aurel",
+   "Demande-toi plutôt pourquoi Lina est morte.",
+   0.5
+  ],
+  [
+   "narr",
+   "Lina. Ma petite sœur. Dans ma première vie, il ne l'avait jamais vue.",
+   0.3
+  ],
+  [
+   "narr",
+   "Je ne lui faisais plus confiance. Alors j'ai suivi mon plan.",
+   0
+  ],
+  [
+   "narr",
+   "Dans six mois, un monstre allait brûler mon village. La Bête des cendres.",
+   0.3
+  ],
+  [
+   "narr",
+   "Dans ma première vie, je l'avais tuée trois ans trop tard. Avec une vieille épée. Et je savais où la trouver.",
+   0
+  ],
+  [
+   "narr",
+   "Au fond du marais. Dans la cuisine d'un vieux fermier.",
+   0
+  ],
+  [
+   "narr",
+   "Il s'en servait pour touiller sa soupe.",
+   0.3
+  ],
+  [
+   "narr",
+   "Je la lui ai échangée contre une louche. Il était ravi.",
+   0.4
+  ],
+  [
+   "narr",
+   "Chaque nuit, je m'entraînais dans la forêt. Ma tête avait dix-neuf ans. Mon corps, seize.",
+   0
+  ],
+  [
+   "narr",
+   "Le premier soir, je suis tombé trois fois.",
+   0.2
+  ],
+  [
+   "narr",
+   "Au bout d'un mois, je coupais les feuilles avant qu'elles touchent le sol.",
+   0.4
+  ],
+  [
+   "narr",
+   "Et chaque matin, Lina me redessinait une couronne sur la joue.",
+   0
+  ],
+  [
+   "kael",
+   "Pourquoi une couronne, Lina ? Pourquoi pas une épée ?",
+   0.2
+  ],
+  [
+   "lina",
+   "Je sais pas. Je l'ai vue en rêve.",
+   0.5
+  ],
+  [
+   "narr",
+   "Une nuit, je l'ai entendue se lever. Elle dormait debout, un charbon à la main.",
+   0.3
+  ],
+  [
+   "narr",
+   "Sur le mur, elle avait dessiné mon couronnement. Le trône. La couronne. Et Aurel derrière moi, l'épée levée.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mais le jour de mon couronnement, Lina était morte depuis deux ans. Elle ne l'avait jamais vu.",
+   0.4
+  ],
+  [
+   "narr",
+   "Et sur le dessin, derrière Aurel… il y avait quelqu'un d'autre. Une main posée sur son épaule.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le lendemain matin, Lina ne se souvenait de rien. Et le mur avait été lavé.",
+   0.5
+  ],
+  [
+   "narr",
+   "Ce soir-là, le ciel du nord est devenu rouge. Comme la nuit où mon village avait brûlé.",
+   0.4
+  ],
+  [
+   "narr",
+   "Cinq mois trop tôt.",
+   0
+  ]
+ ]
+}

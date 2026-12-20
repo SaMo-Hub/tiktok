@@ -1,0 +1,1468 @@
+{
+"duree": 65.982,
+"mots": [
+{
+"mot": "Dans",
+"debut": 0.25,
+"fin": 0.331,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "cette",
+"debut": 0.331,
+"fin": 0.516,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "ville",
+"debut": 0.516,
+"fin": 0.8,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "chaque",
+"debut": 1.034,
+"fin": 1.2,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "fois",
+"debut": 1.2,
+"fin": 1.307,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "que",
+"debut": 1.307,
+"fin": 1.385,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "tu",
+"debut": 1.385,
+"fin": 1.483,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "ken",
+"debut": 1.483,
+"fin": 1.825,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "tu",
+"debut": 2.02,
+"fin": 2.118,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "gagnes",
+"debut": 2.118,
+"fin": 2.333,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "cent",
+"debut": 2.333,
+"fin": 2.479,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "euros",
+"debut": 2.479,
+"fin": 2.85,
+"ligne": 0,
+"qui": "kevin"
+},
+{
+"mot": "Cent",
+"debut": 2.897,
+"fin": 3.146,
+"ligne": 1,
+"qui": "kevin"
+},
+{
+"mot": "euros",
+"debut": 3.146,
+"fin": 3.703,
+"ligne": 1,
+"qui": "kevin"
+},
+{
+"mot": "Direct",
+"debut": 3.995,
+"fin": 4.424,
+"ligne": 1,
+"qui": "kevin"
+},
+{
+"mot": "sur",
+"debut": 4.424,
+"fin": 4.551,
+"ligne": 1,
+"qui": "kevin"
+},
+{
+"mot": "ton",
+"debut": 4.551,
+"fin": 4.678,
+"ligne": 1,
+"qui": "kevin"
+},
+{
+"mot": "compte",
+"debut": 4.678,
+"fin": 5.128,
+"ligne": 1,
+"qui": "kevin"
+},
+{
+"mot": "Ding",
+"debut": 5.402,
+"fin": 5.822,
+"ligne": 1,
+"qui": "kevin"
+},
+{
+"mot": "Le",
+"debut": 6.299,
+"fin": 6.4,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "couple",
+"debut": 6.4,
+"fin": 6.654,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "d'à",
+"debut": 6.654,
+"fin": 6.742,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "côté",
+"debut": 6.742,
+"fin": 7.094,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "s'est",
+"debut": 7.103,
+"fin": 7.23,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "payé",
+"debut": 7.23,
+"fin": 7.445,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "une",
+"debut": 7.445,
+"fin": 7.533,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "piscine",
+"debut": 7.533,
+"fin": 8.09,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "Celui",
+"debut": 8.373,
+"fin": 8.666,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "du",
+"debut": 8.666,
+"fin": 8.754,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "dessus",
+"debut": 8.754,
+"fin": 9.135,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "un",
+"debut": 9.369,
+"fin": 9.467,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "jacuzzi",
+"debut": 9.467,
+"fin": 9.975,
+"ligne": 2,
+"qui": "kevin"
+},
+{
+"mot": "Celui",
+"debut": 10.232,
+"fin": 10.444,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "d'en",
+"debut": 10.444,
+"fin": 10.561,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "face",
+"debut": 10.561,
+"fin": 10.932,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "on",
+"debut": 11.245,
+"fin": 11.264,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "ne",
+"debut": 11.264,
+"fin": 11.333,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "les",
+"debut": 11.333,
+"fin": 11.411,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "a",
+"debut": 11.411,
+"fin": 11.509,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "plus",
+"debut": 11.509,
+"fin": 11.635,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "revus",
+"debut": 11.635,
+"fin": 11.87,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "depuis",
+"debut": 11.87,
+"fin": 12.075,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "mars",
+"debut": 12.075,
+"fin": 12.495,
+"ligne": 3,
+"qui": "kevin"
+},
+{
+"mot": "Le",
+"debut": 13.095,
+"fin": 13.195,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "maire",
+"debut": 13.195,
+"fin": 13.391,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "roule",
+"debut": 13.391,
+"fin": 13.625,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "en",
+"debut": 13.635,
+"fin": 13.693,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "Ferrari",
+"debut": 13.693,
+"fin": 14.211,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "Il",
+"debut": 14.504,
+"fin": 14.641,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "dit",
+"debut": 14.641,
+"fin": 14.768,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "que",
+"debut": 14.768,
+"fin": 14.875,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "c'est",
+"debut": 14.875,
+"fin": 14.982,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "grâce",
+"debut": 14.982,
+"fin": 15.227,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "à",
+"debut": 15.227,
+"fin": 15.266,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "son",
+"debut": 15.266,
+"fin": 15.373,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "mariage",
+"debut": 15.373,
+"fin": 15.92,
+"ligne": 4,
+"qui": "kevin"
+},
+{
+"mot": "Personne",
+"debut": 16.302,
+"fin": 16.618,
+"ligne": 5,
+"qui": "kevin"
+},
+{
+"mot": "ne",
+"debut": 16.618,
+"fin": 16.696,
+"ligne": 5,
+"qui": "kevin"
+},
+{
+"mot": "le",
+"debut": 16.696,
+"fin": 16.774,
+"ligne": 5,
+"qui": "kevin"
+},
+{
+"mot": "croit",
+"debut": 16.774,
+"fin": 17.116,
+"ligne": 5,
+"qui": "kevin"
+},
+{
+"mot": "Moi",
+"debut": 17.667,
+"fin": 17.883,
+"ligne": 6,
+"qui": "kevin"
+},
+{
+"mot": "c'est",
+"debut": 18.166,
+"fin": 18.284,
+"ligne": 6,
+"qui": "kevin"
+},
+{
+"mot": "Kevin",
+"debut": 18.284,
+"fin": 18.821,
+"ligne": 6,
+"qui": "kevin"
+},
+{
+"mot": "Vingt-quatre",
+"debut": 19.093,
+"fin": 19.649,
+"ligne": 6,
+"qui": "kevin"
+},
+{
+"mot": "ans",
+"debut": 19.649,
+"fin": 19.844,
+"ligne": 6,
+"qui": "kevin"
+},
+{
+"mot": "Livreur",
+"debut": 20.111,
+"fin": 20.716,
+"ligne": 6,
+"qui": "kevin"
+},
+{
+"mot": "Sur",
+"debut": 21.122,
+"fin": 21.264,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "mon",
+"debut": 21.264,
+"fin": 21.382,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "compte",
+"debut": 21.382,
+"fin": 21.723,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "zéro",
+"debut": 21.987,
+"fin": 22.29,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "euro",
+"debut": 22.29,
+"fin": 22.622,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "Depuis",
+"debut": 22.897,
+"fin": 23.326,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "deux",
+"debut": 23.326,
+"fin": 23.463,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "ans",
+"debut": 23.463,
+"fin": 23.736,
+"ligne": 7,
+"qui": "kevin"
+},
+{
+"mot": "Mon",
+"debut": 24.319,
+"fin": 24.438,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "coloc",
+"debut": 24.438,
+"fin": 24.868,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "Mehdi",
+"debut": 25.112,
+"fin": 25.463,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "s'est",
+"debut": 25.727,
+"fin": 25.825,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "acheté",
+"debut": 25.825,
+"fin": 26.137,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "un",
+"debut": 26.137,
+"fin": 26.176,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "écran",
+"debut": 26.176,
+"fin": 26.42,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "géant",
+"debut": 26.42,
+"fin": 26.753,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "Puis",
+"debut": 27.024,
+"fin": 27.239,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "un",
+"debut": 27.239,
+"fin": 27.347,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "scooter",
+"debut": 27.347,
+"fin": 27.933,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "Ce",
+"debut": 28.217,
+"fin": 28.383,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "matin",
+"debut": 28.383,
+"fin": 28.764,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "une",
+"debut": 29.116,
+"fin": 29.194,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "montre",
+"debut": 29.194,
+"fin": 29.419,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "en",
+"debut": 29.419,
+"fin": 29.458,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "or",
+"debut": 29.458,
+"fin": 29.848,
+"ligne": 8,
+"qui": "kevin"
+},
+{
+"mot": "Je",
+"debut": 30.149,
+"fin": 30.26,
+"ligne": 9,
+"qui": "kevin"
+},
+{
+"mot": "lui",
+"debut": 30.26,
+"fin": 30.446,
+"ligne": 9,
+"qui": "kevin"
+},
+{
+"mot": "ai",
+"debut": 30.446,
+"fin": 30.505,
+"ligne": 9,
+"qui": "kevin"
+},
+{
+"mot": "demandé",
+"debut": 30.505,
+"fin": 30.837,
+"ligne": 9,
+"qui": "kevin"
+},
+{
+"mot": "son",
+"debut": 30.837,
+"fin": 30.964,
+"ligne": 9,
+"qui": "kevin"
+},
+{
+"mot": "secret",
+"debut": 30.964,
+"fin": 31.403,
+"ligne": 9,
+"qui": "kevin"
+},
+{
+"mot": "Frère",
+"debut": 31.677,
+"fin": 32.104,
+"ligne": 10,
+"qui": "mehdi"
+},
+{
+"mot": "Tu",
+"debut": 32.865,
+"fin": 33.019,
+"ligne": 10,
+"qui": "mehdi"
+},
+{
+"mot": "sors",
+"debut": 33.03,
+"fin": 33.205,
+"ligne": 10,
+"qui": "mehdi"
+},
+{
+"mot": "jamais",
+"debut": 33.216,
+"fin": 33.567,
+"ligne": 10,
+"qui": "mehdi"
+},
+{
+"mot": "Alors",
+"debut": 34.271,
+"fin": 34.47,
+"ligne": 11,
+"qui": "kevin"
+},
+{
+"mot": "j'ai",
+"debut": 34.47,
+"fin": 34.578,
+"ligne": 11,
+"qui": "kevin"
+},
+{
+"mot": "tout",
+"debut": 34.578,
+"fin": 34.695,
+"ligne": 11,
+"qui": "kevin"
+},
+{
+"mot": "essayé",
+"debut": 34.695,
+"fin": 35.232,
+"ligne": 11,
+"qui": "kevin"
+},
+{
+"mot": "Une",
+"debut": 35.285,
+"fin": 35.387,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "appli",
+"debut": 35.387,
+"fin": 35.572,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "de",
+"debut": 35.572,
+"fin": 35.651,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "rencontre",
+"debut": 35.651,
+"fin": 36.305,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "Trois",
+"debut": 36.577,
+"fin": 36.801,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "matchs",
+"debut": 36.801,
+"fin": 37.28,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "Trois",
+"debut": 37.565,
+"fin": 37.731,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "robots",
+"debut": 37.731,
+"fin": 38.141,
+"ligne": 12,
+"qui": "kevin"
+},
+{
+"mot": "Une",
+"debut": 38.486,
+"fin": 38.579,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "soirée",
+"debut": 38.579,
+"fin": 38.872,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "au",
+"debut": 38.872,
+"fin": 38.911,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "café",
+"debut": 38.911,
+"fin": 39.36,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "Elle",
+"debut": 39.663,
+"fin": 39.771,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "m'a",
+"debut": 39.771,
+"fin": 39.858,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "fait",
+"debut": 39.858,
+"fin": 39.956,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "porter",
+"debut": 39.956,
+"fin": 40.22,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "sa",
+"debut": 40.22,
+"fin": 40.357,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "veste",
+"debut": 40.357,
+"fin": 40.669,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "toute",
+"debut": 40.669,
+"fin": 40.816,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "la",
+"debut": 40.816,
+"fin": 40.894,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "nuit",
+"debut": 40.894,
+"fin": 41.196,
+"ligne": 13,
+"qui": "kevin"
+},
+{
+"mot": "Un",
+"debut": 41.543,
+"fin": 41.603,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "costume",
+"debut": 41.603,
+"fin": 42.208,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "Ma",
+"debut": 42.511,
+"fin": 42.628,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "mère",
+"debut": 42.628,
+"fin": 42.863,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "m'a",
+"debut": 42.863,
+"fin": 42.97,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "dit",
+"debut": 42.97,
+"fin": 43.136,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "que",
+"debut": 43.136,
+"fin": 43.234,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "j'étais",
+"debut": 43.234,
+"fin": 43.439,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "beau",
+"debut": 43.439,
+"fin": 43.722,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "C'est",
+"debut": 43.996,
+"fin": 44.221,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "tout",
+"debut": 44.221,
+"fin": 44.524,
+"ligne": 14,
+"qui": "kevin"
+},
+{
+"mot": "Le",
+"debut": 45.192,
+"fin": 45.292,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "jour",
+"debut": 45.292,
+"fin": 45.497,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "où",
+"debut": 45.497,
+"fin": 45.527,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "j'allais",
+"debut": 45.527,
+"fin": 45.742,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "abandonner",
+"debut": 45.742,
+"fin": 46.269,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "Inès",
+"debut": 46.542,
+"fin": 46.816,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "m'a",
+"debut": 46.816,
+"fin": 46.913,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "souri",
+"debut": 46.913,
+"fin": 47.187,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "à",
+"debut": 47.187,
+"fin": 47.216,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "la",
+"debut": 47.216,
+"fin": 47.294,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "caisse",
+"debut": 47.294,
+"fin": 47.47,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "du",
+"debut": 47.47,
+"fin": 47.548,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "café",
+"debut": 47.548,
+"fin": 47.968,
+"ligne": 15,
+"qui": "kevin"
+},
+{
+"mot": "On",
+"debut": 48.032,
+"fin": 48.074,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "a",
+"debut": 48.074,
+"fin": 48.172,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "parlé",
+"debut": 48.172,
+"fin": 48.465,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "une",
+"debut": 48.465,
+"fin": 48.592,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "heure",
+"debut": 48.592,
+"fin": 48.934,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "Elle",
+"debut": 49.2,
+"fin": 49.395,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "a",
+"debut": 49.395,
+"fin": 49.454,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "ri",
+"debut": 49.454,
+"fin": 49.679,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "à",
+"debut": 49.688,
+"fin": 49.757,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "toutes",
+"debut": 49.757,
+"fin": 49.932,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "mes",
+"debut": 49.932,
+"fin": 50.02,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "blagues",
+"debut": 50.02,
+"fin": 50.44,
+"ligne": 16,
+"qui": "kevin"
+},
+{
+"mot": "Le",
+"debut": 50.799,
+"fin": 50.888,
+"ligne": 17,
+"qui": "kevin"
+},
+{
+"mot": "soir",
+"debut": 50.888,
+"fin": 51.26,
+"ligne": 17,
+"qui": "kevin"
+},
+{
+"mot": "elle",
+"debut": 51.553,
+"fin": 51.611,
+"ligne": 17,
+"qui": "kevin"
+},
+{
+"mot": "est",
+"debut": 51.611,
+"fin": 51.64,
+"ligne": 17,
+"qui": "kevin"
+},
+{
+"mot": "montée",
+"debut": 51.64,
+"fin": 51.875,
+"ligne": 17,
+"qui": "kevin"
+},
+{
+"mot": "chez",
+"debut": 51.875,
+"fin": 52.002,
+"ligne": 17,
+"qui": "kevin"
+},
+{
+"mot": "moi",
+"debut": 52.002,
+"fin": 52.285,
+"ligne": 17,
+"qui": "kevin"
+},
+{
+"mot": "On",
+"debut": 53.145,
+"fin": 53.178,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "a",
+"debut": 53.178,
+"fin": 53.266,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "joué",
+"debut": 53.266,
+"fin": 53.481,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "à",
+"debut": 53.481,
+"fin": 53.53,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "Mario",
+"debut": 53.53,
+"fin": 53.784,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "Kart",
+"debut": 53.784,
+"fin": 54.155,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "jusqu'à",
+"debut": 54.223,
+"fin": 54.496,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "quatre",
+"debut": 54.496,
+"fin": 54.721,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "heures",
+"debut": 54.721,
+"fin": 54.78,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "du",
+"debut": 54.78,
+"fin": 54.848,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "matin",
+"debut": 54.848,
+"fin": 55.229,
+"ligne": 18,
+"qui": "kevin"
+},
+{
+"mot": "Le",
+"debut": 55.811,
+"fin": 55.892,
+"ligne": 19,
+"qui": "kevin"
+},
+{
+"mot": "lendemain",
+"debut": 55.892,
+"fin": 56.312,
+"ligne": 19,
+"qui": "kevin"
+},
+{
+"mot": "sur",
+"debut": 56.517,
+"fin": 56.664,
+"ligne": 19,
+"qui": "kevin"
+},
+{
+"mot": "mon",
+"debut": 56.664,
+"fin": 56.781,
+"ligne": 19,
+"qui": "kevin"
+},
+{
+"mot": "compte",
+"debut": 56.781,
+"fin": 57.103,
+"ligne": 19,
+"qui": "kevin"
+},
+{
+"mot": "zéro",
+"debut": 57.357,
+"fin": 57.65,
+"ligne": 19,
+"qui": "kevin"
+},
+{
+"mot": "euro",
+"debut": 57.65,
+"fin": 57.972,
+"ligne": 19,
+"qui": "kevin"
+},
+{
+"mot": "Mais",
+"debut": 58.438,
+"fin": 58.537,
+"ligne": 20,
+"qui": "kevin"
+},
+{
+"mot": "j'avais",
+"debut": 58.537,
+"fin": 58.761,
+"ligne": 20,
+"qui": "kevin"
+},
+{
+"mot": "son",
+"debut": 58.761,
+"fin": 58.888,
+"ligne": 20,
+"qui": "kevin"
+},
+{
+"mot": "numéro",
+"debut": 58.888,
+"fin": 59.347,
+"ligne": 20,
+"qui": "kevin"
+},
+{
+"mot": "Ah",
+"debut": 60.006,
+"fin": 60.146,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "et",
+"debut": 60.429,
+"fin": 60.488,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "le",
+"debut": 60.488,
+"fin": 60.576,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "plus",
+"debut": 60.576,
+"fin": 60.712,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "riche",
+"debut": 60.712,
+"fin": 60.888,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "de",
+"debut": 60.888,
+"fin": 60.957,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "la",
+"debut": 60.957,
+"fin": 61.035,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "ville",
+"debut": 61.035,
+"fin": 61.377,
+"ligne": 21,
+"qui": "kevin"
+},
+{
+"mot": "C'est",
+"debut": 61.777,
+"fin": 61.891,
+"ligne": 22,
+"qui": "kevin"
+},
+{
+"mot": "papi",
+"debut": 61.891,
+"fin": 62.125,
+"ligne": 22,
+"qui": "kevin"
+},
+{
+"mot": "Gérard",
+"debut": 62.125,
+"fin": 62.643,
+"ligne": 22,
+"qui": "kevin"
+},
+{
+"mot": "Quatre-vingt-quatre",
+"debut": 62.918,
+"fin": 63.601,
+"ligne": 22,
+"qui": "kevin"
+},
+{
+"mot": "ans",
+"debut": 63.601,
+"fin": 63.816,
+"ligne": 22,
+"qui": "kevin"
+},
+{
+"mot": "Personne",
+"debut": 64.26,
+"fin": 64.603,
+"ligne": 23,
+"qui": "kevin"
+},
+{
+"mot": "ne",
+"debut": 64.603,
+"fin": 64.701,
+"ligne": 23,
+"qui": "kevin"
+},
+{
+"mot": "pose",
+"debut": 64.701,
+"fin": 64.877,
+"ligne": 23,
+"qui": "kevin"
+},
+{
+"mot": "de",
+"debut": 64.877,
+"fin": 64.955,
+"ligne": 23,
+"qui": "kevin"
+},
+{
+"mot": "question",
+"debut": 64.955,
+"fin": 65.424,
+"ligne": 23,
+"qui": "kevin"
+}
+]
+}

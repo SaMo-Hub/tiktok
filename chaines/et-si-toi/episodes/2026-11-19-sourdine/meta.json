@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tu pouvais mettre n'importe qui en sourdine ?",
+  "texte_tiktok": "Et si tu pouvais mettre n'importe qui en sourdine ? Le collègue qui hurle, le petit frère sous la douche, la belle-mère au repas du dimanche… et un jour, ta mère 🔇 Tu mettrais qui en sourdine en premier ?\n\n#etsitoi #etsi #superpouvoir #sourdine #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; belle-mère : fr-FR-VivienneMultilingualNeural −4 % −6 Hz ; mère : fr-FR-DeniseNeural +4 % −4 Hz",
+  "duree_s": 71.2,
+  "couverture": {
+    "image_s": 2.5,
+    "texte": "UN CLIC, PLUS UN SON"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6afee09d21d2e9be09390eea",
+    "prevue": "2026-11-20T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-19-sourdine",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795088539/tiktok/et-si-toi/2026-11-19-sourdine.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-20T06:32:05.757Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7710137295520681249"
+  },
+  "pret_a_publier": true
+}

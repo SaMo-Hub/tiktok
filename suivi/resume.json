@@ -1,0 +1,353 @@
+{
+ "genere": "2026-12-20T19:53:00+00:00",
+ "objectif_abonnes": 10000,
+ "objectif_vues_30j": 100000,
+ "comptes": [
+  {
+   "pseudo": "flagrantdelire",
+   "publie": "ville-absurde",
+   "abonnes": 7066,
+   "dernier_releve": "2026-12-20",
+   "gain_par_jour_7j": 303.3,
+   "sur_jours_7j": 23,
+   "gain_par_jour_30j": 219.7,
+   "sur_jours_30j": 32,
+   "objectif_abonnes_le_rythme_7j": "2026-12-30",
+   "objectif_abonnes_le_rythme_30j": "2027-01-02",
+   "vues_30j": 894878,
+   "vues_30j_exactes": true,
+   "abonnes_pour_1000_vues_30j": 7.85,
+   "videos_suivies": 38,
+   "vues_totales": 916616,
+   "mediane_vues": 470.0,
+   "alertes": [
+    {
+     "episode": "2026-12-17-mur-eau-p1",
+     "chaine": "ville-absurde",
+     "vues": 695600,
+     "ratio_mediane": 1480.0
+    },
+    {
+     "episode": "2026-12-18-montagne-p1",
+     "chaine": "ville-absurde",
+     "vues": 62600,
+     "ratio_mediane": 133.2
+    },
+    {
+     "episode": "2026-12-19-montagne-p2",
+     "chaine": "ville-absurde",
+     "vues": 83500,
+     "ratio_mediane": 177.7
+    },
+    {
+     "episode": "2026-12-20-lutins-p1",
+     "chaine": "ville-absurde",
+     "vues": 16000,
+     "ratio_mediane": 34.0
+    },
+    {
+     "episode": "2026-12-20-boule-neige",
+     "chaine": "ville-absurde",
+     "vues": 3565,
+     "ratio_mediane": 7.6
+    }
+   ],
+   "top": [
+    {
+     "episode": "2026-12-17-mur-eau-p1",
+     "chaine": "ville-absurde",
+     "vues": 695600
+    },
+    {
+     "episode": "2026-12-19-montagne-p2",
+     "chaine": "ville-absurde",
+     "vues": 83500
+    },
+    {
+     "episode": "2026-12-18-montagne-p1",
+     "chaine": "ville-absurde",
+     "vues": 62600
+    },
+    {
+     "episode": "2026-11-25-sabre-rouge",
+     "chaine": "dans-mon-monde",
+     "vues": 26000
+    },
+    {
+     "episode": "2026-12-20-lutins-p1",
+     "chaine": "ville-absurde",
+     "vues": 16000
+    }
+   ],
+   "courbe_abonnes": [
+    [
+     "2026-11-05",
+     11
+    ],
+    [
+     "2026-11-07",
+     14
+    ],
+    [
+     "2026-11-18",
+     37
+    ],
+    [
+     "2026-11-26",
+     83
+    ],
+    [
+     "2026-11-27",
+     91
+    ],
+    [
+     "2026-12-18",
+     231
+    ],
+    [
+     "2026-12-19",
+     366
+    ],
+    [
+     "2026-12-20",
+     7066
+    ]
+   ]
+  },
+  {
+   "pseudo": "foumaisvrai1",
+   "publie": "anime-cube",
+   "abonnes": 202,
+   "dernier_releve": "2026-12-20",
+   "gain_par_jour_7j": 5.1,
+   "sur_jours_7j": 24,
+   "gain_par_jour_30j": 5.8,
+   "sur_jours_30j": 32,
+   "objectif_abonnes_le_rythme_7j": "2032-03-30",
+   "objectif_abonnes_le_rythme_30j": "2031-08-11",
+   "vues_30j": 115804,
+   "vues_30j_exactes": true,
+   "abonnes_pour_1000_vues_30j": 1.6,
+   "videos_suivies": 42,
+   "vues_totales": 148507,
+   "mediane_vues": 738.0,
+   "alertes": [
+    {
+     "episode": "2026-12-18-deuxieme-vie-p1",
+     "chaine": "anime-cube",
+     "vues": 10500,
+     "ratio_mediane": 14.2
+    }
+   ],
+   "top": [
+    {
+     "episode": "2026-11-24-voix-couleur-p1",
+     "chaine": "dans-ce-monde",
+     "vues": 61200
+    },
+    {
+     "episode": "2026-11-25-voix-couleur-p2",
+     "chaine": "dans-ce-monde",
+     "vues": 14000
+    },
+    {
+     "episode": "2026-12-18-deuxieme-vie-p1",
+     "chaine": "anime-cube",
+     "vues": 10500
+    },
+    {
+     "episode": "2026-11-25b-cauchemar-p1",
+     "chaine": "dans-ce-monde",
+     "vues": 9689
+    },
+    {
+     "episode": "2026-11-06-rails-parfaits",
+     "chaine": "fou-mais-vrai",
+     "vues": 7968
+    }
+   ],
+   "courbe_abonnes": [
+    [
+     "2026-11-05",
+     8
+    ],
+    [
+     "2026-11-07",
+     9
+    ],
+    [
+     "2026-11-18",
+     17
+    ],
+    [
+     "2026-11-26",
+     80
+    ],
+    [
+     "2026-12-18",
+     163
+    ],
+    [
+     "2026-12-19",
+     174
+    ],
+    [
+     "2026-12-20",
+     202
+    ]
+   ]
+  },
+  {
+   "pseudo": "histoirefolle37",
+   "publie": "dans-cette-ville (en pause)",
+   "abonnes": 81,
+   "dernier_releve": "2026-12-20",
+   "gain_par_jour_7j": -0.0,
+   "sur_jours_7j": 24,
+   "gain_par_jour_30j": 0.2,
+   "sur_jours_30j": 32,
+   "objectif_abonnes_le_rythme_7j": null,
+   "objectif_abonnes_le_rythme_30j": "2151-02-12",
+   "vues_30j": 5802,
+   "vues_30j_exactes": true,
+   "abonnes_pour_1000_vues_30j": 1.21,
+   "videos_suivies": 36,
+   "vues_totales": 93753,
+   "mediane_vues": 1077.5,
+   "alertes": [],
+   "top": [
+    {
+     "episode": "2026-10-27-un-pas-un-euro",
+     "chaine": "et-si-toi",
+     "vues": 19500
+    },
+    {
+     "episode": "2026-11-09-excuse-devient-vraie",
+     "chaine": "et-si-toi",
+     "vues": 13800
+    },
+    {
+     "episode": "2026-10-30-500-de-qi",
+     "chaine": "et-si-toi",
+     "vues": 13200
+    },
+    {
+     "episode": "2026-12-01-ken",
+     "chaine": "dans-cette-ville",
+     "vues": 4271
+    },
+    {
+     "episode": "2026-11-16-frigo-pour-rien",
+     "chaine": "et-si-toi",
+     "vues": 4045
+    }
+   ],
+   "courbe_abonnes": [
+    [
+     "2026-11-05",
+     48
+    ],
+    [
+     "2026-11-07",
+     46
+    ],
+    [
+     "2026-11-18",
+     74
+    ],
+    [
+     "2026-11-26",
+     82
+    ],
+    [
+     "2026-12-18",
+     82
+    ],
+    [
+     "2026-12-19",
+     82
+    ],
+    [
+     "2026-12-20",
+     81
+    ]
+   ]
+  },
+  {
+   "pseudo": "onenconnaittousun",
+   "publie": "rien (on-en-connait-tous-un arrêtée)",
+   "abonnes": 3,
+   "dernier_releve": "2026-12-20",
+   "gain_par_jour_7j": 0.0,
+   "sur_jours_7j": 24,
+   "gain_par_jour_30j": 0.0,
+   "sur_jours_30j": 32,
+   "objectif_abonnes_le_rythme_7j": null,
+   "objectif_abonnes_le_rythme_30j": "2902-11-02",
+   "vues_30j": 5280,
+   "vues_30j_exactes": true,
+   "abonnes_pour_1000_vues_30j": 0.19,
+   "videos_suivies": 28,
+   "vues_totales": 9859,
+   "mediane_vues": 107.0,
+   "alertes": [],
+   "top": [
+    {
+     "episode": "2026-11-16-simon-annule",
+     "chaine": "on-en-connait-tous-un",
+     "vues": 937
+    },
+    {
+     "episode": "2026-11-22-lena-1m50",
+     "chaine": "on-en-connait-tous-un",
+     "vues": 825
+    },
+    {
+     "episode": "2026-11-25-anais-douche-jamais",
+     "chaine": "on-en-connait-tous-un",
+     "vues": 810
+    },
+    {
+     "episode": "2026-11-14-florian-fayot",
+     "chaine": "on-en-connait-tous-un",
+     "vues": 753
+    },
+    {
+     "episode": "2026-11-23-agathe-jamais-embrasse",
+     "chaine": "on-en-connait-tous-un",
+     "vues": 750
+    }
+   ],
+   "courbe_abonnes": [
+    [
+     "2026-11-05",
+     0
+    ],
+    [
+     "2026-11-07",
+     1
+    ],
+    [
+     "2026-11-18",
+     2
+    ],
+    [
+     "2026-11-26",
+     3
+    ],
+    [
+     "2026-12-18",
+     3
+    ],
+    [
+     "2026-12-19",
+     3
+    ],
+    [
+     "2026-12-20",
+     3
+    ]
+   ]
+  }
+ ]
+}

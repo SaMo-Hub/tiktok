@@ -1,0 +1,33 @@
+{
+ "titre": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière.",
+ "serie": "Dans ce monde…",
+ "affichage": {
+  "vingt ans": "20 ans",
+  "trois heures": "3 h",
+  "Quarante-sept": "47"
+ },
+ "lignes": [
+  ["jade", "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière.", 0.3],
+  ["jade", "Clic. Une veilleuse, et tu es tranquille.", 0.5],
+  ["jade", "Le maire dort avec trois lampadaires dans sa chambre.", 0.4],
+  ["jade", "Papi dort avec la télé allumée depuis vingt ans. Il dit que c'est pour les cauchemars.", 0.5],
+  ["jade", "Le boulanger se lève à trois heures. Les cauchemars n'ont jamais eu le temps.", 0.5],
+  ["jade", "Moi, c'est Jade. Ma petite sœur, Clémence, a peur du noir. Très peur.", 0.4],
+  ["jade", "Sa veilleuse en forme de lapin, c'est sa meilleure amie.", 0.5],
+  ["jade", "Et puis un soir d'orage, grande panne. Plus de lumière dans toute la ville.", 0.4],
+  ["jade", "Clic. Clic. La veilleuse ne s'allumait plus.", 0.6],
+  ["jade", "Sous la porte, quelque chose de noir s'est glissé.", 0.5],
+  ["jade", "Un cauchemar. Grand comme l'armoire. Avec des dents partout.", 0.5],
+  ["clemence", "Jade… il est là.", 0.6],
+  ["jade", "Pas de lampe. Pas de téléphone. Rien.", 0.4],
+  ["jade", "Alors j'ai fait la seule chose que je savais faire. J'ai raconté une histoire.", 0.4],
+  ["jade", "Celle du chevalier qui avait peur des poules.", 0.5],
+  ["jade", "Le cauchemar s'est arrêté. Il s'est assis. Il écoutait.", 0.5],
+  ["jade", "Alors j'en ai raconté une autre. Et une autre. Toute la nuit.", 0.5],
+  ["jade", "Au matin, la lumière est revenue. Clémence dormait.", 0.4],
+  ["jade", "Le cauchemar, lui, était encore là. Assis au pied du lit.", 0.5],
+  ["jade", "Il n'avait pas peur de la lumière. Il avait peur de rater la fin.", 0.7],
+  ["jade", "Quarante-sept histoires. Il voulait la suite.", 0.6],
+  ["jade", "Maintenant, il revient tous les soirs. Avec des biscuits."]
+ ]
+}

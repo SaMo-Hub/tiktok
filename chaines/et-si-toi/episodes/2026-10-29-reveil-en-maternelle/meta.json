@@ -1,0 +1,36 @@
+{
+  "titre": "Et si tu te réveillais en maternelle avec tous tes souvenirs ?",
+  "legende": "Tu te réveilles à 5 ans… avec 30 ans de souvenirs. Génie à l'école, mais tu sais déjà ce qui va arriver à ceux que tu aimes 🧒🕰️ Tu préviendrais qui en premier ?",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#maternelle",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Rémy (le père)",
+  "duree_s": 64.6,
+  "couverture": {
+    "image_s": 12.8,
+    "texte": "5 ans… 30 dans la tête"
+  },
+  "etiquette_ia": false,
+  "musique": "Comfortable Mystery 4 — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "texte_tiktok": "Tu te réveilles à 5 ans… avec 30 ans de souvenirs. Génie à l'école, mais tu sais déjà ce qui va arriver à ceux que tu aimes 🧒🕰️ Tu préviendrais qui en premier ?\n\n#etsitoi #etsi #superpouvoir #maternelle #stickman #animation #pourtoi\n\nMusique : « Comfortable Mystery 4 » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae2ebc68d517922b234e3a5",
+    "prevue": "2026-10-31T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-10-29-reveil-en-maternelle",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793256388/tiktok/et-si-toi/2026-10-29-reveil-en-maternelle.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-10-31T18:06:15.223Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7702893964302568737"
+  },
+  "pret_a_publier": true
+}

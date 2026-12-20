@@ -1,0 +1,36 @@
+{
+  "titre": "Et si tu pouvais devenir invisible quand tu veux ?",
+  "legende": "Invisible quand tu veux… mais à force de disparaître, plus personne ne pense à toi 👻 Tu l'utiliserais pour quoi en premier ?\n\nMusique : « Floating Cities » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#invisible",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Rémy (pote), Denise (collègue)",
+  "duree_s": 66.8,
+  "couverture": {
+    "image_s": 15.3,
+    "texte": "Invisible… et oublié"
+  },
+  "etiquette_ia": false,
+  "musique": "Floating Cities — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "texte_tiktok": "Invisible quand tu veux… mais à force de disparaître, plus personne ne pense à toi 👻 Tu l'utiliserais pour quoi en premier ?\n\n#etsitoi #etsi #superpouvoir #invisible #stickman #animation #pourtoi\n\nMusique : « Floating Cities » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae21e53e490badbade870b9",
+    "prevue": "2026-10-30T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-10-28-invisible-quand-tu-veux",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793203791/tiktok/et-si-toi/2026-10-28-invisible-quand-tu-veux.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-10-30T18:05:12.891Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7702522916482600224"
+  },
+  "pret_a_publier": true
+}

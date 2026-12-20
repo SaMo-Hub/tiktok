@@ -1,0 +1,124 @@
+{
+"duree": 5.222,
+"mots": [
+{
+"mot": "Dépêche-toi",
+"debut": 0.478,
+"fin": 0.934,
+"ligne": 0,
+"qui": "come"
+},
+{
+"mot": "le",
+"debut": 1.005,
+"fin": 1.057,
+"ligne": 0,
+"qui": "come"
+},
+{
+"mot": "paysan",
+"debut": 1.093,
+"fin": 1.355,
+"ligne": 0,
+"qui": "come"
+},
+{
+"mot": "On",
+"debut": 1.672,
+"fin": 1.741,
+"ligne": 0,
+"qui": "come"
+},
+{
+"mot": "a",
+"debut": 1.777,
+"fin": 1.794,
+"ligne": 0,
+"qui": "come"
+},
+{
+"mot": "tous",
+"debut": 1.847,
+"fin": 1.987,
+"ligne": 0,
+"qui": "come"
+},
+{
+"mot": "faim",
+"debut": 2.04,
+"fin": 2.145,
+"ligne": 0,
+"qui": "come"
+},
+{
+"mot": "Même",
+"debut": 2.612,
+"fin": 2.823,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "la",
+"debut": 2.84,
+"fin": 2.893,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "bougie",
+"debut": 2.946,
+"fin": 3.209,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "de",
+"debut": 3.209,
+"fin": 3.244,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "ta",
+"debut": 3.262,
+"fin": 3.331,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "mère",
+"debut": 3.367,
+"fin": 3.543,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "brille",
+"debut": 3.612,
+"fin": 3.858,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "plus",
+"debut": 3.911,
+"fin": 4.069,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "que",
+"debut": 4.104,
+"fin": 4.174,
+"ligne": 1,
+"qui": "come"
+},
+{
+"mot": "toi",
+"debut": 4.209,
+"fin": 4.35,
+"ligne": 1,
+"qui": "come"
+}
+]
+}

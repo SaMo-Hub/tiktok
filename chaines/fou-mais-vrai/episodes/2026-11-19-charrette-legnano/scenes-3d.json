@@ -1,0 +1,177 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "renverser",
+  "line": 0,
+  "word": "renverser"
+ },
+ {
+  "id": "coup",
+  "line": 1
+ },
+ {
+  "id": "gagne",
+  "line": 1,
+  "word": "pourtant"
+ },
+ {
+  "id": "milan",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "barbe",
+  "line": 2,
+  "word": "l'empereur"
+ },
+ {
+  "id": "attaque",
+  "line": 2,
+  "word": "attaque"
+ },
+ {
+  "id": "enface",
+  "line": 3
+ },
+ {
+  "id": "tresor",
+  "line": 3,
+  "word": "son"
+ },
+ {
+  "id": "chariot",
+  "line": 4
+ },
+ {
+  "id": "autel",
+  "line": 4,
+  "word": "avec"
+ },
+ {
+  "id": "etendard",
+  "line": 4,
+  "word": "et"
+ },
+ {
+  "id": "carte1",
+  "line": 5,
+  "transition": "whip"
+ },
+ {
+  "id": "balayer",
+  "line": 5,
+  "word": "se"
+ },
+ {
+  "id": "fantassins",
+  "line": 6
+ },
+ {
+  "id": "boucliers",
+  "line": 7
+ },
+ {
+  "id": "genou",
+  "line": 7,
+  "word": "premier"
+ },
+ {
+  "id": "charge1",
+  "line": 8
+ },
+ {
+  "id": "encore",
+  "line": 8,
+  "word": "encore"
+ },
+ {
+  "id": "heures",
+  "line": 8,
+  "word": "pendant",
+  "transition": "whip"
+ },
+ {
+  "id": "mur",
+  "line": 9
+ },
+ {
+  "id": "fuir",
+  "line": 10
+ },
+ {
+  "id": "enfait",
+  "line": 11,
+  "transition": "whip"
+ },
+ {
+  "id": "concert",
+  "line": 12,
+  "transition": "fade"
+ },
+ {
+  "id": "revenir",
+  "line": 12,
+  "word": "quand"
+ },
+ {
+  "id": "retour",
+  "line": 13,
+  "transition": "fade"
+ },
+ {
+  "id": "flanc",
+  "line": 13,
+  "word": "et"
+ },
+ {
+  "id": "porteur",
+  "line": 14
+ },
+ {
+  "id": "cheval",
+  "line": 14,
+  "word": "cheval"
+ },
+ {
+  "id": "disparait",
+  "line": 14,
+  "word": "l'empereur"
+ },
+ {
+  "id": "fuite",
+  "line": 15
+ },
+ {
+  "id": "pavie",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "paix",
+  "line": 16,
+  "word": "mauvaise"
+ },
+ {
+  "id": "compagnie",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "legende",
+  "line": 17,
+  "word": "une"
+ },
+ {
+  "id": "hymne",
+  "line": 18,
+  "transition": "fade"
+ },
+ {
+  "id": "fin",
+  "line": 19,
+  "transition": "fade"
+ }
+]

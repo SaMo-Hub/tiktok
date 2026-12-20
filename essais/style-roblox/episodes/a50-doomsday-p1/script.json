@@ -1,0 +1,144 @@
+{
+ "titre": "Doomsday — partie 1",
+ "voix_commune": {
+  "narr": "sacha",
+  "fatalis": {
+   "voix": "ombre"
+  },
+  "spidey": {
+   "voix": "sacha",
+   "demi_tons": 2
+  }
+ },
+ "prononcer": {
+  "Fatalis": "Fatalisse",
+  "Doomsday": "Doumzdé",
+  "Avengers": "Avèndjeurs",
+  "Wakanda": "Ouakannda",
+  "Wolverine": "Wolvérine",
+  "Stark": "Starque",
+  "Spider-Man": "Spaïdeur-Mane",
+  "Strange": "Strèïndje",
+  "cent": "cent,"
+ },
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, il n'y a pas un seul univers. Il y en a des milliers. Empilés comme les pages d'un livre.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et depuis une semaine, ils se rentrent dedans. Chaque choc efface un monde entier.",
+   0.3
+  ],
+  [
+   "narr",
+   "Derrière les chocs, il y a un seul homme. Docteur Fatalis.",
+   0.3
+  ],
+  [
+   "fatalis",
+   "S'il ne doit rester qu'un monde… ce sera le mien.",
+   0.45
+  ],
+  [
+   "narr",
+   "Alors Captain America a fait ce que personne n'avait jamais fait. Il a appelé tout le monde. De tous les univers.",
+   0.25
+  ],
+  [
+   "narr",
+   "Doctor Strange a ouvert les portes. Et ils sont arrivés.",
+   0.2
+  ],
+  [
+   "narr",
+   "Thor, par la foudre. Black Panther, depuis le Wakanda. Wolverine… par la mauvaise porte.",
+   0.25
+  ],
+  [
+   "narr",
+   "Les Quatre Fantastiques, d'un univers où on ne les connaît pas encore. Un homme élastique. Une femme invisible. Un homme en feu. Et un rocher qui parle.",
+   0.25
+  ],
+  [
+   "narr",
+   "Et Spider-Man. En retard. Évidemment.",
+   0.35
+  ],
+  [
+   "narr",
+   "Ils étaient cent contre un. Fatalis n'a même pas bougé.",
+   0.3
+  ],
+  [
+   "narr",
+   "Thor a frappé. La foudre est entrée dans l'armure… et elle est ressortie contre lui.",
+   0.2
+  ],
+  [
+   "narr",
+   "La Torche l'a enflammé. Les flammes sont devenues vertes. Et elles lui obéissaient.",
+   0.2
+  ],
+  [
+   "narr",
+   "Captain America a lancé son bouclier. Fatalis l'a arrêté. D'un doigt.",
+   0.35
+  ],
+  [
+   "narr",
+   "En trois minutes, la moitié des héros était à terre.",
+   0.35
+  ],
+  [
+   "narr",
+   "Il ne restait que Spider-Man. Seul.",
+   0.45
+  ],
+  [
+   "spidey",
+   "Vous voulez tous nous effacer… Mais pourquoi ?",
+   0.45
+  ],
+  [
+   "narr",
+   "Fatalis a posé la main sur son masque. Et il l'a enlevé.",
+   0.5
+  ],
+  [
+   "narr",
+   "Spider-Man a lâché sa toile. Ce visage, il le connaissait. Il l'avait vu mourir.",
+   0.35
+  ],
+  [
+   "spidey",
+   "Monsieur Stark ?",
+   0.6
+  ],
+  [
+   "fatalis",
+   "Pas tout à fait, gamin.",
+   0.0
+  ]
+ ],
+ "mots_jaunes": [
+  "univers",
+  "efface",
+  "Fatalis",
+  "tout le monde",
+  "Quatre Fantastiques",
+  "Spider-Man",
+  "cent contre un",
+  "d'un doigt",
+  "Stark"
+ ],
+ "legende": "Dans ce monde, les univers se rentrent dedans… et Fatalis veut qu'il n'en reste qu'un 🟢 Tu l'avais reconnu ? 👇 #avengersdoomsday #doomsday #marvel #spiderman #anime #animation",
+ "couverture": {
+  "texte": "IL L'AVAIT VU MOURIR",
+  "image": "Spider-Man face à Fatalis qui enlève son masque"
+ }
+}

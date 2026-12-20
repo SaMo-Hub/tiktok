@@ -1,0 +1,149 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, la moitié des gens vit sur les nuages. L'autre moitié, en bas, n'a jamais vu le ciel.",
+  "debut": 0.25,
+  "fin": 4.467
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Entre les deux, un brouillard épais comme de la purée. Et une seule corde, avec un seau au bout. Rien d'autre ne passe.",
+  "debut": 5.047,
+  "fin": 9.71
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le facteur d'en haut jette le courrier par-dessus bord. En bas, on reçoit les lettres sur la tête.",
+  "debut": 10.19,
+  "fin": 13.992
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le boulanger d'en bas envoie ses croissants dans le seau. Ils arrivent en haut tout durs. Là-haut, ils croient que c'est un biscuit.",
+  "debut": 14.472,
+  "fin": 19.527
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Et le maire habite en haut. Il envoie les factures en bas. Jamais rien d'autre.",
+  "debut": 20.107,
+  "fin": 23.223
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. En bas. Douze ans. Je n'ai jamais vu le ciel. Juste du gris.",
+  "debut": 23.803,
+  "fin": 27.852
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Un jour, dans le seau, il y avait un dessin. Du bleu. Un rond jaune. Signé : Céleste.",
+  "debut": 28.532,
+  "fin": 32.202
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Je lui ai renvoyé un dessin du brouillard. Tout gris. Elle a trouvé ça magnifique.",
+  "debut": 32.782,
+  "fin": 36.548
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Depuis, le seau monte et descend tous les jours. Elle m'a dessiné les étoiles. Je lui ai envoyé une flaque. Dans un bocal. Elle n'en avait jamais vu.",
+  "debut": 37.128,
+  "fin": 42.95
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Un jour, elle a envoyé un pot de yaourt avec un fil. On pouvait se parler.",
+  "debut": 43.83,
+  "fin": 46.661
+ },
+ {
+  "ligne": 10,
+  "qui": "nina",
+  "texte": "Tu m'entends, en bas ? Il fait beau, ici. Comme toujours.",
+  "debut": 47.141,
+  "fin": 50.115
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "La corde est bizarre. Elle n'est pas en corde. Elle est en papier. Des centaines de lettres, tressées ensemble.",
+  "debut": 51.095,
+  "fin": 55.718
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Personne ne sait qui l'a faite. Et le maire ne la regarde jamais. Il passe à côté en tournant la tête.",
+  "debut": 56.298,
+  "fin": 60.442
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Un matin, il a annoncé : on remplace la corde par un ascenseur. Payant.",
+  "debut": 61.022,
+  "fin": 64.297
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "À midi, il est arrivé avec de grands ciseaux.",
+  "debut": 64.977,
+  "fin": 66.713
+ },
+ {
+  "ligne": 15,
+  "qui": "nina",
+  "texte": "Léo ! Il coupe la corde ! Attends, je t'envoie…",
+  "debut": 67.393,
+  "fin": 70.356
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Clac. La corde est tombée. Des kilomètres de papier, sur toute la ville.",
+  "debut": 70.836,
+  "fin": 74.295
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Plus de seau. Plus de Céleste. Juste le brouillard.",
+  "debut": 75.375,
+  "fin": 77.773
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "J'ai ramassé un bout de la corde. J'ai défait la tresse. C'était une lettre d'amour. Mille neuf cent soixante-six.",
+  "debut": 79.253,
+  "fin": 83.783
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Et l'écriture, je la connaissais. Je la vois sur nos factures tous les mois.",
+  "debut": 84.663,
+  "fin": 87.444
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "La lettre était signée… du maire.",
+  "debut": 88.324,
+  "fin": 89.665
+ }
+]

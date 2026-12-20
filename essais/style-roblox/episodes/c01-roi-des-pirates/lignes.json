@@ -1,0 +1,387 @@
+[
+ {
+  "ligne": 0,
+  "qui": "heros",
+  "texte": "Dans mon monde, pour tes dix ans, la mer t'apporte un fruit. Rien qu'à toi.",
+  "debut": 0.25,
+  "fin": 3.164
+ },
+ {
+  "ligne": 1,
+  "qui": "heros",
+  "texte": "Il est couvert de spirales, et il a le goût de vieille chaussette.",
+  "debut": 3.244,
+  "fin": 5.284
+ },
+ {
+  "ligne": 2,
+  "qui": "heros",
+  "texte": "Tu le manges, tu as un pouvoir. Pour toujours.",
+  "debut": 5.564,
+  "fin": 7.581
+ },
+ {
+  "ligne": 3,
+  "qui": "heros",
+  "texte": "Ma mère se transforme en fumée.",
+  "debut": 7.961,
+  "fin": 9.076
+ },
+ {
+  "ligne": 4,
+  "qui": "heros",
+  "texte": "Le facteur se découpe en morceaux volants pour livrer six maisons à la fois.",
+  "debut": 9.356,
+  "fin": 11.624
+ },
+ {
+  "ligne": 5,
+  "qui": "heros",
+  "texte": "Le cou du voisin s'allonge tellement qu'il est devenu une girafe.",
+  "debut": 11.904,
+  "fin": 13.965
+ },
+ {
+  "ligne": 6,
+  "qui": "heros",
+  "texte": "Mais il y a un piège.",
+  "debut": 14.345,
+  "fin": 15.124
+ },
+ {
+  "ligne": 7,
+  "qui": "heros",
+  "texte": "Une fois que tu en as mangé un, la mer te déteste.",
+  "debut": 15.404,
+  "fin": 17.288
+ },
+ {
+  "ligne": 8,
+  "qui": "heros",
+  "texte": "Tu touches l'eau profonde, tu coules comme une pierre.",
+  "debut": 17.468,
+  "fin": 19.174
+ },
+ {
+  "ligne": 9,
+  "qui": "heros",
+  "texte": "C'est pour ça que personne ne sait nager dans ma ville.",
+  "debut": 19.454,
+  "fin": 21.001
+ },
+ {
+  "ligne": 10,
+  "qui": "heros",
+  "texte": "Personne.",
+  "debut": 21.181,
+  "fin": 21.625
+ },
+ {
+  "ligne": 11,
+  "qui": "heros",
+  "texte": "Quand j'avais sept ans, un homme aux cheveux rouges est arrivé au port.",
+  "debut": 22.205,
+  "fin": 24.237
+ },
+ {
+  "ligne": 12,
+  "qui": "heros",
+  "texte": "Il riait fort, et il me laissait porter son chapeau de paille.",
+  "debut": 24.517,
+  "fin": 26.631
+ },
+ {
+  "ligne": 13,
+  "qui": "heros",
+  "texte": "Un jour, je suis tombé du ponton. Un monstre marin gros comme un bus a foncé sur moi.",
+  "debut": 27.011,
+  "fin": 30.429
+ },
+ {
+  "ligne": 14,
+  "qui": "heros",
+  "texte": "Il a plongé et il m'a sorti de l'eau. Il y a laissé son bras.",
+  "debut": 30.709,
+  "fin": 32.951
+ },
+ {
+  "ligne": 15,
+  "qui": "heros",
+  "texte": "Il a juste souri, et il a posé le chapeau sur ma tête.",
+  "debut": 33.331,
+  "fin": 35.315
+ },
+ {
+  "ligne": 16,
+  "qui": "capitaine",
+  "texte": "Tu me le rendras quand tu seras un grand capitaine.",
+  "debut": 35.595,
+  "fin": 37.448
+ },
+ {
+  "ligne": 17,
+  "qui": "heros",
+  "texte": "Le jour de mes dix ans, mon fruit est arrivé. Violet, avec les plus grosses spirales que j'aie jamais vues.",
+  "debut": 38.028,
+  "fin": 41.844
+ },
+ {
+  "ligne": 18,
+  "qui": "heros",
+  "texte": "Je l'ai mangé.",
+  "debut": 42.124,
+  "fin": 42.638
+ },
+ {
+  "ligne": 19,
+  "qui": "heros",
+  "texte": "J'ai tiré sur ma joue. Elle est descendue jusqu'à mes genoux.",
+  "debut": 43.018,
+  "fin": 45.163
+ },
+ {
+  "ligne": 20,
+  "qui": "heros",
+  "texte": "C'est tout. J'étais en caoutchouc.",
+  "debut": 45.543,
+  "fin": 46.908
+ },
+ {
+  "ligne": 21,
+  "qui": "heros",
+  "texte": "À la récré, les autres me prenaient comme lance-pierre. Ils m'ont envoyé deux fois dans la mare.",
+  "debut": 47.388,
+  "fin": 50.743
+ },
+ {
+  "ligne": 22,
+  "qui": "heros",
+  "texte": "J'ai failli me noyer deux fois. Tout le monde a rigolé.",
+  "debut": 51.023,
+  "fin": 53.0
+ },
+ {
+  "ligne": 23,
+  "qui": "mere",
+  "texte": "Bon, au moins, tu ne te casseras jamais rien, mon chéri.",
+  "debut": 53.28,
+  "fin": 56.502
+ },
+ {
+  "ligne": 24,
+  "qui": "heros",
+  "texte": "Et puis l'homme de sable est arrivé.",
+  "debut": 57.082,
+  "fin": 58.098
+ },
+ {
+  "ligne": 25,
+  "qui": "heros",
+  "texte": "Un grand manteau de fourrure, un crochet à la place de la main, une cicatrice en travers du visage.",
+  "debut": 58.378,
+  "fin": 61.717
+ },
+ {
+  "ligne": 26,
+  "qui": "heros",
+  "texte": "Il sentait le cigare, et il souriait tout le temps.",
+  "debut": 61.997,
+  "fin": 63.669
+ },
+ {
+  "ligne": 27,
+  "qui": "heros",
+  "texte": "Partout où il passait, l'herbe séchait. La fontaine séchait. La mer reculait de la plage.",
+  "debut": 64.049,
+  "fin": 68.065
+ },
+ {
+  "ligne": 28,
+  "qui": "heros",
+  "texte": "Il est monté sur la mairie et il a crié :",
+  "debut": 68.345,
+  "fin": 69.71
+ },
+ {
+  "ligne": 29,
+  "qui": "sable",
+  "texte": "Cette ville est à moi !",
+  "debut": 69.89,
+  "fin": 70.861
+ },
+ {
+  "ligne": 30,
+  "qui": "heros",
+  "texte": "La fumée de maman a essayé de l'étouffer. Il l'a soufflée comme de la poussière.",
+  "debut": 71.341,
+  "fin": 74.352
+ },
+ {
+  "ligne": 31,
+  "qui": "heros",
+  "texte": "Les morceaux du facteur lui ont foncé dessus. Il les a tous séchés comme des raisins secs.",
+  "debut": 74.632,
+  "fin": 77.75
+ },
+ {
+  "ligne": 32,
+  "qui": "heros",
+  "texte": "Le voisin girafe a voulu lui mettre un coup de tête. Il l'a changé en tas de sable.",
+  "debut": 78.03,
+  "fin": 81.036
+ },
+ {
+  "ligne": 33,
+  "qui": "heros",
+  "texte": "Puis il m'a attrapé par le visage.",
+  "debut": 81.416,
+  "fin": 82.572
+ },
+ {
+  "ligne": 34,
+  "qui": "sable",
+  "texte": "Du caoutchouc ? Tu ne peux même pas me toucher ! Je suis du sable !",
+  "debut": 82.752,
+  "fin": 87.614
+ },
+ {
+  "ligne": 35,
+  "qui": "heros",
+  "texte": "Tous mes coups passaient à travers lui.",
+  "debut": 87.994,
+  "fin": 89.062
+ },
+ {
+  "ligne": 36,
+  "qui": "heros",
+  "texte": "Il a rigolé, et il m'a attrapé le bras.",
+  "debut": 89.342,
+  "fin": 90.922
+ },
+ {
+  "ligne": 37,
+  "qui": "heros",
+  "texte": "Ma peau s'est mise à sécher et à craquer comme un vieux raisin.",
+  "debut": 91.102,
+  "fin": 92.942
+ },
+ {
+  "ligne": 38,
+  "qui": "heros",
+  "texte": "Il m'a jeté dans le dernier tonneau d'eau de la ville.",
+  "debut": 93.222,
+  "fin": 94.743
+ },
+ {
+  "ligne": 39,
+  "qui": "heros",
+  "texte": "J'en suis ressorti trempé.",
+  "debut": 95.023,
+  "fin": 95.949
+ },
+ {
+  "ligne": 40,
+  "qui": "heros",
+  "texte": "Et c'est là que je l'ai vu.",
+  "debut": 96.329,
+  "fin": 97.057
+ },
+ {
+  "ligne": 41,
+  "qui": "heros",
+  "texte": "Là où ma main mouillée l'avait touché, le sable était devenu de la boue.",
+  "debut": 97.437,
+  "fin": 99.7
+ },
+ {
+  "ligne": 42,
+  "qui": "heros",
+  "texte": "La boue, ça ne s'envole pas.",
+  "debut": 99.98,
+  "fin": 101.048
+ },
+ {
+  "ligne": 43,
+  "qui": "heros",
+  "texte": "J'ai plongé mes poings dans le tonneau.",
+  "debut": 101.528,
+  "fin": 102.584
+ },
+ {
+  "ligne": 44,
+  "qui": "heros",
+  "texte": "J'ai tiré mon bras en arrière. Jusqu'au bout de la rue. Après la boulangerie. Au coin de la rue.",
+  "debut": 102.864,
+  "fin": 106.8
+ },
+ {
+  "ligne": 45,
+  "qui": "heros",
+  "texte": "Ses yeux se sont écarquillés.",
+  "debut": 107.08,
+  "fin": 108.147
+ },
+ {
+  "ligne": 46,
+  "qui": "heros",
+  "texte": "Boiiiing !",
+  "debut": 108.527,
+  "fin": 108.941
+ },
+ {
+  "ligne": 47,
+  "qui": "heros",
+  "texte": "Mon poing l'a envoyé si fort qu'il est passé par-dessus les montagnes.",
+  "debut": 109.221,
+  "fin": 111.37
+ },
+ {
+  "ligne": 48,
+  "qui": "heros",
+  "texte": "La pluie est revenue le soir même. La fontaine est revenue. L'herbe est revenue.",
+  "debut": 111.95,
+  "fin": 115.156
+ },
+ {
+  "ligne": 49,
+  "qui": "heros",
+  "texte": "Maman est revenue, en toussant de la fumée.",
+  "debut": 115.436,
+  "fin": 116.944
+ },
+ {
+  "ligne": 50,
+  "qui": "heros",
+  "texte": "Maintenant, je fais le tour de la ville tous les jours sur un radeau, avec mes amis.",
+  "debut": 117.424,
+  "fin": 120.094
+ },
+ {
+  "ligne": 51,
+  "qui": "heros",
+  "texte": "Maman fait la cuisine. Le facteur lit les cartes à six endroits à la fois. Le voisin fait la vigie, évidemment.",
+  "debut": 120.374,
+  "fin": 124.747
+ },
+ {
+  "ligne": 52,
+  "qui": "heros",
+  "texte": "Je ne sais toujours pas nager.",
+  "debut": 125.227,
+  "fin": 126.085
+ },
+ {
+  "ligne": 53,
+  "qui": "heros",
+  "texte": "Et je porte toujours le chapeau.",
+  "debut": 126.365,
+  "fin": 127.32
+ },
+ {
+  "ligne": 54,
+  "qui": "heros",
+  "texte": "Mais un jour, je le rendrai.",
+  "debut": 127.7,
+  "fin": 128.826
+ }
+]

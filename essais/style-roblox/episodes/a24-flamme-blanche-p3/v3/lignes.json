@@ -1,0 +1,191 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, une lumière n'a jamais battu un élève de l'académie.",
+  "debut": 0.25,
+  "fin": 2.765
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ma mère n'avait plus d'ombre. Et le bout de ses doigts devenait transparent.",
+  "debut": 2.845,
+  "fin": 5.98
+ },
+ {
+  "ligne": 2,
+  "qui": "orbe",
+  "texte": "Sans ombre, on s'efface. Elle a jusqu'à la fin du tournoi.",
+  "debut": 6.06,
+  "fin": 9.22
+ },
+ {
+  "ligne": 3,
+  "qui": "orbe",
+  "texte": "Laisse-moi sortir devant tout le monde… et je lui rends la sienne.",
+  "debut": 9.3,
+  "fin": 12.463
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Mais si la directrice voit mon ombre, je finis au cachot. Et ma mère, seule.",
+  "debut": 12.543,
+  "fin": 15.775
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Alors j'allais gagner avec la lumière. Seulement la lumière.",
+  "debut": 15.855,
+  "fin": 18.456
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "L'arène. Vingt mille personnes. Premier combat.",
+  "debut": 18.536,
+  "fin": 20.362
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Bastien. La terre. Deux fois ma taille.",
+  "debut": 20.442,
+  "fin": 22.435
+ },
+ {
+  "ligne": 8,
+  "qui": "come",
+  "texte": "Dix pièces qu'il ne tient pas trois secondes !",
+  "debut": 22.515,
+  "fin": 24.174
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Bastien a frappé le sol. L'arène s'est soulevée sous mes pieds.",
+  "debut": 24.254,
+  "fin": 26.857
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "J'ai coupé un rocher. Puis un autre. Il en lançait dix.",
+  "debut": 26.937,
+  "fin": 29.534
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Le dernier m'a écrasé contre le mur.",
+  "debut": 29.614,
+  "fin": 31.086
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Je ne pouvais pas le frapper. Mais je pouvais chauffer.",
+  "debut": 31.166,
+  "fin": 32.761
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "J'ai pris tout le soleil de l'arène… et je l'ai serré dans un seul point.",
+  "debut": 32.841,
+  "fin": 35.317
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Sous ses pieds, le sable est devenu rouge. Puis blanc. Puis du verre.",
+  "debut": 35.397,
+  "fin": 38.659
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Bastien a frappé le sol. Rien. Le verre, ce n'est plus de la terre.",
+  "debut": 38.739,
+  "fin": 41.669
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Il a glissé. Un seul coup de lumière, et il a traversé la barrière.",
+  "debut": 41.749,
+  "fin": 44.532
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Personne n'a applaudi. Ils n'avaient jamais vu la lumière gagner.",
+  "debut": 44.612,
+  "fin": 46.832
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Puis Côme s'est levé. Et il a applaudi. Lentement.",
+  "debut": 46.912,
+  "fin": 49.747
+ },
+ {
+  "ligne": 19,
+  "qui": "come",
+  "texte": "Joli. Mais ton ombre… elle est en retard sur toi.",
+  "debut": 49.827,
+  "fin": 52.094
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "J'ai baissé les yeux. Il avait raison.",
+  "debut": 52.174,
+  "fin": 54.01
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Le soir, ma mère n'arrivait plus à tenir sa cuillère. Ses bras s'effaçaient jusqu'aux coudes.",
+  "debut": 54.09,
+  "fin": 57.626
+ },
+ {
+  "ligne": 22,
+  "qui": "mere",
+  "texte": "Ne t'inquiète pas pour moi. Gagne, c'est tout.",
+  "debut": 57.706,
+  "fin": 59.749
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "À minuit, ils ont affiché les combats du lendemain.",
+  "debut": 59.829,
+  "fin": 61.498
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Demi-finale. Contre Zéphine. La foudre. Une chance sur mille.",
+  "debut": 61.578,
+  "fin": 64.708
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Personne n'avait jamais tenu une seconde contre elle.",
+  "debut": 64.788,
+  "fin": 66.395
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Et sous mon lit, dans le noir… mon ombre riait.",
+  "debut": 66.475,
+  "fin": 68.377
+ }
+]

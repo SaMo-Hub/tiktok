@@ -1,0 +1,260 @@
+{
+ "titre": "Dans mon monde, j'ai démasqué le tueur au smiley rouge… ou pas (partie 3).",
+ "serie": "Dans mon monde…",
+ "oeuvre": "Le Mentaliste, jamais nommé",
+ "version": "v1 (27/11/2026) : adaptation française presque mot pour mot de la partie 3 de cyro7223 (Instagram Df0PNtKompV), raccourcie de 2 min 45 à environ 1 min 45 ; script validé par Sacha le 26/11/2026.",
+ "personnages": {
+  "heros": "notre héros récurrent (cheveux roses, Tech Fleece noir) + gilet de costume gris, tasse de thé",
+  "cheffe": "la cheffe d'équipe : petite, cheveux bruns, veste sombre, badge à la ceinture",
+  "cho": "l'interrogateur : cheveux noirs courts, costume noir, visage impassible",
+  "rigsby": "le grand costaud : brun, chemise, toujours un sandwich",
+  "vanpelt": "la rousse de l'informatique : longs cheveux roux, chemisier",
+  "tueur": "jamais vu : seulement le smiley rouge et les messages",
+  "suspects": "trois suspects (un qui transpire)",
+  "suspect": "le suspect qui transpirait (partie 1) : cheveux bruns, pull vert",
+  "directeur": "le directeur : cheveux gris, costume sombre, cravate rouge, bureau à part"
+ },
+ "affichage": {},
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, tout le monde a un secret.",
+   0.1
+  ],
+  [
+   "heros",
+   "Mais cette fois, j'étais prêt à découvrir qui était vraiment le tueur au smiley rouge.",
+   0.3
+  ],
+  [
+   "heros",
+   "Sur la photo, derrière moi, c'était le grand costaud. Celui qui mange tout le temps.",
+   0.15
+  ],
+  [
+   "heros",
+   "Il travaillait en secret pour le tueur.",
+   0.3
+  ],
+  [
+   "heros",
+   "On l'a enfermé, et la cheffe voulait l'interroger tout de suite.",
+   0.1
+  ],
+  [
+   "heros",
+   "Mais je l'ai arrêtée. J'avais un meilleur plan.",
+   0.2
+  ],
+  [
+   "heros",
+   "Je voulais que le tueur croie qu'on avait découvert qui il était.",
+   0.1
+  ],
+  [
+   "heros",
+   "Alors j'ai annoncé à toute l'équipe qu'on avait trouvé un dossier secret avec son nom, et qu'on l'ouvrirait à minuit.",
+   0.15
+  ],
+  [
+   "heros",
+   "Je savais qu'il ne pourrait pas résister.",
+   0.3
+  ],
+  [
+   "heros",
+   "Cette nuit-là, tout le monde est resté au bureau.",
+   0.1
+  ],
+  [
+   "heros",
+   "L'interrogateur gardait l'entrée, la rousse surveillait les caméras, et la cheffe attendait dans mon bureau.",
+   0.3
+  ],
+  [
+   "heros",
+   "À minuit pile, tous les ordinateurs se sont allumés en même temps.",
+   0.15
+  ],
+  [
+   "heros",
+   "Un smiley rouge est apparu sur les écrans. Puis un message.",
+   0.2
+  ],
+  [
+   "tueur",
+   "Tu crois que tu peux m'attraper, petit génie ?",
+   0.3
+  ],
+  [
+   "heros",
+   "J'ai souri, et j'ai répondu : je ne crois pas. Je sais.",
+   0.4
+  ],
+  [
+   "heros",
+   "D'un coup, les lumières se sont éteintes.",
+   0.4
+  ],
+  [
+   "heros",
+   "Quand elles se sont rallumées, le costaud avait disparu de sa cellule fermée à clé.",
+   0.15
+  ],
+  [
+   "heros",
+   "La cheffe a fait fouiller tout le bâtiment.",
+   0.2
+  ],
+  [
+   "heros",
+   "Mais moi, j'avais remarqué un détail.",
+   0.1
+  ],
+  [
+   "heros",
+   "Le message était apparu sur tous les ordinateurs, sauf un.",
+   0.15
+  ],
+  [
+   "heros",
+   "Celui du directeur.",
+   0.4
+  ],
+  [
+   "heros",
+   "Je suis entré doucement dans son bureau. Il était debout, à côté de sa table.",
+   0.1
+  ],
+  [
+   "directeur",
+   "Tu as trouvé quelque chose ?",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai souri. En fait, j'ai tout trouvé.",
+   0.3
+  ],
+  [
+   "heros",
+   "Le tueur se servait du code d'un employé pour contrôler le bâtiment.",
+   0.1
+  ],
+  [
+   "heros",
+   "Mais une seule personne avait accès à tous les services, à toutes les caméras et à toutes les enquêtes secrètes.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le directeur.",
+   0.4
+  ],
+  [
+   "heros",
+   "Il a éclaté de rire.",
+   0.1
+  ],
+  [
+   "heros",
+   "Puis il a sorti de son tiroir un petit masque noir, avec le smiley rouge dessus.",
+   0.3
+  ],
+  [
+   "heros",
+   "Il a tout avoué.",
+   0.1
+  ],
+  [
+   "heros",
+   "C'était lui qui sabotait chaque enquête de l'intérieur, et qui se servait du costaud pour nous mener en bateau.",
+   0.2
+  ],
+  [
+   "heros",
+   "Mais il avait fait une erreur. Il croyait que j'enquêtais sur lui.",
+   0.1
+  ],
+  [
+   "heros",
+   "En réalité, je le surveillais depuis le début.",
+   0.3
+  ],
+  [
+   "heros",
+   "La cheffe, l'interrogateur et la rousse sont entrés.",
+   0.1
+  ],
+  [
+   "heros",
+   "Il a voulu s'enfuir, mais l'interrogateur a bloqué la porte, et la cheffe lui a passé les menottes.",
+   0.2
+  ],
+  [
+   "heros",
+   "Quelques minutes plus tard, on a ramené le costaud.",
+   0.1
+  ],
+  [
+   "heros",
+   "Je lui ai demandé : tu croyais vraiment pouvoir me tromper ?",
+   0.1
+  ],
+  [
+   "heros",
+   "Il a baissé la tête.",
+   0.4
+  ],
+  [
+   "heros",
+   "Mais au moment où on pensait que c'était fini, la rousse est arrivée en courant.",
+   0.1
+  ],
+  [
+   "heros",
+   "Le message de minuit ne venait pas du bureau du directeur.",
+   0.1
+  ],
+  [
+   "heros",
+   "Il venait d'un endroit inconnu, envoyé quelques secondes avant son arrestation.",
+   0.3
+  ],
+  [
+   "heros",
+   "Sur l'écran, un dernier message est apparu.",
+   0.2
+  ],
+  [
+   "tueur",
+   "Bien joué, petit génie. Mais tu as attrapé le mauvais.",
+   0.5
+  ],
+  [
+   "heros",
+   "Mon sourire a disparu.",
+   0.2
+  ],
+  [
+   "heros",
+   "Je me suis tourné vers le directeur. Il s'est mis à rire, et il a murmuré :",
+   0.1
+  ],
+  [
+   "directeur",
+   "Maintenant, tu comprends.",
+   0.4
+  ],
+  [
+   "heros",
+   "Ce n'était pas lui, le cerveau. Juste un pion de plus dans son jeu.",
+   0.3
+  ],
+  [
+   "heros",
+   "Et le vrai tueur au smiley rouge est toujours dehors.",
+   0.5
+  ]
+ ]
+}

@@ -1,0 +1,23 @@
+{"duree_s": 64.9, "tonalite": "do mineur", "tempo": 100, "graine": 808, "sous_voix_lu": 17, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 13.8, "ambiance": "comique", "instrument": "fifre"},
+  {"debut_s": 13.8, "fin_s": 21.0, "ambiance": "calme"},
+  {"debut_s": 21.0, "fin_s": 24.5, "ambiance": "tension"},
+  {"debut_s": 25.6, "fin_s": 37.5, "ambiance": "tension", "cale": false},
+  {"debut_s": 37.5, "fin_s": 46.1, "ambiance": "calme"},
+  {"debut_s": 46.1, "fin_s": 52.3, "ambiance": "revers"},
+  {"debut_s": 52.3, "fin_s": 58.5, "ambiance": "revelation"},
+  {"debut_s": 58.96, "fin_s": 64.9, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 24.5, "type": "stop", "reprise_s": 25.6},
+  {"t_s": 58.5, "type": "stop", "reprise_s": 58.96},
+  {"t_s": 58.96, "type": "stab"}
+ ],
+ "bruitages": [
+  {"t_s": 0.3, "type": "whoosh"}, {"t_s": 3.0, "type": "clic"}, {"t_s": 6.0, "type": "ding"}, {"t_s": 9.2, "type": "tictac"},
+  {"t_s": 12.0, "type": "pop"}, {"t_s": 14.0, "type": "whoosh", "sens": "droite"}, {"t_s": 21.2, "type": "impact"},
+  {"t_s": 22.6, "type": "impact"}, {"t_s": 24.7, "type": "clic"}, {"t_s": 25.1, "type": "clic"}, {"t_s": 27.8, "type": "grincement"},
+  {"t_s": 30.1, "type": "impact"}, {"t_s": 41.2, "type": "boing"}, {"t_s": 43.0, "type": "whoosh"}, {"t_s": 47.4, "type": "tictac"},
+  {"t_s": 49.5, "type": "ding"}, {"t_s": 52.6, "type": "boing"}, {"t_s": 62.2, "type": "pop"}, {"t_s": 63.4, "type": "boing"}
+ ]}

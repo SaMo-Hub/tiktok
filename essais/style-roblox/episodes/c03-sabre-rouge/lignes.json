@@ -1,0 +1,436 @@
+[
+ {
+  "ligne": 0,
+  "qui": "heros",
+  "texte": "Dans mon monde, tout le monde reçoit un sabre laser à 18 ans.",
+  "debut": 0.25,
+  "fin": 2.446
+ },
+ {
+  "ligne": 1,
+  "qui": "heros",
+  "texte": "Et sa couleur décide du héros que tu vas devenir.",
+  "debut": 2.526,
+  "fin": 4.131
+ },
+ {
+  "ligne": 2,
+  "qui": "heros",
+  "texte": "Bleu, c'est guerrier.",
+  "debut": 4.361,
+  "fin": 5.302
+ },
+ {
+  "ligne": 3,
+  "qui": "heros",
+  "texte": "Vert, c'est gardien.",
+  "debut": 5.382,
+  "fin": 6.349
+ },
+ {
+  "ligne": 4,
+  "qui": "heros",
+  "texte": "Jaune, c'est protecteur.",
+  "debut": 6.429,
+  "fin": 7.579
+ },
+ {
+  "ligne": 5,
+  "qui": "heros",
+  "texte": "Et violet ?",
+  "debut": 7.659,
+  "fin": 8.068
+ },
+ {
+  "ligne": 6,
+  "qui": "heros",
+  "texte": "Seules les plus grandes légendes ont le violet.",
+  "debut": 8.248,
+  "fin": 9.638
+ },
+ {
+  "ligne": 7,
+  "qui": "heros",
+  "texte": "Depuis tout petit, je rêve d'avoir le mien.",
+  "debut": 9.718,
+  "fin": 11.178
+ },
+ {
+  "ligne": 8,
+  "qui": "heros",
+  "texte": "Mais il y avait un problème.",
+  "debut": 11.458,
+  "fin": 12.354
+ },
+ {
+  "ligne": 9,
+  "qui": "heros",
+  "texte": "J'étais l'élève le plus nul de toute l'académie.",
+  "debut": 12.434,
+  "fin": 13.994
+ },
+ {
+  "ligne": 10,
+  "qui": "heros",
+  "texte": "Les autres soulevaient des rochers par la pensée.",
+  "debut": 14.174,
+  "fin": 15.627
+ },
+ {
+  "ligne": 11,
+  "qui": "heros",
+  "texte": "Moi, j'arrivais à peine à soulever un caillou.",
+  "debut": 15.707,
+  "fin": 17.22
+ },
+ {
+  "ligne": 12,
+  "qui": "heros",
+  "texte": "Ils se moquaient de moi, me bousculaient, m'appelaient « le nul ».",
+  "debut": 17.3,
+  "fin": 19.345
+ },
+ {
+  "ligne": 13,
+  "qui": "heros",
+  "texte": "Mais je continuais à m'entraîner. Je pensais que tout changerait le jour de mes 18 ans.",
+  "debut": 19.525,
+  "fin": 22.488
+ },
+ {
+  "ligne": 14,
+  "qui": "heros",
+  "texte": "Enfin, le jour est arrivé !",
+  "debut": 22.568,
+  "fin": 23.689
+ },
+ {
+  "ligne": 15,
+  "qui": "heros",
+  "texte": "Un par un, mes camarades ont reçu leur sabre.",
+  "debut": 23.969,
+  "fin": 25.544
+ },
+ {
+  "ligne": 16,
+  "qui": "heros",
+  "texte": "Bleu, vert, jaune.",
+  "debut": 25.624,
+  "fin": 26.823
+ },
+ {
+  "ligne": 17,
+  "qui": "heros",
+  "texte": "Même le pire caïd de l'académie a eu le violet.",
+  "debut": 26.903,
+  "fin": 28.638
+ },
+ {
+  "ligne": 18,
+  "qui": "heros",
+  "texte": "Puis ils ont appelé mon nom.",
+  "debut": 28.718,
+  "fin": 29.528
+ },
+ {
+  "ligne": 19,
+  "qui": "heros",
+  "texte": "Je me suis avancé, j'ai pris mon sabre, et j'ai appuyé sur le bouton.",
+  "debut": 29.808,
+  "fin": 32.249
+ },
+ {
+  "ligne": 20,
+  "qui": "heros",
+  "texte": "Rien.",
+  "debut": 32.329,
+  "fin": 32.682
+ },
+ {
+  "ligne": 21,
+  "qui": "heros",
+  "texte": "J'ai réappuyé.",
+  "debut": 33.062,
+  "fin": 33.676
+ },
+ {
+  "ligne": 22,
+  "qui": "heros",
+  "texte": "Toujours rien.",
+  "debut": 33.956,
+  "fin": 34.465
+ },
+ {
+  "ligne": 23,
+  "qui": "heros",
+  "texte": "Toute l'académie s'est tue. Puis quelqu'un a ri, et très vite, tout le monde riait.",
+  "debut": 34.845,
+  "fin": 38.002
+ },
+ {
+  "ligne": 24,
+  "qui": "heros",
+  "texte": "Le vieux maître vert aux grandes oreilles a regardé mon sabre, et il a dit une phrase que je n'oublierai jamais.",
+  "debut": 38.282,
+  "fin": 41.649
+ },
+ {
+  "ligne": 25,
+  "qui": "maitre",
+  "texte": "En neuf cents ans, une lame rejeter son maître, jamais je n'ai vu.",
+  "debut": 41.829,
+  "fin": 45.531
+ },
+ {
+  "ligne": 26,
+  "qui": "heros",
+  "texte": "Mais j'ai refusé d'abandonner.",
+  "debut": 45.761,
+  "fin": 46.752
+ },
+ {
+  "ligne": 27,
+  "qui": "heros",
+  "texte": "Chaque nuit, je me glissais dans la salle d'entraînement. J'étudiais les vieux livres, je m'entraînais jusqu'à avoir les mains en sang.",
+  "debut": 47.082,
+  "fin": 51.447
+ },
+ {
+  "ligne": 28,
+  "qui": "heros",
+  "texte": "J'ai tout essayé. Mais la lame ne s'allumait jamais, et ils me harcelaient de plus en plus.",
+  "debut": 51.527,
+  "fin": 54.697
+ },
+ {
+  "ligne": 29,
+  "qui": "heros",
+  "texte": "Un jour, le garçon au sabre violet m'a défié devant tout le monde.",
+  "debut": 54.777,
+  "fin": 57.087
+ },
+ {
+  "ligne": 30,
+  "qui": "heros",
+  "texte": "Je lui ai dit que je ne voulais pas me battre.",
+  "debut": 57.367,
+  "fin": 58.591
+ },
+ {
+  "ligne": 31,
+  "qui": "heros",
+  "texte": "Il a ri.",
+  "debut": 58.671,
+  "fin": 59.116
+ },
+ {
+  "ligne": 32,
+  "qui": "caid",
+  "texte": "C'est parce que t'es pas des nôtres.",
+  "debut": 59.296,
+  "fin": 60.296
+ },
+ {
+  "ligne": 33,
+  "qui": "heros",
+  "texte": "Avant que je puisse bouger, sa lame m'a frappé en travers du visage.",
+  "debut": 60.476,
+  "fin": 62.8
+ },
+ {
+  "ligne": 34,
+  "qui": "heros",
+  "texte": "Je suis tombé par terre.",
+  "debut": 62.98,
+  "fin": 63.827
+ },
+ {
+  "ligne": 35,
+  "qui": "heros",
+  "texte": "Personne ne m'a aidé.",
+  "debut": 64.057,
+  "fin": 64.768
+ },
+ {
+  "ligne": 36,
+  "qui": "heros",
+  "texte": "Pas même les maîtres.",
+  "debut": 64.998,
+  "fin": 65.613
+ },
+ {
+  "ligne": 37,
+  "qui": "heros",
+  "texte": "Ce soir-là, j'ai regardé dans le miroir la cicatrice qu'il m'avait laissée sur l'œil.",
+  "debut": 65.843,
+  "fin": 68.618
+ },
+ {
+  "ligne": 38,
+  "qui": "heros",
+  "texte": "Et pour la première fois, je ne voulais plus devenir un héros.",
+  "debut": 68.998,
+  "fin": 70.866
+ },
+ {
+  "ligne": 39,
+  "qui": "heros",
+  "texte": "Je voulais juste être assez fort pour qu'ils aient peur de moi.",
+  "debut": 71.046,
+  "fin": 72.726
+ },
+ {
+  "ligne": 40,
+  "qui": "heros",
+  "texte": "Le lendemain matin, je suis retourné à l'académie une dernière fois.",
+  "debut": 72.906,
+  "fin": 75.227
+ },
+ {
+  "ligne": 41,
+  "qui": "heros",
+  "texte": "Les autres m'attendaient déjà.",
+  "debut": 75.707,
+  "fin": 76.661
+ },
+ {
+  "ligne": 42,
+  "qui": "caid",
+  "texte": "Regardez qui revient ! Tu traînes toujours ton jouet cassé ?",
+  "debut": 76.741,
+  "fin": 79.245
+ },
+ {
+  "ligne": 43,
+  "qui": "heros",
+  "texte": "Je n'ai pas répondu.",
+  "debut": 79.425,
+  "fin": 80.124
+ },
+ {
+  "ligne": 44,
+  "qui": "heros",
+  "texte": "J'ai juste fixé mon sabre.",
+  "debut": 80.354,
+  "fin": 81.383
+ },
+ {
+  "ligne": 45,
+  "qui": "heros",
+  "texte": "Et d'un coup, j'ai compris.",
+  "debut": 81.613,
+  "fin": 82.554
+ },
+ {
+  "ligne": 46,
+  "qui": "heros",
+  "texte": "Chaque fois que j'essayais de l'allumer, je pensais à devenir un héros.",
+  "debut": 82.834,
+  "fin": 85.002
+ },
+ {
+  "ligne": 47,
+  "qui": "heros",
+  "texte": "Mais là, je ne pensais pas à sauver qui que ce soit.",
+  "debut": 85.082,
+  "fin": 86.731
+ },
+ {
+  "ligne": 48,
+  "qui": "heros",
+  "texte": "Je pensais à tout ce qu'ils m'avaient fait.",
+  "debut": 86.811,
+  "fin": 87.991
+ },
+ {
+  "ligne": 49,
+  "qui": "heros",
+  "texte": "Chaque insulte.",
+  "debut": 88.171,
+  "fin": 88.807
+ },
+ {
+  "ligne": 50,
+  "qui": "heros",
+  "texte": "Chaque humiliation.",
+  "debut": 88.887,
+  "fin": 89.639
+ },
+ {
+  "ligne": 51,
+  "qui": "heros",
+  "texte": "Chaque fois que je les avais suppliés d'arrêter. Ma main s'est mise à trembler.",
+  "debut": 89.719,
+  "fin": 92.367
+ },
+ {
+  "ligne": 52,
+  "qui": "heros",
+  "texte": "Le sol a commencé à trembler.",
+  "debut": 92.547,
+  "fin": 93.586
+ },
+ {
+  "ligne": 53,
+  "qui": "heros",
+  "texte": "Et pour la première fois de ma vie, mon sabre s'est allumé.",
+  "debut": 93.866,
+  "fin": 95.762
+ },
+ {
+  "ligne": 54,
+  "qui": "heros",
+  "texte": "Rouge.",
+  "debut": 96.242,
+  "fin": 96.613
+ },
+ {
+  "ligne": 55,
+  "qui": "heros",
+  "texte": "Plus personne ne riait.",
+  "debut": 97.293,
+  "fin": 98.037
+ },
+ {
+  "ligne": 56,
+  "qui": "heros",
+  "texte": "Le vieux maître vert a regardé ma lame, et il a reculé.",
+  "debut": 98.317,
+  "fin": 100.413
+ },
+ {
+  "ligne": 57,
+  "qui": "maitre",
+  "texte": "Impossible, cela est.",
+  "debut": 100.593,
+  "fin": 102.074
+ },
+ {
+  "ligne": 58,
+  "qui": "heros",
+  "texte": "J'ai relevé la tête.",
+  "debut": 102.404,
+  "fin": 103.164
+ },
+ {
+  "ligne": 59,
+  "qui": "heros",
+  "texte": "Mes yeux brillaient en jaune. Et pendant que tous les sabres de l'académie se mettaient à clignoter…",
+  "debut": 103.444,
+  "fin": 106.675
+ },
+ {
+  "ligne": 60,
+  "qui": "heros",
+  "texte": "j'ai souri.",
+  "debut": 106.855,
+  "fin": 107.295
+ },
+ {
+  "ligne": 61,
+  "qui": "heros",
+  "texte": "Qui est le nul maintenant ?",
+  "debut": 107.875,
+  "fin": 108.629
+ }
+]

@@ -1,0 +1,147 @@
+{
+  "slug": "2026-11-01-plus-jamais-la-douleur",
+  "title": "Et si tu ne ressentais plus jamais la douleur ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "lego",
+      "text": "Tu marches pieds nus sur un Lego…",
+      "pause": 0.05
+    },
+    {
+      "id": "s01b",
+      "shot": "lego",
+      "text": "et tu ne sens rien.",
+      "pause": 0.25
+    },
+    {
+      "id": "s02",
+      "shot": "echelle",
+      "text": "Plus aucune douleur. Jamais.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "echelle",
+      "text": "Ni les coups, ni les piqûres, ni le petit orteil dans le pied du lit.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03",
+      "shot": "dentiste",
+      "text": "Chez le dentiste, tu refuses l'anesthésie. Et tu souris pendant la roulette.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "alarme",
+      "text": "Sauf que la douleur, c'est une alarme.",
+      "pause": 0.1
+    },
+    {
+      "id": "s04b",
+      "shot": "alarme",
+      "text": "Et la tienne est coupée.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "scan1",
+      "text": "Scan numéro un : la main.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "cuisine",
+      "text": "Tu cuisines en parlant au téléphone. Sans t'en rendre compte, ta main est posée sur la plaque.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06",
+      "shot": "cuisine",
+      "text": "Ça sent le grillé… Tu cherches d'où ça vient. C'est ta main.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "scan2",
+      "text": "Scan numéro deux : la cheville.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "foot",
+      "text": "Match de foot. Ta cheville se tord, petit crac… et tu finis le match.",
+      "pause": 0.2
+    },
+    {
+      "id": "s08",
+      "shot": "semaine",
+      "text": "Puis tu marches dessus toute la semaine, comme si de rien n'était. Elle était cassée.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "scan3",
+      "text": "Scan numéro trois : le ventre.",
+      "pause": 0.3
+    },
+    {
+      "id": "s09",
+      "shot": "matin",
+      "text": "Un matin, tu as juste un peu chaud. Rien d'autre.",
+      "pause": 0.15
+    },
+    {
+      "id": "s10",
+      "shot": "appendice",
+      "text": "En fait, ton appendice a éclaté il y a deux jours.",
+      "pause": 0.25
+    },
+    {
+      "id": "s11",
+      "shot": "urgences",
+      "text": "Mais… vous n'avez rien senti ?",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-VivienneMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s12",
+      "shot": "urgences",
+      "text": "Non. Et c'est tout le problème.",
+      "pause": 0.3
+    },
+    {
+      "id": "s12b",
+      "shot": "vraiment",
+      "text": "Ça existe vraiment : certaines personnes naissent incapables de sentir la douleur.",
+      "pause": 0.25
+    },
+    {
+      "id": "s13",
+      "shot": "controle",
+      "text": "Alors, comme elles, tu inspectes ton corps chaque soir. Les mains, les pieds, la peau… comme au contrôle technique.",
+      "pause": 0.25
+    },
+    {
+      "id": "s14",
+      "shot": "retour",
+      "text": "Tu rentres chez toi, tu enlèves tes chaussures…",
+      "pause": 0.05
+    },
+    {
+      "id": "s14b",
+      "shot": "retour",
+      "text": "et tu ne vois pas le Lego.",
+      "pause": 0.5
+    }
+  ]
+}

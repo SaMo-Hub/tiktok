@@ -1,0 +1,18 @@
+{
+  "titre": "Et si chaque fois que tu repensais à ta pire honte, tout le monde la revivait avec toi ?",
+  "texte_tiktok": "Et si chaque fois que tu repensais à ta pire honte, tout le monde la revivait avec toi ? Le métro, ton premier rendez-vous… puis la France entière en direct 😳 Ta pire honte à toi, c'est quoi ?\n\n#etsitoi #etsi #superpouvoir #honte #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; toi à 12 ans : fr-FR-EloiseNeural ; monsieur en costume : fr-FR-RemyMultilingualNeural −4 % ; journaliste : fr-FR-DeniseNeural +4 % ; la prof : fr-FR-VivienneMultilingualNeural −6 %",
+  "duree_s": 65.5,
+  "couverture": {
+    "image_s": 2.6,
+    "texte": "ILS REVIVENT TA HONTE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "prêt à publier",
+  "publication": null,
+  "pret_a_publier": true
+}

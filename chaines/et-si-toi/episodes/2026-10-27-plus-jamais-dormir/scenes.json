@@ -1,0 +1,171 @@
+{
+  "slug": "2026-10-27-plus-jamais-dormir",
+  "title": "Et si tu n'avais plus jamais besoin de dormir ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ville",
+      "text": "Trois heures du matin. Toute la ville dort.",
+      "pause": 0.2
+    },
+    {
+      "id": "s01b",
+      "shot": "ville",
+      "text": "Sauf toi.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02",
+      "shot": "lit",
+      "text": "Depuis hier, tu n'as plus jamais besoin de dormir.",
+      "pause": 0.1
+    },
+    {
+      "id": "s02b",
+      "shot": "lit",
+      "text": "Pas de sommeil. Pas de fatigue. Jamais.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03",
+      "shot": "horloge",
+      "text": "Ça fait huit heures de plus, chaque jour. Rien que pour toi.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04",
+      "shot": "tagPlus",
+      "text": "Les avantages.",
+      "pause": 0.07
+    },
+    {
+      "id": "s05",
+      "shot": "guitare",
+      "text": "Tu apprends la guitare en une semaine. Le piano en deux.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06",
+      "shot": "livres",
+      "text": "Tu lis un livre par nuit.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06b",
+      "shot": "japonais",
+      "text": "Au bout de trois mois, tu parles japonais.",
+      "pause": 0.2
+    },
+    {
+      "id": "s07",
+      "shot": "travail",
+      "text": "Tu prends un deuxième boulot, la nuit. Double salaire.",
+      "pause": 0.2
+    },
+    {
+      "id": "s08",
+      "shot": "matin",
+      "text": "Le matin, tout le monde arrive avec des cernes.",
+      "pause": 0.1
+    },
+    {
+      "id": "s08b",
+      "shot": "matin",
+      "text": "« Mais comment tu fais pour être aussi en forme ? »",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s08c",
+      "shot": "matin",
+      "text": "Tu souris. Tu ne dis rien.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09",
+      "shot": "annee",
+      "text": "En un an, ça fait deux mille neuf cents heures.",
+      "pause": 0.1
+    },
+    {
+      "id": "s09b",
+      "shot": "annee",
+      "text": "Quatre mois de vie en plus.",
+      "pause": 0.3
+    },
+    {
+      "id": "s10",
+      "shot": "tagMoins",
+      "text": "Le revers.",
+      "pause": 0.07
+    },
+    {
+      "id": "s11",
+      "shot": "messages",
+      "text": "À trois heures du matin, personne ne répond à tes messages.",
+      "pause": 0.2
+    },
+    {
+      "id": "s12",
+      "shot": "ferme",
+      "text": "Tout est fermé. Les rues sont vides. Même les chats dorment.",
+      "pause": 0.2
+    },
+    {
+      "id": "s13",
+      "shot": "reve",
+      "text": "Tout le monde rêve. Sauf toi.",
+      "pause": 0.1
+    },
+    {
+      "id": "s13b",
+      "shot": "reve",
+      "text": "Toi, tu ne rêves plus. Plus jamais.",
+      "pause": 0.25
+    },
+    {
+      "id": "s14",
+      "shot": "moutons",
+      "text": "Une nuit, tu essaies quand même. Tu fermes les yeux… Tu comptes les moutons…",
+      "pause": 0.2
+    },
+    {
+      "id": "s14b",
+      "shot": "moutons",
+      "text": "Mille deux cents moutons plus tard, tu es toujours là.",
+      "pause": 0.2
+    },
+    {
+      "id": "s15",
+      "shot": "plafond",
+      "text": "Huit heures à fixer le plafond. Chaque nuit. Pour toujours.",
+      "pause": 0.3
+    },
+    {
+      "id": "s16",
+      "shot": "enface",
+      "text": "Et puis une nuit, en face, une fenêtre s'allume.",
+      "pause": 0.2
+    },
+    {
+      "id": "s16b",
+      "shot": "enface",
+      "text": "Quelqu'un te regarde.",
+      "pause": 0.25
+    },
+    {
+      "id": "s16c",
+      "shot": "enface",
+      "text": "Lui non plus… ne dort jamais.",
+      "pause": 0.7
+    }
+  ]
+}

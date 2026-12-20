@@ -1,0 +1,182 @@
+{
+ "titre": "Dans ce monde, ton prénom, c'est ton super-pouvoir.",
+ "serie": "Dans ce monde…",
+ "affichage": {
+  "deux mètres": "2 mètres",
+  "sept ans": "7 ans"
+ },
+ "lignes": [
+  [
+   "lucas",
+   "Dans ce monde, ton prénom, c'est ton super-pouvoir."
+  ],
+  [
+   "lucas",
+   "Et il fait exactement ce que veut dire ton prénom.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Léo, ça veut dire lion. Quand Léo éternue, toute la rue se couche."
+  ],
+  [
+   "lucas",
+   "Pierre a la peau en pierre. Il ne sent rien. Même pas les vaccins.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Victor, ça veut dire vainqueur. Il gagne tout. Le loto. Les procès. Même à cache-cache, alors qu'il est nul.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Et Kevin.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Personne ne sait ce que veut dire Kevin.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Même pas Kevin.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Moi, c'est Lucas. Ça veut dire lumière."
+  ],
+  [
+   "lucas",
+   "Mon pouvoir ? Je brille.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Un peu. Dans le noir. Comme une veilleuse.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Les voisins me louent pour les nuits d'orage.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Ma petite sœur s'appelle Clémence. Ça veut dire celle qui pardonne."
+  ],
+  [
+   "lucas",
+   "Elle pardonne tout. J'ai mangé son gâteau d'anniversaire. Elle m'a fait un câlin.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Un jour, une nouvelle famille a emménagé en face. Leur fils s'appelait Maxime."
+  ],
+  [
+   "lucas",
+   "Maxime, ça veut dire le plus grand.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Lundi, il faisait deux mètres. Mardi, plus haut que la mairie. Mercredi, il marchait dans les nuages.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Et il avait faim. Tout le temps."
+  ],
+  [
+   "lucas",
+   "Il a mangé le stade de foot. Avec les cages.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Léo a rugi. Maxime a ri."
+  ],
+  [
+   "lucas",
+   "Pierre l'a frappé. Pierre s'est cassé.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Victor a voulu le battre. Mais Victor gagne toujours."
+  ],
+  [
+   "lucas",
+   "Alors il a gagné le droit d'être mangé en premier.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Et Kevin ?",
+   0.3
+  ],
+  [
+   "lucas",
+   "Kevin a regardé Maxime. Et Kevin est parti.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Il ne restait plus que moi. Et Clémence."
+  ],
+  [
+   "lucas",
+   "Maxime s'est penché sur nous. Sa bouche faisait la taille du collège.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Moi, j'ai fait la seule chose que je sais faire. J'ai éclairé.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Et Clémence a levé la tête."
+  ],
+  [
+   "clemence",
+   "Je te pardonne.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Le stade. Victor. Tout."
+  ],
+  [
+   "lucas",
+   "Maxime s'est mis à pleurer. Personne ne lui avait jamais pardonné."
+  ],
+  [
+   "lucas",
+   "Et il a rétréci. Jusqu'à la taille d'un enfant de sept ans.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Parce que c'en était un.",
+   0.7
+  ],
+  [
+   "lucas",
+   "Depuis, Maxime habite chez nous. Il dort avec ma lumière allumée.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Et ce matin, on a enfin découvert ce que voulait dire Kevin.",
+   0.6
+  ],
+  [
+   "lucas",
+   "On ne retrouve plus la boulangerie."
+  ]
+ ]
+}

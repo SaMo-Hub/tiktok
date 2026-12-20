@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, si ta mère crie ton prénom, tu te téléportes à côté d'elle.",
+  "debut": 0.25,
+  "fin": 3.924
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Où que tu sois.",
+  "debut": 4.064,
+  "fin": 4.78
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Aux toilettes ? Téléporté.",
+  "debut": 4.92,
+  "fin": 6.745
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "En plein match ? Téléporté.",
+  "debut": 6.885,
+  "fin": 8.78
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le petit Kylian a été téléporté quarante fois samedi. Pour mettre la table.",
+  "debut": 8.92,
+  "fin": 13.05
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le record, c'est madame Martin. Elle a téléporté son fils depuis le Japon. Pour un gratin.",
+  "debut": 13.19,
+  "fin": 18.665
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Et ma mère a une technique.",
+  "debut": 18.805,
+  "fin": 21.572
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Elle commence tout doucement.",
+  "debut": 21.712,
+  "fin": 22.825
+ },
+ {
+  "ligne": 8,
+  "qui": "mere",
+  "texte": "Léo…",
+  "debut": 22.965,
+  "fin": 23.412
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Rien. Puis :",
+  "debut": 23.552,
+  "fin": 24.779
+ },
+ {
+  "ligne": 10,
+  "qui": "mere",
+  "texte": "LÉO !",
+  "debut": 24.919,
+  "fin": 25.362
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Pouf.",
+  "debut": 25.502,
+  "fin": 26.013
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Mercredi, j'avais mon premier rendez-vous. Avec Inès.",
+  "debut": 26.453,
+  "fin": 29.805
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "J'avais mis mon plus beau tee-shirt. J'avais même coupé mon téléphone.",
+  "debut": 29.945,
+  "fin": 33.323
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "J'avais dit à ma mère que j'allais à la bibliothèque.",
+  "debut": 33.463,
+  "fin": 35.646
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Inès est arrivée. Elle a souri. Elle s'est penchée vers moi…",
+  "debut": 35.786,
+  "fin": 39.336
+ },
+ {
+  "ligne": 16,
+  "qui": "mere",
+  "texte": "LÉÉÉO !",
+  "debut": 39.476,
+  "fin": 40.08
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Pouf. J'étais dans ma chambre. Face à ma mère. Et à la poubelle.",
+  "debut": 40.22,
+  "fin": 44.599
+ },
+ {
+  "ligne": 18,
+  "qui": "mere",
+  "texte": "Descends la poubelle.",
+  "debut": 44.739,
+  "fin": 45.76
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "En chaussettes. Devant tout le quartier.",
+  "debut": 45.9,
+  "fin": 48.317
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "J'ai couru vingt minutes pour revenir.",
+  "debut": 48.457,
+  "fin": 50.101
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Inès n'était plus là. Sur sa chaise, il restait juste son milkshake.",
+  "debut": 50.241,
+  "fin": 54.197
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Sa mère à elle aussi avait crié.",
+  "debut": 54.337,
+  "fin": 55.883
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Dans cette ville, aucun rendez-vous ne dépasse l'heure du dîner.",
+  "debut": 56.423,
+  "fin": 59.19
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Ta mère, elle t'aurait téléporté combien de fois aujourd'hui ?",
+  "debut": 59.33,
+  "fin": 62.058
+ }
+]

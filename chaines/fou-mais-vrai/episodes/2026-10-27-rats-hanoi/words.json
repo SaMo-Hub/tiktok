@@ -1,0 +1,1334 @@
+[
+ {
+  "text": "Une",
+  "start": 0.22,
+  "end": 0.36,
+  "line": 0
+ },
+ {
+  "text": "ville",
+  "start": 0.4,
+  "end": 0.58,
+  "line": 0
+ },
+ {
+  "text": "a",
+  "start": 0.62,
+  "end": 0.64,
+  "line": 0
+ },
+ {
+  "text": "payé",
+  "start": 0.68,
+  "end": 0.86,
+  "line": 0
+ },
+ {
+  "text": "ses",
+  "start": 0.96,
+  "end": 1.08,
+  "line": 0
+ },
+ {
+  "text": "habitants",
+  "start": 1.12,
+  "end": 1.52,
+  "line": 0
+ },
+ {
+  "text": "pour",
+  "start": 1.56,
+  "end": 1.68,
+  "line": 0
+ },
+ {
+  "text": "tuer",
+  "start": 1.78,
+  "end": 2.06,
+  "line": 0
+ },
+ {
+  "text": "des",
+  "start": 2.1,
+  "end": 2.22,
+  "line": 0
+ },
+ {
+  "text": "rats…",
+  "start": 2.24,
+  "end": 2.42,
+  "line": 0
+ },
+ {
+  "text": "et",
+  "start": 2.92,
+  "end": 3.0,
+  "line": 0
+ },
+ {
+  "text": "elle",
+  "start": 3.02,
+  "end": 3.16,
+  "line": 0
+ },
+ {
+  "text": "s’est",
+  "start": 3.18,
+  "end": 3.3,
+  "line": 0
+ },
+ {
+  "text": "retrouvée",
+  "start": 3.32,
+  "end": 3.72,
+  "line": 0
+ },
+ {
+  "text": "avec",
+  "start": 3.76,
+  "end": 3.92,
+  "line": 0
+ },
+ {
+  "text": "encore",
+  "start": 3.98,
+  "end": 4.26,
+  "line": 0
+ },
+ {
+  "text": "plus",
+  "start": 4.42,
+  "end": 4.72,
+  "line": 0
+ },
+ {
+  "text": "de",
+  "start": 4.8,
+  "end": 4.88,
+  "line": 0
+ },
+ {
+  "text": "rats.",
+  "start": 4.96,
+  "end": 5.12,
+  "line": 0
+ },
+ {
+  "text": "Nous",
+  "start": 5.52,
+  "end": 5.64,
+  "line": 1
+ },
+ {
+  "text": "sommes",
+  "start": 5.68,
+  "end": 5.9,
+  "line": 1
+ },
+ {
+  "text": "à",
+  "start": 5.94,
+  "end": 5.96,
+  "line": 1
+ },
+ {
+  "text": "Hanoï,",
+  "start": 6.06,
+  "end": 6.3,
+  "line": 1
+ },
+ {
+  "text": "en",
+  "start": 6.3,
+  "end": 6.34,
+  "line": 1
+ },
+ {
+  "text": "1902.",
+  "start": 6.34,
+  "end": 7.441,
+  "line": 1
+ },
+ {
+  "text": "Les",
+  "start": 7.791,
+  "end": 7.911,
+  "line": 1
+ },
+ {
+  "text": "Français",
+  "start": 7.911,
+  "end": 8.311,
+  "line": 1
+ },
+ {
+  "text": "viennent",
+  "start": 8.351,
+  "end": 8.571,
+  "line": 1
+ },
+ {
+  "text": "d’y",
+  "start": 8.571,
+  "end": 8.631,
+  "line": 1
+ },
+ {
+  "text": "construire",
+  "start": 8.691,
+  "end": 9.091,
+  "line": 1
+ },
+ {
+  "text": "des",
+  "start": 9.131,
+  "end": 9.251,
+  "line": 1
+ },
+ {
+  "text": "égouts",
+  "start": 9.311,
+  "end": 9.591,
+  "line": 1
+ },
+ {
+  "text": "tout",
+  "start": 9.691,
+  "end": 9.851,
+  "line": 1
+ },
+ {
+  "text": "neufs.",
+  "start": 9.891,
+  "end": 10.211,
+  "line": 1
+ },
+ {
+  "text": "Problème :",
+  "start": 10.611,
+  "end": 11.092,
+  "line": 2
+ },
+ {
+  "text": "les",
+  "start": 11.392,
+  "end": 11.532,
+  "line": 2
+ },
+ {
+  "text": "rats",
+  "start": 11.592,
+  "end": 11.792,
+  "line": 2
+ },
+ {
+  "text": "adorent.",
+  "start": 12.152,
+  "end": 12.792,
+  "line": 2
+ },
+ {
+  "text": "Ils",
+  "start": 13.142,
+  "end": 13.262,
+  "line": 2
+ },
+ {
+  "text": "remontent",
+  "start": 13.322,
+  "end": 13.722,
+  "line": 2
+ },
+ {
+  "text": "par",
+  "start": 13.742,
+  "end": 13.842,
+  "line": 2
+ },
+ {
+  "text": "les",
+  "start": 13.882,
+  "end": 13.982,
+  "line": 2
+ },
+ {
+  "text": "tuyaux…",
+  "start": 14.002,
+  "end": 14.322,
+  "line": 2
+ },
+ {
+  "text": "jusque",
+  "start": 14.702,
+  "end": 15.082,
+  "line": 2
+ },
+ {
+  "text": "dans",
+  "start": 15.122,
+  "end": 15.222,
+  "line": 2
+ },
+ {
+  "text": "les",
+  "start": 15.242,
+  "end": 15.322,
+  "line": 2
+ },
+ {
+  "text": "maisons !",
+  "start": 15.342,
+  "end": 15.623,
+  "line": 2
+ },
+ {
+  "text": "Et",
+  "start": 16.023,
+  "end": 16.103,
+  "line": 3
+ },
+ {
+  "text": "à",
+  "start": 16.143,
+  "end": 16.163,
+  "line": 3
+ },
+ {
+  "text": "cette",
+  "start": 16.223,
+  "end": 16.403,
+  "line": 3
+ },
+ {
+  "text": "époque,",
+  "start": 16.443,
+  "end": 16.763,
+  "line": 3
+ },
+ {
+  "text": "des",
+  "start": 16.943,
+  "end": 17.043,
+  "line": 3
+ },
+ {
+  "text": "rats",
+  "start": 17.083,
+  "end": 17.223,
+  "line": 3
+ },
+ {
+  "text": "partout,",
+  "start": 17.243,
+  "end": 17.563,
+  "line": 3
+ },
+ {
+  "text": "ça",
+  "start": 17.623,
+  "end": 17.703,
+  "line": 3
+ },
+ {
+  "text": "peut",
+  "start": 17.763,
+  "end": 17.903,
+  "line": 3
+ },
+ {
+  "text": "vouloir",
+  "start": 17.923,
+  "end": 18.163,
+  "line": 3
+ },
+ {
+  "text": "dire…",
+  "start": 18.223,
+  "end": 18.483,
+  "line": 3
+ },
+ {
+  "text": "la",
+  "start": 18.983,
+  "end": 19.063,
+  "line": 3
+ },
+ {
+  "text": "peste.",
+  "start": 19.243,
+  "end": 19.743,
+  "line": 3
+ },
+ {
+  "text": "Alors",
+  "start": 20.143,
+  "end": 20.363,
+  "line": 4
+ },
+ {
+  "text": "l’administration",
+  "start": 20.383,
+  "end": 21.103,
+  "line": 4
+ },
+ {
+  "text": "lance",
+  "start": 21.223,
+  "end": 21.443,
+  "line": 4
+ },
+ {
+  "text": "une",
+  "start": 21.483,
+  "end": 21.583,
+  "line": 4
+ },
+ {
+  "text": "grande",
+  "start": 21.603,
+  "end": 21.863,
+  "line": 4
+ },
+ {
+  "text": "chasse :",
+  "start": 21.903,
+  "end": 22.243,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 22.543,
+  "end": 22.623,
+  "line": 4
+ },
+ {
+  "text": "centime",
+  "start": 22.683,
+  "end": 23.063,
+  "line": 4
+ },
+ {
+  "text": "pour",
+  "start": 23.103,
+  "end": 23.223,
+  "line": 4
+ },
+ {
+  "text": "chaque",
+  "start": 23.303,
+  "end": 23.543,
+  "line": 4
+ },
+ {
+  "text": "rat !",
+  "start": 23.583,
+  "end": 23.723,
+  "line": 4
+ },
+ {
+  "text": "Et",
+  "start": 24.123,
+  "end": 24.183,
+  "line": 5
+ },
+ {
+  "text": "ça",
+  "start": 24.223,
+  "end": 24.303,
+  "line": 5
+ },
+ {
+  "text": "marche !",
+  "start": 24.363,
+  "end": 24.683,
+  "line": 5
+ },
+ {
+  "text": "Un",
+  "start": 25.033,
+  "end": 25.113,
+  "line": 5
+ },
+ {
+  "text": "jour",
+  "start": 25.153,
+  "end": 25.313,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 25.373,
+  "end": 25.433,
+  "line": 5
+ },
+ {
+  "text": "juin,",
+  "start": 25.493,
+  "end": 25.713,
+  "line": 5
+ },
+ {
+  "text": "on",
+  "start": 26.013,
+  "end": 26.113,
+  "line": 5
+ },
+ {
+  "text": "en",
+  "start": 26.173,
+  "end": 26.233,
+  "line": 5
+ },
+ {
+  "text": "compte",
+  "start": 26.273,
+  "end": 26.513,
+  "line": 5
+ },
+ {
+  "text": "plus",
+  "start": 26.553,
+  "end": 26.713,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 26.733,
+  "end": 26.813,
+  "line": 5
+ },
+ {
+  "text": "vingt",
+  "start": 27.013,
+  "end": 27.213,
+  "line": 5
+ },
+ {
+  "text": "mille !",
+  "start": 27.253,
+  "end": 27.493,
+  "line": 5
+ },
+ {
+  "text": "Mais",
+  "start": 27.893,
+  "end": 28.013,
+  "line": 6
+ },
+ {
+  "text": "pas",
+  "start": 28.033,
+  "end": 28.153,
+  "line": 6
+ },
+ {
+  "text": "question",
+  "start": 28.173,
+  "end": 28.474,
+  "line": 6
+ },
+ {
+  "text": "d’entasser",
+  "start": 28.554,
+  "end": 28.934,
+  "line": 6
+ },
+ {
+  "text": "les",
+  "start": 28.954,
+  "end": 29.034,
+  "line": 6
+ },
+ {
+  "text": "cadavres",
+  "start": 29.054,
+  "end": 29.434,
+  "line": 6
+ },
+ {
+  "text": "au",
+  "start": 29.454,
+  "end": 29.494,
+  "line": 6
+ },
+ {
+  "text": "bureau.",
+  "start": 29.534,
+  "end": 29.774,
+  "line": 6
+ },
+ {
+  "text": "Pour",
+  "start": 30.124,
+  "end": 30.264,
+  "line": 6
+ },
+ {
+  "text": "toucher",
+  "start": 30.324,
+  "end": 30.604,
+  "line": 6
+ },
+ {
+  "text": "la",
+  "start": 30.624,
+  "end": 30.664,
+  "line": 6
+ },
+ {
+  "text": "prime,",
+  "start": 30.724,
+  "end": 30.984,
+  "line": 6
+ },
+ {
+  "text": "il",
+  "start": 31.304,
+  "end": 31.384,
+  "line": 6
+ },
+ {
+  "text": "suffit",
+  "start": 31.464,
+  "end": 31.784,
+  "line": 6
+ },
+ {
+  "text": "d’apporter…",
+  "start": 31.784,
+  "end": 32.284,
+  "line": 6
+ },
+ {
+  "text": "la",
+  "start": 32.784,
+  "end": 32.884,
+  "line": 6
+ },
+ {
+  "text": "queue.",
+  "start": 33.044,
+  "end": 33.285,
+  "line": 6
+ },
+ {
+  "text": "Et",
+  "start": 33.685,
+  "end": 33.765,
+  "line": 7
+ },
+ {
+  "text": "bientôt,",
+  "start": 33.805,
+  "end": 34.185,
+  "line": 7
+ },
+ {
+  "text": "en",
+  "start": 34.265,
+  "end": 34.325,
+  "line": 7
+ },
+ {
+  "text": "ville,",
+  "start": 34.385,
+  "end": 34.665,
+  "line": 7
+ },
+ {
+  "text": "on",
+  "start": 34.965,
+  "end": 35.045,
+  "line": 7
+ },
+ {
+  "text": "croise",
+  "start": 35.105,
+  "end": 35.545,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 35.605,
+  "end": 35.685,
+  "line": 7
+ },
+ {
+  "text": "drôles",
+  "start": 35.745,
+  "end": 36.125,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 36.145,
+  "end": 36.225,
+  "line": 7
+ },
+ {
+  "text": "rats…",
+  "start": 36.305,
+  "end": 36.545,
+  "line": 7
+ },
+ {
+  "text": "sans",
+  "start": 37.045,
+  "end": 37.286,
+  "line": 7
+ },
+ {
+  "text": "queue !",
+  "start": 37.346,
+  "end": 37.586,
+  "line": 7
+ },
+ {
+  "text": "Les",
+  "start": 37.986,
+  "end": 38.106,
+  "line": 8
+ },
+ {
+  "text": "chasseurs",
+  "start": 38.166,
+  "end": 38.566,
+  "line": 8
+ },
+ {
+  "text": "ont",
+  "start": 38.586,
+  "end": 38.666,
+  "line": 8
+ },
+ {
+  "text": "compris :",
+  "start": 38.686,
+  "end": 39.026,
+  "line": 8
+ },
+ {
+  "text": "on",
+  "start": 39.326,
+  "end": 39.406,
+  "line": 8
+ },
+ {
+  "text": "coupe",
+  "start": 39.486,
+  "end": 39.746,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 39.746,
+  "end": 39.826,
+  "line": 8
+ },
+ {
+  "text": "queue,",
+  "start": 39.906,
+  "end": 40.046,
+  "line": 8
+ },
+ {
+  "text": "on",
+  "start": 40.346,
+  "end": 40.406,
+  "line": 8
+ },
+ {
+  "text": "touche",
+  "start": 40.526,
+  "end": 40.766,
+  "line": 8
+ },
+ {
+  "text": "le",
+  "start": 40.806,
+  "end": 40.866,
+  "line": 8
+ },
+ {
+  "text": "centime…",
+  "start": 40.926,
+  "end": 41.427,
+  "line": 8
+ },
+ {
+  "text": "et",
+  "start": 41.927,
+  "end": 42.007,
+  "line": 8
+ },
+ {
+  "text": "on",
+  "start": 42.067,
+  "end": 42.147,
+  "line": 8
+ },
+ {
+  "text": "relâche",
+  "start": 42.247,
+  "end": 42.647,
+  "line": 8
+ },
+ {
+  "text": "le",
+  "start": 42.687,
+  "end": 42.747,
+  "line": 8
+ },
+ {
+  "text": "rat.",
+  "start": 42.827,
+  "end": 42.987,
+  "line": 8
+ },
+ {
+  "text": "Pour",
+  "start": 43.337,
+  "end": 43.457,
+  "line": 8
+ },
+ {
+  "text": "qu’il",
+  "start": 43.477,
+  "end": 43.637,
+  "line": 8
+ },
+ {
+  "text": "fasse",
+  "start": 43.677,
+  "end": 43.877,
+  "line": 8
+ },
+ {
+  "text": "des",
+  "start": 43.917,
+  "end": 44.017,
+  "line": 8
+ },
+ {
+  "text": "bébés.",
+  "start": 44.017,
+  "end": 44.297,
+  "line": 8
+ },
+ {
+  "text": "Avec",
+  "start": 44.647,
+  "end": 44.847,
+  "line": 8
+ },
+ {
+  "text": "des",
+  "start": 44.907,
+  "end": 45.027,
+  "line": 8
+ },
+ {
+  "text": "queues",
+  "start": 45.067,
+  "end": 45.287,
+  "line": 8
+ },
+ {
+  "text": "toutes",
+  "start": 45.387,
+  "end": 45.667,
+  "line": 8
+ },
+ {
+  "text": "neuves.",
+  "start": 45.707,
+  "end": 46.028,
+  "line": 8
+ },
+ {
+  "text": "Pire :",
+  "start": 46.428,
+  "end": 46.748,
+  "line": 9
+ },
+ {
+  "text": "à",
+  "start": 47.048,
+  "end": 47.068,
+  "line": 9
+ },
+ {
+  "text": "la",
+  "start": 47.128,
+  "end": 47.188,
+  "line": 9
+ },
+ {
+  "text": "sortie",
+  "start": 47.268,
+  "end": 47.568,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 47.588,
+  "end": 47.628,
+  "line": 9
+ },
+ {
+  "text": "la",
+  "start": 47.648,
+  "end": 47.708,
+  "line": 9
+ },
+ {
+  "text": "ville,",
+  "start": 47.788,
+  "end": 48.008,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 48.308,
+  "end": 48.448,
+  "line": 9
+ },
+ {
+  "text": "inspecteurs",
+  "start": 48.508,
+  "end": 49.068,
+  "line": 9
+ },
+ {
+  "text": "découvrent…",
+  "start": 49.108,
+  "end": 49.708,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 50.208,
+  "end": 50.528,
+  "line": 9
+ },
+ {
+  "text": "élevages",
+  "start": 50.608,
+  "end": 51.168,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 51.188,
+  "end": 51.268,
+  "line": 9
+ },
+ {
+  "text": "rats !",
+  "start": 51.348,
+  "end": 51.548,
+  "line": 9
+ },
+ {
+  "text": "Payer",
+  "start": 51.948,
+  "end": 52.228,
+  "line": 10
+ },
+ {
+  "text": "pour",
+  "start": 52.268,
+  "end": 52.388,
+  "line": 10
+ },
+ {
+  "text": "chaque",
+  "start": 52.468,
+  "end": 52.688,
+  "line": 10
+ },
+ {
+  "text": "rat",
+  "start": 52.728,
+  "end": 52.848,
+  "line": 10
+ },
+ {
+  "text": "tué…",
+  "start": 52.888,
+  "end": 53.108,
+  "line": 10
+ },
+ {
+  "text": "c’était",
+  "start": 53.548,
+  "end": 53.828,
+  "line": 10
+ },
+ {
+  "text": "surtout",
+  "start": 53.848,
+  "end": 54.208,
+  "line": 10
+ },
+ {
+  "text": "payer",
+  "start": 54.248,
+  "end": 54.549,
+  "line": 10
+ },
+ {
+  "text": "pour",
+  "start": 54.609,
+  "end": 54.789,
+  "line": 10
+ },
+ {
+  "text": "avoir",
+  "start": 55.049,
+  "end": 55.469,
+  "line": 10
+ },
+ {
+  "text": "des",
+  "start": 55.549,
+  "end": 55.649,
+  "line": 10
+ },
+ {
+  "text": "rats.",
+  "start": 55.689,
+  "end": 55.869,
+  "line": 10
+ },
+ {
+  "text": "La",
+  "start": 56.269,
+  "end": 56.349,
+  "line": 11
+ },
+ {
+  "text": "prime",
+  "start": 56.409,
+  "end": 56.609,
+  "line": 11
+ },
+ {
+  "text": "est",
+  "start": 56.649,
+  "end": 56.729,
+  "line": 11
+ },
+ {
+  "text": "annulée.",
+  "start": 56.769,
+  "end": 57.089,
+  "line": 11
+ },
+ {
+  "text": "Et",
+  "start": 57.439,
+  "end": 57.519,
+  "line": 11
+ },
+ {
+  "text": "des",
+  "start": 57.539,
+  "end": 57.659,
+  "line": 11
+ },
+ {
+  "text": "rats…",
+  "start": 57.699,
+  "end": 57.879,
+  "line": 11
+ },
+ {
+  "text": "il",
+  "start": 58.339,
+  "end": 58.419,
+  "line": 11
+ },
+ {
+  "text": "y",
+  "start": 58.46,
+  "end": 58.48,
+  "line": 11
+ },
+ {
+  "text": "en",
+  "start": 58.52,
+  "end": 58.62,
+  "line": 11
+ },
+ {
+  "text": "a",
+  "start": 58.66,
+  "end": 58.68,
+  "line": 11
+ },
+ {
+  "text": "toujours",
+  "start": 58.8,
+  "end": 59.18,
+  "line": 11
+ },
+ {
+  "text": "autant.",
+  "start": 59.22,
+  "end": 59.48,
+  "line": 11
+ },
+ {
+  "text": "Sinon",
+  "start": 59.83,
+  "end": 60.07,
+  "line": 11
+ },
+ {
+  "text": "plus.",
+  "start": 60.13,
+  "end": 60.37,
+  "line": 11
+ },
+ {
+  "text": "Les",
+  "start": 60.77,
+  "end": 60.89,
+  "line": 12
+ },
+ {
+  "text": "économistes",
+  "start": 60.95,
+  "end": 61.47,
+  "line": 12
+ },
+ {
+  "text": "ont",
+  "start": 61.53,
+  "end": 61.61,
+  "line": 12
+ },
+ {
+  "text": "un",
+  "start": 61.63,
+  "end": 61.71,
+  "line": 12
+ },
+ {
+  "text": "nom",
+  "start": 61.75,
+  "end": 61.87,
+  "line": 12
+ },
+ {
+  "text": "pour",
+  "start": 61.93,
+  "end": 62.07,
+  "line": 12
+ },
+ {
+  "text": "ça :",
+  "start": 62.13,
+  "end": 62.21,
+  "line": 12
+ },
+ {
+  "text": "l’effet",
+  "start": 62.51,
+  "end": 62.89,
+  "line": 12
+ },
+ {
+  "text": "cobra.",
+  "start": 63.05,
+  "end": 63.39,
+  "line": 12
+ },
+ {
+  "text": "Une",
+  "start": 63.74,
+  "end": 63.86,
+  "line": 12
+ },
+ {
+  "text": "récompense",
+  "start": 63.92,
+  "end": 64.58,
+  "line": 12
+ },
+ {
+  "text": "qui",
+  "start": 64.86,
+  "end": 64.96,
+  "line": 12
+ },
+ {
+  "text": "fabrique",
+  "start": 65.04,
+  "end": 65.46,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 65.5,
+  "end": 65.54,
+  "line": 12
+ },
+ {
+  "text": "problème",
+  "start": 65.6,
+  "end": 65.98,
+  "line": 12
+ },
+ {
+  "text": "qu’elle",
+  "start": 66.0,
+  "end": 66.18,
+  "line": 12
+ },
+ {
+  "text": "devait",
+  "start": 66.2,
+  "end": 66.46,
+  "line": 12
+ },
+ {
+  "text": "régler.",
+  "start": 66.48,
+  "end": 66.76,
+  "line": 12
+ },
+ {
+  "text": "Un",
+  "start": 67.16,
+  "end": 67.26,
+  "line": 13
+ },
+ {
+  "text": "historien",
+  "start": 67.28,
+  "end": 67.78,
+  "line": 13
+ },
+ {
+  "text": "propose",
+  "start": 67.84,
+  "end": 68.18,
+  "line": 13
+ },
+ {
+  "text": "même",
+  "start": 68.22,
+  "end": 68.38,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 68.42,
+  "end": 68.46,
+  "line": 13
+ },
+ {
+  "text": "l’appeler…",
+  "start": 68.5,
+  "end": 68.88,
+  "line": 13
+ },
+ {
+  "text": "l’effet",
+  "start": 69.38,
+  "end": 69.82,
+  "line": 13
+ },
+ {
+  "text": "rat.",
+  "start": 70.22,
+  "end": 70.48,
+  "line": 13
+ },
+ {
+  "text": "Alors",
+  "start": 70.88,
+  "end": 71.12,
+  "line": 14
+ },
+ {
+  "text": "avant",
+  "start": 71.14,
+  "end": 71.36,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 71.38,
+  "end": 71.44,
+  "line": 14
+ },
+ {
+  "text": "récompenser",
+  "start": 71.5,
+  "end": 72.02,
+  "line": 14
+ },
+ {
+  "text": "quelqu’un",
+  "start": 72.04,
+  "end": 72.36,
+  "line": 14
+ },
+ {
+  "text": "pour",
+  "start": 72.42,
+  "end": 72.54,
+  "line": 14
+ },
+ {
+  "text": "régler",
+  "start": 72.6,
+  "end": 72.88,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 72.88,
+  "end": 72.94,
+  "line": 14
+ },
+ {
+  "text": "problème…",
+  "start": 72.98,
+  "end": 73.44,
+  "line": 14
+ },
+ {
+  "text": "souviens-toi",
+  "start": 73.94,
+  "end": 74.52,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 74.62,
+  "end": 74.68,
+  "line": 14
+ },
+ {
+  "text": "la",
+  "start": 74.72,
+  "end": 74.8,
+  "line": 14
+ },
+ {
+  "text": "fois",
+  "start": 74.9,
+  "end": 75.2,
+  "line": 14
+ },
+ {
+  "text": "où…",
+  "start": 75.32,
+  "end": 75.38,
+  "line": 14
+ }
+]

@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque mensonge te faisait pousser le nez d'un centimètre ?",
+  "texte_tiktok": "Et si chaque mensonge te faisait pousser le nez d'un centimètre ? « Je suis en bas », « ça va », « j'ai pas vu ton mail »… À midi, tu ne passes plus les portes 🤥 Tu tiendrais jusqu'à quelle heure, toi ?\n\n#etsitoi #etsi #superpouvoir #mensonge #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (répliques : fr-FR-RemyMultilingualNeural, fr-FR-DeniseNeural)",
+  "duree_s": 63.3,
+  "couverture": {
+    "image_s": 1.6,
+    "texte": "1 MENSONGE = 1 CM"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aec1d3175052a1eb823334d",
+    "prevue": "2026-11-07T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-05-nez-qui-pousse",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793858863/tiktok/et-si-toi/2026-11-05-nez-qui-pousse.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-07T09:03:24.643Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7705352122644106528"
+  },
+  "pret_a_publier": true
+}

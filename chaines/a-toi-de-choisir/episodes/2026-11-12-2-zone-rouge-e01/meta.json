@@ -1,0 +1,67 @@
+{
+  "titre": "Zone rouge · épisode 1 — 6 h 12",
+  "serie": "zone-rouge",
+  "episode": 1,
+  "composition": "ZoneRougeE01",
+  "couverture": {
+    "composition": "ZoneRougeE01Couverture",
+    "texte": "ÉPISODE 1 · 6 H 12",
+    "image_s": 72.2
+  },
+  "vote": {
+    "options": [
+      "OUVRIR",
+      "LAISSER"
+    ],
+    "synonymes": {
+      "OUVRIR": [
+        "ouvre",
+        "ouvres",
+        "ouvrez"
+      ],
+      "LAISSER": [
+        "laisse",
+        "laisses",
+        "laissez"
+      ]
+    },
+    "si_egalite": "OUVRIR",
+    "minimum": 20
+  },
+  "texte_tiktok": "6 h 12, les sirènes sonnent… et on n'est pas mercredi midi. Ta voisine frappe : elle jure qu'elle n'est pas mordue. Ouvrir ou laisser ? Commente : la majorité écrit l'épisode 2.\n\n#zonerouge #atoidechoisir #zombie #histoireinteractive",
+  "commentaire_sources": "Sources : essai des sirènes le 1er mercredi du mois à midi, vraie alerte = 3 cycles de 1 min 41 (arrêté du 23/03/2007, interieur.gouv.fr) ; FR-Alert sonne même en silencieux (interieur.gouv.fr) ; kit pour tenir 72 h (guide « Tous responsables »). Histoire fictive.",
+  "etiquette_ia": false,
+  "pret_a_publier": true,
+  "duree_s": 72.4,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af6ee967828e7ae1b048829",
+    "prevue": "2026-11-14T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-12-2-zone-rouge-e01",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794567828/tiktok/a-toi-de-choisir/2026-11-12-2-zone-rouge-e01.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-14T09:02:52.910Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7707949652724714784"
+  },
+  "vote_resultat": {
+    "compte_le": "2026-11-16T05:21",
+    "video": "7707949652724714784",
+    "commentaires_lus": 3,
+    "commentaires_annonces": 3,
+    "votes": {
+      "OUVRIR": 1,
+      "LAISSER": 1
+    },
+    "total_votes": 2,
+    "pourcentages": {
+      "OUVRIR": 50,
+      "LAISSER": 50
+    },
+    "gagnant": "OUVRIR",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi OUVRIR."
+  }
+}

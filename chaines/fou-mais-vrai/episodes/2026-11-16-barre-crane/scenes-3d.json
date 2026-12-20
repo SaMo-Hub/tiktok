@@ -1,0 +1,165 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "parle",
+  "line": 0,
+  "word": "et"
+ },
+ {
+  "id": "manuels",
+  "line": 1
+ },
+ {
+  "id": "oublie",
+  "line": 1,
+  "word": "ils"
+ },
+ {
+  "id": "vermont",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "sauter",
+  "line": 2,
+  "word": "fait"
+ },
+ {
+  "id": "patrons",
+  "line": 3
+ },
+ {
+  "id": "tasse",
+  "line": 4
+ },
+ {
+  "id": "metre",
+  "line": 4,
+  "word": "barre"
+ },
+ {
+  "id": "etincelle",
+  "line": 4,
+  "word": "tape"
+ },
+ {
+  "id": "schema",
+  "line": 5,
+  "transition": "whip"
+ },
+ {
+  "id": "retombe",
+  "line": 5,
+  "word": "et",
+  "transition": "whip"
+ },
+ {
+  "id": "apres",
+  "line": 6
+ },
+ {
+  "id": "charrette",
+  "line": 6,
+  "word": "part"
+ },
+ {
+  "id": "medecin",
+  "line": 7,
+  "transition": "fade"
+ },
+ {
+  "id": "travail",
+  "line": 7,
+  "word": "docteur"
+ },
+ {
+  "id": "bonne",
+  "line": 8
+ },
+ {
+  "id": "mauvaise",
+  "line": 8,
+  "word": "mauvaise"
+ },
+ {
+  "id": "jure",
+  "line": 9
+ },
+ {
+  "id": "poste",
+  "line": 9,
+  "word": "perd",
+  "transition": "fade"
+ },
+ {
+  "id": "rajoutent",
+  "line": 10,
+  "transition": "whip"
+ },
+ {
+  "id": "vantard",
+  "line": 10,
+  "word": "vantard"
+ },
+ {
+  "id": "enfait",
+  "line": 11,
+  "transition": "whip"
+ },
+ {
+  "id": "suite",
+  "line": 11,
+  "word": "racontent"
+ },
+ {
+  "id": "semaine",
+  "line": 12,
+  "transition": "whip"
+ },
+ {
+  "id": "chili",
+  "line": 13,
+  "transition": "fade"
+ },
+ {
+  "id": "route",
+  "line": 14
+ },
+ {
+  "id": "six",
+  "line": 14,
+  "word": "six"
+ },
+ {
+  "id": "soigner",
+  "line": 15
+ },
+ {
+  "id": "renes",
+  "line": 15,
+  "word": "tenir"
+ },
+ {
+  "id": "detruit",
+  "line": 15,
+  "word": "pas"
+ },
+ {
+  "id": "portrait",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "harvard",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "fin",
+  "line": 17,
+  "word": "côté"
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, tu as dix mille mots pour toute ta vie.",
+  "debut": 0.25,
+  "fin": 2.532
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Après le dernier, plus un son. Jamais.",
+  "debut": 2.672,
+  "fin": 5.244
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Ton compteur flotte au-dessus de ta tête.",
+  "debut": 5.384,
+  "fin": 7.163
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le boulanger dit bonjour ? Moins un.",
+  "debut": 7.303,
+  "fin": 9.482
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Mon prof de maths est à zéro. Il fait cours avec des pancartes.",
+  "debut": 9.622,
+  "fin": 12.968
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Les couples, eux, se disputent par écrit.",
+  "debut": 13.108,
+  "fin": 15.332
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Je ne parle presque jamais.",
+  "debut": 15.472,
+  "fin": 18.293
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Pas parce que je suis timide.",
+  "debut": 18.433,
+  "fin": 19.635
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Parce que dans cette ville, on peut aussi donner ses mots.",
+  "debut": 19.775,
+  "fin": 21.95
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Chaque dimanche, j'en glissais vingt dans une enveloppe, sous la porte de Rose.",
+  "debut": 22.09,
+  "fin": 25.611
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Rose chante. Tout le temps.",
+  "debut": 25.751,
+  "fin": 27.632
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "À la cantine. En classe. Sous la pluie.",
+  "debut": 27.772,
+  "fin": 30.725
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "À douze ans, il lui restait déjà moins de mille mots.",
+  "debut": 30.865,
+  "fin": 33.109
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Elle n'a jamais su d'où venaient les enveloppes.",
+  "debut": 33.249,
+  "fin": 35.012
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Au collège, on m'appelait « le muet ». Je m'en fichais.",
+  "debut": 35.152,
+  "fin": 38.68
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "À dix-sept ans, mon compteur est passé sous les cent.",
+  "debut": 38.82,
+  "fin": 41.063
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Ma mère pleurait chaque fois que je lui disais bonsoir.",
+  "debut": 41.203,
+  "fin": 43.399
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Six ans plus tard, elle chantait encore.",
+  "debut": 43.539,
+  "fin": 45.467
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Hier, c'était la fête de la ville. Rose a chanté devant tout le monde.",
+  "debut": 45.607,
+  "fin": 49.405
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Moi, j'étais au fond. Mon compteur ?",
+  "debut": 49.545,
+  "fin": 51.794
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Trois.",
+  "debut": 52.334,
+  "fin": 52.684
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Elle est descendue de la scène. Elle est venue droit sur moi.",
+  "debut": 53.324,
+  "fin": 56.123
+ },
+ {
+  "ligne": 22,
+  "qui": "rose",
+  "texte": "C'était toi, les enveloppes ?",
+  "debut": 56.263,
+  "fin": 57.745
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Il me restait trois mots.",
+  "debut": 57.885,
+  "fin": 58.885
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Je les ai dits.",
+  "debut": 59.425,
+  "fin": 60.136
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Toi, tu aurais dit quoi ?",
+  "debut": 60.876,
+  "fin": 62.143
+ }
+]

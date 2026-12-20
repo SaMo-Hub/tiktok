@@ -1,0 +1,61 @@
+// ---------------------------------------------------------------- acteurs
+const autoParties = (a?: Angles4): readonly Partie[] => {
+	if (!a) return VIF.debout;
+	const j = (x?: number | number[]) => (Array.isArray(x) ? Math.abs(x[0] ?? 0) + Math.abs(x[1] ?? 0) : Math.abs(x ?? 0));
+	return j(a.jambeD) + j(a.jambeG) > 24 || Math.abs(a.racine?.[1] ?? 0) > 6 ? VIF.haut : VIF.debout;
+};
+type AcP = Omit<Perso4Props, "parle" | "nom"> & Vif & {nom: string; qui?: string};
+/** Un personnage vivant ; `qui` = locuteur dont la voix anime la bouche (rien = bouche fermée). */
+/** Humeur de la couche vivante, donnée par le plan (contexte) : joyeux, attentif, triste, nerveux, tendu. */
+const HumeurCtx = React.createContext<Humeur>("calme");
+/** Humeur de la couche vivante (par moments de l'histoire). */
+const humeurDe = (t: number): Humeur => t < L(1) ? "calme" : t < L(5) ? "calme" : t < L(10) ? "joyeux" : t < L(13) ? "attentif" : t < L(16) ? "triste" : t < L(19) ? "tendu" : "nerveux";
+type Cote = "brasD" | "brasG";
+/** `tenus` : bras qui tiennent une main (la couche vivante ne les touche pas : elle décollerait les mains). */
+type AcT = AcP & {tenus?: Cote[]};
+/** Props de PersoVif4 d'un acteur (mêmes calculs que `Ac`), pour le rendu et pour l'IK des mains. */
+const argsAc = ({qui, vif, humeur, parties, tenus, ...p}: AcT, hc: Humeur): Perso4Props & Vif => {
+	const lev = (x?: number | number[]) => Math.abs(Array.isArray(x) ? x[0] ?? 0 : x ?? 0);
+	const levee = !!p.a && (lev(p.a.brasD) > 50 || lev(p.a.brasG) > 50);
+	let pa: readonly Partie[] = parties === VIF.assis ? (["cou", "taille", "epaules"] as Partie[]) : parties ?? (levee ? VIF.souffle : autoParties(p.a));
+	if (tenus) pa = pa.filter((x) => !tenus.includes(x as Cote));
+	return {ampl: 0.6, parties: pa, vif: Math.max(vif ?? 1.45, levee ? 1.0 : 1.3), humeur: humeur ?? hc, ...p, parle: qui ? en(qui, p.t) : 0} as Perso4Props & Vif;
+};
+/** Contrôle chiffré (props `controle`) : chaque acteur écrit sa racine et ses deux paumes (console.warn « CTRL … »), lues par outils/controle_mureau_p3.py (non utilisé ici). */
+let CUR = "";
+const Ac: React.FC<AcT> = (p) => {
+	const hc = React.useContext(HumeurCtx);
+	if ((getInputProps() as {controle?: boolean}).controle) {
+		const q = (v: THREE.Vector3) => [+v.x.toFixed(3), +v.y.toFixed(3), +v.z.toFixed(3)];
+		const pos = Array.isArray(p.pos) ? p.pos : [p.pos.x, p.pos.y, p.pos.z];
+		console.warn("CTRL " + JSON.stringify({plan: CUR, t: +p.t.toFixed(3), nom: p.nom, pos, taille: p.taille ?? 1, G: q(palmeDe(p, 1)), D: q(palmeDe(p, -1))}));
+	}
+	return <PersoVif4 {...argsAc(p, hc)} />;
+};
+// ---------------------------------------------------------------- mains qui se rejoignent (IK à 2 segments, par image)
+/** Position (repère du lieu) de la paume d'un acteur, avec la couche vivante : `cote` 1 = main gauche (brasG), -1 = droite (brasD). */
+const palmeDe = (p: AcT, cote: 1 | -1): THREE.Vector3 => new THREE.Vector3().setFromMatrixPosition(repereMain4(propsVif(argsAc(p, humeurDe(p.t))), cote));
+/** Oriente le bras `cote` de `f` (épaule [lever, écarter] + coude) pour que sa paume arrive sur `T` : Gauss-Newton sur 3 angles, mêmes
+ *  matrices que le rendu. Renvoie `f` avec ce bras posé et exclu de la couche vivante. */
+const tendre1 = (f: AcT, cote: 1 | -1, T: THREE.Vector3): AcT => {
+	const cle: Cote = cote < 0 ? "brasD" : "brasG", a0 = ((f.a?.[cle] as number[] | undefined) ?? [90, 4, 8, 0, 0]);
+	const mk = (q: number[]): AcT => ({...f, tenus: [...(f.tenus ?? []), cle], a: {...f.a, [cle]: [q[0], q[1], q[2], a0[3] ?? 0, a0[4] ?? 0, a0[5] ?? 0]} as Angles4});
+	let q = [a0[0], a0[1], Math.max(a0[2] ?? 0, 10)];
+	for (let it = 0; it < 14; it++) {
+		const P = palmeDe(mk(q), cote), e = T.clone().sub(P);
+		if (e.length() < 0.006) break;
+		const J = [0, 1, 2].map((k) => {const q2 = q.slice(); q2[k] += 1.5; return palmeDe(mk(q2), cote).sub(P).multiplyScalar(1 / 1.5);});
+		// (JᵀJ + λI) Δ = Jᵀe, 3×3
+		const A = [0, 1, 2].map((r) => [0, 1, 2].map((c) => J[r].dot(J[c]) + (r === c ? 0.02 : 0))), b = J.map((j) => j.dot(e));
+		const det = (m: number[][]) => m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0]) + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]);
+		const D = det(A), dl = [0, 1, 2].map((c) => det(A.map((row, r) => row.map((v, cc) => (cc === c ? b[r] : v)))) / D);
+		q = q.map((v, k) => v + cl(dl[k], -25, 25)); q[2] = cl(q[2], 0, 115);
+	}
+	return mk(q);
+};
+/** IK répétée jusqu'à ce que la paume soit à moins de 0,02 de la cible (repereMain4 via palmeDe). */
+const tendre = (f: AcT, cote: 1 | -1, T: THREE.Vector3): AcT => {
+	let q = tendre1(f, cote, T);
+	for (let i = 0; i < 3 && palmeDe(q, cote).distanceTo(T) > 0.02; i++) q = tendre1(q, cote, T);
+	return q;
+};

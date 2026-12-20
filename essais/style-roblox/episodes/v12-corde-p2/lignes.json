@@ -1,0 +1,142 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, la moitié vit sur les nuages, l'autre en bas, dans le brouillard. Et le maire venait de couper la seule corde.",
+  "debut": 0.25,
+  "fin": 4.693
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Une corde tressée avec ses propres lettres d'amour.",
+  "debut": 5.273,
+  "fin": 6.974
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Il les avait écrites à dix-huit ans, là-haut. Il les lançait par-dessus bord, pour une fille d'en bas. Six cents lettres. Elle n'a jamais répondu.",
+  "debut": 7.554,
+  "fin": 12.977
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Du moins, c'est ce qu'il croyait.",
+  "debut": 13.557,
+  "fin": 14.586
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "En bas, il y a une très vieille dame qui tricote au pied de la corde, depuis toujours. Madame Mathilde.",
+  "debut": 15.266,
+  "fin": 19.29
+ },
+ {
+  "ligne": 5,
+  "qui": "mathilde",
+  "texte": "Il les a lancées. Moi, je les ai tressées.",
+  "debut": 19.77,
+  "fin": 22.078
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Elle ne pouvait pas monter. Alors elle a tressé ses lettres, une par une, pour lui faire un chemin. Pendant soixante ans.",
+  "debut": 22.758,
+  "fin": 27.075
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "La corde, c'était sa réponse. Et lui ne l'avait jamais regardée.",
+  "debut": 27.755,
+  "fin": 30.472
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Il fallait qu'il le sache. Mais sans corde, rien ne monte.",
+  "debut": 31.652,
+  "fin": 34.092
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Alors on a refait la corde. Avec ses lettres à lui. Il manquait trois cents mètres.",
+  "debut": 34.572,
+  "fin": 37.846
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Toute la ville d'en bas s'est mise à écrire. Le boulanger, une lettre à sa baguette. Maman, à son prof de maths. Papi, la première lettre de sa vie.",
+  "debut": 38.326,
+  "fin": 44.787
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "On a tressé toute la nuit. Au matin, on a accroché le bout à cent ballons.",
+  "debut": 45.367,
+  "fin": 48.218
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "En haut, quelqu'un l'a attrapée.",
+  "debut": 48.698,
+  "fin": 49.914
+ },
+ {
+  "ligne": 13,
+  "qui": "celeste",
+  "texte": "Léo ! C'est toi ? Il y a quoi au bout ?",
+  "debut": 50.394,
+  "fin": 52.466
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Au bout, il y avait la toute première lettre du maire. Et en dessous, une ligne de Mathilde.",
+  "debut": 52.946,
+  "fin": 55.943
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Céleste l'a portée au maire. Il l'a lue. Il s'est assis par terre. Et il a pleuré dans sa grosse moustache.",
+  "debut": 56.523,
+  "fin": 61.113
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Le lendemain, le seau est redescendu. Dedans, une lettre du maire pour Mathilde. La six cent unième.",
+  "debut": 62.693,
+  "fin": 67.191
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Elle a répondu en un mot : « Enfin. »",
+  "debut": 67.871,
+  "fin": 69.399
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Depuis, ils se parlent tous les soirs. Avec mon pot de yaourt.",
+  "debut": 70.979,
+  "fin": 73.564
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Et le maire a arrêté d'envoyer des factures. Il dit qu'il n'a plus le temps. Il écrit.",
+  "debut": 74.144,
+  "fin": 77.882
+ }
+]

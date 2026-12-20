@@ -1,0 +1,170 @@
+[
+ {
+  "ligne": 0,
+  "qui": "kevin",
+  "texte": "Dans cette ville, chaque fois que tu ken, tu gagnes cent euros.",
+  "debut": 0.25,
+  "fin": 2.817
+ },
+ {
+  "ligne": 1,
+  "qui": "kevin",
+  "texte": "Cent euros. Direct sur ton compte. Ding.",
+  "debut": 2.897,
+  "fin": 5.819
+ },
+ {
+  "ligne": 2,
+  "qui": "kevin",
+  "texte": "Le couple d'à côté s'est payé une piscine. Celui du dessus, un jacuzzi.",
+  "debut": 6.299,
+  "fin": 9.952
+ },
+ {
+  "ligne": 3,
+  "qui": "kevin",
+  "texte": "Celui d'en face, on ne les a plus revus depuis mars.",
+  "debut": 10.232,
+  "fin": 12.515
+ },
+ {
+  "ligne": 4,
+  "qui": "kevin",
+  "texte": "Le maire roule en Ferrari. Il dit que c'est grâce à son mariage.",
+  "debut": 13.095,
+  "fin": 15.922
+ },
+ {
+  "ligne": 5,
+  "qui": "kevin",
+  "texte": "Personne ne le croit.",
+  "debut": 16.302,
+  "fin": 17.087
+ },
+ {
+  "ligne": 6,
+  "qui": "kevin",
+  "texte": "Moi, c'est Kevin. Vingt-quatre ans. Livreur.",
+  "debut": 17.667,
+  "fin": 20.742
+ },
+ {
+  "ligne": 7,
+  "qui": "kevin",
+  "texte": "Sur mon compte : zéro euro. Depuis deux ans.",
+  "debut": 21.122,
+  "fin": 23.739
+ },
+ {
+  "ligne": 8,
+  "qui": "kevin",
+  "texte": "Mon coloc, Mehdi, s'est acheté un écran géant. Puis un scooter. Ce matin, une montre en or.",
+  "debut": 24.319,
+  "fin": 29.769
+ },
+ {
+  "ligne": 9,
+  "qui": "kevin",
+  "texte": "Je lui ai demandé son secret.",
+  "debut": 30.149,
+  "fin": 31.397
+ },
+ {
+  "ligne": 10,
+  "qui": "mehdi",
+  "texte": "Frère. Tu sors jamais.",
+  "debut": 31.677,
+  "fin": 33.591
+ },
+ {
+  "ligne": 11,
+  "qui": "kevin",
+  "texte": "Alors j'ai tout essayé.",
+  "debut": 34.271,
+  "fin": 35.205
+ },
+ {
+  "ligne": 12,
+  "qui": "kevin",
+  "texte": "Une appli de rencontre. Trois matchs. Trois robots.",
+  "debut": 35.285,
+  "fin": 38.106
+ },
+ {
+  "ligne": 13,
+  "qui": "kevin",
+  "texte": "Une soirée au café. Elle m'a fait porter sa veste toute la nuit.",
+  "debut": 38.486,
+  "fin": 41.163
+ },
+ {
+  "ligne": 14,
+  "qui": "kevin",
+  "texte": "Un costume. Ma mère m'a dit que j'étais beau. C'est tout.",
+  "debut": 41.543,
+  "fin": 44.512
+ },
+ {
+  "ligne": 15,
+  "qui": "kevin",
+  "texte": "Le jour où j'allais abandonner, Inès m'a souri à la caisse du café.",
+  "debut": 45.192,
+  "fin": 47.952
+ },
+ {
+  "ligne": 16,
+  "qui": "kevin",
+  "texte": "On a parlé une heure. Elle a ri à toutes mes blagues.",
+  "debut": 48.032,
+  "fin": 50.419
+ },
+ {
+  "ligne": 17,
+  "qui": "kevin",
+  "texte": "Le soir, elle est montée chez moi.",
+  "debut": 50.799,
+  "fin": 52.265
+ },
+ {
+  "ligne": 18,
+  "qui": "kevin",
+  "texte": "On a joué à Mario Kart jusqu'à quatre heures du matin.",
+  "debut": 53.145,
+  "fin": 55.231
+ },
+ {
+  "ligne": 19,
+  "qui": "kevin",
+  "texte": "Le lendemain, sur mon compte : zéro euro.",
+  "debut": 55.811,
+  "fin": 57.958
+ },
+ {
+  "ligne": 20,
+  "qui": "kevin",
+  "texte": "Mais j'avais son numéro.",
+  "debut": 58.438,
+  "fin": 59.326
+ },
+ {
+  "ligne": 21,
+  "qui": "kevin",
+  "texte": "Ah, et le plus riche de la ville ?",
+  "debut": 60.006,
+  "fin": 61.397
+ },
+ {
+  "ligne": 22,
+  "qui": "kevin",
+  "texte": "C'est papi Gérard. Quatre-vingt-quatre ans.",
+  "debut": 61.777,
+  "fin": 63.78
+ },
+ {
+  "ligne": 23,
+  "qui": "kevin",
+  "texte": "Personne ne pose de question.",
+  "debut": 64.26,
+  "fin": 65.402
+ }
+]

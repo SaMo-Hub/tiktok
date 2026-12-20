@@ -1,0 +1,22 @@
+[
+  { "id": "accroche", "line": 0, "decor": "rue, au ras du sol", "cadrage": "image de contrôle validée, lente avancée", "action": "le rat sans queue sur l'égout ; d'autres rats sortent sur « et elle… plus »" },
+  { "id": "hanoi", "line": 1, "decor": "rue, vue haute", "cadrage": "plan d'ensemble qui avance", "action": "carton « HANOÏ · 1902 », passants" },
+  { "id": "egouts", "line": 1, "word": "construire", "decor": "égout neuf", "cadrage": "travelling dans la galerie", "action": "plaque « ÉGOUT N° 1 · 1902 »" },
+  { "id": "adorent", "line": 2, "decor": "égout", "cadrage": "axe de la galerie", "action": "les rats accourent, cœurs sur « adorent »" },
+  { "id": "maison", "line": 2, "word": "jusque", "decor": "salle à manger", "cadrage": "plongée sur la table", "action": "un rat surgit derrière l'assiette sur « maisons », le fonctionnaire en choc" },
+  { "id": "peste", "line": 3, "decor": "rue de nuit", "cadrage": "rue vue haute", "action": "les rats envahissent, affiche « PESTE » sur le mot" },
+  { "id": "chasse", "line": 4, "decor": "bureau des primes", "cadrage": "avancée vers l'affiche", "action": "pièce d'un cent sur « centime »" },
+  { "id": "compte", "line": 5, "decor": "bureau des primes, vue du dessus", "cadrage": "plongée sur le registre", "action": "compteur de 0 à 20 112" },
+  { "id": "cadavres", "line": 6, "decor": "bureau des primes", "cadrage": "gros plan du fonctionnaire", "action": "grimace de dégoût" },
+  { "id": "queue", "line": 6, "word": "Pour", "decor": "bureau des primes", "cadrage": "cadrage de l'image de contrôle du guichet", "action": "le chasseur brandit sa botte de queues sur « queue »" },
+  { "id": "sans-queue", "line": 7, "decor": "rue, au ras du sol", "cadrage": "plan latéral puis gros plan", "action": "des rats traversent ; gros plan sur le moignon au pansement sur « sans »" },
+  { "id": "combine", "line": 8, "decor": "rue, près de l'égout", "cadrage": "plan moyen", "action": "ciseaux sur « coupe », pièce sur « centime », le rat replonge sur « relâche »" },
+  { "id": "bebes", "line": 8, "word": "Pour", "decor": "égout", "cadrage": "plan moyen sur la banquette", "action": "les bébés rats surgissent avec leurs queues neuves" },
+  { "id": "ferme", "line": 9, "decor": "périphérie : rizières, paillote", "cadrage": "avancée", "action": "les cages à rats surgissent sur « élevages », l'inspecteur en choc" },
+  { "id": "payer", "line": 10, "decor": "bureau des primes", "cadrage": "plongée sur le panier", "action": "le fonctionnaire grimace sur « avoir »" },
+  { "id": "annulee", "line": 11, "decor": "bureau des primes", "cadrage": "gros plan de l'affiche", "action": "tampon « ANNULÉ » sur « annulée »" },
+  { "id": "plus-rats", "line": 11, "word": "Et", "decor": "rue, vue haute", "cadrage": "plan d'ensemble", "action": "le fonctionnaire cerné de rats, d'autres surgissent sur « Sinon »" },
+  { "id": "cobra", "line": 12, "decor": "tableau noir", "cadrage": "frontal, lent zoom", "action": "« L'EFFET COBRA » à la craie, cobra, boucle récompense → problème" },
+  { "id": "effet-rat", "line": 13, "decor": "tableau noir", "cadrage": "frontal, zoom", "action": "COBRA barré, « RAT ! » écrit, le rat sans queue surgit sur l'auget" },
+  { "id": "boucle", "line": 14, "decor": "rue, au ras du sol", "cadrage": "retour exact au cadrage de l'accroche", "action": "la vidéo boucle" }
+]

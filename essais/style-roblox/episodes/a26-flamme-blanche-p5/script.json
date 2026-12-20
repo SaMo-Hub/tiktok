@@ -1,0 +1,146 @@
+{
+ "titre": "La flamme blanche — partie 5 : La finale",
+ "voix_commune": {
+  "narr": "sacha",
+  "come": {
+   "voix": "come"
+  },
+  "orbe": {
+   "voix": "ombre",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  },
+  "directrice": {
+   "voix": "directrice",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.15,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, personne ne sort des cachots de l'académie. Ils sont faits pour qu'aucune lumière n'y entre."
+  ],
+  [
+   "narr",
+   "Pas une bougie. Pas une fenêtre. Ma lumière ne s'allumait même plus."
+  ],
+  [
+   "narr",
+   "Au-dessus, j'entendais l'arène. Le soleil se couchait."
+  ],
+  [
+   "orbe",
+   "Dans le noir complet, c'est moi le plus fort. Laisse-moi ouvrir."
+  ],
+  [
+   "narr",
+   "Puis une petite lueur violette est passée sous la porte."
+  ],
+  [
+   "narr",
+   "Zéphine. Elle avait volé la clé."
+  ],
+  [
+   "narr",
+   "« Cours. Ta mère est dans les tribunes. »"
+  ],
+  [
+   "narr",
+   "Ils l'avaient portée sur une chaise. On ne voyait plus que son sourire."
+  ],
+  [
+   "narr",
+   "Je suis entré dans l'arène au moment où la directrice levait la main de Côme."
+  ],
+  [
+   "come",
+   "Le paysan veut perdre devant sa mère ?"
+  ],
+  [
+   "narr",
+   "Il n'a pas attendu le gong."
+  ],
+  [
+   "narr",
+   "Un mur de feu. Puis un deuxième. Puis toute l'arène en flammes."
+  ],
+  [
+   "narr",
+   "Ma lame a fondu. Ma lumière a tremblé. Puis elle s'est éteinte."
+  ],
+  [
+   "narr",
+   "Côme a levé les bras. Un dragon de feu est monté au-dessus des tours."
+  ],
+  [
+   "narr",
+   "Il brillait si fort que toute l'arène est devenue blanche."
+  ],
+  [
+   "narr",
+   "Et derrière moi… mon ombre faisait la taille de l'arène."
+  ],
+  [
+   "narr",
+   "Plus la lumière est forte, plus l'ombre est grande. C'est Côme qui me l'avait donnée."
+  ],
+  [
+   "narr",
+   "J'ai regardé ma mère. Elle a hoché la tête."
+  ],
+  [
+   "narr",
+   "Alors, pour la première fois… je l'ai laissée sortir."
+  ],
+  [
+   "narr",
+   "Six yeux se sont ouverts au-dessus des gradins."
+  ],
+  [
+   "directrice",
+   "L'ombre… Elle est revenue."
+  ],
+  [
+   "narr",
+   "Le dragon de Côme a plongé. Mon ombre l'a avalé. D'une bouchée."
+  ],
+  [
+   "come",
+   "C'est impossible… Tu n'as aucun pouvoir !"
+  ],
+  [
+   "narr",
+   "J'en ai deux."
+  ],
+  [
+   "narr",
+   "Un coup de lumière. Un coup d'ombre. En même temps."
+  ],
+  [
+   "narr",
+   "Côme a traversé le mur de l'arène."
+  ],
+  [
+   "narr",
+   "Ma mère s'est levée de sa chaise. Elle avait de nouveau des mains. Et une ombre."
+  ],
+  [
+   "narr",
+   "Puis mon ombre s'est retournée vers moi. Et elle a souri."
+  ],
+  [
+   "orbe",
+   "Merci, Milo. Maintenant, c'est mon tour."
+  ],
+  [
+   "narr",
+   "Et toutes les lumières de la ville se sont éteintes."
+  ]
+ ]
+}

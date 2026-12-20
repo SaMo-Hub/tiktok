@@ -1,0 +1,5 @@
+{
+ "source": "ElevenLabs Voice Design, créée par Sacha le 20/12/2026 (original-elevenlabs.mp3, texte d'aperçu de Voice Design, transcrit par mlx-whisper)",
+ "note": "grand-père forgeron aveugle (La lame rouge) ; référence clonable par outils/voix (Qwen3-TTS), telle quelle ; pas encore de scène d'émotions",
+ "precision": "float32"
+}

@@ -1,0 +1,1430 @@
+[
+ {
+  "text": "Trois",
+  "start": 0.04,
+  "end": 0.36,
+  "line": 0
+ },
+ {
+  "text": "mille",
+  "start": 0.42,
+  "end": 0.6,
+  "line": 0
+ },
+ {
+  "text": "chevaliers",
+  "start": 0.64,
+  "end": 1.14,
+  "line": 0
+ },
+ {
+  "text": "n'ont",
+  "start": 1.14,
+  "end": 1.3,
+  "line": 0
+ },
+ {
+  "text": "jamais",
+  "start": 1.36,
+  "end": 1.64,
+  "line": 0
+ },
+ {
+  "text": "réussi",
+  "start": 1.68,
+  "end": 2.0,
+  "line": 0
+ },
+ {
+  "text": "à",
+  "start": 2.08,
+  "end": 2.1,
+  "line": 0
+ },
+ {
+  "text": "renverser",
+  "start": 2.18,
+  "end": 2.621,
+  "line": 0
+ },
+ {
+  "text": "une",
+  "start": 2.641,
+  "end": 2.761,
+  "line": 0
+ },
+ {
+  "text": "charrette.",
+  "start": 2.781,
+  "end": 3.201,
+  "line": 0
+ },
+ {
+  "text": "Elle",
+  "start": 3.421,
+  "end": 3.561,
+  "line": 1
+ },
+ {
+  "text": "n'a",
+  "start": 3.581,
+  "end": 3.681,
+  "line": 1
+ },
+ {
+  "text": "pas",
+  "start": 3.761,
+  "end": 3.881,
+  "line": 1
+ },
+ {
+  "text": "donné",
+  "start": 3.901,
+  "end": 4.101,
+  "line": 1
+ },
+ {
+  "text": "un",
+  "start": 4.181,
+  "end": 4.241,
+  "line": 1
+ },
+ {
+  "text": "seul",
+  "start": 4.281,
+  "end": 4.421,
+  "line": 1
+ },
+ {
+  "text": "coup,",
+  "start": 4.501,
+  "end": 4.681,
+  "line": 1
+ },
+ {
+  "text": "et",
+  "start": 4.741,
+  "end": 4.801,
+  "line": 1
+ },
+ {
+  "text": "pourtant,",
+  "start": 4.841,
+  "end": 5.301,
+  "line": 1
+ },
+ {
+  "text": "elle",
+  "start": 5.421,
+  "end": 5.561,
+  "line": 1
+ },
+ {
+  "text": "a",
+  "start": 5.601,
+  "end": 5.621,
+  "line": 1
+ },
+ {
+  "text": "gagné.",
+  "start": 5.701,
+  "end": 6.021,
+  "line": 1
+ },
+ {
+  "text": "Près",
+  "start": 6.241,
+  "end": 6.421,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 6.461,
+  "end": 6.521,
+  "line": 2
+ },
+ {
+  "text": "Milan,",
+  "start": 6.561,
+  "end": 6.881,
+  "line": 2
+ },
+ {
+  "text": "en",
+  "start": 7.001,
+  "end": 7.141,
+  "line": 2
+ },
+ {
+  "text": "1176,",
+  "start": 7.201,
+  "end": 8.301,
+  "line": 2
+ },
+ {
+  "text": "l'empereur",
+  "start": 8.421,
+  "end": 8.901,
+  "line": 2
+ },
+ {
+  "text": "Barberousse",
+  "start": 8.981,
+  "end": 9.521,
+  "line": 2
+ },
+ {
+  "text": "attaque",
+  "start": 9.621,
+  "end": 9.941,
+  "line": 2
+ },
+ {
+  "text": "les",
+  "start": 9.981,
+  "end": 10.061,
+  "line": 2
+ },
+ {
+  "text": "villes",
+  "start": 10.101,
+  "end": 10.341,
+  "line": 2
+ },
+ {
+  "text": "lombardes.",
+  "start": 10.361,
+  "end": 10.902,
+  "line": 2
+ },
+ {
+  "text": "En",
+  "start": 11.122,
+  "end": 11.202,
+  "line": 3
+ },
+ {
+  "text": "face,",
+  "start": 11.282,
+  "end": 11.662,
+  "line": 3
+ },
+ {
+  "text": "Milan",
+  "start": 11.782,
+  "end": 12.122,
+  "line": 3
+ },
+ {
+  "text": "a",
+  "start": 12.202,
+  "end": 12.222,
+  "line": 3
+ },
+ {
+  "text": "sorti",
+  "start": 12.302,
+  "end": 12.542,
+  "line": 3
+ },
+ {
+  "text": "son",
+  "start": 12.642,
+  "end": 12.762,
+  "line": 3
+ },
+ {
+  "text": "trésor :",
+  "start": 12.782,
+  "end": 13.242,
+  "line": 3
+ },
+ {
+  "text": "le",
+  "start": 13.362,
+  "end": 13.442,
+  "line": 3
+ },
+ {
+  "text": "carroccio.",
+  "start": 13.482,
+  "end": 13.902,
+  "line": 3
+ },
+ {
+  "text": "Un",
+  "start": 14.122,
+  "end": 14.262,
+  "line": 4
+ },
+ {
+  "text": "énorme",
+  "start": 14.362,
+  "end": 14.722,
+  "line": 4
+ },
+ {
+  "text": "chariot",
+  "start": 14.802,
+  "end": 15.142,
+  "line": 4
+ },
+ {
+  "text": "tiré",
+  "start": 15.182,
+  "end": 15.382,
+  "line": 4
+ },
+ {
+  "text": "par",
+  "start": 15.442,
+  "end": 15.542,
+  "line": 4
+ },
+ {
+  "text": "des",
+  "start": 15.582,
+  "end": 15.682,
+  "line": 4
+ },
+ {
+  "text": "bœufs,",
+  "start": 15.722,
+  "end": 16.002,
+  "line": 4
+ },
+ {
+  "text": "avec",
+  "start": 16.122,
+  "end": 16.302,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 16.342,
+  "end": 16.422,
+  "line": 4
+ },
+ {
+  "text": "autel,",
+  "start": 16.482,
+  "end": 16.782,
+  "line": 4
+ },
+ {
+  "text": "une",
+  "start": 16.902,
+  "end": 17.022,
+  "line": 4
+ },
+ {
+  "text": "cloche",
+  "start": 17.042,
+  "end": 17.382,
+  "line": 4
+ },
+ {
+  "text": "et",
+  "start": 17.462,
+  "end": 17.542,
+  "line": 4
+ },
+ {
+  "text": "l'étendard",
+  "start": 17.582,
+  "end": 18.062,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 18.082,
+  "end": 18.122,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 18.162,
+  "end": 18.222,
+  "line": 4
+ },
+ {
+  "text": "ville.",
+  "start": 18.262,
+  "end": 18.483,
+  "line": 4
+ },
+ {
+  "text": "Mais",
+  "start": 18.703,
+  "end": 18.843,
+  "line": 5
+ },
+ {
+  "text": "la",
+  "start": 18.863,
+  "end": 18.923,
+  "line": 5
+ },
+ {
+  "text": "cavalerie",
+  "start": 18.983,
+  "end": 19.423,
+  "line": 5
+ },
+ {
+  "text": "milanaise",
+  "start": 19.443,
+  "end": 19.923,
+  "line": 5
+ },
+ {
+  "text": "charge,",
+  "start": 19.983,
+  "end": 20.343,
+  "line": 5
+ },
+ {
+  "text": "se",
+  "start": 20.463,
+  "end": 20.543,
+  "line": 5
+ },
+ {
+  "text": "fait",
+  "start": 20.623,
+  "end": 20.763,
+  "line": 5
+ },
+ {
+  "text": "balayer,",
+  "start": 20.783,
+  "end": 21.223,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 21.343,
+  "end": 21.423,
+  "line": 5
+ },
+ {
+  "text": "s'enfuit.",
+  "start": 21.503,
+  "end": 21.923,
+  "line": 5
+ },
+ {
+  "text": "Donc",
+  "start": 22.143,
+  "end": 22.343,
+  "line": 6
+ },
+ {
+  "text": "il",
+  "start": 22.403,
+  "end": 22.463,
+  "line": 6
+ },
+ {
+  "text": "ne",
+  "start": 22.503,
+  "end": 22.563,
+  "line": 6
+ },
+ {
+  "text": "reste",
+  "start": 22.623,
+  "end": 22.843,
+  "line": 6
+ },
+ {
+  "text": "que",
+  "start": 22.923,
+  "end": 23.003,
+  "line": 6
+ },
+ {
+  "text": "des",
+  "start": 23.043,
+  "end": 23.143,
+  "line": 6
+ },
+ {
+  "text": "fantassins,",
+  "start": 23.143,
+  "end": 23.623,
+  "line": 6
+ },
+ {
+  "text": "serrés",
+  "start": 23.743,
+  "end": 24.043,
+  "line": 6
+ },
+ {
+  "text": "autour",
+  "start": 24.063,
+  "end": 24.263,
+  "line": 6
+ },
+ {
+  "text": "du",
+  "start": 24.303,
+  "end": 24.363,
+  "line": 6
+ },
+ {
+  "text": "chariot.",
+  "start": 24.403,
+  "end": 24.743,
+  "line": 6
+ },
+ {
+  "text": "Boucliers",
+  "start": 24.963,
+  "end": 25.423,
+  "line": 7
+ },
+ {
+  "text": "collés,",
+  "start": 25.463,
+  "end": 25.803,
+  "line": 7
+ },
+ {
+  "text": "lances",
+  "start": 25.923,
+  "end": 26.304,
+  "line": 7
+ },
+ {
+  "text": "entre",
+  "start": 26.384,
+  "end": 26.564,
+  "line": 7
+ },
+ {
+  "text": "les",
+  "start": 26.624,
+  "end": 26.704,
+  "line": 7
+ },
+ {
+  "text": "boucliers,",
+  "start": 26.724,
+  "end": 27.204,
+  "line": 7
+ },
+ {
+  "text": "premier",
+  "start": 27.324,
+  "end": 27.684,
+  "line": 7
+ },
+ {
+  "text": "rang",
+  "start": 27.724,
+  "end": 27.844,
+  "line": 7
+ },
+ {
+  "text": "à",
+  "start": 27.884,
+  "end": 27.904,
+  "line": 7
+ },
+ {
+  "text": "genoux.",
+  "start": 27.964,
+  "end": 28.204,
+  "line": 7
+ },
+ {
+  "text": "Les",
+  "start": 28.424,
+  "end": 28.564,
+  "line": 8
+ },
+ {
+  "text": "chevaliers",
+  "start": 28.624,
+  "end": 29.164,
+  "line": 8
+ },
+ {
+  "text": "chargent.",
+  "start": 29.224,
+  "end": 29.704,
+  "line": 8
+ },
+ {
+  "text": "Encore.",
+  "start": 29.884,
+  "end": 30.325,
+  "line": 8
+ },
+ {
+  "text": "Et",
+  "start": 30.505,
+  "end": 30.605,
+  "line": 8
+ },
+ {
+  "text": "encore.",
+  "start": 30.665,
+  "end": 31.105,
+  "line": 8
+ },
+ {
+  "text": "Pendant",
+  "start": 31.285,
+  "end": 31.625,
+  "line": 8
+ },
+ {
+  "text": "des",
+  "start": 31.705,
+  "end": 31.905,
+  "line": 8
+ },
+ {
+  "text": "heures.",
+  "start": 31.945,
+  "end": 32.225,
+  "line": 8
+ },
+ {
+  "text": "Mais",
+  "start": 32.445,
+  "end": 32.565,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 32.605,
+  "end": 32.665,
+  "line": 9
+ },
+ {
+  "text": "mur",
+  "start": 32.745,
+  "end": 32.965,
+  "line": 9
+ },
+ {
+  "text": "ne",
+  "start": 33.045,
+  "end": 33.105,
+  "line": 9
+ },
+ {
+  "text": "casse",
+  "start": 33.165,
+  "end": 33.385,
+  "line": 9
+ },
+ {
+  "text": "pas.",
+  "start": 33.425,
+  "end": 33.585,
+  "line": 9
+ },
+ {
+  "text": "Parce",
+  "start": 33.805,
+  "end": 33.985,
+  "line": 10
+ },
+ {
+  "text": "que",
+  "start": 33.985,
+  "end": 34.066,
+  "line": 10
+ },
+ {
+  "text": "fuir,",
+  "start": 34.126,
+  "end": 34.406,
+  "line": 10
+ },
+ {
+  "text": "c'est",
+  "start": 34.526,
+  "end": 34.686,
+  "line": 10
+ },
+ {
+  "text": "abandonner",
+  "start": 34.706,
+  "end": 35.106,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 35.126,
+  "end": 35.166,
+  "line": 10
+ },
+ {
+  "text": "carroccio :",
+  "start": 35.206,
+  "end": 35.626,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 35.746,
+  "end": 35.826,
+  "line": 10
+ },
+ {
+  "text": "honte",
+  "start": 35.926,
+  "end": 36.186,
+  "line": 10
+ },
+ {
+  "text": "pour",
+  "start": 36.206,
+  "end": 36.326,
+  "line": 10
+ },
+ {
+  "text": "toute",
+  "start": 36.386,
+  "end": 36.546,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 36.586,
+  "end": 36.646,
+  "line": 10
+ },
+ {
+  "text": "ville.",
+  "start": 36.686,
+  "end": 36.926,
+  "line": 10
+ },
+ {
+  "text": "En",
+  "start": 37.146,
+  "end": 37.226,
+  "line": 11
+ },
+ {
+  "text": "fait,",
+  "start": 37.266,
+  "end": 37.506,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 37.626,
+  "end": 37.686,
+  "line": 11
+ },
+ {
+  "text": "charrette",
+  "start": 37.766,
+  "end": 38.166,
+  "line": 11
+ },
+ {
+  "text": "ne",
+  "start": 38.206,
+  "end": 38.246,
+  "line": 11
+ },
+ {
+  "text": "se",
+  "start": 38.306,
+  "end": 38.366,
+  "line": 11
+ },
+ {
+  "text": "battait",
+  "start": 38.406,
+  "end": 38.686,
+  "line": 11
+ },
+ {
+  "text": "pas :",
+  "start": 38.706,
+  "end": 38.886,
+  "line": 11
+ },
+ {
+  "text": "c'était",
+  "start": 39.006,
+  "end": 39.306,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 39.326,
+  "end": 39.386,
+  "line": 11
+ },
+ {
+  "text": "point",
+  "start": 39.426,
+  "end": 39.626,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 39.646,
+  "end": 39.706,
+  "line": 11
+ },
+ {
+  "text": "ralliement.",
+  "start": 39.786,
+  "end": 40.246,
+  "line": 11
+ },
+ {
+  "text": "C'est",
+  "start": 40.466,
+  "end": 40.626,
+  "line": 12
+ },
+ {
+  "text": "comme",
+  "start": 40.626,
+  "end": 40.786,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 40.806,
+  "end": 40.866,
+  "line": 12
+ },
+ {
+  "text": "point",
+  "start": 40.906,
+  "end": 41.106,
+  "line": 12
+ },
+ {
+  "text": "de",
+  "start": 41.106,
+  "end": 41.146,
+  "line": 12
+ },
+ {
+  "text": "rendez-vous",
+  "start": 41.186,
+  "end": 41.546,
+  "line": 12
+ },
+ {
+  "text": "d'un",
+  "start": 41.546,
+  "end": 41.646,
+  "line": 12
+ },
+ {
+  "text": "concert :",
+  "start": 41.667,
+  "end": 42.107,
+  "line": 12
+ },
+ {
+  "text": "quand",
+  "start": 42.227,
+  "end": 42.387,
+  "line": 12
+ },
+ {
+  "text": "on",
+  "start": 42.427,
+  "end": 42.487,
+  "line": 12
+ },
+ {
+  "text": "se",
+  "start": 42.547,
+  "end": 42.587,
+  "line": 12
+ },
+ {
+  "text": "perd,",
+  "start": 42.627,
+  "end": 42.887,
+  "line": 12
+ },
+ {
+  "text": "on",
+  "start": 43.007,
+  "end": 43.087,
+  "line": 12
+ },
+ {
+  "text": "sait",
+  "start": 43.187,
+  "end": 43.367,
+  "line": 12
+ },
+ {
+  "text": "où",
+  "start": 43.387,
+  "end": 43.447,
+  "line": 12
+ },
+ {
+  "text": "revenir.",
+  "start": 43.487,
+  "end": 43.887,
+  "line": 12
+ },
+ {
+  "text": "Justement,",
+  "start": 44.107,
+  "end": 44.707,
+  "line": 13
+ },
+ {
+  "text": "les",
+  "start": 44.767,
+  "end": 44.867,
+  "line": 13
+ },
+ {
+  "text": "cavaliers",
+  "start": 44.887,
+  "end": 45.327,
+  "line": 13
+ },
+ {
+  "text": "en",
+  "start": 45.327,
+  "end": 45.387,
+  "line": 13
+ },
+ {
+  "text": "fuite",
+  "start": 45.448,
+  "end": 45.668,
+  "line": 13
+ },
+ {
+  "text": "reviennent…",
+  "start": 45.708,
+  "end": 46.208,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 46.508,
+  "end": 46.588,
+  "line": 13
+ },
+ {
+  "text": "frappent",
+  "start": 46.648,
+  "end": 46.968,
+  "line": 13
+ },
+ {
+  "text": "l'empereur",
+  "start": 46.968,
+  "end": 47.348,
+  "line": 13
+ },
+ {
+  "text": "sur",
+  "start": 47.408,
+  "end": 47.528,
+  "line": 13
+ },
+ {
+  "text": "le",
+  "start": 47.568,
+  "end": 47.628,
+  "line": 13
+ },
+ {
+  "text": "flanc.",
+  "start": 47.668,
+  "end": 47.888,
+  "line": 13
+ },
+ {
+  "text": "Le",
+  "start": 48.108,
+  "end": 48.188,
+  "line": 14
+ },
+ {
+  "text": "porte-étendard",
+  "start": 48.268,
+  "end": 48.888,
+  "line": 14
+ },
+ {
+  "text": "tombe,",
+  "start": 48.928,
+  "end": 49.208,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 49.328,
+  "end": 49.388,
+  "line": 14
+ },
+ {
+  "text": "cheval",
+  "start": 49.468,
+  "end": 49.749,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 49.809,
+  "end": 49.869,
+  "line": 14
+ },
+ {
+  "text": "Barberousse",
+  "start": 49.909,
+  "end": 50.389,
+  "line": 14
+ },
+ {
+  "text": "est",
+  "start": 50.449,
+  "end": 50.529,
+  "line": 14
+ },
+ {
+  "text": "tué,",
+  "start": 50.549,
+  "end": 50.769,
+  "line": 14
+ },
+ {
+  "text": "l'empereur",
+  "start": 50.889,
+  "end": 51.329,
+  "line": 14
+ },
+ {
+  "text": "disparaît.",
+  "start": 51.389,
+  "end": 51.869,
+  "line": 14
+ },
+ {
+  "text": "Son",
+  "start": 52.089,
+  "end": 52.249,
+  "line": 15
+ },
+ {
+  "text": "armée",
+  "start": 52.309,
+  "end": 52.549,
+  "line": 15
+ },
+ {
+  "text": "le",
+  "start": 52.589,
+  "end": 52.649,
+  "line": 15
+ },
+ {
+  "text": "croit",
+  "start": 52.689,
+  "end": 52.889,
+  "line": 15
+ },
+ {
+  "text": "mort,",
+  "start": 52.929,
+  "end": 53.209,
+  "line": 15
+ },
+ {
+  "text": "et",
+  "start": 53.329,
+  "end": 53.409,
+  "line": 15
+ },
+ {
+  "text": "s'enfuit.",
+  "start": 53.469,
+  "end": 53.87,
+  "line": 15
+ },
+ {
+  "text": "Bonne",
+  "start": 54.09,
+  "end": 54.29,
+  "line": 16
+ },
+ {
+  "text": "nouvelle",
+  "start": 54.31,
+  "end": 54.61,
+  "line": 16
+ },
+ {
+  "text": "pour",
+  "start": 54.65,
+  "end": 54.77,
+  "line": 16
+ },
+ {
+  "text": "lui :",
+  "start": 54.79,
+  "end": 54.91,
+  "line": 16
+ },
+ {
+  "text": "il",
+  "start": 55.03,
+  "end": 55.11,
+  "line": 16
+ },
+ {
+  "text": "réapparaît",
+  "start": 55.19,
+  "end": 55.63,
+  "line": 16
+ },
+ {
+  "text": "trois",
+  "start": 55.69,
+  "end": 55.89,
+  "line": 16
+ },
+ {
+  "text": "jours",
+  "start": 55.93,
+  "end": 56.09,
+  "line": 16
+ },
+ {
+  "text": "plus",
+  "start": 56.11,
+  "end": 56.23,
+  "line": 16
+ },
+ {
+  "text": "tard.",
+  "start": 56.25,
+  "end": 56.53,
+  "line": 16
+ },
+ {
+  "text": "Mauvaise",
+  "start": 56.71,
+  "end": 57.05,
+  "line": 16
+ },
+ {
+  "text": "nouvelle :",
+  "start": 57.07,
+  "end": 57.431,
+  "line": 16
+ },
+ {
+  "text": "il",
+  "start": 57.551,
+  "end": 57.631,
+  "line": 16
+ },
+ {
+  "text": "doit",
+  "start": 57.671,
+  "end": 57.831,
+  "line": 16
+ },
+ {
+  "text": "signer",
+  "start": 57.891,
+  "end": 58.151,
+  "line": 16
+ },
+ {
+  "text": "la",
+  "start": 58.171,
+  "end": 58.231,
+  "line": 16
+ },
+ {
+  "text": "paix.",
+  "start": 58.331,
+  "end": 58.511,
+  "line": 16
+ },
+ {
+  "text": "Et",
+  "start": 58.731,
+  "end": 58.791,
+  "line": 17
+ },
+ {
+  "text": "la",
+  "start": 58.831,
+  "end": 58.891,
+  "line": 17
+ },
+ {
+  "text": "fameuse",
+  "start": 58.951,
+  "end": 59.271,
+  "line": 17
+ },
+ {
+  "text": "Compagnie",
+  "start": 59.311,
+  "end": 59.731,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 59.751,
+  "end": 59.811,
+  "line": 17
+ },
+ {
+  "text": "la",
+  "start": 59.851,
+  "end": 59.911,
+  "line": 17
+ },
+ {
+  "text": "Mort,",
+  "start": 60.011,
+  "end": 60.291,
+  "line": 17
+ },
+ {
+  "text": "jurée",
+  "start": 60.371,
+  "end": 60.631,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 60.651,
+  "end": 60.711,
+  "line": 17
+ },
+ {
+  "text": "mourir",
+  "start": 60.751,
+  "end": 60.991,
+  "line": 17
+ },
+ {
+  "text": "pour",
+  "start": 61.051,
+  "end": 61.151,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 61.171,
+  "end": 61.231,
+  "line": 17
+ },
+ {
+  "text": "chariot ?",
+  "start": 61.271,
+  "end": 61.632,
+  "line": 17
+ },
+ {
+  "text": "Une",
+  "start": 61.812,
+  "end": 61.932,
+  "line": 17
+ },
+ {
+  "text": "légende",
+  "start": 61.952,
+  "end": 62.292,
+  "line": 17
+ },
+ {
+  "text": "écrite",
+  "start": 62.312,
+  "end": 62.592,
+  "line": 17
+ },
+ {
+  "text": "cent",
+  "start": 62.632,
+  "end": 62.752,
+  "line": 17
+ },
+ {
+  "text": "cinquante",
+  "start": 62.792,
+  "end": 63.072,
+  "line": 17
+ },
+ {
+  "text": "ans",
+  "start": 63.112,
+  "end": 63.212,
+  "line": 17
+ },
+ {
+  "text": "plus",
+  "start": 63.212,
+  "end": 63.332,
+  "line": 17
+ },
+ {
+  "text": "tard.",
+  "start": 63.352,
+  "end": 63.612,
+  "line": 17
+ },
+ {
+  "text": "Aujourd'hui,",
+  "start": 63.832,
+  "end": 64.292,
+  "line": 18
+ },
+ {
+  "text": "Legnano",
+  "start": 64.412,
+  "end": 64.832,
+  "line": 18
+ },
+ {
+  "text": "est",
+  "start": 64.912,
+  "end": 64.972,
+  "line": 18
+ },
+ {
+  "text": "la",
+  "start": 65.012,
+  "end": 65.053,
+  "line": 18
+ },
+ {
+  "text": "seule",
+  "start": 65.213,
+  "end": 65.433,
+  "line": 18
+ },
+ {
+  "text": "ville,",
+  "start": 65.453,
+  "end": 65.733,
+  "line": 18
+ },
+ {
+  "text": "avec",
+  "start": 65.853,
+  "end": 66.053,
+  "line": 18
+ },
+ {
+  "text": "Rome,",
+  "start": 66.173,
+  "end": 66.473,
+  "line": 18
+ },
+ {
+  "text": "citée",
+  "start": 66.593,
+  "end": 66.893,
+  "line": 18
+ },
+ {
+  "text": "dans",
+  "start": 66.913,
+  "end": 67.033,
+  "line": 18
+ },
+ {
+  "text": "l'hymne",
+  "start": 67.073,
+  "end": 67.333,
+  "line": 18
+ },
+ {
+  "text": "italien.",
+  "start": 67.393,
+  "end": 67.813,
+  "line": 18
+ },
+ {
+  "text": "Grâce",
+  "start": 68.033,
+  "end": 68.333,
+  "line": 19
+ },
+ {
+  "text": "à",
+  "start": 68.373,
+  "end": 68.413,
+  "line": 19
+ },
+ {
+  "text": "une",
+  "start": 68.433,
+  "end": 68.533,
+  "line": 19
+ },
+ {
+  "text": "charrette",
+  "start": 68.553,
+  "end": 68.933,
+  "line": 19
+ },
+ {
+  "text": "qui",
+  "start": 68.954,
+  "end": 69.034,
+  "line": 19
+ },
+ {
+  "text": "n'a",
+  "start": 69.094,
+  "end": 69.174,
+  "line": 19
+ },
+ {
+  "text": "jamais",
+  "start": 69.274,
+  "end": 69.554,
+  "line": 19
+ },
+ {
+  "text": "donné",
+  "start": 69.574,
+  "end": 69.754,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 69.834,
+  "end": 69.914,
+  "line": 19
+ },
+ {
+  "text": "seul",
+  "start": 69.974,
+  "end": 70.114,
+  "line": 19
+ },
+ {
+  "text": "coup.",
+  "start": 70.174,
+  "end": 70.334,
+  "line": 19
+ }
+]

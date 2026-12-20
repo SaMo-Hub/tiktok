@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "La fissure grandissait. Et toute la ville regardait en l'air.",
+  "debut": 0.25,
+  "fin": 2.718
+ },
+ {
+  "ligne": 1,
+  "qui": "mere",
+  "texte": "En mille cinq cent vingt-six, il n'y avait pas de mur.",
+  "debut": 3.398,
+  "fin": 5.322
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Une seule ville. Les gens de l'eau et les gens du sable se rendaient visite. Main dans la main.",
+  "debut": 6.002,
+  "fin": 9.412
+ },
+ {
+  "ligne": 3,
+  "qui": "mere",
+  "texte": "Une fille de la mer et un garçon du sable se sont aimés. Anaïs et Martin.",
+  "debut": 9.892,
+  "fin": 13.592
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "A plus M. Le cœur sur le rocher.",
+  "debut": 14.172,
+  "fin": 15.552
+ },
+ {
+  "ligne": 5,
+  "qui": "mere",
+  "texte": "Leurs familles ne voulaient pas. Devant toute la ville, on les a forcés à se lâcher la main.",
+  "debut": 16.232,
+  "fin": 20.029
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "À la seconde où leurs doigts se sont séparés, l'eau s'est dressée. Plus haut que les nuages.",
+  "debut": 20.509,
+  "fin": 24.058
+ },
+ {
+  "ligne": 7,
+  "qui": "nina",
+  "texte": "Alors le mur… c'est leur chagrin ?",
+  "debut": 24.938,
+  "fin": 26.678
+ },
+ {
+  "ligne": 8,
+  "qui": "mere",
+  "texte": "Cinq cents ans de chagrin. Et cette nuit, vous l'avez réveillé.",
+  "debut": 27.258,
+  "fin": 29.943
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le maire a crié : « Bouchez la fissure ! » Ses ouvriers ont lancé des sacs de sable. Dans l'eau. Ils sont remontés en flottant.",
+  "debut": 30.723,
+  "fin": 36.288
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Une goutte est tombée. Grosse comme un bus.",
+  "debut": 36.718,
+  "fin": 38.39
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Sur la voiture du maire.",
+  "debut": 38.97,
+  "fin": 39.809
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Alors papi a sorti un collier de sa chemise. Un demi-coquillage. Avec un M gravé dessus.",
+  "debut": 40.489,
+  "fin": 44.415
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Papi a murmuré que Martin, c'était son arrière-arrière… très arrière-grand-père. Que dans la famille, on se racontait l'histoire. Mais que plus personne n'y croyait.",
+  "debut": 44.995,
+  "fin": 51.594
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "De l'autre côté, la mère de Nina a ouvert la main. L'autre moitié. Avec un A.",
+  "debut": 52.274,
+  "fin": 55.724
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "On les avait séparés devant tout le monde. Alors il fallait faire l'inverse. Devant tout le monde.",
+  "debut": 56.504,
+  "fin": 59.825
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "J'ai passé ma main à travers le mur. Nina l'a prise. Et toute la ville nous regardait.",
+  "debut": 60.505,
+  "fin": 64.331
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Papi a posé sa main à côté de la mienne. La mère de Nina, en face.",
+  "debut": 65.611,
+  "fin": 68.619
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Puis le boulanger. Les pompiers de l'eau. Le homard.",
+  "debut": 69.099,
+  "fin": 71.365
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Le maire est resté derrière ses barrières. Il a regardé sa voiture. Et il a posé un doigt. Un seul.",
+  "debut": 71.845,
+  "fin": 76.142
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "La fissure s'est refermée. Et le mur ne s'est pas écroulé. Il s'est ouvert. Comme une porte.",
+  "debut": 77.022,
+  "fin": 80.536
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Depuis, dans cette ville, il y a une porte dans le mur. Elle ne s'ouvre que pour deux mains.",
+  "debut": 81.816,
+  "fin": 85.557
+ },
+ {
+  "ligne": 22,
+  "qui": "nina",
+  "texte": "Tu viens ?",
+  "debut": 86.137,
+  "fin": 86.51
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Ce matin, sur le rocher, sous le cœur de mille cinq cent vingt-six, il y avait un nouveau cœur. L plus N.",
+  "debut": 87.49,
+  "fin": 91.87
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Et en dessous, une date. Une date qui n'est pas encore arrivée.",
+  "debut": 92.55,
+  "fin": 95.019
+ }
+]

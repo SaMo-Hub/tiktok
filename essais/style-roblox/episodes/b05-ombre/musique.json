@@ -1,0 +1,23 @@
+{"duree_s": 67.2, "tonalite": "ré mineur", "tempo": 104, "graine": 505, "sous_voix_lu": 17, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 15.9, "ambiance": "comique", "instrument": "fifre"},
+  {"debut_s": 15.9, "fin_s": 23.3, "ambiance": "comique"},
+  {"debut_s": 23.3, "fin_s": 32.0, "ambiance": "mystere"},
+  {"debut_s": 32.0, "fin_s": 39.6, "ambiance": "tension"},
+  {"debut_s": 39.6, "fin_s": 46.7, "ambiance": "revers"},
+  {"debut_s": 47.4, "fin_s": 54.9, "ambiance": "revelation", "cale": false},
+  {"debut_s": 54.9, "fin_s": 63.8, "ambiance": "calme"},
+  {"debut_s": 63.8, "fin_s": 67.2, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 46.7, "type": "stop", "reprise_s": 47.4},
+  {"t_s": 47.4, "type": "stab"}
+ ],
+ "bruitages": [
+  {"t_s": 0.3, "type": "whoosh"}, {"t_s": 4.6, "type": "ding"}, {"t_s": 8.2, "type": "boing"},
+  {"t_s": 11.2, "type": "tampon"}, {"t_s": 13.6, "type": "ding"}, {"t_s": 19.6, "type": "coulisse", "variante": "descend"},
+  {"t_s": 21.0, "type": "whoosh", "sens": "droite"}, {"t_s": 25.8, "type": "pop"}, {"t_s": 34.0, "type": "impact"},
+  {"t_s": 38.5, "type": "coulisse", "variante": "descend"}, {"t_s": 39.8, "type": "whoosh"},
+  {"t_s": 43.0, "type": "foule", "variante": "murmure"}, {"t_s": 49.0, "type": "whoosh", "sens": "gauche"},
+  {"t_s": 66.2, "type": "coulisse", "variante": "descend"}
+ ]}

@@ -1,0 +1,23 @@
+{
+  "titre": "Le cadeau vide — partie 2 : L'Homme de suie",
+  "serie": "Le cadeau vide",
+  "source": "essais/style-roblox/out/t4/cv2/cadeau-vide-p2-v4.mp4",
+  "pret_a_publier": true,
+  "note": "Avancé le 20/12/2026 à la demande de Sacha : programmé dans Buffer le lun. 21/12 à 14 h (mode rappel), via la Régie. Le nom du dossier garde l'ancienne date.",
+  "publier_avant": "2026-12-25",
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 0.5
+  },
+  "texte_tiktok": "L'Homme de suie avait le même ruban que moi… Partie 2 🎁\nTu l'aurais suivi, toi ? 👇\n#anime #animation #roblox #noel #pouvoirs #histoire #fyp #pourtoi",
+  "statut": "programmée",
+  "publication": {
+    "buffer_post": "6b272ceecdca2b4c2a4f3450",
+    "prevue": "2026-12-21T14:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-23-cadeau-vide-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797729516/tiktok/anime-cube/2026-12-23-cadeau-vide-p2.mp4"
+    },
+    "statut": "programmée"
+  }
+}

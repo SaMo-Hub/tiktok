@@ -1,0 +1,26 @@
+{
+  "titre": "Le mur d'eau — partie 2",
+  "serie": "Le mur d'eau",
+  "source": "essais/style-roblox/out/t4/mureau/mur-eau-p2-v6.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Partie 2 🌊🏜️ Ils se sont touché la main… et le mur a avancé. Qu'est-ce qui s'est passé en 1526, d'après toi ? 👇 #histoire #animation #roblox #partie2",
+  "couverture": {
+    "image_s": 12.41
+  },
+  "note": "v6 validée par Sacha le 18/12/2026. Brouillon-rappel 17 h (@flagrantdelire) : Sacha ajoute le son TikTok. Texte de couverture : IL RESPIRE SOUS L'EAU.",
+  "statut": "publiée",
+  "rappel": true,
+  "publication": {
+    "buffer_post": "6b25523a968b653692b1f6ef",
+    "prevue": "2026-12-18T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-18-mur-eau-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797607984/tiktok/ville-absurde/2026-12-18-mur-eau-p2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-18T16:00:11.157Z",
+    "lien": null
+  }
+}

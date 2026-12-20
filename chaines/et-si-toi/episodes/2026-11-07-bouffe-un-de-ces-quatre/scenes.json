@@ -1,0 +1,193 @@
+{
+  "slug": "2026-11-07-bouffe-un-de-ces-quatre",
+  "title": "Et si chaque « on se fait une bouffe un de ces quatre » devenait un vrai rendez-vous ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "« On se fait une bouffe un de ces quatre ? »",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-HenriNeural",
+        "rate": "+8%",
+        "pitch": "+10Hz"
+      }
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Tu dis oui. Erreur : c'est jeudi, vingt heures.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : chaque « on se fait une bouffe » devient un vrai rendez-vous.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Date, heure, restaurant. Impossible d'annuler.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02c",
+      "shot": "toi",
+      "text": "Et toi, tu l'as dit à combien de gens ?",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Dîner numéro un : Kévin, du lycée.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "kevin",
+      "text": "Douze ans sans se voir. Tu as oublié son nom de famille.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03b",
+      "shot": "kevin",
+      "text": "Il te parle de crypto pendant trois heures.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03c",
+      "shot": "dessert",
+      "text": "Et au dessert…",
+      "pause": 0.15
+    },
+    {
+      "id": "s03d",
+      "shot": "dessert",
+      "text": "« On remet ça un de ces quatre ? »",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-HenriNeural",
+        "rate": "+8%",
+        "pitch": "+10Hz"
+      }
+    },
+    {
+      "id": "s03e",
+      "shot": "dessert",
+      "text": "Tu dis oui. Par réflexe.",
+      "pause": 0.4
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Dîner numéro deux : ton ex.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "croise",
+      "text": "Tu l'as croisée à la boulangerie. Tu as dit la phrase.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04b",
+      "shot": "ex",
+      "text": "Elle arrive… avec son nouveau copain.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04c",
+      "shot": "ex",
+      "text": "Il est drôle. Il est beau. Et c'est lui qui paie.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04d",
+      "shot": "ex",
+      "text": "Tu repars avec trois nouveaux dîners. Dont un avec lui.",
+      "pause": 0.4
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Dîner numéro trois : tu fais le malade.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "refuse",
+      "text": "« Désolé, je suis malade. » Message refusé.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05b",
+      "shot": "jambes",
+      "text": "Tu restes au lit… mais tes jambes partent toutes seules au restaurant.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05c",
+      "shot": "jambes",
+      "text": "En pyjama.",
+      "pause": 0.4
+    },
+    {
+      "id": "s06",
+      "shot": "agenda",
+      "text": "Un mois plus tard, ton agenda : quarante-sept dîners.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06b",
+      "shot": "agenda",
+      "text": "Tous les soirs, jusqu'en mars.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06c",
+      "shot": "agenda",
+      "text": "Mille deux cents euros. Et quatre kilos de plus.",
+      "pause": 0.45
+    },
+    {
+      "id": "s07",
+      "shot": "leo",
+      "text": "Mais toi, tu penses à Léo, ton meilleur pote.",
+      "pause": 0.2
+    },
+    {
+      "id": "s07b",
+      "shot": "leo",
+      "text": "Lui, tu ne lui as jamais dit la phrase.",
+      "pause": 0.25
+    },
+    {
+      "id": "s07c",
+      "shot": "leo",
+      "text": "Alors tu lui écris : « On se fait une bouffe ? »",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "reponse",
+      "text": "« Carrément ! Mon premier soir libre, c'est en juillet. »",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s08b",
+      "shot": "reponse",
+      "text": "Lui aussi l'a dit à tout le monde.",
+      "pause": 0.6
+    }
+  ]
+}

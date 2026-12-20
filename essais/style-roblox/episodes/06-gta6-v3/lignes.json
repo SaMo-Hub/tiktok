@@ -1,0 +1,303 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, tout le monde joue à GTA six. Sauf moi.",
+  "debut": 0.25,
+  "fin": 2.795
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ce matin, personne n'est allé travailler.",
+  "debut": 2.875,
+  "fin": 4.468
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le maire a marié deux personnes. Manette à la main.",
+  "debut": 4.548,
+  "fin": 6.6
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le prof a mis toute la classe en pause.",
+  "debut": 6.68,
+  "fin": 7.928
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Même papi. Cent quatre ans. Trois manettes cassées.",
+  "debut": 8.008,
+  "fin": 10.31
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Eux, ils jouent pour les missions.",
+  "debut": 10.59,
+  "fin": 11.678
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, je joue pour une seule petite icône sur la carte.",
+  "debut": 11.758,
+  "fin": 13.649
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Le talon rose.",
+  "debut": 13.729,
+  "fin": 14.386
+ },
+ {
+  "ligne": 8,
+  "qui": "mere",
+  "texte": "C'est quoi, ça ?",
+  "debut": 15.066,
+  "fin": 16.169
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le magasin de chaussures, maman.",
+  "debut": 16.749,
+  "fin": 18.107
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Essai numéro un. J'ai volé une voiture.",
+  "debut": 18.687,
+  "fin": 20.449
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Flashé à deux kilomètres-heure au-dessus de la limite.",
+  "debut": 20.529,
+  "fin": 22.458
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Le radar, c'était le maire.",
+  "debut": 22.738,
+  "fin": 23.942
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Caché dans une poubelle.",
+  "debut": 24.322,
+  "fin": 25.162
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Essai numéro deux. J'ai couru.",
+  "debut": 25.742,
+  "fin": 27.249
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Le prof de maths m'a rattrapé.",
+  "debut": 27.329,
+  "fin": 28.43
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Pour me rendre ma copie.",
+  "debut": 28.71,
+  "fin": 29.477
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Zéro.",
+  "debut": 29.907,
+  "fin": 30.366
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Essai numéro trois. J'ai pris un hélicoptère.",
+  "debut": 30.946,
+  "fin": 32.924
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Une roquette, depuis le toit.",
+  "debut": 33.204,
+  "fin": 34.431
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Papi. Cent quatre ans. Ancien militaire.",
+  "debut": 34.811,
+  "fin": 36.975
+ },
+ {
+  "ligne": 21,
+  "qui": "papi",
+  "texte": "J'ai attendu ce jeu treize ans, petit.",
+  "debut": 37.255,
+  "fin": 39.401
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Essai numéro quatre. Déguisé en buisson.",
+  "debut": 39.981,
+  "fin": 41.966
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Le jardinier m'a taillé.",
+  "debut": 42.246,
+  "fin": 43.11
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Le jardinier, c'était encore le maire.",
+  "debut": 43.49,
+  "fin": 44.944
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Essai numéro cinq. Mon voisin m'a filmé en direct.",
+  "debut": 45.524,
+  "fin": 47.81
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Le tchat a écrit :",
+  "debut": 47.89,
+  "fin": 48.574
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "« Le magasin de chaussures. Mais oui. »",
+  "debut": 48.854,
+  "fin": 50.403
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Essai numéro six. J'ai fait le truc le plus fou de tout GTA.",
+  "debut": 50.983,
+  "fin": 53.426
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "J'ai attendu le bus.",
+  "debut": 53.806,
+  "fin": 54.617
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Le chauffeur, c'était le maire. Il ne m'a même pas regardé.",
+  "debut": 55.097,
+  "fin": 57.536
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "La porte était là. Rose. Elle brillait.",
+  "debut": 58.016,
+  "fin": 60.1
+ },
+ {
+  "ligne": 32,
+  "qui": "narr",
+  "texte": "Et là, je les ai vus. Le maire. Le prof. Papi. Même maman.",
+  "debut": 60.18,
+  "fin": 63.487
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Tous en train de courir vers la même porte.",
+  "debut": 63.567,
+  "fin": 65.002
+ },
+ {
+  "ligne": 34,
+  "qui": "narr",
+  "texte": "Ils ne voulaient pas m'arrêter. Ils faisaient la course.",
+  "debut": 65.082,
+  "fin": 66.942
+ },
+ {
+  "ligne": 35,
+  "qui": "narr",
+  "texte": "Alors j'ai foncé.",
+  "debut": 67.222,
+  "fin": 67.955
+ },
+ {
+  "ligne": 36,
+  "qui": "narr",
+  "texte": "Hush. Hush. Hush.",
+  "debut": 68.135,
+  "fin": 69.86
+ },
+ {
+  "ligne": 37,
+  "qui": "narr",
+  "texte": "J'ai poussé la porte le premier.",
+  "debut": 70.24,
+  "fin": 71.283
+ },
+ {
+  "ligne": 38,
+  "qui": "narr",
+  "texte": "Papi était déjà au premier rang.",
+  "debut": 71.863,
+  "fin": 72.988
+ },
+ {
+  "ligne": 39,
+  "qui": "papi",
+  "texte": "Trop lent, petit.",
+  "debut": 73.368,
+  "fin": 74.416
+ },
+ {
+  "ligne": 40,
+  "qui": "narr",
+  "texte": "Maman est arrivée deuxième. Elle m'a regardé.",
+  "debut": 74.996,
+  "fin": 77.045
+ },
+ {
+  "ligne": 41,
+  "qui": "mere",
+  "texte": "C'est quoi, ça ?",
+  "debut": 77.525,
+  "fin": 78.627
+ },
+ {
+  "ligne": 42,
+  "qui": "narr",
+  "texte": "Le magasin de chaussures, maman.",
+  "debut": 79.207,
+  "fin": 80.565
+ }
+]

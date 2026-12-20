@@ -1,0 +1,1706 @@
+[
+ {
+  "text": "Kenji",
+  "start": 0.2,
+  "end": 0.5,
+  "line": 0
+ },
+ {
+  "text": "vient",
+  "start": 0.56,
+  "end": 0.72,
+  "line": 0
+ },
+ {
+  "text": "de",
+  "start": 0.76,
+  "end": 0.8,
+  "line": 0
+ },
+ {
+  "text": "gagner",
+  "start": 0.86,
+  "end": 1.14,
+  "line": 0
+ },
+ {
+  "text": "des",
+  "start": 1.18,
+  "end": 1.26,
+  "line": 0
+ },
+ {
+  "text": "milliers",
+  "start": 1.28,
+  "end": 1.58,
+  "line": 0
+ },
+ {
+  "text": "de",
+  "start": 1.58,
+  "end": 1.64,
+  "line": 0
+ },
+ {
+  "text": "billes",
+  "start": 1.7,
+  "end": 1.88,
+  "line": 0
+ },
+ {
+  "text": "au",
+  "start": 1.9,
+  "end": 1.94,
+  "line": 0
+ },
+ {
+  "text": "pachinko…",
+  "start": 2.0,
+  "end": 2.48,
+  "line": 0
+ },
+ {
+  "text": "mais",
+  "start": 2.88,
+  "end": 3.0,
+  "line": 0
+ },
+ {
+  "text": "la",
+  "start": 3.02,
+  "end": 3.06,
+  "line": 0
+ },
+ {
+  "text": "salle",
+  "start": 3.16,
+  "end": 3.341,
+  "line": 0
+ },
+ {
+  "text": "n'a",
+  "start": 3.341,
+  "end": 3.441,
+  "line": 0
+ },
+ {
+  "text": "pas",
+  "start": 3.501,
+  "end": 3.621,
+  "line": 0
+ },
+ {
+  "text": "le",
+  "start": 3.641,
+  "end": 3.681,
+  "line": 0
+ },
+ {
+  "text": "droit",
+  "start": 3.741,
+  "end": 3.941,
+  "line": 0
+ },
+ {
+  "text": "de",
+  "start": 3.961,
+  "end": 4.041,
+  "line": 0
+ },
+ {
+  "text": "lui",
+  "start": 4.061,
+  "end": 4.161,
+  "line": 0
+ },
+ {
+  "text": "donner",
+  "start": 4.201,
+  "end": 4.441,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 4.481,
+  "end": 4.541,
+  "line": 0
+ },
+ {
+  "text": "seul",
+  "start": 4.601,
+  "end": 4.761,
+  "line": 0
+ },
+ {
+  "text": "yen.",
+  "start": 4.801,
+  "end": 5.001,
+  "line": 0
+ },
+ {
+  "text": "Au",
+  "start": 5.401,
+  "end": 5.461,
+  "line": 1
+ },
+ {
+  "text": "Japon,",
+  "start": 5.501,
+  "end": 5.841,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 6.141,
+  "end": 6.241,
+  "line": 1
+ },
+ {
+  "text": "jeux",
+  "start": 6.281,
+  "end": 6.421,
+  "line": 1
+ },
+ {
+  "text": "d'argent",
+  "start": 6.421,
+  "end": 6.761,
+  "line": 1
+ },
+ {
+  "text": "sont",
+  "start": 6.801,
+  "end": 6.941,
+  "line": 1
+ },
+ {
+  "text": "interdits,",
+  "start": 7.001,
+  "end": 7.421,
+  "line": 1
+ },
+ {
+  "text": "sauf",
+  "start": 7.761,
+  "end": 7.921,
+  "line": 1
+ },
+ {
+  "text": "quelques",
+  "start": 8.001,
+  "end": 8.281,
+  "line": 1
+ },
+ {
+  "text": "paris",
+  "start": 8.321,
+  "end": 8.582,
+  "line": 1
+ },
+ {
+  "text": "tenus",
+  "start": 8.602,
+  "end": 8.862,
+  "line": 1
+ },
+ {
+  "text": "par",
+  "start": 8.862,
+  "end": 8.982,
+  "line": 1
+ },
+ {
+  "text": "l'État,",
+  "start": 9.002,
+  "end": 9.342,
+  "line": 1
+ },
+ {
+  "text": "comme",
+  "start": 9.682,
+  "end": 9.862,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 9.882,
+  "end": 9.982,
+  "line": 1
+ },
+ {
+  "text": "courses",
+  "start": 10.002,
+  "end": 10.282,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 10.282,
+  "end": 10.342,
+  "line": 1
+ },
+ {
+  "text": "chevaux",
+  "start": 10.422,
+  "end": 10.702,
+  "line": 1
+ },
+ {
+  "text": "ou",
+  "start": 10.722,
+  "end": 10.762,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 10.782,
+  "end": 10.822,
+  "line": 1
+ },
+ {
+  "text": "loterie.",
+  "start": 10.862,
+  "end": 11.182,
+  "line": 1
+ },
+ {
+  "text": "Le",
+  "start": 11.582,
+  "end": 11.662,
+  "line": 2
+ },
+ {
+  "text": "pachinko,",
+  "start": 11.742,
+  "end": 12.202,
+  "line": 2
+ },
+ {
+  "text": "lui,",
+  "start": 12.502,
+  "end": 12.622,
+  "line": 2
+ },
+ {
+  "text": "n'est",
+  "start": 12.922,
+  "end": 13.062,
+  "line": 2
+ },
+ {
+  "text": "officiellement",
+  "start": 13.082,
+  "end": 13.622,
+  "line": 2
+ },
+ {
+  "text": "pas",
+  "start": 13.662,
+  "end": 13.802,
+  "line": 2
+ },
+ {
+  "text": "un",
+  "start": 13.863,
+  "end": 13.923,
+  "line": 2
+ },
+ {
+  "text": "jeu",
+  "start": 13.963,
+  "end": 14.063,
+  "line": 2
+ },
+ {
+  "text": "d'argent.",
+  "start": 14.103,
+  "end": 14.443,
+  "line": 2
+ },
+ {
+  "text": "C'est",
+  "start": 14.793,
+  "end": 14.953,
+  "line": 2
+ },
+ {
+  "text": "un",
+  "start": 14.993,
+  "end": 15.073,
+  "line": 2
+ },
+ {
+  "text": "simple",
+  "start": 15.133,
+  "end": 15.393,
+  "line": 2
+ },
+ {
+  "text": "divertissement.",
+  "start": 15.433,
+  "end": 16.113,
+  "line": 2
+ },
+ {
+  "text": "Alors",
+  "start": 16.513,
+  "end": 16.753,
+  "line": 3
+ },
+ {
+  "text": "Kenji",
+  "start": 16.793,
+  "end": 17.053,
+  "line": 3
+ },
+ {
+  "text": "apporte",
+  "start": 17.133,
+  "end": 17.433,
+  "line": 3
+ },
+ {
+  "text": "ses",
+  "start": 17.473,
+  "end": 17.573,
+  "line": 3
+ },
+ {
+  "text": "billes",
+  "start": 17.593,
+  "end": 17.773,
+  "line": 3
+ },
+ {
+  "text": "au",
+  "start": 17.793,
+  "end": 17.833,
+  "line": 3
+ },
+ {
+  "text": "comptoir…",
+  "start": 17.873,
+  "end": 18.313,
+  "line": 3
+ },
+ {
+  "text": "et",
+  "start": 18.573,
+  "end": 18.634,
+  "line": 3
+ },
+ {
+  "text": "on",
+  "start": 18.674,
+  "end": 18.734,
+  "line": 3
+ },
+ {
+  "text": "lui",
+  "start": 18.754,
+  "end": 18.854,
+  "line": 3
+ },
+ {
+  "text": "donne",
+  "start": 18.894,
+  "end": 19.054,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 19.074,
+  "end": 19.154,
+  "line": 3
+ },
+ {
+  "text": "petit",
+  "start": 19.174,
+  "end": 19.414,
+  "line": 3
+ },
+ {
+  "text": "lot",
+  "start": 19.434,
+  "end": 19.554,
+  "line": 3
+ },
+ {
+  "text": "sous",
+  "start": 19.594,
+  "end": 19.714,
+  "line": 3
+ },
+ {
+  "text": "plastique :",
+  "start": 19.754,
+  "end": 20.274,
+  "line": 3
+ },
+ {
+  "text": "une",
+  "start": 20.434,
+  "end": 20.534,
+  "line": 3
+ },
+ {
+  "text": "minuscule",
+  "start": 20.554,
+  "end": 20.974,
+  "line": 3
+ },
+ {
+  "text": "plaque",
+  "start": 21.014,
+  "end": 21.254,
+  "line": 3
+ },
+ {
+  "text": "d'or.",
+  "start": 21.274,
+  "end": 21.514,
+  "line": 3
+ },
+ {
+  "text": "Pas",
+  "start": 21.914,
+  "end": 22.034,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 22.074,
+  "end": 22.134,
+  "line": 4
+ },
+ {
+  "text": "seul",
+  "start": 22.194,
+  "end": 22.354,
+  "line": 4
+ },
+ {
+  "text": "billet.",
+  "start": 22.394,
+  "end": 22.674,
+  "line": 4
+ },
+ {
+  "text": "La",
+  "start": 23.024,
+  "end": 23.084,
+  "line": 4
+ },
+ {
+  "text": "loi",
+  "start": 23.144,
+  "end": 23.284,
+  "line": 4
+ },
+ {
+  "text": "est",
+  "start": 23.345,
+  "end": 23.425,
+  "line": 4
+ },
+ {
+  "text": "respectée.",
+  "start": 23.425,
+  "end": 23.945,
+  "line": 4
+ },
+ {
+  "text": "Puis",
+  "start": 24.345,
+  "end": 24.505,
+  "line": 5
+ },
+ {
+  "text": "Kenji",
+  "start": 24.525,
+  "end": 24.805,
+  "line": 5
+ },
+ {
+  "text": "sort,",
+  "start": 24.905,
+  "end": 25.165,
+  "line": 5
+ },
+ {
+  "text": "tourne",
+  "start": 25.485,
+  "end": 25.705,
+  "line": 5
+ },
+ {
+  "text": "au",
+  "start": 25.745,
+  "end": 25.785,
+  "line": 5
+ },
+ {
+  "text": "coin",
+  "start": 25.805,
+  "end": 25.985,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 26.025,
+  "end": 26.065,
+  "line": 5
+ },
+ {
+  "text": "la",
+  "start": 26.105,
+  "end": 26.185,
+  "line": 5
+ },
+ {
+  "text": "rue…",
+  "start": 26.225,
+  "end": 26.385,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 26.565,
+  "end": 26.645,
+  "line": 5
+ },
+ {
+  "text": "frappe",
+  "start": 26.685,
+  "end": 26.925,
+  "line": 5
+ },
+ {
+  "text": "à",
+  "start": 26.965,
+  "end": 26.985,
+  "line": 5
+ },
+ {
+  "text": "une",
+  "start": 27.025,
+  "end": 27.125,
+  "line": 5
+ },
+ {
+  "text": "petite",
+  "start": 27.145,
+  "end": 27.425,
+  "line": 5
+ },
+ {
+  "text": "fenêtre.",
+  "start": 27.445,
+  "end": 27.865,
+  "line": 5
+ },
+ {
+  "text": "Une",
+  "start": 28.265,
+  "end": 28.385,
+  "line": 6
+ },
+ {
+  "text": "main",
+  "start": 28.405,
+  "end": 28.525,
+  "line": 6
+ },
+ {
+  "text": "sort",
+  "start": 28.585,
+  "end": 28.765,
+  "line": 6
+ },
+ {
+  "text": "du",
+  "start": 28.785,
+  "end": 28.845,
+  "line": 6
+ },
+ {
+  "text": "guichet,",
+  "start": 28.885,
+  "end": 29.265,
+  "line": 6
+ },
+ {
+  "text": "prend",
+  "start": 29.565,
+  "end": 29.705,
+  "line": 6
+ },
+ {
+  "text": "la",
+  "start": 29.745,
+  "end": 29.785,
+  "line": 6
+ },
+ {
+  "text": "plaque",
+  "start": 29.845,
+  "end": 30.085,
+  "line": 6
+ },
+ {
+  "text": "d'or…",
+  "start": 30.105,
+  "end": 30.345,
+  "line": 6
+ },
+ {
+  "text": "et",
+  "start": 30.565,
+  "end": 30.625,
+  "line": 6
+ },
+ {
+  "text": "lui",
+  "start": 30.645,
+  "end": 30.745,
+  "line": 6
+ },
+ {
+  "text": "rend",
+  "start": 30.805,
+  "end": 30.925,
+  "line": 6
+ },
+ {
+  "text": "des",
+  "start": 30.965,
+  "end": 31.045,
+  "line": 6
+ },
+ {
+  "text": "billets.",
+  "start": 31.065,
+  "end": 31.365,
+  "line": 6
+ },
+ {
+  "text": "Ce",
+  "start": 31.765,
+  "end": 31.845,
+  "line": 7
+ },
+ {
+  "text": "guichet",
+  "start": 31.905,
+  "end": 32.225,
+  "line": 7
+ },
+ {
+  "text": "appartient",
+  "start": 32.265,
+  "end": 32.725,
+  "line": 7
+ },
+ {
+  "text": "à",
+  "start": 32.765,
+  "end": 32.785,
+  "line": 7
+ },
+ {
+  "text": "une",
+  "start": 32.825,
+  "end": 32.925,
+  "line": 7
+ },
+ {
+  "text": "autre",
+  "start": 32.965,
+  "end": 33.105,
+  "line": 7
+ },
+ {
+  "text": "entreprise.",
+  "start": 33.145,
+  "end": 33.706,
+  "line": 7
+ },
+ {
+  "text": "Officiellement,",
+  "start": 34.056,
+  "end": 34.656,
+  "line": 7
+ },
+ {
+  "text": "il",
+  "start": 34.976,
+  "end": 35.036,
+  "line": 7
+ },
+ {
+  "text": "n'a",
+  "start": 35.056,
+  "end": 35.136,
+  "line": 7
+ },
+ {
+  "text": "aucun",
+  "start": 35.216,
+  "end": 35.436,
+  "line": 7
+ },
+ {
+  "text": "lien",
+  "start": 35.476,
+  "end": 35.616,
+  "line": 7
+ },
+ {
+  "text": "avec",
+  "start": 35.676,
+  "end": 35.836,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 35.896,
+  "end": 35.956,
+  "line": 7
+ },
+ {
+  "text": "salle.",
+  "start": 36.056,
+  "end": 36.336,
+  "line": 7
+ },
+ {
+  "text": "Lui",
+  "start": 36.736,
+  "end": 36.836,
+  "line": 8
+ },
+ {
+  "text": "revend",
+  "start": 36.896,
+  "end": 37.116,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 37.136,
+  "end": 37.236,
+  "line": 8
+ },
+ {
+  "text": "plaques",
+  "start": 37.256,
+  "end": 37.536,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 37.536,
+  "end": 37.556,
+  "line": 8
+ },
+ {
+  "text": "un",
+  "start": 37.596,
+  "end": 37.656,
+  "line": 8
+ },
+ {
+  "text": "grossiste…",
+  "start": 37.676,
+  "end": 38.197,
+  "line": 8
+ },
+ {
+  "text": "qui",
+  "start": 38.457,
+  "end": 38.577,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 38.597,
+  "end": 38.697,
+  "line": 8
+ },
+ {
+  "text": "revend",
+  "start": 38.737,
+  "end": 38.977,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 39.017,
+  "end": 39.037,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 39.057,
+  "end": 39.117,
+  "line": 8
+ },
+ {
+  "text": "salle",
+  "start": 39.217,
+  "end": 39.417,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 39.437,
+  "end": 39.497,
+  "line": 8
+ },
+ {
+  "text": "pachinko.",
+  "start": 39.557,
+  "end": 40.017,
+  "line": 8
+ },
+ {
+  "text": "Et",
+  "start": 40.367,
+  "end": 40.447,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 40.487,
+  "end": 40.527,
+  "line": 8
+ },
+ {
+  "text": "boucle",
+  "start": 40.587,
+  "end": 40.847,
+  "line": 8
+ },
+ {
+  "text": "recommence.",
+  "start": 40.907,
+  "end": 41.567,
+  "line": 8
+ },
+ {
+  "text": "Trois",
+  "start": 41.967,
+  "end": 42.187,
+  "line": 9
+ },
+ {
+  "text": "commerces",
+  "start": 42.207,
+  "end": 42.567,
+  "line": 9
+ },
+ {
+  "text": "séparés,",
+  "start": 42.587,
+  "end": 43.048,
+  "line": 9
+ },
+ {
+  "text": "et",
+  "start": 43.388,
+  "end": 43.448,
+  "line": 9
+ },
+ {
+  "text": "aucun",
+  "start": 43.508,
+  "end": 43.728,
+  "line": 9
+ },
+ {
+  "text": "ne",
+  "start": 43.768,
+  "end": 43.828,
+  "line": 9
+ },
+ {
+  "text": "rachète",
+  "start": 43.868,
+  "end": 44.188,
+  "line": 9
+ },
+ {
+  "text": "ses",
+  "start": 44.228,
+  "end": 44.328,
+  "line": 9
+ },
+ {
+  "text": "propres",
+  "start": 44.348,
+  "end": 44.648,
+  "line": 9
+ },
+ {
+  "text": "lots :",
+  "start": 44.668,
+  "end": 44.848,
+  "line": 9
+ },
+ {
+  "text": "c'est",
+  "start": 45.068,
+  "end": 45.228,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 45.228,
+  "end": 45.308,
+  "line": 9
+ },
+ {
+  "text": "« système",
+  "start": 45.628,
+  "end": 46.008,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 46.028,
+  "end": 46.128,
+  "line": 9
+ },
+ {
+  "text": "trois",
+  "start": 46.148,
+  "end": 46.328,
+  "line": 9
+ },
+ {
+  "text": "boutiques ».",
+  "start": 46.348,
+  "end": 46.828,
+  "line": 9
+ },
+ {
+  "text": "Et",
+  "start": 47.228,
+  "end": 47.288,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 47.328,
+  "end": 47.388,
+  "line": 10
+ },
+ {
+  "text": "plus",
+  "start": 47.448,
+  "end": 47.608,
+  "line": 10
+ },
+ {
+  "text": "fou,",
+  "start": 47.668,
+  "end": 47.828,
+  "line": 10
+ },
+ {
+  "text": "c'est",
+  "start": 48.128,
+  "end": 48.268,
+  "line": 10
+ },
+ {
+  "text": "qui",
+  "start": 48.268,
+  "end": 48.388,
+  "line": 10
+ },
+ {
+  "text": "l'a",
+  "start": 48.408,
+  "end": 48.488,
+  "line": 10
+ },
+ {
+  "text": "inventé.",
+  "start": 48.548,
+  "end": 48.908,
+  "line": 10
+ },
+ {
+  "text": "Après",
+  "start": 49.308,
+  "end": 49.548,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 49.568,
+  "end": 49.628,
+  "line": 11
+ },
+ {
+  "text": "guerre,",
+  "start": 49.688,
+  "end": 49.988,
+  "line": 11
+ },
+ {
+  "text": "des",
+  "start": 50.308,
+  "end": 50.408,
+  "line": 11
+ },
+ {
+  "text": "yakuzas",
+  "start": 50.428,
+  "end": 50.868,
+  "line": 11
+ },
+ {
+  "text": "mettent",
+  "start": 50.888,
+  "end": 51.108,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 51.128,
+  "end": 51.168,
+  "line": 11
+ },
+ {
+  "text": "main",
+  "start": 51.228,
+  "end": 51.348,
+  "line": 11
+ },
+ {
+  "text": "sur",
+  "start": 51.408,
+  "end": 51.528,
+  "line": 11
+ },
+ {
+  "text": "le",
+  "start": 51.548,
+  "end": 51.608,
+  "line": 11
+ },
+ {
+  "text": "rachat",
+  "start": 51.648,
+  "end": 51.948,
+  "line": 11
+ },
+ {
+  "text": "des",
+  "start": 51.968,
+  "end": 52.068,
+  "line": 11
+ },
+ {
+  "text": "lots",
+  "start": 52.068,
+  "end": 52.228,
+  "line": 11
+ },
+ {
+  "text": "des",
+  "start": 52.228,
+  "end": 52.328,
+  "line": 11
+ },
+ {
+  "text": "joueurs.",
+  "start": 52.348,
+  "end": 52.728,
+  "line": 11
+ },
+ {
+  "text": "Alors",
+  "start": 53.128,
+  "end": 53.368,
+  "line": 12
+ },
+ {
+  "text": "en",
+  "start": 53.368,
+  "end": 53.428,
+  "line": 12
+ },
+ {
+  "text": "1961,",
+  "start": 53.448,
+  "end": 54.408,
+  "line": 12
+ },
+ {
+  "text": "à",
+  "start": 54.708,
+  "end": 54.728,
+  "line": 12
+ },
+ {
+  "text": "Osaka,",
+  "start": 54.788,
+  "end": 55.168,
+  "line": 12
+ },
+ {
+  "text": "un",
+  "start": 55.468,
+  "end": 55.548,
+  "line": 12
+ },
+ {
+  "text": "ancien",
+  "start": 55.608,
+  "end": 55.888,
+  "line": 12
+ },
+ {
+  "text": "policier",
+  "start": 55.928,
+  "end": 56.348,
+  "line": 12
+ },
+ {
+  "text": "imagine",
+  "start": 56.388,
+  "end": 56.728,
+  "line": 12
+ },
+ {
+  "text": "une",
+  "start": 56.768,
+  "end": 56.848,
+  "line": 12
+ },
+ {
+  "text": "parade :",
+  "start": 56.868,
+  "end": 57.288,
+  "line": 12
+ },
+ {
+  "text": "confier",
+  "start": 57.508,
+  "end": 57.848,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 57.868,
+  "end": 57.928,
+  "line": 12
+ },
+ {
+  "text": "rachat",
+  "start": 57.968,
+  "end": 58.288,
+  "line": 12
+ },
+ {
+  "text": "à",
+  "start": 58.328,
+  "end": 58.348,
+  "line": 12
+ },
+ {
+  "text": "une",
+  "start": 58.388,
+  "end": 58.488,
+  "line": 12
+ },
+ {
+  "text": "association",
+  "start": 58.508,
+  "end": 59.029,
+  "line": 12
+ },
+ {
+  "text": "de",
+  "start": 59.069,
+  "end": 59.129,
+  "line": 12
+ },
+ {
+  "text": "veuves",
+  "start": 59.189,
+  "end": 59.389,
+  "line": 12
+ },
+ {
+  "text": "et",
+  "start": 59.389,
+  "end": 59.449,
+  "line": 12
+ },
+ {
+  "text": "de",
+  "start": 59.469,
+  "end": 59.509,
+  "line": 12
+ },
+ {
+  "text": "personnes",
+  "start": 59.569,
+  "end": 59.949,
+  "line": 12
+ },
+ {
+  "text": "handicapées.",
+  "start": 59.949,
+  "end": 60.509,
+  "line": 12
+ },
+ {
+  "text": "Les",
+  "start": 60.909,
+  "end": 61.009,
+  "line": 13
+ },
+ {
+  "text": "yakuzas",
+  "start": 61.009,
+  "end": 61.449,
+  "line": 13
+ },
+ {
+  "text": "perdent",
+  "start": 61.469,
+  "end": 61.729,
+  "line": 13
+ },
+ {
+  "text": "leur",
+  "start": 61.729,
+  "end": 61.829,
+  "line": 13
+ },
+ {
+  "text": "commerce…",
+  "start": 61.869,
+  "end": 62.369,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 62.569,
+  "end": 62.629,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 62.669,
+  "end": 62.709,
+  "line": 13
+ },
+ {
+  "text": "méthode",
+  "start": 62.749,
+  "end": 63.049,
+  "line": 13
+ },
+ {
+  "text": "d'Osaka",
+  "start": 63.069,
+  "end": 63.449,
+  "line": 13
+ },
+ {
+  "text": "s'étend",
+  "start": 63.549,
+  "end": 63.849,
+  "line": 13
+ },
+ {
+  "text": "à",
+  "start": 63.889,
+  "end": 63.909,
+  "line": 13
+ },
+ {
+  "text": "tout",
+  "start": 63.989,
+  "end": 64.129,
+  "line": 13
+ },
+ {
+  "text": "le",
+  "start": 64.129,
+  "end": 64.189,
+  "line": 13
+ },
+ {
+  "text": "Japon.",
+  "start": 64.229,
+  "end": 64.55,
+  "line": 13
+ },
+ {
+  "text": "En",
+  "start": 64.95,
+  "end": 65.03,
+  "line": 14
+ },
+ {
+  "text": "2015,",
+  "start": 65.09,
+  "end": 65.75,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 66.09,
+  "end": 66.17,
+  "line": 14
+ },
+ {
+  "text": "gouvernement",
+  "start": 66.21,
+  "end": 66.69,
+  "line": 14
+ },
+ {
+  "text": "l'écrit",
+  "start": 66.69,
+  "end": 67.01,
+  "line": 14
+ },
+ {
+  "text": "même",
+  "start": 67.05,
+  "end": 67.19,
+  "line": 14
+ },
+ {
+  "text": "noir",
+  "start": 67.23,
+  "end": 67.41,
+  "line": 14
+ },
+ {
+  "text": "sur",
+  "start": 67.47,
+  "end": 67.59,
+  "line": 14
+ },
+ {
+  "text": "blanc :",
+  "start": 67.63,
+  "end": 67.89,
+  "line": 14
+ },
+ {
+  "text": "qu'une",
+  "start": 68.09,
+  "end": 68.29,
+  "line": 14
+ },
+ {
+  "text": "autre",
+  "start": 68.31,
+  "end": 68.47,
+  "line": 14
+ },
+ {
+  "text": "entreprise",
+  "start": 68.51,
+  "end": 68.95,
+  "line": 14
+ },
+ {
+  "text": "rachète",
+  "start": 68.99,
+  "end": 69.33,
+  "line": 14
+ },
+ {
+  "text": "ces",
+  "start": 69.37,
+  "end": 69.47,
+  "line": 14
+ },
+ {
+  "text": "lots",
+  "start": 69.49,
+  "end": 69.61,
+  "line": 14
+ },
+ {
+  "text": "n'est",
+  "start": 69.61,
+  "end": 69.75,
+  "line": 14
+ },
+ {
+  "text": "pas,",
+  "start": 69.771,
+  "end": 69.951,
+  "line": 14
+ },
+ {
+  "text": "en",
+  "start": 70.231,
+  "end": 70.311,
+  "line": 14
+ },
+ {
+  "text": "soi,",
+  "start": 70.351,
+  "end": 70.531,
+  "line": 14
+ },
+ {
+  "text": "illégal.",
+  "start": 70.831,
+  "end": 71.251,
+  "line": 14
+ },
+ {
+  "text": "Et",
+  "start": 71.651,
+  "end": 71.731,
+  "line": 15
+ },
+ {
+  "text": "en",
+  "start": 71.771,
+  "end": 71.831,
+  "line": 15
+ },
+ {
+  "text": "2014,",
+  "start": 71.851,
+  "end": 72.651,
+  "line": 15
+ },
+ {
+  "text": "selon",
+  "start": 72.951,
+  "end": 73.151,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 73.191,
+  "end": 73.251,
+  "line": 15
+ },
+ {
+  "text": "presse",
+  "start": 73.311,
+  "end": 73.551,
+  "line": 15
+ },
+ {
+  "text": "japonaise,",
+  "start": 73.571,
+  "end": 74.171,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 74.471,
+  "end": 74.551,
+  "line": 15
+ },
+ {
+  "text": "police",
+  "start": 74.631,
+  "end": 74.931,
+  "line": 15
+ },
+ {
+  "text": "nationale",
+  "start": 74.972,
+  "end": 75.392,
+  "line": 15
+ },
+ {
+  "text": "assurait…",
+  "start": 75.432,
+  "end": 75.832,
+  "line": 15
+ },
+ {
+  "text": "ne",
+  "start": 76.112,
+  "end": 76.192,
+  "line": 15
+ },
+ {
+  "text": "rien",
+  "start": 76.252,
+  "end": 76.432,
+  "line": 15
+ },
+ {
+  "text": "savoir",
+  "start": 76.492,
+  "end": 76.752,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 76.792,
+  "end": 76.852,
+  "line": 15
+ },
+ {
+  "text": "ces",
+  "start": 76.912,
+  "end": 77.052,
+  "line": 15
+ },
+ {
+  "text": "échanges.",
+  "start": 77.112,
+  "end": 77.612,
+  "line": 15
+ },
+ {
+  "text": "Alors",
+  "start": 78.012,
+  "end": 78.252,
+  "line": 16
+ },
+ {
+  "text": "si",
+  "start": 78.292,
+  "end": 78.372,
+  "line": 16
+ },
+ {
+  "text": "un",
+  "start": 78.432,
+  "end": 78.512,
+  "line": 16
+ },
+ {
+  "text": "jour,",
+  "start": 78.552,
+  "end": 78.792,
+  "line": 16
+ },
+ {
+  "text": "au",
+  "start": 79.092,
+  "end": 79.152,
+  "line": 16
+ },
+ {
+  "text": "Japon,",
+  "start": 79.192,
+  "end": 79.532,
+  "line": 16
+ },
+ {
+  "text": "tu",
+  "start": 79.832,
+  "end": 79.932,
+  "line": 16
+ },
+ {
+  "text": "vois",
+  "start": 79.992,
+  "end": 80.152,
+  "line": 16
+ },
+ {
+  "text": "une",
+  "start": 80.152,
+  "end": 80.272,
+  "line": 16
+ },
+ {
+  "text": "petite",
+  "start": 80.292,
+  "end": 80.573,
+  "line": 16
+ },
+ {
+  "text": "fenêtre",
+  "start": 80.593,
+  "end": 80.933,
+  "line": 16
+ },
+ {
+  "text": "juste",
+  "start": 80.993,
+  "end": 81.253,
+  "line": 16
+ },
+ {
+  "text": "à",
+  "start": 81.313,
+  "end": 81.333,
+  "line": 16
+ },
+ {
+  "text": "côté",
+  "start": 81.373,
+  "end": 81.613,
+  "line": 16
+ },
+ {
+  "text": "d'une",
+  "start": 81.653,
+  "end": 81.813,
+  "line": 16
+ },
+ {
+  "text": "salle",
+  "start": 81.833,
+  "end": 82.033,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 82.053,
+  "end": 82.113,
+  "line": 16
+ },
+ {
+  "text": "pachinko…",
+  "start": 82.173,
+  "end": 82.653,
+  "line": 16
+ },
+ {
+  "text": "tu",
+  "start": 82.993,
+  "end": 83.093,
+  "line": 16
+ },
+ {
+  "text": "sais",
+  "start": 83.173,
+  "end": 83.313,
+  "line": 16
+ },
+ {
+  "text": "où",
+  "start": 83.333,
+  "end": 83.373,
+  "line": 16
+ },
+ {
+  "text": "va",
+  "start": 83.393,
+  "end": 83.473,
+  "line": 16
+ },
+ {
+  "text": "Kenji.",
+  "start": 83.533,
+  "end": 83.853,
+  "line": 16
+ }
+]

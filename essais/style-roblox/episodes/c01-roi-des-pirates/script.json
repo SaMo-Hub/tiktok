@@ -1,0 +1,295 @@
+{
+ "titre": "Dans mon monde, pour tes dix ans, la mer t'apporte un fruit.",
+ "serie": "Dans mon monde…",
+ "oeuvre": "One Piece, jamais nommée",
+ "version": "v4 (22/11/2026) : adaptation française presque mot pour mot du script de yougplat (DfVpmChgtux), à la demande de Sacha",
+ "personnages": {
+  "heros": "Luffy enfant (chapeau de paille, cicatrice sous l'œil, gilet rouge)",
+  "capitaine": "Shanks (cheveux rouges, cape noire, chemise blanche ; perd le bras gauche)",
+  "mere": "la mère, pouvoir de fumée (Smoker)",
+  "facteur": "le facteur en morceaux volants (Baggy : nez rouge, maquillage de clown)",
+  "voisin": "le voisin au cou de girafe (Kaku : long nez carré)",
+  "sable": "l'homme de sable (Crocodile : manteau de fourrure, crochet doré, cicatrice, cigare)",
+  "monstre": "le monstre marin (le Seigneur des côtes)"
+ },
+ "affichage": {
+  "dix ans": "10 ans",
+  "sept ans": "7 ans"
+ },
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, pour tes dix ans, la mer t'apporte un fruit. Rien qu'à toi."
+  ],
+  [
+   "heros",
+   "Il est couvert de spirales, et il a le goût de vieille chaussette.",
+   0.2
+  ],
+  [
+   "heros",
+   "Tu le manges, tu as un pouvoir. Pour toujours.",
+   0.3
+  ],
+  [
+   "heros",
+   "Ma mère se transforme en fumée.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le facteur se découpe en morceaux volants pour livrer six maisons à la fois.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le cou du voisin s'allonge tellement qu'il est devenu une girafe.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mais il y a un piège.",
+   0.2
+  ],
+  [
+   "heros",
+   "Une fois que tu en as mangé un, la mer te déteste.",
+   0.1
+  ],
+  [
+   "heros",
+   "Tu touches l'eau profonde, tu coules comme une pierre.",
+   0.2
+  ],
+  [
+   "heros",
+   "C'est pour ça que personne ne sait nager dans ma ville.",
+   0.1
+  ],
+  [
+   "heros",
+   "Personne.",
+   0.5
+  ],
+  [
+   "heros",
+   "Quand j'avais sept ans, un homme aux cheveux rouges est arrivé au port.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il riait fort, et il me laissait porter son chapeau de paille.",
+   0.3
+  ],
+  [
+   "heros",
+   "Un jour, je suis tombé du ponton. Un monstre marin gros comme un bus a foncé sur moi.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il a plongé et il m'a sorti de l'eau. Il y a laissé son bras.",
+   0.3
+  ],
+  [
+   "heros",
+   "Il a juste souri, et il a posé le chapeau sur ma tête.",
+   0.2
+  ],
+  [
+   "capitaine",
+   "Tu me le rendras quand tu seras un grand capitaine.",
+   0.5
+  ],
+  [
+   "heros",
+   "Le jour de mes dix ans, mon fruit est arrivé. Violet, avec les plus grosses spirales que j'aie jamais vues.",
+   0.2
+  ],
+  [
+   "heros",
+   "Je l'ai mangé.",
+   0.3
+  ],
+  [
+   "heros",
+   "J'ai tiré sur ma joue. Elle est descendue jusqu'à mes genoux.",
+   0.3
+  ],
+  [
+   "heros",
+   "C'est tout. J'étais en caoutchouc.",
+   0.4
+  ],
+  [
+   "heros",
+   "À la récré, les autres me prenaient comme lance-pierre. Ils m'ont envoyé deux fois dans la mare.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai failli me noyer deux fois. Tout le monde a rigolé.",
+   0.2
+  ],
+  [
+   "mere",
+   "Bon, au moins, tu ne te casseras jamais rien, mon chéri.",
+   0.5
+  ],
+  [
+   "heros",
+   "Et puis l'homme de sable est arrivé.",
+   0.2
+  ],
+  [
+   "heros",
+   "Un grand manteau de fourrure, un crochet à la place de la main, une cicatrice en travers du visage.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il sentait le cigare, et il souriait tout le temps.",
+   0.3
+  ],
+  [
+   "heros",
+   "Partout où il passait, l'herbe séchait. La fontaine séchait. La mer reculait de la plage.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il est monté sur la mairie et il a crié :",
+   0.1
+  ],
+  [
+   "sable",
+   "Cette ville est à moi !",
+   0.4
+  ],
+  [
+   "heros",
+   "La fumée de maman a essayé de l'étouffer. Il l'a soufflée comme de la poussière.",
+   0.2
+  ],
+  [
+   "heros",
+   "Les morceaux du facteur lui ont foncé dessus. Il les a tous séchés comme des raisins secs.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le voisin girafe a voulu lui mettre un coup de tête. Il l'a changé en tas de sable.",
+   0.3
+  ],
+  [
+   "heros",
+   "Puis il m'a attrapé par le visage.",
+   0.1
+  ],
+  [
+   "sable",
+   "Du caoutchouc ? Tu ne peux même pas me toucher ! Je suis du sable !",
+   0.3
+  ],
+  [
+   "heros",
+   "Tous mes coups passaient à travers lui.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il a rigolé, et il m'a attrapé le bras.",
+   0.1
+  ],
+  [
+   "heros",
+   "Ma peau s'est mise à sécher et à craquer comme un vieux raisin.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il m'a jeté dans le dernier tonneau d'eau de la ville.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'en suis ressorti trempé.",
+   0.3
+  ],
+  [
+   "heros",
+   "Et c'est là que je l'ai vu.",
+   0.3
+  ],
+  [
+   "heros",
+   "Là où ma main mouillée l'avait touché, le sable était devenu de la boue.",
+   0.2
+  ],
+  [
+   "heros",
+   "La boue, ça ne s'envole pas.",
+   0.4
+  ],
+  [
+   "heros",
+   "J'ai plongé mes poings dans le tonneau.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai tiré mon bras en arrière. Jusqu'au bout de la rue. Après la boulangerie. Au coin de la rue.",
+   0.2
+  ],
+  [
+   "heros",
+   "Ses yeux se sont écarquillés.",
+   0.3
+  ],
+  [
+   "heros",
+   "Boiiiing !",
+   0.2
+  ],
+  [
+   "heros",
+   "Mon poing l'a envoyé si fort qu'il est passé par-dessus les montagnes.",
+   0.5
+  ],
+  [
+   "heros",
+   "La pluie est revenue le soir même. La fontaine est revenue. L'herbe est revenue.",
+   0.2
+  ],
+  [
+   "heros",
+   "Maman est revenue, en toussant de la fumée.",
+   0.4
+  ],
+  [
+   "heros",
+   "Maintenant, je fais le tour de la ville tous les jours sur un radeau, avec mes amis.",
+   0.2
+  ],
+  [
+   "heros",
+   "Maman fait la cuisine. Le facteur lit les cartes à six endroits à la fois. Le voisin fait la vigie, évidemment.",
+   0.4
+  ],
+  [
+   "heros",
+   "Je ne sais toujours pas nager.",
+   0.2
+  ],
+  [
+   "heros",
+   "Et je porte toujours le chapeau.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mais un jour, je le rendrai.",
+   0.1
+  ]
+ ]
+}

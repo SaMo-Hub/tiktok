@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque « je commence lundi » repoussait vraiment lundi d'une semaine ?",
+  "texte_tiktok": "Et si chaque « je commence lundi » repoussait vraiment lundi d'une semaine ? Le régime, le sport, les impôts… et le monde entier reste coincé un dimanche par ta faute 📅 Jusqu'au jour où il faut vraiment commencer. Tu l'as dit combien de fois cette année, toi ?\n\n#etsitoi #etsi #superpouvoir #procrastination #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; réplique de tonton : fr-FR-HenriNeural -4 %, -6 Hz",
+  "duree_s": 74.2,
+  "couverture": {
+    "image_s": 3.2,
+    "texte": "COINCÉ AU DIMANCHE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af05f94229bf05dafaaee9a",
+    "prevue": "2026-11-09T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-08-je-commence-lundi",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794138002/tiktok/et-si-toi/2026-11-08-je-commence-lundi.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-09T18:05:20.977Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7706233980567211297"
+  },
+  "pret_a_publier": true
+}

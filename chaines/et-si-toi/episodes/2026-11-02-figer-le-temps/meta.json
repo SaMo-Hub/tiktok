@@ -1,0 +1,26 @@
+{
+  "titre": "Et si tu pouvais figer le temps autour de toi ?",
+  "texte_tiktok": "Tu figes le monde quand tu veux… mais toi, tu continues de vieillir. Exams, boulot, le plus beau soir de ta vie : à 41 ans, elle en a toujours 20 ⏸️ Tu figerais le temps quand même ?\n\n#etsitoi #etsi #superpouvoir #temps #stickman #animation #pourtoi\n\nMusique : « Floating Cities » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Denise (la petite amie)",
+  "duree_s": 64.8,
+  "couverture": {
+    "image_s": 56.0,
+    "texte": "Elle a 20 ans. Toi, 41."
+  },
+  "etiquette_ia": false,
+  "musique": "Floating Cities — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae8380676279ec7eb9b1625",
+    "prevue": "2026-11-04T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-02-figer-le-temps",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793603587/tiktok/et-si-toi/2026-11-02-figer-le-temps.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-04T06:32:04.687Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7704199958206975265"
+  },
+  "pret_a_publier": true
+}

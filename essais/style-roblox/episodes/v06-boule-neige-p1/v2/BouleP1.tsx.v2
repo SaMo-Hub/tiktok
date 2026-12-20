@@ -1,0 +1,471 @@
+// « La boule à neige » partie 1 : « La lettre » (v06-boule-neige-p1, chaîne ville-absurde, 18/12/2026) : épisode t4 complet, 9:16, ~80 s + carton.
+// Plan de fabrication : episodes/v06-boule-neige-p1/plan-fabrication.md. Références : docs/episodes/v06-boule-neige.md. Une seule horloge : la voix.
+// Structure copiée de Lutins.tsx : un plan = {n, t, lieu (boule | piece), vue (repère LOCAL), lum, lp (props de LieuBoule), jeu}. Seul Léo parle (voix off).
+// Sans musique : voix + bruitages.
+import React from "react";
+import {AbsoluteFill, Audio, Sequence, getInputProps, interpolate, spring, staticFile, useCurrentFrame} from "remotion";
+import {ThreeCanvas} from "@remotion/three";
+import * as THREE from "three";
+import {Angles4, Perso4, Perso4Props, Tenue4, usePret4} from "./Perso4";
+import {PersoVif4, Vif} from "./PersoVif4";
+import {Humeur, Partie, VIF, bruit} from "./Anim4";
+import {Cam4, V, V3, Vue4} from "./Decor4";
+import {Eclairage4, Eclairage4Props} from "./Eclairage4";
+import {BOULE, ECL_BOULE, LieuBoule, PropsLieuBoule, cm, eclAllumage, hautVerre, surSphere} from "./LieuBoule";
+import {FeuilleVivants, LeoAuVerre, MainEnfant, etatSecousse, poseEmporte, POSE_COLLE} from "./AccessoiresBoule";
+import {Agrafeuse, Cadeau, Ceinture, Echarpe, EtalCroissants, FumeeCheminees, LettreRoulee, LettreVille, LivreEte, Medailles, PagesListe, PieceMaison, PropsPiece, RouleauDents, StatueDoree, Stylo, TableLettre, Visseuse} from "./AccessoiresBouleP1";
+import {LEO_HIVER, MAIRE_HIVER, figurantHiver} from "./TroupeHiver";
+import {BOULANGER, MAMAN} from "./TroupeLutins";
+import {Biscotte, BiscotteProps} from "./Biscotte";
+import {pose, poser} from "./Poses4";
+import {CartonFin, DUREE_CARTON_FIN} from "./CartonFin";
+import mots from "../../episodes/v06-boule-neige-p1/mots.json";
+import lignesVoix from "../../episodes/v06-boule-neige-p1/lignes.json";
+
+const SLUG = "v06-boule-neige-p1";
+// ---------------------------------------------------------------- horloge : la voix
+const LG = lignesVoix as {debut: number; fin: number; qui: string}[];
+type Mot = {mot: string; debut: number; fin: number; ligne: number; fp?: boolean};
+const MT = (mots as {mots: Mot[]}).mots.map((m) => ({...m}));
+(() => {
+	(lignesVoix as unknown as {texte: string}[]).forEach((l, i) => {
+		const mw = MT.filter((m) => m.ligne === i); let k = -1;
+		for (const t of l.texte.split(/\s+/)) {
+			if (/[\p{L}\p{N}]/u.test(t)) {k++; if (mw[k] && /[.?!…:]["»”]*$/.test(t)) mw[k].fp = true;}
+			else if (k >= 0 && /[.?!…:]/.test(t) && mw[k]) mw[k].fp = true;
+		}
+	});
+})();
+const L = (i: number, k = 0) => LG[i].debut + k * (LG[i].fin - LG[i].debut);
+const M = (i: number, m: string, k = 0, n = 0) => {const w = MT.filter((q) => q.ligne === i && q.mot === m)[n]; if (!w) throw new Error(`mot absent : ${i} ${m}`); return w.debut + k * (w.fin - w.debut);};
+const T_FIGE = LG[24].fin + 0.12;
+export const T_NOIR = LG[24].fin + 1.7;
+const FIN = T_NOIR + 0.45;
+export const DUREE_BOULE = Math.round((FIN + DUREE_CARTON_FIN / 30) * 30) / 30;
+const rad = THREE.MathUtils.degToRad;
+const cl = THREE.MathUtils.clamp;
+const k01 = (t: number, a: number, b: number) => cl((t - a) / (b - a), 0, 1);
+const lis = (k: number) => k * k * (3 - 2 * k);
+const mx = (a: number, b: number, s: number) => a + (b - a) * s;
+const sin = Math.sin;
+const invLis = (u: number) => 0.5 - Math.sin(Math.asin(1 - 2 * cl(u, 0, 1)) / 3);
+const vif = (k: number) => invLis(1 - Math.pow(1 - cl(k, 0, 1), 1.7));
+const lineaire = (k: number) => invLis(k);
+const lerp3 = (a: V3, b: V3, s: number): V3 => [mx(a[0], b[0], s), mx(a[1], b[1], s), mx(a[2], b[2], s)];
+
+// ---------------------------------------------------------------- secousses (la main d'enfant) et heure
+const T_SEC = [7.05, M(8, "secoue") - 0.85, M(16, "secoué") - 0.85];
+const sec = (t: number) => {let u = -1; for (const T of T_SEC) if (t >= T - 0.05) u = t - T; return u;};
+const tempeteAt = (t: number) => {const u = sec(t); return u < 0 ? 0 : etatSecousse(u).tempete;};
+const T_SEC8 = T_SEC[1], T_SEC16 = T_SEC[2];
+const heureAt = (t: number) => (t >= L(15) + 1.2 && t < L(16) ? 17 + 59 / 60 : t >= M(20, "soir") && t < M(20, "n'a") ? 18 : t >= M(20, "n'a") && t < M(20, "Pour") ? 18 + 1 / 60 : t >= M(20, "Pour") && t < L(21) ? 18 + 2 / 60 : t < L(2) ? 17.9 : 18);
+
+// ---------------------------------------------------------------- acteurs
+type AcP = Omit<Perso4Props, "parle" | "nom"> & Vif & {nom: string; parle?: number};
+const HumeurCtx = React.createContext<Humeur>("calme");
+const autoParties = (a?: Angles4): readonly Partie[] => {
+	if (!a) return VIF.debout;
+	const j = (x?: number | number[]) => (Array.isArray(x) ? Math.abs(x[0] ?? 0) + Math.abs(x[1] ?? 0) : Math.abs(x ?? 0));
+	return j(a.jambeD) + j(a.jambeG) > 24 || Math.abs(a.racine?.[1] ?? 0) > 6 ? VIF.haut : VIF.debout;
+};
+const Ac: React.FC<AcP> = ({vif, humeur, parties, parle, ...p}) => {
+	const hc = React.useContext(HumeurCtx);
+	const lev = (x?: number | number[]) => Math.abs(Array.isArray(x) ? x[0] ?? 0 : x ?? 0);
+	const levee = !!p.a && (lev(p.a.brasD) > 50 || lev(p.a.brasG) > 50);
+	return <PersoVif4 ampl={0.6} parties={parties ?? (levee ? VIF.souffle : autoParties(p.a))} vif={Math.max(vif ?? 1.45, levee ? 1.0 : 1.3)} humeur={humeur ?? hc} {...p} parle={parle ?? 0} />;
+};
+const REST_B = [8, 8, 14, 0, 4] as Angles4["brasD"];
+const MAINS: Angles4 = {brasD: REST_B, brasG: REST_B};
+const fcache = new Map<string, Tenue4>();
+const fig = (g: number, o: {genre?: "garcon" | "fille"; bonnet?: boolean} = {}) => {const k = `${g}-${o.genre}-${o.bonnet}`; let v = fcache.get(k); if (!v) {v = figurantHiver(g, o); fcache.set(k, v);} return v;};
+const LEO_LETTRE: Tenue4 = {...LEO_HIVER, extraTete: React.createElement(React.Fragment, null, LEO_HIVER.extraTete, React.createElement(RouleauDents))};
+const MAIRE_STATUE = MAIRE_HIVER;
+
+// ---------------------------------------------------------------- caméra
+type Vue = {de: V3; vers: V3; a?: V3; aVers?: V3; fov?: number; flou?: number; penche?: number; secousse?: number; near?: number; aNear?: number};
+type Ctx = {t: number; d: number; k: number; dur: number};
+type Plan = {
+	n: string; t: number; lieu: "boule" | "piece"; vue?: Vue; lum: Partial<Eclairage4Props>; lp?: (c: Ctx) => Partial<PropsLieuBoule>; piece?: (c: Ctx) => Partial<PropsPiece>;
+	cam?: (t: number) => Vue; sujet?: V3 | null; rayon?: number; jeu?: (c: Ctx) => React.ReactNode; kf?: (k: number) => number; st?: number;
+};
+const ECL_PIECE: Partial<Eclairage4Props> = {amb: "salle", ciel: "#140c08", hemi: ["#ffe6c8", "#7a5a44", 1.6], soleil: {c: "#ffe2b8", i: 0.5, dir: [0.4, 1, 0.6]},
+	face: {c: "#fff0dc", i: 3.4, az: 0, el: 10}, etal: {expo: 1.2, sat: 0.18, pastel: 0.15, vignette: 0.3, balance: "#fff4e4"}} as Partial<Eclairage4Props>;
+const DEDANS = ECL_BOULE.dedansProche, DEDANS_L = ECL_BOULE.dedans, TEMP = ECL_BOULE.dedansTempete, NUIT = ECL_BOULE.dedansNuit;
+const DEHORS = {...ECL_BOULE.dehors, plageNette: 900}, DEHORS_P = ECL_BOULE.dehorsProche;
+const SOMMET = BOULE.sommet, C = BOULE.C;
+/** Point hors de la boule : à `d` du verre, à la latitude/longitude données, décalé de `cote` vers l'est (vue rasante). */
+const horsVerre = (lat: number, lon: number, d: number, cote = 0): V3 => {
+	const a = rad(lat), b = rad(lon), n: V3 = [Math.cos(a) * Math.sin(b), Math.sin(a), Math.cos(a) * Math.cos(b)], p = surSphere(lat, lon, 0), e: V3 = [Math.cos(b), 0, -Math.sin(b)];
+	return [p[0] + n[0] * d + e[0] * cote, p[1] + n[1] * d + e[1] * cote, p[2] + n[2] * d + e[2] * cote];
+};
+const V_SANS_EMPR = {empreintes: 0};
+const lpDedans = (extra: Partial<PropsLieuBoule> = {}) => (c: Ctx): Partial<PropsLieuBoule> => ({tempete: tempeteAt(c.t), heure: heureAt(c.t), verre: V_SANS_EMPR, ...extra});
+
+// ---------------------------------------------------------------- scènes réutilisées
+const PLACE_Z = 8;
+const Foule: React.FC<{t: number; liste: [number, number, number, number][]; ceinture?: boolean; expr?: Perso4Props["expr"]; a?: (t: number, i: number) => Angles4}> = ({t, liste, ceinture = false, expr = "neutre", a}) => (<>
+	{liste.map(([g, x, z, lacet], i) => (<React.Fragment key={i}>
+		<Ac nom={"F" + g} t={t + i * 0.37} {...fig(g, {genre: g % 2 ? "fille" : "garcon"})} pos={[x, 0, z]} lacet={lacet} a={a ? a(t, i) : MAINS} expr={expr} />
+		{ceinture && <Ceinture p={[x, 0, z]} lacet={lacet} />}
+	</React.Fragment>))}
+</>);
+const FOULE_PLACE: [number, number, number, number][] = [[1, -9, 26, 10], [2, -4, 30, -6], [3, 4, 28, 8], [4, 10, 24, -12], [5, -14, 20, 20], [6, 15, 18, -18], [7, -2, 38, 0], [8, 8, 36, 6], [9, -11, 34, -8], [10, 13, 30, 14], [11, 0, 22, 4]];
+const Leo: React.FC<{t: number; p: V3; lacet?: number; a?: Angles4; expr?: Perso4Props["expr"]; tn?: Tenue4; regard?: [number, number]; ceinture?: number}> = ({t, p, lacet = 0, a = MAINS, expr = "neutre", tn = LEO_HIVER, regard, ceinture}) => (<>
+	<Ac nom="Leo" t={t} {...tn} pos={p} lacet={lacet} a={a} expr={expr} regard={regard} />
+	{ceinture !== undefined && <Ceinture p={p} lacet={lacet} pend={ceinture} />}
+</>);
+/** Louche de maman (bout plein tourné vers le haut). */
+const Louche: React.FC = () => (<group position={[0, -0.3, 0.1]} rotation={[0, 0, 0]}>
+	<mesh material={new THREE.MeshStandardMaterial({color: "#b8bcc4", metalness: 0.85, roughness: 0.3})} position={[0, -0.9, 0]}><cylinderGeometry args={[0.06, 0.06, 2.2, 8]} /></mesh>
+	<mesh material={new THREE.MeshStandardMaterial({color: "#b8bcc4", metalness: 0.85, roughness: 0.3})} position={[0, -2.05, 0]}><sphereGeometry args={[0.42, 12, 8, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2]} /></mesh>
+</group>);
+
+// ---------------------------------------------------------------- les plans
+const PLANS: Plan[] = [
+	// ======================================== ligne 0 : on vit dans une boule à neige (0a dehors, 0b la caméra traverse le verre)
+	{n: "0a", t: 0, lieu: "boule", lum: {...DEHORS, plageNette: 2200}, vue: {de: [90, 84, 1240], vers: [0, 118, 0], a: cm(30, 100, 33), aVers: [0, 62, 0], fov: 31, flou: 3, near: 20}, sujet: C, kf: (k) => lineaire(k01(k, 0.38, 1)), lp: () => ({verre: V_SANS_EMPR})},
+	{n: "0b", t: 0.78, lieu: "boule", lum: {...ECL_BOULE.dehorsProche, plageNette: 400}, vue: {de: [0, 150, 175], vers: [0, 40, -10], a: [0, 118, 92], aVers: [0, 12, -12], fov: 46, near: 3, aNear: 0.4}, sujet: [0, 40, 0], kf: lineaire, lp: () => ({verre: V_SANS_EMPR})},
+	{n: "0c", t: 1.28, lieu: "boule", lum: DEDANS_L, vue: {de: [0, 118, 84], vers: [0, 10, -12], a: [0, 58, 64], aVers: [0, 8, 2], fov: 50, near: 0.3}, sujet: [0, 8, 2], lp: lpDedans()},
+	// ======================================== ligne 1 : 365 jours, l'« été », un livre
+	{n: "1a", t: L(1), lieu: "boule", lum: DEDANS, vue: {de: [3, 5.5, 86], vers: [0, 14, 10], a: [3, 5.0, 74], aVers: [0, 14, 10], fov: 46}, sujet: [0, 8, 40], lp: lpDedans(),
+		jeu: ({t}) => <><Ac nom="Pass1" t={t} {...fig(3)} pos={[-4, 0, mx(70, 60, k01(t, 2.17, 4))]} lacet={0} a={pose("marcher", t, {vitesse: 0.8})} expr="neutre" parties={VIF.marche} />
+			<Ac nom="Pass2" t={t} {...fig(8, {genre: "fille"})} pos={[6, 0, mx(54, 64, k01(t, 2.17, 4))]} lacet={180} a={pose("marcher", t, {vitesse: 0.8})} expr="neutre" parties={VIF.marche} /></>},
+	{n: "1b", t: M(1, "Le"), lieu: "boule", lum: DEDANS, vue: {de: [-1.5, 4.6, 40], vers: [-12, 3.0, 20], a: [-4.4, 4.4, 36], aVers: [-12, 3.1, 20], fov: 38}, sujet: [-12, 3.3, 20.5], rayon: 3.4, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<Bx p={[-12, 0.55, 20.6]} s={[5, 0.5, 1.5]} c="#7a4a28" />
+			<Ac nom="Kid" t={t} {...fig(14, {genre: "garcon", bonnet: true})} pos={[-12, 0.2, 20.6]} lacet={-6} a={pose("assis", t)} expr={t < M(1, "été") ? "neutre" : "malice"} regard={[0, -0.4]} parties={VIF.assis} />
+			<LivreEte p={[-12, 2.75, 22.2]} r={[-72, 0, 0]} ouvert={1} s={1.05} />
+		</>},
+	{n: "1c", t: M(1, "appris"), lieu: "boule", lum: DEDANS, vue: {de: [-7, 4.4, 38], vers: [-12, 3.3, 20.6], a: [-8.4, 4.2, 35], aVers: [-12, 3.4, 20.6], fov: 36}, sujet: [-12, 3.5, 21], rayon: 3.2, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<Bx p={[-12, 0.55, 20.6]} s={[5, 0.5, 1.5]} c="#7a4a28" />
+			<Ac nom="Kid" t={t} {...fig(14, {genre: "garcon", bonnet: true})} pos={[-12, 0.2, 20.6]} lacet={0} a={{...pose("assis", t), brasD: [74, 14, 92, 0, 0], brasG: [74, 14, 92, 0, 0]}} expr="surpris" regard={[0, 0.1]} parties={VIF.assis} />
+			<LivreEte p={[-12, 3.5, 22.4]} r={[-6, 0, 0]} s={1.15} />
+		</>},
+	// ======================================== ligne 2 : à 18 h, quelqu'un secoue la boule
+	{n: "2a", t: L(2), lieu: "boule", lum: DEDANS, vue: {de: [-17, 23.5, -14], vers: [-26, 26, -32], a: [-19, 24.5, -18], aVers: [-26, 26, -32], fov: 38}, sujet: null, lp: lpDedans()},
+	{n: "2b", t: 7.05, lieu: "boule", lum: DEHORS_P, vue: {de: cm(20, 110, 92), vers: [-40, 130, 0], a: cm(20, 110, 92), aVers: [0, 190, 0], fov: 40, flou: 2, near: 20}, sujet: C, kf: lineaire,
+		lp: ({t}) => {const s = etatSecousse(Math.max(0, t - T_SEC[0])); return {pose: s.pose, tempete: s.tempete, main: <MainEnfant {...s.main} />, verre: V_SANS_EMPR};}},
+	// ======================================== ligne 3 : le boulanger visse, le maire s'attache à sa statue, maman sert la soupe au plafond
+	{n: "3a", t: L(3), lieu: "boule", lum: TEMP, vue: {de: [-17, 5.2, 54], vers: [-30, 3.4, 22], a: [-22, 4.8, 48], aVers: [-30, 3.4, 22], fov: 40, penche: 5, secousse: 0.12}, sujet: [-30, 3.8, 23], rayon: 4, lp: lpDedans({tempete: 0.9}),
+		jeu: ({t}) => <>
+			<EtalCroissants p={[-30, 0, 25.2]} />
+			<Ac nom="Boul" t={t} {...BOULANGER} pos={[-30, 0, 22.2]} lacet={0} a={{brasD: [72, 12, 66], brasG: [60, 20, 70]}} expr="malice" objetD={<Visseuse p={[0.15, -0.35, 0.5]} r={[-90, 0, 0]} tourne={t * 5} />} />
+		</>},
+	{n: "3b", t: M(3, "visse"), lieu: "boule", lum: TEMP, vue: {de: [-36, 6.0, 38], vers: [-30.5, 3.9, 24], a: [-34, 5.6, 35], aVers: [-30.5, 3.9, 24], fov: 36, penche: 4, secousse: 0.1}, sujet: [-30.5, 3.9, 23.4], rayon: 3.4, lp: lpDedans({tempete: 0.9}),
+		jeu: ({t}) => <>
+			<EtalCroissants p={[-30, 0, 25.2]} vis={1} />
+			<Ac nom="Boul" t={t} {...BOULANGER} pos={[-30, 0, 22.2]} lacet={0} a={{brasD: [72, 12, 66], brasG: [60, 20, 70]}} expr="joie" objetD={<Visseuse p={[0.15, -0.35, 0.5]} r={[-90, 0, 0]} tourne={t * 6} />} />
+		</>},
+	{n: "3c", t: L(3, 0.255), lieu: "boule", lum: TEMP, vue: {de: [4, 5.6, 48], vers: [14, 3.2, 22], a: [7, 5.4, 44], aVers: [14, 3.8, 21.5], fov: 40, penche: 4, secousse: 0.12}, sujet: [14, 3.6, 21.8], rayon: 4, lp: lpDedans({tempete: 0.9}),
+		jeu: ({t}) => <>
+			<StatueDoree p={[14, 0, 19.4]} />
+			<Ac nom="Maire" t={t} {...MAIRE_STATUE} pos={[14, 1.6, 22.0]} lacet={-6} a={{...MAINS, brasD: [8, 8, 14, 0, 4]}} expr="joie" />
+			<Ceinture p={[14, 1.6, 22.0]} lacet={-6} /><Medailles p={[14, 1.6, 22.0]} lacet={-6} t={t} tinte={t > M(3, "s'attache") ? 1 : 0} />
+			<mesh position={[14, 4.6, 20.6]}><boxGeometry args={[1.9, 0.26, 2.6]} /><meshStandardMaterial color="#16161a" roughness={0.7} /></mesh>
+		</>},
+	{n: "3d", t: M(3, "statue") - 0.35, lieu: "boule", lum: TEMP, vue: {de: [20, 5.6, 42], vers: [14, 3.9, 21.5], a: [18, 5.4, 38], aVers: [14, 3.9, 21.5], fov: 32, penche: 3, secousse: 0.1}, sujet: [14, 4.0, 21.8], rayon: 3, lp: lpDedans({tempete: 0.85}),
+		jeu: ({t}) => <>
+			<StatueDoree p={[14, 0, 19.4]} />
+			<Ac nom="Maire" t={t} {...MAIRE_STATUE} pos={[14, 1.6, 22.0]} lacet={-6} a={{...MAINS, brasD: [8, 8, 14, 0, 4]}} expr="joie" />
+			<Ceinture p={[14, 1.6, 22.0]} lacet={-6} /><Medailles p={[14, 1.6, 22.0]} lacet={-6} t={t} tinte={1} />
+			<mesh position={[14, 4.6, 20.6]}><boxGeometry args={[1.9, 0.26, 2.6]} /><meshStandardMaterial color="#16161a" roughness={0.7} /></mesh>
+		</>},
+	{n: "3e", t: M(3, "Maman"), lieu: "piece", lum: ECL_PIECE, vue: {de: [-7, 2.6, 15.5], vers: [-1.5, 6.2, 3], a: [-5.6, 2.8, 14], aVers: [-1, 7.4, 3], fov: 58}, sujet: [-4, 4, 2.6], rayon: 5, piece: () => ({soupe: 1, armoire: 0}),
+		jeu: ({t}) => <Ac nom="Maman" t={t} {...MAMAN} pos={[-1.8, 0, 4.8]} lacet={-22} a={{brasG: [172, 6, 8, 0, 0], brasD: [6, 8, 14], cou: [-26, 0, 0]}} expr="surpris" regard={[0.1, 0.9]} objetG={<Louche />} />},
+	// ======================================== ligne 4 : le pire, c'est Noël
+	{n: "4a", t: L(4), lieu: "boule", lum: DEDANS_L, vue: {de: [18, 4.5, 50], vers: [-2, 46, -14], a: [14, 5.2, 48], aVers: [-2, 40, -14], fov: 52}, sujet: [0, 12, 0], lp: lpDedans()},
+	// ======================================== ligne 5 : le Père Noël n'est jamais venu, aucune cheminée ne sort de la boule
+	{n: "5a", t: L(5), lieu: "piece", lum: ECL_PIECE, vue: {de: [-4.4, 4.8, 12], vers: [-7, 3.6, -8], a: [-5, 4.6, 9], aVers: [-7.4, 3.9, -8], fov: 50}, sujet: [-3.2, 3.4, -3], rayon: 4, piece: () => ({soupe: 0, armoire: 0}),
+		jeu: ({t}) => <Ac nom="Kid" t={t} {...fig(5, {genre: "fille"})} pos={[-3.4, 0, -3]} lacet={-20} a={MAINS} expr="triste" regard={[-0.6, 0.5]} />},
+	{n: "5b", t: M(5, "Jamais"), lieu: "piece", lum: ECL_PIECE, vue: {de: [-1, 5.0, 8], vers: [-6.6, 3.8, -8], a: [-2.4, 4.8, 5], aVers: [-6.8, 3.9, -8], fov: 40}, sujet: [-4.4, 4.0, -4], rayon: 3.5, piece: () => ({soupe: 0, armoire: 0}),
+		jeu: ({t}) => <Ac nom="Kid" t={t} {...fig(5, {genre: "fille"})} pos={[-4.2, 0, -5.4]} lacet={-26} a={{brasD: [6, 8, 14], brasG: [6, 8, 14], cou: [8, 0, 0]}} expr="malheureux" regard={[-0.6, 0.5]} />},
+	{n: "5c", t: M(5, "Aucune") - 0.1, lieu: "boule", lum: {...DEHORS, plageNette: 900}, vue: {de: [30, 92, 400], vers: [0, 78, 0], a: [16, 112, 330], aVers: [0, 112, 0], fov: 34, flou: 0, near: 10}, sujet: C, kf: lineaire, lp: () => ({verre: {empreintes: 0, loupe: 0.15}}),
+		jeu: ({t}) => <FumeeCheminees t={t + 6} s={1.5} />},
+	// ======================================== ligne 6 : on s'offre les cadeaux, une écharpe, la même
+	{n: "6a", t: L(6), lieu: "boule", lum: DEDANS, vue: {de: [5, 4.8, 50], vers: [0, 3.2, 28], a: [3, 4.6, 45], aVers: [0, 3.4, 28], fov: 40}, sujet: [0, 3.2, 29], rayon: 5, lp: lpDedans(),
+		jeu: ({t}) => <><Cadeau p={[1.3, 0, 31.4]} s={1.0} ouvert={k01(t, 19.3, 20.0)} /><Leo t={t} p={[0, 0, 29]} lacet={0} expr={t < 19.7 ? "neutre" : "mepris"} a={{brasD: [36, 10, 70], brasG: [36, 10, 70]}} /></>},
+	{n: "6b", t: M(6, "Maman"), lieu: "boule", lum: DEDANS, vue: {de: [-1, 5.0, 50], vers: [1, 3.6, 28.5], a: [0, 4.8, 46], aVers: [1, 3.6, 28.5], fov: 38}, sujet: [1.5, 3.8, 29], rayon: 5, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<Ac nom="Maman" t={t} {...MAMAN} pos={[3.1, 0, 28]} lacet={-70} a={{brasD: [66, 8, 70], brasG: [66, 8, 70]}} expr="joie" objetD={<Echarpe p={[0, -0.1, 0.6]} l={2.4} r={[70, 0, 0]} />} />
+			<Leo t={t} p={[-0.6, 0, 28.6]} lacet={70} expr="mepris" a={{brasD: [28, 10, 30], brasG: [28, 10, 30]}} />
+		</>},
+	{n: "6c", t: M(6, "Tous"), lieu: "piece", lum: ECL_PIECE, vue: {de: [1, 5.2, 13], vers: [6.5, 4.6, -7], a: [2.4, 5.0, 11.4], aVers: [6.6, 4.4, -7], fov: 50}, sujet: [3.4, 3.6, -2.2], rayon: 5, piece: ({t}) => ({soupe: 0, armoire: lis(k01(t, 21.8, 22.4))}),
+		jeu: ({t}) => <Leo t={t} p={[3.0, 0, -2.4]} lacet={0} expr="mepris" a={{brasD: [10, 8, 14], brasG: [10, 8, 14]}} />},
+	{n: "6d", t: M(6, "La"), lieu: "piece", lum: ECL_PIECE, vue: {de: [4, 3.0, 8.4], vers: [5.5, 1.7, -2.5], a: [4.6, 2.8, 7.4], aVers: [5.5, 1.7, -2.5], fov: 40}, sujet: [5.2, 1.8, -2.4], rayon: 3, piece: () => ({soupe: 0, armoire: 1}),
+		jeu: ({t}) => <>
+			<Biscotte p={[5.2, 0, -2.6]} ry={-6} t={t} pose="assis" expr={t > M(6, "même") + 0.05 ? "content" : "neutre"} queue={t > M(6, "même") ? 0.9 : 0.2} s={1.0} echarpe />
+					</>},
+	// ======================================== ligne 7 : Moi, c'est Léo. Je ne m'attache jamais.
+	{n: "7a", t: L(7), lieu: "boule", lum: DEDANS, vue: {de: [4.6, 4.6, 48], vers: [0, 3.6, 30], a: [2.4, 4.6, 43], aVers: [0, 4.0, 30], fov: 36}, sujet: [0, 4.2, 30.5], rayon: 3.4, lp: lpDedans(),
+		jeu: ({t}) => <Leo t={t} p={[0, 0, 30]} lacet={0} expr="sourire" a={{brasD: [8, 8, 14], brasG: [12, 10, 20]}} />},
+	{n: "7b", t: M(7, "Et"), lieu: "boule", lum: DEDANS, vue: {de: [12, 6.4, 62], vers: [0, 3.8, 30], a: [6, 5.4, 56], aVers: [0, 3.8, 30], fov: 46}, sujet: [0, 3.8, 32], rayon: 9, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<Foule t={t} liste={[[1, -7, 34, 8], [2, 6, 36, -10], [3, -3, 40, 0], [4, 9, 28, -20], [6, -9, 26, 20]]} ceinture />
+			<Leo t={t} p={[0, 0, 30]} lacet={0} expr="neutre" ceinture={0.8} a={{brasD: [8, 8, 14], brasG: [8, 8, 14]}} />
+		</>},
+	{n: "7c", t: M(7, "C'est", 0, 0), lieu: "boule", lum: DEDANS, vue: {de: [2.8, 5.0, 42], vers: [-0.2, 4.2, 30], a: [2, 5.0, 38.5], aVers: [-0.2, 4.2, 30], fov: 32}, sujet: [-0.2, 4.4, 30.4], rayon: 3, lp: lpDedans(),
+		jeu: ({t}) => <><Leo t={t} p={[0, 0, 30]} lacet={-6} expr={t > M(7, "trop") ? "endormi" : "mepris"} ceinture={0.8} a={{brasD: [8, 8, 14], brasG: [8, 8, 14], cou: [8, 0, 0]}} /></>},
+	// ======================================== ligne 8 : quand on secoue la boule, je vole avec la neige. Jusqu'en haut. Contre le verre.
+	{n: "8a", t: L(8), lieu: "boule", lum: TEMP, vue: {de: [6, 4.6, 48], vers: [0, 4.0, 30], a: [4, 5.0, 44], aVers: [0, 5.0, 30], fov: 40, penche: 12, secousse: 0.35}, sujet: [0, 4.4, 30.5], rayon: 4, lp: lpDedans(),
+		jeu: ({t}) => <Leo t={t} p={[0, 0, 30]} lacet={0} expr="neutre" ceinture={0.8} a={{brasD: [8, 8, 14], brasG: [8, 8, 14], taille: [0, 0, 6 * sin(t * 30)]}} />},
+	{n: "8b", t: M(8, "je"), lieu: "boule", lum: DEDANS_L, cam: (t) => {const q = leoVol(t); return {de: [q[0] + 12, q[1] - 2, q[2] + 14], vers: [q[0], q[1] + 1, q[2]], fov: 44, flou: 1.5, penche: 10, secousse: 0.2};}, sujet: null, rayon: 3, lp: lpDedans({tempete: 0.8}),
+		jeu: ({t}) => <Ac nom="Leo" t={t} {...LEO_HIVER} pos={leoVol(t)} lacet={25 + t * 90} a={poseEmporte(t)} expr="choque" roulis={25} incline={[0, 0]} parties={VIF.souffle} />},
+	{n: "8c", t: M(8, "Jusqu'en"), lieu: "boule", lum: DEDANS_L, cam: (t) => {const q = leoVol(t); return {de: [q[0] + 6, q[1] - 12, q[2] + 14], vers: [q[0], q[1] + 4, q[2]], fov: 50, penche: 8, secousse: 0.2};}, sujet: null, rayon: 3, lp: lpDedans({tempete: 0.8}),
+		jeu: ({t}) => <Ac nom="Leo" t={t} {...LEO_HIVER} pos={leoVol(t)} lacet={25 + t * 90} a={poseEmporte(t)} expr="choque" roulis={25} parties={VIF.souffle} />},
+	{n: "8d", t: M(8, "Contre") - 0.05, lieu: "boule", lum: {...DEHORS_P, plageNette: 40}, vue: {de: horsVerre(57, 0, 24, 16), vers: surSphere(58, 0, 0), a: horsVerre(58, 0, 17, 11), aVers: surSphere(59, 2, -2), fov: 30, near: 1}, sujet: surSphere(59, 2, -2), rayon: 3, lp: () => ({tempete: 0.5, verre: {loupe: 0.2, reflet: 1.6, empreintes: 0}}),
+		jeu: ({t}) => <LeoAuVerre tenue={LEO_HIVER} lat={58} lon={0} t={t} expr="douleur" buee={0.7} />},
+	// ======================================== ligne 9 : de là-haut, on voit dehors : sapin, guirlandes, cheminée, une vraie
+	{n: "9a", t: L(9), lieu: "boule", lum: DEDANS_L, vue: {de: surSphere(30, -10, -8), vers: cm(-128, 130, 30), a: surSphere(30, -10, -8), aVers: cm(-128, 130, 30), fov: 46}, sujet: [0, 60, 0], lp: ({t}) => ({verre: {empreintes: 0, flouSalon: mx(0.9, 0.08, k01(t, L(9), M(9, "Un")))}, tempete: tempeteAt(t)})},
+	{n: "9b", t: M(9, "Un"), lieu: "boule", lum: DEDANS_L, vue: {de: surSphere(30, -10, -8), vers: cm(-128, 110, 30), a: surSphere(30, -10, -8), aVers: cm(-128, 150, 30), fov: 40}, sujet: [0, 60, 0], lp: () => ({verre: {empreintes: 0, flouSalon: 0.05}})},
+
+	{n: "9d", t: M(9, "Et", 0, 1), lieu: "boule", lum: DEDANS_L, vue: {de: surSphere(22, 4, -7), vers: cm(0, 120, 460), a: surSphere(22, 4, -7), aVers: cm(0, 70, 460), fov: 36}, sujet: [0, 60, 0], lp: () => ({verre: {empreintes: 0, flouSalon: 0.18}})},
+	{n: "9e", t: M(9, "Une"), lieu: "boule", lum: DEDANS_L, vue: {de: surSphere(20, 2, -6), vers: cm(0, 60, 440), a: surSphere(20, 2, -6), aVers: cm(0, 50, 440), fov: 24}, sujet: [0, 60, 0], lp: () => ({verre: {empreintes: 0, flouSalon: 0.05}})},
+	// ======================================== ligne 10 : dehors, le Père Noël passe ; il faut juste qu'il sache qu'on existe
+	{n: "10a", t: L(10), lieu: "boule", lum: {...DEHORS_P, plageNette: 40}, vue: {de: horsVerre(58, 0, 20, 9), vers: surSphere(60, 0, -1), a: horsVerre(58, 0, 14, 5), aVers: surSphere(60.4, 0, -1), fov: 26, near: 1}, sujet: surSphere(60, 2, -2), rayon: 3, lp: () => ({verre: {loupe: 0.2, reflet: 1.6, empreintes: 0}}),
+		jeu: ({t}) => <LeoAuVerre tenue={LEO_HIVER} lat={58} lon={0} t={t} expr="surpris" buee={0.5} />},
+	{n: "10b", t: M(10, "Il"), lieu: "boule", lum: {...DEHORS_P, plageNette: 40}, vue: {de: horsVerre(58, 0, 14, 3), vers: surSphere(58.4, 0, -1), a: horsVerre(58, 0, 10, 1.5), aVers: surSphere(58.6, 0, -1), fov: 22, near: 0.5}, sujet: surSphere(60, 2, -2), rayon: 3, lp: () => ({verre: {loupe: 0.15, reflet: 1.6, empreintes: 0}}),
+		jeu: ({t}) => <LeoAuVerre tenue={LEO_HIVER} lat={58} lon={0} t={t} expr="sourire" buee={0.5} />},
+	// ======================================== ligne 11 : j'ai écrit une lettre, signée par toute la ville
+	{n: "11a", t: L(11), lieu: "boule", lum: DEDANS, vue: {de: [-10, 5.0, 40], vers: [0, 3.0, 24], a: [-6, 4.6, 38], aVers: [0, 3.0, 24], fov: 44}, sujet: [0, 3, 26], rayon: 8, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<TableLettre p={[0, 0, 22]} /><LettreVille p={[0, 2.5, 22]} signatures={Math.floor(k01(t, L(11), L(12)) * 9)} />
+			<Foule t={t} liste={[[1, -4, 30, 10], [2, -1, 33, 2], [3, 2, 36, 0], [4, 5, 39, -4], [5, -3, 42, 0]]} expr="sourire" a={(tt, i) => ({brasD: REST_B, brasG: REST_B, cou: [6 * sin(tt * 2 + i), 0, 0]})} />
+			<Ac nom="Sign" t={t} {...fig(7)} pos={[0, 0, 26.6]} lacet={180} a={{brasD: [58, 8, 50], brasG: [10, 8, 20]}} expr="determine" />
+		</>},
+	{n: "11b", t: M(11, "Signée"), lieu: "boule", lum: DEDANS, vue: {de: [-1, 6.2, 30], vers: [0, 2.7, 22], a: [-0.4, 5.6, 28], aVers: [0, 2.6, 22], fov: 36}, sujet: [0, 2.8, 22], rayon: 3, lp: lpDedans(),
+		jeu: ({t}) => <><TableLettre p={[0, 0, 22]} /><LettreVille p={[0, 2.5, 22]} signatures={9 + Math.floor(k01(t, M(11, "Signée"), M(11, "ville")) * 5)} /><Stylo p={[1.0, 2.9, 22 - 0.8 * sin(t * 12)]} r={[-30, 20, 0]} /></>},
+	// ======================================== ligne 12 : Biscotte, patte ; le maire signe trois fois, ajoute sa liste, trois pages
+	{n: "12a", t: L(12), lieu: "boule", lum: DEDANS, vue: {de: [-3, 6.0, 38], vers: [-0.4, 3.4, 22], a: [-2, 5.4, 34], aVers: [-0.4, 3.4, 22], fov: 36}, sujet: [-0.4, 3.2, 22.2], rayon: 3.4, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<TableLettre p={[0, 0, 22]} /><LettreVille p={[0, 2.5, 22]} signatures={14} patte={t > M(12, "patte") - 0.05} />
+			<Biscotte p={[-0.8, 2.55, 22.8]} ry={0} t={t} pose="assis" expr="content" queue={0.9} s={0.55} />
+		</>},
+	{n: "12b", t: M(12, "Le"), lieu: "boule", lum: DEDANS, vue: {de: [5, 6.4, 38], vers: [0.4, 3.4, 20.5], a: [3.4, 5.8, 35], aVers: [0.4, 3.6, 20.5], fov: 36}, sujet: [0.4, 3.8, 19.4], rayon: 3.8, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<TableLettre p={[0, 0, 22]} /><LettreVille p={[0, 2.5, 22]} signatures={14 + Math.min(3, Math.floor(k01(t, M(12, "signé"), M(12, "fois") + 0.3) * 4))} patte />
+			<Ac nom="Maire" t={t} {...MAIRE_HIVER} pos={[0.4, 0, 17.4]} lacet={0} a={{brasD: [66 + 8 * sin(t * 14), 4, 76], brasG: [30, 8, 40], taille: [16, 0, 0]}} expr="malice" objetD={<Stylo p={[0, -0.2, 0.4]} r={[60, 0, 0]} />} />
+		</>},
+	{n: "12c", t: M(12, "Et"), lieu: "boule", lum: DEDANS, vue: {de: [-3, 6.2, 37], vers: [1.2, 3.4, 21], a: [-1.4, 5.6, 33], aVers: [1.4, 3.6, 21], fov: 36}, sujet: [1.4, 3.8, 20], rayon: 3.8, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<TableLettre p={[0, 0, 22]} /><LettreVille p={[0, 2.5, 22]} signatures={17} patte />
+			<PagesListe p={[2.4, 2.5, 22]} n={Math.min(3, 1 + Math.floor(k01(t, M(12, "ajouté"), M(12, "pages")) * 3))} agrafes={t > M(12, "Trois") ? Math.floor(k01(t, M(12, "Trois"), M(12, "Trois") + 0.9) * 3) + 1 : 0} />
+			<Agrafeuse p={[2.4, 2.65, 22.8]} abaisse={t > M(12, "Trois") ? Math.max(0, sin((t - M(12, "Trois")) * 14)) : 0} s={1.5} />
+			<Ac nom="Maire" t={t} {...MAIRE_HIVER} pos={[2.4, 0, 17.6]} lacet={0} a={{brasD: [66, 6, 80], brasG: [52, 12, 70], taille: [16, 0, 0]}} expr="malice" />
+		</>},
+	{n: "12d", t: M(12, "pages") - 0.15, lieu: "boule", lum: DEDANS, vue: {de: [-3, 5.0, 44], vers: [-1.4, 4.0, 26], a: [-2.4, 4.8, 41], aVers: [-1.4, 4.0, 26], fov: 38}, sujet: [-1.8, 4.0, 28], rayon: 5, lp: lpDedans(),
+		jeu: ({t}) => <><TableLettre p={[0, 0, 22]} /><LettreVille p={[0, 2.5, 22]} signatures={17} patte /><PagesListe p={[2.4, 2.5, 22]} n={3} agrafes={3} />
+			<Ac nom="Maire" t={t} {...MAIRE_HIVER} pos={[2.4, 0, 17.6]} lacet={0} a={{brasD: [30, 6, 40], brasG: [30, 12, 40]}} expr="joie" />
+			<Leo t={t} p={[-3.2, 0, 29]} lacet={-12} a={{...MAINS, cou: [0, -14, 0]}} expr="moqueur" regard={[0.6, 0.1]} /></>},
+	// ======================================== ligne 13 : restait un problème, le verre est partout, même sous nos pieds
+
+	{n: "13b", t: L(13), lieu: "boule", lum: {...DEHORS, plageNette: 900}, cam: (t) => {const a = mx(24, -42, k01(t, L(13), L(14))), R = 430; return {de: [Math.sin(rad(a)) * R, 86, Math.cos(rad(a)) * R + 24], vers: [0, 22, 0], fov: 42, flou: 4, near: 10};}, sujet: C, lp: () => ({verre: V_SANS_EMPR})},
+	// ======================================== ligne 14 : tout en haut, une fissure, grande comme une boîte aux lettres, personne ne sait d'où elle vient
+	{n: "14a", t: L(14), lieu: "boule", lum: DEDANS_L, vue: {de: [10, 96, 34], vers: [0, 165, 0], a: [6, 120, 22], aVers: [0, 165, 0], fov: 50}, sujet: SOMMET, lp: () => ({verre: {...V_SANS_EMPR, fissure: 1}, rai: 1})},
+	{n: "14b", t: M(14, "il"), lieu: "boule", lum: DEDANS_L, vue: {de: [5, 150, 9], vers: [0, 165, 0], a: [3, 156, 6], aVers: [0, 165, 0], fov: 38}, sujet: SOMMET, lp: () => ({verre: {...V_SANS_EMPR, fissure: 1, flouSalon: 0.7}, rai: 1})},
+	{n: "14c", t: M(14, "Grande"), lieu: "boule", lum: DEDANS_L, vue: {de: [-16, 142, 22], vers: [0, 160, 0], a: [-12, 148, 16], aVers: [0, 163, 0], fov: 50}, sujet: SOMMET, lp: () => ({verre: {...V_SANS_EMPR, fissure: 1}, rai: 1}),
+		jeu: ({t}) => <Leo t={t} p={[-1, 0, 0]} lacet={0} expr="neutre" a={MAINS} />},
+	{n: "14d", t: M(14, "Personne"), lieu: "boule", lum: {...DEHORS_P, plageNette: 40}, vue: {de: [8, 208, 12], vers: [0, 165, 0], a: [4, 196, 6], aVers: [0, 165, 0], fov: 36, near: 1}, sujet: SOMMET, lp: () => ({sapinVille: false, verre: {...V_SANS_EMPR, fissure: 1, loupe: 0.2}})},
+	// ======================================== ligne 15 : le vingt décembre, 18 h moins une, j'étais prêt, la lettre dans les dents
+	{n: "15a", t: L(15), lieu: "boule", lum: DEDANS, vue: {de: [4, 5.4, 62], vers: [0, 4.2, 34], a: [2, 5.0, 56], aVers: [0, 4.2, 34], fov: 42}, sujet: [0, 4, 32], rayon: 8, lp: lpDedans(),
+		jeu: ({t}) => <>
+			<Foule t={t} liste={[[1, -8, 38, 8], [2, 8, 40, -8], [3, -13, 33, 16], [4, 13, 34, -14], [5, -5, 44, 0], [6, 5, 46, -6]]} ceinture />
+			<Leo t={t} p={[0, 0, 30]} lacet={0} expr="determine" ceinture={0.8} tn={LEO_LETTRE} a={{...MAINS, brasD: [30, 10, 90, 0, 0], brasG: [34, 12, 92, 0, 0]}} />
+		</>},
+	{n: "15b", t: M(15, "moins"), lieu: "boule", lum: DEDANS_L, vue: {de: [-14, 19, 0], vers: [-26, 26, -32], a: [-18, 22, -4], aVers: [-26, 26, -32], fov: 36}, sujet: null, lp: lpDedans()},
+	{n: "15c", t: M(15, "La"), lieu: "boule", lum: DEDANS, vue: {de: [3.2, 4.4, 38], vers: [0, 4.8, 30], a: [1.6, 4.6, 35], aVers: [0, 4.8, 30], fov: 30}, sujet: [0, 4.4, 30.5], rayon: 3, lp: lpDedans(),
+		jeu: ({t}) => <Leo t={t} p={[0, 0, 30]} lacet={0} expr="determine" tn={LEO_LETTRE} ceinture={0.8} a={{brasD: [10, 78, 8, 0, 0], brasG: [10, 78, 8, 0, 0]}} />},
+	// ======================================== ligne 16 : la main a secoué la boule, j'ai volé, plus haut que d'habitude
+	{n: "16a", t: L(16), lieu: "boule", lum: DEHORS_P, vue: {de: cm(24, 112, 118), vers: [-20, 120, 0], a: cm(24, 112, 118), aVers: [0, 220, 0], fov: 43, flou: 2, near: 20}, sujet: C, kf: lineaire,
+		lp: ({t}) => {const s = etatSecousse(Math.max(0, t - T_SEC16)); return {pose: s.pose, tempete: s.tempete, main: <MainEnfant {...s.main} />, verre: V_SANS_EMPR};}},
+	{n: "16b", t: M(16, "J'ai"), lieu: "boule", lum: DEDANS_L, cam: (t) => {const q = leoVol2(t); return {de: [q[0] + 8, q[1] - 6, q[2] + 12], vers: [q[0], q[1] + 2, q[2]], fov: 46, penche: 10, secousse: 0.2};}, sujet: null, rayon: 3, lp: lpDedans({tempete: 0.9}),
+		jeu: ({t}) => <Ac nom="Leo" t={t} {...LEO_LETTRE} pos={leoVol2(t)} lacet={20 + t * 70} a={poseEmporte(t)} expr="determine" roulis={20} parties={VIF.souffle} />},
+	{n: "16c", t: M(16, "Plus"), lieu: "boule", lum: DEDANS_L, cam: (t) => {const q = leoVol2(t); return {de: [q[0] + 16, q[1] - 14, q[2] + 24], vers: [q[0] - 4, q[1] + 6, q[2]], fov: 52, penche: 6, secousse: 0.15};}, sujet: null, rayon: 3, lp: lpDedans({tempete: 0.7}),
+		jeu: ({t}) => <Ac nom="Leo" t={t} {...LEO_LETTRE} pos={leoVol2(t)} lacet={20 + t * 70} a={poseEmporte(t)} expr="determine" roulis={20} parties={VIF.souffle} />},
+	// ======================================== ligne 17 : j'ai poussé la lettre dans la fissure, elle est passée
+	{n: "17a", t: L(17), lieu: "boule", lum: {...DEHORS_P, plageNette: 40}, vue: {de: horsVerre(74, 0, 22, 14), vers: surSphere(81, 0, -2), a: horsVerre(77, 0, 15, 8), aVers: surSphere(82, 0, -2), fov: 26, near: 1}, sujet: surSphere(81, 0, -2), rayon: 3, lp: () => ({verre: {...V_SANS_EMPR, fissure: 1, loupe: 0.2, reflet: 1.4}}),
+		jeu: ({t}) => <LeoAuVerre tenue={LEO_LETTRE} lat={79} lon={0} t={t} expr="determine" buee={0.3} a={{...POSE_COLLE, brasD: [150, 50, 20, 0, 0], brasG: [150, 50, 20, 0, 0], cou: [-20, 0, 0]}} />},
+	{n: "17b", t: M(17, "Elle"), lieu: "boule", lum: {...DEHORS_P, plageNette: 4000}, cam: (t) => {const p = lettreChute(t); return {de: [p[0] + 60, p[1] + 26, p[2] + 110], vers: [p[0], p[1] - 4, p[2]], fov: 40, near: 6};}, sujet: null, lp: ({t}) => ({verre: {...V_SANS_EMPR, fissure: 1}, dehors: <LettreRoulee p={lettreChute(t)} t={t} s={1} />})},
+	// ======================================== ligne 18 : pour la première fois, quelque chose était sorti de la ville
+	{n: "18a", t: L(18), lieu: "boule", lum: DEDANS, vue: {de: [4, 4.6, 74], vers: [0, 6, 30], a: [2, 5.0, 64], aVers: [0, 6, 30], fov: 46}, sujet: [0, 4, 36], rayon: 9, lp: lpDedans({tempete: 0.2}),
+		jeu: ({t}) => <Foule t={t} liste={FOULE_PLACE} ceinture expr="joie" a={(tt, i) => ({brasD: [150 + 16 * sin(tt * 9 + i), 10, 20, 0, 0], brasG: [150 + 16 * sin(tt * 9 + i + 1.6), 10, 20, 0, 0]})} />},
+	{n: "18b", t: M(18, "quelque"), lieu: "boule", lum: {...DEHORS_P, plageNette: 40}, vue: {de: [40, 168, 62], vers: surSphere(60, 6, 0), a: [30, 166, 46], aVers: surSphere(60, 4, -2), fov: 28, near: 1}, sujet: surSphere(60, 4, -2), rayon: 3, lp: () => ({verre: {loupe: 0.2, reflet: 1.6, empreintes: 0}}),
+		jeu: ({t}) => <LeoAuVerre tenue={LEO_HIVER} lat={60} lon={8} t={t} expr="joie" buee={0.2} />},
+	// ======================================== ligne 19 : le lendemain, on a attendu, rien
+	{n: "19a", t: L(19), lieu: "boule", lum: DEDANS, vue: {de: [3, 5.0, 74], vers: [0, 14, 20], a: [2, 5.0, 66], aVers: [0, 22, 20], fov: 48}, sujet: [0, 4, 36], rayon: 9, lp: lpDedans(),
+		jeu: ({t}) => <Foule t={t} liste={FOULE_PLACE} ceinture expr="neutre" a={(tt, i) => ({brasD: REST_B, brasG: REST_B, cou: [-34, 0, 0]})} />},
+	{n: "19b", t: M(19, "Rien"), lieu: "boule", lum: DEDANS, vue: {de: [5.6, 3.0, 40], vers: [0, 1.0, 30], a: [4.4, 2.6, 37.6], aVers: [0, 1.0, 30], fov: 36}, sujet: [0, 1.4, 30], rayon: 3, lp: lpDedans(),
+		jeu: ({t}) => <Biscotte p={[0, 0, 30]} ry={10} t={t} pose={t < M(19, "Rien") + 0.35 ? "assis" : "couche"} expr={t < M(19, "Rien") + 0.3 ? "neutre" : "triste"} queue={0} s={1.0} echarpe />},
+	// ======================================== ligne 20 : à 18 h, personne n'a secoué la boule, pour la première fois de l'histoire
+	{n: "20a", t: L(20), lieu: "boule", lum: DEDANS_L, vue: {de: [-14, 19, 0], vers: [-26, 26, -32], a: [-18, 22, -4], aVers: [-26, 26, -32], fov: 36}, sujet: null, lp: lpDedans()},
+	{n: "20b", t: M(20, "personne"), lieu: "boule", lum: DEDANS, vue: {de: [3, 5.0, 74], vers: [0, 6, 30], a: [2, 4.8, 62], aVers: [0, 6, 30], fov: 46}, sujet: [0, 4, 36], rayon: 9, lp: lpDedans(),
+		jeu: ({t}) => <Foule t={t} liste={FOULE_PLACE} ceinture expr="surpris" a={(tt, i) => ({brasD: REST_B, brasG: REST_B, cou: [0, 28 * sin(tt * 1.3 + i * 2), 0]})} />},
+	{n: "20c", t: M(20, "Pour"), lieu: "boule", lum: DEDANS_L, vue: {de: [-14, 19, 0], vers: [-26, 26, -32], a: [-20, 24, -8], aVers: [-26, 26, -32], fov: 30}, sujet: null, lp: lpDedans()},
+	// ======================================== ligne 21 : à minuit, une lumière s'est allumée dehors
+	{n: "21a", t: L(21), lieu: "boule", lum: ECL_BOULE.dehorsNuit, vue: {de: cm(26, 108, 56), vers: [0, 60, 0], a: cm(20, 106, 48), aVers: [0, 62, 0], fov: 38, flou: 2, near: 20}, sujet: C, lp: ({t}) => {const k = lis(k01(t, M(21, "lumière") - 0.1, M(21, "allumée") + 0.3)); return {lampe: k, sapinSalon: 0.3 + 0.7 * k, feu: 0.15 + 0.5 * k, guirlandes: k, verre: {...V_SANS_EMPR, loupe: 0.55}};}},
+	{n: "21b", t: M(21, "allumée") + 0.1, lieu: "boule", lum: DEDANS_L, vue: {de: [2, 4.6, 74], vers: [0, 8, 20], a: [1, 4.8, 64], aVers: [0, 12, 20], fov: 48}, sujet: [0, 4, 34], rayon: 9, lp: lpDedans({lampe: 1}),
+		jeu: ({t}) => <Foule t={t} liste={FOULE_PLACE.slice(0, 8)} ceinture expr="surpris" a={(tt, i) => ({brasD: REST_B, brasG: REST_B, cou: [10, 0, 0]})} />},
+	// ======================================== ligne 22 : contre la boule, un papier, écrit en énorme, et à l'envers
+	{n: "22a", t: L(22), lieu: "boule", lum: NUIT, vue: {de: [0, 46, -84], vers: [0, 80, 112], a: [0, 46, -76], aVers: [0, 76, 112], fov: 64}, sujet: [0, 40, 60], lp: () => ({verre: {...V_SANS_EMPR, flouSalon: 0}, lampe: 1, dehors: <FeuilleVivants retro={1} />, reverberes: 1})},
+	{n: "22b", t: M(22, "Écrit"), lieu: "boule", lum: NUIT, vue: {de: [0, 60, -50], vers: [0, 78, 112], a: [0, 66, -40], aVers: [0, 74, 112], fov: 50}, sujet: [0, 40, 60], lp: () => ({verre: {...V_SANS_EMPR, flouSalon: 0}, lampe: 1, dehors: <FeuilleVivants retro={1} />, reverberes: 1})},
+	{n: "22c", t: M(22, "Et"), lieu: "boule", lum: NUIT, vue: {de: [0, 8, 58], vers: [0, 52, 112], a: [0, 8, 50], aVers: [0, 56, 112], fov: 64}, sujet: [0, 6, 50], rayon: 5, lp: () => ({verre: {...V_SANS_EMPR, flouSalon: 0}, lampe: 1, dehors: <FeuilleVivants retro={1} />, reverberes: 1}),
+		jeu: ({t}) => <Leo t={t} p={[0, 0, 54]} lacet={180} expr="surpris" a={{...MAINS, cou: [-12, 0, 0]}} />},
+	// ======================================== ligne 23 : trois mots
+	{n: "23a", t: L(23) - 0.1, lieu: "boule", lum: NUIT, vue: {de: [2.4, 5.6, 52], vers: [0, 4.6, 40], a: [1.6, 5.2, 49], aVers: [0, 4.8, 40], fov: 28}, sujet: [0, 4.6, 40], rayon: 3, lp: () => ({verre: {...V_SANS_EMPR, flouSalon: 0}, lampe: 1, dehors: <FeuilleVivants retro={1} />, reverberes: 1}),
+		jeu: ({t}) => <Leo t={t} p={[0, 0, 40]} lacet={0} expr="determine" regard={[0, 0.6]} a={{...MAINS, cou: [-8, 0, 0]}} />},
+	// ======================================== ligne 24 : « Vous êtes vivants ? » (texte à l'endroit, en grand)
+	{n: "24a", t: L(24) - 0.05, lieu: "boule", lum: {...eclAllumage(1), plageNette: 300}, vue: {de: cm(0, 88, 58), vers: [0, 76, 125], a: cm(0, 88, 50), aVers: [0, 78, 125], fov: 20, near: 10}, sujet: [0, 72, 125], lp: () => ({lampe: 1, dehors: <FeuilleVivants />, verre: V_SANS_EMPR})},
+];
+/** Léo emporté (8) : monte du sol au verre en tourbillonnant. */
+function leoVol(t: number): V3 {const u = lis(k01(t, M(8, "je"), M(8, "Contre")));return [mx(0, 10, u) + 6 * sin(t * 3.1) * u, mx(5, 118, u), mx(30, 10, u) + 8 * Math.cos(t * 2.6) * u];}
+/** Léo emporté (16-17) : monte plus haut, vers la fissure. */
+function leoVol2(t: number): V3 {const u = lis(k01(t, M(16, "J'ai"), L(17) + 0.1));return [mx(0, 4, u) + 5 * sin(t * 3.1) * u, mx(5, 150, u), mx(30, -4, u) + 6 * Math.cos(t * 2.6) * u];}
+/** La lettre qui tombe dehors, de la fissure (sommet) au tapis. */
+function lettreChute(t: number): V3 {
+	const k = k01(t, M(17, "Elle") + 0.05, M(17, "passée") + 0.95), p0: V3 = [0, 172, 0], p1: V3 = [BOULE.piedCommode[0] + 40, BOULE.piedCommode[1] + 6, BOULE.piedCommode[2] + 120];
+	const d = k * k; return [mx(p0[0], p1[0], k) + 30 * Math.sin(k * 5) * k, mx(p0[1], p1[1], d), mx(p0[2], p1[2], k) + 20 * k];
+}
+const Bx: React.FC<{p: V3; s: V3; c: string}> = ({p, s, c}) => <mesh position={p} castShadow receiveShadow><boxGeometry args={s} /><meshStandardMaterial color={c} roughness={0.7} /></mesh>;
+void lerp3; void hautVerre; void Cadeau; void bruit;
+
+// ---------------------------------------------------------------- scène
+const Scene: React.FC<{t: number}> = ({t: tv}) => {
+	const pret = usePret4();
+	const t = Math.min(tv, T_FIGE);
+	let i = 0; for (let j = 0; j < PLANS.length; j++) if (t >= PLANS[j].t) i = j;
+	const p = PLANS[i], fin = i + 1 < PLANS.length ? PLANS[i + 1].t : T_FIGE + 0.5, d = t - p.t, k = d / (fin - p.t);
+	const O: V3 = p.lieu === "piece" ? [BOULE.O[0], BOULE.O[1] + 20000, BOULE.O[2]] : BOULE.O;
+	const w = (q: V3): V3 => [q[0] + O[0], q[1] + O[1], q[2] + O[2]];
+	const hn = (g: number, am: number): V3 => [bruit(t * 0.9, g) * am, bruit(t * 1.1, g + 3) * am * 0.8, bruit(t * 0.8, g + 6) * am];
+	const pv = p.cam ? p.cam(t) : p.vue!;
+	const big = p.lieu === "boule" && (pv.near ?? 0.1) >= 3;
+	const od = big ? [0, 0, 0] as V3 : hn(1, 0.07), ov = big ? [0, 0, 0] as V3 : hn(5, 0.1);
+	const ad = (q: V3, o: V3): V3 => [q[0] + o[0], q[1] + o[1], q[2] + o[2]];
+	const vue: Vue4 = {de: V(...w(ad(pv.de, od))), vers: V(...w(ad(pv.vers, ov))), a: pv.a ? V(...w(ad(pv.a, od))) : undefined, aVers: pv.aVers ? V(...w(ad(pv.aVers, ov))) : undefined, fov: pv.fov, flou: pv.flou, penche: pv.penche, secousse: pv.secousse, near: pv.near, aNear: pv.aNear, far: 30000};
+	const kc = (p.kf ?? vif)(Math.min(1, k));
+	const cam = vue.aVers ? vue.vers.clone().lerp(vue.aVers, kc) : vue.vers;
+	const sujet = p.sujet === null ? null : p.sujet ? V(...w(p.sujet)) : cam;
+	const ecl = {...p.lum};
+	const ctx = {t, d, k, dur: fin - p.t};
+	return (<>
+		<Cam4 v={vue} k={kc} t={t} />
+		<Eclairage4 amb="jour" {...ecl} cible={(sujet ?? cam).toArray() as V3} sujets={sujet && p.jeu ? [sujet] : []} rayon={p.rayon ?? 3} flou={pv.flou ?? 0} net={sujet ?? cam} {...(getInputProps() as Partial<Eclairage4Props>)} />
+		<group position={O}>
+			{p.lieu === "boule"
+				? <LieuBoule t={t} {...(p.lp ? p.lp(ctx) : {})}><HumeurCtx.Provider value="calme">{pret && p.jeu?.(ctx)}</HumeurCtx.Provider></LieuBoule>
+				: <><PieceMaison t={t} {...(p.piece ? p.piece(ctx) : {})} /><HumeurCtx.Provider value="calme">{pret && p.jeu?.(ctx)}</HumeurCtx.Provider></>}
+		</group>
+	</>);
+};
+
+// ---------------------------------------------------------------- sous-titres
+const AFF: [string[], string][] = [
+	[["trois", "cent", "soixante-cinq"], "365"], [["dix-huit", "heures", "moins", "une"], "18 h moins 1"], [["dix-huit", "heures"], "18 h"], [["douze", "ans"], "12 ans"], [["vingt", "décembre"], "20 décembre"],
+];
+const MOTS: Mot[] = (() => {
+	const out: Mot[] = [];
+	for (let i = 0; i < MT.length; i++) {
+		const f = AFF.find(([ws]) => ws.every((x, j) => MT[i + j] && MT[i + j].ligne === MT[i].ligne && MT[i + j].mot.toLowerCase() === x));
+		if (f) {out.push({mot: f[1], debut: MT[i].debut, fin: MT[i + f[0].length - 1].fin, ligne: MT[i].ligne, fp: MT[i + f[0].length - 1].fp}); i += f[0].length - 1;} else out.push(MT[i]);
+	}
+	return out;
+})();
+type Bloc = {m: string; debut: number; fin: number};
+const BLOCS: Bloc[] = (() => {
+	const out: Bloc[] = [];
+	for (let i = 0; i < MOTS.length; i++) {
+		const a = MOTS[i], b = MOTS[i + 1];
+		if (b && !a.fp && b.ligne === a.ligne && a.mot.length + b.mot.length <= 10 && b.debut - a.fin < 0.25) {out.push({m: `${a.mot} ${b.mot}`, debut: a.debut, fin: b.fin}); i++;}
+		else out.push({m: a.mot, debut: a.debut, fin: a.fin});
+	}
+	return out;
+})();
+const COUL: [RegExp, string][] = [[/\d/, "#ffd93b"], [/boule|neige/i, "#ffd93b"], [/dix-huit/i, "#ffd93b"], [/Père|Noël/i, "#ffd93b"], [/lettre/i, "#ffd93b"], [/fissure/i, "#ffd93b"], [/vivants/i, "#ffd93b"], [/maire/i, "#ff9a8a"], [/Biscotte/i, "#e8b878"]];
+const SousTitres: React.FC<{f: number}> = ({f}) => {
+	const t = f / 30;
+	let j = -1; for (let q = 0; q < BLOCS.length; q++) if (t >= BLOCS[q].debut - 0.03) j = q; else break;
+	if (j < 0 || t > T_NOIR) return null;
+	const b = BLOCS[j], suiv = BLOCS[j + 1];
+	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
+	let pi = 0; for (let q = 0; q < PLANS.length; q++) if (Math.min(t, T_FIGE) >= PLANS[q].t) pi = q;
+	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
+	const c = COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
+	return (
+		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1250}}>
+			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>
+		</AbsoluteFill>
+	);
+};
+// ---------------------------------------------------------------- cartons jaunes (haut de l'image) et compteur « J-4 » (coin)
+type Carton = {t0: number; t1: number; l: string[]; y: number; fs: number; c?: string};
+const CARTONS: Carton[] = [
+	{t0: 0.0, t1: 2.3, l: ["ON VIT DANS UNE", "BOULE À NEIGE"], y: 250, fs: 104},
+	{t0: M(1, "été") - 0.05, t1: M(1, "été") + 0.8, l: ["« ÉTÉ »"], y: 330, fs: 200},
+	{t0: L(2), t1: M(2, "quelqu'un") - 0.1, l: ["18 H"], y: 330, fs: 230, c: "#ff5a4a"},
+	{t0: M(20, "à") - 0.05, t1: M(20, "personne"), l: ["18 H"], y: 330, fs: 230, c: "#ff5a4a"},
+];
+const Cartons: React.FC<{f: number}> = ({f}) => {
+	const t = f / 30;
+	return <>{CARTONS.filter((c) => t >= c.t0 && t < c.t1).map((c, i) => {
+		const s = interpolate(spring({frame: Math.round((t - c.t0) * 30), fps: 30, config: {damping: 10, stiffness: 240, mass: 0.6}}), [0, 1], [0.55, 1]);
+		return <AbsoluteFill key={i} style={{justifyContent: "flex-start", alignItems: "center", paddingTop: c.y}}>
+			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: c.fs, lineHeight: 1.02, color: c.c ?? "#ffd93b", WebkitTextStroke: `${Math.round(c.fs / 6.5)}px #0d0d10`, paintOrder: "stroke fill", textShadow: "0 8px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1020}}>
+				{c.l.map((x, j) => <div key={j}>{x}</div>)}
+			</div>
+		</AbsoluteFill>;
+	})}</>;
+};
+const T_J4 = L(15);
+const Compteur: React.FC<{t: number; txt?: string}> = ({t, txt = "J-4"}) => t < T_J4 || t >= T_NOIR ? null : (
+	<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "flex-end", paddingTop: 110, paddingRight: 56}}>
+		<div style={{transform: `scale(${interpolate(spring({frame: Math.round((t - T_J4) * 30), fps: 30, config: {damping: 9, stiffness: 220, mass: 0.6}}), [0, 1], [1.8, 1])})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 150, lineHeight: 1, color: "#ff3b30", WebkitTextStroke: "20px #0d0d10", paintOrder: "stroke fill", textShadow: "0 8px 0 rgba(0,0,0,0.4)"}}>{txt}</div>
+	</AbsoluteFill>);
+const Voiles: React.FC<{t: number}> = ({t}) => t >= T_NOIR ? <AbsoluteFill style={{backgroundColor: "#000"}} /> : null;
+
+const rendu = (t: number) => (
+	<ThreeCanvas width={1080} height={1920} shadows dpr={1} gl={{antialias: false}}>
+		<Scene t={t} />
+	</ThreeCanvas>
+);
+export const BouleP1: React.FC = () => {
+	const f = useCurrentFrame(), t = f / 30;
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			<Sequence from={0} durationInFrames={Math.round(FIN * 30)}>
+				{rendu(t)}
+				<Voiles t={t} />
+				<Cartons f={f} />
+				<Compteur t={t} />
+				<SousTitres f={f} />
+			</Sequence>
+			<Audio src={staticFile(`ep/${SLUG}/voice.mp3`)} />
+			<Audio src={staticFile(`ep/${SLUG}/bruitages.mp3`)} />
+			<Sequence from={Math.round(FIN * 30)} durationInFrames={DUREE_CARTON_FIN}>
+				<CartonFin fond={`ep/${SLUG}/fond-carton.jpg`} partie={1} titre="Qui a écrit ça, d'après toi ?" haut={170} tailleTitre={66} />
+				<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "flex-end", paddingTop: 110, paddingRight: 56}}><div style={{fontFamily: "Outfit", fontWeight: 900, fontSize: 150, lineHeight: 1, color: "#ff3b30", WebkitTextStroke: "20px #0d0d10", paintOrder: "stroke fill"}}>J-3</div></AbsoluteFill>
+			</Sequence>
+		</AbsoluteFill>
+	);
+};
+
+/** Relecture : sans props, images 0…N-1 à 12 %, N…2N-1 à 50 %, 2N…3N-1 à 92 % de chaque plan ; `liste` = [[n° du plan, instant 0…1], …] ;
+ * `pas` = une image tous les `pas` s ; `sansTexte` (image sans sous-titres, pour le fond du carton). */
+export const N_RELECTURE_BOULE = PLANS.length * 3;
+export const PLANS_BOULE = PLANS.map((p) => ({n: p.n, t: p.t}));
+export const T_FIGE_BOULE = T_FIGE;
+const POS3 = [0.12, 0.5, 0.92];
+export const RelectureBoule: React.FC<{pos?: number; liste?: [string, number][]; pas?: number; sansTexte?: boolean}> = ({pos, liste, pas, sansTexte}) => {
+	const f = useCurrentFrame(), N = PLANS.length;
+	let i = f % N, u = pos ?? POS3[Math.floor(f / N) % 3];
+	if (liste) {const e = liste[Math.min(f, liste.length - 1)]; i = Math.max(0, PLANS.findIndex((q) => q.n === e[0])); u = e[1];}
+	let t = 0;
+	if (pas) {t = Math.min(f * pas, T_FIGE); i = 0; for (let j = 0; j < N; j++) if (t >= PLANS[j].t) i = j; u = (t - PLANS[i].t) / ((i + 1 < N ? PLANS[i + 1].t : T_FIGE + 0.5) - PLANS[i].t);}
+	else {const a = PLANS[i].t, b = i + 1 < N ? PLANS[i + 1].t : T_FIGE + 0.5; t = a + (b - a) * u;}
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(t)}
+			{!sansTexte && <><Cartons f={Math.round(t * 30)} /><Compteur t={t} /><SousTitres f={Math.round(t * 30)} />
+				<div style={{position: "absolute", top: 40, left: 40, fontSize: 90, fontFamily: "Outfit", fontWeight: 900, color: "#fff", WebkitTextStroke: "8px #000", paintOrder: "stroke fill"}}>{PLANS[i].n}<span style={{fontSize: 50}}> {Math.round(u * 100)}%</span></div></>}
+		</AbsoluteFill>
+	);
+};

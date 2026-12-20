@@ -1,0 +1,23 @@
+[
+  { "id": "accroche", "line": 0, "decor": "bureau", "cadrage": "plan de l'image de contrôle, lente avancée vers la carte", "action": "AGLOE s'écrit au croisement" },
+  { "id": "annees", "line": 1, "decor": "bureau", "cadrage": "plan large, travelling latéral", "action": "les deux cartographes au travail" },
+  { "id": "otto-nom", "line": 1, "word": "Otto", "decor": "bureau", "cadrage": "gros plan Otto", "action": "étiquette « Otto G. Lindberg »" },
+  { "id": "ernest-nom", "line": 1, "word": "Ernest", "decor": "bureau", "cadrage": "panoramique vers Ernest", "action": "étiquette « Ernest Alpers »" },
+  { "id": "esso", "line": 1, "word": "dessinent", "decor": "bureau, vue du dessus", "cadrage": "plongée verticale", "action": "les cartes Esso tombent sur le bureau" },
+  { "id": "copieur", "line": 2, "decor": "bureau du concurrent", "cadrage": "avancée vers le calque", "action": "le copieur décalque la route" },
+  { "id": "idee", "line": 3, "decor": "bureau", "cadrage": "avancée jusqu'au gros plan d'Otto, spot sombre", "action": "Otto sournois" },
+  { "id": "croisement", "line": 4, "decor": "carte, vue du dessus", "cadrage": "zoom sur le croisement", "action": "AGLOE s'écrit sur le dernier mot" },
+  { "id": "initiales", "line": 5, "decor": "carte, vue du dessus assombrie", "cadrage": "fixe", "action": "les initiales quittent les noms et forment AGLOE" },
+  { "id": "rien", "line": 6, "decor": "Catskills, croisement vide", "cadrage": "drone en dérive lente", "action": "un corbeau sur un piquet" },
+  { "id": "piege", "line": 7, "decor": "bureau, vue du dessus", "cadrage": "plongée sur la tapette", "action": "la tapette appâtée avec AGLOE claque sur « copie »" },
+  { "id": "rand", "line": 8, "decor": "bureau", "cadrage": "plan moyen", "action": "ils déplient la carte Rand McNally, choc sur « Agloe »" },
+  { "id": "rm-zoom", "line": 8, "word": "et", "decor": "carte Rand McNally, vue du dessus", "cadrage": "zoom sur Agloe", "action": "cercle rouge, puis tampon « COPIÉ ! » sur la phrase suivante" },
+  { "id": "archives", "line": 10, "decor": "archives de Rand McNally", "cadrage": "avancée vers le registre", "action": "l'archiviste montre la ligne AGLOE, surlignée sur « commerce »" },
+  { "id": "lodge", "line": 11, "decor": "Catskills, même cadrage que « rien »", "cadrage": "drone puis avancée vers l'enseigne", "action": "le pavillon Agloe Lodge sort de terre" },
+  { "id": "existe", "line": 12, "decor": "bureau", "cadrage": "gros plan des deux visages", "action": "choc et grimace" },
+  { "id": "papier", "line": 13, "decor": "carte en plongée oblique", "cadrage": "rasant sur le croisement", "action": "des maisons de papier se déplient" },
+  { "id": "roman", "line": 13, "word": "Agloe", "decor": "bureau, vue du dessus", "cadrage": "plongée", "action": "le roman glisse sur le bureau" },
+  { "id": "gnis", "line": 14, "decor": "bureau, vue du dessus", "cadrage": "plongée sur la fiche", "action": "tampon « NON OFFICIEL » sur « mention »" },
+  { "id": "village", "line": 15, "decor": "Catskills, au ras de la route", "cadrage": "avancée vers le panneau", "action": "panneau « Petit-Trou, 3 habitants »" },
+  { "id": "boucle", "line": 15, "word": "Il", "decor": "bureau", "cadrage": "retour exact au cadrage de l'accroche", "action": "la carte redevient vierge : la vidéo boucle" }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Le fauteuil a tourné.",
+  "debut": 0.25,
+  "fin": 1.016
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "C'était mamie. Avec une barbe blanche. Collée.",
+  "debut": 1.396,
+  "fin": 4.152
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Mamie, c'était le Père Noël. Depuis dix ans.",
+  "debut": 4.532,
+  "fin": 6.632
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Elle m'a serré si fort que j'ai perdu un centimètre.",
+  "debut": 7.012,
+  "fin": 9.023
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Elle a dit : « L'ancien était fatigué. Il m'a donné son manteau. Et quand on porte le manteau, on ne rentre plus jamais chez soi. »",
+  "debut": 9.403,
+  "fin": 14.615
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Papi le savait. Chaque premier décembre, il pliait les genoux sous la toise. Juste pour la voir.",
+  "debut": 14.995,
+  "fin": 18.972
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Dix ans de mal au dos.",
+  "debut": 19.352,
+  "fin": 20.159
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Et cette année, il voulait garder le manteau. Rester ici pour toujours. Pour qu'elle, elle rentre.",
+  "debut": 20.539,
+  "fin": 24.562
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Mamie a dit non. Papi a dit oui. Ils se disputaient comme à la maison.",
+  "debut": 24.942,
+  "fin": 27.865
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Moi, je ne voulais perdre ni l'un ni l'autre.",
+  "debut": 28.245,
+  "fin": 29.642
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Et puis j'ai vu la commande. Un million de cadeaux. Tous avec la même étiquette : « Offert par le maire. »",
+  "debut": 30.022,
+  "fin": 34.255
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Alors j'ai eu une idée.",
+  "debut": 34.635,
+  "fin": 35.449
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Le vingt-quatre, le maire est venu à l'atelier, vérifier sa commande. Avec ses chaussures, bien sûr.",
+  "debut": 35.829,
+  "fin": 39.492
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Biscotte lui a volé une chaussure.",
+  "debut": 39.872,
+  "fin": 41.277
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Un mètre quarante-neuf.",
+  "debut": 41.657,
+  "fin": 42.421
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Pouf.",
+  "debut": 42.801,
+  "fin": 42.971
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Il a crié : « Je suis le maire ! Je veux la plus grande place ! » Mamie lui a tendu le manteau.",
+  "debut": 43.351,
+  "fin": 47.176
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Il l'a mis. Il a dit merci. Personne ne lui a expliqué. Il rentre le premier janvier. Il ne le sait pas encore.",
+  "debut": 47.556,
+  "fin": 52.436
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Le million de cadeaux, c'est lui qui les livre. Tout seul.",
+  "debut": 52.816,
+  "fin": 55.169
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Il est resté coincé dans la cheminée de la boulangerie. Le boulanger lui a vendu un croissant. Huit euros.",
+  "debut": 55.549,
+  "fin": 59.781
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Le soir du réveillon, à la maison, il y avait papi. Et mamie. Pour la première fois en dix ans.",
+  "debut": 60.161,
+  "fin": 63.785
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Maman s'est penchée pour serrer mamie dans ses bras. En décembre.",
+  "debut": 64.165,
+  "fin": 66.841
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Pouf.",
+  "debut": 67.221,
+  "fin": 67.391
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Elle rentre en mars.",
+  "debut": 67.771,
+  "fin": 68.535
+ }
+]

@@ -1,0 +1,322 @@
+{
+  "slug": "2026-10-26-detecteur-de-mensonges",
+  "title": "Et si tu savais toujours quand on te ment ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "vocal",
+      "text": "Ton pote t'envoie un vocal :",
+      "pause": 0.05
+    },
+    {
+      "id": "s01b",
+      "shot": "vocal",
+      "text": "« J'arrive dans cinq minutes. »",
+      "pause": 0.05,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s02",
+      "shot": "vocal",
+      "text": "",
+      "pause": 0.5,
+      "sfx": "bip"
+    },
+    {
+      "id": "s03",
+      "shot": "lit",
+      "text": "Il est encore dans son lit.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04",
+      "shot": "oreille",
+      "text": "Depuis ce matin, chaque fois qu'on te ment… tu entends un bip.",
+      "pause": 0.1
+    },
+    {
+      "id": "s05",
+      "shot": "personne",
+      "text": "Et personne d'autre ne l'entend.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "tagPlus",
+      "text": "Les avantages.",
+      "pause": 0.07
+    },
+    {
+      "id": "s07",
+      "shot": "vendeur",
+      "text": "Le vendeur te jure que la voiture n'a jamais eu d'accident.",
+      "pause": 0.05
+    },
+    {
+      "id": "s07b",
+      "shot": "vendeur",
+      "text": "",
+      "pause": 0.45,
+      "sfx": "bip"
+    },
+    {
+      "id": "s07c",
+      "shot": "vendeur",
+      "text": "Tu pars.",
+      "pause": 0.15
+    },
+    {
+      "id": "s08",
+      "shot": "poker",
+      "text": "Au poker, tout le monde bluffe.",
+      "pause": 0.05
+    },
+    {
+      "id": "s08b",
+      "shot": "poker",
+      "text": "",
+      "pause": 0.95,
+      "sfx": "bip3"
+    },
+    {
+      "id": "s08c",
+      "shot": "poker",
+      "text": "Tu ramasses tout.",
+      "pause": 0.15
+    },
+    {
+      "id": "s09",
+      "shot": "patron",
+      "text": "Ton patron te promet une augmentation… l'an prochain.",
+      "pause": 0.05
+    },
+    {
+      "id": "s09b",
+      "shot": "patron",
+      "text": "",
+      "pause": 0.45,
+      "sfx": "bip"
+    },
+    {
+      "id": "s09c",
+      "shot": "postule",
+      "text": "Tu postules ailleurs.",
+      "pause": 0.15
+    },
+    {
+      "id": "s10",
+      "shot": "soeur",
+      "text": "Ta petite sœur, la bouche pleine de chocolat :",
+      "pause": 0.03
+    },
+    {
+      "id": "s10b",
+      "shot": "soeur",
+      "text": "« C'est pas moi ! »",
+      "pause": 0.05,
+      "voice": {
+        "name": "fr-FR-EloiseNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s10c",
+      "shot": "soeur",
+      "text": "",
+      "pause": 0.5,
+      "sfx": "bip"
+    },
+    {
+      "id": "s11",
+      "shot": "tagMoins",
+      "text": "Le revers.",
+      "pause": 0.07
+    },
+    {
+      "id": "s12",
+      "shot": "foule",
+      "text": "Les gens mentent… tout le temps.",
+      "pause": 0.15
+    },
+    {
+      "id": "s13",
+      "shot": "pull",
+      "text": "« Joli pull ! »",
+      "pause": 0.0,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s13b",
+      "shot": "pull",
+      "text": "",
+      "pause": 0.35,
+      "sfx": "bip"
+    },
+    {
+      "id": "s13c",
+      "shot": "soiree",
+      "text": "« Trop bien, ta soirée ! »",
+      "pause": 0.0,
+      "voice": {
+        "name": "fr-FR-VivienneMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s13d",
+      "shot": "soiree",
+      "text": "",
+      "pause": 0.35,
+      "sfx": "bip"
+    },
+    {
+      "id": "s13e",
+      "shot": "ecoute",
+      "text": "« Je t'écoute, vas-y. »",
+      "pause": 0.0,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s13f",
+      "shot": "ecoute",
+      "text": "",
+      "pause": 0.4,
+      "sfx": "bip"
+    },
+    {
+      "id": "s13g",
+      "shot": "mere",
+      "text": "Ta mère, à deux heures du matin :",
+      "pause": 0.03
+    },
+    {
+      "id": "s13h",
+      "shot": "mere",
+      "text": "« Non, non, je ne suis pas fatiguée. »",
+      "pause": 0.05,
+      "voice": {
+        "name": "fr-FR-VivienneMultilingualNeural",
+        "rate": "-4%"
+      }
+    },
+    {
+      "id": "s13i",
+      "shot": "mere",
+      "text": "",
+      "pause": 0.45,
+      "sfx": "bip"
+    },
+    {
+      "id": "s14",
+      "shot": "compteur",
+      "text": "Plus de deux cents bips par jour.",
+      "pause": 0.15
+    },
+    {
+      "id": "s15",
+      "shot": "questions",
+      "text": "Tu arrêtes de poser des questions.",
+      "pause": 0.05
+    },
+    {
+      "id": "s15b",
+      "shot": "seul",
+      "text": "Tu n'as plus envie d'entendre les réponses.",
+      "pause": 0.3
+    },
+    {
+      "id": "s16",
+      "shot": "miroir",
+      "text": "Un soir, devant le miroir, tu te dis :",
+      "pause": 0.1
+    },
+    {
+      "id": "s16b",
+      "shot": "miroir",
+      "text": "« Ça va. Je vais bien. »",
+      "pause": 0.1,
+      "voice": {
+        "name": "fr-FR-HenriNeural",
+        "rate": "-6%"
+      }
+    },
+    {
+      "id": "s17",
+      "shot": "miroir",
+      "text": "",
+      "pause": 0.9,
+      "sfx": "bip"
+    },
+    {
+      "id": "s18",
+      "shot": "titre",
+      "text": "",
+      "pause": 1.6
+    },
+    {
+      "id": "s19",
+      "shot": "mamie",
+      "text": "Le lendemain, ta grand-mère te prend la main :",
+      "pause": 0.1
+    },
+    {
+      "id": "s19b",
+      "shot": "mamie",
+      "text": "« Je suis fière de toi. »",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "-12%",
+        "pitch": "-12Hz"
+      }
+    },
+    {
+      "id": "s20",
+      "shot": "attente",
+      "text": "Tu attends le bip…",
+      "pause": 1.3
+    },
+    {
+      "id": "s20b",
+      "shot": "attente",
+      "text": "Rien.",
+      "pause": 0.35
+    },
+    {
+      "id": "s21",
+      "shot": "silence",
+      "text": "Le plus beau silence de ta vie.",
+      "pause": 0.6
+    },
+    {
+      "id": "s22",
+      "shot": "vocalFin",
+      "text": "Et justement… ton pote t'envoie un vocal :",
+      "pause": 0.05
+    },
+    {
+      "id": "s22b",
+      "shot": "vocalFin",
+      "text": "« J'arrive dans cinq minutes. »",
+      "pause": 0.4,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    }
+  ]
+}

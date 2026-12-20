@@ -1,0 +1,5 @@
+{
+ "source": "ElevenLabs Voice Design (« Voice 7.1 », jeune femme française nonchalante, confiante, insolente), créée par Sacha le 20/12/2026 (original-elevenlabs.mp3, texte d'aperçu transcrit par mlx-whisper)",
+ "note": "Romy (Costard blanc) ; référence = 14,75 premières secondes, clonée telle quelle par outils/voix",
+ "precision": "float32"
+}

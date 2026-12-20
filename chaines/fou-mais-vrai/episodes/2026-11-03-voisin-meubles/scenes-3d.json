@@ -1,0 +1,258 @@
+[
+ {
+  "id": "fauteuil",
+  "line": 0,
+  "transition": "cut",
+  "action": "contre-plongée sur le fauteuil inclinable inconnu, seul dans le salon ; carton CAMBRIOLAGE À L'ENVERS"
+ },
+ {
+  "id": "emporte",
+  "line": 1,
+  "transition": "cut",
+  "action": "de nuit, le voisin et son copain emportent le canapé vers la porte"
+ },
+ {
+  "id": "facade",
+  "line": 2,
+  "transition": "fade",
+  "action": "grue descendante sur l'immeuble à deux portes, sapins ; carton LAKEWOOD"
+ },
+ {
+  "id": "arrivee",
+  "line": 2,
+  "transition": "cut",
+  "action": "le couple remonte l'allée avec sa valise",
+  "word": "couple"
+ },
+ {
+  "id": "porte",
+  "line": 3,
+  "transition": "cut",
+  "action": "de l'intérieur, la porte B s'ouvre sur le couple souriant"
+ },
+ {
+  "id": "salon",
+  "line": 3,
+  "transition": "whip",
+  "action": "vue subjective : le salon changé",
+  "word": "plus"
+ },
+ {
+  "id": "choc",
+  "line": 4,
+  "transition": "cut",
+  "action": "gros plan : la femme sous le choc, l'homme inquiet ; LE CANAPÉ ?!"
+ },
+ {
+  "id": "fantomes",
+  "line": 4,
+  "transition": "cut",
+  "action": "plongée : silhouettes du canapé et du fauteuil sur les marques de la moquette",
+  "word": "fauteuil"
+ },
+ {
+  "id": "inclinable",
+  "line": 5,
+  "transition": "cut",
+  "action": "l'homme près du fauteuil inclinable, le repose-pieds jaillit"
+ },
+ {
+  "id": "meuble",
+  "line": 5,
+  "transition": "whip",
+  "action": "le meuble télé vide, la femme le montre",
+  "word": "meuble"
+ },
+ {
+  "id": "sol",
+  "line": 6,
+  "transition": "cut",
+  "action": "au ras du sol : bouteilles de bière et boîtes de pizza, une bouteille roule"
+ },
+ {
+  "id": "liste",
+  "line": 7,
+  "transition": "cut",
+  "action": "la femme écrit la liste, l'homme se gratte la tête"
+ },
+ {
+  "id": "lampes",
+  "line": 8,
+  "transition": "fade",
+  "action": "alignement d'identification : lampes puis tables"
+ },
+ {
+  "id": "gonflable",
+  "line": 8,
+  "transition": "cut",
+  "action": "le canapé gonflable sous le projecteur",
+  "word": "canapé"
+ },
+ {
+  "id": "planche",
+  "line": 8,
+  "transition": "cut",
+  "action": "la planche à repasser",
+  "word": "planche"
+ },
+ {
+  "id": "chaussures",
+  "line": 8,
+  "transition": "cut",
+  "action": "macro : la boîte de chaussures s'ouvre, escarpin rose",
+  "word": "boîte"
+ },
+ {
+  "id": "police",
+  "line": 9,
+  "transition": "fade",
+  "action": "dehors, gyrophares : le policier remonte l'allée"
+ },
+ {
+  "id": "indices",
+  "line": 9,
+  "transition": "cut",
+  "action": "le policier penché sur les boîtes de pizza ; 2 INDICES",
+  "word": "cambrioleur"
+ },
+ {
+  "id": "pizza",
+  "line": 10,
+  "transition": "cut",
+  "action": "macro : la boîte s'ouvre, le ticket de caisse, le nom surligné"
+ },
+ {
+  "id": "pv",
+  "line": 11,
+  "transition": "cut",
+  "action": "macro : la contravention par terre, l'adresse surlignée"
+ },
+ {
+  "id": "regard",
+  "line": 12,
+  "transition": "cut",
+  "action": "le policier lit la contravention puis regarde le mur mitoyen"
+ },
+ {
+  "id": "cote",
+  "line": 12,
+  "transition": "cut",
+  "action": "travelling de la porte B à la porte A ; JUSTE À CÔTÉ",
+  "word": "l'appartement"
+ },
+ {
+  "id": "voisin",
+  "line": 13,
+  "transition": "cut",
+  "action": "la porte A s'ouvre : le voisin, bière à la main, le canapé du couple derrière lui"
+ },
+ {
+  "id": "inculpes",
+  "line": 14,
+  "transition": "fade",
+  "action": "poste de police de Lakewood : les deux hommes inculpés"
+ },
+ {
+  "id": "dixans",
+  "line": 14,
+  "transition": "cut",
+  "action": "gros plan des deux hommes ; 10 ANS",
+  "word": "jusqu'à"
+ },
+ {
+  "id": "tribunal",
+  "line": 14,
+  "transition": "fade",
+  "action": "tribunal : ils secouent la tête ; NON COUPABLES",
+  "word": "ils"
+ },
+ {
+  "id": "comment",
+  "line": 15,
+  "transition": "cut",
+  "action": "la poignée de la porte B ; ?"
+ },
+ {
+  "id": "jure",
+  "line": 16,
+  "transition": "cut",
+  "action": "le voisin jure, main levée, clin d'œil"
+ },
+ {
+  "id": "ouverte",
+  "line": 16,
+  "transition": "cut",
+  "action": "de nuit, la porte B entrouverte ; SA VERSION",
+  "word": "porte"
+ },
+ {
+  "id": "pense",
+  "line": 17,
+  "transition": "cut",
+  "action": "le policier montre la trappe du plancher"
+ },
+ {
+  "id": "coupe",
+  "line": 17,
+  "transition": "fade",
+  "action": "vue en coupe : les deux hommes rampent dans le vide sanitaire ; VIDE SANITAIRE",
+  "word": "dessous"
+ },
+ {
+  "id": "frere",
+  "line": 18,
+  "transition": "fade",
+  "action": "en sépia : le frère rampe sous le plancher ; SON FRÈRE"
+ },
+ {
+  "id": "pourquoi",
+  "line": 19,
+  "transition": "fade",
+  "action": "le couple et le policier perplexes ; POURQUOI ?"
+ },
+ {
+  "id": "explication",
+  "line": 19,
+  "transition": "cut",
+  "action": "le voisin explique, doigt levé",
+  "word": "voisin"
+ },
+ {
+  "id": "bu",
+  "line": 20,
+  "transition": "fade",
+  "action": "de nuit, le voisin dans son fauteuil, bière à la main"
+ },
+ {
+  "id": "appel",
+  "line": 20,
+  "transition": "cut",
+  "action": "le voisin appelle son copain",
+  "word": "appelé"
+ },
+ {
+  "id": "croyait",
+  "line": 21,
+  "transition": "cut",
+  "action": "le voisin à la lampe de poche dans le salon du couple ; DÉMÉNAGÉS ?"
+ },
+ {
+  "id": "abandon",
+  "line": 21,
+  "transition": "cut",
+  "action": "dehors, ils portent le canapé de la porte B à la porte A",
+  "word": "abandonnant"
+ },
+ {
+  "id": "weekend",
+  "line": 22,
+  "transition": "fade",
+  "action": "le couple au bord d'un lac au coucher du soleil ; WEEK-END"
+ },
+ {
+  "id": "final",
+  "line": 23,
+  "transition": "fade",
+  "action": "retour au fauteuil inclinable (cadrage du début), le couple, poings sur les hanches"
+ }
+]

@@ -1,0 +1,1436 @@
+[
+ {
+  "text": "Pour",
+  "start": 0.06,
+  "end": 0.18,
+  "line": 0
+ },
+ {
+  "text": "arrêter",
+  "start": 0.24,
+  "end": 0.58,
+  "line": 0
+ },
+ {
+  "text": "une",
+  "start": 0.6,
+  "end": 0.7,
+  "line": 0
+ },
+ {
+  "text": "épidémie,",
+  "start": 0.74,
+  "end": 1.2,
+  "line": 0
+ },
+ {
+  "text": "Strasbourg",
+  "start": 1.32,
+  "end": 1.881,
+  "line": 0
+ },
+ {
+  "text": "a",
+  "start": 1.941,
+  "end": 1.961,
+  "line": 0
+ },
+ {
+  "text": "payé",
+  "start": 2.101,
+  "end": 2.361,
+  "line": 0
+ },
+ {
+  "text": "des",
+  "start": 2.421,
+  "end": 2.501,
+  "line": 0
+ },
+ {
+  "text": "musiciens.",
+  "start": 2.521,
+  "end": 3.041,
+  "line": 0
+ },
+ {
+  "text": "Parce",
+  "start": 3.261,
+  "end": 3.461,
+  "line": 1
+ },
+ {
+  "text": "que",
+  "start": 3.481,
+  "end": 3.561,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 3.601,
+  "end": 3.701,
+  "line": 1
+ },
+ {
+  "text": "malades",
+  "start": 3.701,
+  "end": 4.001,
+  "line": 1
+ },
+ {
+  "text": "n'arrivaient",
+  "start": 4.001,
+  "end": 4.381,
+  "line": 1
+ },
+ {
+  "text": "plus",
+  "start": 4.401,
+  "end": 4.602,
+  "line": 1
+ },
+ {
+  "text": "à",
+  "start": 4.642,
+  "end": 4.662,
+  "line": 1
+ },
+ {
+  "text": "s'arrêter",
+  "start": 4.742,
+  "end": 5.102,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 5.122,
+  "end": 5.182,
+  "line": 1
+ },
+ {
+  "text": "danser.",
+  "start": 5.222,
+  "end": 5.582,
+  "line": 1
+ },
+ {
+  "text": "Juillet",
+  "start": 5.802,
+  "end": 6.182,
+  "line": 2
+ },
+ {
+  "text": "1518 :",
+  "start": 6.242,
+  "end": 7.082,
+  "line": 2
+ },
+ {
+  "text": "une",
+  "start": 7.202,
+  "end": 7.322,
+  "line": 2
+ },
+ {
+  "text": "femme,",
+  "start": 7.402,
+  "end": 7.682,
+  "line": 2
+ },
+ {
+  "text": "Frau",
+  "start": 7.802,
+  "end": 7.982,
+  "line": 2
+ },
+ {
+  "text": "Troffea,",
+  "start": 8.022,
+  "end": 8.362,
+  "line": 2
+ },
+ {
+  "text": "se",
+  "start": 8.482,
+  "end": 8.582,
+  "line": 2
+ },
+ {
+  "text": "met",
+  "start": 8.622,
+  "end": 8.762,
+  "line": 2
+ },
+ {
+  "text": "à",
+  "start": 8.822,
+  "end": 8.842,
+  "line": 2
+ },
+ {
+  "text": "danser",
+  "start": 8.882,
+  "end": 9.162,
+  "line": 2
+ },
+ {
+  "text": "seule",
+  "start": 9.222,
+  "end": 9.402,
+  "line": 2
+ },
+ {
+  "text": "dans",
+  "start": 9.402,
+  "end": 9.522,
+  "line": 2
+ },
+ {
+  "text": "sa",
+  "start": 9.562,
+  "end": 9.642,
+  "line": 2
+ },
+ {
+  "text": "rue,",
+  "start": 9.723,
+  "end": 9.903,
+  "line": 2
+ },
+ {
+  "text": "sans",
+  "start": 10.023,
+  "end": 10.183,
+  "line": 2
+ },
+ {
+  "text": "musique.",
+  "start": 10.223,
+  "end": 10.623,
+  "line": 2
+ },
+ {
+  "text": "Son",
+  "start": 10.843,
+  "end": 10.983,
+  "line": 3
+ },
+ {
+  "text": "mari",
+  "start": 11.023,
+  "end": 11.243,
+  "line": 3
+ },
+ {
+  "text": "la",
+  "start": 11.323,
+  "end": 11.383,
+  "line": 3
+ },
+ {
+  "text": "supplie",
+  "start": 11.503,
+  "end": 11.823,
+  "line": 3
+ },
+ {
+  "text": "d'arrêter :",
+  "start": 11.823,
+  "end": 12.283,
+  "line": 3
+ },
+ {
+  "text": "elle",
+  "start": 12.403,
+  "end": 12.563,
+  "line": 3
+ },
+ {
+  "text": "danse",
+  "start": 12.603,
+  "end": 12.863,
+  "line": 3
+ },
+ {
+  "text": "au",
+  "start": 12.903,
+  "end": 12.963,
+  "line": 3
+ },
+ {
+  "text": "moins",
+  "start": 13.003,
+  "end": 13.183,
+  "line": 3
+ },
+ {
+  "text": "quatre",
+  "start": 13.263,
+  "end": 13.523,
+  "line": 3
+ },
+ {
+  "text": "jours.",
+  "start": 13.603,
+  "end": 13.923,
+  "line": 3
+ },
+ {
+  "text": "Mais",
+  "start": 14.143,
+  "end": 14.283,
+  "line": 4
+ },
+ {
+  "text": "en",
+  "start": 14.303,
+  "end": 14.383,
+  "line": 4
+ },
+ {
+  "text": "quelques",
+  "start": 14.463,
+  "end": 14.843,
+  "line": 4
+ },
+ {
+  "text": "jours,",
+  "start": 14.883,
+  "end": 15.244,
+  "line": 4
+ },
+ {
+  "text": "ils",
+  "start": 15.364,
+  "end": 15.504,
+  "line": 4
+ },
+ {
+  "text": "sont",
+  "start": 15.564,
+  "end": 15.724,
+  "line": 4
+ },
+ {
+  "text": "plus",
+  "start": 15.784,
+  "end": 15.984,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 16.004,
+  "end": 16.084,
+  "line": 4
+ },
+ {
+  "text": "trente",
+  "start": 16.184,
+  "end": 16.584,
+  "line": 4
+ },
+ {
+  "text": "à",
+  "start": 16.624,
+  "end": 16.644,
+  "line": 4
+ },
+ {
+  "text": "danser",
+  "start": 16.704,
+  "end": 17.084,
+  "line": 4
+ },
+ {
+  "text": "avec",
+  "start": 17.124,
+  "end": 17.304,
+  "line": 4
+ },
+ {
+  "text": "elle.",
+  "start": 17.384,
+  "end": 17.564,
+  "line": 4
+ },
+ {
+  "text": "Donc",
+  "start": 17.784,
+  "end": 18.004,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 18.084,
+  "end": 18.144,
+  "line": 5
+ },
+ {
+  "text": "conseil",
+  "start": 18.184,
+  "end": 18.544,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 18.584,
+  "end": 18.624,
+  "line": 5
+ },
+ {
+  "text": "la",
+  "start": 18.664,
+  "end": 18.744,
+  "line": 5
+ },
+ {
+  "text": "ville",
+  "start": 18.824,
+  "end": 19.044,
+  "line": 5
+ },
+ {
+  "text": "appelle",
+  "start": 19.184,
+  "end": 19.504,
+  "line": 5
+ },
+ {
+  "text": "les",
+  "start": 19.524,
+  "end": 19.604,
+  "line": 5
+ },
+ {
+  "text": "médecins.",
+  "start": 19.624,
+  "end": 20.024,
+  "line": 5
+ },
+ {
+  "text": "Leur",
+  "start": 20.244,
+  "end": 20.384,
+  "line": 6
+ },
+ {
+  "text": "diagnostic :",
+  "start": 20.444,
+  "end": 21.025,
+  "line": 6
+ },
+ {
+  "text": "une",
+  "start": 21.145,
+  "end": 21.265,
+  "line": 6
+ },
+ {
+  "text": "maladie",
+  "start": 21.305,
+  "end": 21.665,
+  "line": 6
+ },
+ {
+  "text": "naturelle,",
+  "start": 21.685,
+  "end": 22.185,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 22.305,
+  "end": 22.385,
+  "line": 6
+ },
+ {
+  "text": "sang",
+  "start": 22.505,
+  "end": 22.685,
+  "line": 6
+ },
+ {
+  "text": "trop",
+  "start": 22.725,
+  "end": 22.905,
+  "line": 6
+ },
+ {
+  "text": "chaud.",
+  "start": 22.965,
+  "end": 23.146,
+  "line": 6
+ },
+ {
+  "text": "Et",
+  "start": 23.366,
+  "end": 23.446,
+  "line": 7
+ },
+ {
+  "text": "leur",
+  "start": 23.486,
+  "end": 23.606,
+  "line": 7
+ },
+ {
+  "text": "remède :",
+  "start": 23.666,
+  "end": 24.046,
+  "line": 7
+ },
+ {
+  "text": "danser",
+  "start": 24.166,
+  "end": 24.586,
+  "line": 7
+ },
+ {
+  "text": "encore",
+  "start": 24.626,
+  "end": 24.886,
+  "line": 7
+ },
+ {
+  "text": "plus,",
+  "start": 24.946,
+  "end": 25.246,
+  "line": 7
+ },
+ {
+  "text": "jour",
+  "start": 25.366,
+  "end": 25.607,
+  "line": 7
+ },
+ {
+  "text": "et",
+  "start": 25.667,
+  "end": 25.747,
+  "line": 7
+ },
+ {
+  "text": "nuit,",
+  "start": 25.787,
+  "end": 26.007,
+  "line": 7
+ },
+ {
+  "text": "jusqu'à",
+  "start": 26.127,
+  "end": 26.467,
+  "line": 7
+ },
+ {
+  "text": "ce",
+  "start": 26.507,
+  "end": 26.547,
+  "line": 7
+ },
+ {
+  "text": "que",
+  "start": 26.547,
+  "end": 26.627,
+  "line": 7
+ },
+ {
+  "text": "ça",
+  "start": 26.687,
+  "end": 26.767,
+  "line": 7
+ },
+ {
+  "text": "passe.",
+  "start": 26.847,
+  "end": 27.187,
+  "line": 7
+ },
+ {
+  "text": "Alors",
+  "start": 27.407,
+  "end": 27.787,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 27.827,
+  "end": 27.887,
+  "line": 8
+ },
+ {
+  "text": "ville",
+  "start": 27.947,
+  "end": 28.147,
+  "line": 8
+ },
+ {
+  "text": "transforme",
+  "start": 28.187,
+  "end": 28.688,
+  "line": 8
+ },
+ {
+  "text": "deux",
+  "start": 28.768,
+  "end": 28.928,
+  "line": 8
+ },
+ {
+  "text": "salles",
+  "start": 28.988,
+  "end": 29.268,
+  "line": 8
+ },
+ {
+  "text": "en",
+  "start": 29.308,
+  "end": 29.348,
+  "line": 8
+ },
+ {
+  "text": "pistes",
+  "start": 29.408,
+  "end": 29.728,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 29.748,
+  "end": 29.788,
+  "line": 8
+ },
+ {
+  "text": "danse,",
+  "start": 29.868,
+  "end": 30.248,
+  "line": 8
+ },
+ {
+  "text": "monte",
+  "start": 30.368,
+  "end": 30.628,
+  "line": 8
+ },
+ {
+  "text": "une",
+  "start": 30.668,
+  "end": 30.768,
+  "line": 8
+ },
+ {
+  "text": "estrade",
+  "start": 30.788,
+  "end": 31.168,
+  "line": 8
+ },
+ {
+  "text": "au",
+  "start": 31.208,
+  "end": 31.248,
+  "line": 8
+ },
+ {
+  "text": "marché",
+  "start": 31.288,
+  "end": 31.549,
+  "line": 8
+ },
+ {
+  "text": "aux",
+  "start": 31.629,
+  "end": 31.709,
+  "line": 8
+ },
+ {
+  "text": "chevaux,",
+  "start": 31.729,
+  "end": 32.089,
+  "line": 8
+ },
+ {
+  "text": "et",
+  "start": 32.209,
+  "end": 32.289,
+  "line": 8
+ },
+ {
+  "text": "paie",
+  "start": 32.349,
+  "end": 32.509,
+  "line": 8
+ },
+ {
+  "text": "des",
+  "start": 32.529,
+  "end": 32.629,
+  "line": 8
+ },
+ {
+  "text": "musiciens.",
+  "start": 32.649,
+  "end": 33.149,
+  "line": 8
+ },
+ {
+  "text": "Elle",
+  "start": 33.369,
+  "end": 33.509,
+  "line": 9
+ },
+ {
+  "text": "engage",
+  "start": 33.549,
+  "end": 33.869,
+  "line": 9
+ },
+ {
+  "text": "même",
+  "start": 33.929,
+  "end": 34.109,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 34.129,
+  "end": 34.229,
+  "line": 9
+ },
+ {
+  "text": "costauds",
+  "start": 34.249,
+  "end": 34.67,
+  "line": 9
+ },
+ {
+  "text": "pour",
+  "start": 34.67,
+  "end": 34.79,
+  "line": 9
+ },
+ {
+  "text": "tenir",
+  "start": 34.85,
+  "end": 35.07,
+  "line": 9
+ },
+ {
+  "text": "debout",
+  "start": 35.15,
+  "end": 35.41,
+  "line": 9
+ },
+ {
+  "text": "ceux",
+  "start": 35.47,
+  "end": 35.61,
+  "line": 9
+ },
+ {
+  "text": "qui",
+  "start": 35.61,
+  "end": 35.71,
+  "line": 9
+ },
+ {
+  "text": "s'écroulent.",
+  "start": 35.75,
+  "end": 36.25,
+  "line": 9
+ },
+ {
+  "text": "En",
+  "start": 36.47,
+  "end": 36.55,
+  "line": 10
+ },
+ {
+  "text": "fait,",
+  "start": 36.61,
+  "end": 36.83,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 36.95,
+  "end": 37.03,
+  "line": 10
+ },
+ {
+  "text": "musique",
+  "start": 37.091,
+  "end": 37.451,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 37.471,
+  "end": 37.531,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 37.551,
+  "end": 37.611,
+  "line": 10
+ },
+ {
+  "text": "spectacle",
+  "start": 37.651,
+  "end": 38.211,
+  "line": 10
+ },
+ {
+  "text": "attiraient",
+  "start": 38.331,
+  "end": 38.731,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 38.751,
+  "end": 38.811,
+  "line": 10
+ },
+ {
+  "text": "nouveaux",
+  "start": 38.871,
+  "end": 39.131,
+  "line": 10
+ },
+ {
+  "text": "danseurs.",
+  "start": 39.151,
+  "end": 39.611,
+  "line": 10
+ },
+ {
+  "text": "C'est",
+  "start": 39.831,
+  "end": 39.991,
+  "line": 11
+ },
+ {
+  "text": "comme",
+  "start": 40.011,
+  "end": 40.172,
+  "line": 11
+ },
+ {
+  "text": "vouloir",
+  "start": 40.212,
+  "end": 40.472,
+  "line": 11
+ },
+ {
+  "text": "arrêter",
+  "start": 40.532,
+  "end": 40.872,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 40.932,
+  "end": 41.012,
+  "line": 11
+ },
+ {
+  "text": "fou",
+  "start": 41.072,
+  "end": 41.212,
+  "line": 11
+ },
+ {
+  "text": "rire",
+  "start": 41.252,
+  "end": 41.492,
+  "line": 11
+ },
+ {
+  "text": "en",
+  "start": 41.632,
+  "end": 41.692,
+  "line": 11
+ },
+ {
+  "text": "racontant",
+  "start": 41.732,
+  "end": 42.192,
+  "line": 11
+ },
+ {
+  "text": "d'autres",
+  "start": 42.212,
+  "end": 42.472,
+  "line": 11
+ },
+ {
+  "text": "blagues.",
+  "start": 42.472,
+  "end": 42.772,
+  "line": 11
+ },
+ {
+  "text": "Un",
+  "start": 42.992,
+  "end": 43.092,
+  "line": 12
+ },
+ {
+  "text": "mois",
+  "start": 43.133,
+  "end": 43.293,
+  "line": 12
+ },
+ {
+  "text": "plus",
+  "start": 43.333,
+  "end": 43.493,
+  "line": 12
+ },
+ {
+  "text": "tard,",
+  "start": 43.513,
+  "end": 43.813,
+  "line": 12
+ },
+ {
+  "text": "une",
+  "start": 43.933,
+  "end": 44.073,
+  "line": 12
+ },
+ {
+  "text": "chronique",
+  "start": 44.113,
+  "end": 44.553,
+  "line": 12
+ },
+ {
+  "text": "compte",
+  "start": 44.613,
+  "end": 44.873,
+  "line": 12
+ },
+ {
+  "text": "quatre",
+  "start": 44.913,
+  "end": 45.193,
+  "line": 12
+ },
+ {
+  "text": "cents",
+  "start": 45.273,
+  "end": 45.413,
+  "line": 12
+ },
+ {
+  "text": "danseurs.",
+  "start": 45.433,
+  "end": 45.913,
+  "line": 12
+ },
+ {
+  "text": "Le",
+  "start": 46.133,
+  "end": 46.193,
+  "line": 13
+ },
+ {
+  "text": "conseil",
+  "start": 46.253,
+  "end": 46.573,
+  "line": 13
+ },
+ {
+  "text": "fait",
+  "start": 46.613,
+  "end": 46.733,
+  "line": 13
+ },
+ {
+  "text": "demi-tour :",
+  "start": 46.753,
+  "end": 47.153,
+  "line": 13
+ },
+ {
+  "text": "musique",
+  "start": 47.273,
+  "end": 47.693,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 47.773,
+  "end": 47.853,
+  "line": 13
+ },
+ {
+  "text": "danse",
+  "start": 47.873,
+  "end": 48.173,
+  "line": 13
+ },
+ {
+  "text": "interdites",
+  "start": 48.253,
+  "end": 48.733,
+  "line": 13
+ },
+ {
+  "text": "dans",
+  "start": 48.754,
+  "end": 48.854,
+  "line": 13
+ },
+ {
+  "text": "toute",
+  "start": 48.894,
+  "end": 49.034,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 49.054,
+  "end": 49.114,
+  "line": 13
+ },
+ {
+  "text": "ville.",
+  "start": 49.174,
+  "end": 49.394,
+  "line": 13
+ },
+ {
+  "text": "Bonne",
+  "start": 49.614,
+  "end": 49.854,
+  "line": 14
+ },
+ {
+  "text": "nouvelle",
+  "start": 49.894,
+  "end": 50.254,
+  "line": 14
+ },
+ {
+  "text": "pour",
+  "start": 50.314,
+  "end": 50.414,
+  "line": 14
+ },
+ {
+  "text": "les",
+  "start": 50.454,
+  "end": 50.534,
+  "line": 14
+ },
+ {
+  "text": "mariés :",
+  "start": 50.554,
+  "end": 50.914,
+  "line": 14
+ },
+ {
+  "text": "ils",
+  "start": 51.034,
+  "end": 51.214,
+  "line": 14
+ },
+ {
+  "text": "ont",
+  "start": 51.274,
+  "end": 51.394,
+  "line": 14
+ },
+ {
+  "text": "encore",
+  "start": 51.475,
+  "end": 51.755,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 51.795,
+  "end": 51.855,
+  "line": 14
+ },
+ {
+  "text": "droit",
+  "start": 51.895,
+  "end": 52.095,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 52.115,
+  "end": 52.155,
+  "line": 14
+ },
+ {
+  "text": "danser.",
+  "start": 52.195,
+  "end": 52.555,
+  "line": 14
+ },
+ {
+  "text": "Mauvaise",
+  "start": 52.775,
+  "end": 53.095,
+  "line": 15
+ },
+ {
+  "text": "nouvelle :",
+  "start": 53.115,
+  "end": 53.455,
+  "line": 15
+ },
+ {
+  "text": "pas",
+  "start": 53.575,
+  "end": 53.695,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 53.715,
+  "end": 53.775,
+  "line": 15
+ },
+ {
+  "text": "tambour,",
+  "start": 53.835,
+  "end": 54.256,
+  "line": 15
+ },
+ {
+  "text": "seulement",
+  "start": 54.376,
+  "end": 54.696,
+  "line": 15
+ },
+ {
+  "text": "des",
+  "start": 54.736,
+  "end": 54.836,
+  "line": 15
+ },
+ {
+  "text": "instruments",
+  "start": 54.896,
+  "end": 55.316,
+  "line": 15
+ },
+ {
+  "text": "à",
+  "start": 55.356,
+  "end": 55.376,
+  "line": 15
+ },
+ {
+  "text": "cordes.",
+  "start": 55.436,
+  "end": 55.816,
+  "line": 15
+ },
+ {
+  "text": "Les",
+  "start": 56.036,
+  "end": 56.156,
+  "line": 16
+ },
+ {
+  "text": "danseurs",
+  "start": 56.176,
+  "end": 56.656,
+  "line": 16
+ },
+ {
+  "text": "sont",
+  "start": 56.696,
+  "end": 56.857,
+  "line": 16
+ },
+ {
+  "text": "emmenés",
+  "start": 56.937,
+  "end": 57.217,
+  "line": 16
+ },
+ {
+  "text": "à",
+  "start": 57.237,
+  "end": 57.257,
+  "line": 16
+ },
+ {
+  "text": "Saverne,",
+  "start": 57.337,
+  "end": 57.837,
+  "line": 16
+ },
+ {
+  "text": "au",
+  "start": 57.957,
+  "end": 58.017,
+  "line": 16
+ },
+ {
+  "text": "sanctuaire",
+  "start": 58.097,
+  "end": 58.637,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 58.677,
+  "end": 58.737,
+  "line": 16
+ },
+ {
+  "text": "saint",
+  "start": 58.837,
+  "end": 59.017,
+  "line": 16
+ },
+ {
+  "text": "Guy.",
+  "start": 59.037,
+  "end": 59.157,
+  "line": 16
+ },
+ {
+  "text": "On",
+  "start": 59.377,
+  "end": 59.438,
+  "line": 17
+ },
+ {
+  "text": "leur",
+  "start": 59.478,
+  "end": 59.598,
+  "line": 17
+ },
+ {
+  "text": "met",
+  "start": 59.638,
+  "end": 59.758,
+  "line": 17
+ },
+ {
+  "text": "une",
+  "start": 59.778,
+  "end": 59.878,
+  "line": 17
+ },
+ {
+  "text": "petite",
+  "start": 59.918,
+  "end": 60.198,
+  "line": 17
+ },
+ {
+  "text": "croix",
+  "start": 60.218,
+  "end": 60.458,
+  "line": 17
+ },
+ {
+  "text": "dans",
+  "start": 60.498,
+  "end": 60.598,
+  "line": 17
+ },
+ {
+  "text": "les",
+  "start": 60.598,
+  "end": 60.718,
+  "line": 17
+ },
+ {
+  "text": "mains",
+  "start": 60.758,
+  "end": 60.978,
+  "line": 17
+ },
+ {
+  "text": "et",
+  "start": 61.018,
+  "end": 61.078,
+  "line": 17
+ },
+ {
+  "text": "des",
+  "start": 61.118,
+  "end": 61.218,
+  "line": 17
+ },
+ {
+  "text": "souliers",
+  "start": 61.298,
+  "end": 61.638,
+  "line": 17
+ },
+ {
+  "text": "rouges",
+  "start": 61.678,
+  "end": 61.938,
+  "line": 17
+ },
+ {
+  "text": "aux",
+  "start": 61.958,
+  "end": 62.038,
+  "line": 17
+ },
+ {
+  "text": "pieds.",
+  "start": 62.038,
+  "end": 62.338,
+  "line": 17
+ },
+ {
+  "text": "À",
+  "start": 62.558,
+  "end": 62.578,
+  "line": 18
+ },
+ {
+  "text": "la",
+  "start": 62.638,
+  "end": 62.698,
+  "line": 18
+ },
+ {
+  "text": "fin",
+  "start": 62.798,
+  "end": 62.958,
+  "line": 18
+ },
+ {
+  "text": "de",
+  "start": 62.998,
+  "end": 63.058,
+  "line": 18
+ },
+ {
+  "text": "l'été,",
+  "start": 63.078,
+  "end": 63.358,
+  "line": 18
+ },
+ {
+  "text": "la",
+  "start": 63.478,
+  "end": 63.538,
+  "line": 18
+ },
+ {
+  "text": "danse",
+  "start": 63.618,
+  "end": 63.898,
+  "line": 18
+ },
+ {
+  "text": "s'arrête",
+  "start": 63.918,
+  "end": 64.258,
+  "line": 18
+ },
+ {
+  "text": "enfin.",
+  "start": 64.358,
+  "end": 64.678,
+  "line": 18
+ },
+ {
+  "text": "Quant",
+  "start": 64.898,
+  "end": 65.058,
+  "line": 19
+ },
+ {
+  "text": "à",
+  "start": 65.098,
+  "end": 65.118,
+  "line": 19
+ },
+ {
+  "text": "Frau",
+  "start": 65.179,
+  "end": 65.319,
+  "line": 19
+ },
+ {
+  "text": "Troffea,",
+  "start": 65.379,
+  "end": 65.699,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 65.819,
+  "end": 65.899,
+  "line": 19
+ },
+ {
+  "text": "médecin",
+  "start": 65.939,
+  "end": 66.259,
+  "line": 19
+ },
+ {
+  "text": "célèbre",
+  "start": 66.339,
+  "end": 66.719,
+  "line": 19
+ },
+ {
+  "text": "écrira",
+  "start": 66.819,
+  "end": 67.179,
+  "line": 19
+ },
+ {
+  "text": "qu'elle",
+  "start": 67.239,
+  "end": 67.419,
+  "line": 19
+ },
+ {
+  "text": "avait",
+  "start": 67.439,
+  "end": 67.599,
+  "line": 19
+ },
+ {
+  "text": "commencé",
+  "start": 67.599,
+  "end": 67.979,
+  "line": 19
+ },
+ {
+  "text": "pour",
+  "start": 68.04,
+  "end": 68.18,
+  "line": 19
+ },
+ {
+  "text": "énerver",
+  "start": 68.26,
+  "end": 68.6,
+  "line": 19
+ },
+ {
+  "text": "son",
+  "start": 68.64,
+  "end": 68.74,
+  "line": 19
+ },
+ {
+  "text": "mari.",
+  "start": 68.76,
+  "end": 68.98,
+  "line": 19
+ }
+]

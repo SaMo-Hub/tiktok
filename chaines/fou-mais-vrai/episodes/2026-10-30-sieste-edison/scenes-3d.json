@@ -1,0 +1,246 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "Edison somnole, une bille dans chaque main ; les assistants pouffent à la porte"
+ },
+ {
+  "id": "bille",
+  "line": 0,
+  "word": "avec",
+  "transition": "cut",
+  "action": "gros plan sur la bille d'acier"
+ },
+ {
+  "id": "assiettes",
+  "line": 1,
+  "transition": "cut",
+  "action": "la caméra descend au ras de l'assiette"
+ },
+ {
+  "id": "deux",
+  "line": 1,
+  "word": "deux",
+  "transition": "cut",
+  "action": "plan large : deux assiettes, les assistants rient"
+ },
+ {
+  "id": "endort",
+  "line": 2,
+  "transition": "cut",
+  "action": "la tête d'Edison tombe, les mains se relâchent"
+ },
+ {
+  "id": "chute",
+  "line": 2,
+  "word": "Les",
+  "transition": "cut",
+  "action": "ralenti : la bille tombe vers l'assiette"
+ },
+ {
+  "id": "bang",
+  "line": 2,
+  "word": "BANG",
+  "transition": "cut",
+  "action": "impact, Edison sursaute"
+ },
+ {
+  "id": "sursaut",
+  "line": 2,
+  "word": "Il",
+  "transition": "cut",
+  "action": "gros plan, yeux grands ouverts"
+ },
+ {
+  "id": "pourquoi",
+  "line": 3,
+  "transition": "cut",
+  "action": "les assistants, perplexes"
+ },
+ {
+  "id": "explique",
+  "line": 3,
+  "word": "Parce",
+  "transition": "cut",
+  "action": "Edison explique, l'œil malin"
+ },
+ {
+  "id": "attraper",
+  "line": 3,
+  "word": "Il",
+  "transition": "cut",
+  "action": "il attrape l'ampoule-idée"
+ },
+ {
+  "id": "flou",
+  "line": 4,
+  "transition": "fade",
+  "action": "le fauteuil flotte dans le ciel violet"
+ },
+ {
+  "id": "pensees",
+  "line": 4,
+  "word": "pensées",
+  "transition": "cut",
+  "action": "le tourbillon d'idées s'emballe"
+ },
+ {
+  "id": "images",
+  "line": 4,
+  "word": "images",
+  "transition": "cut",
+  "action": "des tableaux surgissent"
+ },
+ {
+  "id": "nom",
+  "line": 5,
+  "transition": "cut",
+  "action": "titre : l'hypnagogie"
+ },
+ {
+  "id": "pasleseul",
+  "line": 6,
+  "transition": "fade",
+  "action": "Edison, regard en coin"
+ },
+ {
+  "id": "dali",
+  "line": 6,
+  "word": "peintre",
+  "transition": "whip",
+  "action": "Dalí dans son atelier"
+ },
+ {
+  "id": "cle",
+  "line": 6,
+  "word": "avec",
+  "transition": "cut",
+  "action": "la clé au-dessus de l'assiette retournée"
+ },
+ {
+  "id": "lubie",
+  "line": 7,
+  "transition": "cut",
+  "action": "Dalí impassible"
+ },
+ {
+  "id": "paris",
+  "line": 7,
+  "word": "En",
+  "transition": "whip",
+  "action": "l'Institut du cerveau au crépuscule"
+ },
+ {
+  "id": "chercheurs",
+  "line": 7,
+  "word": "chercheurs",
+  "transition": "cut",
+  "action": "les chercheurs dans la salle de sommeil"
+ },
+ {
+  "id": "file",
+  "line": 8,
+  "transition": "cut",
+  "action": "la file des volontaires"
+ },
+ {
+  "id": "chiffres",
+  "line": 8,
+  "word": "suites",
+  "transition": "cut",
+  "action": "volontaire perplexe devant l'écran"
+ },
+ {
+  "id": "astuce",
+  "line": 8,
+  "word": "astuce",
+  "transition": "cut",
+  "action": "l'astuce cachée s'allume"
+ },
+ {
+  "id": "repos",
+  "line": 9,
+  "transition": "cut",
+  "action": "fauteuil, lumière qui baisse"
+ },
+ {
+  "id": "objet",
+  "line": 9,
+  "word": "un",
+  "transition": "cut",
+  "action": "l'objet dans la main"
+ },
+ {
+  "id": "comme",
+  "line": 9,
+  "word": "Comme",
+  "transition": "cut",
+  "action": "même cadrage chez Edison"
+ },
+ {
+  "id": "resultat",
+  "line": 10,
+  "transition": "cut",
+  "action": "réveil, l'ampoule s'allume"
+ },
+ {
+  "id": "fois3",
+  "line": 10,
+  "word": "trois",
+  "transition": "whip",
+  "action": "× 3, les colonnes montent"
+ },
+ {
+  "id": "b83",
+  "line": 11,
+  "transition": "cut",
+  "action": "83 %"
+ },
+ {
+  "id": "b30",
+  "line": 11,
+  "word": "contre",
+  "transition": "cut",
+  "action": "30 %"
+ },
+ {
+  "id": "profond",
+  "line": 12,
+  "transition": "cut",
+  "action": "sommeil profond"
+ },
+ {
+  "id": "b14",
+  "line": 12,
+  "word": "l’avantage",
+  "transition": "cut",
+  "action": "14 %"
+ },
+ {
+  "id": "secret",
+  "line": 13,
+  "transition": "fade",
+  "action": "le labo au couchant"
+ },
+ {
+  "id": "toi",
+  "line": 14,
+  "transition": "cut",
+  "action": "toi, coincé la nuit"
+ },
+ {
+  "id": "toibille",
+  "line": 14,
+  "word": "fais",
+  "transition": "cut",
+  "action": "toi brandit une bille"
+ },
+ {
+  "id": "boucle",
+  "line": 14,
+  "word": "une",
+  "transition": "cut",
+  "action": "retour au cadrage de l'accroche"
+ }
+]

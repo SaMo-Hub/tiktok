@@ -1,0 +1,61 @@
+{
+  "titre": "Zone rouge · épisode 4 — Dix centimètres",
+  "serie": "zone-rouge",
+  "episode": 4,
+  "composition": "ZoneRougeE04",
+  "vote_recu": {
+    "episode_precedent": "2026-11-19-2-zone-rouge-e03",
+    "gagnant": "CACHER",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi CACHER."
+  },
+  "vote": {
+    "options": [
+      "PRÉVENIR",
+      "SILENCE"
+    ],
+    "synonymes": {
+      "PRÉVENIR": [
+        "prevenir",
+        "previens",
+        "prevenez",
+        "previens-la",
+        "repondre",
+        "reponds"
+      ],
+      "SILENCE": [
+        "silence",
+        "chut",
+        "tais-toi",
+        "taire",
+        "tais toi"
+      ]
+    },
+    "si_egalite": "PRÉVENIR",
+    "minimum": 20
+  },
+  "couverture": {
+    "composition": "ZoneRougeE04Couverture",
+    "texte": "ÉPISODE 4 · DIX CENTIMÈTRES",
+    "image_s": 82.37
+  },
+  "texte_tiktok": "Vous avez choisi CACHER. Caché dans le placard du voisin zombie… et lui qui s'assoit juste devant.\nNouveau ? Commence par l'épisode 1 (épinglé).\nMme Morel descend, droit sur lui : PRÉVENIR ou SILENCE ? Commente un mot, la majorité écrit l'épisode 5.\n\n#atoidechoisir #zonerouge #zombie #histoireinteractive",
+  "commentaire_sources": "Sources : en danger et dans l'impossibilité de parler, on peut alerter les secours par SMS au 114 (gratuit, 24 h/24 ; à l'origine le numéro d'urgence des personnes sourdes et malentendantes) — service-public.gouv.fr (fiches F12544 et F33954) ; info.gouv.fr, « Luttons contre les violences faites aux femmes ». La réponse du 114 et « fièvre en 24 heures » : fiction. Histoire fictive.",
+  "etiquette_ia": false,
+  "duree_s": 82.6,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6b001d23105c12945d8342e9",
+    "prevue": "2026-11-20T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-20-2-zone-rouge-e04",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795169570/tiktok/a-toi-de-choisir/2026-11-20-2-zone-rouge-e04.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-20T18:03:16.518Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7710315563788078368"
+  },
+  "pret_a_publier": true,
+  "produit_le": "2026-11-20"
+}

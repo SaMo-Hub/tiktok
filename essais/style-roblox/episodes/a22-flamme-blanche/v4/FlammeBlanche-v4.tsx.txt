@@ -1,0 +1,551 @@
+// « La flamme blanche » partie 1 (a22, 16/12/2026) : épisode t4 complet, décors Decors4 / Lieu*.tsx et lumière Eclairage4
+// (clé prise sur la vraie source), effets FX5 (+ FX5Extra), poses Poses4, visages animés (expressions, bouche sur la voix). Voix : episodes/a22-flamme-blanche (narr = Milo, mere, come, directrice, orbe).
+// Un plan = {n, t, lieu, vue (repère LOCAL du lieu), jeu}. Expressions par plan (VisageAnime), bouche de celui qui parle sur
+// l'énergie de sa voix (bouche.json ; jamais pour la voix off de Milo), poses Poses4. Relecture : RelectureFlamme (--props pos).
+// Voix (17/12/2026) : narrateur = clone de la voix de Sacha (voix_commune de script.json) ; temps du fichier = voix v3, voir T/U.
+import React from "react";
+import {AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
+import {ThreeCanvas} from "@remotion/three";
+import * as THREE from "three";
+import {Angles4, Perso4, Perso4Props, Tenue4, repereMain4, usePret4} from "./Perso4";
+import {Cam4, V, V3, Vue4, cibleVue} from "./Decor4";
+import {BASTIEN, COME, DIRECTRICE4, GARDE4_A, GARDE4_B, MERE4, MILO, NAIA, ZEPHINE, figurant} from "./Troupe4";
+import type {Maison} from "./Tenues4";
+import {Eclairage4, Eclairage4Props} from "./Eclairage4";
+import {LIEUX, NomLieu} from "./Decors4";
+import {GrandeSalle, PLACES_TRIBUNE, SALLE2} from "./LieuSalle";
+import {ChaumiereNuit} from "./LieuChaumiere";
+import {TerrasseNuit} from "./LieuNuit";
+import {Arene} from "./LieuArene";
+import {VIDE0, Vide} from "./Lieux4";
+import {Yeux} from "./FX4";
+import {Anneau5, Eau5, Eclats5, Etincelles5, Feu5, Foudre5, Lumiere5, Poussiere5, Terre5} from "./FX5";
+import {CercleFlammes5, GrandOeil5} from "./FX5Extra";
+import {combiner, enchainer, miroir, pose} from "./Poses4";
+import mots from "../../episodes/a22-flamme-blanche/mots.json";
+import bouches from "../../episodes/a22-flamme-blanche/bouche.json";
+import recalage from "../../episodes/a22-flamme-blanche/recalage.json";
+import lignesVoix from "../../episodes/a22-flamme-blanche/lignes.json";
+import {Bougie} from "./Decor4";
+import {boite, murPerce} from "./Archi4";
+import {matJeu, matUni, pierre2, PAL} from "./Mat4";
+
+const SLUG = "a22-flamme-blanche";
+// ---------------------------------------------------------------- deux horloges (17/12/2026, voix de Sacha)
+// Tous les temps écrits dans ce fichier (plans, effets, expressions, orbe…) sont ceux de la voix v3 (edge-tts, lignes-v3.json).
+// La vidéo suit la voix actuelle : recalage.json (outils/recalage.py) donne les repères ancien → nouveau (début et fin de chaque
+// ligne + début de chaque membre de phrase), interpolés linéairement. T = v3 → vidéo, U = vidéo → v3. La scène tourne en temps
+// v3 (t = U(temps vidéo)) : chaque plan reste attaché à sa ligne et à sa position dans la ligne ; bouches et sous-titres lisent la
+// voix actuelle en temps vidéo.
+const RA = (recalage as {ancien: number[]}).ancien, RN = (recalage as {nouveau: number[]}).nouveau;
+const interp = (x: number, a: number[], b: number[]) => {
+	if (x <= a[0]) return x - a[0] + b[0];
+	if (x >= a[a.length - 1]) return x - a[a.length - 1] + b[b.length - 1];
+	let i = 0, j = a.length - 1; while (j - i > 1) {const m = (i + j) >> 1; if (a[m] <= x) i = m; else j = m;}
+	return b[i] + ((x - a[i]) / (a[j] - a[i])) * (b[j] - b[i]);
+};
+const T = (tv3: number) => interp(tv3, RA, RN);
+const U = (tv: number) => interp(tv, RN, RA);
+// Temps v3 tirés de la voix actuelle (la fin, réécrite le 17/12/2026, n'existe pas dans la voix v3) : début d'une ligne (+ fraction
+// k de sa durée) et début d'un mot (+ fraction k).
+const LG = lignesVoix as {debut: number; fin: number}[];
+const MT = (mots as {mots: {mot: string; debut: number; fin: number; ligne: number}[]}).mots;
+const LV = (i: number, k = 0) => U(LG[i].debut + k * (LG[i].fin - LG[i].debut));
+const motV = (ligne: number, m: string, k = 0) => {const w = MT.find((q) => q.ligne === ligne && q.mot === m); if (!w) throw new Error(`mot absent : ${m}`); return U(w.debut + k * (w.fin - w.debut));};
+/** La directrice souffle la bougie sur « tournoi » : noir immédiat. */
+const T_NOIR = motV(28, "tournoi", 0.6);
+/** Fin : dernier mot + 0,3 s, coupure nette. */
+const FIN_V3 = U(LG[LG.length - 1].fin + 0.3);
+export const DUREE_FLAMME = Math.round(T(FIN_V3) * 30) / 30;
+const rad = THREE.MathUtils.degToRad;
+const cl = THREE.MathUtils.clamp;
+const k01 = (t: number, a: number, b: number) => cl((t - a) / (b - a), 0, 1);
+const lis = (k: number) => k * k * (3 - 2 * k);
+const mx = (a: number, b: number, s: number) => a + (b - a) * s;
+
+// ---------------------------------------------------------------- voix : énergie lissée par locuteur
+const B = bouches as unknown as Record<string, string>;
+const brut = (s: string, i: number) => (i >= 0 && i < s.length ? (s.charCodeAt(i) - 48) / 9 : 0);
+const en = (qui: string, t: number) => {
+	const s = B[qui]; if (!s) return 0;
+	const i = Math.round(T(t) * 30), m = (j: number) => Math.max(brut(s, j - 2), brut(s, j - 1), brut(s, j), brut(s, j + 1), brut(s, j + 2));
+	return (m(i - 1) + 2 * m(i) + m(i + 1)) / 4;
+};
+const sp = (t: number, t0: number, raideur = 170) => (t < t0 ? 0 : spring({frame: (t - t0) * 30, fps: 30, config: {damping: 9, stiffness: raideur, mass: 0.55}}));
+/** Geste franc : courte anticipation puis ressort avec dépassement. */
+const lev = (t: number, t0: number, raideur = 170) => {if (t < t0) return 0; const u = t - t0; return sp(t, t0 + 0.1, raideur) - (u < 0.12 ? 0.14 * Math.sin((u / 0.12) * Math.PI) : 0);};
+/** Hochement de tête de celui qui parle (énergie de sa voix). */
+
+// ---------------------------------------------------------------- distribution
+const ELEVE_FEU = figurant(11, {maison: "feu"}), ELEVE_EAU = figurant(24, {maison: "eau"}), ELEVE_TERRE = figurant(37, {maison: "terre"});
+const VILLAGEOIS = figurant(52, {maison: "village"});
+const MAISONS5: Maison[] = ["feu", "eau", "terre", "foudre", "air"];
+const fig = (i: number) => figurant(1000 + i * 13, {maison: MAISONS5[i % 5]});
+type Pi = Perso4Props["expr"];
+
+// ---------------------------------------------------------------- repères (locaux)
+const ORBE: V3 = [SALLE2.orbe[0], 3.95, SALLE2.orbe[2]];
+/** Élève qui touche l'orbe (bras droit tendu, face à l'estrade). */
+const TOUCHE: V3 = [-1.5, 0, -18.9];
+const TETE_T: V3 = [TOUCHE[0], 4.7, TOUCHE[2]];
+const MILO_FILE: V3 = [2.6, 0, -12];
+const DIR_P: V3 = [0, 1.1, -45.5];
+// chaumière
+const MERE_C: V3 = [-2.8, 0.62, -6.1], MILO_CH: V3 = [-6.9, 0.8, -3.2];
+// terrasse
+const MILO_TER: V3 = [3, 0, -17.2], LACET_TER = 172;
+
+// ---------------------------------------------------------------- types de plan
+type Ctx = {t: number; d: number; k: number; dur: number};
+type Vue = {de: V3; vers: V3; a?: V3; aVers?: V3; fov?: number; flou?: number; penche?: number};
+type Plan = {
+	/** numéro du plan dans plan-fabrication.md */ n: string;
+	t: number; lieu: NomLieu; vue: Vue;
+	/** sujet éclairé (tête ou buste, local) ; défaut : la cible */ sujet?: V3 | null; rayon?: number;
+	ecl?: Partial<Eclairage4Props>; chocs?: number[]; jeu: (c: Ctx) => React.ReactNode;
+	/** position des sous-titres (px depuis le haut) */ st?: number;
+	/** courbe d'avancement de la caméra (k 0…1 → k' ; Cam4 lisse ensuite) */ kf?: (k: number) => number;
+};
+/** Avancement « qui accélère » : après le lissage de Cam4, la caméra suit u = k^p (travelling qui plonge). */
+const accel = (p: number) => (k: number) => {const u = Math.pow(cl(k, 0, 1), p); return 0.5 - Math.sin(Math.asin(1 - 2 * u) / 3);};
+const choc = (t: number, chocs?: number[]) => (chocs ?? []).reduce((s, c) => s + (t >= c ? 0.35 * Math.exp(-(t - c) * 7) : 0), 0);
+/** Gros plan : caméra à `d` du point visé, côté `az` (degrés, 0 = +z ; az = lacet du personnage → de face), qui s'approche de `pas`. */
+const gros = (c: V3, az: number, d = 10, o: {fov?: number; flou?: number; dy?: number; pas?: number; penche?: number; vy?: number} = {}): Vue => {
+	const s = Math.sin(rad(az)), co = Math.cos(rad(az)), dy = o.dy ?? 0.2, pas = o.pas ?? 0.9, vers: V3 = [c[0], c[1] + (o.vy ?? 0), c[2]];
+	return {de: [c[0] + s * d, c[1] + dy, c[2] + co * d], vers, a: [c[0] + s * (d - pas), c[1] + dy, c[2] + co * (d - pas)], fov: o.fov ?? 32, flou: o.flou ?? 5, penche: o.penche};
+};
+
+// ---------------------------------------------------------------- état de l'orbe
+type EtatOrbe = {c: string; k: number};
+const ROUGE = "#ff4a1a", BLEU = "#3aa0ff", VERT = "#3ad05a", VIOLET = "#a45cff";
+const orbeA = (t: number): EtatOrbe => {
+	const flash = (t0: number) => 1 + 1.3 * Math.exp(-(t - t0) * 5);
+	if (t < 2.58) return {c: ROUGE, k: 0};
+	if (t < 4.85) return {c: ROUGE, k: flash(2.58)};
+	if (t < 6.05) return {c: BLEU, k: flash(4.85)};
+	if (t < 7.42) return {c: VERT, k: flash(6.05)};
+	if (t < 8.51) return {c: VIOLET, k: flash(7.42)};
+	if (t < 20.45) return {c: ROUGE, k: 0};
+	if (t < 21.82) return {c: BLEU, k: flash(20.45)};
+	if (t < 22.95) return {c: VERT, k: flash(21.85)};
+	if (t < 24.85) return {c: ROUGE, k: 0};
+	if (t < 29.0) return {c: ROUGE, k: flash(24.85) * (1 - k01(t, 27.6, 29.0))};
+	return {c: ROUGE, k: 0};
+};
+/** Lueur blanche au cœur de l'orbe éteinte (`orbeLueur` de GrandeSalle, vue à travers le verre) : minuscule point qui naît à
+ * « Sauf l'orbe », puis grandit jusqu'à remplir l'orbe pendant le travelling avant (plan 27). */
+const lueurA = (t: number) => t < 40.2 ? 0 : t < 40.8 ? 0.035 * lis(k01(t, 40.2, 40.45)) * (1 + 0.25 * Math.sin(t * 17)) : Math.min(1, 0.035 + 0.965 * Math.pow(k01(t, 40.8, 41.65), 2.4));
+
+/** Rebond chaud côté estrade (les chandeliers et la boiserie dorée) : débouche la face de l'orbe éteinte et de l'élève dans les plans serrés. */
+const Rebond: React.FC = () => <pointLight position={[5.5, 5.2, -21.5]} color="#ffc890" intensity={22} distance={11} decay={1.6} />;
+/** Rebond doux côté caméra (chandeliers de l'allée sur le damier) : sort un visage foncé de l'ombre sans aplatir la clé. */
+const RebondFace: React.FC<{p: V3}> = ({p}) => <pointLight position={p} color="#ffd2a0" intensity={14} distance={9} decay={1.6} />;
+/** Éclats de roche (Terre5 + Eclats5) : pierre brune mate à facettes. */
+const ROC = new THREE.MeshStandardMaterial({color: "#6e5c48", roughness: 0.92, flatShading: true});
+
+// ---------------------------------------------------------------- figurants de la salle
+/** Élèves en rangs de chaque côté de l'allée, tournés vers elle. `ecarte(x, z)` (0…1) les pousse vers l'extérieur
+ * (passage de Côme) ; `vers` = point que tous regardent (sinon l'allée) ; `expr` = expression de tous. */
+const ALLEE = Array.from({length: 32}, (_, i) => {const cote = i % 2 ? 1 : -1, k = Math.floor(i / 2), col = k % 2, rang = Math.floor(k / 2); return {i, cote, x: cote * (7.4 + col * 2.5), z: 15 - rang * 3.6 - col * 1.6, tenue: fig(i)};}).filter((e) => e.z > -13.5);
+const Allee: React.FC<{t: number; ecarte?: (x: number, z: number) => number; vers?: V3; expr?: Pi; rire?: boolean}> = ({t, ecarte, vers, expr = "neutre", rire}) => (
+	<>{ALLEE.map((e) => {
+		const ec = ecarte ? ecarte(e.x, e.z) : 0, x = e.x + e.cote * 1.6 * ec;
+		const lacet = vers ? THREE.MathUtils.radToDeg(Math.atan2(vers[0] - x, vers[2] - e.z)) : e.cote > 0 ? -90 : 90;
+		const a = rire ? pose("rire", t, {phase: e.i * 0.13}) : ec > 0.05 ? combiner(pose("repos"), {brasD: [10, 14 * ec, 20], brasG: [10, 14 * ec, 20]}, ["brasD", "brasG"]) : pose("repos", t);
+		return <Perso4 key={e.i} nom={"A" + e.i} {...e.tenue} pos={[x, 0, e.z]} lacet={lacet} t={t + e.i * 0.37} ampl={0.35} expr={rire ? "rire" : expr} a={a} incline={[0, -e.cote * 6 * ec]} />;
+	})}</>
+);
+/** Tribune vivante (côté gauche, x < 0) : vrais personnages debout sur les gradins entre z -21 et 17 ; la foule en blocs garde le
+ * reste. `leve(i)` 0…1 = se lève (accroupi → debout bras levés, en enchaînement à ressort) ; `rire` = rires. */
+const TRIB = (() => {
+	const out: {i: number; x: number; y: number; z: number; tenue: Tenue4}[] = [];
+	let i = 0;
+	// v2 : moins de monde, mieux séparé (4,4 entre voisins, rangs décalés de 2,2), maisons et coupes mélangées
+	for (let k = 0; k < 4; k++) for (let z = -15.5 + (k % 2) * 2.6; z < 10.5; z += 5.2) {const g = 300 + i * 41; out.push({i: i++, x: -(20.4 + k * 2.1), y: 1.1 * (k + 1), z: z + ((g % 7) - 3) * 0.12, tenue: figurant(g, {maison: MAISONS5[(i * 2 + k) % 5], genre: i % 2 ? "fille" : "garcon"})});}
+	return out;
+})();
+const TRIB_Z: [number, number] = [-17, 11];
+const filtreFoule = (q: {x: number; z: number}) => !(q.x < 0 && q.z > TRIB_Z[0] && q.z < TRIB_Z[1]);
+const BRAS_LEVES: Angles4 = combiner(pose("poingLeve", 0), miroir(pose("poingLeve", 0)), ["brasG"]);
+const TribuneVivante: React.FC<{t: number; t0?: number; rire?: boolean}> = ({t, t0 = 0, rire}) => (
+	<>{TRIB.map((p) => {
+		const td = t0 + (p.i % 7) * 0.05 + Math.floor(p.i / 7) * 0.03;
+		const a = rire ? pose("rire", t, {phase: p.i * 0.17}) : enchainer([{t: -1, pose: "aGenoux"}, {t: td, pose: (u: number) => ({...BRAS_LEVES, cou: [-14, 0, 0], taille: [-4, 0, 0], brasD: [160 + Math.sin(u * 9 + p.i) * 8, 14, 20], brasG: [156 + Math.sin(u * 9 + p.i + 1) * 8, 14, 22]}), raideur: 170}], t);
+		const e: Pi = rire ? (p.i % 4 === 1 ? "moqueur" : "rire") : t > td + 0.1 ? (["joie", "surpris", "joie", "sourire"] as Pi[])[p.i % 4] : "neutre";
+		return <Perso4 key={p.i} nom={"T" + p.i} {...p.tenue} pos={[p.x, p.y, p.z]} lacet={90 + (p.i % 3 - 1) * 10} t={t + p.i * 0.3} ampl={0.5} expr={e} a={a} />;
+	})}</>
+);
+/** Premier rang (plans 18 et 25) : quelques élèves debout au pied de la tribune, près de la caméra, visages lisibles. */
+type PlacePR = {p: V3; lacet: number; g: number; m: Maison};
+const PR_18: PlacePR[] = [{p: [-16.6, 0, 0.7], lacet: 78, g: 71, m: "eau"}, {p: [-17.2, 0, -2.7], lacet: 100, g: 83, m: "foudre"}];
+const PR_25: PlacePR[] = [{p: [-16.4, 0, -2.9], lacet: 96, g: 113, m: "terre"}, {p: [-17.0, 0, 0.8], lacet: 80, g: 127, m: "feu"}];
+const TENUES_PR = new Map<number, Tenue4>();
+const tenuePR = (q: PlacePR) => {let v = TENUES_PR.get(q.g); if (!v) {v = figurant(q.g, {maison: q.m, genre: q.g % 2 ? "fille" : "garcon"}); TENUES_PR.set(q.g, v);} return v;};
+const PremierRang: React.FC<{t: number; t0?: number; rire?: boolean; places: PlacePR[]}> = ({t, t0 = 0, rire, places}) => (
+	<>{places.map((q, i) => {
+		const a = rire ? pose("rire", t, {phase: i * 0.31}) : enchainer([{t: -1, pose: "repos"}, {t: t0 + i * 0.07, pose: (u: number) => ({...BRAS_LEVES, cou: [-10, 0, 0], brasD: [158 + Math.sin(u * 8 + i) * 8, 14, 22], brasG: [152 + Math.sin(u * 8 + i + 1) * 8, 14, 24]}), raideur: 170}], t);
+		return <Perso4 key={i} nom={"P" + i} {...tenuePR(q)} pos={q.p} lacet={q.lacet} t={t + i * 0.5} ampl={0.5} expr={rire ? (["rire", "moqueur", "rire"] as Pi[])[i] : (["joie", "surpris", "joie"] as Pi[])[i]} a={a} />;
+	})}</>
+);
+const Gardes: React.FC<{t: number}> = ({t}) => <>
+	<Perso4 nom="GA" {...GARDE4_A} pos={[-7, 0, -27]} lacet={20} t={t} ampl={0.4} expr="neutre" a={pose("repos", t)} />
+	<Perso4 nom="GB" {...GARDE4_B} pos={[7, 0, -27]} lacet={-20} t={t + 1} ampl={0.4} expr="neutre" a={pose("repos", t)} />
+</>;
+const Directrice: React.FC<{t: number; parle?: boolean}> = ({t, parle}) => <Perso4 nom="Dir" {...DIRECTRICE4} pos={DIR_P} lacet={0} t={t} ampl={0.5} expr="mepris" parle={parle ? en("directrice", t) : 0} a={{...pose("repos", t), cou: [parle ? 6 : 2, 0, 0]}} />;
+/** Élève qui touche l'orbe : bras droit qui se lève jusqu'à l'orbe (`l` 0…1), paume ouverte. */
+const mainOrbe = (l: number, extra: Angles4 = {}): Angles4 => ({...pose("repos"), brasD: [mx(4, 84, l), mx(3, -2, l), mx(8, 6, l), 0, mx(4, -30, l)], taille: [mx(0, 4, l), 0, mx(0, 6, l)], ...extra});
+const Toucheur: React.FC<{tenue: Tenue4; t: number; l: number; nom: string; expr?: Pi; extra?: Angles4; incline?: [number, number]; parle?: number}> = ({tenue, t, l, nom, expr = "determine", extra, incline, parle}) => (
+	<Perso4 nom={nom} {...tenue} pos={TOUCHE} lacet={180} t={t} ampl={0.4} expr={expr} a={mainOrbe(l, extra)} incline={incline} parle={parle} />
+);
+const MiloFile: React.FC<{t: number; expr?: Pi}> = ({t, expr = "determine"}) => <Perso4 nom="Mi" {...MILO} pos={MILO_FILE} lacet={180} t={t} ampl={0.5} expr={expr} a={pose("repos", t)} />;
+
+// ---------------------------------------------------------------- terrasse : vague d'extinction
+const T_VAGUE = 53.62;
+const lumVille = (t: number) => (x: number, z: number) => {
+	if (t < T_VAGUE) return 1;
+	const d = Math.hypot(x, z), retard = (1 - cl(d / 250, 0, 1)) * 1.45;
+	return 1 - cl((t - T_VAGUE - retard) / 0.12, 0, 1);
+};
+/** Point de la paume (repère local) + décalage monde vers la caméra (sinon la main cache l'effet). */
+const paume = (p: Perso4Props, dz = 0.45, dy = -0.15): V3 => {const m = repereMain4(p, -1), v = new THREE.Vector3(0, dy, dz).applyMatrix4(m); return [v.x, v.y, v.z];};
+
+// ---------------------------------------------------------------- fenêtre de la directrice (fin, 17/12/2026)
+/** Pan de tour percé d'une ogive, filmé du dehors (repère local de la terrasse, loin au-dessus de tout) : la directrice debout derrière,
+ * une bougie et un vieux registre ouvert sur le rebord, pièce sombre derrière elle. `souffle` 0…1 : elle se penche vers la bougie. */
+const SET: V3 = [0, 150, 260];
+const DIR_FEN: V3 = [SET[0], SET[1], SET[2] - 1.15];
+const TETE_FEN: V3 = [SET[0], SET[1] + 5.1, SET[2] - 1.15];
+const MAT_FOND = new THREE.MeshStandardMaterial({color: "#1a1318", roughness: 0.95, side: THREE.BackSide});
+const FenetreDirectrice: React.FC<{t: number; expr: Perso4Props["expr"]; souffle?: number}> = ({t, expr, souffle = 0}) => {
+	const pm = matJeu("nuit-pierre", pierre2("bleue", PAL.bleue, "#262836", 6), 6, {relief: 1.1});
+	const allumee = t < T_NOIR, s = lis(souffle);
+	return <>
+		<mesh geometry={murPerce(14, 18, 1.0, [{x: 0, y: 9.3, w: 2.8, h: 2.2, k: 1.5}])} material={pm} position={[SET[0], SET[1] - 6, SET[2]]} />
+		<mesh geometry={boite(3.6, 0.22, 1.5)} material={pm} position={[SET[0], SET[1] + 3.2, SET[2] + 0.15]} />
+		<mesh material={MAT_FOND} position={[SET[0], SET[1] + 4, SET[2] - 4.2]}><boxGeometry args={[9, 9, 7]} /></mesh>
+		{/* registre : couverture de cuir, deux pages ouvertes */}
+		<group position={[SET[0] - 0.8, SET[1] + 3.33, SET[2] + 0.1]} rotation={[0, 0.25, 0]}>
+			<mesh geometry={boite(1.15, 0.06, 0.82)} material={matUni("#3a1a12", 0.8)} />
+			{[-1, 1].map((c) => <mesh key={c} geometry={boite(0.54, 0.05, 0.74)} material={matUni("#e2d4ae", 0.9)} position={[c * 0.28, 0.05, 0]} rotation={[0, 0, -c * 0.07]} />)}
+		</group>
+		{allumee ? <Bougie p={[SET[0] + 0.85, SET[1] + 3.31, SET[2] + 0.25]} h={0.42} t={t} g={2} lumiere={10} />
+			: <mesh geometry={boite(0.22, 0.42, 0.22)} material={matUni("#f3ead2", 0.6)} position={[SET[0] + 0.85, SET[1] + 3.52, SET[2] + 0.25]} />}
+		<Perso4 nom="DirF" {...DIRECTRICE4} pos={DIR_FEN} lacet={0} t={t} ampl={0.3} expr={expr} parle={en("directrice", t)} regard={[0.15, -0.22]}
+			a={{...pose("repos", t), cou: [2 + 16 * s, -10 * s, 0], taille: [6 * s, 0, 0]}} />
+	</>;
+};
+
+// ---------------------------------------------------------------- plans
+const S = "salle" as const, CH = "chaumiere" as const, TE = "terrasse" as const, VI = "vide" as const, AR = "arene" as const;
+const ecart = (zc: number) => (x: number, z: number) => Math.abs(x) < 9.5 ? lis(1 - cl((Math.abs(z - zc) - 1) / 3.5, 0, 1)) : 0;
+const zCome16 = (t: number) => mx(3, -9.5, lis(k01(t, 22.95, 24.8)));
+const cote = (a: Angles4) => a;
+
+const PLANS: Plan[] = [
+	// ------------------------------------------------ 1-2 : la main, l'orbe qui s'allume (élève de 3/4 face, depuis l'avant-gauche : l'orbe ne le cache pas)
+	{n: "1", t: 0, lieu: S, vue: {de: [-7.4, 4.6, -28.4], vers: [-0.9, 4.3, -20.6], a: [-6.7, 4.6, -27.5], aVers: [-0.9, 4.3, -20.6], fov: 38, flou: 3}, sujet: TETE_T, rayon: 2.6, ecl: {forcePerso: 1.6, etal: {expo: 1.12}},
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_FEU} t={t} l={lis(k01(t, 0.3, 1.9))} nom="E1" /><Rebond /><RebondFace p={[-4.0, 5.6, -24.0]} /></>},
+	{n: "2", t: 2.1, lieu: S, vue: {de: [-9.2, 5.0, -30.8], vers: [-0.7, 4.4, -20.8], a: [-10.4, 5.4, -32.2], aVers: [-0.7, 4.6, -20.8], fov: 42, flou: 2}, sujet: TETE_T, rayon: 2.8, chocs: [2.58], ecl: {forcePerso: 1.4},
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_FEU} t={t} l={1} nom="E1" expr={[[0, "determine"], [2.62, "surpris"]]} incline={[t > 2.58 ? -6 * sp(t, 2.58) : 0, 0]} />{t < 2.58 && <><Rebond /><RebondFace p={[-4.0, 5.6, -24.0]} /></>}</>},
+	// ------------------------------------------------ 3-6 : feu, eau, terre, foudre (FX5)
+	{n: "3", t: 3.64, lieu: S, vue: {de: [9.6, 1.2, -25.2], vers: [-1.4, 6.2, -20.2], a: [9.0, 1.0, -24.4], aVers: [-1.4, 7.0, -20.2], fov: 58, flou: 1}, sujet: TETE_T, rayon: 3, chocs: [3.7],
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_FEU} t={t} l={1} nom="E1" expr="joie" incline={[-8, 0]} /><Feu5 p={[0, 5.0, -22]} age={t - 3.66} dur={1.5} forme="colonne" s={0.75} lumiere={110} /><Etincelles5 p={[0, 7, -22]} age={t - 3.7} n={22} /></>},
+	{n: "4", t: 4.85, lieu: S, vue: {de: [-9.8, 4.6, -26.4], vers: [-0.2, 5.6, -20.0], a: [-9.0, 4.9, -25.4], aVers: [-0.2, 6.0, -20.0], fov: 50, flou: 1}, sujet: TETE_T, rayon: 3,
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_EAU} t={t} l={1} nom="E2" expr={[[0, "surpris"], [5.15, "joie"]]} incline={[-6, 0]} /><Eau5 p={[0, 5.0, -22]} age={t - 4.88} dur={1.5} forme="colonne" s={0.8} /></>},
+	// 5 : caméra côté estrade, face à l'élève ; les rochers jaillissent devant l'orbe, dans l'axe, avec poussière et secousse
+	{n: "5", t: 6.05, lieu: S, vue: {de: [2.4, 6.6, -36.5], vers: [-0.4, 3.4, -21.5], a: [2.1, 6.2, -35.2], aVers: [-0.4, 3.6, -21.5], fov: 46, flou: 0}, sujet: TETE_T, rayon: 3, chocs: [6.1, 6.35], ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_TERRE} t={t} l={1} nom="E3" expr={[[0, "surpris"], [6.3, "joie"]]} /><Terre5 p={[0.9, 0, -27.6]} age={t - 6.08} dur={1.6} taille={1.25} n={7} /><Poussiere5 p={[0.9, 0, -27.6]} age={t - 6.12} rayon={2.6} n={8} taille={0.6} c="#a89478" /><Eclats5 p={[0.9, 0.6, -27.6]} age={t - 6.1} n={12} vitesse={8} taille={0.3} seed={3} mat={ROC} /></>},
+	{n: "6", t: 7.42, lieu: S, vue: gros([TOUCHE[0], 4.75, TOUCHE[2]], 214, 10, {flou: 3, pas: 1.2, fov: 34}), sujet: [TOUCHE[0], 4.7, TOUCHE[2]], rayon: 2.6,
+		jeu: ({t}) => <><Toucheur tenue={ZEPHINE} t={t} l={1} nom="Ze" expr="malice" incline={[-5, 0]} /><Foudre5 p={[0, 5.1, -22]} age={t - 7.45} dur={1.1} forme="eclair" h={11} lumiere={180} /></>},
+	// ------------------------------------------------ 7-8 : celui qui n'a rien
+	// 7 : le villageois entre les deux gardes, il se retourne vers la salle (visage triste de 3/4) ; derrière lui, la porte ouverte sur le jour
+	{n: "7", t: 8.51, lieu: S, vue: {de: [-3.4, 5.0, 10.5], vers: [0.4, 5.2, 24.0], a: [-3.2, 5.0, 13.0], aVers: [0.4, 5.2, 26.0], fov: 40, flou: 3}, sujet: [0, 4.7, 23], rayon: 2.6, ecl: {forcePerso: 1.5},
+		jeu: ({t, d}) => {const z = mx(21.5, 25.5, d / 1.5); return <>
+			<Perso4 nom="Vi" {...VILLAGEOIS} pos={[0, 0, z]} lacet={-12} t={t} expr="malheureux" regard={[-0.6, -0.1]} a={{...pose("marcher", t, {vitesse: 0.6, force: 0.6}), cou: [10, -48, 0], taille: [4, 0, -12]}} />
+			{[-1, 1].map((c) => <Perso4 key={c} nom={"Gd" + c} {...(c < 0 ? GARDE4_A : GARDE4_B)} pos={[c * 2.3, 0, z - 0.2]} lacet={0} t={t} expr="neutre" a={combiner(pose("marcher", t, {vitesse: 0.6, phase: 0.3, force: 0.6}), c > 0 ? {brasD: [34, -42, 34]} : {brasG: [34, -42, 34]}, [c > 0 ? "brasD" : "brasG"])} />)}
+		</>;}},
+	// 8 : il passe le seuil, silhouette à contre-jour ; les vantaux se referment sur lui
+	{n: "8", t: 10.0, lieu: S, vue: {de: [1.4, 4.6, 21.5], vers: [0, 5.6, 40], a: [1.1, 4.7, 24.0], aVers: [0, 5.6, 40], fov: 44, flou: 0}, sujet: null,
+		jeu: ({t}) => {const z = mx(35.5, 42.5, k01(t, 10.0, 11.3)); return <>
+			<Perso4 nom="Vi" {...VILLAGEOIS} pos={[0, 0, z]} lacet={0} t={t} expr="triste" a={{...pose("marcher", t, {vitesse: 0.6, force: 0.6}), cou: [18, 0, 0]}} />
+			{[-1, 1].map((c) => <Perso4 key={c} nom={"Gd" + c} {...(c < 0 ? GARDE4_A : GARDE4_B)} pos={[c * 6.8, 0, 35.5]} lacet={c * 30} t={t} expr="neutre" ampl={0.3} a={pose("repos", t)} />)}</>;}},
+	// ------------------------------------------------ 9-12 : la chaumière (exposition baissée : la bougie est la seule vraie lumière)
+	{n: "9", t: 11.36, lieu: CH, vue: {de: [5.6, 6.6, 4.2], vers: [-3.6, 3.8, -3.8], a: [4.6, 6.3, 3.2], aVers: [-3.6, 3.9, -4.0], fov: 54, flou: 0}, sujet: [-2.8, 5.0, -5.6], rayon: 4,
+		jeu: ({t}) => <><MereCoud t={t} /><MiloChaise t={t} expr="calme" /></>},
+	// 10 : gros plan bougie + mains qui cousent (aiguille, fil d'or), le visage de la mère flou derrière
+	{n: "10", t: 13.4, lieu: CH, vue: {de: [3.0, 5.3, 0.9], vers: [-2.95, 4.0, -4.4], a: [2.7, 5.2, 0.5], aVers: [-2.95, 4.0, -4.4], fov: 40, flou: 6}, sujet: [-2.8, 3.75, -4.4], rayon: 2.0, ecl: {forcePerso: 0.45, etal: {expo: 0.85}}, st: 1500,
+		jeu: ({t}) => <><MereCoud t={t} /><MiloChaise t={t} expr="calme" /></>},
+	// 11 : la mère de 3/4, visage entier, la bougie l'éclaire d'un côté
+	{n: "11", t: 15.14, lieu: CH, vue: gros([MERE_C[0], 5.0, MERE_C[2]], 48, 11, {flou: 5, pas: 1.0, dy: 0.2}), sujet: [MERE_C[0], 5.0, MERE_C[2]], rayon: 2.4, ecl: {forcePerso: 0.7, etal: {expo: 1.0}},
+		jeu: ({t}) => <><MereCoud t={t} parle /><MiloChaise t={t} expr="calme" /></>},
+	{n: "12", t: 17.45, lieu: CH, vue: gros([MILO_CH[0], MILO_CH[1] + 4.7, MILO_CH[2]], 45, 10, {flou: 5, pas: 1.6}), sujet: [MILO_CH[0], MILO_CH[1] + 4.7, MILO_CH[2]], rayon: 2.4, ecl: {etal: {expo: 1.1}},
+		jeu: ({t}) => <><MereCoud t={t} parle /><MiloChaise t={t} expr={[[0, "calme"], [17.65, "sourire"]]} /></>},
+	// ------------------------------------------------ 13-19 : la cérémonie
+	{n: "13", t: 18.48, lieu: S, vue: {de: [0, 8.5, -4], vers: [0, 7, -40], a: [0, 19, 30], aVers: [0, 9, -40], fov: 56, flou: 0}, sujet: null,
+		jeu: ({t}) => <><Allee t={t} expr="sourire" /><MiloFile t={t} /><Gardes t={t} /><Directrice t={t} /></>},
+	{n: "14", t: 20.35, lieu: S, vue: {de: [5.2, 1.4, -8.4], vers: [-0.6, 11, -40], a: [5.0, 1.3, -9.4], aVers: [-0.6, 12.5, -40], fov: 60, flou: 0}, sujet: TETE_T, rayon: 3,
+		jeu: ({t}) => <><Toucheur tenue={NAIA} t={t} l={1} nom="Na" expr="calme" incline={[-6, 0]} /><Eau5 p={[0, 4.9, -22.6]} age={t - 20.45} dur={1.6} forme="colonne" s={2.0} lumiere={110} /><Gardes t={t} /></>},
+	// 15 : caméra basse côté estrade ; les rochers jaillissent entre elle et Bastien, dans l'axe
+	{n: "15", t: 21.82, lieu: S, vue: {de: [-6.8, 2.0, -35.0], vers: [-1.2, 4.6, -19.6], a: [-6.4, 1.8, -34.0], aVers: [-1.2, 4.8, -19.6], fov: 46, flou: 0}, sujet: [TOUCHE[0], 4.8, TOUCHE[2]], rayon: 3, chocs: [21.88, 22.25], ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><Toucheur tenue={BASTIEN} t={t} l={1} nom="Ba" expr="determine" extra={{brasG: [20, 10, 40]}} /><Terre5 p={[-3.2, 0, -27.6]} age={t - 21.88} dur={1.4} taille={1.5} n={7} lumiere={70} seed={5} /><Poussiere5 p={[-3.2, 0, -27.6]} age={t - 21.92} rayon={2.4} n={7} taille={0.42} seed={6} c="#a89478" /><Eclats5 p={[-3.2, 0.6, -27.6]} age={t - 21.9} n={14} vitesse={9} taille={0.32} seed={8} mat={ROC} /></>},
+	{n: "16", t: 22.95, lieu: S, vue: {de: [1.4, 4.7, -9.6], vers: [0, 4.5, 3], a: [1.2, 4.7, -20.0], aVers: [0, 4.5, -8.5], fov: 40, flou: 2}, sujet: null,
+		jeu: ({t}) => {const z = zCome16(t); return <>
+			<Perso4 nom="Come" {...COME} pos={[-1.2, 0, z]} lacet={180} t={t} expr="moqueur" a={t < 24.7 ? pose("marcher", t, {vitesse: 1.15}) : pose("repos", t)} />
+			<Allee t={t} ecarte={ecart(z)} expr="surpris" /></>;}},
+	{n: "17", t: 24.8, lieu: S, vue: {de: [3.0, 0.9, -5.0], vers: [-0.6, 13, -22], a: [2.8, 0.9, -6.0], aVers: [-0.6, 16, -22], fov: 66, flou: 0}, sujet: [TOUCHE[0], 4.7, TOUCHE[2]], rayon: 3, chocs: [24.86],
+		jeu: ({t}) => <><Toucheur tenue={COME} t={t} l={1} nom="Come" expr="joie" incline={[-8, 0]} /><Feu5 p={[0, 4.9, -23.5]} age={t - 24.86} dur={3.0} forme="colonne" s={2.4} lumiere={140} /><Etincelles5 p={[0, 10, -23]} age={t - 24.95} n={30} vitesse={14} /><Anneau5 p={[0, 0, -22]} age={t - 24.86} rayon={16} c="#fff0c0" /></>},
+	// 18 : la tribune se lève — gradins lisibles, figurants espacés, visages au premier plan
+	{n: "18", t: 25.95, lieu: S, vue: {de: [-6.0, 7.6, 1.5], vers: [-23.5, 7.0, -2.5], a: [-7.0, 7.8, 0.8], aVers: [-23.5, 7.2, -3.2], fov: 42, flou: 0}, sujet: [-21.5, 6.3, -1], rayon: 8, ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><TribuneVivante t={t} t0={25.9} /><PremierRang t={t} t0={25.98} places={PR_18} /><Feu5 p={[0, 4.9, -23.5]} age={t - 24.86} dur={3.0} forme="colonne" s={2.4} lumiere={140} /></>},
+	{n: "19", t: 27.0, lieu: S, vue: {de: [10.5, 5.2, -21.5], vers: [1.4, 4.2, -11.2], a: [9.8, 5.2, -21.0], aVers: [1.4, 4.2, -10.6], fov: 44, flou: 1}, sujet: [1.4, 4.7, -11.5], rayon: 4,
+		jeu: ({t}) => {const z = mx(-17.5, -6.5, lis(k01(t, 27.0, 28.25))), s = lev(t, 27.52, 200), s1 = Math.min(1, s);
+			return <>
+				<Perso4 nom="Mi" {...MILO} pos={[MILO_FILE[0] + 0.9 * s1, 0, MILO_FILE[2] + 0.3 * s]} lacet={180 - 22 * s} t={t} expr={s > 0.1 ? "surpris" : "determine"} a={{...pose("repos", t), racine: [0, 0, -10 * s], taille: [-4 * s, -6 * s, 0], brasD: [s * 26, 18 * s, 20], brasG: [s * 34, 14, 20], jambeD: [-14 * s, 10 * s], jambeG: [8 * s, 4]}} />
+				<Perso4 nom="Come" {...COME} pos={[0.4, 0, z]} lacet={-8} t={t} expr="moqueur" parle={en("come", t)} a={combiner(pose("marcher", t), {brasG: [s > 0.1 ? 26 : 10, 12, 30]}, ["brasG"])} /></>;}},
+	{n: "19b", t: 28.2, lieu: S, vue: gros([0.4, 4.75, -6.5], 150, 10, {flou: 5, pas: 1.0}), sujet: [0.4, 4.7, -6.5], rayon: 2.5,
+		jeu: ({t}) => <><Perso4 nom="Come" {...COME} pos={[0.4, 0, -6.5]} lacet={mx(-8, 196, lis(k01(t, 28.2, 28.55)))} t={t} expr={[[0, "moqueur"], [28.75, "mepris"]]} parle={en("come", t)} a={pose("brasCroises", t)} /><Allee t={t} /></>},
+	// ------------------------------------------------ 20-23 : rien
+	// 20 : de côté, la main de Milo posée à plat sur le verre fumé (orbe en partie hors champ, socle visible, salle floue)
+	{n: "20", t: 29.76, lieu: S, vue: {de: [-9.8, 5.0, -24.2], vers: [-0.9, 4.4, -20.5], a: [-9.2, 4.95, -23.9], aVers: [-0.9, 4.4, -20.5], fov: 34, flou: 7}, sujet: [-0.7, 4.4, -20.6], rayon: 2.4, ecl: {forcePerso: 1.2},
+		jeu: ({t}) => <><Toucheur tenue={MILO} t={t} l={lis(k01(t, 29.78, 30.45))} nom="Mi" expr="determine" /><Rebond /><RebondFace p={[-4.5, 5.8, -23.5]} /></>},
+	// 21 : Milo de 3/4 bas, yeux fermés, tête à peine baissée ; l'orbe floue au premier plan
+	{n: "21", t: 30.62, lieu: S, vue: {de: [-2.4, 3.4, -27.8], vers: [-1.5, 4.7, -18.9], a: [-2.2, 3.5, -27.2], aVers: [-1.5, 4.7, -18.9], fov: 34, flou: 6}, sujet: TETE_T, rayon: 2.4, ecl: {forcePerso: 1.2},
+		jeu: ({t}) => <><Toucheur tenue={MILO} t={t} l={1} nom="Mi" expr={[[0, "determine"], [30.75, "fermes"]]} extra={{cou: [mx(2, 6, k01(t, 30.7, 31.6)), 0, 0]}} /><RebondFace p={[-3.0, 4.2, -24.5]} /></>},
+	{n: "22", t: 32.55, lieu: S, vue: {de: [0, 21, 18], vers: [0, 1.5, -22], a: [0, 22, 22], aVers: [0, 1.5, -22], fov: 42, flou: 0}, sujet: null, ecl: {force: 0.8},
+		jeu: ({t}) => <><Toucheur tenue={MILO} t={t} l={1} nom="Mi" expr="vide" extra={{cou: [16, 0, 0]}} /><Allee t={t} vers={TETE_T} /><Gardes t={t} /><Directrice t={t} /></>},
+	{n: "23", t: 34.51, lieu: S, vue: {de: [2.6, 2.4, -36.6], vers: [0, 6.5, -45.5], a: [2.2, 2.2, -37.4], aVers: [0, 6.6, -45.5], fov: 40, flou: 3}, sujet: [0, 6.2, -45.5], rayon: 2.8,
+		ecl: {cle: {c: "#c8d8ff", i: 2.6}, cleAuto: false, contre: {c: "#9ab8ff", i: 2.6}, etal: {ombres: ["#1a2a7a", 0.05], sat: 0.25}},
+		jeu: ({t}) => <><Directrice t={t} parle /><Gardes t={t} /></>},
+	// ------------------------------------------------ 24-27 : les rires, l'orbe
+	{n: "24", t: 36.96, lieu: S, vue: gros([4.6, 4.75, -12.4], -85, 11, {flou: 3, pas: 1.0, fov: 36}), sujet: [4.6, 4.7, -12.4], rayon: 2.8, ecl: {forcePerso: 1.6, cleAuto: false, cle: {c: "#ffd0a0", i: 3.6, az: 25, el: 20}, etal: {expo: 1.15}},
+		jeu: ({t}) => {const tourne = lis(k01(t, 37.1, 37.9)); return <>
+			<Perso4 nom="Come" {...COME} pos={[4.6, 0, -12.4]} lacet={-27} t={t} expr={[[0, "moqueur"], [38.3, "rire"]]} parle={en("come", t)} a={enchainer([{t: 36.9, pose: "repos"}, {t: 37.05, pose: "pointer", raideur: 200}], t)} />
+			{[[8.6, -10.2, 70], [9.2, -14.6, 20], [3.4, -8.0, 120], [7.8, -6.2, -160]].map(([x, z, l0], i) => {const l1 = THREE.MathUtils.radToDeg(Math.atan2(TOUCHE[0] - x, TOUCHE[2] - z)); return <Perso4 key={i} nom={"F" + i} {...fig(60 + i)} pos={[x, 0, z]} lacet={mx(l0, l1, tourne)} t={t + i} ampl={0.4} expr={t > 37.6 ? (i % 2 ? "rire" : "moqueur") : "surpris"} a={t > 37.9 ? pose("rire", t, {phase: i * 0.2, force: 0.7}) : pose("repos", t)} />;})}
+			<Toucheur tenue={MILO} t={t} l={0.05} nom="Mi" expr="triste" extra={{cou: [20, 0, 0]}} /></>;}},
+	// 25 : la tribune rit, vue de l'autre côté ; rieurs au premier plan
+	{n: "25", t: 38.98, lieu: S, vue: {de: [-5.8, 9.4, -2.6], vers: [-23.5, 7.4, -0.6], a: [-6.2, 9.6, -3.4], aVers: [-23.5, 7.6, -0.2], fov: 44, flou: 0}, sujet: [-21.5, 6.6, -4], rayon: 8, ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><TribuneVivante t={t} rire /><PremierRang t={t} rire places={PR_25} /></>},
+	// 26 : l'orbe éteinte, verre fumé, socle visible, salle floue ; minuscule lueur blanche au centre
+	{n: "26", t: 40.1, lieu: S, vue: {de: [2.55, 5.15, -7.3], vers: [0, 3.15, -22], a: [2.15, 5.0, -9.6], aVers: [0, 3.35, -22], fov: 34, flou: 4}, sujet: ORBE, rayon: 2, ecl: {force: 0.85},
+		jeu: () => null},
+	// 27 : travelling avant qui plonge dans l'orbe vers la lueur, qui grandit jusqu'au blanc
+	{n: "27", t: 40.76, lieu: S, vue: {de: [2.15, 5.0, -9.6], vers: [0, 3.35, -22], a: [0.3, 4.1, -20.3], aVers: [0, 3.95, -22], fov: 34, flou: 2}, sujet: ORBE, rayon: 2, ecl: {force: 0.8}, kf: accel(1.7),
+		jeu: () => null},
+	// ------------------------------------------------ 28-30 : le vide
+	{n: "28", t: 41.8, lieu: VI, vue: {de: [9, 17, 19], vers: [0, 2.2, 0], a: [7, 15, 16], aVers: [0, 2.6, 0], fov: 50, flou: 0}, sujet: [0, 4.4, 0], rayon: 3,
+		jeu: ({t}) => <><MiloVide t={t} lacet={mx(0, 40, k01(t, 41.8, 42.9))} expr="surpris" regard={[Math.sin(t * 3) * 0.6, 0.2]} /><Yeux centre={VIDE0} age={t - 41.85} n={44} etale={1.2} /></>},
+	// 29 : Milo en amorce (3/4 dos, tête et épaules) face au grand œil
+	{n: "29", t: 42.95, lieu: VI, vue: {de: [2.4, 6.0, 8.0], vers: [-3.8, 8.0, -26], a: [2.2, 5.9, 7.3], aVers: [-3.6, 8.2, -26], fov: 50, flou: 0}, sujet: [0, 4.7, 0], rayon: 2.6, ecl: {contre: {c: "#d0a0ff", i: 6.5}},
+		jeu: ({t}) => <><MiloVide t={t} lacet={180} expr="choque" /><GrandOeil5 p={[0, 9.5, -26]} s={6.5} ouvre={lis(k01(t, 42.95, 43.4))} t={t} pulse={en("orbe", t)} regard={[0, -0.6]} /><AnneauxVoix t={t} /><Yeux centre={VIDE0} age={4} n={44} etale={1.2} /></>},
+	{n: "30", t: 45.55, lieu: VI, vue: {de: [0, 11.5, 18.5], vers: [0, 2.8, 0], a: [0, 9.5, 15.5], aVers: [0, 3.4, 0], fov: 50, flou: 0}, sujet: [0, 4.4, 0], rayon: 3,
+		jeu: ({t}) => {const pp = propsMiloVide(t, 0, true), pm = paume(pp, 0.5, 0.1); return <>
+			<MiloVide t={t} lacet={0} main expr={[[0, "surpris"], [48.0, "choque"], [48.9, "determine"]]} />
+			<CercleFlammes5 centre={[0, 0, 0]} r={4.3} n={12} t={t} eteintes={Array.from({length: 12}, (_, i) => 48.0 + ((i * 5) % 12) * 0.07)} apparition={45.5} />
+			{t > 48.2 && <Lumiere5 p={[pm[0], pm[1], pm[2] + 0.3]} age={t - 48.2} dur={8} forme="etoile" s={0.42} lumiere={40} />}
+			<AnneauxVoix t={t} /><Yeux centre={VIDE0} age={6} n={44} etale={1.2} /></>;}},
+	// ------------------------------------------------ 31-35 : la nuit, la ville
+	// 31 : de face, un peu au-dessus : la mère endormie sur la table au premier plan, Milo passe derrière elle, tête tournée vers elle
+	{n: "31", t: 49.42, lieu: CH, vue: {de: [3.6, 8.2, 3.2], vers: [-4.4, 4.3, -6.8], a: [3.8, 8.0, 2.6], aVers: [-2.0, 4.3, -7.0], fov: 46, flou: 0}, sujet: [-3.4, 4.6, -7.2], rayon: 3.5, ecl: {force: 0.85, etal: {expo: 0.98}},
+		jeu: ({t}) => {const x = mx(-8.2, 0.6, k01(t, 49.42, 51.5)); return <><MereDort t={t} /><Perso4 nom="Mi" {...MILO} pos={[x, 0, -7.35]} lacet={90} t={t} expr="triste" regard={[0.4, -0.4]} a={{...pose("marcher", t, {vitesse: 0.55, force: 0.6}), cou: [10, 38, 0]}} /></>;}},
+	{n: "32", t: 51.5, lieu: TE, vue: {de: [4.4, 6.2, -6.0], vers: [2.0, 3.4, -45], a: [4.2, 6.0, -8.0], aVers: [2.0, 3.8, -45], fov: 50, flou: 0}, sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 3,
+		jeu: ({t}) => <MiloTerrasse t={t} monte={k01(t, 52.4, 52.5) > 0 ? 1 : 0} t0={52.45} />},
+	{n: "33", t: 53.23, lieu: TE, vue: {de: [-8, 15, 16], vers: [18, -8, -130], a: [-9, 17, 19], aVers: [18, -8, -130], fov: 50, flou: 0}, sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 3,
+		jeu: ({t}) => <MiloTerrasse t={t} monte={1} etoile={0.3} />},
+	{n: "34", t: 55.18, lieu: TE, vue: gros([MILO_TER[0], 4.5, MILO_TER[2]], LACET_TER - 14, 10, {flou: 6, pas: 1.2, dy: -0.7}), sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 2.4,
+		ecl: {forcePerso: 0.3, force: 0.65, etal: {expo: 0.85}}, st: 1330,
+		jeu: ({t}) => <MiloTerrasse t={t} monte={1} etoile={0.5} poitrine />},
+	// ------------------------------------------------ 35-38 : la fenêtre de la directrice (fin réécrite le 17/12/2026)
+	// 35 : ville et château tout noirs ; une seule fenêtre de la plus haute tour se rallume ; lente poussée vers elle
+	{n: "35", t: LV(25), lieu: TE, vue: {de: [9, 6.5, -12], vers: [36.2, 44, -221.6], a: [12.5, 9.5, -40], aVers: [36.0, 45.5, -221.6], fov: 17, flou: 0}, sujet: null, ecl: {force: 0.8},
+		jeu: () => null},
+	// 36 : la directrice derrière cette fenêtre, vue du dehors de 3/4, une bougie sur le rebord, le registre ouvert ; la caméra avance à peine
+	{n: "36", t: LV(26), lieu: TE, vue: gros(TETE_FEN, -22, 11, {flou: 5, pas: 0.7, dy: 0.15, fov: 32}), sujet: TETE_FEN, rayon: 2.4, st: 1560, ecl: {forcePerso: 0.9},
+		jeu: ({t}) => <FenetreDirectrice t={t} expr={[[0, "mepris"], [motV(26, "blanche"), "determine"]]} />},
+	// 37 : insert rapide sur la ville noire en contrebas, vue de la tour
+	{n: "37", t: LV(27), lieu: TE, vue: {de: [34.4, 47, -212], vers: [8, -18, -100], a: [33.4, 45.5, -205], aVers: [6, -18, -96], fov: 46, flou: 0}, sujet: null, ecl: {force: 1.0, etal: {expo: 1.15}},
+		jeu: () => null},
+	// 37b : retour sur elle, de l'autre côté
+	{n: "37b", t: motV(27, "la"), lieu: TE, vue: gros(TETE_FEN, 14, 10, {flou: 5, pas: 0.5, dy: 0.1, fov: 32}), sujet: TETE_FEN, rayon: 2.4, st: 1560, ecl: {forcePerso: 0.9},
+		jeu: ({t}) => <FenetreDirectrice t={t} expr="determine" />},
+	// 38 : gros plan serré ; sur « tournoi » elle souffle la bougie → noir immédiat (Voiles), coupure 0,3 s après le dernier mot
+	{n: "38", t: LV(28), lieu: TE, vue: gros(TETE_FEN, -8, 8.6, {flou: 6, pas: 0.5, dy: 0.05, fov: 30}), sujet: TETE_FEN, rayon: 2.2, st: 1560, ecl: {forcePerso: 0.9},
+		jeu: ({t}) => <FenetreDirectrice t={t} expr="determine" souffle={k01(t, T_NOIR - 0.32, T_NOIR - 0.08)} />},
+];
+void cote;
+
+// ---------------------------------------------------------------- acteurs réutilisés
+/** Fil d'or de la couture : de l'aiguille (main droite) à l'étoffe, en tube fin qui pend un peu. */
+const Fil: React.FC<{de: V3; vers: V3}> = ({de, vers}) => {
+	const geo = React.useMemo(() => {
+		const a = new THREE.Vector3(...de), b = new THREE.Vector3(...vers), m = a.clone().lerp(b, 0.5); m.y -= 0.12;
+		return new THREE.TubeGeometry(new THREE.CatmullRomCurve3([a, a.clone().lerp(m, 0.5).add(new THREE.Vector3(0, 0.04, 0)), m, b]), 24, 0.024, 5, false);
+	}, [de[0], de[1], de[2], vers[0], vers[1], vers[2]]);
+	React.useEffect(() => () => geo.dispose(), [geo]);
+	return <mesh geometry={geo} material={MAT_FIL} />;
+};
+const MAT_FIL = new THREE.MeshStandardMaterial({color: "#ffd860", emissive: "#a87a18", roughness: 0.4, metalness: 0.3});
+const MAT_AIGUILLE = new THREE.MeshStandardMaterial({color: "#f4f0fa", emissive: "#3a3020", metalness: 0.85, roughness: 0.18});
+const AIGUILLE: V3 = [0, -0.38, 0.16];
+const MereCoud: React.FC<{t: number; parle?: boolean}> = ({t, parle}) => {
+	const c = Math.sin(t * 5.2) * 7, e = parle ? en("mere", t) : 0;
+	const pm: Perso4Props = {nom: "Mere", ...MERE4, pos: MERE_C, lacet: 10, t, ampl: 0.5, parle: e,
+		a: {...pose("assis", t, {sol: false}), brasD: [34 + c, -24, 46, 10, 10], brasG: [31 - c, -24, 50, 12, 10], cou: parle ? [2, 0, 0] : [24, 0, 0], taille: [8, 0, 0]}};
+	const bout = new THREE.Vector3(...AIGUILLE).add(new THREE.Vector3(0, -0.3, 0.17)).applyMatrix4(repereMain4(pm, -1));
+	return <>
+		<Perso4 {...pm} expr={parle ? "sourire" : "calme"} regard={parle ? [0.5, 0.1] : [0, -0.6]}
+			objetD={<mesh position={AIGUILLE} rotation={[0.5, 0, 0]} material={MAT_AIGUILLE}><cylinderGeometry args={[0.035, 0.012, 0.95, 6]} /></mesh>} />
+		<Fil de={[bout.x, bout.y, bout.z]} vers={[-3.25, 3.44, -3.75]} />
+		{/* étoffe des riches qu'elle recoud */}
+		<mesh position={[-3.0, 3.42, -3.8]} rotation={[-Math.PI / 2, 0, 0.3]} castShadow receiveShadow><planeGeometry args={[2.6, 1.7, 1, 1]} /><meshStandardMaterial color="#8a1a3a" roughness={0.75} side={THREE.DoubleSide} /></mesh>
+		<mesh position={[-3.6, 3.46, -3.5]} rotation={[-Math.PI / 2, 0, 0.3]}><planeGeometry args={[1.2, 0.12]} /><meshStandardMaterial color="#e2b84a" roughness={0.4} metalness={0.5} side={THREE.DoubleSide} /></mesh>
+	</>;
+};
+const MereDort: React.FC<{t: number}> = ({t}) => <>
+	<Perso4 nom="Mere" {...MERE4} pos={MERE_C} lacet={10} t={t * 0.4} expr="endormi" ampl={0.25}
+		a={{...pose("assis", t, {sol: false}), brasD: [72, -6, 88, 70], brasG: [72, 6, 88, 70], cou: [30, 8, 14], taille: [22, 0, 0]}} />
+	<mesh position={[-3.0, 3.42, -3.8]} rotation={[-Math.PI / 2, 0, 0.3]} receiveShadow><planeGeometry args={[2.6, 1.7]} /><meshStandardMaterial color="#8a1a3a" roughness={0.75} side={THREE.DoubleSide} /></mesh>
+</>;
+const MiloChaise: React.FC<{t: number; expr: Pi}> = ({t, expr}) => <Perso4 nom="Mi" {...MILO} pos={MILO_CH} lacet={90} t={t} expr={expr} ampl={0.5} regard={[0.3, 0]} a={pose("assis", t, {sol: false})} />;
+const propsMiloVide = (t: number, lacet: number, main?: boolean): Perso4Props => ({nom: "Mi", ...MILO, pos: [0, 0, 0], lacet, t,
+	a: main ? {...pose("repos", t), brasD: [mx(8, 74, lis(k01(t, 47.9, 48.5))), -8, mx(0, 62, lis(k01(t, 47.9, 48.5))), 16, mx(0, -40, lis(k01(t, 47.9, 48.5)))], brasG: [6, 10, 10]} : {...pose("repos", t), brasD: [6, 14, 10], brasG: [6, 14, 10]}});
+/** Milo dans le vide + son reflet sur le sol noir brillant. */
+const MiloVide: React.FC<{t: number; lacet: number; main?: boolean; expr: Pi; regard?: [number, number]}> = ({t, lacet, main, expr, regard}) => {
+	const p = propsMiloVide(t, lacet, main);
+	return <><Perso4 {...p} expr={expr} regard={regard} /><group position={[0, -0.4, 0]} scale={[1, -1, 1]}><Perso4 {...p} expr={expr} regard={regard} /></group></>;
+};
+/** Anneaux du sol du vide qui s'allument sur la voix de l'Orbe. */
+const AnneauxVoix: React.FC<{t: number}> = ({t}) => {
+	const e = en("orbe", t);
+	return <group position={[0, 0.05, 0]} rotation={[-Math.PI / 2, 0, 0]}>{[3.2, 6.5, 10.5, 15].map((r, i) => <mesh key={r}><ringGeometry args={[r - 0.09, r + 0.09, 72]} /><meshBasicMaterial color={new THREE.Color("#b070ff").multiplyScalar(0.4 + 2.6 * e * (1 - i * 0.15))} toneMapped={false} transparent depthWrite={false} /></mesh>)}</group>;
+};
+/** Milo sur le toit : la main droite se lève paume ouverte (`monte`, ressort depuis `t0`) ; `etoile` = taille de l'étoile de lumière
+ * dans la paume ; `poitrine` = main ramenée devant la poitrine (gros plan, visage éclairé par en dessous). */
+const MiloTerrasse: React.FC<{t: number; monte: number; t0?: number; etoile?: number; poitrine?: boolean}> = ({t, monte, t0, etoile = 0, poitrine}) => {
+	const haut: Angles4 = {...pose("repos", t), brasD: [112, 14, 48, 10, -40], brasG: [6, 6, 10]};
+	const a: Angles4 = poitrine ? {...pose("repos", t), brasD: [46, -16, 70, 18, -36], brasG: [6, 6, 10], cou: [10, 0, 0]} : t0 !== undefined ? enchainer([{t: 0, pose: "repos"}, {t: t0, pose: haut, raideur: 140}], t) : monte ? haut : pose("repos", t);
+	const p: Perso4Props = {nom: "Mi", ...MILO, pos: MILO_TER, lacet: LACET_TER, t, ampl: 0.4, a};
+	const pm = paume(p, poitrine ? 0.75 : 0.4, poitrine ? 0.25 : 0.1);
+	return <><Perso4 {...p} expr="determine" regard={poitrine ? [0, -0.5] : [0, 0]} />{etoile > 0 && <Lumiere5 p={pm} age={t - 53.0} dur={20} forme="etoile" s={etoile} lumiere={poitrine ? 60 : 30} />}</>;
+};
+
+/** Arène au petit matin : soleil doré rasant mais assez haut pour passer le mur (sinon toute la piste est à l'ombre), ciel clair
+ * qui vire au pêche à l'horizon, brume dorée, ombres bleutées claires. */
+const MATIN_ARENE: Partial<Eclairage4Props> = {amb: "jour", ciel: [[0, "#5a7ec8"], [0.45, "#a8bce0"], [0.75, "#f6cfae"], [1, "#ffb478"]], brume: ["#f4c894", 70, 380], hemi: ["#9cb0e8", "#c88a58", 0.95],
+	soleil: {c: "#ffb058", i: 5.6, dir: [34, 15, 8], ombre: 66}, cle: {c: "#ffcf90", i: 1.5}, contre: {c: "#ffc070", i: 3.0}, etal: {expo: 1.15, lumieres: ["#ff9a38", 0.2], ombres: ["#2a3a8a", 0.06], sat: 0.24}};
+
+// ---------------------------------------------------------------- scène
+const EV = new THREE.Vector3();
+const Scene: React.FC<{t: number}> = ({t: tv}) => {
+	const pret = usePret4();
+	const t = Math.min(U(tv), FIN_V3 - 0.02);   // temps v3
+	let i = 0; for (let j = 0; j < PLANS.length; j++) if (t >= PLANS[j].t) i = j;
+	const p = PLANS[i], fin = i + 1 < PLANS.length ? PLANS[i + 1].t : FIN_V3, d = t - p.t, k = d / (fin - p.t);
+	const L = LIEUX[p.lieu], O = L.O;
+	const w = (q: V3) => V(q[0] + O[0], q[1] + O[1], q[2] + O[2]);
+	const vue: Vue4 = {de: w(p.vue.de), vers: w(p.vue.vers), a: p.vue.a ? w(p.vue.a) : undefined, aVers: p.vue.aVers ? w(p.vue.aVers) : undefined, fov: p.vue.fov, flou: p.vue.flou, penche: p.vue.penche, secousse: choc(t, p.chocs)};
+	const kc = p.kf ? p.kf(k) : k;
+	const cam = cibleVue(vue, kc);
+	const sujet = p.sujet === null ? null : p.sujet ? w(p.sujet) : cam;
+	const net = sujet ?? cam;
+	// lieu
+	let decor: React.ReactNode = null, ecl: Partial<Eclairage4Props> = {};
+	if (p.lieu === "salle") {
+		const o = orbeA(t), debout = t >= 25.95 && t < 36.9, vivante = (t >= 25.95 && t < 27.0) || (t >= 38.98 && t < 40.1);
+		const porte = t >= 8.51 && t < 11.36 ? (t < 10.25 ? 1 : 1 - lis(k01(t, 10.25, 10.95))) : undefined;
+		decor = <GrandeSalle t={t} orbe={o.c} orbeK={o.k} orbeLueur={lueurA(t)} eleves={false} exalte={debout ? 0.8 : t >= 38.98 && t < 40.1 ? 0.5 : 0} porte={porte} foulePlaces={vivante ? filtreFoule : undefined} />;
+		ecl = o.k > 0.05 ? {source: {p: [ORBE[0] + O[0], ORBE[1], ORBE[2] + O[2] + 1.2], c: o.c, i: 22 * Math.min(o.k, 1.6), portee: 12}} : {};
+		if (t >= 32.55 && t < 40.1) ecl = {...ecl, etal: {sat: 0.28, ombres: ["#1a1a50", 0.04]}};
+	} else if (p.lieu === "chaumiere") {decor = <ChaumiereNuit t={t} bougie={t > 49 ? 0.28 : 0.9} ouvrage />; ecl = {etal: {expo: 1.28}};}
+	else if (p.lieu === "terrasse") {const tf = motV(25, "rallumée"); decor = <TerrasseNuit t={t} ville lum={lumVille(t)} fenetre={lis(k01(t, tf, tf + 0.28))} />;}
+	else if (p.lieu === "arene") {decor = <Arene t={t} foule={false} />; ecl = MATIN_ARENE;}
+	else if (p.lieu === "vide") decor = null;
+	return (<>
+		<Cam4 v={vue} k={kc} t={t} />
+		<Eclairage4 amb="salle" {...L.ecl} {...ecl} cible={(sujet ?? cam).toArray() as V3} sujets={sujet ? [sujet] : []} rayon={p.rayon ?? 3} flou={p.vue.flou ?? 0} net={net} {...p.ecl}
+			etal={{...(ecl.etal ?? {}), ...(p.ecl?.etal ?? {})}} />
+		{p.lieu === "vide" ? <Vide t={t} /> : null}
+		<group position={O}>
+			{decor}
+			{pret && p.jeu({t, d, k, dur: fin - p.t})}
+		</group>
+	</>);
+};
+void EV;
+
+// ---------------------------------------------------------------- sous-titres : un ou deux mots à la fois
+type Mot = {mot: string; debut: number; fin: number; ligne: number};
+const MOTS = (mots as {mots: Mot[]}).mots;
+type Bloc = {m: string; debut: number; fin: number};
+const BLOCS: Bloc[] = (() => {
+	const out: Bloc[] = [];
+	for (let i = 0; i < MOTS.length; i++) {
+		const a = MOTS[i], b = MOTS[i + 1];
+		if (b && b.ligne === a.ligne && a.mot.length + b.mot.length <= 10 && b.debut - a.fin < 0.25) {out.push({m: `${a.mot} ${b.mot}`, debut: a.debut, fin: b.fin}); i++;}
+		else out.push({m: a.mot, debut: a.debut, fin: a.fin});
+	}
+	return out;
+})();
+const COUL: [RegExp, string][] = [[/^rouge|feu|flamme$/i, "#ff6a4a"], [/^bleu|l'eau|vague/i, "#6ab4ff"], [/^vert|terre|sol/i, "#6ae07a"], [/^violet|foudre/i, "#c08aff"], [/lumière|blanche|étincelle|mienne/i, "#fff4c8"], [/orbe|rien|yeux|tournoi|éteint/i, "#ffd93b"]];
+const SousTitres: React.FC<{f: number}> = ({f}) => {
+	const t = f / 30, tp = U(t);
+	let j = -1; for (let q = 0; q < BLOCS.length; q++) if (t >= BLOCS[q].debut - 0.03) j = q; else break;
+	if (j < 0) return null;
+	const b = BLOCS[j], suiv = BLOCS[j + 1];
+	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
+	let pi = 0; for (let q = 0; q < PLANS.length; q++) if (tp >= PLANS[q].t) pi = q;
+	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
+	const c = COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
+	return (
+		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1250}}>
+			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>
+		</AbsoluteFill>
+	);
+};
+/** Voiles (temps v3) : flash de l'orbe, passage par le blanc dans l'orbe, noir après la porte. */
+const Voiles: React.FC<{t: number}> = ({t}) => {
+	const flash = t >= 2.58 && t < 2.9 ? 0.55 * (1 - (t - 2.58) / 0.32) : 0;
+	const blanc = t >= 41.35 && t < 41.8 ? lis(k01(t, 41.35, 41.8)) : t >= 41.8 && t < 42.3 ? 1 - lis(k01(t, 41.8, 42.3)) : 0;
+	const noir = t >= T_NOIR ? 1 : t >= 10.95 && t < 11.36 ? lis(k01(t, 10.95, 11.15)) * 0.9 : 0;
+	return <>{flash + blanc > 0 && <AbsoluteFill style={{backgroundColor: "#fffaf0", opacity: Math.min(1, flash + blanc)}} />}{noir > 0 && <AbsoluteFill style={{backgroundColor: "#000", opacity: noir}} />}</>;
+};
+
+const rendu = (t: number) => (
+	<ThreeCanvas width={1080} height={1920} shadows dpr={1} gl={{antialias: false}}>
+		<Scene t={t} />
+	</ThreeCanvas>
+);
+/** Bruitages ponctuels [temps v3, fichier, volume]. */
+const SFX: [number, string, number][] = [[7.5, "k_tonnerre.wav", 0.3]];
+export const FlammeBlanche: React.FC = () => {
+	const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps;
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(t)}
+			<Voiles t={U(t)} />
+			<SousTitres f={f} />
+			<Audio src={staticFile(`ep/${SLUG}/voice.mp3`)} />
+			<Audio src={staticFile(`ep/${SLUG}/musique.mp3`)} volume={0.72} />
+			<Audio src={staticFile(`ep/${SLUG}/bruitages.mp3`)} />
+			{SFX.map(([s, n, vol], j) => <Sequence key={j} from={Math.round(T(s) * fps)} durationInFrames={60}><Audio src={staticFile(`sfx/${n}`)} volume={vol} /></Sequence>)}
+		</AbsoluteFill>
+	);
+};
+
+/** Relecture : une image par plan. Sans props : images 0…N-1 à 12 %, N…2N-1 à 50 %, 2N…3N-1 à 92 % de chaque plan ;
+ * `pos` = même instant pour tous ; `liste` = [[n° du plan, instant 0…1], …] (image f = liste[f]). */
+export const N_RELECTURE_FLAMME = PLANS.length * 3;
+const POS3 = [0.12, 0.5, 0.92];
+export const RelectureFlamme: React.FC<{pos?: number; liste?: [string, number][]}> = ({pos, liste}) => {
+	const f = useCurrentFrame(), N = PLANS.length;
+	let i = f % N, u = pos ?? POS3[Math.floor(f / N) % 3];
+	if (liste) {const e = liste[Math.min(f, liste.length - 1)]; i = Math.max(0, PLANS.findIndex((q) => q.n === e[0])); u = e[1];}
+	const a = PLANS[i].t, b = i + 1 < N ? PLANS[i + 1].t : FIN_V3, t = a + (b - a) * u;   // temps v3
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(T(t))}
+			<Voiles t={t} />
+			<SousTitres f={Math.round(T(t) * 30)} />
+			<div style={{position: "absolute", top: 40, left: 40, fontSize: 90, fontFamily: "Outfit", fontWeight: 900, color: "#fff", WebkitTextStroke: "8px #000", paintOrder: "stroke fill"}}>{PLANS[i].n}<span style={{fontSize: 50}}> {Math.round(u * 100)}%</span></div>
+		</AbsoluteFill>
+	);
+};

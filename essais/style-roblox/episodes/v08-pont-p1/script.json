@@ -1,0 +1,138 @@
+{
+ "titre": "Le pont d'une seule fois — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "lou": {
+   "voix": "nina",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  }
+ },
+ "affichage": {
+  "quarante degrés": "40 degrés"
+ },
+ "vitesse_commune": 1.15,
+ "prononcer": {
+  "pull": "pul"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, il neige toujours d'un côté de la rivière. De l'autre, c'est toujours l'été.",
+   0.5
+  ],
+  [
+   "narr",
+   "Entre les deux, un seul pont. Et on n'a le droit de le traverser qu'une fois dans sa vie. Pas de retour.",
+   0.5
+  ],
+  [
+   "narr",
+   "Côté hiver, les enfants n'ont jamais vu une fleur. Ils croient que les fleurs, ça se tricote.",
+   0.4
+  ],
+  [
+   "narr",
+   "Côté été, on n'a jamais vu la neige. Le boulanger vend de la glace pilée. Trois euros le flocon.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le maire, lui, a traversé une fois, pour un week-end au ski. Ça fait vingt ans qu'il vit à la plage, en combinaison de ski.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Côté été. Douze ans. Et elle, c'est Lou. Côté hiver.",
+   0.4
+  ],
+  [
+   "narr",
+   "Là où la rivière est la plus étroite, on se voit tous les jours. Elle a toujours le nez rouge. Moi, toujours un coup de soleil.",
+   0.4
+  ],
+  [
+   "lou",
+   "Elles sentent quoi, les vraies fleurs ?",
+   0.4,
+   {
+    "emotion": "curieuse"
+   }
+  ],
+  [
+   "narr",
+   "Alors chaque jour, je lui en lance une. Elle les garde dans la neige. Ça les conserve.",
+   0.4
+  ],
+  [
+   "narr",
+   "Elle, elle me lance des boules de neige. Le temps qu'elles arrivent, c'est de l'eau.",
+   0.6
+  ],
+  [
+   "narr",
+   "Sur le pont, il y a une écharpe accrochée. À moitié brûlée. Elle est là depuis toujours. Personne n'y touche.",
+   0.4
+  ],
+  [
+   "narr",
+   "Maman, elle, porte une écharpe même quand il fait quarante degrés. Elle dit qu'elle est frileuse.",
+   0.4
+  ],
+  [
+   "narr",
+   "Et maman ne s'approche jamais de la rivière. Jamais.",
+   0.7
+  ],
+  [
+   "narr",
+   "Un soir, Lou n'a pas attrapé ma fleur. Elle pleurait.",
+   0.4
+  ],
+  [
+   "lou",
+   "Mes parents partent vivre dans la montagne. Tout au fond de l'hiver. Dans trois jours.",
+   0.5,
+   {
+    "emotion": "triste"
+   }
+  ],
+  [
+   "narr",
+   "Trois jours. Après, plus de rivière étroite. Plus de fleurs. Plus rien.",
+   0.5
+  ],
+  [
+   "narr",
+   "On ne traverse le pont qu'une fois. Alors j'ai décidé de garder ma fois pour elle.",
+   0.5
+  ],
+  [
+   "narr",
+   "J'ai préparé mon sac. Mon pull le plus épais. Et une fleur.",
+   0.6
+  ],
+  [
+   "narr",
+   "À minuit, je suis allé au pont. Au milieu, là où la neige et le soleil se mélangent, il y avait quelqu'un.",
+   0.8
+  ],
+  [
+   "narr",
+   "Maman. Elle tenait l'écharpe brûlée. Et elle avait l'autre moitié autour du cou.",
+   0.9
+  ],
+  [
+   "mere",
+   "Si tu traverses, tu ne reviens jamais, Léo. Je le sais. Moi, je l'ai fait.",
+   0.6,
+   {
+    "emotion": "grave"
+   }
+  ]
+ ]
+}

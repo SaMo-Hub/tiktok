@@ -1,0 +1,254 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, une moitié vit sous l'eau. L'autre, dans le sable.",
+  "debut": 0.25,
+  "fin": 2.795
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Entre les deux, un mur d'eau. Plus haut que les nuages. Et une seule règle : ne jamais le toucher.",
+  "debut": 3.075,
+  "fin": 7.009
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Sinon, l'océan entier s'écroule sur nous. C'est ce que dit papi.",
+  "debut": 7.389,
+  "fin": 9.827
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Côté sable, il ne pleut jamais. On se lave avec du sable. On est propres, mais on gratte.",
+  "debut": 10.207,
+  "fin": 14.018
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Côté eau, ils respirent l'eau. Pour eux, l'air, c'est la noyade. Ils ont peur du vent.",
+  "debut": 14.398,
+  "fin": 18.276
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Leurs pompiers n'ont jamais vu de feu. Ils s'entraînent sur des homards.",
+  "debut": 18.656,
+  "fin": 21.383
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Côté sable. Douze ans. Et le jour de la rentrée, je l'ai vue.",
+  "debut": 21.863,
+  "fin": 25.629
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "De l'autre côté du mur. Une fille. Les cheveux qui flottaient comme des algues. Elle me regardait.",
+  "debut": 26.009,
+  "fin": 30.253
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "À travers le mur, on ne s'entend pas. Alors j'écrivais dans le sable. Elle répondait avec des bulles. Nina.",
+  "debut": 30.733,
+  "fin": 34.989
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Une semaine plus tard, elle m'a fait signe de la suivre. Tout au bout de la ville, derrière les vieux rochers.",
+  "debut": 35.469,
+  "fin": 39.071
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Là, le mur est plus fin. Et on s'entend.",
+  "debut": 39.451,
+  "fin": 41.453
+ },
+ {
+  "ligne": 11,
+  "qui": "nina",
+  "texte": "Tu m'entends ?",
+  "debut": 42.033,
+  "fin": 42.477
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Sa voix faisait des bulles.",
+  "debut": 43.057,
+  "fin": 44.032
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Depuis, on se retrouve là tous les jours, à seize heures.",
+  "debut": 44.512,
+  "fin": 46.404
+ },
+ {
+  "ligne": 14,
+  "qui": "nina",
+  "texte": "C'est quoi, le soleil ?",
+  "debut": 46.784,
+  "fin": 47.59
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Imagine un bain chaud… mais dans le ciel.",
+  "debut": 47.97,
+  "fin": 49.537
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Elle a ri. Des bulles partout.",
+  "debut": 49.917,
+  "fin": 51.291
+ },
+ {
+  "ligne": 17,
+  "qui": "nina",
+  "texte": "Et toi… tu as la main chaude ?",
+  "debut": 51.871,
+  "fin": 53.732
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Je ne savais pas. Personne ne m'avait jamais tenu la main.",
+  "debut": 54.312,
+  "fin": 56.513
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Sur le rocher, juste entre nous, il y a un cœur gravé. Deux initiales. Et une date : mille cinq cent vingt-six.",
+  "debut": 57.093,
+  "fin": 61.594
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Quelqu'un s'est déjà parlé ici. Avant nous.",
+  "debut": 61.974,
+  "fin": 63.884
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Mais quelqu'un nous avait vus. Le maire.",
+  "debut": 64.464,
+  "fin": 65.985
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Le lendemain, il y avait des barrières devant les rochers. Et une affiche : « Demain matin, on bouche le passage. Pour toujours. »",
+  "debut": 66.365,
+  "fin": 71.163
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "De l'autre côté, la mère de Nina l'a tirée par le bras. Elle n'avait pas l'air fâchée. Elle avait l'air terrifiée.",
+  "debut": 71.643,
+  "fin": 76.417
+ },
+ {
+  "ligne": 24,
+  "qui": "nina",
+  "texte": "Ce soir. Minuit.",
+  "debut": 76.897,
+  "fin": 78.389
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "À minuit, je suis passé sous les barrières. Elle était là.",
+  "debut": 78.969,
+  "fin": 81.412
+ },
+ {
+  "ligne": 26,
+  "qui": "nina",
+  "texte": "Demain, on ne se verra plus jamais.",
+  "debut": 81.992,
+  "fin": 83.663
+ },
+ {
+  "ligne": 27,
+  "qui": "nina",
+  "texte": "Mais avant… je veux savoir. Si ta main est chaude.",
+  "debut": 84.243,
+  "fin": 87.175
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Elle a levé sa main. Tout près du mur. À un centimètre.",
+  "debut": 87.755,
+  "fin": 90.246
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Papi dit que l'océan va s'écrouler. Le maire dit qu'on ira en prison. Sa mère, elle, avait peur d'autre chose.",
+  "debut": 90.726,
+  "fin": 95.12
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "T'es sûre ? On n'a pas le droit…",
+  "debut": 95.8,
+  "fin": 96.896
+ },
+ {
+  "ligne": 31,
+  "qui": "nina",
+  "texte": "Je sais. T'as pas envie ?",
+  "debut": 97.476,
+  "fin": 99.04
+ },
+ {
+  "ligne": 32,
+  "qui": "narr",
+  "texte": "… Si.",
+  "debut": 99.72,
+  "fin": 99.998
+ },
+ {
+  "ligne": 33,
+  "qui": "nina",
+  "texte": "Alors ensemble. Un…",
+  "debut": 100.678,
+  "fin": 102.336
+ },
+ {
+  "ligne": 34,
+  "qui": "narr",
+  "texte": "Deux…",
+  "debut": 103.416,
+  "fin": 103.624
+ },
+ {
+  "ligne": 35,
+  "qui": "nina",
+  "texte": "Trois.",
+  "debut": 104.804,
+  "fin": 105.133
+ }
+]

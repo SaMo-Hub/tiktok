@@ -1,0 +1,207 @@
+{
+ "titre": "La deuxième vie — partie 1",
+ "voix_commune": {
+  "narr": "sacha",
+  "aurel": {
+   "voix": "sacha",
+   "demi_tons": -1
+  },
+  "varen": {
+   "voix": "come"
+  },
+  "lina": {
+   "voix": "nina",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.0,
+ "vitesse_edge": 1.0,
+ "lignes": [
+  [
+   "narr",
+   "Le jour où je suis devenu roi, mon meilleur ami m'a planté une épée dans le dos.",
+   0
+  ],
+  [
+   "aurel",
+   "Pardon, Kael.",
+   0.3
+  ],
+  [
+   "narr",
+   "Je suis mort sur les marches du trône.",
+   0.6
+  ],
+  [
+   "narr",
+   "Et puis j'ai ouvert les yeux. Dans mon lit. Trois ans plus tôt. J'avais de nouveau seize ans.",
+   0.5
+  ],
+  [
+   "narr",
+   "Dans ce monde, à seize ans, un cristal te donne ton rang.",
+   0
+  ],
+  [
+   "narr",
+   "Gris, rang F : tu descends aux mines.",
+   0
+  ],
+  [
+   "narr",
+   "Bleu, rang B : l'armée te paie.",
+   0
+  ],
+  [
+   "narr",
+   "Or, rang S : tu gardes le roi.",
+   0.4
+  ],
+  [
+   "narr",
+   "Dans ma première vie, le cristal m'avait donné F.",
+   0
+  ],
+  [
+   "narr",
+   "Et pendant que je creusais au fond de la mine, mon village a brûlé. Avec ma petite sœur dedans.",
+   0.6
+  ],
+  [
+   "narr",
+   "Cette fois, je n'irai pas à la mine. Cette fois, je la sauverai.",
+   0.5
+  ],
+  [
+   "lina",
+   "Debout, Votre Majesté !",
+   0.2
+  ],
+  [
+   "narr",
+   "Lina. Ma petite sœur. Vivante.",
+   0
+  ],
+  [
+   "narr",
+   "Elle m'avait dessiné une couronne au charbon sur la joue.",
+   0
+  ],
+  [
+   "narr",
+   "Bizarre. Dans ma première vie, ce matin-là, elle m'avait dessiné une épée.",
+   0.5
+  ],
+  [
+   "narr",
+   "À la cérémonie, tout s'est passé comme dans mes souvenirs.",
+   0
+  ],
+  [
+   "narr",
+   "Aurel, mon meilleur ami, a posé la main. Or. Rang S.",
+   0
+  ],
+  [
+   "narr",
+   "Varen, le fils du gouverneur. Le feu. Rang S lui aussi.",
+   0
+  ],
+  [
+   "narr",
+   "Puis moi. Le cristal est devenu gris. Rang F. Comme la première fois.",
+   0.2
+  ],
+  [
+   "varen",
+   "Rang F ! Prends ta pioche, le paysan.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mais moi, je connaissais une vieille règle que tout le monde avait oubliée.",
+   0
+  ],
+  [
+   "narr",
+   "Un rang F peut défier n'importe qui en duel. S'il gagne, il prend son rang.",
+   0
+  ],
+  [
+   "narr",
+   "Personne n'avait jamais gagné. Alors j'ai défié Varen.",
+   0.2
+  ],
+  [
+   "varen",
+   "Toi ? Contre moi ?",
+   0.5
+  ],
+  [
+   "narr",
+   "Ce qu'il ne savait pas, c'est que dans ma première vie, on avait fait la guerre ensemble pendant trois ans.",
+   0
+  ],
+  [
+   "narr",
+   "Je connaissais tous ses coups par cœur.",
+   0.2
+  ],
+  [
+   "narr",
+   "Sa première boule de feu part toujours à gauche. J'ai fait un pas à droite.",
+   0
+  ],
+  [
+   "narr",
+   "La deuxième, il la lance en sautant. Je me suis baissé avant même qu'il saute.",
+   0
+  ],
+  [
+   "narr",
+   "Et avant la troisième, il hésite toujours. Une seconde. C'est tout ce qu'il me fallait.",
+   0
+  ],
+  [
+   "narr",
+   "Un coup de balai. Celui de la boulangère. Varen dans la fontaine.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le cristal est devenu or pour moi. Et gris pour lui. C'est lui qui irait à la mine.",
+   0.3
+  ],
+  [
+   "narr",
+   "Lina hurlait plus fort que toute la place.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mais quelque chose clochait. Aurel était au premier rang. Et il n'avait pas l'air surpris. Pas du tout.",
+   0
+  ],
+  [
+   "narr",
+   "Il s'est approché et m'a tendu la main.",
+   0
+  ],
+  [
+   "aurel",
+   "Gauche, saut, hésitation. Bien joué, Majesté.",
+   0.3
+  ],
+  [
+   "narr",
+   "Majesté. Personne ne savait que j'allais devenir roi. Personne, à part moi.",
+   0.8
+  ],
+  [
+   "aurel",
+   "Toi aussi… tu te souviens ?",
+   0
+  ]
+ ]
+}

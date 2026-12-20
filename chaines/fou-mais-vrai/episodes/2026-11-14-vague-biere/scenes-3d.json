@@ -1,0 +1,183 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "huit",
+  "line": 0,
+  "word": "tué"
+ },
+ {
+  "id": "justice",
+  "line": 1
+ },
+ {
+  "id": "dieu",
+  "line": 1,
+  "word": "faute"
+ },
+ {
+  "id": "brasserie",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "cuve",
+  "line": 2,
+  "word": "cuve"
+ },
+ {
+  "id": "pleine",
+  "line": 2,
+  "word": "pleine"
+ },
+ {
+  "id": "litres",
+  "line": 3
+ },
+ {
+  "id": "cerceaux",
+  "line": 3,
+  "word": "tenus"
+ },
+ {
+  "id": "heure1",
+  "line": 4
+ },
+ {
+  "id": "glisse",
+  "line": 4,
+  "word": "voit"
+ },
+ {
+  "id": "chef",
+  "line": 5
+ },
+ {
+  "id": "ecrit",
+  "line": 6
+ },
+ {
+  "id": "mot",
+  "line": 6,
+  "word": "petit"
+ },
+ {
+  "id": "heure2",
+  "line": 7
+ },
+ {
+  "id": "explose",
+  "line": 7,
+  "word": "quand"
+ },
+ {
+  "id": "vague",
+  "line": 8
+ },
+ {
+  "id": "mur",
+  "line": 8,
+  "word": "renverse"
+ },
+ {
+  "id": "rue",
+  "line": 9,
+  "transition": "fade"
+ },
+ {
+  "id": "caves",
+  "line": 9,
+  "word": "caves"
+ },
+ {
+  "id": "morts",
+  "line": 10
+ },
+ {
+  "id": "gouter",
+  "line": 10,
+  "word": "fillette"
+ },
+ {
+  "id": "veillee",
+  "line": 10,
+  "word": "cinq"
+ },
+ {
+  "id": "servante",
+  "line": 10,
+  "word": "et"
+ },
+ {
+  "id": "jury",
+  "line": 11,
+  "transition": "fade"
+ },
+ {
+  "id": "acte",
+  "line": 11,
+  "word": "acte"
+ },
+ {
+  "id": "ballon",
+  "line": 12,
+  "transition": "whip"
+ },
+ {
+  "id": "vent",
+  "line": 12,
+  "word": "ballon,"
+ },
+ {
+  "id": "mauvaise",
+  "line": 13,
+  "transition": "whip"
+ },
+ {
+  "id": "degats",
+  "line": 13,
+  "word": "vingt-trois"
+ },
+ {
+  "id": "bonne",
+  "line": 14,
+  "transition": "whip"
+ },
+ {
+  "id": "rembourse",
+  "line": 14,
+  "word": "lui"
+ },
+ {
+  "id": "legende",
+  "line": 15,
+  "transition": "fade"
+ },
+ {
+  "id": "journaux",
+  "line": 15,
+  "word": "une"
+ },
+ {
+  "id": "gardiens",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "curieux",
+  "line": 16,
+  "word": "curieux"
+ },
+ {
+  "id": "chute1",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "chute2",
+  "line": 17,
+  "word": "signalé"
+ }
+]

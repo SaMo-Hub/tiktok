@@ -1,0 +1,33 @@
+{
+  "titre": "Les lutins — partie 2",
+  "serie": "Les lutins",
+  "source": "essais/style-roblox/out/t4/lutins-p2/lutins-p2-v2-muet.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "rappel": false,
+  "texte_tiktok": "Partie 2 (fin) 🎅 Le Père Noël, c'était mamie depuis 10 ans… Et toi, tu fais combien, tu serais lutin ? 👇\n#noel #histoire #animation #roblox #partie2",
+  "couverture": {
+    "image_s": 2.4,
+    "texte_a_ajouter_dans_l_appli": "LE PÈRE NOËL, C'EST MAMIE"
+  },
+  "publier_avant": "2026-12-24",
+  "musique": {
+    "fichier": "emerveillement-field-of-dreams.mp3",
+    "attribution": null,
+    "niveau": "-34 LUFS sous une voix à -14"
+  },
+  "note": "Fabriqué le 18/12/2026 (essais/style-roblox, episodes/v05-lutins-p2, src/t4/LutinsP2.tsx). Prévu le 21/12 à 7 h 30, publication automatique. Original sans musique : render-sans-musique.mp4.",
+  "publication": {
+    "buffer_post": "6b270fd8cdca2b4c2a45c07e",
+    "prevue": "2026-12-20T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-21-lutins-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797604274/tiktok/ville-absurde/2026-12-21-lutins-p2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-20T16:04:49.117Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721417272618700065"
+  },
+  "statut": "publiée"
+}

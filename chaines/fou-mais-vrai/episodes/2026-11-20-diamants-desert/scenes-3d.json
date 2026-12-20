@@ -1,0 +1,148 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "enterres",
+  "line": 0,
+  "word": "enterrés"
+ },
+ {
+  "id": "experts",
+  "line": 1
+ },
+ {
+  "id": "banque",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "sac",
+  "line": 2,
+  "word": "montrent"
+ },
+ {
+  "id": "secret",
+  "line": 3
+ },
+ {
+  "id": "achat",
+  "line": 4,
+  "transition": "whip"
+ },
+ {
+  "id": "tiffany",
+  "line": 5,
+  "transition": "fade"
+ },
+ {
+  "id": "estime",
+  "line": 5,
+  "word": "cent"
+ },
+ {
+  "id": "envoient",
+  "line": 6,
+  "transition": "fade"
+ },
+ {
+  "id": "plateau",
+  "line": 6,
+  "word": "plateau",
+  "transition": "fade"
+ },
+ {
+  "id": "creuse",
+  "line": 7
+ },
+ {
+  "id": "partout",
+  "line": 7,
+  "word": "partout"
+ },
+ {
+  "id": "rapport",
+  "line": 7,
+  "word": "écrit"
+ },
+ {
+  "id": "vente",
+  "line": 8,
+  "transition": "fade"
+ },
+ {
+  "id": "king",
+  "line": 9,
+  "transition": "fade"
+ },
+ {
+  "id": "creuseking",
+  "line": 9,
+  "word": "creuser"
+ },
+ {
+  "id": "bonne",
+  "line": 10
+ },
+ {
+  "id": "mauvaise",
+  "line": 10,
+  "word": "mauvaise"
+ },
+ {
+  "id": "enfait",
+  "line": 11,
+  "transition": "whip"
+ },
+ {
+  "id": "oeufs",
+  "line": 12,
+  "transition": "fade"
+ },
+ {
+  "id": "caches",
+  "line": 12,
+  "word": "quelqu"
+ },
+ {
+  "id": "profond",
+  "line": 13,
+  "transition": "fade"
+ },
+ {
+  "id": "retournee",
+  "line": 13,
+  "word": "seulement"
+ },
+ {
+  "id": "loupe",
+  "line": 14
+ },
+ {
+  "id": "une",
+  "line": 15,
+  "transition": "whip"
+ },
+ {
+  "id": "rend",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "garde",
+  "line": 16,
+  "word": "garde"
+ },
+ {
+  "id": "fortune",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "fin",
+  "line": 17,
+  "word": "seulement",
+  "transition": "fade"
+ }
+]

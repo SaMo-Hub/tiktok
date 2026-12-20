@@ -1,0 +1,5 @@
+{
+ "source": "ElevenLabs (Adina, stabilité 0), prise 2 choisie par Sacha le 16/12/2026 (original-elevenlabs.mp3)",
+ "note": "Nina, 12 ans (ville-absurde, Le mur d eau) ; référence clonable par outils/voix (Qwen3-TTS), telle quelle",
+ "precision": "float32"
+}

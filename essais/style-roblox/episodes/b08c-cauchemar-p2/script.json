@@ -1,0 +1,189 @@
+{
+ "titre": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière. (partie 2)",
+ "serie": "Dans ce monde…",
+ "partie": 2,
+ "affichage": {
+  "deux heures": "2 h",
+  "trois heures": "3 h",
+  "Quarante-sept": "47",
+  "sept heures": "7 h",
+  "neuf heures": "9 h"
+ },
+ "carton_final": "Tu le laisses revenir ce soir ?",
+ "suite": null,
+ "lignes": [
+  [
+   "lucas",
+   "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière."
+  ],
+  [
+   "lucas",
+   "Cette nuit-là, toute la ville était dans le noir. Et le cauchemar s'était assis au pied du lit de Clémence.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Il attendait la suite du chevalier qui avait peur des poules.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Alors j'ai continué. Le chevalier a fui une poule. Puis deux. Puis tout un poulailler.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le cauchemar a ri. Ça faisait le bruit d'un frigo.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Dehors, toute la ville se battait dans le noir.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Papi a raconté son service militaire. Son cauchemar est parti en courant.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Le principal a lu le règlement intérieur à voix haute. Le sien s'est endormi.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Hugo a crié. Son cauchemar a crié plus fort. Ils ont crié jusqu'à deux heures.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Les jumelles de la boulangerie ont chanté. Leurs deux cauchemars ont dansé.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Moi, j'ai raconté. Une histoire. Puis une autre.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Le dragon allergique au feu. La sorcière qui avait le mal de mer sur son balai. Le chevalier, encore.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Chaque fois que je bâillais, le cauchemar grognait.",
+   0.3
+  ],
+  [
+   "lucas",
+   "À trois heures, il m'a apporté un verre d'eau.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Avec une paille.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Clémence, elle, dormait. Enfin, je croyais.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Chaque fois que je m'arrêtais, sous la couverture, une petite voix disait :",
+   0.2
+  ],
+  [
+   "clemence",
+   "Et après ?",
+   0.5
+  ],
+  [
+   "lucas",
+   "Quarante-sept histoires. Je n'en avais fini aucune.",
+   0.3
+  ],
+  [
+   "lucas",
+   "À sept heures, la lumière est revenue. Clic. Toute la ville s'est rallumée.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Papi a retrouvé son match. Hugo a retrouvé sa voix.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Le cauchemar n'est pas parti.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Il était toujours là, au pied du lit. En pleine lumière.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Il n'avait jamais eu peur de la lumière. Il avait peur de rater la fin.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Une seule chose ne s'était pas rallumée. Le lapin.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Il n'était pas en panne. Il était débranché.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Clémence n'a jamais eu peur du noir.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Elle avait peur que je m'endorme avant la fin.",
+   0.8
+  ],
+  [
+   "lucas",
+   "Maintenant, tous les soirs, elle débranche le lapin.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Le cauchemar arrive à neuf heures. Avec des biscuits.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Clémence lui a appris à les tremper dans le lait.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Et quand je m'arrête, ils disent tous les deux :",
+   0.2
+  ],
+  [
+   "clemence",
+   "Et après ?",
+   0.05
+  ],
+  [
+   "cauchemar",
+   "Et après ?",
+   0.6
+  ],
+  [
+   "lucas",
+   "Je n'ai toujours pas de fin."
+  ]
+ ]
+}

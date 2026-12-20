@@ -1,0 +1,179 @@
+{
+  "slug": "2026-10-28-reflexes-10-fois-plus-rapides",
+  "title": "Et si tes réflexes étaient 10 fois plus rapides ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ballon",
+      "text": "Ce ballon fonce droit sur ton visage.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "ballon",
+      "text": "N'importe qui se le prendrait en pleine tête.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01c",
+      "shot": "ballon",
+      "text": "Toi ? Tu as le temps de bâiller.",
+      "pause": 0.1
+    },
+    {
+      "id": "s02",
+      "shot": "attrape",
+      "text": "Et de le rattraper. D'une seule main.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "jauge",
+      "text": "Depuis ce matin, tes réflexes sont dix fois plus rapides.",
+      "pause": 0.15
+    },
+    {
+      "id": "s03b",
+      "shot": "jauge",
+      "text": "Ton cerveau va si vite que le monde entier tourne au ralenti.",
+      "pause": 0.3
+    },
+    {
+      "id": "c1",
+      "shot": "seconde",
+      "text": "Une seconde… Pour toi, dix.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05",
+      "shot": "telephone",
+      "text": "Ton téléphone glisse de ta poche. Tu le regardes tomber… puis tu le rattrapes, à un centimètre du sol.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "mouche",
+      "text": "Une mouche ? Tu l'attrapes entre deux doigts.",
+      "pause": 0.25
+    },
+    {
+      "id": "s07",
+      "shot": "velo",
+      "text": "Un vélo te fonce dessus ? Tu l'esquives sans renverser une goutte de café.",
+      "pause": 0.15
+    },
+    {
+      "id": "s07b",
+      "shot": "intouchable",
+      "text": "Tu es intouchable.",
+      "pause": 0.3
+    },
+    {
+      "id": "c2",
+      "shot": "minute",
+      "text": "Une minute… Pour toi, dix.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09",
+      "shot": "collegue",
+      "text": "Ta collègue te raconte son week-end.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09b",
+      "shot": "collegue",
+      "text": "« Alors… samedi… »",
+      "pause": 0.45,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "-45%"
+      }
+    },
+    {
+      "id": "s09c",
+      "shot": "collegue",
+      "text": "« on est allés… »",
+      "pause": 0.45,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "-45%"
+      }
+    },
+    {
+      "id": "s09d",
+      "shot": "collegue",
+      "text": "« chez… ma belle-mère… »",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "-45%"
+      }
+    },
+    {
+      "id": "s09e",
+      "shot": "dalles",
+      "text": "Chaque mot met une éternité à sortir. Tu as le temps de compter les dalles du plafond. Deux fois.",
+      "pause": 0.25
+    },
+    {
+      "id": "s10",
+      "shot": "phrases",
+      "text": "Alors tu finis ses phrases à sa place. Depuis, elle ne te parle plus.",
+      "pause": 0.3
+    },
+    {
+      "id": "c3",
+      "shot": "heure",
+      "text": "Une heure… Pour toi, dix.",
+      "pause": 0.2
+    },
+    {
+      "id": "s12",
+      "shot": "film",
+      "text": "Un film de deux heures ? Pour toi, il en dure vingt.",
+      "pause": 0.2
+    },
+    {
+      "id": "s12b",
+      "shot": "repas",
+      "text": "Un repas de famille ? Une journée entière.",
+      "pause": 0.25
+    },
+    {
+      "id": "s13",
+      "shot": "lent",
+      "text": "Les feux rouges, les files d'attente, les vidéos qui chargent… Tout est lent. Tout le temps.",
+      "pause": 0.25
+    },
+    {
+      "id": "s14",
+      "shot": "arret",
+      "text": "Le soir, tu es épuisé. Pas d'avoir couru. D'avoir attendu.",
+      "pause": 0.35
+    },
+    {
+      "id": "s15",
+      "shot": "frere",
+      "text": "Un dimanche, ton petit frère te lance son ballon, tout fier.",
+      "pause": 0.15
+    },
+    {
+      "id": "s15b",
+      "shot": "frere",
+      "text": "Tu pourrais l'attraper les yeux fermés.",
+      "pause": 0.2
+    },
+    {
+      "id": "s15c",
+      "shot": "fin",
+      "text": "Mais pour une fois… tu le laisses venir.",
+      "pause": 0.6
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "titre": "La montagne de cadeaux — partie 2",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha"
+ },
+ "vitesse_commune": 1.15,
+ "affichage": {
+  "quarante-sept planchas": "47 planchas",
+  "douze pelleteuses": "12 pelleteuses"
+ },
+ "lignes": [
+  [
+   "narr",
+   "On a ouvert la bouche en même temps.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le maire a dit : « Une infinité… » Moi : « Un seul… » Pile au même moment.",
+   0.3
+  ],
+  [
+   "narr",
+   "La boîte a clignoté. Et une phrase est apparue.",
+   0.3
+  ],
+  [
+   "narr",
+   "« Ce vœu a déjà été fait. »",
+   0.4
+  ],
+  [
+   "narr",
+   "Pas le sien. Le mien.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le maire a secoué la boîte. Il a crié « une infinité ! » trois fois. Trois fois, elle a répondu : « Déjà fait. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Sur la première ligne, celle qui était grattée, les lettres sont revenues. Une par une.",
+   0.3
+  ],
+  [
+   "narr",
+   "« Que chacun reçoive un seul cadeau. Celui dont il a vraiment besoin. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Mon vœu. Mot pour mot. Cent ans avant moi.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le maire est devenu tout blanc. Il a touché la petite étoile.",
+   0.3
+  ],
+  [
+   "narr",
+   "Il a dit : « C'est ma grand-mère. Estelle. Elle signait toujours avec une étoile. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Papi a enlevé son bonnet. Il a dit : « J'avais huit ans. Une vieille dame m'a montré ce passage. Elle m'a dit qu'un jour, quelqu'un referait le bon vœu. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Les gagnants d'après avaient effacé son vœu. Pour demander plus. Toujours plus.",
+   0.3
+  ],
+  [
+   "narr",
+   "Alors la boîte s'est ouverte. Et la montagne s'est envolée.",
+   0.3
+  ],
+  [
+   "narr",
+   "Des milliers de paquets au-dessus des toits. Comme des oiseaux. Un seul par maison.",
+   0.3
+  ],
+  [
+   "narr",
+   "Les quarante-sept planchas de maman sont parties avec.",
+   0.3
+  ],
+  [
+   "narr",
+   "Maman a reçu une journée. Une journée entière, sans rien à faire. Elle a pleuré. Puis elle a dormi.",
+   0.3
+  ],
+  [
+   "narr",
+   "Et la rue de la boulangerie est réapparue. Avec le boulanger dedans. Il n'avait pas remarqué.",
+   0.3
+  ],
+  [
+   "narr",
+   "Les douze pelleteuses du maire ont eu un cadeau, elles aussi. Un garage. Fermé à clé.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le maire a reçu une vieille lettre, avec une étoile. Il l'a lue tout seul, sur un banc. Il n'a jamais dit ce qu'il y avait dedans.",
+   0.4
+  ],
+  [
+   "narr",
+   "Moi, j'ai reçu un tout petit paquet.",
+   0.3
+  ],
+  [
+   "narr",
+   "Dedans, il y avait un caillou.",
+   0.4
+  ],
+  [
+   "narr",
+   "Kevin a un frère."
+  ]
+ ],
+ "prononcer": {}
+}

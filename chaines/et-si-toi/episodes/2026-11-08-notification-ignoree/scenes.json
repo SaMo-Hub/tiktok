@@ -1,0 +1,166 @@
+{
+  "slug": "2026-11-08-notification-ignoree",
+  "title": "Et si chaque notification ignorée sonnait deux fois plus fort ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Trois heures du matin. Tout l'immeuble est debout.",
+      "pause": 0.2
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "À cause de ton téléphone.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : chaque notification que tu ignores sonne deux fois plus fort que la précédente.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Pour la faire taire, une seule solution : la lire.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02c",
+      "shot": "toi",
+      "text": "Et toi, combien de notifications t'attendent, là, tout de suite ?",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Niveau un : le groupe famille.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "groupe",
+      "text": "Deux cents messages par jour. Tu l'avais mis en sourdine.",
+      "pause": 0.15
+    },
+    {
+      "id": "s03b",
+      "shot": "groupe",
+      "text": "Tata Josiane envoie une rose. Puis un chat. Puis « bonjour à tous ».",
+      "pause": 0.15
+    },
+    {
+      "id": "s03c",
+      "shot": "ignore",
+      "text": "Tu ignores. Dix fois.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04",
+      "shot": "reunion",
+      "text": "Le onzième message sonne mille fois plus fort. En pleine réunion.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04b",
+      "shot": "reunion",
+      "text": "Ton patron renverse son café sur sa chemise blanche.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Niveau deux : les applis.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "applis",
+      "text": "Ta banque. La météo. Moins vingt pour cent sur des chaussettes.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05b",
+      "shot": "applis",
+      "text": "Tu ignores tout.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05c",
+      "shot": "metro",
+      "text": "Vingt ignorées : la suivante sonne un million de fois plus fort. En plein métro.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05d",
+      "shot": "metro",
+      "text": "Les vitres tremblent. Tout le wagon se bouche les oreilles.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Niveau trois : la nuit.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06",
+      "shot": "congel",
+      "text": "Tu caches ton téléphone au congélateur.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06b",
+      "shot": "congel",
+      "text": "Trente-sept ignorées plus tard, la porte explose.",
+      "pause": 0.2
+    },
+    {
+      "id": "s07",
+      "shot": "rue",
+      "text": "Cent trente-sept milliards de fois plus fort. Toutes les alarmes de voitures hurlent.",
+      "pause": 0.2
+    },
+    {
+      "id": "s07b",
+      "shot": "palier",
+      "text": "Les voisins sonnent à ta porte. Tous. En pyjama.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08",
+      "shot": "lecture",
+      "text": "Alors tu cèdes. Tu ouvres le groupe famille.",
+      "pause": 0.2
+    },
+    {
+      "id": "s08b",
+      "shot": "lecture",
+      "text": "Des roses, des chats, des chaînes. Le dernier, envoyé à trois heures :",
+      "pause": 0.15
+    },
+    {
+      "id": "s08c",
+      "shot": "lecture",
+      "text": "« Vous dormez ? »",
+      "pause": 0.4,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "-6%",
+        "pitch": "+6Hz"
+      }
+    },
+    {
+      "id": "s09",
+      "shot": "fin",
+      "text": "Non, Tata. Tout l'immeuble est debout.",
+      "pause": 0.6
+    }
+  ]
+}

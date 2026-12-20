@@ -1,0 +1,1358 @@
+[
+ {
+  "text": "Une",
+  "start": 0.06,
+  "end": 0.2,
+  "line": 0
+ },
+ {
+  "text": "cuillère",
+  "start": 0.22,
+  "end": 0.64,
+  "line": 0
+ },
+ {
+  "text": "d'huile",
+  "start": 0.66,
+  "end": 0.98,
+  "line": 0
+ },
+ {
+  "text": "suffit",
+  "start": 1.06,
+  "end": 1.38,
+  "line": 0
+ },
+ {
+  "text": "à",
+  "start": 1.38,
+  "end": 1.4,
+  "line": 0
+ },
+ {
+  "text": "aplatir",
+  "start": 1.48,
+  "end": 1.9,
+  "line": 0
+ },
+ {
+  "text": "des",
+  "start": 1.98,
+  "end": 2.08,
+  "line": 0
+ },
+ {
+  "text": "vagues.",
+  "start": 2.12,
+  "end": 2.461,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.681,
+  "end": 2.761,
+  "line": 1
+ },
+ {
+  "text": "pendant",
+  "start": 2.821,
+  "end": 3.121,
+  "line": 1
+ },
+ {
+  "text": "plus",
+  "start": 3.181,
+  "end": 3.381,
+  "line": 1
+ },
+ {
+  "text": "d'un",
+  "start": 3.401,
+  "end": 3.581,
+  "line": 1
+ },
+ {
+  "text": "siècle,",
+  "start": 3.661,
+  "end": 4.041,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 4.161,
+  "end": 4.261,
+  "line": 1
+ },
+ {
+  "text": "canots",
+  "start": 4.301,
+  "end": 4.621,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 4.621,
+  "end": 4.681,
+  "line": 1
+ },
+ {
+  "text": "sauvetage",
+  "start": 4.761,
+  "end": 5.301,
+  "line": 1
+ },
+ {
+  "text": "en",
+  "start": 5.501,
+  "end": 5.601,
+  "line": 1
+ },
+ {
+  "text": "ont",
+  "start": 5.661,
+  "end": 5.801,
+  "line": 1
+ },
+ {
+  "text": "emporté",
+  "start": 5.901,
+  "end": 6.322,
+  "line": 1
+ },
+ {
+  "text": "contre",
+  "start": 6.382,
+  "end": 6.622,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 6.662,
+  "end": 6.742,
+  "line": 1
+ },
+ {
+  "text": "tempêtes.",
+  "start": 6.762,
+  "end": 7.262,
+  "line": 1
+ },
+ {
+  "text": "En",
+  "start": 7.482,
+  "end": 7.562,
+  "line": 2
+ },
+ {
+  "text": "1757,",
+  "start": 7.622,
+  "end": 8.762,
+  "line": 2
+ },
+ {
+  "text": "Benjamin",
+  "start": 8.882,
+  "end": 9.282,
+  "line": 2
+ },
+ {
+  "text": "Franklin",
+  "start": 9.322,
+  "end": 9.702,
+  "line": 2
+ },
+ {
+  "text": "traverse",
+  "start": 9.762,
+  "end": 10.123,
+  "line": 2
+ },
+ {
+  "text": "l'Atlantique",
+  "start": 10.143,
+  "end": 10.683,
+  "line": 2
+ },
+ {
+  "text": "en",
+  "start": 10.783,
+  "end": 10.843,
+  "line": 2
+ },
+ {
+  "text": "convoi.",
+  "start": 10.883,
+  "end": 11.243,
+  "line": 2
+ },
+ {
+  "text": "Derrière",
+  "start": 11.463,
+  "end": 11.823,
+  "line": 3
+ },
+ {
+  "text": "deux",
+  "start": 11.863,
+  "end": 12.003,
+  "line": 3
+ },
+ {
+  "text": "navires,",
+  "start": 12.023,
+  "end": 12.463,
+  "line": 3
+ },
+ {
+  "text": "la",
+  "start": 12.583,
+  "end": 12.663,
+  "line": 3
+ },
+ {
+  "text": "mer",
+  "start": 12.743,
+  "end": 12.923,
+  "line": 3
+ },
+ {
+  "text": "est",
+  "start": 12.983,
+  "end": 13.103,
+  "line": 3
+ },
+ {
+  "text": "étrangement",
+  "start": 13.143,
+  "end": 13.623,
+  "line": 3
+ },
+ {
+  "text": "lisse.",
+  "start": 13.643,
+  "end": 13.944,
+  "line": 3
+ },
+ {
+  "text": "Le",
+  "start": 14.164,
+  "end": 14.244,
+  "line": 4
+ },
+ {
+  "text": "capitaine",
+  "start": 14.284,
+  "end": 14.784,
+  "line": 4
+ },
+ {
+  "text": "hausse",
+  "start": 14.904,
+  "end": 15.184,
+  "line": 4
+ },
+ {
+  "text": "les",
+  "start": 15.224,
+  "end": 15.344,
+  "line": 4
+ },
+ {
+  "text": "épaules :",
+  "start": 15.404,
+  "end": 15.804,
+  "line": 4
+ },
+ {
+  "text": "« Les",
+  "start": 15.924,
+  "end": 16.044,
+  "line": 4
+ },
+ {
+  "text": "cuisiniers",
+  "start": 16.064,
+  "end": 16.624,
+  "line": 4
+ },
+ {
+  "text": "ont",
+  "start": 16.744,
+  "end": 16.844,
+  "line": 4
+ },
+ {
+  "text": "vidé",
+  "start": 16.904,
+  "end": 17.164,
+  "line": 4
+ },
+ {
+  "text": "leur",
+  "start": 17.225,
+  "end": 17.365,
+  "line": 4
+ },
+ {
+  "text": "eau",
+  "start": 17.385,
+  "end": 17.465,
+  "line": 4
+ },
+ {
+  "text": "grasse. »",
+  "start": 17.485,
+  "end": 17.905,
+  "line": 4
+ },
+ {
+  "text": "Franklin",
+  "start": 18.125,
+  "end": 18.505,
+  "line": 5
+ },
+ {
+  "text": "n'y",
+  "start": 18.525,
+  "end": 18.605,
+  "line": 5
+ },
+ {
+  "text": "croit",
+  "start": 18.645,
+  "end": 18.885,
+  "line": 5
+ },
+ {
+  "text": "pas.",
+  "start": 18.885,
+  "end": 19.045,
+  "line": 5
+ },
+ {
+  "text": "Des",
+  "start": 19.265,
+  "end": 19.425,
+  "line": 6
+ },
+ {
+  "text": "années",
+  "start": 19.465,
+  "end": 19.685,
+  "line": 6
+ },
+ {
+  "text": "plus",
+  "start": 19.685,
+  "end": 19.825,
+  "line": 6
+ },
+ {
+  "text": "tard,",
+  "start": 19.845,
+  "end": 20.125,
+  "line": 6
+ },
+ {
+  "text": "près",
+  "start": 20.245,
+  "end": 20.425,
+  "line": 6
+ },
+ {
+  "text": "de",
+  "start": 20.445,
+  "end": 20.505,
+  "line": 6
+ },
+ {
+  "text": "Londres,",
+  "start": 20.585,
+  "end": 20.926,
+  "line": 6
+ },
+ {
+  "text": "il",
+  "start": 21.046,
+  "end": 21.126,
+  "line": 6
+ },
+ {
+  "text": "verse",
+  "start": 21.186,
+  "end": 21.406,
+  "line": 6
+ },
+ {
+  "text": "une",
+  "start": 21.466,
+  "end": 21.566,
+  "line": 6
+ },
+ {
+  "text": "cuillère",
+  "start": 21.586,
+  "end": 21.926,
+  "line": 6
+ },
+ {
+  "text": "d'huile",
+  "start": 21.946,
+  "end": 22.246,
+  "line": 6
+ },
+ {
+  "text": "sur",
+  "start": 22.286,
+  "end": 22.426,
+  "line": 6
+ },
+ {
+  "text": "un",
+  "start": 22.446,
+  "end": 22.526,
+  "line": 6
+ },
+ {
+  "text": "étang",
+  "start": 22.566,
+  "end": 22.806,
+  "line": 6
+ },
+ {
+  "text": "agité",
+  "start": 22.886,
+  "end": 23.166,
+  "line": 6
+ },
+ {
+  "text": "par",
+  "start": 23.246,
+  "end": 23.346,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 23.386,
+  "end": 23.446,
+  "line": 6
+ },
+ {
+  "text": "vent.",
+  "start": 23.486,
+  "end": 23.646,
+  "line": 6
+ },
+ {
+  "text": "L'huile",
+  "start": 23.866,
+  "end": 24.166,
+  "line": 7
+ },
+ {
+  "text": "s'étale,",
+  "start": 24.266,
+  "end": 24.746,
+  "line": 7
+ },
+ {
+  "text": "s'étale…",
+  "start": 24.866,
+  "end": 25.386,
+  "line": 7
+ },
+ {
+  "text": "jusqu'à",
+  "start": 25.686,
+  "end": 25.966,
+  "line": 7
+ },
+ {
+  "text": "couvrir",
+  "start": 26.026,
+  "end": 26.386,
+  "line": 7
+ },
+ {
+  "text": "un",
+  "start": 26.446,
+  "end": 26.506,
+  "line": 7
+ },
+ {
+  "text": "quart",
+  "start": 26.546,
+  "end": 26.766,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 26.806,
+  "end": 26.846,
+  "line": 7
+ },
+ {
+  "text": "terrain",
+  "start": 26.906,
+  "end": 27.146,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 27.146,
+  "end": 27.206,
+  "line": 7
+ },
+ {
+  "text": "foot.",
+  "start": 27.246,
+  "end": 27.446,
+  "line": 7
+ },
+ {
+  "text": "Et",
+  "start": 27.666,
+  "end": 27.746,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 27.786,
+  "end": 27.886,
+  "line": 8
+ },
+ {
+  "text": "vagues",
+  "start": 27.926,
+  "end": 28.246,
+  "line": 8
+ },
+ {
+  "text": "disparaissent :",
+  "start": 28.286,
+  "end": 29.007,
+  "line": 8
+ },
+ {
+  "text": "l'eau",
+  "start": 29.127,
+  "end": 29.287,
+  "line": 8
+ },
+ {
+  "text": "devient",
+  "start": 29.347,
+  "end": 29.687,
+  "line": 8
+ },
+ {
+  "text": "lisse",
+  "start": 29.727,
+  "end": 29.967,
+  "line": 8
+ },
+ {
+  "text": "comme",
+  "start": 30.007,
+  "end": 30.147,
+  "line": 8
+ },
+ {
+  "text": "un",
+  "start": 30.167,
+  "end": 30.227,
+  "line": 8
+ },
+ {
+  "text": "miroir.",
+  "start": 30.247,
+  "end": 30.647,
+  "line": 8
+ },
+ {
+  "text": "Mais",
+  "start": 30.867,
+  "end": 31.007,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 31.027,
+  "end": 31.107,
+  "line": 9
+ },
+ {
+  "text": "marins,",
+  "start": 31.127,
+  "end": 31.487,
+  "line": 9
+ },
+ {
+  "text": "eux,",
+  "start": 31.607,
+  "end": 31.768,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 31.888,
+  "end": 31.948,
+  "line": 9
+ },
+ {
+  "text": "savaient",
+  "start": 32.048,
+  "end": 32.328,
+  "line": 9
+ },
+ {
+  "text": "depuis",
+  "start": 32.328,
+  "end": 32.568,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 32.588,
+  "end": 32.688,
+  "line": 9
+ },
+ {
+  "text": "siècles.",
+  "start": 32.748,
+  "end": 33.108,
+  "line": 9
+ },
+ {
+  "text": "En",
+  "start": 33.328,
+  "end": 33.388,
+  "line": 10
+ },
+ {
+  "text": "pleine",
+  "start": 33.428,
+  "end": 33.668,
+  "line": 10
+ },
+ {
+  "text": "tempête,",
+  "start": 33.708,
+  "end": 34.188,
+  "line": 10
+ },
+ {
+  "text": "ils",
+  "start": 34.308,
+  "end": 34.408,
+  "line": 10
+ },
+ {
+  "text": "laissaient",
+  "start": 34.448,
+  "end": 34.768,
+  "line": 10
+ },
+ {
+  "text": "traîner",
+  "start": 34.788,
+  "end": 35.108,
+  "line": 10
+ },
+ {
+  "text": "un",
+  "start": 35.128,
+  "end": 35.209,
+  "line": 10
+ },
+ {
+  "text": "sac",
+  "start": 35.289,
+  "end": 35.449,
+  "line": 10
+ },
+ {
+  "text": "d'huile",
+  "start": 35.509,
+  "end": 35.729,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 35.749,
+  "end": 35.809,
+  "line": 10
+ },
+ {
+  "text": "poisson,",
+  "start": 35.869,
+  "end": 36.249,
+  "line": 10
+ },
+ {
+  "text": "percé",
+  "start": 36.369,
+  "end": 36.709,
+  "line": 10
+ },
+ {
+  "text": "d'une",
+  "start": 36.789,
+  "end": 36.929,
+  "line": 10
+ },
+ {
+  "text": "aiguille.",
+  "start": 36.949,
+  "end": 37.369,
+  "line": 10
+ },
+ {
+  "text": "Autour",
+  "start": 37.589,
+  "end": 37.929,
+  "line": 11
+ },
+ {
+  "text": "du",
+  "start": 37.989,
+  "end": 38.049,
+  "line": 11
+ },
+ {
+  "text": "canot,",
+  "start": 38.129,
+  "end": 38.429,
+  "line": 11
+ },
+ {
+  "text": "les",
+  "start": 38.549,
+  "end": 38.669,
+  "line": 11
+ },
+ {
+  "text": "vagues",
+  "start": 38.709,
+  "end": 39.01,
+  "line": 11
+ },
+ {
+  "text": "arrêtaient",
+  "start": 39.09,
+  "end": 39.53,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 39.53,
+  "end": 39.59,
+  "line": 11
+ },
+ {
+  "text": "se",
+  "start": 39.65,
+  "end": 39.75,
+  "line": 11
+ },
+ {
+  "text": "briser.",
+  "start": 39.83,
+  "end": 40.29,
+  "line": 11
+ },
+ {
+  "text": "Comment",
+  "start": 40.51,
+  "end": 40.77,
+  "line": 12
+ },
+ {
+  "text": "quelques",
+  "start": 40.77,
+  "end": 41.05,
+  "line": 12
+ },
+ {
+  "text": "gouttes",
+  "start": 41.09,
+  "end": 41.27,
+  "line": 12
+ },
+ {
+  "text": "peuvent-elles",
+  "start": 41.29,
+  "end": 41.63,
+  "line": 12
+ },
+ {
+  "text": "faire",
+  "start": 41.63,
+  "end": 41.79,
+  "line": 12
+ },
+ {
+  "text": "ça ?",
+  "start": 41.83,
+  "end": 41.93,
+  "line": 12
+ },
+ {
+  "text": "En",
+  "start": 42.15,
+  "end": 42.23,
+  "line": 13
+ },
+ {
+  "text": "fait,",
+  "start": 42.31,
+  "end": 42.571,
+  "line": 13
+ },
+ {
+  "text": "l'huile",
+  "start": 42.691,
+  "end": 42.971,
+  "line": 13
+ },
+ {
+  "text": "s'étale",
+  "start": 43.031,
+  "end": 43.391,
+  "line": 13
+ },
+ {
+  "text": "jusqu'à",
+  "start": 43.451,
+  "end": 43.751,
+  "line": 13
+ },
+ {
+  "text": "ne",
+  "start": 43.791,
+  "end": 43.851,
+  "line": 13
+ },
+ {
+  "text": "faire",
+  "start": 43.931,
+  "end": 44.131,
+  "line": 13
+ },
+ {
+  "text": "qu'une",
+  "start": 44.231,
+  "end": 44.451,
+  "line": 13
+ },
+ {
+  "text": "seule",
+  "start": 44.491,
+  "end": 44.711,
+  "line": 13
+ },
+ {
+  "text": "molécule",
+  "start": 44.751,
+  "end": 45.171,
+  "line": 13
+ },
+ {
+  "text": "d'épaisseur.",
+  "start": 45.191,
+  "end": 45.771,
+  "line": 13
+ },
+ {
+  "text": "Or",
+  "start": 45.991,
+  "end": 46.151,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 46.232,
+  "end": 46.292,
+  "line": 14
+ },
+ {
+  "text": "vent",
+  "start": 46.372,
+  "end": 46.532,
+  "line": 14
+ },
+ {
+  "text": "fabrique",
+  "start": 46.572,
+  "end": 46.952,
+  "line": 14
+ },
+ {
+  "text": "les",
+  "start": 46.992,
+  "end": 47.092,
+  "line": 14
+ },
+ {
+  "text": "vagues",
+  "start": 47.112,
+  "end": 47.432,
+  "line": 14
+ },
+ {
+  "text": "en",
+  "start": 47.532,
+  "end": 47.592,
+  "line": 14
+ },
+ {
+  "text": "s'accrochant",
+  "start": 47.692,
+  "end": 48.272,
+  "line": 14
+ },
+ {
+  "text": "à",
+  "start": 48.372,
+  "end": 48.392,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 48.472,
+  "end": 48.532,
+  "line": 14
+ },
+ {
+  "text": "minuscules",
+  "start": 48.612,
+  "end": 49.152,
+  "line": 14
+ },
+ {
+  "text": "rides.",
+  "start": 49.172,
+  "end": 49.452,
+  "line": 14
+ },
+ {
+  "text": "Sur",
+  "start": 49.672,
+  "end": 49.832,
+  "line": 15
+ },
+ {
+  "text": "l'huile,",
+  "start": 49.912,
+  "end": 50.273,
+  "line": 15
+ },
+ {
+  "text": "les",
+  "start": 50.393,
+  "end": 50.513,
+  "line": 15
+ },
+ {
+  "text": "rides",
+  "start": 50.573,
+  "end": 50.793,
+  "line": 15
+ },
+ {
+  "text": "ne",
+  "start": 50.813,
+  "end": 50.873,
+  "line": 15
+ },
+ {
+  "text": "se",
+  "start": 50.933,
+  "end": 51.013,
+  "line": 15
+ },
+ {
+  "text": "forment",
+  "start": 51.093,
+  "end": 51.413,
+  "line": 15
+ },
+ {
+  "text": "plus :",
+  "start": 51.413,
+  "end": 51.633,
+  "line": 15
+ },
+ {
+  "text": "le",
+  "start": 51.753,
+  "end": 51.833,
+  "line": 15
+ },
+ {
+  "text": "vent",
+  "start": 51.973,
+  "end": 52.153,
+  "line": 15
+ },
+ {
+  "text": "glisse.",
+  "start": 52.213,
+  "end": 52.633,
+  "line": 15
+ },
+ {
+  "text": "C'est",
+  "start": 52.853,
+  "end": 52.993,
+  "line": 16
+ },
+ {
+  "text": "comme",
+  "start": 53.013,
+  "end": 53.193,
+  "line": 16
+ },
+ {
+  "text": "essayer",
+  "start": 53.253,
+  "end": 53.653,
+  "line": 16
+ },
+ {
+  "text": "d'attraper",
+  "start": 53.673,
+  "end": 54.154,
+  "line": 16
+ },
+ {
+  "text": "une",
+  "start": 54.194,
+  "end": 54.294,
+  "line": 16
+ },
+ {
+  "text": "savonnette",
+  "start": 54.354,
+  "end": 54.854,
+  "line": 16
+ },
+ {
+  "text": "mouillée.",
+  "start": 54.914,
+  "end": 55.294,
+  "line": 16
+ },
+ {
+  "text": "Sans",
+  "start": 55.514,
+  "end": 55.674,
+  "line": 17
+ },
+ {
+  "text": "prise,",
+  "start": 55.714,
+  "end": 56.094,
+  "line": 17
+ },
+ {
+  "text": "pas",
+  "start": 56.214,
+  "end": 56.334,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 56.354,
+  "end": 56.434,
+  "line": 17
+ },
+ {
+  "text": "déferlante.",
+  "start": 56.474,
+  "end": 57.094,
+  "line": 17
+ },
+ {
+  "text": "Bonne",
+  "start": 57.314,
+  "end": 57.514,
+  "line": 18
+ },
+ {
+  "text": "nouvelle :",
+  "start": 57.554,
+  "end": 57.954,
+  "line": 18
+ },
+ {
+  "text": "plus",
+  "start": 58.074,
+  "end": 58.314,
+  "line": 18
+ },
+ {
+  "text": "de",
+  "start": 58.354,
+  "end": 58.414,
+  "line": 18
+ },
+ {
+  "text": "vague",
+  "start": 58.514,
+  "end": 58.834,
+  "line": 18
+ },
+ {
+  "text": "qui",
+  "start": 58.934,
+  "end": 59.014,
+  "line": 18
+ },
+ {
+  "text": "retourne",
+  "start": 59.094,
+  "end": 59.434,
+  "line": 18
+ },
+ {
+  "text": "le",
+  "start": 59.474,
+  "end": 59.534,
+  "line": 18
+ },
+ {
+  "text": "canot.",
+  "start": 59.574,
+  "end": 59.874,
+  "line": 18
+ },
+ {
+  "text": "Mauvaise",
+  "start": 60.094,
+  "end": 60.514,
+  "line": 19
+ },
+ {
+  "text": "nouvelle :",
+  "start": 60.554,
+  "end": 60.975,
+  "line": 19
+ },
+ {
+  "text": "la",
+  "start": 61.095,
+  "end": 61.175,
+  "line": 19
+ },
+ {
+  "text": "grosse",
+  "start": 61.255,
+  "end": 61.655,
+  "line": 19
+ },
+ {
+  "text": "houle,",
+  "start": 61.755,
+  "end": 62.035,
+  "line": 19
+ },
+ {
+  "text": "elle,",
+  "start": 62.155,
+  "end": 62.375,
+  "line": 19
+ },
+ {
+  "text": "passe",
+  "start": 62.495,
+  "end": 62.695,
+  "line": 19
+ },
+ {
+  "text": "quand",
+  "start": 62.715,
+  "end": 62.855,
+  "line": 19
+ },
+ {
+  "text": "même.",
+  "start": 62.875,
+  "end": 63.075,
+  "line": 19
+ },
+ {
+  "text": "Pourtant,",
+  "start": 63.295,
+  "end": 63.715,
+  "line": 20
+ },
+ {
+  "text": "au",
+  "start": 63.835,
+  "end": 63.915,
+  "line": 20
+ },
+ {
+  "text": "Royaume-Uni,",
+  "start": 63.975,
+  "end": 64.556,
+  "line": 20
+ },
+ {
+  "text": "les",
+  "start": 64.676,
+  "end": 64.796,
+  "line": 20
+ },
+ {
+  "text": "canots",
+  "start": 64.836,
+  "end": 65.136,
+  "line": 20
+ },
+ {
+  "text": "de",
+  "start": 65.136,
+  "end": 65.196,
+  "line": 20
+ },
+ {
+  "text": "sauvetage",
+  "start": 65.256,
+  "end": 65.756,
+  "line": 20
+ },
+ {
+  "text": "ont",
+  "start": 65.876,
+  "end": 65.976,
+  "line": 20
+ },
+ {
+  "text": "dû",
+  "start": 65.996,
+  "end": 66.076,
+  "line": 20
+ },
+ {
+  "text": "en",
+  "start": 66.136,
+  "end": 66.216,
+  "line": 20
+ },
+ {
+  "text": "emporter",
+  "start": 66.276,
+  "end": 66.656,
+  "line": 20
+ },
+ {
+  "text": "jusqu'en",
+  "start": 66.696,
+  "end": 67.016,
+  "line": 20
+ },
+ {
+  "text": "1998.",
+  "start": 67.096,
+  "end": 68.417,
+  "line": 20
+ },
+ {
+  "text": "Et",
+  "start": 68.637,
+  "end": 68.697,
+  "line": 21
+ },
+ {
+  "text": "le",
+  "start": 68.737,
+  "end": 68.797,
+  "line": 21
+ },
+ {
+  "text": "capitaine",
+  "start": 68.857,
+  "end": 69.297,
+  "line": 21
+ },
+ {
+  "text": "de",
+  "start": 69.317,
+  "end": 69.377,
+  "line": 21
+ },
+ {
+  "text": "Franklin",
+  "start": 69.437,
+  "end": 69.857,
+  "line": 21
+ },
+ {
+  "text": "avait",
+  "start": 69.917,
+  "end": 70.097,
+  "line": 21
+ },
+ {
+  "text": "raison",
+  "start": 70.097,
+  "end": 70.317,
+  "line": 21
+ },
+ {
+  "text": "depuis",
+  "start": 70.357,
+  "end": 70.577,
+  "line": 21
+ },
+ {
+  "text": "le",
+  "start": 70.597,
+  "end": 70.657,
+  "line": 21
+ },
+ {
+  "text": "début :",
+  "start": 70.677,
+  "end": 70.977,
+  "line": 21
+ },
+ {
+  "text": "c'était",
+  "start": 71.097,
+  "end": 71.397,
+  "line": 21
+ },
+ {
+  "text": "juste",
+  "start": 71.417,
+  "end": 71.737,
+  "line": 21
+ },
+ {
+  "text": "l'eau",
+  "start": 71.777,
+  "end": 71.877,
+  "line": 21
+ },
+ {
+  "text": "grasse",
+  "start": 71.917,
+  "end": 72.158,
+  "line": 21
+ },
+ {
+  "text": "des",
+  "start": 72.178,
+  "end": 72.278,
+  "line": 21
+ },
+ {
+  "text": "cuisiniers.",
+  "start": 72.278,
+  "end": 72.758,
+  "line": 21
+ }
+]

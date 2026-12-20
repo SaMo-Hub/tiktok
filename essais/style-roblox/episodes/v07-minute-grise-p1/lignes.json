@@ -1,0 +1,198 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, une moitié vit le jour. L'autre, la nuit. Pour toujours.",
+  "debut": 0.25,
+  "fin": 3.463
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Entre les deux, une ligne. Si tu la passes, tu t'endors. Sur place.",
+  "debut": 3.843,
+  "fin": 7.186
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Côté jour, personne n'a jamais vu une étoile. On dort avec des volets en béton.",
+  "debut": 7.566,
+  "fin": 10.679
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Côté nuit, les coqs n'ont jamais chanté. Ils attendent depuis quarante ans.",
+  "debut": 11.059,
+  "fin": 14.098
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Et le maire dort pile sur la ligne. Une moitié de lui travaille le jour, l'autre la nuit. Deux salaires.",
+  "debut": 14.478,
+  "fin": 18.344
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Une seule fois par jour, à six heures, il y a la minute grise. Le ciel hésite. Et tout le monde est réveillé, des deux côtés.",
+  "debut": 18.824,
+  "fin": 23.731
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Côté jour. Douze ans. Et c'est pendant une minute grise que je l'ai vue.",
+  "debut": 24.211,
+  "fin": 28.086
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "De l'autre côté de la ligne. Une fille, en pyjama à étoiles, avec une lampe frontale.",
+  "debut": 28.466,
+  "fin": 32.156
+ },
+ {
+  "ligne": 8,
+  "qui": "lune",
+  "texte": "Tu dors jamais, toi ?",
+  "debut": 32.536,
+  "fin": 33.841
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Elle s'appelait Lune. On avait soixante secondes. Elle voulait savoir ce que ça fait, le soleil.",
+  "debut": 34.321,
+  "fin": 38.28
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Le lendemain, je lui ai lancé une pierre chaude. Elle l'a gardée contre sa joue toute la minute.",
+  "debut": 38.66,
+  "fin": 42.252
+ },
+ {
+  "ligne": 11,
+  "qui": "lune",
+  "texte": "Demain, je t'apporte la nuit.",
+  "debut": 42.732,
+  "fin": 44.166
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Elle m'a lancé un bocal. Dedans, des lucioles.",
+  "debut": 44.647,
+  "fin": 46.583
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Depuis, chaque matin, à six heures, on a une minute. Je compte les secondes. Elle, elle compte les mots.",
+  "debut": 47.063,
+  "fin": 50.816
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Papi, lui, s'endort partout, ces temps-ci. Dans sa soupe. Dans l'escalier. Debout.",
+  "debut": 51.296,
+  "fin": 54.701
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Et ses chaussons sont toujours mouillés. De la rosée. Il dit que c'est l'âge.",
+  "debut": 55.081,
+  "fin": 58.365
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Mamie, je ne l'ai jamais connue. Papi dit qu'elle est partie quand maman était petite.",
+  "debut": 58.845,
+  "fin": 61.946
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Au milieu de la ligne, il y a une vieille tour. Une horloge, deux serrures. Un soleil d'un côté, une lune de l'autre. Personne ne sait qui la remonte.",
+  "debut": 62.426,
+  "fin": 68.863
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Et tout en haut, côté nuit, il y a une fenêtre allumée. Une vieille dame y regarde vers chez nous. Tous les matins.",
+  "debut": 69.243,
+  "fin": 73.46
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Hier, papi n'est pas rentré dîner. Ni dormir.",
+  "debut": 73.94,
+  "fin": 76.285
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Ce matin, à six heures, j'étais à la ligne. Lune aussi.",
+  "debut": 76.765,
+  "fin": 78.863
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Six heures. Rien. Pas de minute grise. L'horloge n'a pas sonné.",
+  "debut": 79.243,
+  "fin": 82.646
+ },
+ {
+  "ligne": 22,
+  "qui": "lune",
+  "texte": "Chez moi, on dit que c'est un vieux monsieur qui la remonte. Un vieux monsieur du jour.",
+  "debut": 83.126,
+  "fin": 86.973
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Un vieux monsieur du jour. Je suis entré dans la tour.",
+  "debut": 87.353,
+  "fin": 89.244
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Dans l'escalier, il y avait un chausson. Celui de papi. Mouillé de rosée.",
+  "debut": 89.624,
+  "fin": 92.758
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Tout en haut, papi dormait. Allongé pile sur la ligne. Sa clé dans la main.",
+  "debut": 93.138,
+  "fin": 96.179
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Et par l'escalier de la nuit montait la vieille dame de la fenêtre. Elle m'a regardé comme si elle me connaissait depuis toujours.",
+  "debut": 96.559,
+  "fin": 100.768
+ },
+ {
+  "ligne": 27,
+  "qui": "mamie",
+  "texte": "Bonjour, Léo.",
+  "debut": 101.348,
+  "fin": 103.21
+ }
+]

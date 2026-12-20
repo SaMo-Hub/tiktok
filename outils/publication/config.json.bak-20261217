@@ -1,0 +1,172 @@
+{
+  "comptes": {
+    "principal": {
+      "cle_trousseau": "buffer",
+      "organisation": "6ae0a04b6f329726d994bcb1"
+    },
+    "second": {
+      "cle_trousseau": "buffer-2",
+      "organisation": "6ae0c445ee06fe9abddef4c3"
+    }
+  },
+  "fuseau": "Europe/Paris",
+  "creneaux": {
+    "semaine": [
+      "07:30",
+      "19:00"
+    ],
+    "week-end": [
+      "10:00",
+      "19:00"
+    ]
+  },
+  "horizon_jours": 5,
+  "max_programmes_par_chaine": 10,
+  "marge_minutes": 60,
+  "taille_max_mo": 95,
+  "chaines": {
+    "et-si-toi": {
+      "compte": "principal",
+      "buffer_channel_ancien": "6ae0a1242f1f5ed648ea15f4",
+      "compte_tiktok": "etsitoivideo",
+      "note": "Le compte publie « Dans cette ville » depuis le 21/11/2026 (chaîne dans-cette-ville, même channel Buffer)."
+    },
+    "fou-mais-vrai": {
+      "compte": "principal",
+      "compte_tiktok": "foumaisvrai1",
+      "creneaux": {
+        "semaine": [
+          "07:30",
+          "19:00"
+        ],
+        "week-end": [
+          "10:00",
+          "19:00"
+        ],
+        "temporaire": {
+          "jusqu_au": "2026-11-04",
+          "semaine": [
+            "07:30",
+            "12:30",
+            "19:00"
+          ],
+          "week-end": [
+            "10:00",
+            "14:00",
+            "19:00"
+          ],
+          "pourquoi": "3 vidéos par jour pour écouler le stock de l'ancien style avant le style v2 (Sacha, 03/11/2026)"
+        }
+      },
+      "buffer_channel_ancien": "6ae0e6282f1f5ed648edc10b",
+      "note": "Le compte publie « Dans ce monde » depuis le 24/11/2026 (chaîne dans-ce-monde, même channel Buffer)."
+    },
+    "karma-au-volant": {
+      "compte": "principal",
+      "arretee": "2026-11-11 : chaîne arrêtée, son canal (@flagrantdelire) passe à a-toi-de-choisir ; sans buffer_channel, plus rien ne part",
+      "buffer_channel_ancien": "6ae0a0712f1f5ed648e9f88d",
+      "compte_tiktok": "flagrantdelire"
+    },
+    "a-toi-de-choisir": {
+      "compte": "principal",
+      "compte_tiktok": "flagrantdelire",
+      "buffer_channel_ancien": "6ae0a0712f1f5ed648e9f88d",
+      "arretee": "2026-11-22 : production en pause, son canal (@flagrantdelire) passe à dans-mon-monde ; sans buffer_channel, plus rien ne part"
+    },
+    "on-en-connait-tous-un": {
+      "compte": "second",
+      "arretee": "2026-11-26 : chaîne arrêtée par Sacha (plafond ~730 vues, 3 abonnés) ; sans buffer_channel, plus rien ne part",
+      "buffer_channel_ancien": "6ae8b51be29c69a1713a2ccd",
+      "compte_tiktok": "jspjsp035"
+    },
+    "dans-cette-ville": {
+      "compte": "principal",
+      "buffer_channel": "6ae0a1242f1f5ed648ea15f4",
+      "compte_tiktok": "etsitoivideo",
+      "creneaux": {
+        "semaine": [
+          "17:00"
+        ],
+        "week-end": [
+          "17:00"
+        ],
+        "temporaire": {
+          "jusqu_au": "2026-11-23",
+          "semaine": [
+            "09:30",
+            "17:00"
+          ],
+          "week-end": [
+            "17:00"
+          ]
+        }
+      }
+    },
+    "dans-mon-monde": {
+      "compte": "principal",
+      "buffer_channel": "6ae0a0712f1f5ed648e9f88d",
+      "compte_tiktok": "flagrantdelire",
+      "creneaux": {
+        "semaine": [
+          "07:30",
+          "17:30"
+        ],
+        "week-end": [
+          "10:00",
+          "17:30"
+        ],
+        "temporaire": {
+          "jusqu_au": "2026-11-25",
+          "semaine": [
+            "17:30"
+          ],
+          "week-end": [
+            "17:30"
+          ]
+        }
+      }
+    },
+    "dans-ce-monde": {
+      "compte": "principal",
+      "compte_tiktok": "foumaisvrai1",
+      "creneaux": {
+        "semaine": [
+          "18:00"
+        ],
+        "week-end": [
+          "18:00"
+        ],
+        "temporaire": {
+          "jusqu_au": "2026-11-26",
+          "semaine": [
+            "07:30",
+            "12:00",
+            "18:00"
+          ],
+          "week-end": [
+            "07:30",
+            "12:00",
+            "18:00"
+          ]
+        }
+      },
+      "buffer_channel_ancien": "6ae0e6282f1f5ed648edc10b",
+      "note": "16/12/2026 : le compte @foumaisvrai1 passe à la chaîne anime-cube (même channel Buffer) ; sans buffer_channel, plus rien ne part d'ici."
+    },
+    "anime-cube": {
+      "compte": "principal",
+      "buffer_channel": "6ae0e6282f1f5ed648edc10b",
+      "compte_tiktok": "foumaisvrai1",
+      "creneaux": {
+        "semaine": [
+          "18:00"
+        ],
+        "week-end": [
+          "18:00"
+        ]
+      },
+      "note": "16/12/2026 : chaîne « Anime Cube » (séries anime en style cubique t4), compte de fou-mais-vrai à renommer @animecube.fr dans l'appli. 17/12/2026 : rappel = brouillon via l'appli Buffer (Sacha ajoute la musique TikTok et publie à la main).",
+      "rappel": true
+    }
+  }
+}

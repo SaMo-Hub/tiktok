@@ -1,0 +1,261 @@
+[
+ {
+  "ligne": 0,
+  "qui": "jade",
+  "texte": "Dans ce monde, ton prénom, c'est ton super-pouvoir.",
+  "debut": 0.25,
+  "fin": 2.456
+ },
+ {
+  "ligne": 1,
+  "qui": "jade",
+  "texte": "Et il fait exactement ce que veut dire ton prénom.",
+  "debut": 2.536,
+  "fin": 3.98
+ },
+ {
+  "ligne": 2,
+  "qui": "jade",
+  "texte": "Léo, ça veut dire lion. Quand Léo éternue, toute la rue se couche.",
+  "debut": 4.26,
+  "fin": 7.433
+ },
+ {
+  "ligne": 3,
+  "qui": "jade",
+  "texte": "Pierre a la peau en pierre. Il ne sent rien. Même pas les vaccins.",
+  "debut": 7.513,
+  "fin": 10.309
+ },
+ {
+  "ligne": 4,
+  "qui": "jade",
+  "texte": "Victor, ça veut dire vainqueur. Il gagne tout. Le loto. Les procès. Même à cache-cache, alors qu'il est nul.",
+  "debut": 10.589,
+  "fin": 16.141
+ },
+ {
+  "ligne": 5,
+  "qui": "jade",
+  "texte": "Et Kevin.",
+  "debut": 16.521,
+  "fin": 17.211
+ },
+ {
+  "ligne": 6,
+  "qui": "jade",
+  "texte": "Personne ne sait ce que veut dire Kevin.",
+  "debut": 17.791,
+  "fin": 18.973
+ },
+ {
+  "ligne": 7,
+  "qui": "jade",
+  "texte": "Même pas Kevin.",
+  "debut": 19.353,
+  "fin": 20.057
+ },
+ {
+  "ligne": 8,
+  "qui": "jade",
+  "texte": "Moi, c'est Jade. Ça veut dire pierre précieuse.",
+  "debut": 20.737,
+  "fin": 23.077
+ },
+ {
+  "ligne": 9,
+  "qui": "jade",
+  "texte": "Mon pouvoir ? Je brille.",
+  "debut": 23.157,
+  "fin": 24.569
+ },
+ {
+  "ligne": 10,
+  "qui": "jade",
+  "texte": "Un peu. Dans le noir. Comme une veilleuse.",
+  "debut": 25.049,
+  "fin": 27.214
+ },
+ {
+  "ligne": 11,
+  "qui": "jade",
+  "texte": "Les voisins me louent pour les nuits d'orage.",
+  "debut": 27.594,
+  "fin": 28.903
+ },
+ {
+  "ligne": 12,
+  "qui": "jade",
+  "texte": "Ma petite sœur s'appelle Clémence. Ça veut dire celle qui pardonne.",
+  "debut": 29.483,
+  "fin": 32.052
+ },
+ {
+  "ligne": 13,
+  "qui": "jade",
+  "texte": "Elle pardonne tout. J'ai mangé son gâteau d'anniversaire. Elle m'a fait un câlin.",
+  "debut": 32.132,
+  "fin": 35.312
+ },
+ {
+  "ligne": 14,
+  "qui": "jade",
+  "texte": "Un jour, une nouvelle famille a emménagé en face. Leur fils s'appelait Maxime.",
+  "debut": 35.892,
+  "fin": 39.239
+ },
+ {
+  "ligne": 15,
+  "qui": "jade",
+  "texte": "Maxime, ça veut dire le plus grand.",
+  "debut": 39.319,
+  "fin": 40.732
+ },
+ {
+  "ligne": 16,
+  "qui": "jade",
+  "texte": "Lundi, il faisait deux mètres. Mardi, plus haut que la mairie. Mercredi, il marchait dans les nuages.",
+  "debut": 41.212,
+  "fin": 46.084
+ },
+ {
+  "ligne": 17,
+  "qui": "jade",
+  "texte": "Et il avait faim. Tout le temps.",
+  "debut": 46.464,
+  "fin": 47.742
+ },
+ {
+  "ligne": 18,
+  "qui": "jade",
+  "texte": "Il a mangé le stade de foot. Avec les cages.",
+  "debut": 47.822,
+  "fin": 49.88
+ },
+ {
+  "ligne": 19,
+  "qui": "jade",
+  "texte": "Léo a rugi. Maxime a ri.",
+  "debut": 50.46,
+  "fin": 52.272
+ },
+ {
+  "ligne": 20,
+  "qui": "jade",
+  "texte": "Pierre l'a frappé. Pierre s'est cassé.",
+  "debut": 52.352,
+  "fin": 53.983
+ },
+ {
+  "ligne": 21,
+  "qui": "jade",
+  "texte": "Victor a voulu le battre. Mais Victor gagne toujours.",
+  "debut": 54.363,
+  "fin": 56.699
+ },
+ {
+  "ligne": 22,
+  "qui": "jade",
+  "texte": "Alors il a gagné le droit d'être mangé en premier.",
+  "debut": 56.779,
+  "fin": 58.358
+ },
+ {
+  "ligne": 23,
+  "qui": "jade",
+  "texte": "Et Kevin ?",
+  "debut": 58.938,
+  "fin": 59.603
+ },
+ {
+  "ligne": 24,
+  "qui": "jade",
+  "texte": "Kevin a regardé Maxime. Et Kevin est parti.",
+  "debut": 59.983,
+  "fin": 62.236
+ },
+ {
+  "ligne": 25,
+  "qui": "jade",
+  "texte": "Il ne restait plus que moi. Et Clémence.",
+  "debut": 62.916,
+  "fin": 64.694
+ },
+ {
+  "ligne": 26,
+  "qui": "jade",
+  "texte": "Maxime s'est penché sur nous. Sa bouche faisait la taille du collège.",
+  "debut": 64.774,
+  "fin": 67.383
+ },
+ {
+  "ligne": 27,
+  "qui": "jade",
+  "texte": "Moi, j'ai fait la seule chose que je sais faire. J'ai éclairé.",
+  "debut": 67.863,
+  "fin": 70.315
+ },
+ {
+  "ligne": 28,
+  "qui": "jade",
+  "texte": "Et Clémence a levé la tête.",
+  "debut": 70.795,
+  "fin": 71.892
+ },
+ {
+  "ligne": 29,
+  "qui": "clemence",
+  "texte": "Je te pardonne.",
+  "debut": 71.972,
+  "fin": 72.79
+ },
+ {
+  "ligne": 30,
+  "qui": "jade",
+  "texte": "Le stade. Victor. Tout.",
+  "debut": 73.47,
+  "fin": 75.247
+ },
+ {
+  "ligne": 31,
+  "qui": "jade",
+  "texte": "Maxime s'est mis à pleurer. Personne ne lui avait jamais pardonné.",
+  "debut": 75.327,
+  "fin": 77.816
+ },
+ {
+  "ligne": 32,
+  "qui": "jade",
+  "texte": "Et il a rétréci. Jusqu'à la taille d'un enfant de sept ans.",
+  "debut": 77.896,
+  "fin": 80.109
+ },
+ {
+  "ligne": 33,
+  "qui": "jade",
+  "texte": "Parce que c'en était un.",
+  "debut": 80.489,
+  "fin": 81.243
+ },
+ {
+  "ligne": 34,
+  "qui": "jade",
+  "texte": "Depuis, Maxime habite chez nous. Il dort avec ma lumière allumée.",
+  "debut": 82.023,
+  "fin": 84.807
+ },
+ {
+  "ligne": 35,
+  "qui": "jade",
+  "texte": "Et ce matin, on a enfin découvert ce que voulait dire Kevin.",
+  "debut": 85.287,
+  "fin": 87.507
+ },
+ {
+  "ligne": 36,
+  "qui": "jade",
+  "texte": "On ne retrouve plus la boulangerie.",
+  "debut": 88.187,
+  "fin": 89.311
+ }
+]

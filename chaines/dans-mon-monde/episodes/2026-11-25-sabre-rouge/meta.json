@@ -1,0 +1,27 @@
+{
+  "titre": "Dans mon monde, la couleur de ton sabre décide qui tu deviens.",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 97.0
+  },
+  "musique": {
+    "fichier": "TEMPOREX « Numbers » (essais/style-roblox/musique-gta/, même musique que les autres vidéos Roblox), posée par outils/musique_coupee.py",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/c03-sabre-rouge (tournage Roblox Studio image par image à 30 i/s, studio/C03.lua + C03Plans.lua), adaptation française du script de deadframetales (Instagram Df6Vfl9NmWh), choix de Sacha du 24/11/2026",
+  "texte_tiktok": "Dans mon monde, la couleur de ton sabre laser décide qui tu deviens ⚔️ Le mien refusait de s'allumer… jusqu'à ce jour-là. Toi, tu aurais eu quelle couleur ? #roblox #robloxstory #dansmonmonde #sabrelaser #scifi",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6b068d3f40e1d58d120a4022",
+    "prevue": "2026-11-25T17:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-mon-monde/2026-11-25-sabre-rouge",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795591484/tiktok/dans-mon-monde/2026-11-25-sabre-rouge.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-25T16:33:04.281Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7712147541126597921"
+  }
+}

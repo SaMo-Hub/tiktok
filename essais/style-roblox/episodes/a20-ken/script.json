@@ -1,0 +1,32 @@
+{
+ "titre": "Dans cette ville, chaque fois que tu ken, tu gagnes 100 €.",
+ "serie": "Dans cette ville…",
+ "note": "Histoire adulte (01/12/2026, demande de Sacha) : personnages adultes uniquement, aucune mention d'âge minimum, aucun enfant, rien de montré (sous-entendus seulement). Une histoire en une vidéo, chute en une phrase.",
+ "affichage": {"cent euros": "100 €", "zéro euro": "0 €", "vingt-quatre ans": "24 ans", "quatre-vingt-quatre ans": "84 ans", "quatre heures du matin": "4 h du matin", "trois": "3"},
+ "lignes": [
+  ["kevin", "Dans cette ville, chaque fois que tu ken, tu gagnes cent euros."],
+  ["kevin", "Cent euros. Direct sur ton compte. Ding.", 0.4],
+  ["kevin", "Le couple d'à côté s'est payé une piscine. Celui du dessus, un jacuzzi.", 0.2],
+  ["kevin", "Celui d'en face, on ne les a plus revus depuis mars.", 0.5],
+  ["kevin", "Le maire roule en Ferrari. Il dit que c'est grâce à son mariage.", 0.3],
+  ["kevin", "Personne ne le croit.", 0.5],
+  ["kevin", "Moi, c'est Kevin. Vingt-quatre ans. Livreur.", 0.3],
+  ["kevin", "Sur mon compte : zéro euro. Depuis deux ans.", 0.5],
+  ["kevin", "Mon coloc, Mehdi, s'est acheté un écran géant. Puis un scooter. Ce matin, une montre en or.", 0.3],
+  ["kevin", "Je lui ai demandé son secret.", 0.2],
+  ["mehdi", "Frère. Tu sors jamais.", 0.6],
+  ["kevin", "Alors j'ai tout essayé."],
+  ["kevin", "Une appli de rencontre. Trois matchs. Trois robots.", 0.3],
+  ["kevin", "Une soirée au café. Elle m'a fait porter sa veste toute la nuit.", 0.3],
+  ["kevin", "Un costume. Ma mère m'a dit que j'étais beau. C'est tout.", 0.6],
+  ["kevin", "Le jour où j'allais abandonner, Inès m'a souri à la caisse du café."],
+  ["kevin", "On a parlé une heure. Elle a ri à toutes mes blagues.", 0.3],
+  ["kevin", "Le soir, elle est montée chez moi.", 0.8],
+  ["kevin", "On a joué à Mario Kart jusqu'à quatre heures du matin.", 0.5],
+  ["kevin", "Le lendemain, sur mon compte : zéro euro.", 0.4],
+  ["kevin", "Mais j'avais son numéro.", 0.6],
+  ["kevin", "Ah, et le plus riche de la ville ?", 0.3],
+  ["kevin", "C'est papi Gérard. Quatre-vingt-quatre ans.", 0.4],
+  ["kevin", "Personne ne pose de question."]
+ ]
+}

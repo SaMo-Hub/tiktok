@@ -1,0 +1,42 @@
+<svg width="1100" height="375" viewBox="0 0 1100 375" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="az-iris"><path d="M490 250 C490 200 540 165 641 165 C742 165 792 200 792 250 C792 290 775 318 752 329 L528 340 C505 322 490 290 490 250 Z"/></clipPath>
+<linearGradient id="az-reflet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c0f0c"/><stop offset="0.5" stop-color="#5d3a2e"/><stop offset="1" stop-color="#6f4838"/></linearGradient>
+<linearGradient id="az-joue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b4b0" stop-opacity="0.15"/><stop offset="0.6" stop-color="#e8a49c" stop-opacity="0.85"/><stop offset="1" stop-color="#e8a49c" stop-opacity="0.25"/></linearGradient>
+</defs>
+<g id="09 Plis de paupiere" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#1d1a1c" stroke-width="4.5">
+<path d="M196 72 L412 72"/><path d="M456 75 L800 88 C845 104 885 118 920 132"/>
+<path d="M230 84 C262 90 296 98 328 106"/><path d="M116 146 C150 156 184 170 214 186"/>
+</g>
+<g id="08 Rouge sous le coin externe"><path d="M226 236 C262 290 310 336 360 350 C430 366 500 366 570 362 C500 374 420 372 350 356 C296 336 252 292 226 236 Z" fill="url(#az-joue)"/></g>
+<g id="02 Blanc de l'oeil"><path d="M246 164 L570 182 L570 340 L420 345 C404 344 392 340 386 334 Z" fill="#ffffff"/></g>
+<g id="03 Ombre du blanc">
+<path d="M246 164 L570 182 L570 220 L322 254 Z" fill="#b2a2bd"/>
+<path d="M322 254 L570 220 L570 248 L340 276 Z" fill="#e2c8cb"/>
+</g>
+<g id="04 Regard" clip-path="url(#az-iris)">
+<g id="Pupille + iris">
+<rect id="iris - fond brun" x="480" y="165" width="320" height="185" fill="#6d3f1f"/>
+<path id="iris - pourtour" d="M500 230 C505 300 525 330 545 338 L745 332 C770 320 782 290 784 240 L772 246 C768 290 758 312 740 320 L552 326 C532 316 518 290 514 232 Z" fill="#c58b45"/>
+<g id="iris - lobes creme" fill="#f1d089">
+<path d="M522 232 C548 204 606 192 640 202 C642 216 640 230 634 242 C600 234 556 240 518 256 Z"/>
+<path d="M660 202 C700 190 752 204 776 232 L778 254 C740 240 700 236 666 242 C660 230 658 216 660 202 Z"/>
+</g>
+<g id="iris - lobes clairs" fill="#f8e4ae">
+<path d="M520 276 C560 268 600 270 632 278 L628 330 L548 334 C530 316 520 296 520 276 Z"/>
+<path d="M668 278 C700 270 742 272 776 282 C776 304 766 322 750 330 L672 330 Z"/>
+</g>
+<path id="iris - ombre du haut" d="M480 165 H800 V204 C750 192 700 190 650 196 C600 190 540 194 480 212 Z" fill="#4a2814"/>
+<path id="pupille en losange" d="M650 250 L663 278 L652 332 L648 332 L637 278 Z" fill="#fbeed2"/>
+<g id="lumiere blanche" fill="#ffffff"><ellipse cx="648" cy="184" rx="22" ry="6"/><circle cx="524" cy="240" r="11"/><circle cx="740" cy="318" r="5"/></g>
+</g>
+</g>
+<g id="05 Contour de l'iris"><path d="M528 340 C505 322 490 290 490 250 C490 200 540 165 641 165 C742 165 792 200 792 250 C792 290 775 318 752 329" fill="none" stroke="#4a2a14" stroke-width="5"/></g>
+<g id="07 Contour du bas" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#1d1a1c" stroke-width="5"><path d="M205 232 L300 320 C330 342 370 346 420 345 L818 325"/></g>
+<g id="01 Masse des cils">
+<path id="masse noire" d="M72 86 L300 102 L745 122 L838 150 L900 242 C860 220 826 206 790 200 L700 190 L246 164 L405 338 L384 340 L190 150 Z" fill="#0c0a0c"/>
+<path id="reflet des cils" d="M262 110 L742 127 L700 189 L262 163 Z" fill="url(#az-reflet)"/>
+<path id="stries" d="M300 108 L344 164 L328 163 L286 108 Z M380 112 L424 168 L408 167 L366 112 Z" fill="#0c0a0c"/>
+<g id="eclats" fill="#b98a6a"><ellipse cx="656" cy="134" rx="9" ry="5"/><ellipse cx="676" cy="130" rx="6" ry="4"/></g>
+</g>
+</svg>

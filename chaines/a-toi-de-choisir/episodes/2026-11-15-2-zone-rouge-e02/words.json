@@ -1,0 +1,1703 @@
+{
+ "duration": 68.698,
+ "voix": "max",
+ "debit": null,
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.05,
+   "end": 0.171,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "ouvres.",
+   "start": 0.312,
+   "end": 0.675,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 0.975,
+   "end": 1.055,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "sa",
+   "start": 1.096,
+   "end": 1.196,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "main",
+   "start": 1.277,
+   "end": 1.418,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "sort",
+   "start": 1.519,
+   "end": 1.7,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 1.74,
+   "end": 1.801,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "sa",
+   "start": 1.841,
+   "end": 1.922,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "poche…",
+   "start": 2.002,
+   "end": 2.345,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "Pas",
+   "start": 2.586,
+   "end": 2.768,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "une",
+   "start": 2.828,
+   "end": 2.949,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "morsure.",
+   "start": 2.969,
+   "end": 3.432,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "Un",
+   "start": 3.732,
+   "end": 3.833,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "trousseau",
+   "start": 3.853,
+   "end": 4.196,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 4.236,
+   "end": 4.296,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "40",
+   "start": 4.357,
+   "end": 4.659,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": true
+  },
+  {
+   "text": "clés.",
+   "start": 4.679,
+   "end": 4.921,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "Madame",
+   "start": 5.213,
+   "end": 5.535,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "Morel",
+   "start": 5.555,
+   "end": 5.896,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "arrose",
+   "start": 6.077,
+   "end": 6.398,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "les",
+   "start": 6.459,
+   "end": 6.539,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "plantes",
+   "start": 6.579,
+   "end": 6.941,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 6.981,
+   "end": 7.061,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "tout",
+   "start": 7.162,
+   "end": 7.302,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "l'immeuble.",
+   "start": 7.323,
+   "end": 7.764,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "Elle",
+   "start": 8.064,
+   "end": 8.204,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "a",
+   "start": 8.224,
+   "end": 8.265,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "les",
+   "start": 8.305,
+   "end": 8.445,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "doubles",
+   "start": 8.486,
+   "end": 8.787,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 8.807,
+   "end": 8.867,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "tout",
+   "start": 8.948,
+   "end": 9.088,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": true
+  },
+  {
+   "text": "le",
+   "start": 9.108,
+   "end": 9.149,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": true
+  },
+  {
+   "text": "monde.",
+   "start": 9.189,
+   "end": 9.45,
+   "ligne": 2,
+   "bloc": "les clés",
+   "fort": true
+  },
+  {
+   "text": "Même",
+   "start": 9.79,
+   "end": 10.011,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "ceux",
+   "start": 10.111,
+   "end": 10.291,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "du",
+   "start": 10.311,
+   "end": 10.371,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "voisin",
+   "start": 10.412,
+   "end": 10.752,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "du",
+   "start": 10.792,
+   "end": 10.873,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "troisième.",
+   "start": 10.913,
+   "end": 11.434,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "Celui",
+   "start": 11.734,
+   "end": 11.995,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "qui",
+   "start": 12.055,
+   "end": 12.155,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "grogne",
+   "start": 12.235,
+   "end": 12.576,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "dans",
+   "start": 12.636,
+   "end": 12.736,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "la",
+   "start": 12.756,
+   "end": 12.837,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "rue.",
+   "start": 12.897,
+   "end": 13.037,
+   "ligne": 3,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "Chez",
+   "start": 13.359,
+   "end": 13.48,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "lui,",
+   "start": 13.5,
+   "end": 13.6,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "dit-elle,",
+   "start": 13.9,
+   "end": 14.282,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "il",
+   "start": 14.582,
+   "end": 14.663,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "y",
+   "start": 14.703,
+   "end": 14.723,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "a",
+   "start": 14.743,
+   "end": 14.763,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "un",
+   "start": 14.823,
+   "end": 14.903,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "placard",
+   "start": 14.923,
+   "end": 15.285,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "plein.",
+   "start": 15.325,
+   "end": 15.525,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": true
+  },
+  {
+   "text": "Des",
+   "start": 15.825,
+   "end": 15.946,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "packs",
+   "start": 15.986,
+   "end": 16.247,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "d'eau,",
+   "start": 16.267,
+   "end": 16.427,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "des",
+   "start": 16.768,
+   "end": 16.869,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "conserves.",
+   "start": 16.889,
+   "end": 17.471,
+   "ligne": 4,
+   "bloc": "les clés",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 17.774,
+   "end": 17.855,
+   "ligne": 5,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "l'eau,",
+   "start": 17.875,
+   "end": 18.036,
+   "ligne": 5,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "c'est",
+   "start": 18.336,
+   "end": 18.497,
+   "ligne": 5,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "le",
+   "start": 18.517,
+   "end": 18.597,
+   "ligne": 5,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "vrai",
+   "start": 18.678,
+   "end": 18.879,
+   "ligne": 5,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "problème.",
+   "start": 18.939,
+   "end": 19.361,
+   "ligne": 5,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "Le",
+   "start": 19.703,
+   "end": 19.783,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "guide",
+   "start": 19.864,
+   "end": 20.105,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 20.125,
+   "end": 20.185,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "l'État",
+   "start": 20.226,
+   "end": 20.507,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "conseille",
+   "start": 20.548,
+   "end": 20.93,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "6 litres",
+   "start": 21.051,
+   "end": 21.473,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": true
+  },
+  {
+   "text": "par",
+   "start": 21.493,
+   "end": 21.614,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "personne,",
+   "start": 21.634,
+   "end": 22.097,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "pour",
+   "start": 22.419,
+   "end": 22.539,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "tenir",
+   "start": 22.6,
+   "end": 22.861,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "trois",
+   "start": 22.902,
+   "end": 23.103,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "jours.",
+   "start": 23.143,
+   "end": 23.405,
+   "ligne": 6,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "Vous",
+   "start": 23.702,
+   "end": 23.823,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "êtes",
+   "start": 23.863,
+   "end": 24.044,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "deux",
+   "start": 24.084,
+   "end": 24.285,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": ":",
+   "start": 24.285,
+   "end": 24.907,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "12 litres.",
+   "start": 24.907,
+   "end": 25.59,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": true
+  },
+  {
+   "text": "Huit",
+   "start": 25.89,
+   "end": 26.071,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "grosses",
+   "start": 26.131,
+   "end": 26.412,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "bouteilles.",
+   "start": 26.432,
+   "end": 26.854,
+   "ligne": 7,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "Toi,",
+   "start": 27.1,
+   "end": 27.261,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "tu",
+   "start": 27.561,
+   "end": 27.641,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "n'en",
+   "start": 27.681,
+   "end": 27.842,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "as",
+   "start": 27.882,
+   "end": 27.963,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "aucune.",
+   "start": 28.063,
+   "end": 28.425,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 28.725,
+   "end": 28.826,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "as",
+   "start": 28.906,
+   "end": 28.986,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "le",
+   "start": 29.006,
+   "end": 29.067,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "robinet.",
+   "start": 29.127,
+   "end": 29.509,
+   "ligne": 8,
+   "bloc": "1 · l'eau",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 29.774,
+   "end": 29.875,
+   "ligne": 9,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "l'ouvres.",
+   "start": 29.935,
+   "end": 30.297,
+   "ligne": 9,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "Il",
+   "start": 30.597,
+   "end": 30.678,
+   "ligne": 9,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "tousse.",
+   "start": 30.758,
+   "end": 31.08,
+   "ligne": 9,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "Une",
+   "start": 31.38,
+   "end": 31.521,
+   "ligne": 9,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "goutte.",
+   "start": 31.541,
+   "end": 31.843,
+   "ligne": 9,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 32.139,
+   "end": 32.2,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "puis",
+   "start": 32.24,
+   "end": 32.462,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "plus",
+   "start": 32.583,
+   "end": 32.744,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": true
+  },
+  {
+   "text": "rien.",
+   "start": 32.784,
+   "end": 33.006,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": true
+  },
+  {
+   "text": "Il",
+   "start": 33.306,
+   "end": 33.367,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "vous",
+   "start": 33.407,
+   "end": 33.508,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "reste",
+   "start": 33.548,
+   "end": 33.77,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "une",
+   "start": 33.83,
+   "end": 33.911,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "demi-journée.",
+   "start": 33.931,
+   "end": 34.415,
+   "ligne": 10,
+   "bloc": "le robinet",
+   "fort": false
+  },
+  {
+   "text": "Le",
+   "start": 34.705,
+   "end": 34.765,
+   "ligne": 11,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "troisième,",
+   "start": 34.826,
+   "end": 35.307,
+   "ligne": 11,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "c'est",
+   "start": 35.607,
+   "end": 35.767,
+   "ligne": 11,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "juste",
+   "start": 35.787,
+   "end": 36.048,
+   "ligne": 11,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "en",
+   "start": 36.089,
+   "end": 36.149,
+   "ligne": 11,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "dessous.",
+   "start": 36.169,
+   "end": 36.45,
+   "ligne": 11,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 36.714,
+   "end": 36.794,
+   "ligne": 12,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "colles",
+   "start": 36.875,
+   "end": 37.157,
+   "ligne": 12,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "l'oreille",
+   "start": 37.157,
+   "end": 37.521,
+   "ligne": 12,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "au",
+   "start": 37.541,
+   "end": 37.601,
+   "ligne": 12,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "plancher.",
+   "start": 37.622,
+   "end": 38.066,
+   "ligne": 12,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 38.353,
+   "end": 38.454,
+   "ligne": 13,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "sous",
+   "start": 38.534,
+   "end": 38.694,
+   "ligne": 13,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "tes",
+   "start": 38.734,
+   "end": 38.855,
+   "ligne": 13,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "pieds,",
+   "start": 38.895,
+   "end": 39.196,
+   "ligne": 13,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "quelque",
+   "start": 39.496,
+   "end": 39.777,
+   "ligne": 13,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "chose",
+   "start": 39.877,
+   "end": 40.138,
+   "ligne": 13,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "renifle.",
+   "start": 40.198,
+   "end": 40.72,
+   "ligne": 13,
+   "bloc": "sous tes pieds",
+   "fort": true
+  },
+  {
+   "text": "Sauf",
+   "start": 41.122,
+   "end": 41.343,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "que",
+   "start": 41.423,
+   "end": 41.503,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "le",
+   "start": 41.543,
+   "end": 41.603,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "voisin",
+   "start": 41.643,
+   "end": 41.923,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "du",
+   "start": 41.963,
+   "end": 42.023,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "troisième",
+   "start": 42.084,
+   "end": 42.564,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "est",
+   "start": 42.664,
+   "end": 42.745,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "dehors,",
+   "start": 42.765,
+   "end": 43.165,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "dans",
+   "start": 43.445,
+   "end": 43.586,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "la",
+   "start": 43.606,
+   "end": 43.686,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "rue.",
+   "start": 43.746,
+   "end": 43.926,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "Alors",
+   "start": 44.226,
+   "end": 44.506,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "qui",
+   "start": 44.566,
+   "end": 44.667,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": true
+  },
+  {
+   "text": "est",
+   "start": 44.727,
+   "end": 44.807,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "chez",
+   "start": 44.827,
+   "end": 44.947,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "lui",
+   "start": 44.987,
+   "end": 45.087,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "?",
+   "start": 45.087,
+   "end": 45.287,
+   "ligne": 14,
+   "bloc": "sous tes pieds",
+   "fort": false
+  },
+  {
+   "text": "Madame",
+   "start": 45.488,
+   "end": 45.749,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "Morel",
+   "start": 45.769,
+   "end": 46.03,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "te",
+   "start": 46.09,
+   "end": 46.17,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "tend",
+   "start": 46.23,
+   "end": 46.35,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "la",
+   "start": 46.39,
+   "end": 46.43,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "clé.",
+   "start": 46.491,
+   "end": 46.631,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "Sa",
+   "start": 46.931,
+   "end": 47.031,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "manche",
+   "start": 47.072,
+   "end": 47.332,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "remonte.",
+   "start": 47.372,
+   "end": 47.753,
+   "ligne": 15,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "Sur",
+   "start": 48.053,
+   "end": 48.195,
+   "ligne": 16,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "son",
+   "start": 48.255,
+   "end": 48.356,
+   "ligne": 16,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "poignet,",
+   "start": 48.396,
+   "end": 48.8,
+   "ligne": 16,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "un",
+   "start": 49.082,
+   "end": 49.183,
+   "ligne": 16,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "pansement",
+   "start": 49.243,
+   "end": 49.767,
+   "ligne": 16,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "tout",
+   "start": 49.908,
+   "end": 50.09,
+   "ligne": 16,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "neuf.",
+   "start": 50.13,
+   "end": 50.332,
+   "ligne": 16,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "C'est",
+   "start": 50.795,
+   "end": 50.957,
+   "ligne": 17,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "le",
+   "start": 50.957,
+   "end": 51.018,
+   "ligne": 17,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "chat,",
+   "start": 51.139,
+   "end": 51.362,
+   "ligne": 17,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "dit-elle.",
+   "start": 51.662,
+   "end": 52.107,
+   "ligne": 17,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "Madame",
+   "start": 52.528,
+   "end": 52.889,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "Morel",
+   "start": 52.929,
+   "end": 53.25,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "n'a",
+   "start": 53.35,
+   "end": 53.451,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "pas",
+   "start": 53.531,
+   "end": 53.651,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": true
+  },
+  {
+   "text": "de",
+   "start": 53.671,
+   "end": 53.731,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": true
+  },
+  {
+   "text": "chat.",
+   "start": 53.832,
+   "end": 54.012,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": true
+  },
+  {
+   "text": "Elle",
+   "start": 54.312,
+   "end": 54.452,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "n'en",
+   "start": 54.472,
+   "end": 54.633,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "a",
+   "start": 54.673,
+   "end": 54.693,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "jamais",
+   "start": 54.813,
+   "end": 55.154,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "eu.",
+   "start": 55.214,
+   "end": 55.275,
+   "ligne": 18,
+   "bloc": "le poignet",
+   "fort": false
+  },
+  {
+   "text": "Quelqu'un",
+   "start": 55.544,
+   "end": 55.946,
+   "ligne": 19,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "doit",
+   "start": 55.986,
+   "end": 56.126,
+   "ligne": 19,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "descendre.",
+   "start": 56.166,
+   "end": 56.648,
+   "ligne": 19,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Toi,",
+   "start": 56.989,
+   "end": 57.15,
+   "ligne": 19,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "ou",
+   "start": 57.45,
+   "end": 57.49,
+   "ligne": 19,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "elle",
+   "start": 57.57,
+   "end": 57.731,
+   "ligne": 19,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "?",
+   "start": 57.731,
+   "end": 57.931,
+   "ligne": 19,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Descendre,",
+   "start": 58.052,
+   "end": 58.635,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": true
+  },
+  {
+   "text": "c'est",
+   "start": 58.736,
+   "end": 58.897,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "y",
+   "start": 58.957,
+   "end": 58.977,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "aller",
+   "start": 59.018,
+   "end": 59.199,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "toi-même,",
+   "start": 59.239,
+   "end": 59.682,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "avec",
+   "start": 60.004,
+   "end": 60.205,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "ce",
+   "start": 60.266,
+   "end": 60.326,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "qui",
+   "start": 60.386,
+   "end": 60.487,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "renifle.",
+   "start": 60.548,
+   "end": 61.01,
+   "ligne": 20,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Envoyer,",
+   "start": 61.351,
+   "end": 61.875,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": true
+  },
+  {
+   "text": "c'est",
+   "start": 62.175,
+   "end": 62.336,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "confier",
+   "start": 62.356,
+   "end": 62.699,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "toute",
+   "start": 62.799,
+   "end": 63.021,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "votre",
+   "start": 63.061,
+   "end": 63.282,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "eau",
+   "start": 63.302,
+   "end": 63.383,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "à",
+   "start": 63.423,
+   "end": 63.443,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "une",
+   "start": 63.483,
+   "end": 63.604,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "femme",
+   "start": 63.644,
+   "end": 63.906,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "qui",
+   "start": 63.946,
+   "end": 64.047,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "ment.",
+   "start": 64.168,
+   "end": 64.349,
+   "ligne": 21,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Écris",
+   "start": 64.629,
+   "end": 64.97,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "ton",
+   "start": 65.01,
+   "end": 65.15,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "choix",
+   "start": 65.25,
+   "end": 65.511,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "en",
+   "start": 65.551,
+   "end": 65.611,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "commentaire.",
+   "start": 65.651,
+   "end": 66.272,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "La",
+   "start": 66.572,
+   "end": 66.652,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "majorité",
+   "start": 66.732,
+   "end": 67.293,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "écrit",
+   "start": 67.373,
+   "end": 67.653,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "l'épisode",
+   "start": 67.673,
+   "end": 68.174,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "trois.",
+   "start": 68.254,
+   "end": 68.535,
+   "ligne": 22,
+   "bloc": "vote",
+   "fort": false
+  }
+ ]
+}

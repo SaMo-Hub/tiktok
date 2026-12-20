@@ -1,0 +1,27 @@
+{
+  "titre": "Dans ce monde, à 13 ans, ta voix prend une couleur. (partie 1)",
+  "texte_tiktok": "Dans ce monde, à 13 ans, ta voix prend une couleur 🔵🔴 Bleue si tu es gentil, rouge si tu es méchant… et la mienne est sortie grise. Toi, ta voix serait de quelle couleur ? (partie 2 bientôt)\n\n#roblox #robloxstory #danscemonde #histoire #partie1",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 39.6
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/src/t3/CouleurP1.tsx (Three.js, style cubique fait maison), voix episodes/b03b-voix-couleur-p1, 23/11/2026",
+  "publication": {
+    "buffer_post": "6b053938b34a1444db92afef",
+    "prevue": "2026-11-24T18:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-ce-monde/2026-11-24-voix-couleur-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795504436/tiktok/dans-ce-monde/2026-11-24-voix-couleur-p1.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-24T17:06:27.331Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7711784821080460577"
+  },
+  "statut": "publiée"
+}

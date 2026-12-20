@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, il y a une montagne de cadeaux. Et chaque année, elle grossit.",
+  "debut": 0.25,
+  "fin": 3.107
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Chacun a le droit d'en ouvrir un par jour.",
+  "debut": 3.487,
+  "fin": 4.818
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le boulanger a eu un four en or. Le maire, un deuxième château. Maman, sa quarante-septième plancha.",
+  "debut": 5.198,
+  "fin": 9.59
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Mais tout au fond, il y a un cadeau spécial. Celui qui le trouve fait un vœu. N'importe lequel.",
+  "debut": 9.97,
+  "fin": 13.733
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Douze ans de cadeaux. Trois mille gommes. Un pull taille XXXL. Et un caillou. Je l'ai appelé Kevin.",
+  "debut": 14.113,
+  "fin": 19.847
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Cette année, la montagne a avalé la rue de la boulangerie. Le mois prochain, ce sera notre maison.",
+  "debut": 20.227,
+  "fin": 23.851
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Le maire a dit : pas de panique. Et il a acheté douze pelleteuses. Pour trouver le cadeau spécial avant tout le monde.",
+  "debut": 24.231,
+  "fin": 28.891
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Alors papi a mis son bonnet. Il a pris une lampe. Et il a dit : « Suis-moi. »",
+  "debut": 29.371,
+  "fin": 32.509
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Papi connaissait un passage. Un trou minuscule, derrière le sapin de la place. Comme s'il l'avait déjà pris.",
+  "debut": 32.889,
+  "fin": 37.463
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Dedans, il faisait chaud. Ça sentait le papier cadeau et la mandarine.",
+  "debut": 37.943,
+  "fin": 41.176
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Plus on descendait, plus les cadeaux étaient vieux. Mille neuf cent quatre-vingt-dix. Mille neuf cent soixante. Mille neuf cent trente.",
+  "debut": 41.556,
+  "fin": 46.947
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Au-dessus de nous, on entendait les pelleteuses du maire. De plus en plus près.",
+  "debut": 47.327,
+  "fin": 50.414
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Et puis, tout au fond, une petite boîte brillait.",
+  "debut": 50.794,
+  "fin": 52.608
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Dessus, il y avait une liste. Tous les vœux d'avant.",
+  "debut": 52.988,
+  "fin": 55.006
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Mille neuf cent cinquante et un : « Plus de cadeaux. » Mille neuf cent quatre-vingt-huit : « Encore plus de cadeaux. »",
+  "debut": 55.486,
+  "fin": 59.24
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Deux mille dix-neuf, signé le maire : « Une infinité de cadeaux. »",
+  "debut": 59.62,
+  "fin": 61.782
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "La montagne, c'était nous. Chaque gagnant l'avait fait grandir.",
+  "debut": 62.162,
+  "fin": 64.674
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Tout en haut de la liste, le tout premier vœu. Mille neuf cent vingt-quatre. Pas de nom. Juste une petite étoile dessinée. Et le vœu avait été effacé.",
+  "debut": 65.054,
+  "fin": 71.034
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "J'ai su tout de suite quoi souhaiter. Un seul cadeau par personne. Celui dont il a vraiment besoin.",
+  "debut": 71.614,
+  "fin": 75.784
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Mais au-dessus de nous, le plafond s'est ouvert.",
+  "debut": 76.364,
+  "fin": 77.879
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Le maire a sauté dans le trou. Il a attrapé la boîte. Moi aussi.",
+  "debut": 78.359,
+  "fin": 81.382
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Sur le couvercle, une nouvelle ligne est apparue.",
+  "debut": 81.762,
+  "fin": 83.654
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "« Un seul vœu. Celui qui parle en premier. »",
+  "debut": 84.034,
+  "fin": 85.804
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Le maire m'a regardé. Je l'ai regardé.",
+  "debut": 86.184,
+  "fin": 87.838
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Et on a ouvert la bouche. En même temps.",
+  "debut": 88.518,
+  "fin": 90.02
+ }
+]

@@ -1,0 +1,368 @@
+{
+ "tonalite": "mi mineur",
+ "tempo": 108,
+ "graine": 91,
+ "sous_voix_lu": 20,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 4.389,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 4.389,
+   "fin_s": 13.398,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 13.398,
+   "fin_s": 25.74,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 25.74,
+   "fin_s": 46.327,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 46.327,
+   "fin_s": 54.019,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 54.019,
+   "fin_s": 60.63,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 60.63,
+   "fin_s": 63.816,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 63.816,
+   "fin_s": 65.703,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 3.117,
+   "type": "stab"
+  },
+  {
+   "t_s": 47.982,
+   "type": "stab"
+  },
+  {
+   "t_s": 63.816,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 1.915,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 3.117,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 3.167,
+   "type": "ding"
+  },
+  {
+   "t_s": 4.456,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 6.664,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 8.287,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 8.708,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 9.149,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 9.931,
+   "type": "tampon"
+  },
+  {
+   "t_s": 11.344,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.6,
+   "gain_db": -14
+  },
+  {
+   "t_s": 12.271,
+   "type": "ding",
+   "gain_db": -4
+  },
+  {
+   "t_s": 13.418,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 13.698,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 14.048,
+   "type": "ding",
+   "gain_db": -4
+  },
+  {
+   "t_s": 14.248,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 15.926,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 17.719,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 19.805,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 20.207,
+   "type": "tictac",
+   "duree_s": 1.3,
+   "gain_db": -4
+  },
+  {
+   "t_s": 24.291,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 24.691,
+   "type": "pop"
+  },
+  {
+   "t_s": 25.76,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 26.04,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 26.39,
+   "type": "ding",
+   "gain_db": -4
+  },
+  {
+   "t_s": 26.59,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 29.19,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 29.723,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 31.187,
+   "type": "boing",
+   "gain_db": -8
+  },
+  {
+   "t_s": 33.235,
+   "type": "ding",
+   "gain_db": -6
+  },
+  {
+   "t_s": 34.01,
+   "type": "clic"
+  },
+  {
+   "t_s": 35.674,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 35.841,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 36.007,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 36.658,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 37.87,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 38.15,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 38.5,
+   "type": "ding",
+   "gain_db": -4
+  },
+  {
+   "t_s": 38.7,
+   "type": "pop",
+   "gain_db": -4
+  },
+  {
+   "t_s": 40.1,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 41.221,
+   "type": "bip",
+   "duree_s": 0.25,
+   "gain_db": -8
+  },
+  {
+   "t_s": 41.271,
+   "type": "tampon"
+  },
+  {
+   "t_s": 43.282,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 43.382,
+   "type": "boing",
+   "gain_db": -6
+  },
+  {
+   "t_s": 45.332,
+   "type": "pop"
+  },
+  {
+   "t_s": 46.377,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 47.982,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 49.235,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -4
+  },
+  {
+   "t_s": 49.544,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -4
+  },
+  {
+   "t_s": 49.852,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -4
+  },
+  {
+   "t_s": 50.16,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -4
+  },
+  {
+   "t_s": 51.022,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 52.485,
+   "type": "boing",
+   "gain_db": -4
+  },
+  {
+   "t_s": 54.983,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 57.343,
+   "type": "tampon",
+   "gain_db": -6
+  },
+  {
+   "t_s": 59.077,
+   "type": "clic"
+  },
+  {
+   "t_s": 59.518,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 60.697,
+   "type": "pop"
+  },
+  {
+   "t_s": 62.991,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 63.846,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 64.066,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -6
+  }
+ ]
+}

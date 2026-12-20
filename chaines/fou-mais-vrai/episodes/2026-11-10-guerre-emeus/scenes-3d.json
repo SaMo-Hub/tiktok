@@ -1,0 +1,140 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "promesse",
+  "line": 1
+ },
+ {
+  "id": "voler",
+  "line": 1,
+  "word": "eux"
+ },
+ {
+  "id": "ferme",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "vingtmille",
+  "line": 3
+ },
+ {
+  "id": "mangent",
+  "line": 3,
+  "word": "champs"
+ },
+ {
+  "id": "clotures",
+  "line": 4,
+  "word": "défoncent"
+ },
+ {
+  "id": "ministre",
+  "line": 5,
+  "transition": "fade"
+ },
+ {
+  "id": "oui",
+  "line": 6
+ },
+ {
+  "id": "major",
+  "line": 7,
+  "transition": "fade"
+ },
+ {
+  "id": "jour1",
+  "line": 8,
+  "transition": "fade"
+ },
+ {
+  "id": "jour3",
+  "line": 9,
+  "transition": "fade"
+ },
+ {
+  "id": "tire",
+  "line": 10
+ },
+ {
+  "id": "enraye",
+  "line": 10,
+  "word": "douzaine"
+ },
+ {
+  "id": "camion",
+  "line": 11
+ },
+ {
+  "id": "course",
+  "line": 12
+ },
+ {
+  "id": "secoue",
+  "line": 13
+ },
+ {
+  "id": "enfait",
+  "line": 14,
+  "transition": "whip"
+ },
+ {
+  "id": "billes",
+  "line": 15,
+  "transition": "whip"
+ },
+ {
+  "id": "rapport",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "char",
+  "line": 16,
+  "word": "encaissent",
+  "transition": "whip"
+ },
+ {
+  "id": "retraite",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "senat",
+  "line": 18,
+  "transition": "fade"
+ },
+ {
+  "id": "journal",
+  "line": 18,
+  "word": "ministre",
+  "transition": "whip"
+ },
+ {
+  "id": "retour",
+  "line": 19,
+  "transition": "fade"
+ },
+ {
+  "id": "bonne",
+  "line": 20
+ },
+ {
+  "id": "mauvaise",
+  "line": 21,
+  "transition": "whip"
+ },
+ {
+  "id": "lettres",
+  "line": 22,
+  "transition": "fade"
+ },
+ {
+  "id": "fin",
+  "line": 23,
+  "transition": "fade"
+ }
+]

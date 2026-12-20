@@ -1,0 +1,1 @@
+(()=>{const __P=()=>new Proxy(function(){},{get:(t,k)=>k===Symbol.toPrimitive?()=>0:__P(),apply:()=>__P(),construct:()=>__P(),set:()=>true});globalThis.document=__P();globalThis.window=globalThis;globalThis.self=globalThis;})();

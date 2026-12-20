@@ -1,0 +1,26 @@
+{
+  "titre": "Et si tu pouvais échanger ton corps avec n'importe qui pour une journée ?",
+  "texte_tiktok": "Une poignée de main et tu vis 24 h dans le corps de ton patron ou d'une star… jusqu'au jour où l'autre refuse de te rendre le tien 🤝 Avec qui tu échangerais ?\n\n#etsitoi #etsi #superpouvoir #echangedecorps #stickman #animation #pourtoi\n\nMusique : « Hidden Agenda » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Rémy (l'inconnu dans ton corps)",
+  "duree_s": 62.8,
+  "couverture": {
+    "image_s": 4.4,
+    "texte": "Il ne veut plus te le rendre."
+  },
+  "etiquette_ia": false,
+  "musique": "Hidden Agenda — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae837ff76279ec7eb9b14ff",
+    "prevue": "2026-11-03T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-02-echanger-ton-corps",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793603581/tiktok/et-si-toi/2026-11-02-echanger-ton-corps.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-03T18:05:39.987Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7704007511250160928"
+  },
+  "pret_a_publier": true
+}

@@ -1,0 +1,2054 @@
+[
+ {
+  "text": "Le",
+  "start": 0.26,
+  "end": 0.32,
+  "line": 0
+ },
+ {
+  "text": "canonnier",
+  "start": 0.4,
+  "end": 0.78,
+  "line": 0
+ },
+ {
+  "text": "glisse",
+  "start": 0.8,
+  "end": 1.04,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 1.08,
+  "end": 1.14,
+  "line": 0
+ },
+ {
+  "text": "boulet",
+  "start": 1.16,
+  "end": 1.4,
+  "line": 0
+ },
+ {
+  "text": "dans",
+  "start": 1.42,
+  "end": 1.54,
+  "line": 0
+ },
+ {
+  "text": "son",
+  "start": 1.58,
+  "end": 1.68,
+  "line": 0
+ },
+ {
+  "text": "canon…",
+  "start": 1.74,
+  "end": 2.1,
+  "line": 0
+ },
+ {
+  "text": "et",
+  "start": 2.36,
+  "end": 2.42,
+  "line": 0
+ },
+ {
+  "text": "le",
+  "start": 2.44,
+  "end": 2.501,
+  "line": 0
+ },
+ {
+  "text": "capitaine",
+  "start": 2.541,
+  "end": 3.001,
+  "line": 0
+ },
+ {
+  "text": "pirate",
+  "start": 3.041,
+  "end": 3.361,
+  "line": 0
+ },
+ {
+  "text": "lui",
+  "start": 3.401,
+  "end": 3.481,
+  "line": 0
+ },
+ {
+  "text": "hurle :",
+  "start": 3.521,
+  "end": 3.761,
+  "line": 0
+ },
+ {
+  "text": "« Surtout,",
+  "start": 4.001,
+  "end": 4.361,
+  "line": 0
+ },
+ {
+  "text": "tu",
+  "start": 4.701,
+  "end": 4.781,
+  "line": 0
+ },
+ {
+  "text": "ne",
+  "start": 4.841,
+  "end": 4.901,
+  "line": 0
+ },
+ {
+  "text": "le",
+  "start": 4.921,
+  "end": 4.981,
+  "line": 0
+ },
+ {
+  "text": "coules",
+  "start": 5.041,
+  "end": 5.261,
+  "line": 0
+ },
+ {
+  "text": "pas ! »",
+  "start": 5.281,
+  "end": 5.441,
+  "line": 0
+ },
+ {
+  "text": "Parce",
+  "start": 5.841,
+  "end": 6.101,
+  "line": 1
+ },
+ {
+  "text": "qu'un",
+  "start": 6.101,
+  "end": 6.261,
+  "line": 1
+ },
+ {
+  "text": "pirate",
+  "start": 6.281,
+  "end": 6.602,
+  "line": 1
+ },
+ {
+  "text": "ne",
+  "start": 6.662,
+  "end": 6.722,
+  "line": 1
+ },
+ {
+  "text": "veut",
+  "start": 6.762,
+  "end": 6.902,
+  "line": 1
+ },
+ {
+  "text": "pas",
+  "start": 6.922,
+  "end": 7.042,
+  "line": 1
+ },
+ {
+  "text": "couler",
+  "start": 7.082,
+  "end": 7.302,
+  "line": 1
+ },
+ {
+  "text": "le",
+  "start": 7.322,
+  "end": 7.382,
+  "line": 1
+ },
+ {
+  "text": "navire",
+  "start": 7.422,
+  "end": 7.682,
+  "line": 1
+ },
+ {
+  "text": "d'en",
+  "start": 7.722,
+  "end": 7.842,
+  "line": 1
+ },
+ {
+  "text": "face :",
+  "start": 7.882,
+  "end": 8.262,
+  "line": 1
+ },
+ {
+  "text": "il",
+  "start": 8.462,
+  "end": 8.542,
+  "line": 1
+ },
+ {
+  "text": "veut",
+  "start": 8.582,
+  "end": 8.722,
+  "line": 1
+ },
+ {
+  "text": "tout",
+  "start": 8.762,
+  "end": 8.882,
+  "line": 1
+ },
+ {
+  "text": "ce",
+  "start": 8.922,
+  "end": 9.002,
+  "line": 1
+ },
+ {
+  "text": "qu'il",
+  "start": 9.042,
+  "end": 9.222,
+  "line": 1
+ },
+ {
+  "text": "y",
+  "start": 9.262,
+  "end": 9.282,
+  "line": 1
+ },
+ {
+  "text": "a",
+  "start": 9.322,
+  "end": 9.342,
+  "line": 1
+ },
+ {
+  "text": "dedans.",
+  "start": 9.422,
+  "end": 9.702,
+  "line": 1
+ },
+ {
+  "text": "Alors",
+  "start": 10.102,
+  "end": 10.362,
+  "line": 2
+ },
+ {
+  "text": "le",
+  "start": 10.383,
+  "end": 10.443,
+  "line": 2
+ },
+ {
+  "text": "canonnier",
+  "start": 10.503,
+  "end": 10.923,
+  "line": 2
+ },
+ {
+  "text": "a",
+  "start": 10.943,
+  "end": 10.963,
+  "line": 2
+ },
+ {
+  "text": "toute",
+  "start": 11.063,
+  "end": 11.263,
+  "line": 2
+ },
+ {
+  "text": "une",
+  "start": 11.303,
+  "end": 11.423,
+  "line": 2
+ },
+ {
+  "text": "gamme",
+  "start": 11.443,
+  "end": 11.663,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 11.683,
+  "end": 11.743,
+  "line": 2
+ },
+ {
+  "text": "boulets.",
+  "start": 11.803,
+  "end": 12.103,
+  "line": 2
+ },
+ {
+  "text": "Niveau 1 :",
+  "start": 12.453,
+  "end": 12.833,
+  "line": 2
+ },
+ {
+  "text": "le",
+  "start": 13.073,
+  "end": 13.133,
+  "line": 2
+ },
+ {
+  "text": "boulet",
+  "start": 13.193,
+  "end": 13.433,
+  "line": 2
+ },
+ {
+  "text": "plein.",
+  "start": 13.453,
+  "end": 13.653,
+  "line": 2
+ },
+ {
+  "text": "Une",
+  "start": 14.053,
+  "end": 14.173,
+  "line": 3
+ },
+ {
+  "text": "grosse",
+  "start": 14.193,
+  "end": 14.493,
+  "line": 3
+ },
+ {
+  "text": "boule",
+  "start": 14.513,
+  "end": 14.673,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 14.713,
+  "end": 14.753,
+  "line": 3
+ },
+ {
+  "text": "fer,",
+  "start": 14.853,
+  "end": 15.093,
+  "line": 3
+ },
+ {
+  "text": "qui",
+  "start": 15.393,
+  "end": 15.493,
+  "line": 3
+ },
+ {
+  "text": "donne",
+  "start": 15.553,
+  "end": 15.733,
+  "line": 3
+ },
+ {
+  "text": "même",
+  "start": 15.793,
+  "end": 15.973,
+  "line": 3
+ },
+ {
+  "text": "son",
+  "start": 16.013,
+  "end": 16.133,
+  "line": 3
+ },
+ {
+  "text": "nom",
+  "start": 16.173,
+  "end": 16.273,
+  "line": 3
+ },
+ {
+  "text": "au",
+  "start": 16.313,
+  "end": 16.373,
+  "line": 3
+ },
+ {
+  "text": "canon :",
+  "start": 16.413,
+  "end": 16.753,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 17.013,
+  "end": 17.113,
+  "line": 3
+ },
+ {
+  "text": "canon",
+  "start": 17.133,
+  "end": 17.413,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 17.493,
+  "end": 17.553,
+  "line": 3
+ },
+ {
+  "text": "12",
+  "start": 17.633,
+  "end": 17.833,
+  "line": 3
+ },
+ {
+  "text": "tire",
+  "start": 17.853,
+  "end": 18.033,
+  "line": 3
+ },
+ {
+  "text": "des",
+  "start": 18.073,
+  "end": 18.173,
+  "line": 3
+ },
+ {
+  "text": "boulets",
+  "start": 18.193,
+  "end": 18.434,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 18.434,
+  "end": 18.474,
+  "line": 3
+ },
+ {
+  "text": "12",
+  "start": 18.554,
+  "end": 18.754,
+  "line": 3
+ },
+ {
+  "text": "livres.",
+  "start": 18.774,
+  "end": 19.074,
+  "line": 3
+ },
+ {
+  "text": "Il",
+  "start": 19.474,
+  "end": 19.554,
+  "line": 4
+ },
+ {
+  "text": "défonce",
+  "start": 19.614,
+  "end": 20.034,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 20.074,
+  "end": 20.134,
+  "line": 4
+ },
+ {
+  "text": "coque…",
+  "start": 20.214,
+  "end": 20.494,
+  "line": 4
+ },
+ {
+  "text": "mais",
+  "start": 20.694,
+  "end": 20.834,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 20.854,
+  "end": 20.914,
+  "line": 4
+ },
+ {
+  "text": "trou",
+  "start": 20.954,
+  "end": 21.094,
+  "line": 4
+ },
+ {
+  "text": "sous",
+  "start": 21.174,
+  "end": 21.294,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 21.294,
+  "end": 21.354,
+  "line": 4
+ },
+ {
+  "text": "ligne",
+  "start": 21.394,
+  "end": 21.574,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 21.614,
+  "end": 21.674,
+  "line": 4
+ },
+ {
+  "text": "flottaison,",
+  "start": 21.734,
+  "end": 22.254,
+  "line": 4
+ },
+ {
+  "text": "et",
+  "start": 22.575,
+  "end": 22.655,
+  "line": 4
+ },
+ {
+  "text": "le",
+  "start": 22.675,
+  "end": 22.735,
+  "line": 4
+ },
+ {
+  "text": "butin",
+  "start": 22.775,
+  "end": 23.035,
+  "line": 4
+ },
+ {
+  "text": "part",
+  "start": 23.095,
+  "end": 23.255,
+  "line": 4
+ },
+ {
+  "text": "au",
+  "start": 23.275,
+  "end": 23.315,
+  "line": 4
+ },
+ {
+  "text": "fond.",
+  "start": 23.355,
+  "end": 23.555,
+  "line": 4
+ },
+ {
+  "text": "Niveau 2 :",
+  "start": 23.955,
+  "end": 24.435,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 24.635,
+  "end": 24.715,
+  "line": 5
+ },
+ {
+  "text": "boulet",
+  "start": 24.775,
+  "end": 24.995,
+  "line": 5
+ },
+ {
+  "text": "ramé.",
+  "start": 25.015,
+  "end": 25.215,
+  "line": 5
+ },
+ {
+  "text": "Deux",
+  "start": 25.565,
+  "end": 25.725,
+  "line": 5
+ },
+ {
+  "text": "demi-boulets",
+  "start": 25.725,
+  "end": 26.185,
+  "line": 5
+ },
+ {
+  "text": "reliés",
+  "start": 26.225,
+  "end": 26.485,
+  "line": 5
+ },
+ {
+  "text": "par",
+  "start": 26.505,
+  "end": 26.625,
+  "line": 5
+ },
+ {
+  "text": "une",
+  "start": 26.665,
+  "end": 26.765,
+  "line": 5
+ },
+ {
+  "text": "barre",
+  "start": 26.785,
+  "end": 26.965,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 26.985,
+  "end": 27.045,
+  "line": 5
+ },
+ {
+  "text": "fer,",
+  "start": 27.145,
+  "end": 27.385,
+  "line": 5
+ },
+ {
+  "text": "qui",
+  "start": 27.685,
+  "end": 27.785,
+  "line": 5
+ },
+ {
+  "text": "tournoient",
+  "start": 27.845,
+  "end": 28.225,
+  "line": 5
+ },
+ {
+  "text": "en",
+  "start": 28.245,
+  "end": 28.305,
+  "line": 5
+ },
+ {
+  "text": "l'air.",
+  "start": 28.325,
+  "end": 28.565,
+  "line": 5
+ },
+ {
+  "text": "Niveau 3 :",
+  "start": 28.965,
+  "end": 29.546,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 29.746,
+  "end": 29.806,
+  "line": 6
+ },
+ {
+  "text": "boulet",
+  "start": 29.866,
+  "end": 30.106,
+  "line": 6
+ },
+ {
+  "text": "enchaîné.",
+  "start": 30.126,
+  "end": 30.486,
+  "line": 6
+ },
+ {
+  "text": "Cette",
+  "start": 30.836,
+  "end": 31.016,
+  "line": 6
+ },
+ {
+  "text": "fois,",
+  "start": 31.036,
+  "end": 31.256,
+  "line": 6
+ },
+ {
+  "text": "une",
+  "start": 31.576,
+  "end": 31.696,
+  "line": 6
+ },
+ {
+  "text": "chaîne",
+  "start": 31.736,
+  "end": 31.936,
+  "line": 6
+ },
+ {
+  "text": "se",
+  "start": 31.976,
+  "end": 32.036,
+  "line": 6
+ },
+ {
+  "text": "déploie,",
+  "start": 32.076,
+  "end": 32.456,
+  "line": 6
+ },
+ {
+  "text": "et",
+  "start": 32.756,
+  "end": 32.836,
+  "line": 6
+ },
+ {
+  "text": "coupe",
+  "start": 32.856,
+  "end": 33.076,
+  "line": 6
+ },
+ {
+  "text": "les",
+  "start": 33.096,
+  "end": 33.176,
+  "line": 6
+ },
+ {
+  "text": "cordages,",
+  "start": 33.196,
+  "end": 33.757,
+  "line": 6
+ },
+ {
+  "text": "les",
+  "start": 34.097,
+  "end": 34.217,
+  "line": 6
+ },
+ {
+  "text": "voiles,",
+  "start": 34.237,
+  "end": 34.557,
+  "line": 6
+ },
+ {
+  "text": "parfois",
+  "start": 34.817,
+  "end": 35.157,
+  "line": 6
+ },
+ {
+  "text": "même",
+  "start": 35.197,
+  "end": 35.337,
+  "line": 6
+ },
+ {
+  "text": "un",
+  "start": 35.377,
+  "end": 35.437,
+  "line": 6
+ },
+ {
+  "text": "mât.",
+  "start": 35.457,
+  "end": 35.617,
+  "line": 6
+ },
+ {
+  "text": "Sans",
+  "start": 36.017,
+  "end": 36.177,
+  "line": 7
+ },
+ {
+  "text": "voiles,",
+  "start": 36.197,
+  "end": 36.517,
+  "line": 7
+ },
+ {
+  "text": "le",
+  "start": 36.817,
+  "end": 36.877,
+  "line": 7
+ },
+ {
+  "text": "navire",
+  "start": 36.937,
+  "end": 37.198,
+  "line": 7
+ },
+ {
+  "text": "ne",
+  "start": 37.238,
+  "end": 37.298,
+  "line": 7
+ },
+ {
+  "text": "peut",
+  "start": 37.358,
+  "end": 37.498,
+  "line": 7
+ },
+ {
+  "text": "plus",
+  "start": 37.518,
+  "end": 37.658,
+  "line": 7
+ },
+ {
+  "text": "s'enfuir.",
+  "start": 37.698,
+  "end": 38.158,
+  "line": 7
+ },
+ {
+  "text": "Seul",
+  "start": 38.508,
+  "end": 38.668,
+  "line": 7
+ },
+ {
+  "text": "défaut :",
+  "start": 38.728,
+  "end": 39.108,
+  "line": 7
+ },
+ {
+  "text": "ça",
+  "start": 39.388,
+  "end": 39.468,
+  "line": 7
+ },
+ {
+  "text": "tourne",
+  "start": 39.548,
+  "end": 39.748,
+  "line": 7
+ },
+ {
+  "text": "tellement",
+  "start": 39.808,
+  "end": 40.088,
+  "line": 7
+ },
+ {
+  "text": "qu'il",
+  "start": 40.128,
+  "end": 40.268,
+  "line": 7
+ },
+ {
+  "text": "faut",
+  "start": 40.328,
+  "end": 40.468,
+  "line": 7
+ },
+ {
+  "text": "tirer",
+  "start": 40.508,
+  "end": 40.748,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 40.768,
+  "end": 40.828,
+  "line": 7
+ },
+ {
+  "text": "près.",
+  "start": 40.888,
+  "end": 41.108,
+  "line": 7
+ },
+ {
+  "text": "Niveau 4 :",
+  "start": 41.508,
+  "end": 42.148,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 42.328,
+  "end": 42.388,
+  "line": 8
+ },
+ {
+  "text": "mitraille.",
+  "start": 42.448,
+  "end": 42.908,
+  "line": 8
+ },
+ {
+  "text": "Des",
+  "start": 43.258,
+  "end": 43.378,
+  "line": 8
+ },
+ {
+  "text": "balles",
+  "start": 43.398,
+  "end": 43.618,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 43.638,
+  "end": 43.678,
+  "line": 8
+ },
+ {
+  "text": "fer",
+  "start": 43.738,
+  "end": 43.898,
+  "line": 8
+ },
+ {
+  "text": "serrées",
+  "start": 43.978,
+  "end": 44.258,
+  "line": 8
+ },
+ {
+  "text": "dans",
+  "start": 44.258,
+  "end": 44.378,
+  "line": 8
+ },
+ {
+  "text": "un",
+  "start": 44.398,
+  "end": 44.478,
+  "line": 8
+ },
+ {
+  "text": "sac",
+  "start": 44.539,
+  "end": 44.699,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 44.759,
+  "end": 44.819,
+  "line": 8
+ },
+ {
+  "text": "toile,",
+  "start": 44.879,
+  "end": 45.179,
+  "line": 8
+ },
+ {
+  "text": "comme",
+  "start": 45.499,
+  "end": 45.659,
+  "line": 8
+ },
+ {
+  "text": "une",
+  "start": 45.679,
+  "end": 45.779,
+  "line": 8
+ },
+ {
+  "text": "grappe",
+  "start": 45.799,
+  "end": 46.059,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 46.079,
+  "end": 46.139,
+  "line": 8
+ },
+ {
+  "text": "raisin,",
+  "start": 46.179,
+  "end": 46.479,
+  "line": 8
+ },
+ {
+  "text": "qui",
+  "start": 46.779,
+  "end": 46.879,
+  "line": 8
+ },
+ {
+  "text": "éclate",
+  "start": 46.959,
+  "end": 47.279,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 47.319,
+  "end": 47.339,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 47.379,
+  "end": 47.439,
+  "line": 8
+ },
+ {
+  "text": "sortie",
+  "start": 47.499,
+  "end": 47.819,
+  "line": 8
+ },
+ {
+  "text": "du",
+  "start": 47.819,
+  "end": 47.879,
+  "line": 8
+ },
+ {
+  "text": "canon.",
+  "start": 47.939,
+  "end": 48.259,
+  "line": 8
+ },
+ {
+  "text": "Cette",
+  "start": 48.659,
+  "end": 48.839,
+  "line": 9
+ },
+ {
+  "text": "fois,",
+  "start": 48.879,
+  "end": 49.079,
+  "line": 9
+ },
+ {
+  "text": "la",
+  "start": 49.379,
+  "end": 49.459,
+  "line": 9
+ },
+ {
+  "text": "cible,",
+  "start": 49.579,
+  "end": 49.819,
+  "line": 9
+ },
+ {
+  "text": "c'est",
+  "start": 50.139,
+  "end": 50.259,
+  "line": 9
+ },
+ {
+  "text": "l'équipage",
+  "start": 50.259,
+  "end": 50.719,
+  "line": 9
+ },
+ {
+  "text": "sur",
+  "start": 50.759,
+  "end": 50.859,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 50.899,
+  "end": 50.959,
+  "line": 9
+ },
+ {
+  "text": "pont.",
+  "start": 51.019,
+  "end": 51.179,
+  "line": 9
+ },
+ {
+  "text": "Et",
+  "start": 51.579,
+  "end": 51.659,
+  "line": 10
+ },
+ {
+  "text": "quand",
+  "start": 51.699,
+  "end": 51.839,
+  "line": 10
+ },
+ {
+  "text": "les",
+  "start": 51.859,
+  "end": 51.959,
+  "line": 10
+ },
+ {
+  "text": "balles",
+  "start": 51.959,
+  "end": 52.16,
+  "line": 10
+ },
+ {
+  "text": "manquent,",
+  "start": 52.18,
+  "end": 52.52,
+  "line": 10
+ },
+ {
+  "text": "on",
+  "start": 52.68,
+  "end": 52.74,
+  "line": 10
+ },
+ {
+  "text": "bourre",
+  "start": 52.78,
+  "end": 52.96,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 52.96,
+  "end": 53.02,
+  "line": 10
+ },
+ {
+  "text": "canon",
+  "start": 53.06,
+  "end": 53.32,
+  "line": 10
+ },
+ {
+  "text": "avec",
+  "start": 53.38,
+  "end": 53.54,
+  "line": 10
+ },
+ {
+  "text": "ce",
+  "start": 53.58,
+  "end": 53.66,
+  "line": 10
+ },
+ {
+  "text": "qu'on",
+  "start": 53.7,
+  "end": 53.84,
+  "line": 10
+ },
+ {
+  "text": "trouve :",
+  "start": 53.88,
+  "end": 54.2,
+  "line": 10
+ },
+ {
+  "text": "des",
+  "start": 54.36,
+  "end": 54.5,
+  "line": 10
+ },
+ {
+  "text": "clous,",
+  "start": 54.52,
+  "end": 54.76,
+  "line": 10
+ },
+ {
+  "text": "du",
+  "start": 55.04,
+  "end": 55.12,
+  "line": 10
+ },
+ {
+  "text": "verre,",
+  "start": 55.2,
+  "end": 55.48,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 55.74,
+  "end": 55.8,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 55.84,
+  "end": 55.9,
+  "line": 10
+ },
+ {
+  "text": "ferraille.",
+  "start": 55.96,
+  "end": 56.36,
+  "line": 10
+ },
+ {
+  "text": "Ce",
+  "start": 56.76,
+  "end": 56.84,
+  "line": 11
+ },
+ {
+  "text": "n'est",
+  "start": 56.88,
+  "end": 57.02,
+  "line": 11
+ },
+ {
+  "text": "pas",
+  "start": 57.02,
+  "end": 57.16,
+  "line": 11
+ },
+ {
+  "text": "une",
+  "start": 57.22,
+  "end": 57.32,
+  "line": 11
+ },
+ {
+  "text": "légende :",
+  "start": 57.34,
+  "end": 57.8,
+  "line": 11
+ },
+ {
+  "text": "dans",
+  "start": 58.0,
+  "end": 58.14,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 58.18,
+  "end": 58.26,
+  "line": 11
+ },
+ {
+  "text": "canon",
+  "start": 58.28,
+  "end": 58.56,
+  "line": 11
+ },
+ {
+  "text": "du",
+  "start": 58.62,
+  "end": 58.68,
+  "line": 11
+ },
+ {
+  "text": "navire",
+  "start": 58.74,
+  "end": 59.0,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 59.02,
+  "end": 59.08,
+  "line": 11
+ },
+ {
+  "text": "Barbe",
+  "start": 59.14,
+  "end": 59.38,
+  "line": 11
+ },
+ {
+  "text": "Noire,",
+  "start": 59.42,
+  "end": 59.74,
+  "line": 11
+ },
+ {
+  "text": "les",
+  "start": 60.04,
+  "end": 60.16,
+  "line": 11
+ },
+ {
+  "text": "archéologues",
+  "start": 60.2,
+  "end": 60.68,
+  "line": 11
+ },
+ {
+  "text": "ont",
+  "start": 60.68,
+  "end": 60.76,
+  "line": 11
+ },
+ {
+  "text": "retrouvé",
+  "start": 60.78,
+  "end": 61.121,
+  "line": 11
+ },
+ {
+  "text": "un",
+  "start": 61.201,
+  "end": 61.281,
+  "line": 11
+ },
+ {
+  "text": "boulet…",
+  "start": 61.301,
+  "end": 61.581,
+  "line": 11
+ },
+ {
+  "text": "et",
+  "start": 61.841,
+  "end": 61.921,
+  "line": 11
+ },
+ {
+  "text": "trois",
+  "start": 61.961,
+  "end": 62.161,
+  "line": 11
+ },
+ {
+  "text": "boulons",
+  "start": 62.181,
+  "end": 62.441,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 62.441,
+  "end": 62.501,
+  "line": 11
+ },
+ {
+  "text": "fer",
+  "start": 62.581,
+  "end": 62.721,
+  "line": 11
+ },
+ {
+  "text": "ficelés",
+  "start": 62.761,
+  "end": 63.041,
+  "line": 11
+ },
+ {
+  "text": "ensemble.",
+  "start": 63.081,
+  "end": 63.501,
+  "line": 11
+ },
+ {
+  "text": "Niveau 5 :",
+  "start": 63.901,
+  "end": 64.501,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 64.702,
+  "end": 64.782,
+  "line": 12
+ },
+ {
+  "text": "boulet",
+  "start": 64.842,
+  "end": 65.082,
+  "line": 12
+ },
+ {
+  "text": "rouge.",
+  "start": 65.122,
+  "end": 65.402,
+  "line": 12
+ },
+ {
+  "text": "On",
+  "start": 65.752,
+  "end": 65.812,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 65.852,
+  "end": 65.912,
+  "line": 12
+ },
+ {
+  "text": "chauffe",
+  "start": 65.992,
+  "end": 66.232,
+  "line": 12
+ },
+ {
+  "text": "dans",
+  "start": 66.252,
+  "end": 66.392,
+  "line": 12
+ },
+ {
+  "text": "un",
+  "start": 66.432,
+  "end": 66.512,
+  "line": 12
+ },
+ {
+  "text": "four",
+  "start": 66.552,
+  "end": 66.712,
+  "line": 12
+ },
+ {
+  "text": "jusqu'à",
+  "start": 66.792,
+  "end": 67.072,
+  "line": 12
+ },
+ {
+  "text": "ce",
+  "start": 67.132,
+  "end": 67.212,
+  "line": 12
+ },
+ {
+  "text": "qu'il",
+  "start": 67.252,
+  "end": 67.412,
+  "line": 12
+ },
+ {
+  "text": "rougisse,",
+  "start": 67.512,
+  "end": 67.952,
+  "line": 12
+ },
+ {
+  "text": "et",
+  "start": 68.252,
+  "end": 68.332,
+  "line": 12
+ },
+ {
+  "text": "il",
+  "start": 68.352,
+  "end": 68.412,
+  "line": 12
+ },
+ {
+  "text": "met",
+  "start": 68.452,
+  "end": 68.572,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 68.592,
+  "end": 68.652,
+  "line": 12
+ },
+ {
+  "text": "feu",
+  "start": 68.732,
+  "end": 68.872,
+  "line": 12
+ },
+ {
+  "text": "à",
+  "start": 68.933,
+  "end": 68.953,
+  "line": 12
+ },
+ {
+  "text": "tout",
+  "start": 69.033,
+  "end": 69.173,
+  "line": 12
+ },
+ {
+  "text": "ce",
+  "start": 69.213,
+  "end": 69.293,
+  "line": 12
+ },
+ {
+  "text": "qui",
+  "start": 69.353,
+  "end": 69.473,
+  "line": 12
+ },
+ {
+  "text": "est",
+  "start": 69.533,
+  "end": 69.633,
+  "line": 12
+ },
+ {
+  "text": "en",
+  "start": 69.693,
+  "end": 69.753,
+  "line": 12
+ },
+ {
+  "text": "bois.",
+  "start": 69.793,
+  "end": 69.993,
+  "line": 12
+ },
+ {
+  "text": "Sauf",
+  "start": 70.393,
+  "end": 70.553,
+  "line": 13
+ },
+ {
+  "text": "qu'un",
+  "start": 70.613,
+  "end": 70.753,
+  "line": 13
+ },
+ {
+  "text": "navire,",
+  "start": 70.773,
+  "end": 71.153,
+  "line": 13
+ },
+ {
+  "text": "c'est",
+  "start": 71.493,
+  "end": 71.633,
+  "line": 13
+ },
+ {
+  "text": "du",
+  "start": 71.633,
+  "end": 71.693,
+  "line": 13
+ },
+ {
+  "text": "bois,",
+  "start": 71.753,
+  "end": 72.013,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 72.333,
+  "end": 72.413,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 72.453,
+  "end": 72.513,
+  "line": 13
+ },
+ {
+  "text": "toile…",
+  "start": 72.593,
+  "end": 72.894,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 73.054,
+  "end": 73.114,
+  "line": 13
+ },
+ {
+  "text": "des",
+  "start": 73.154,
+  "end": 73.254,
+  "line": 13
+ },
+ {
+  "text": "tonneaux",
+  "start": 73.274,
+  "end": 73.534,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 73.554,
+  "end": 73.614,
+  "line": 13
+ },
+ {
+  "text": "poudre.",
+  "start": 73.674,
+  "end": 73.954,
+  "line": 13
+ },
+ {
+  "text": "Alors",
+  "start": 74.354,
+  "end": 74.594,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 74.634,
+  "end": 74.694,
+  "line": 14
+ },
+ {
+  "text": "boulet",
+  "start": 74.734,
+  "end": 74.954,
+  "line": 14
+ },
+ {
+  "text": "rouge,",
+  "start": 74.994,
+  "end": 75.274,
+  "line": 14
+ },
+ {
+  "text": "ce",
+  "start": 75.574,
+  "end": 75.654,
+  "line": 14
+ },
+ {
+  "text": "sont",
+  "start": 75.714,
+  "end": 75.874,
+  "line": 14
+ },
+ {
+  "text": "surtout",
+  "start": 75.914,
+  "end": 76.214,
+  "line": 14
+ },
+ {
+  "text": "les",
+  "start": 76.234,
+  "end": 76.334,
+  "line": 14
+ },
+ {
+  "text": "forts",
+  "start": 76.374,
+  "end": 76.595,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 76.615,
+  "end": 76.655,
+  "line": 14
+ },
+ {
+  "text": "la",
+  "start": 76.695,
+  "end": 76.755,
+  "line": 14
+ },
+ {
+  "text": "côte",
+  "start": 76.815,
+  "end": 77.015,
+  "line": 14
+ },
+ {
+  "text": "qui",
+  "start": 77.035,
+  "end": 77.115,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 77.175,
+  "end": 77.235,
+  "line": 14
+ },
+ {
+  "text": "tirent.",
+  "start": 77.315,
+  "end": 77.635,
+  "line": 14
+ },
+ {
+  "text": "Et",
+  "start": 77.985,
+  "end": 78.045,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 78.105,
+  "end": 78.165,
+  "line": 14
+ },
+ {
+  "text": "pirate",
+  "start": 78.205,
+  "end": 78.525,
+  "line": 14
+ },
+ {
+  "text": "a",
+  "start": 78.565,
+  "end": 78.585,
+  "line": 14
+ },
+ {
+  "text": "tout",
+  "start": 78.665,
+  "end": 78.805,
+  "line": 14
+ },
+ {
+  "text": "intérêt",
+  "start": 78.885,
+  "end": 79.225,
+  "line": 14
+ },
+ {
+  "text": "à",
+  "start": 79.265,
+  "end": 79.285,
+  "line": 14
+ },
+ {
+  "text": "rester",
+  "start": 79.345,
+  "end": 79.625,
+  "line": 14
+ },
+ {
+  "text": "hors",
+  "start": 79.645,
+  "end": 79.765,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 79.765,
+  "end": 79.825,
+  "line": 14
+ },
+ {
+  "text": "portée.",
+  "start": 79.885,
+  "end": 80.245,
+  "line": 14
+ },
+ {
+  "text": "Mais",
+  "start": 80.645,
+  "end": 80.765,
+  "line": 15
+ },
+ {
+  "text": "le",
+  "start": 80.765,
+  "end": 80.825,
+  "line": 15
+ },
+ {
+  "text": "vrai",
+  "start": 80.865,
+  "end": 81.025,
+  "line": 15
+ },
+ {
+  "text": "niveau",
+  "start": 81.065,
+  "end": 81.285,
+  "line": 15
+ },
+ {
+  "text": "ultime,",
+  "start": 81.325,
+  "end": 81.705,
+  "line": 15
+ },
+ {
+  "text": "c'est",
+  "start": 82.005,
+  "end": 82.145,
+  "line": 15
+ },
+ {
+  "text": "quand",
+  "start": 82.145,
+  "end": 82.325,
+  "line": 15
+ },
+ {
+  "text": "on",
+  "start": 82.385,
+  "end": 82.445,
+  "line": 15
+ },
+ {
+  "text": "ne",
+  "start": 82.465,
+  "end": 82.525,
+  "line": 15
+ },
+ {
+  "text": "tire",
+  "start": 82.585,
+  "end": 82.765,
+  "line": 15
+ },
+ {
+  "text": "pas",
+  "start": 82.805,
+  "end": 82.945,
+  "line": 15
+ },
+ {
+  "text": "du",
+  "start": 82.965,
+  "end": 83.045,
+  "line": 15
+ },
+ {
+  "text": "tout :",
+  "start": 83.125,
+  "end": 83.305,
+  "line": 15
+ },
+ {
+  "text": "on",
+  "start": 83.485,
+  "end": 83.545,
+  "line": 15
+ },
+ {
+  "text": "hisse",
+  "start": 83.565,
+  "end": 83.765,
+  "line": 15
+ },
+ {
+  "text": "le",
+  "start": 83.785,
+  "end": 83.845,
+  "line": 15
+ },
+ {
+  "text": "drapeau",
+  "start": 83.865,
+  "end": 84.165,
+  "line": 15
+ },
+ {
+  "text": "noir.",
+  "start": 84.205,
+  "end": 84.485,
+  "line": 15
+ },
+ {
+  "text": "Et",
+  "start": 84.885,
+  "end": 84.965,
+  "line": 16
+ },
+ {
+  "text": "très",
+  "start": 85.025,
+  "end": 85.185,
+  "line": 16
+ },
+ {
+  "text": "souvent,",
+  "start": 85.225,
+  "end": 85.545,
+  "line": 16
+ },
+ {
+  "text": "le",
+  "start": 85.885,
+  "end": 85.965,
+  "line": 16
+ },
+ {
+  "text": "navire",
+  "start": 86.005,
+  "end": 86.265,
+  "line": 16
+ },
+ {
+  "text": "d'en",
+  "start": 86.285,
+  "end": 86.405,
+  "line": 16
+ },
+ {
+  "text": "face",
+  "start": 86.465,
+  "end": 86.685,
+  "line": 16
+ },
+ {
+  "text": "se",
+  "start": 86.725,
+  "end": 86.785,
+  "line": 16
+ },
+ {
+  "text": "rend",
+  "start": 86.845,
+  "end": 86.985,
+  "line": 16
+ },
+ {
+  "text": "sans",
+  "start": 87.025,
+  "end": 87.145,
+  "line": 16
+ },
+ {
+  "text": "combattre.",
+  "start": 87.185,
+  "end": 87.605,
+  "line": 16
+ },
+ {
+  "text": "Pour",
+  "start": 88.005,
+  "end": 88.145,
+  "line": 17
+ },
+ {
+  "text": "un",
+  "start": 88.185,
+  "end": 88.265,
+  "line": 17
+ },
+ {
+  "text": "pirate,",
+  "start": 88.285,
+  "end": 88.705,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 89.025,
+  "end": 89.105,
+  "line": 17
+ },
+ {
+  "text": "meilleur",
+  "start": 89.145,
+  "end": 89.405,
+  "line": 17
+ },
+ {
+  "text": "boulet,",
+  "start": 89.465,
+  "end": 89.745,
+  "line": 17
+ },
+ {
+  "text": "c'est",
+  "start": 90.045,
+  "end": 90.205,
+  "line": 17
+ },
+ {
+  "text": "celui",
+  "start": 90.225,
+  "end": 90.445,
+  "line": 17
+ },
+ {
+  "text": "qui",
+  "start": 90.485,
+  "end": 90.585,
+  "line": 17
+ },
+ {
+  "text": "reste",
+  "start": 90.665,
+  "end": 90.905,
+  "line": 17
+ },
+ {
+  "text": "dans",
+  "start": 90.965,
+  "end": 91.065,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 91.085,
+  "end": 91.145,
+  "line": 17
+ },
+ {
+  "text": "canon…",
+  "start": 91.185,
+  "end": 91.525,
+  "line": 17
+ },
+ {
+  "text": "sauf",
+  "start": 91.865,
+  "end": 92.045,
+  "line": 17
+ },
+ {
+  "text": "quand",
+  "start": 92.105,
+  "end": 92.225,
+  "line": 17
+ },
+ {
+  "text": "l'autre",
+  "start": 92.225,
+  "end": 92.466,
+  "line": 17
+ },
+ {
+  "text": "refuse",
+  "start": 92.546,
+  "end": 92.886,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 92.906,
+  "end": 92.966,
+  "line": 17
+ },
+ {
+  "text": "se",
+  "start": 93.026,
+  "end": 93.106,
+  "line": 17
+ },
+ {
+  "text": "rendre.",
+  "start": 93.166,
+  "end": 93.446,
+  "line": 17
+ },
+ {
+  "text": "Alors…",
+  "start": 93.796,
+  "end": 94.136,
+  "line": 17
+ }
+]

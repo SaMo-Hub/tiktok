@@ -1,0 +1,163 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, le soir de tes treize ans, ton toi du futur t'appelle. À minuit.",
+  "debut": 0.25,
+  "fin": 4.727
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Un seul appel. Une seule phrase.",
+  "debut": 4.867,
+  "fin": 7.035
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Mon grand frère a entendu : « Ne mange jamais de moules. »",
+  "debut": 7.175,
+  "fin": 9.608
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Il n'en a jamais mangé. Il ne sait toujours pas pourquoi.",
+  "debut": 9.748,
+  "fin": 12.454
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Ma mère a entendu : « Dis oui au garçon du bus. »",
+  "debut": 12.594,
+  "fin": 15.003
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le garçon du bus, c'est mon père.",
+  "debut": 15.143,
+  "fin": 16.86
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Mon père, lui, a entendu : « Assieds-toi au fond du bus. »",
+  "debut": 17.0,
+  "fin": 20.176
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Hier soir, c'était mon tour.",
+  "debut": 20.316,
+  "fin": 21.956
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Vingt-trois heures cinquante-neuf. Je fixais le téléphone.",
+  "debut": 22.096,
+  "fin": 25.259
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Minuit pile. Ça a sonné.",
+  "debut": 25.399,
+  "fin": 27.496
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "J'ai décroché. Une voix d'homme. Fatiguée. Ma voix.",
+  "debut": 28.036,
+  "fin": 32.072
+ },
+ {
+  "ligne": 11,
+  "qui": "futur",
+  "texte": "Ne l'épouse pas.",
+  "debut": 32.212,
+  "fin": 33.052
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Et il a raccroché.",
+  "debut": 33.692,
+  "fin": 34.635
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Même pas un « salut ».",
+  "debut": 34.775,
+  "fin": 35.822
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "J'ai treize ans. Je n'ai jamais eu de copine. Épouser qui ?",
+  "debut": 35.962,
+  "fin": 39.528
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "J'ai fait la liste de toutes les filles que je connais. Il y en avait deux. Ma cousine. Et la boulangère.",
+  "debut": 39.668,
+  "fin": 45.186
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Ce matin, une nouvelle est arrivée dans ma classe.",
+  "debut": 45.326,
+  "fin": 47.763
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Elle s'est assise à côté de moi. Elle m'a fixé longtemps.",
+  "debut": 47.903,
+  "fin": 50.682
+ },
+ {
+  "ligne": 18,
+  "qui": "rose",
+  "texte": "C'est toi, Léo ?",
+  "debut": 50.822,
+  "fin": 51.862
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "J'ai dit oui.",
+  "debut": 52.002,
+  "fin": 52.587
+ },
+ {
+  "ligne": 20,
+  "qui": "rose",
+  "texte": "Moi aussi, j'ai eu treize ans cette nuit.",
+  "debut": 52.727,
+  "fin": 54.726
+ },
+ {
+  "ligne": 21,
+  "qui": "rose",
+  "texte": "Mon futur m'a dit : épouse Léo. Quoi qu'il te dise.",
+  "debut": 54.866,
+  "fin": 58.391
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Alors… je fais quoi, moi ?",
+  "debut": 59.031,
+  "fin": 60.687
+ }
+]

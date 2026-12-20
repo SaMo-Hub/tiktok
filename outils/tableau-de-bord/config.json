@@ -1,0 +1,82 @@
+{
+  "port": 4747,
+  "hote": "127.0.0.1",
+  "ecouter_tailscale": false,
+  "hotes_autorises": [
+    "127.0.0.1",
+    "localhost"
+  ],
+  "python": "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3.9",
+  "dossiers_sessions": [
+    "~/.claude/projects",
+    "~/Library/Application Support/orca/claude-profiles/*/home/projects"
+  ],
+  "prefixe_projets": "-Users-smoricet-Documents-PERSO-Tiktok",
+  "historique_jours": 14,
+  "buffer_cache_s": 120,
+  "disque_alerte_go": 15,
+  "mediane_percee": 5,
+  "prix_par_million": {
+    "note": "Dollars par million de tokens (tarifs API publics, relevés le 18/12/2026). Écriture de cache = 1,25 × entrée (non vérifié). Les coûts des sessions interactives sont des estimations.",
+    "opus": {
+      "entree": 4,
+      "sortie": 20,
+      "cache_lecture": 0.2,
+      "cache_ecriture": 5
+    },
+    "sonnet": {
+      "entree": 2,
+      "sortie": 10,
+      "cache_lecture": 0.1,
+      "cache_ecriture": 2.5
+    },
+    "haiku": {
+      "entree": 0.1,
+      "sortie": 0.5,
+      "cache_lecture": 0.01,
+      "cache_ecriture": 0.125
+    },
+    "fable": {
+      "entree": 8,
+      "sortie": 40,
+      "cache_lecture": 0.2,
+      "cache_ecriture": 10
+    }
+  },
+  "machines": [
+    {
+      "id": "mac",
+      "nom": "MacBook Pro",
+      "local": true
+    }
+  ],
+  "ateliers": [
+    {
+      "episodes": "essais/style-roblox/episodes",
+      "sorties": "essais/style-roblox/out/t4",
+      "prefixes": [
+        {
+          "motif": "^v\\d",
+          "chaine": "ville-absurde"
+        },
+        {
+          "motif": "^a(2[2-9]|[3-9]\\d)",
+          "chaine": "anime-cube"
+        },
+        {
+          "motif": "^a(0\\d|1\\d|20|21)",
+          "chaine": "dans-cette-ville"
+        },
+        {
+          "motif": "^b\\d",
+          "chaine": "dans-ce-monde"
+        },
+        {
+          "motif": "^c\\d",
+          "chaine": "dans-mon-monde"
+        }
+      ],
+      "sorties_manuelles": {}
+    }
+  ]
+}

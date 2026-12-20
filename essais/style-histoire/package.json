@@ -1,0 +1,5 @@
+{
+  "name": "essai-style-histoire",
+  "private": true,
+  "description": "Essai de style « cartoon d'histoire » (dessin 2D à gros contours, décors peints, cartes). Pas un workspace : utilise le node_modules de la racine sans installation."
+}

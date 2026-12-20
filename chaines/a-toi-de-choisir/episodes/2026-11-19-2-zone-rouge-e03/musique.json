@@ -1,0 +1,196 @@
+{
+ "duree_s": 77.667,
+ "tonalite": "mi mineur",
+ "tempo": 100,
+ "graine": 47,
+ "sous_voix_lu": 13,
+ "remontee_db": 3,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 6.957,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 6.957,
+   "fin_s": 16.939,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 16.939,
+   "fin_s": 27.623,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 27.623,
+   "fin_s": 38.259,
+   "ambiance": "regle"
+  },
+  {
+   "debut_s": 38.259,
+   "fin_s": 49.012,
+   "ambiance": "enquete",
+   "melodie": false
+  },
+  {
+   "debut_s": 49.012,
+   "fin_s": 62.194,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 62.194,
+   "fin_s": 77.667,
+   "ambiance": "tension"
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 5.825,
+   "type": "stab"
+  },
+  {
+   "t_s": 9.722,
+   "type": "stop",
+   "reprise_s": 10.172
+  },
+  {
+   "t_s": 41.168,
+   "type": "stab"
+  },
+  {
+   "t_s": 49.656,
+   "type": "stop",
+   "reprise_s": 51.845
+  },
+  {
+   "t_s": 51.845,
+   "type": "stab"
+  },
+  {
+   "t_s": 62.194,
+   "type": "montee",
+   "duree_s": 1.0
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 1.873,
+   "type": "ding",
+   "hz": 1320,
+   "gain_db": -8
+  },
+  {
+   "t_s": 3.552,
+   "type": "grincement",
+   "gain_db": -4
+  },
+  {
+   "t_s": 5.32,
+   "type": "gratte",
+   "gain_db": -6
+  },
+  {
+   "t_s": 5.825,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 9.772,
+   "type": "boing",
+   "gain_db": -4
+  },
+  {
+   "t_s": 11.577,
+   "type": "pop"
+  },
+  {
+   "t_s": 14.703,
+   "type": "tampon",
+   "gain_db": -5
+  },
+  {
+   "t_s": 18.002,
+   "type": "ding",
+   "gain_db": -4
+  },
+  {
+   "t_s": 21.581,
+   "type": "pop"
+  },
+  {
+   "t_s": 22.953,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 24.786,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 25.471,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -6
+  },
+  {
+   "t_s": 27.623,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 38.441,
+   "type": "gratte",
+   "gain_db": -4
+  },
+  {
+   "t_s": 40.09,
+   "type": "gratte",
+   "gain_db": -6
+  },
+  {
+   "t_s": 45.284,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 48.25,
+   "type": "tampon",
+   "gain_db": -5
+  },
+  {
+   "t_s": 49.656,
+   "type": "impact"
+  },
+  {
+   "t_s": 51.243,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 53.498,
+   "type": "impact"
+  },
+  {
+   "t_s": 56.131,
+   "type": "gratte",
+   "gain_db": -5
+  },
+  {
+   "t_s": 56.894,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 61.434,
+   "type": "grincement",
+   "gain_db": -4
+  },
+  {
+   "t_s": 63.354,
+   "type": "pop"
+  },
+  {
+   "t_s": 67.69,
+   "type": "pop"
+  }
+ ]
+}

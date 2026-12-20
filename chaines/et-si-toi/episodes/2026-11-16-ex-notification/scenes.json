@@ -1,0 +1,195 @@
+{
+  "slug": "2026-11-16-ex-notification",
+  "title": "Et si ton ex recevait une notification chaque fois que tu penses à lui ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton ex reçoit une notification.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02",
+      "shot": "ouverture",
+      "text": "Puis deux. Puis cent.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03",
+      "shot": "ouverture",
+      "text": "Toutes disent : « Ton ex pense à toi. »",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "regle",
+      "text": "Car chaque fois que tu penses à lui… il le sait.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "promesse",
+      "text": "Et cette nuit, il débarque chez toi. Avec la preuve.",
+      "pause": 0.4
+    },
+    {
+      "id": "s06",
+      "shot": "jure",
+      "text": "Alors tu te jures de l'oublier.",
+      "pause": 0.15
+    },
+    {
+      "id": "s07",
+      "shot": "jure",
+      "text": "Tu mets même ton téléphone en « Ne pas déranger ».",
+      "pause": 0.2
+    },
+    {
+      "id": "s08",
+      "shot": "jure",
+      "text": "Trois secondes plus tard… tu penses à lui.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Pensée numéro un : la chanson.",
+      "pause": 0.45
+    },
+    {
+      "id": "s09",
+      "shot": "chanson",
+      "text": "Au supermarché, la radio passe votre chanson.",
+      "pause": 0.15
+    },
+    {
+      "id": "s10",
+      "shot": "chanson",
+      "text": "Tu tiens dix secondes. Puis tu chantes. Fort.",
+      "pause": 0.25
+    },
+    {
+      "id": "s11",
+      "shot": "exbus",
+      "text": "À l'autre bout de la ville : quarante-sept notifications.",
+      "pause": 0.4
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Pensée numéro deux : son sweat.",
+      "pause": 0.45
+    },
+    {
+      "id": "s12",
+      "shot": "sweat",
+      "text": "Tu ranges ton placard. Son vieux sweat est encore là.",
+      "pause": 0.15
+    },
+    {
+      "id": "s13",
+      "shot": "sweat",
+      "text": "Tu le renifles. Juste une fois.",
+      "pause": 0.35
+    },
+    {
+      "id": "s14",
+      "shot": "diner",
+      "text": "Lui dîne avec ses potes. Deux cents notifications.",
+      "pause": 0.15
+    },
+    {
+      "id": "r1",
+      "shot": "diner",
+      "text": "Ton ex pense à toi… encore ?",
+      "pause": 0.4,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+4%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Pensée numéro trois : ses photos.",
+      "pause": 0.45
+    },
+    {
+      "id": "s15",
+      "shot": "photos",
+      "text": "Vingt-trois heures. Tu regardes son profil. Avec une autre.",
+      "pause": 0.15
+    },
+    {
+      "id": "s16",
+      "shot": "photos",
+      "text": "Tu zoomes. Tu compares. Tu analyses.",
+      "pause": 0.35
+    },
+    {
+      "id": "s17",
+      "shot": "surchauffe",
+      "text": "Son téléphone chauffe. Mille notifications. Il l'éteint.",
+      "pause": 0.15
+    },
+    {
+      "id": "s18",
+      "shot": "surchauffe",
+      "text": "Sa montre vibre. Sa télé aussi.",
+      "pause": 0.4
+    },
+    {
+      "id": "s19",
+      "shot": "sonnette",
+      "text": "Minuit. On sonne.",
+      "pause": 0.3
+    },
+    {
+      "id": "s20",
+      "shot": "porte",
+      "text": "C'est lui. Sur son écran : quatre mille deux cent douze notifications.",
+      "pause": 0.15
+    },
+    {
+      "id": "r2",
+      "shot": "porte",
+      "text": "Tu penses à moi à ce point-là ?",
+      "pause": 0.35,
+      "voice": {
+        "name": "fr-FR-HenriNeural",
+        "rate": "+0%",
+        "pitch": "-6Hz"
+      }
+    },
+    {
+      "id": "s21",
+      "shot": "twist",
+      "text": "Tu vas nier… et tu coupes le « Ne pas déranger ».",
+      "pause": 0.2
+    },
+    {
+      "id": "s22",
+      "shot": "twist",
+      "text": "Ton téléphone explose : quatre mille deux cent treize.",
+      "pause": 0.3
+    },
+    {
+      "id": "s23",
+      "shot": "twist",
+      "text": "Lui, il a pensé à toi une fois de plus.",
+      "pause": 0.35
+    },
+    {
+      "id": "s24",
+      "shot": "fin",
+      "text": "Et là… tu penses encore à lui.",
+      "pause": 0.3
+    }
+  ]
+}

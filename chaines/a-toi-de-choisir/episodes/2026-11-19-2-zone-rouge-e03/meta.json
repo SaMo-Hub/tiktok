@@ -1,0 +1,79 @@
+{
+  "titre": "Zone rouge · épisode 3 — Biscotte",
+  "serie": "zone-rouge",
+  "episode": 3,
+  "composition": "ZoneRougeE03",
+  "vote_recu": {
+    "episode_precedent": "2026-11-15-2-zone-rouge-e02",
+    "gagnant": "DESCENDRE",
+    "regle": "trop peu de votes (compté le 19/11/2026 : 2 votes, 2 DESCENDRE, 0 ENVOYER) → si_egalite (DESCENDRE, aussi en tête)",
+    "phrase": "Vous avez choisi DESCENDRE."
+  },
+  "vote": {
+    "options": [
+      "MONTER",
+      "CACHER"
+    ],
+    "synonymes": {
+      "MONTER": [
+        "monte",
+        "montes",
+        "montez",
+        "remonter",
+        "remonte",
+        "monter"
+      ],
+      "CACHER": [
+        "cache",
+        "caches",
+        "cachez",
+        "cachette",
+        "planque"
+      ]
+    },
+    "si_egalite": "CACHER",
+    "minimum": 20
+  },
+  "couverture": {
+    "composition": "ZoneRougeE03Couverture",
+    "texte": "ÉPISODE 3 · BISCOTTE",
+    "image_s": 77.5
+  },
+  "texte_tiktok": "Vous avez choisi DESCENDRE. Au 3ᵉ, ce qui reniflait dans le noir… et une radio qui dit ce que Mme Morel cache.\nNouveau ? Commence par l'épisode 1 (épinglé).\nLe voisin rentre de son jogging : MONTER ou CACHER ? Commente un mot, la majorité écrit l'épisode 4.\n\n#atoidechoisir #zonerouge #zombie #histoireinteractive",
+  "commentaire_sources": "Sources : pendant une alerte, les consignes de l'État passent à la radio, sur les stations de Radio France conventionnées (ici, ex-France Bleu, et France Info) — décret n° 2005-1269 du 12 octobre 2005 (code d'alerte national) ; préfecture de la Nièvre, « Être alerté ». Le poste à piles fait partie du kit d'urgence du guide « Tous responsables » (SGDSN). « Fièvre en 24 heures » : message de fiction. Histoire fictive.",
+  "etiquette_ia": false,
+  "duree_s": 77.7,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6afee0b6503d635e7b3b42f1",
+    "prevue": "2026-11-19T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-19-2-zone-rouge-e03",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795088564/tiktok/a-toi-de-choisir/2026-11-19-2-zone-rouge-e03.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-19T18:03:46.259Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7709944528572042528"
+  },
+  "pret_a_publier": true,
+  "produit_le": "2026-11-19",
+  "vote_resultat": {
+    "compte_le": "2026-11-20T10:11",
+    "video": "7709944528572042528",
+    "commentaires_lus": 0,
+    "commentaires_annonces": 0,
+    "votes": {
+      "MONTER": 0,
+      "CACHER": 0
+    },
+    "total_votes": 0,
+    "pourcentages": {
+      "MONTER": 0,
+      "CACHER": 0
+    },
+    "gagnant": "CACHER",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi CACHER."
+  }
+}

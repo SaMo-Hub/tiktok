@@ -1,0 +1,117 @@
+
+// ---------------------------------------------------------------- gestes
+type Br = Angles4["brasG"];
+const imp = (t: number, t0: number, f = 3.4, z = 0.38) => ressortT(t - t0, f, z);
+const mixA = (r: number[], c: number[], k: number) => r.map((v, i) => v + ((c[i] ?? 0) - v) * k) as unknown as Br;
+const REST_B = [8, 8, 14, 0, 4];
+const merge = (b: AcT, o: Partial<AcT>): AcT => ({...b, ...o, a: {...b.a, ...(o.a ?? {})}} as AcT);
+/** Un acteur : tenue `T`, nom, position (repère du lieu), lacet, temps, et réglages. */
+const P = (T: Tenue4, nom: string, pos: V3, lacet: number, t: number, o: Partial<AcT> = {}): AcT => ({nom, t, ...T, pos, lacet, ...o} as AcT);
+/** Interpolation douce entre des valeurs clés [t, v]. */
+const kfv = (t: number, pts: [number, number][]) => {
+	if (t <= pts[0][0]) return pts[0][1];
+	for (let i = 0; i < pts.length - 1; i++) if (t < pts[i + 1][0]) return mx(pts[i][1], pts[i + 1][1], lis(k01(t, pts[i][0], pts[i + 1][0])));
+	return pts[pts.length - 1][1];
+};
+/** Enveloppe : monte de a à b, redescend de c à d. */
+const env = (t: number, a: number, b: number, c: number, d: number) => lis(k01(t, a, b)) * (1 - lis(k01(t, c, d)));
+type Cote = "brasD" | "brasG";
+/** Lancer d'un objet à la main `cle` : armement (anticipation 0,5 s, bras en arrière, buste qui se tord), détente rapide jusqu'au lâcher en `tr`,
+ *  suivi (bras tendu, buste en avant), retour. `sens` = côté de la torsion. */
+const lancer = (t: number, tr: number, cle: Cote = "brasD", sens = 1): Angles4 => {
+	const w = lis(k01(t, tr - 0.62, tr - 0.14)), f = lis(k01(t, tr - 0.14, tr + 0.04)), r = lis(k01(t, tr + 0.42, tr + 1.1)), q = 1 - r;
+	let a = mixA(REST_B, [-34, 18, 66, 0, 0], w); a = mixA(a as number[], [132, 6, 6, 0, -12], f); a = mixA(a as number[], REST_B, r);
+	const contre = cle === "brasD" ? "brasG" : "brasD";
+	return {[cle]: a, [contre]: mixA(REST_B, [34, 14, 40, 0, 0], Math.max(w * 0.6, f) * q),
+		taille: [(-6 * w + 16 * f) * q, 0, sens * (12 * w - 18 * f) * q], cou: [-3 * w * q, sens * (-8 * w + 8 * f) * q, 0], racine: [0, 7 * f * q, 0]} as Angles4;
+};
+/** Position d'un objet lancé : arc de A à B entre t0 et t1 (hauteur d'arc `haut`). */
+const vol = (t: number, t0: number, t1: number, A: V3, Bp: V3, haut = 2): {p: V3; u: number} => {
+	const u = k01(t, t0, t1);
+	return {p: [mx(A[0], Bp[0], u), mx(A[1], Bp[1], u) + haut * sin(Math.PI * u), mx(A[2], Bp[2], u)], u};
+};
+/** Marche le long d'un chemin (points du lieu) : distance parcourue `s` → position et lacet. */
+const chemin = (pts: V3[], s: number): {p: V3; lacet: number} => {
+	let r = Math.max(0, s);
+	for (let i = 0; i < pts.length - 1; i++) {
+		const dx = pts[i + 1][0] - pts[i][0], dz = pts[i + 1][2] - pts[i][2], d = Math.hypot(dx, dz);
+		if (r <= d || i === pts.length - 2) {const u = Math.min(1, r / d); return {p: [pts[i][0] + dx * u, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * u, pts[i][2] + dz * u], lacet: Math.atan2(dx, dz) * 180 / Math.PI};}
+		r -= d;
+	}
+	return {p: pts[0], lacet: 0};
+};
+const longueur = (pts: V3[]) => pts.slice(1).reduce((s, p, i) => s + Math.hypot(p[0] - pts[i][0], p[2] - pts[i][2]), 0);
+/** Marche : pose « marcher » à la vitesse du sol `v` (≈ 4 unités/s à vitesse 1). */
+const marche = (t: number, v: number, g = 0): Pick<AcT, "a" | "parties"> => ({a: pose("marcher", t + g, {vitesse: Math.max(0.5, v / 4), sol: false}), parties: VIF.marche as Partie[]});
+const yP = (x: number) => yPont(x);
+
+// ---------------------------------------------------------------- repères
+const LOU_P = PONT.etroit.lou, LEO_P = PONT.etroit.leo;
+const O3 = PONT.O;
+const w = (q: V3) => V(q[0] + O3[0], q[1] + O3[1], q[2] + O3[2]);
+const add = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+const HD = 4.6;
+const hd = (T: Tenue4, base: V3, dy = 0): V3 => [base[0], base[1] + HD * (T.taille ?? 1) + dy, base[2]];
+/** Maman en plein soleil près du thermomètre (24 ; -12) : même cadre que l'écharpe du parapet (plans 11b et 12). */
+const MAMAN_P: V3 = [22.4, 0, -9.6];
+const T_ECH = PONT.echarpe;
+// ---------------------------------------------------------------- les plans : les temps clés
+const T_L9 = M(8, "lance") + 0.05;                         // Léo lâche la fleur
+const T_C9 = T_L9 + 0.52;                                  // Lou l'attrape
+const T_L10 = M(9, "boules") + 0.0;                        // Lou lâche la boule
+const T_I10 = M(9, "l'eau") - 0.02;                        // la boule d'eau arrive sur Léo
+const T_FL14 = L(13) - 0.05;                               // la fleur du soir où Lou ne l'attrape pas
+// Léo lance la fleur (partie 1 de la ligne 8) : lui, de profil, face à Lou (−x)
+const leoLance = (t: number, o: Partial<AcT> = {}): AcT => P(LEO_ETE, "leo", LEO_P, -90, t, {a: lancer(t, T_L9, "brasD", 1), expr: [[0, "sourire"], [T_L9, "joie"]] as never, qui: "narr",
+	objetD: t < T_L9 + 0.02 ? <Fleur p={[0, 0.05, 0]} rx={0} s={1.1} h={0.8} /> : undefined, ...o});
+const PALME_L9: V3 = (() => {const q = palmeDe(leoLance(T_L9), -1); return [q.x, q.y, q.z];})();
+const CATCH: V3 = [LOU_P[0] + 1.15, LOU_P[1] + 3.7, LOU_P[2] + 0.1];
+/** Lou qui attrape la fleur à deux mains, la sent, sourit (plans 9b-9c). */
+const louCatch = (t: number, o: Partial<AcT> = {}): {lou: AcT; fleur: V3 | null; bout: V3} => {
+	const tn = T_C9 + 0.28, td = M(8, "dans") + 0.05;
+	const ap = k01(t, T_C9 - 0.55, T_C9 - 0.05);                         // les mains s'ouvrent, montent
+	const nez: V3 = [LOU_P[0] + 0.55, LOU_P[1] + 4.35, LOU_P[2] + 0.45];  // sous le nez
+	const bas: V3 = [LOU_P[0] + 1.2, LOU_P[1] + 1.9, LOU_P[2] + 0.55];   // vers la neige
+	let T1: V3 = [mx(LOU_P[0] + 0.6, CATCH[0], lis(ap)), mx(LOU_P[1] + 2.6, CATCH[1], lis(ap)), CATCH[2]];
+	let T2: V3 = T1;
+	if (t > T_C9) {
+		const k1 = lis(k01(t, T_C9 + 0.04, tn)), k2 = lis(k01(t, td, td + 0.5));
+		T1 = [mx(CATCH[0], nez[0], k1), mx(CATCH[1], nez[1], k1), mx(CATCH[2], nez[2], k1)];
+		T2 = [mx(T1[0], bas[0], k2), mx(T1[1], bas[1], k2), mx(T1[2], bas[2], k2)];
+	} else T2 = T1;
+	const base = P(LOU, "lou", LOU_P, 62, t, {expr: t < T_C9 ? "surpris" : t < td ? "joie" : "sourire", a: {cou: [mx(0, 14, k01(t, tn, tn + 0.15)), 0, 0], taille: [8 * lis(k01(t, td, td + 0.6)), 0, 0]}, ...o});
+	const mid = new THREE.Vector3(T2[0], T2[1], T2[2]);
+	const g = tendre(tendre(base, 1, mid.clone().add(new THREE.Vector3(0.1, 0, -0.18))), -1, mid.clone().add(new THREE.Vector3(0.1, 0, 0.18)));
+	const pG = palmeDe(g, 1), pD = palmeDe(g, -1), m = pG.clone().add(pD).multiplyScalar(0.5);
+	return {lou: g, fleur: t >= T_C9 ? [m.x, m.y - 0.1, m.z] : null, bout: [m.x, m.y, m.z]};
+};
+
+// ---------------------------------------------------------------- les trois petits composants du décor de l'épisode
+/** Gouttes d'eau qui tombent d'une tête mouillée : `p` = centre de la tête, `k` 0…1 = quantité. */
+const Gouttes: React.FC<{p: V3; t: number; n?: number; k?: number; r?: number}> = ({p, t, n = 14, k = 1, r = 0.9}) => {
+	const im = useMemo(() => {const m = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 8, 6), new THREE.MeshStandardMaterial({color: "#c8ecff", roughness: 0.1, metalness: 0.2, transparent: true, opacity: 0.85, emissive: "#6aa8c8", emissiveIntensity: 0.25}), n); m.frustumCulled = false; return m;}, [n]);
+	const o = new THREE.Object3D();
+	for (let i = 0; i < n; i++) {
+		const g = i * 2.399 + 1.3, u = (t * (0.7 + (i % 5) * 0.09) + (i * 0.37) % 1) % 1, h = p[1] + 0.3 - u * u * 4.4;
+		const on = i < n * k && h > 0.05;
+		o.position.set(p[0] + sin(g) * r * (0.6 + 0.4 * u), h, p[2] + cos(g * 1.7) * r * 0.8);
+		o.scale.set(on ? 0.05 : 0, on ? 0.085 : 0, on ? 0.05 : 0); o.updateMatrix(); im.setMatrixAt(i, o.matrix);
+	}
+	im.instanceMatrix.needsUpdate = true;
+	return <primitive object={im} />;
+};
+/** Pièce de monnaie tenue (objet de main). */
+const Piece: React.FC = () => <mesh material={matUni("#f2c636", 0.25, 0.8)} position={[0, -1.2, 0.1]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.2, 0.2, 0.04, 14]} /></mesh>;
+/** Sacs, objets qui tournent dans l'eau : une fleur qui flotte (plan 14a) et ses ronds dans l'eau. */
+const FleurFlotte: React.FC<{p: V3; t: number}> = ({p, t}) => <group position={p}>
+	<Fleur rx={90} ry={t * 40} s={1.05} h={0.7} />
+	{[0, 1].map((i) => {const u = (t * 0.9 + i * 0.5) % 1; return <mesh key={i} position={[0, 0.05, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.5 + u * 1.2, 0.56 + u * 1.2, 24]} /><meshBasicMaterial color="#e8f6ff" transparent opacity={0.5 * (1 - u)} depthWrite={false} /></mesh>;})}
+</group>;
+
+// ---------------------------------------------------------------- types de plan
+type Ctx = {t: number; d: number; k: number; dur: number};
+type Plan = {
+	n: string; t: number; vue: Vue; lum?: keyof typeof ECL_PONT; lieu?: Partial<PropsPont> | ((t: number) => Partial<PropsPont>);
+	sujet?: V3 | null; rayon?: number; ecl?: Partial<Eclairage4Props>; jeu: (c: Ctx) => React.ReactNode;
+	kf?: (k: number) => number; st?: number; sec?: number;
+};

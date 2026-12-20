@@ -1,0 +1,39 @@
+{
+  "titre": "La guerre que l'Australie a perdue contre des émeus",
+  "legende": "Deux mitrailleuses, dix mille cartouches… et 20 000 émeus qui ne se laissent pas faire 🪶 En 1932, en Australie-Occidentale, l'armée envoie le major Meredith contre les émeus qui ravagent le blé d'anciens soldats. Les oiseaux se dispersent à chaque rafale, la mitrailleuse s'enraye, le camion secoue trop pour viser… Au Sénat, le ministre devient « le ministre de la guerre des émeus ». Et toi, tu aurais parié sur qui ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#australie",
+    "#emeu",
+    "#anecdote",
+    "#lesaviezvous"
+  ],
+  "duree_s": 73.7,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "DES OISEAUX ONT BATTU L'ARMÉE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (en), « Emu War » ; Wikipédia (en), « Emu ». Personnages, décors et journal : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « le bulletin de guerre »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af2a71fe261c09acc9f715e",
+    "prevue": "2026-11-10T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-10-guerre-emeus",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794287388/tiktok/fou-mais-vrai/2026-11-10-guerre-emeus.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-10T06:32:06.918Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7706426462525607200"
+  }
+}

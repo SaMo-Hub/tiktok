@@ -1,0 +1,35 @@
+{"duree_s": 62.9, "tonalite": "sol majeur", "tempo": 120, "graine": 904, "sous_voix_lu": 16, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 4.06, "ambiance": "revelation"},
+  {"debut_s": 4.06, "fin_s": 18.8, "ambiance": "comique", "instrument": "sifflet"},
+  {"debut_s": 18.8, "fin_s": 24.9, "ambiance": "enquete"},
+  {"debut_s": 24.9, "fin_s": 26.45, "ambiance": "silence", "cale": false},
+  {"debut_s": 26.45, "fin_s": 39.4, "ambiance": "calme"},
+  {"debut_s": 39.4, "fin_s": 40.22, "ambiance": "silence", "cale": false},
+  {"debut_s": 40.22, "fin_s": 50.2, "ambiance": "comique", "cale": false},
+  {"debut_s": 50.2, "fin_s": 56.4, "ambiance": "revers"},
+  {"debut_s": 56.4, "fin_s": 62.9, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 24.92, "type": "stab"},
+  {"t_s": 39.48, "type": "stab"},
+  {"t_s": 54.3, "type": "montee", "duree_s": 1.0, "accent": true}
+ ],
+ "bruitages": [
+  {"t_s": 1.0, "type": "sirene", "variante": "fr", "gain_db": -10},
+  {"t_s": 2.2, "type": "pop"},
+  {"t_s": 2.5, "type": "pop"},
+  {"t_s": 6.0, "type": "pop"},
+  {"t_s": 7.1, "type": "impact"},
+  {"t_s": 7.95, "type": "pop"},
+  {"t_s": 9.0, "type": "pop"}, {"t_s": 9.9, "type": "pop"}, {"t_s": 10.8, "type": "pop"}, {"t_s": 11.7, "type": "pop"}, {"t_s": 12.6, "type": "pop"},
+  {"t_s": 16.3, "type": "pop"},
+  {"t_s": 25.6, "type": "pop"},
+  {"t_s": 31.8, "type": "clic"},
+  {"t_s": 40.25, "type": "pop"},
+  {"t_s": 46.0, "type": "foule", "variante": "rires"},
+  {"t_s": 50.3, "type": "whoosh"},
+  {"t_s": 54.35, "type": "pop"},
+  {"t_s": 56.9, "type": "pop"}, {"t_s": 57.25, "type": "pop"}, {"t_s": 57.6, "type": "pop"}, {"t_s": 57.95, "type": "pop"}, {"t_s": 58.3, "type": "pop"}, {"t_s": 58.65, "type": "pop"}
+ ]
+}

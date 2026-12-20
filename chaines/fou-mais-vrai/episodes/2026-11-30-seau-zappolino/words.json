@@ -1,0 +1,1358 @@
+[
+ {
+  "text": "Deux",
+  "start": 0.2,
+  "end": 0.34,
+  "line": 0
+ },
+ {
+  "text": "mille",
+  "start": 0.36,
+  "end": 0.54,
+  "line": 0
+ },
+ {
+  "text": "morts,",
+  "start": 0.58,
+  "end": 0.9,
+  "line": 0
+ },
+ {
+  "text": "et",
+  "start": 1.02,
+  "end": 1.08,
+  "line": 0
+ },
+ {
+  "text": "le",
+  "start": 1.1,
+  "end": 1.16,
+  "line": 0
+ },
+ {
+  "text": "trophée,",
+  "start": 1.2,
+  "end": 1.58,
+  "line": 0
+ },
+ {
+  "text": "c'est",
+  "start": 1.7,
+  "end": 1.88,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 1.9,
+  "end": 1.98,
+  "line": 0
+ },
+ {
+  "text": "seau.",
+  "start": 2.06,
+  "end": 2.2,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.42,
+  "end": 2.5,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 2.54,
+  "end": 2.621,
+  "line": 1
+ },
+ {
+  "text": "ville",
+  "start": 2.701,
+  "end": 2.941,
+  "line": 1
+ },
+ {
+  "text": "qui",
+  "start": 2.981,
+  "end": 3.081,
+  "line": 1
+ },
+ {
+  "text": "l'a",
+  "start": 3.101,
+  "end": 3.181,
+  "line": 1
+ },
+ {
+  "text": "pris",
+  "start": 3.261,
+  "end": 3.501,
+  "line": 1
+ },
+ {
+  "text": "ne",
+  "start": 3.701,
+  "end": 3.781,
+  "line": 1
+ },
+ {
+  "text": "l'a",
+  "start": 3.821,
+  "end": 3.901,
+  "line": 1
+ },
+ {
+  "text": "jamais",
+  "start": 4.001,
+  "end": 4.321,
+  "line": 1
+ },
+ {
+  "text": "rendu,",
+  "start": 4.361,
+  "end": 4.621,
+  "line": 1
+ },
+ {
+  "text": "depuis",
+  "start": 4.741,
+  "end": 5.041,
+  "line": 1
+ },
+ {
+  "text": "sept",
+  "start": 5.161,
+  "end": 5.321,
+  "line": 1
+ },
+ {
+  "text": "cents",
+  "start": 5.461,
+  "end": 5.681,
+  "line": 1
+ },
+ {
+  "text": "ans.",
+  "start": 5.781,
+  "end": 5.881,
+  "line": 1
+ },
+ {
+  "text": "En",
+  "start": 6.101,
+  "end": 6.181,
+  "line": 2
+ },
+ {
+  "text": "1325,",
+  "start": 6.221,
+  "end": 7.201,
+  "line": 2
+ },
+ {
+  "text": "Modène",
+  "start": 7.321,
+  "end": 7.701,
+  "line": 2
+ },
+ {
+  "text": "et",
+  "start": 7.741,
+  "end": 7.802,
+  "line": 2
+ },
+ {
+  "text": "Bologne,",
+  "start": 7.822,
+  "end": 8.222,
+  "line": 2
+ },
+ {
+  "text": "deux",
+  "start": 8.342,
+  "end": 8.542,
+  "line": 2
+ },
+ {
+  "text": "villes",
+  "start": 8.562,
+  "end": 8.782,
+  "line": 2
+ },
+ {
+  "text": "voisines",
+  "start": 8.782,
+  "end": 9.122,
+  "line": 2
+ },
+ {
+  "text": "d'Italie,",
+  "start": 9.142,
+  "end": 9.562,
+  "line": 2
+ },
+ {
+  "text": "se",
+  "start": 9.682,
+  "end": 9.782,
+  "line": 2
+ },
+ {
+  "text": "détestent.",
+  "start": 9.862,
+  "end": 10.502,
+  "line": 2
+ },
+ {
+  "text": "Mais",
+  "start": 10.722,
+  "end": 10.862,
+  "line": 3
+ },
+ {
+  "text": "cet",
+  "start": 10.902,
+  "end": 11.082,
+  "line": 3
+ },
+ {
+  "text": "automne-là,",
+  "start": 11.142,
+  "end": 11.582,
+  "line": 3
+ },
+ {
+  "text": "des",
+  "start": 11.742,
+  "end": 11.862,
+  "line": 3
+ },
+ {
+  "text": "traîtres",
+  "start": 11.902,
+  "end": 12.302,
+  "line": 3
+ },
+ {
+  "text": "livrent",
+  "start": 12.342,
+  "end": 12.662,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 12.702,
+  "end": 12.782,
+  "line": 3
+ },
+ {
+  "text": "château",
+  "start": 12.822,
+  "end": 13.103,
+  "line": 3
+ },
+ {
+  "text": "bolonais",
+  "start": 13.143,
+  "end": 13.543,
+  "line": 3
+ },
+ {
+  "text": "à",
+  "start": 13.563,
+  "end": 13.583,
+  "line": 3
+ },
+ {
+  "text": "Modène.",
+  "start": 13.643,
+  "end": 14.043,
+  "line": 3
+ },
+ {
+  "text": "Donc",
+  "start": 14.263,
+  "end": 14.423,
+  "line": 4
+ },
+ {
+  "text": "Bologne",
+  "start": 14.503,
+  "end": 14.923,
+  "line": 4
+ },
+ {
+  "text": "lève",
+  "start": 15.003,
+  "end": 15.203,
+  "line": 4
+ },
+ {
+  "text": "une",
+  "start": 15.243,
+  "end": 15.343,
+  "line": 4
+ },
+ {
+  "text": "armée",
+  "start": 15.383,
+  "end": 15.663,
+  "line": 4
+ },
+ {
+  "text": "énorme :",
+  "start": 15.843,
+  "end": 16.303,
+  "line": 4
+ },
+ {
+  "text": "des",
+  "start": 16.423,
+  "end": 16.563,
+  "line": 4
+ },
+ {
+  "text": "dizaines",
+  "start": 16.643,
+  "end": 17.103,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 17.103,
+  "end": 17.183,
+  "line": 4
+ },
+ {
+  "text": "milliers",
+  "start": 17.283,
+  "end": 17.643,
+  "line": 4
+ },
+ {
+  "text": "d'hommes,",
+  "start": 17.643,
+  "end": 17.943,
+  "line": 4
+ },
+ {
+  "text": "contre",
+  "start": 18.063,
+  "end": 18.343,
+  "line": 4
+ },
+ {
+  "text": "sept",
+  "start": 18.463,
+  "end": 18.623,
+  "line": 4
+ },
+ {
+  "text": "mille.",
+  "start": 18.723,
+  "end": 18.923,
+  "line": 4
+ },
+ {
+  "text": "Mais",
+  "start": 19.143,
+  "end": 19.283,
+  "line": 5
+ },
+ {
+  "text": "Modène",
+  "start": 19.323,
+  "end": 19.643,
+  "line": 5
+ },
+ {
+  "text": "a",
+  "start": 19.683,
+  "end": 19.703,
+  "line": 5
+ },
+ {
+  "text": "des",
+  "start": 19.743,
+  "end": 19.843,
+  "line": 5
+ },
+ {
+  "text": "cavaliers",
+  "start": 19.863,
+  "end": 20.263,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 20.263,
+  "end": 20.303,
+  "line": 5
+ },
+ {
+  "text": "métier,",
+  "start": 20.343,
+  "end": 20.703,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 20.823,
+  "end": 20.883,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 20.943,
+  "end": 21.003,
+  "line": 5
+ },
+ {
+  "text": "chef",
+  "start": 21.063,
+  "end": 21.263,
+  "line": 5
+ },
+ {
+  "text": "rusé.",
+  "start": 21.343,
+  "end": 21.643,
+  "line": 5
+ },
+ {
+  "text": "À",
+  "start": 21.863,
+  "end": 21.883,
+  "line": 6
+ },
+ {
+  "text": "Zappolino,",
+  "start": 22.003,
+  "end": 22.523,
+  "line": 6
+ },
+ {
+  "text": "ses",
+  "start": 22.643,
+  "end": 22.763,
+  "line": 6
+ },
+ {
+  "text": "cavaliers",
+  "start": 22.783,
+  "end": 23.223,
+  "line": 6
+ },
+ {
+  "text": "contournent",
+  "start": 23.243,
+  "end": 23.723,
+  "line": 6
+ },
+ {
+  "text": "les",
+  "start": 23.723,
+  "end": 23.823,
+  "line": 6
+ },
+ {
+  "text": "Bolonais",
+  "start": 23.823,
+  "end": 24.243,
+  "line": 6
+ },
+ {
+  "text": "et",
+  "start": 24.443,
+  "end": 24.523,
+  "line": 6
+ },
+ {
+  "text": "les",
+  "start": 24.543,
+  "end": 24.643,
+  "line": 6
+ },
+ {
+  "text": "prennent",
+  "start": 24.663,
+  "end": 25.003,
+  "line": 6
+ },
+ {
+  "text": "à",
+  "start": 25.043,
+  "end": 25.083,
+  "line": 6
+ },
+ {
+  "text": "revers.",
+  "start": 25.143,
+  "end": 25.623,
+  "line": 6
+ },
+ {
+  "text": "En",
+  "start": 25.843,
+  "end": 25.903,
+  "line": 7
+ },
+ {
+  "text": "deux",
+  "start": 25.943,
+  "end": 26.103,
+  "line": 7
+ },
+ {
+  "text": "heures,",
+  "start": 26.143,
+  "end": 26.423,
+  "line": 7
+ },
+ {
+  "text": "c'est",
+  "start": 26.543,
+  "end": 26.683,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 26.683,
+  "end": 26.743,
+  "line": 7
+ },
+ {
+  "text": "débandade.",
+  "start": 26.783,
+  "end": 27.283,
+  "line": 7
+ },
+ {
+  "text": "Les",
+  "start": 27.503,
+  "end": 27.603,
+  "line": 8
+ },
+ {
+  "text": "Modénais",
+  "start": 27.643,
+  "end": 28.063,
+  "line": 8
+ },
+ {
+  "text": "poursuivent",
+  "start": 28.103,
+  "end": 28.563,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 28.583,
+  "end": 28.643,
+  "line": 8
+ },
+ {
+  "text": "fuyards",
+  "start": 28.703,
+  "end": 29.163,
+  "line": 8
+ },
+ {
+  "text": "jusqu'aux",
+  "start": 29.203,
+  "end": 29.543,
+  "line": 8
+ },
+ {
+  "text": "murs",
+  "start": 29.563,
+  "end": 29.763,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 29.783,
+  "end": 29.843,
+  "line": 8
+ },
+ {
+  "text": "Bologne.",
+  "start": 29.903,
+  "end": 30.303,
+  "line": 8
+ },
+ {
+  "text": "Et",
+  "start": 30.523,
+  "end": 30.603,
+  "line": 9
+ },
+ {
+  "text": "sous",
+  "start": 30.683,
+  "end": 30.823,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 30.823,
+  "end": 30.923,
+  "line": 9
+ },
+ {
+  "text": "remparts,",
+  "start": 30.943,
+  "end": 31.463,
+  "line": 9
+ },
+ {
+  "text": "ils",
+  "start": 31.583,
+  "end": 31.743,
+  "line": 9
+ },
+ {
+  "text": "organisent",
+  "start": 31.783,
+  "end": 32.283,
+  "line": 9
+ },
+ {
+  "text": "une",
+  "start": 32.303,
+  "end": 32.403,
+  "line": 9
+ },
+ {
+  "text": "course,",
+  "start": 32.443,
+  "end": 32.823,
+  "line": 9
+ },
+ {
+  "text": "pour",
+  "start": 32.943,
+  "end": 33.063,
+  "line": 9
+ },
+ {
+  "text": "la",
+  "start": 33.103,
+  "end": 33.183,
+  "line": 9
+ },
+ {
+  "text": "honte",
+  "start": 33.303,
+  "end": 33.523,
+  "line": 9
+ },
+ {
+  "text": "éternelle",
+  "start": 33.563,
+  "end": 33.983,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 34.003,
+  "end": 34.063,
+  "line": 9
+ },
+ {
+  "text": "Bologne.",
+  "start": 34.103,
+  "end": 34.543,
+  "line": 9
+ },
+ {
+  "text": "Puis,",
+  "start": 34.763,
+  "end": 34.983,
+  "line": 10
+ },
+ {
+  "text": "près",
+  "start": 35.103,
+  "end": 35.303,
+  "line": 10
+ },
+ {
+  "text": "d'une",
+  "start": 35.323,
+  "end": 35.503,
+  "line": 10
+ },
+ {
+  "text": "porte",
+  "start": 35.583,
+  "end": 35.883,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 35.923,
+  "end": 35.963,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 36.003,
+  "end": 36.063,
+  "line": 10
+ },
+ {
+  "text": "ville,",
+  "start": 36.123,
+  "end": 36.343,
+  "line": 10
+ },
+ {
+  "text": "ils",
+  "start": 36.463,
+  "end": 36.583,
+  "line": 10
+ },
+ {
+  "text": "décrochent",
+  "start": 36.603,
+  "end": 37.063,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 37.063,
+  "end": 37.123,
+  "line": 10
+ },
+ {
+  "text": "seau",
+  "start": 37.223,
+  "end": 37.363,
+  "line": 10
+ },
+ {
+  "text": "d'un",
+  "start": 37.403,
+  "end": 37.543,
+  "line": 10
+ },
+ {
+  "text": "puits,",
+  "start": 37.583,
+  "end": 37.824,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 37.944,
+  "end": 38.004,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 38.044,
+  "end": 38.104,
+  "line": 10
+ },
+ {
+  "text": "rapportent",
+  "start": 38.164,
+  "end": 38.604,
+  "line": 10
+ },
+ {
+  "text": "chez",
+  "start": 38.624,
+  "end": 38.804,
+  "line": 10
+ },
+ {
+  "text": "eux.",
+  "start": 38.864,
+  "end": 38.964,
+  "line": 10
+ },
+ {
+  "text": "En",
+  "start": 39.184,
+  "end": 39.264,
+  "line": 11
+ },
+ {
+  "text": "fait,",
+  "start": 39.304,
+  "end": 39.544,
+  "line": 11
+ },
+ {
+  "text": "le",
+  "start": 39.664,
+  "end": 39.744,
+  "line": 11
+ },
+ {
+  "text": "seau",
+  "start": 39.884,
+  "end": 40.044,
+  "line": 11
+ },
+ {
+  "text": "n'a",
+  "start": 40.124,
+  "end": 40.204,
+  "line": 11
+ },
+ {
+  "text": "déclenché",
+  "start": 40.264,
+  "end": 40.724,
+  "line": 11
+ },
+ {
+  "text": "aucune",
+  "start": 40.924,
+  "end": 41.244,
+  "line": 11
+ },
+ {
+  "text": "guerre :",
+  "start": 41.264,
+  "end": 41.644,
+  "line": 11
+ },
+ {
+  "text": "il",
+  "start": 41.764,
+  "end": 41.844,
+  "line": 11
+ },
+ {
+  "text": "a",
+  "start": 41.885,
+  "end": 41.905,
+  "line": 11
+ },
+ {
+  "text": "été",
+  "start": 41.965,
+  "end": 42.125,
+  "line": 11
+ },
+ {
+  "text": "volé",
+  "start": 42.245,
+  "end": 42.525,
+  "line": 11
+ },
+ {
+  "text": "après",
+  "start": 42.645,
+  "end": 42.845,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 42.865,
+  "end": 42.925,
+  "line": 11
+ },
+ {
+  "text": "bataille.",
+  "start": 42.965,
+  "end": 43.465,
+  "line": 11
+ },
+ {
+  "text": "C'est",
+  "start": 43.685,
+  "end": 43.825,
+  "line": 12
+ },
+ {
+  "text": "comme",
+  "start": 43.845,
+  "end": 44.005,
+  "line": 12
+ },
+ {
+  "text": "repartir",
+  "start": 44.045,
+  "end": 44.445,
+  "line": 12
+ },
+ {
+  "text": "du",
+  "start": 44.485,
+  "end": 44.545,
+  "line": 12
+ },
+ {
+  "text": "stade",
+  "start": 44.605,
+  "end": 44.825,
+  "line": 12
+ },
+ {
+  "text": "adverse",
+  "start": 44.865,
+  "end": 45.265,
+  "line": 12
+ },
+ {
+  "text": "avec",
+  "start": 45.305,
+  "end": 45.445,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 45.505,
+  "end": 45.545,
+  "line": 12
+ },
+ {
+  "text": "filet",
+  "start": 45.585,
+  "end": 45.825,
+  "line": 12
+ },
+ {
+  "text": "du",
+  "start": 45.845,
+  "end": 45.905,
+  "line": 12
+ },
+ {
+  "text": "but :",
+  "start": 45.965,
+  "end": 46.145,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 46.265,
+  "end": 46.345,
+  "line": 12
+ },
+ {
+  "text": "match",
+  "start": 46.405,
+  "end": 46.665,
+  "line": 12
+ },
+ {
+  "text": "était",
+  "start": 46.785,
+  "end": 47.005,
+  "line": 12
+ },
+ {
+  "text": "déjà",
+  "start": 47.025,
+  "end": 47.266,
+  "line": 12
+ },
+ {
+  "text": "gagné.",
+  "start": 47.346,
+  "end": 47.626,
+  "line": 12
+ },
+ {
+  "text": "Le",
+  "start": 47.846,
+  "end": 47.926,
+  "line": 13
+ },
+ {
+  "text": "mythe",
+  "start": 47.986,
+  "end": 48.206,
+  "line": 13
+ },
+ {
+  "text": "vient",
+  "start": 48.286,
+  "end": 48.486,
+  "line": 13
+ },
+ {
+  "text": "d'un",
+  "start": 48.506,
+  "end": 48.626,
+  "line": 13
+ },
+ {
+  "text": "poème",
+  "start": 48.666,
+  "end": 48.926,
+  "line": 13
+ },
+ {
+  "text": "comique",
+  "start": 48.966,
+  "end": 49.286,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 49.326,
+  "end": 49.386,
+  "line": 13
+ },
+ {
+  "text": "1622,",
+  "start": 49.506,
+  "end": 50.386,
+  "line": 13
+ },
+ {
+  "text": "où",
+  "start": 50.506,
+  "end": 50.566,
+  "line": 13
+ },
+ {
+  "text": "deux",
+  "start": 50.686,
+  "end": 50.866,
+  "line": 13
+ },
+ {
+  "text": "villes",
+  "start": 50.906,
+  "end": 51.146,
+  "line": 13
+ },
+ {
+  "text": "s'entretuent",
+  "start": 51.186,
+  "end": 51.666,
+  "line": 13
+ },
+ {
+  "text": "pour",
+  "start": 51.666,
+  "end": 51.766,
+  "line": 13
+ },
+ {
+  "text": "un",
+  "start": 51.806,
+  "end": 51.886,
+  "line": 13
+ },
+ {
+  "text": "seau.",
+  "start": 51.946,
+  "end": 52.086,
+  "line": 13
+ },
+ {
+  "text": "À",
+  "start": 52.306,
+  "end": 52.326,
+  "line": 14
+ },
+ {
+  "text": "la",
+  "start": 52.386,
+  "end": 52.446,
+  "line": 14
+ },
+ {
+  "text": "paix,",
+  "start": 52.546,
+  "end": 52.746,
+  "line": 14
+ },
+ {
+  "text": "Bologne",
+  "start": 52.806,
+  "end": 53.166,
+  "line": 14
+ },
+ {
+  "text": "récupère",
+  "start": 53.226,
+  "end": 53.626,
+  "line": 14
+ },
+ {
+  "text": "ses",
+  "start": 53.666,
+  "end": 53.746,
+  "line": 14
+ },
+ {
+  "text": "châteaux.",
+  "start": 53.766,
+  "end": 54.106,
+  "line": 14
+ },
+ {
+  "text": "Bonne",
+  "start": 54.326,
+  "end": 54.506,
+  "line": 15
+ },
+ {
+  "text": "nouvelle :",
+  "start": 54.546,
+  "end": 54.906,
+  "line": 15
+ },
+ {
+  "text": "le",
+  "start": 55.026,
+  "end": 55.106,
+  "line": 15
+ },
+ {
+  "text": "seau",
+  "start": 55.246,
+  "end": 55.406,
+  "line": 15
+ },
+ {
+  "text": "existe",
+  "start": 55.546,
+  "end": 55.986,
+  "line": 15
+ },
+ {
+  "text": "toujours.",
+  "start": 56.066,
+  "end": 56.506,
+  "line": 15
+ },
+ {
+  "text": "Mauvaise",
+  "start": 56.686,
+  "end": 56.987,
+  "line": 15
+ },
+ {
+  "text": "nouvelle :",
+  "start": 57.027,
+  "end": 57.367,
+  "line": 15
+ },
+ {
+  "text": "il",
+  "start": 57.487,
+  "end": 57.567,
+  "line": 15
+ },
+ {
+  "text": "est",
+  "start": 57.607,
+  "end": 57.707,
+  "line": 15
+ },
+ {
+  "text": "toujours",
+  "start": 57.727,
+  "end": 58.027,
+  "line": 15
+ },
+ {
+  "text": "à",
+  "start": 58.047,
+  "end": 58.067,
+  "line": 15
+ },
+ {
+  "text": "Modène.",
+  "start": 58.107,
+  "end": 58.467,
+  "line": 15
+ },
+ {
+  "text": "L'original",
+  "start": 58.687,
+  "end": 59.227,
+  "line": 16
+ },
+ {
+  "text": "est",
+  "start": 59.287,
+  "end": 59.367,
+  "line": 16
+ },
+ {
+  "text": "exposé",
+  "start": 59.407,
+  "end": 59.827,
+  "line": 16
+ },
+ {
+  "text": "à",
+  "start": 59.927,
+  "end": 59.947,
+  "line": 16
+ },
+ {
+  "text": "l'hôtel",
+  "start": 59.987,
+  "end": 60.267,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 60.327,
+  "end": 60.387,
+  "line": 16
+ },
+ {
+  "text": "ville,",
+  "start": 60.447,
+  "end": 60.707,
+  "line": 16
+ },
+ {
+  "text": "et",
+  "start": 60.827,
+  "end": 60.887,
+  "line": 16
+ },
+ {
+  "text": "une",
+  "start": 60.927,
+  "end": 61.047,
+  "line": 16
+ },
+ {
+  "text": "copie",
+  "start": 61.087,
+  "end": 61.427,
+  "line": 16
+ },
+ {
+  "text": "est",
+  "start": 61.467,
+  "end": 61.547,
+  "line": 16
+ },
+ {
+  "text": "gardée",
+  "start": 61.567,
+  "end": 61.888,
+  "line": 16
+ },
+ {
+  "text": "dans",
+  "start": 61.908,
+  "end": 62.008,
+  "line": 16
+ },
+ {
+  "text": "la",
+  "start": 62.008,
+  "end": 62.068,
+  "line": 16
+ },
+ {
+  "text": "grande",
+  "start": 62.108,
+  "end": 62.348,
+  "line": 16
+ },
+ {
+  "text": "tour.",
+  "start": 62.388,
+  "end": 62.648,
+  "line": 16
+ },
+ {
+  "text": "Aujourd'hui,",
+  "start": 62.868,
+  "end": 63.288,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 63.408,
+  "end": 63.488,
+  "line": 17
+ },
+ {
+  "text": "puits",
+  "start": 63.528,
+  "end": 63.728,
+  "line": 17
+ },
+ {
+  "text": "est",
+  "start": 63.808,
+  "end": 63.908,
+  "line": 17
+ },
+ {
+  "text": "toujours",
+  "start": 63.928,
+  "end": 64.228,
+  "line": 17
+ },
+ {
+  "text": "là,",
+  "start": 64.268,
+  "end": 64.348,
+  "line": 17
+ },
+ {
+  "text": "devant",
+  "start": 64.468,
+  "end": 64.708,
+  "line": 17
+ },
+ {
+  "text": "la",
+  "start": 64.748,
+  "end": 64.808,
+  "line": 17
+ },
+ {
+  "text": "porte",
+  "start": 64.868,
+  "end": 65.108,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 65.168,
+  "end": 65.208,
+  "line": 17
+ },
+ {
+  "text": "Bologne…",
+  "start": 65.248,
+  "end": 65.648,
+  "line": 17
+ },
+ {
+  "text": "mais",
+  "start": 65.948,
+  "end": 66.068,
+  "line": 17
+ },
+ {
+  "text": "sans",
+  "start": 66.108,
+  "end": 66.248,
+  "line": 17
+ },
+ {
+  "text": "son",
+  "start": 66.288,
+  "end": 66.388,
+  "line": 17
+ },
+ {
+  "text": "seau.",
+  "start": 66.448,
+  "end": 66.568,
+  "line": 17
+ }
+]

@@ -1,0 +1,138 @@
+{
+ "titre": "La flamme blanche — partie 4 : La foudre",
+ "voix_commune": {
+  "narr": "sacha",
+  "come": {
+   "voix": "come"
+  },
+  "orbe": {
+   "voix": "ombre",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  },
+  "directrice": {
+   "voix": "directrice",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.15,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, la foudre ne frappe jamais deux fois. Zéphine, si. Cent fois par seconde."
+  ],
+  [
+   "narr",
+   "Ma mère s'effaçait jusqu'aux épaules. Il me restait deux combats."
+  ],
+  [
+   "narr",
+   "Zéphine est entrée en souriant. Elle n'avait jamais perdu."
+  ],
+  [
+   "narr",
+   "Le gong. Je ne l'ai même pas vue partir."
+  ],
+  [
+   "narr",
+   "Un éclair dans le dos. Un autre au visage. Un autre dans les jambes."
+  ],
+  [
+   "narr",
+   "Elle frappait de partout. Je frappais du vide."
+  ],
+  [
+   "narr",
+   "Au dixième, je suis tombé à genoux."
+  ],
+  [
+   "orbe",
+   "Elle va te tuer. Laisse-moi faire."
+  ],
+  [
+   "narr",
+   "Mon ombre a commencé à se lever. Toute seule. Devant vingt mille personnes."
+  ],
+  [
+   "narr",
+   "Non. J'ai planté ma main dans le sable, et je l'ai retenue."
+  ],
+  [
+   "narr",
+   "Puis j'ai compris. La foudre est rapide. Mais la lumière, c'est ce qu'il y a de plus rapide au monde."
+  ],
+  [
+   "narr",
+   "Et autour de l'arène, il y avait cent torches. Cent portes pour ma lumière."
+  ],
+  [
+   "narr",
+   "J'ai sauté dans la première flamme. Puis dans toutes les autres. Plus vite que son éclair."
+  ],
+  [
+   "narr",
+   "Elle frappait à gauche. J'étais à droite. Elle frappait à droite. J'étais au-dessus."
+  ],
+  [
+   "narr",
+   "Pour la première fois, Zéphine a eu peur."
+  ],
+  [
+   "narr",
+   "Un seul coup. Ma lame. Son éclair s'est brisé comme du verre."
+  ],
+  [
+   "narr",
+   "Elle est restée assise dans le sable. Puis elle a souri."
+  ],
+  [
+   "narr",
+   "« Personne ne m'avait jamais touchée », elle a dit."
+  ],
+  [
+   "narr",
+   "L'arène criait mon nom. Pas celui de Côme. Le mien."
+  ],
+  [
+   "narr",
+   "Côme ne riait plus."
+  ],
+  [
+   "narr",
+   "Le soir, il m'attendait dans le couloir, sous l'arène."
+  ],
+  [
+   "come",
+   "Je sais ce qu'il y a dans ton ombre. Je l'ai sentie sous la mienne."
+  ],
+  [
+   "come",
+   "Demain, tu perds la finale. Sinon, je dis tout à la directrice."
+  ],
+  [
+   "narr",
+   "J'ai pensé à ma mère. On ne voyait presque plus que son visage."
+  ],
+  [
+   "narr",
+   "Et j'ai dit non."
+  ],
+  [
+   "narr",
+   "Une heure plus tard, les gardes ont enfoncé notre porte."
+  ],
+  [
+   "directrice",
+   "Enchaînez-le. Il ne verra pas la finale."
+  ],
+  [
+   "narr",
+   "Côme allait gagner sans combattre. Et ma mère avait jusqu'au coucher du soleil."
+  ]
+ ]
+}

@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, on vit dans une boule à neige.",
+  "debut": 0.25,
+  "fin": 1.79
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Il neige trois cent soixante-cinq jours par an. Le mot « été », on l'a appris dans un livre.",
+  "debut": 2.17,
+  "fin": 5.62
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Et tous les soirs, à dix-huit heures, quelqu'un secoue la boule.",
+  "debut": 6.0,
+  "fin": 8.239
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le boulanger visse ses croissants. Le maire s'attache à sa propre statue. Maman sert la soupe au plafond.",
+  "debut": 8.619,
+  "fin": 12.727
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Mais le pire, c'est Noël.",
+  "debut": 13.107,
+  "fin": 14.015
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le Père Noël n'est jamais venu. Jamais. Aucune cheminée ne sort de la boule.",
+  "debut": 14.395,
+  "fin": 17.922
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Alors ici, on s'offre les cadeaux nous-mêmes. Maman m'offre une écharpe. Tous les ans. La même.",
+  "debut": 18.302,
+  "fin": 22.929
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Douze ans. Et à dix-huit heures, je ne m'attache jamais. C'est trop long.",
+  "debut": 23.309,
+  "fin": 26.489
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Alors quand on secoue la boule, je vole avec la neige. Jusqu'en haut. Contre le verre.",
+  "debut": 26.869,
+  "fin": 30.626
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Et de là-haut, on voit dehors. Un sapin énorme. Des guirlandes. Et une cheminée. Une vraie.",
+  "debut": 31.006,
+  "fin": 35.121
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Dehors, le Père Noël passe. Il faut juste qu'il sache qu'on existe.",
+  "debut": 35.501,
+  "fin": 38.21
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Alors j'ai écrit une lettre. Signée par toute la ville.",
+  "debut": 38.59,
+  "fin": 40.541
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Biscotte a mis sa patte. Le maire a signé trois fois. Et il a ajouté sa liste. Trois pages.",
+  "debut": 40.921,
+  "fin": 45.031
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Restait un problème. Le verre est partout. Même sous nos pieds.",
+  "debut": 45.411,
+  "fin": 48.067
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Mais tout en haut, il y a une fissure. Grande comme une boîte aux lettres. Personne ne sait d'où elle vient.",
+  "debut": 48.447,
+  "fin": 52.274
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Le vingt décembre, à dix-huit heures moins une, j'étais prêt. La lettre dans les dents.",
+  "debut": 52.654,
+  "fin": 55.855
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "La main a secoué la boule. J'ai volé. Plus haut que d'habitude.",
+  "debut": 56.235,
+  "fin": 59.075
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "J'ai poussé la lettre dans la fissure. Elle est passée.",
+  "debut": 59.455,
+  "fin": 61.653
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Pour la première fois, quelque chose était sorti de la ville.",
+  "debut": 62.033,
+  "fin": 64.189
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Le lendemain, on a attendu. Rien.",
+  "debut": 64.569,
+  "fin": 66.299
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Et le soir, à dix-huit heures, personne n'a secoué la boule. Pour la première fois de l'histoire.",
+  "debut": 66.679,
+  "fin": 70.176
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "À minuit, une lumière s'est allumée dehors.",
+  "debut": 70.556,
+  "fin": 72.154
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Contre la boule, il y avait un papier. Écrit en énorme. Et à l'envers.",
+  "debut": 72.534,
+  "fin": 75.946
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Trois mots.",
+  "debut": 76.726,
+  "fin": 77.127
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Vous êtes vivants ?",
+  "debut": 78.207,
+  "fin": 78.762
+ }
+]

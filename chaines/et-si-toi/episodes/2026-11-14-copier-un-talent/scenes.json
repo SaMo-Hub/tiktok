@@ -1,0 +1,189 @@
+{
+  "slug": "2026-11-14-copier-un-talent",
+  "title": "Et si tu pouvais copier n'importe quel talent en un seul regard ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Tu joues du piano comme un génie.",
+      "pause": 0.12
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et tu n'as jamais pris un seul cours.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : un seul regard sur quelqu'un, et tu copies son talent.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Copie numéro un : le piano.",
+      "pause": 0.45
+    },
+    {
+      "id": "s03",
+      "shot": "gare",
+      "text": "À la gare, un pianiste joue. Tu le regardes une seconde.",
+      "pause": 0.12
+    },
+    {
+      "id": "s03b",
+      "shot": "gare",
+      "text": "Et tes doigts savent tout.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03c",
+      "shot": "applaudit",
+      "text": "Les gens filment. Ils applaudissent. Et toi, tu ne ressens rien.",
+      "pause": 0.15
+    },
+    {
+      "id": "s03d",
+      "shot": "applaudit",
+      "text": "Dix ans de travail. Mais pas les tiens.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Copie numéro deux : la cuisine.",
+      "pause": 0.45
+    },
+    {
+      "id": "s04",
+      "shot": "tele",
+      "text": "Un regard sur un grand chef à la télé.",
+      "pause": 0.12
+    },
+    {
+      "id": "s04b",
+      "shot": "tele",
+      "text": "Le soir même, tu cuisines comme un restaurant étoilé.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04c",
+      "shot": "repas",
+      "text": "Mais où tu as appris ça ?",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s04d",
+      "shot": "repas",
+      "text": "Nulle part. Tu as juste regardé.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Copie numéro trois : la danse.",
+      "pause": 0.45
+    },
+    {
+      "id": "s05",
+      "shot": "piste",
+      "text": "Au mariage de ta cousine, un invité danse comme un pro.",
+      "pause": 0.12
+    },
+    {
+      "id": "s05b",
+      "shot": "piste",
+      "text": "Un regard. Et c'est toi qui enflammes la piste.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05c",
+      "shot": "reproche",
+      "text": "Hé ! C'est mes pas, ça !",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+4%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s05d",
+      "shot": "reproche",
+      "text": "Il a raison. Même tes pas ne sont pas à toi.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06",
+      "shot": "montage",
+      "text": "Alors tu copies tout. Le foot. Le chant. Les maths.",
+      "pause": 0.12
+    },
+    {
+      "id": "s06b",
+      "shot": "montage",
+      "text": "Quarante-sept talents. Et zéro fierté.",
+      "pause": 0.35
+    },
+    {
+      "id": "s07",
+      "shot": "miroir",
+      "text": "Un soir, tu te regardes dans le miroir, pour copier ton propre talent.",
+      "pause": 0.25
+    },
+    {
+      "id": "s07b",
+      "shot": "miroir",
+      "text": "Rien ne se passe.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07c",
+      "shot": "miroir",
+      "text": "Tu n'en as aucun.",
+      "pause": 0.4
+    },
+    {
+      "id": "s08",
+      "shot": "dessine",
+      "text": "Alors tu fermes les yeux. Pour ne copier personne.",
+      "pause": 0.15
+    },
+    {
+      "id": "s08b",
+      "shot": "dessine",
+      "text": "Et tu dessines. Tout seul. Un bonhomme tout tordu.",
+      "pause": 0.25
+    },
+    {
+      "id": "s08c",
+      "shot": "dessin",
+      "text": "C'est le dessin le plus moche de ta vie.",
+      "pause": 0.2
+    },
+    {
+      "id": "s08d",
+      "shot": "dessin",
+      "text": "Et tu n'as jamais été aussi fier.",
+      "pause": 0.45
+    },
+    {
+      "id": "s09",
+      "shot": "fin",
+      "text": "Le lendemain, tu repasses devant le piano de la gare.",
+      "pause": 0.6
+    }
+  ]
+}

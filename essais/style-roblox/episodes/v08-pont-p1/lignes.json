@@ -1,0 +1,149 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, il neige toujours d'un côté de la rivière. De l'autre, c'est toujours l'été.",
+  "debut": 0.25,
+  "fin": 3.714
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Entre les deux, un seul pont. Et on n'a le droit de le traverser qu'une fois dans sa vie. Pas de retour.",
+  "debut": 4.294,
+  "fin": 8.408
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Côté hiver, les enfants n'ont jamais vu une fleur. Ils croient que les fleurs, ça se tricote.",
+  "debut": 8.988,
+  "fin": 12.205
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Côté été, on n'a jamais vu la neige. Le boulanger vend de la glace pilée. Trois euros le flocon.",
+  "debut": 12.685,
+  "fin": 16.609
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le maire, lui, a traversé une fois, pour un week-end au ski. Ça fait vingt ans qu'il vit à la plage, en combinaison de ski.",
+  "debut": 17.089,
+  "fin": 21.477
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Côté été. Douze ans. Et elle, c'est Lou. Côté hiver.",
+  "debut": 22.057,
+  "fin": 25.583
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Là où la rivière est la plus étroite, on se voit tous les jours. Elle a toujours le nez rouge. Moi, toujours un coup de soleil.",
+  "debut": 26.063,
+  "fin": 30.623
+ },
+ {
+  "ligne": 7,
+  "qui": "lou",
+  "texte": "Elles sentent quoi, les vraies fleurs ?",
+  "debut": 31.103,
+  "fin": 32.466
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Alors chaque jour, je lui en lance une. Elle les garde dans la neige. Ça les conserve.",
+  "debut": 32.946,
+  "fin": 36.043
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Elle, elle me lance des boules de neige. Le temps qu'elles arrivent, c'est de l'eau.",
+  "debut": 36.523,
+  "fin": 39.643
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Sur le pont, il y a une écharpe accrochée. À moitié brûlée. Elle est là depuis toujours. Personne n'y touche.",
+  "debut": 40.323,
+  "fin": 45.156
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Maman, elle, porte une écharpe même quand il fait quarante degrés. Elle dit qu'elle est frileuse.",
+  "debut": 45.636,
+  "fin": 49.354
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Et maman ne s'approche jamais de la rivière. Jamais.",
+  "debut": 49.834,
+  "fin": 51.874
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Un soir, Lou n'a pas attrapé ma fleur. Elle pleurait.",
+  "debut": 52.654,
+  "fin": 55.17
+ },
+ {
+  "ligne": 14,
+  "qui": "lou",
+  "texte": "Mes parents partent vivre dans la montagne. Tout au fond de l'hiver. Dans trois jours.",
+  "debut": 55.65,
+  "fin": 59.599
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Trois jours. Après, plus de rivière étroite. Plus de fleurs. Plus rien.",
+  "debut": 60.179,
+  "fin": 63.576
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "On ne traverse le pont qu'une fois. Alors j'ai décidé de garder ma fois pour elle.",
+  "debut": 64.156,
+  "fin": 67.136
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "J'ai préparé mon sac. Mon pull le plus épais. Et une fleur.",
+  "debut": 67.716,
+  "fin": 70.988
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "À minuit, je suis allé au pont. Au milieu, là où la neige et le soleil se mélangent, il y avait quelqu'un.",
+  "debut": 71.668,
+  "fin": 75.848
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Maman. Elle tenait l'écharpe brûlée. Et elle avait l'autre moitié autour du cou.",
+  "debut": 76.728,
+  "fin": 80.203
+ },
+ {
+  "ligne": 20,
+  "qui": "mere",
+  "texte": "Si tu traverses, tu ne reviens jamais, Léo. Je le sais. Moi, je l'ai fait.",
+  "debut": 81.183,
+  "fin": 85.182
+ }
+]

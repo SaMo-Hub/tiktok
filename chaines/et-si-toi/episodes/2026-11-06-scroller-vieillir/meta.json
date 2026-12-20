@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque minute passée à scroller te faisait vieillir d'une heure ?",
+  "texte_tiktok": "Et si chaque minute passée à scroller te faisait vieillir d'une heure ? Les toilettes, le lit, ton petit frère accro aux vidéos… et cette vidéo, elle t'a coûté combien ? 📱👴 Tu scrolles combien d'heures par jour, toi ?\n\n#etsitoi #etsi #superpouvoir #tempsdecran #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (réplique du petit frère : fr-FR-RemyMultilingualNeural −4 %, −12 Hz)",
+  "duree_s": 63.5,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "1 MIN = 1 H"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aedb8df342c8dd80091d164",
+    "prevue": "2026-11-08T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-06-scroller-vieillir",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793964253/tiktok/et-si-toi/2026-11-06-scroller-vieillir.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-08T09:02:57.013Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7705723151010794785"
+  },
+  "pret_a_publier": true
+}

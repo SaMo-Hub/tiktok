@@ -1,0 +1,19 @@
+[
+  { "id": "accroche", "line": 0, "decor": "couloir, porte à hublot", "cadrage": "cadre dans le cadre, lente avancée", "action": "Tani seul dans la pièce, lit le journal" },
+  { "id": "ingenieur", "line": 1, "decor": "open space Sony", "cadrage": "plan d'ensemble", "action": "étiquette « SHUSAKU TANI, ingénieur chez Sony · 32 ans »" },
+  { "id": "supprime", "line": 2, "decor": "open space", "cadrage": "plan moyen", "action": "le bureau se vide, tampon « POSTE SUPPRIMÉ »" },
+  { "id": "refuse", "line": 2, "word": "On", "decor": "open space", "cadrage": "plan moyen", "action": "le patron tend l'enveloppe « RETRAITE ANTICIPÉE », « NON. »" },
+  { "id": "piece", "line": 3, "decor": "petite pièce grise", "cadrage": "plan large", "action": "Tani seul, bureau vide, horloge" },
+  { "id": "journees", "line": 4, "decor": "petite pièce", "cadrage": "plan moyen", "action": "journal, ordinateur, manuel, calés sur les mots" },
+  { "id": "rapport", "line": 5, "decor": "petite pièce, le soir", "cadrage": "plan moyen", "action": "le rapport du jour s'écrit" },
+  { "id": "deux-ans", "line": 6, "decor": "petite pièce", "cadrage": "fixe", "action": "le calendrier défile de 2010 à 2013, « + 2 ANS »" },
+  { "id": "nom", "line": 7, "decor": "carton", "cadrage": "frontal", "action": "追い出し部屋 / OIDASHI-BEYA / « chambre d'expulsion »" },
+  { "id": "tribunal", "line": 8, "decor": "tribunal", "cadrage": "plan d'ensemble", "action": "le juge frappe sur « juges », liste des conditions" },
+  { "id": "retirent", "line": 9, "decor": "petite pièce", "cadrage": "plan moyen", "action": "les objets disparaissent, le patron guette à la porte" },
+  { "id": "presse", "line": 10, "decor": "une de journal", "cadrage": "frontal", "action": "« ENQUÊTE SUR LES CHAMBRES D'EXPULSION »" },
+  { "id": "studio", "line": 11, "decor": "infographie", "cadrage": "frontal", "action": "20 silhouettes, la moitié s'en vont sur « moitié »" },
+  { "id": "dement", "line": 12, "decor": "conférence de presse", "cadrage": "avancée", "action": "le porte-parole, impassible" },
+  { "id": "plaque", "line": 13, "decor": "porte à hublot", "cadrage": "gros plan sur la plaque", "action": "« SALLE 4B » devient « SALLE DE CONCEPTION DE CARRIÈRE »" },
+  { "id": "sourire", "line": 14, "decor": "open space", "cadrage": "gros plan du patron", "action": "grand sourire sur « sourire »" },
+  { "id": "boucle", "line": 14, "word": "méfie", "decor": "porte à hublot", "cadrage": "retour exact au cadrage de l'accroche", "action": "la vidéo boucle" }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "promesse",
+  "line": 1
+ },
+ {
+  "id": "suspect",
+  "line": 1,
+  "word": "maître"
+ },
+ {
+  "id": "hall",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "timbres",
+  "line": 2,
+  "word": "timbres"
+ },
+ {
+  "id": "vitrine",
+  "line": 3
+ },
+ {
+  "id": "vide",
+  "line": 3,
+  "word": "disparaît"
+ },
+ {
+  "id": "ignorent",
+  "line": 4
+ },
+ {
+  "id": "juste",
+  "line": 4,
+  "word": "prennent",
+  "transition": "whip"
+ },
+ {
+  "id": "cherche",
+  "line": 5,
+  "transition": "fade"
+ },
+ {
+  "id": "rancon",
+  "line": 6,
+  "transition": "whip"
+ },
+ {
+  "id": "piege",
+  "line": 7,
+  "transition": "fade"
+ },
+ {
+  "id": "polonais",
+  "line": 8,
+  "transition": "fade"
+ },
+ {
+  "id": "promenade",
+  "line": 9,
+  "transition": "fade"
+ },
+ {
+  "id": "pickles",
+  "line": 9,
+  "word": "colley"
+ },
+ {
+  "id": "haie",
+  "line": 10
+ },
+ {
+  "id": "renifle",
+  "line": 10,
+  "word": "renifle"
+ },
+ {
+  "id": "ouvre",
+  "line": 11
+ },
+ {
+  "id": "doree",
+  "line": 11,
+  "word": "femme"
+ },
+ {
+  "id": "fonce",
+  "line": 12,
+  "transition": "whip"
+ },
+ {
+  "id": "enfait",
+  "line": 13,
+  "transition": "fade"
+ },
+ {
+  "id": "portefeuille",
+  "line": 14,
+  "transition": "whip"
+ },
+ {
+  "id": "interro",
+  "line": 15,
+  "transition": "whip"
+ },
+ {
+  "id": "relache",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "bonne",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "mauvaise",
+  "line": 18,
+  "transition": "whip"
+ },
+ {
+  "id": "medaille",
+  "line": 19,
+  "transition": "whip"
+ },
+ {
+  "id": "film",
+  "line": 19,
+  "word": "joue"
+ },
+ {
+  "id": "banquet",
+  "line": 19,
+  "word": "banquet",
+  "transition": "fade"
+ },
+ {
+  "id": "assiettes",
+  "line": 20
+ },
+ {
+  "id": "rio",
+  "line": 21,
+  "transition": "fade"
+ },
+ {
+  "id": "rio2",
+  "line": 21,
+  "word": "deuxième"
+ },
+ {
+  "id": "fin",
+  "line": 22,
+  "transition": "fade"
+ }
+]

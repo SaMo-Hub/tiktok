@@ -1,0 +1,170 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, une moitié vit sous l'eau. L'autre, dans le sable.",
+  "debut": 0.25,
+  "fin": 2.795
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Entre les deux, un mur d'eau. Plus haut que les nuages. Et une seule règle : ne jamais le toucher.",
+  "debut": 3.075,
+  "fin": 7.009
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Sinon, l'océan entier s'écroule sur nous. C'est ce que dit papi.",
+  "debut": 7.389,
+  "fin": 9.827
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Côté sable, il ne pleut jamais. On se lave avec du sable. On est propres, mais on gratte.",
+  "debut": 10.207,
+  "fin": 14.018
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Côté eau, ils respirent l'eau. Pour eux, l'air, c'est la noyade. Ils ont peur du vent.",
+  "debut": 14.398,
+  "fin": 18.276
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Leurs pompiers n'ont jamais vu de feu. Ils s'entraînent sur des homards.",
+  "debut": 18.656,
+  "fin": 21.383
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Côté sable. Douze ans. Et le jour de la rentrée, je l'ai vue.",
+  "debut": 21.863,
+  "fin": 25.629
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "De l'autre côté du mur. Une fille. Les cheveux qui flottaient comme des algues. Elle me regardait.",
+  "debut": 26.009,
+  "fin": 30.253
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "À travers le mur, on ne s'entend pas. Alors j'ai écrit dans le sable : « Salut. »",
+  "debut": 30.733,
+  "fin": 33.64
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Elle a soufflé des bulles. Les bulles ont fait des lettres. Nina.",
+  "debut": 34.02,
+  "fin": 36.363
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Le lendemain, elle est revenue. Et le jour d'après. Tous les jours, à seize heures.",
+  "debut": 36.843,
+  "fin": 39.686
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Elle m'a demandé ce qu'était le soleil. J'ai dessiné un rond. Elle a ri. Des bulles partout.",
+  "debut": 40.066,
+  "fin": 43.664
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Un jour, elle a écrit : « Tu as la main chaude ? » Je ne savais pas. Personne ne m'avait jamais tenu la main.",
+  "debut": 44.144,
+  "fin": 48.114
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Sur le mur, juste à notre place, il y a un cœur gravé. Deux initiales. Et une date : mille cinq cent vingt-six. Personne ne sait qui c'est.",
+  "debut": 48.694,
+  "fin": 55.462
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Mais quelqu'un nous avait vus. Le maire.",
+  "debut": 56.042,
+  "fin": 57.564
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Le lendemain, il y avait des barrières. Et un gardien.",
+  "debut": 57.944,
+  "fin": 60.313
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "De l'autre côté, la mère de Nina l'a tirée par le bras. Elle n'avait pas l'air fâchée. Elle avait l'air terrifiée.",
+  "debut": 60.693,
+  "fin": 65.467
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Nina a eu le temps d'écrire deux mots. « Ce soir. Minuit. »",
+  "debut": 65.947,
+  "fin": 68.044
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "À minuit, je suis passé sous les barrières. Elle était là.",
+  "debut": 68.524,
+  "fin": 70.967
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "On a levé nos mains. Chacun de son côté. À un centimètre du mur.",
+  "debut": 71.447,
+  "fin": 74.295
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Papi dit que l'océan va s'écrouler. Le maire dit qu'on ira en prison. Sa mère, elle, avait peur d'autre chose.",
+  "debut": 74.775,
+  "fin": 79.169
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Nina a écrit avec ses bulles. « Un… »",
+  "debut": 79.749,
+  "fin": 81.65
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "« Deux… »",
+  "debut": 82.73,
+  "fin": 83.082
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "« Trois. »",
+  "debut": 84.262,
+  "fin": 84.551
+ }
+]

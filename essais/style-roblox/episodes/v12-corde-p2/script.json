@@ -1,0 +1,132 @@
+{
+ "titre": "La corde de lettres — partie 2 (fin)",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "celeste": {
+   "voix": "nina",
+   "niveau_db": 0
+  },
+  "mathilde": {
+   "voix": "mere",
+   "niveau_db": 0
+  }
+ },
+ "affichage": {
+  "dix-huit ans": "18 ans",
+  "Six cents lettres": "600 lettres",
+  "soixante ans": "60 ans",
+  "trois cents mètres": "300 mètres",
+  "cent ballons": "100 ballons",
+  "six cent unième": "601ᵉ"
+ },
+ "vitesse_commune": 1.15,
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, la moitié vit sur les nuages, l'autre en bas, dans le brouillard. Et le maire venait de couper la seule corde.",
+   0.5
+  ],
+  [
+   "narr",
+   "Une corde tressée avec ses propres lettres d'amour.",
+   0.5
+  ],
+  [
+   "narr",
+   "Il les avait écrites à dix-huit ans, là-haut. Il les lançait par-dessus bord, pour une fille d'en bas. Six cents lettres. Elle n'a jamais répondu.",
+   0.5
+  ],
+  [
+   "narr",
+   "Du moins, c'est ce qu'il croyait.",
+   0.6
+  ],
+  [
+   "narr",
+   "En bas, il y a une très vieille dame qui tricote au pied de la corde, depuis toujours. Madame Mathilde.",
+   0.4
+  ],
+  [
+   "mathilde",
+   "Il les a lancées. Moi, je les ai tressées.",
+   0.6,
+   {
+    "emotion": "tendre"
+   }
+  ],
+  [
+   "narr",
+   "Elle ne pouvait pas monter. Alors elle a tressé ses lettres, une par une, pour lui faire un chemin. Pendant soixante ans.",
+   0.6
+  ],
+  [
+   "narr",
+   "La corde, c'était sa réponse. Et lui ne l'avait jamais regardée.",
+   1.1
+  ],
+  [
+   "narr",
+   "Il fallait qu'il le sache. Mais sans corde, rien ne monte.",
+   0.4
+  ],
+  [
+   "narr",
+   "Alors on a refait la corde. Avec ses lettres à lui. Il manquait trois cents mètres.",
+   0.4
+  ],
+  [
+   "narr",
+   "Toute la ville d'en bas s'est mise à écrire. Le boulanger, une lettre à sa baguette. Maman, à son prof de maths. Papi, la première lettre de sa vie.",
+   0.5
+  ],
+  [
+   "narr",
+   "On a tressé toute la nuit. Au matin, on a accroché le bout à cent ballons.",
+   0.4
+  ],
+  [
+   "narr",
+   "En haut, quelqu'un l'a attrapée.",
+   0.4
+  ],
+  [
+   "celeste",
+   "Léo ! C'est toi ? Il y a quoi au bout ?",
+   0.4,
+   {
+    "emotion": "excitee"
+   }
+  ],
+  [
+   "narr",
+   "Au bout, il y avait la toute première lettre du maire. Et en dessous, une ligne de Mathilde.",
+   0.5
+  ],
+  [
+   "narr",
+   "Céleste l'a portée au maire. Il l'a lue. Il s'est assis par terre. Et il a pleuré dans sa grosse moustache.",
+   1.5
+  ],
+  [
+   "narr",
+   "Le lendemain, le seau est redescendu. Dedans, une lettre du maire pour Mathilde. La six cent unième.",
+   0.6
+  ],
+  [
+   "narr",
+   "Elle a répondu en un mot : « Enfin. »",
+   1.5
+  ],
+  [
+   "narr",
+   "Depuis, ils se parlent tous les soirs. Avec mon pot de yaourt.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et le maire a arrêté d'envoyer des factures. Il dit qu'il n'a plus le temps. Il écrit.",
+   0.3
+  ]
+ ]
+}

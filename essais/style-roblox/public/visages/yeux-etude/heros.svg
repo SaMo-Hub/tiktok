@@ -1,0 +1,23 @@
+<svg width="1100" height="864" viewBox="0 0 1100 864" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="he-ouv"><path d="M150 488 L410 500 L780 520 C860 580 925 650 945 735 L900 770 C820 800 700 815 560 812 L430 802 C340 780 250 720 140 592 Z"/></clipPath></defs>
+<g id="10 Sourcil"><path d="M52 122 C150 72 330 62 520 128 C710 196 900 292 1066 468 C1020 470 986 432 948 398 C800 284 640 212 480 168 C330 128 180 122 58 136 Z" fill="#120a06"/></g>
+<g id="09 Plis de paupiere" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M68 268 C250 246 450 282 620 332 C780 382 900 442 962 512" stroke="#7c4a1c" stroke-width="14"/>
+<path d="M182 356 C400 350 620 402 800 472 C872 502 922 542 942 584" stroke="#b06a1e" stroke-width="14"/>
+</g>
+<g id="02 Blanc de l'oeil"><path d="M150 488 L410 500 L780 520 C860 580 925 650 945 735 L900 770 C820 800 700 815 560 812 L430 802 C340 780 250 720 140 592 Z" fill="#dcdce2"/></g>
+<g id="03 Regard" clip-path="url(#he-ouv)">
+<path id="ombre du blanc" d="M140 480 H420 V590 L140 596 Z" fill="#7272b8"/>
+<path id="ombre cote nez" d="M800 640 L960 640 L960 760 L840 700 Z" fill="#7272b8"/>
+<g id="Pupille + iris">
+<path id="iris" d="M398 500 L764 518 C812 560 828 650 802 732 C792 772 770 798 740 804 L440 798 C400 772 370 700 374 620 C376 570 384 530 398 500 Z" fill="#7b4a0c"/>
+<path id="iris - bord sombre" d="M398 500 C384 530 376 570 374 620 C370 700 400 772 440 798 L462 798 C424 770 398 700 400 622 C402 572 410 530 424 502 Z" fill="#5a3406"/>
+<circle id="pupille lumineuse" cx="602" cy="640" r="90" fill="#f3ba4c"/>
+</g>
+</g>
+<g id="04 Contour du bas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M130 600 C170 660 220 715 270 750 C320 780 380 800 430 806" stroke="#3a2208" stroke-width="16"/>
+<path d="M440 815 C560 835 720 838 900 822" stroke="#e58a22" stroke-width="22"/>
+</g>
+<g id="01 Masse des cils"><path d="M66 378 C200 374 420 398 560 438 C720 480 862 540 932 640 C948 682 952 712 950 736 C930 700 900 660 860 622 C780 562 650 524 540 514 L400 502 L160 490 L142 596 C100 520 76 440 66 378 Z" fill="#0d0a12"/></g>
+</svg>

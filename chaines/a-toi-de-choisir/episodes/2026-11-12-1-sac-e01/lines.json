@@ -1,0 +1,164 @@
+[
+ {
+  "text": "Tu viens de trouver deux millions d'euros.",
+  "start": 0.071,
+  "end": 1.793,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Dans un vieux sac de sport, acheté 15 € d'occasion.",
+  "start": 2.08,
+  "end": 4.997,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Et la suite, c'est toi qui l'écris.",
+  "start": 5.278,
+  "end": 6.991,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Tu comptes. Ça te prend toute la nuit.",
+  "start": 7.191,
+  "end": 9.122,
+  "bloc": "1 · le volume"
+ },
+ {
+  "text": "40 000 billets de 50 €.",
+  "start": 9.378,
+  "end": 11.127,
+  "bloc": "1 · le volume"
+ },
+ {
+  "text": "Tous neufs. Et leurs numéros se suivent.",
+  "start": 11.398,
+  "end": 13.778,
+  "bloc": "1 · le volume"
+ },
+ {
+  "text": "Premier réflexe : tout claquer.",
+  "start": 14.008,
+  "end": 15.635,
+  "bloc": "2 · dépenser"
+ },
+ {
+  "text": "Sauf qu'en France, tu ne peux pas payer un commerçant plus de 1 000 € en liquide.",
+  "start": 15.996,
+  "end": 19.848,
+  "bloc": "2 · dépenser"
+ },
+ {
+  "text": "Une voiture, un appart ? Impossible en billets.",
+  "start": 20.194,
+  "end": 22.803,
+  "bloc": "2 · dépenser"
+ },
+ {
+  "text": "Alors, la banque ?",
+  "start": 23.12,
+  "end": 24.129,
+  "bloc": "3 · la banque"
+ },
+ {
+  "text": "Au-delà de 10 000 € d'espèces déposés dans le mois, elle prévient Tracfin.",
+  "start": 24.405,
+  "end": 28.32,
+  "bloc": "3 · la banque"
+ },
+ {
+  "text": "Automatiquement. Le service de l'État qui traque l'argent sale.",
+  "start": 28.62,
+  "end": 31.754,
+  "bloc": "3 · la banque"
+ },
+ {
+  "text": "Et garder de l'argent qui n'est pas à toi, ça peut être du vol.",
+  "start": 32.049,
+  "end": 34.926,
+  "bloc": "4 · la loi"
+ },
+ {
+  "text": "Jusqu'à trois ans de prison.",
+  "start": 35.306,
+  "end": 36.373,
+  "bloc": "4 · la loi"
+ },
+ {
+  "text": "Tu repenses au vendeur.",
+  "start": 36.654,
+  "end": 37.612,
+  "bloc": "relance"
+ },
+ {
+  "text": "Un type pressé, sur un parking. Il n'a même pas compté ta monnaie.",
+  "start": 37.914,
+  "end": 41.212,
+  "bloc": "relance"
+ },
+ {
+  "text": "Tu retournes voir l'annonce.",
+  "start": 41.463,
+  "end": 42.537,
+  "bloc": "relance"
+ },
+ {
+  "text": "Supprimée. Le compte du vendeur aussi.",
+  "start": 42.883,
+  "end": 44.957,
+  "bloc": "relance"
+ },
+ {
+  "text": "Et là, ton téléphone vibre. Numéro inconnu.",
+  "start": 45.278,
+  "end": 47.826,
+  "bloc": "message"
+ },
+ {
+  "text": "« Il y a eu une erreur. Ce sac n'était pas à vendre. »",
+  "start": 48.183,
+  "end": 50.812,
+  "bloc": "message"
+ },
+ {
+  "text": "« Je passe le récupérer à sept heures. »",
+  "start": 51.183,
+  "end": 52.877,
+  "bloc": "message"
+ },
+ {
+  "text": "« *Ne l'ouvre pas.* »",
+  "start": 53.173,
+  "end": 54.031,
+  "bloc": "message"
+ },
+ {
+  "text": "Tu ne lui as jamais donné ton numéro.",
+  "start": 54.351,
+  "end": 56.116,
+  "bloc": "message"
+ },
+ {
+  "text": "Il arrive dans quatre heures. Tu lui dis quoi ?",
+  "start": 56.481,
+  "end": 58.448,
+  "bloc": "vote"
+ },
+ {
+  "text": "Avouer, c'est perdre deux millions.",
+  "start": 58.81,
+  "end": 60.465,
+  "bloc": "vote"
+ },
+ {
+  "text": "Mentir… et s'il le savait déjà ?",
+  "start": 60.807,
+  "end": 62.798,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode deux.",
+  "start": 63.139,
+  "end": 66.458,
+  "bloc": "vote"
+ }
+]

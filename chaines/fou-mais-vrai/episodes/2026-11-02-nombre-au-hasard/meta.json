@@ -1,0 +1,33 @@
+{
+  "titre": "Pourquoi tu n'arrives pas à choisir un nombre au hasard",
+  "legende": "Hugo parie 10 € que personne ne devinera son nombre entre 1 et 10… et la foraine sort un 7 🃏 Pas de magie : ton cerveau est très mauvais pour faire du hasard. Un prof démasquait les tricheurs d'un coup d'œil, et un fraudeur a été trahi par ses faux chèques « au hasard » 🤯 Alors, c'était quoi ton nombre ? 👇",
+  "hashtags": [
+    "#foumaisvrai",
+    "#cerveau",
+    "#hasard",
+    "#maths",
+    "#psychologie",
+    "#culturegenerale"
+  ],
+  "duree_s": 109.3,
+  "couverture": {
+    "image_s": 6.5,
+    "texte": "Tu as pensé au 7 ?"
+  },
+  "etiquette_ia": false,
+  "commentaire_sources": "Sources : Kubovy & Psotka, « The predominance of seven… », J. of Experimental Psychology (1976) ; Veritasium, « Why is this number everywhere? » (2019, sondage d'environ 200 000 personnes) ; Theodore P. Hill, « The difficulty of faking data », Chance (1999) ; Mark J. Nigrini, « I've Got Your Number », Journal of Accountancy (1999), affaire State of Arizona v. Wayne James Nelson (1993). « Huit fois sur dix » : probabilité calculée d'au moins six résultats identiques d'affilée en 200 lancers. Hugo, la foraine, les montants des chèques et les visages sont des illustrations.",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae838251a965d64fbf59010",
+    "prevue": "2026-11-03T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-02-nombre-au-hasard",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793603618/tiktok/fou-mais-vrai/2026-11-02-nombre-au-hasard.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-03T18:06:35.608Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7704007613742091553"
+  },
+  "pret_a_publier": true
+}

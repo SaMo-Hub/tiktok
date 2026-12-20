@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tes parents voyaient ton écran de téléphone en direct ?",
+  "texte_tiktok": "Et si tes parents voyaient ton écran de téléphone en direct ? Tes recherches, ton crush, ton mensonge… tout passe sur la télé du salon 📺 Jusqu'au jour où tu trouves le bouton SOURCE. Qu'est-ce qu'ils verraient en premier sur le tien ?\n\n#etsitoi #etsi #superpouvoir #parents #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; réplique du père : fr-FR-HenriNeural -8 %, -12 Hz",
+  "duree_s": 64.2,
+  "couverture": {
+    "image_s": 4.2,
+    "texte": "ILS VOIENT TOUT"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aeec0b9a7751de7c9cc91c1",
+    "prevue": "2026-11-09T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-07-ecran-en-direct",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794031799/tiktok/et-si-toi/2026-11-07-ecran-en-direct.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-09T06:31:55.076Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7706055321965333792"
+  },
+  "pret_a_publier": true
+}

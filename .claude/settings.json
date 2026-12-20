@@ -1,0 +1,25 @@
+{
+  "claudeMdExcludes": [
+    "/Users/smoricet/CLAUDE.md"
+  ],
+  "disableClaudeAiConnectors": true,
+  "deniedMcpServers": [
+    {
+      "serverName": "mempalace"
+    },
+    {
+      "serverName": "mobbin"
+    },
+    {
+      "serverName": "muscu"
+    },
+    {
+      "serverName": "supabase"
+    }
+  ],
+  "enabledPlugins": {
+    "ds-unowhy@ds-unowhy": false,
+    "swift-lsp@claude-plugins-official": false,
+    "rust-analyzer-lsp@claude-plugins-official": false
+  }
+}

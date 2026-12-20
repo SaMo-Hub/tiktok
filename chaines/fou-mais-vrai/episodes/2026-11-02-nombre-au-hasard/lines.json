@@ -1,0 +1,128 @@
+[
+ {
+  "line": 0,
+  "text": "Hugo parie dix euros que personne ne devinera le nombre qu'il a en tête, entre [1](un) et [10](dix).",
+  "start": 0.22,
+  "end": 4.3
+ },
+ {
+  "line": 1,
+  "text": "La foraine retourne sa carte : [7](sept). Hugo a perdu… et ce n'est pas de la magie.",
+  "start": 4.7,
+  "end": 8.791
+ },
+ {
+  "line": 2,
+  "text": "Car le [7](sept), c'est le nombre que presque tout le monde choisit.",
+  "start": 9.191,
+  "end": 11.911
+ },
+ {
+  "line": 3,
+  "text": "En [1976](mille neuf cent soixante-seize), des chercheurs de l'université Yale demandent à [558](cinq cent cinquante-huit) personnes de choisir un chiffre, de [0](zéro) à [9](neuf).",
+  "start": 12.311,
+  "end": 18.992
+ },
+ {
+  "line": 4,
+  "text": "Au hasard, chaque chiffre devrait sortir une fois sur dix. Le [7](sept), lui, sort plus d'une fois sur quatre.",
+  "start": 19.392,
+  "end": 24.882
+ },
+ {
+  "line": 5,
+  "text": "Une explication : le [7](sept) a l'air plus « au hasard » que les autres. Pas pair, pas rond, pas au bord.",
+  "start": 25.282,
+  "end": 30.873
+ },
+ {
+  "line": 6,
+  "text": "Hugo veut sa revanche : entre [1](un) et [100](cent), cette fois. Et il choisit… [37](trente-sept).",
+  "start": 31.273,
+  "end": 35.643
+ },
+ {
+  "line": 7,
+  "text": "Raté encore : quand un vidéaste scientifique a sondé deux cent mille personnes, [37](trente-sept), [73](soixante-treize) et [77](soixante-dix-sept) étaient parmi les plus choisis.",
+  "start": 36.043,
+  "end": 43.424
+ },
+ {
+  "line": 8,
+  "text": "Alors Hugo change de jeu : il invente une suite de pile ou face. Pile, face, face, pile, face…",
+  "start": 43.824,
+  "end": 49.794
+ },
+ {
+  "line": 9,
+  "text": "Mauvaise idée. Aux États-Unis, le professeur de maths Theodore Hill donnait ce devoir à ses étudiants.",
+  "start": 50.294,
+  "end": 55.085
+ },
+ {
+  "line": 10,
+  "text": "Lancer une vraie pièce deux cents fois… ou faire semblant, et tout inventer.",
+  "start": 55.485,
+  "end": 59.025
+ },
+ {
+  "line": 11,
+  "text": "Le lendemain, il démasquait la plupart des tricheurs d'un seul coup d'œil.",
+  "start": 59.425,
+  "end": 62.505
+ },
+ {
+  "line": 12,
+  "text": "Son astuce : en deux cents vrais lancers, huit fois sur dix, il y a six piles ou six faces d'affilée.",
+  "start": 62.905,
+  "end": 67.726
+ },
+ {
+  "line": 13,
+  "text": "Les tricheurs n'osent jamais : six fois pareil, ça n'a pas l'air du hasard. Alors ils alternent.",
+  "start": 68.126,
+  "end": 72.816
+ },
+ {
+  "line": 14,
+  "text": "Et les enquêteurs anti-fraude connaissent très bien ce piège.",
+  "start": 73.216,
+  "end": 75.716
+ },
+ {
+  "line": 15,
+  "text": "En [1993](mille neuf cent quatre-vingt-treize), en Arizona, un responsable des finances de l'État est condamné pour avoir détourné près de deux millions de dollars.",
+  "start": 76.116,
+  "end": 82.856
+ },
+ {
+  "line": 16,
+  "text": "L'argent était parti en [23](vingt-trois) chèques vers une fausse entreprise, avec des montants bien « au hasard » : rien de rond, des centimes partout.",
+  "start": 83.256,
+  "end": 89.917
+ },
+ {
+  "line": 17,
+  "text": "Mais presque tous juste en dessous de [100 000 dollars](cent mille dollars)… et plus de neuf sur dix commençaient par [7](sept), [8](huit) ou [9](neuf).",
+  "start": 90.317,
+  "end": 95.597
+ },
+ {
+  "line": 18,
+  "text": "Or dans de vrais comptes, près d'un montant sur trois commence par un [1](un). C'est la loi de Benford.",
+  "start": 95.997,
+  "end": 100.267
+ },
+ {
+  "line": 19,
+  "text": "Le vrai hasard a l'air bizarre. Le faux a l'air… trop parfait.",
+  "start": 100.667,
+  "end": 103.797
+ },
+ {
+  "line": 20,
+  "text": "Alors si un jour, à la fête foraine, on te parie qu'on devinera ton nombre… ne fais pas comme Hugo.",
+  "start": 104.197,
+  "end": 108.917
+ }
+]

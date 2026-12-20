@@ -1,0 +1,39 @@
+{
+  "titre": "L'été où Strasbourg n'arrivait plus à s'arrêter de danser",
+  "legende": "Strasbourg, juillet 1518 : une femme se met à danser dans sa rue… et ne s'arrête plus. Quelques jours plus tard, ils sont plus de trente. Les médecins y voient un « sang trop chaud » et prescrivent… de danser encore plus 🎶 La ville monte une estrade, paie des musiciens et des costauds pour tenir les danseurs debout. Résultat : une chronique parle de 400 danseurs. Toi, tu aurais tenu combien de temps ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#strasbourg",
+    "#moyenage",
+    "#danse",
+    "#anecdote"
+  ],
+  "duree_s": 69.3,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "SOIGNÉS PAR UN ORCHESTRE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : John Waller, « The Dancing Plague of 1518 », The Public Domain Review ; Wikipédia (en), « Dancing plague of 1518 ». Le nombre de danseurs (50 à 400) et les morts sont débattus par les historiens. Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « le dossier médical »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af5487abc9f3773a1c0d87c",
+    "prevue": "2026-11-12T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-12-danse-strasbourg",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794459768/tiktok/fou-mais-vrai/2026-11-12-danse-strasbourg.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-12T06:31:54.764Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7707168593917627680"
+  }
+}

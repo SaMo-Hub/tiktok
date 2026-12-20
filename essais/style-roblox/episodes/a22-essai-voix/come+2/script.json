@@ -1,0 +1,26 @@
+{
+ "titre": "essai come+2",
+ "voix_commune": {
+  "come": {
+   "voix": "sacha",
+   "demi_tons": 2
+  }
+ },
+ "prononcer": {
+  "Violet": "Violait"
+ },
+ "vitesse_commune": 1.15,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "come",
+   "Dépêche-toi, le paysan. On a tous faim.",
+   0.25
+  ],
+  [
+   "come",
+   "Même la bougie de ta mère brille plus que toi !",
+   0.2
+  ]
+ ]
+}

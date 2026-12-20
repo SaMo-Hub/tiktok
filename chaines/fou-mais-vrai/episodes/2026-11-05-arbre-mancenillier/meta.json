@@ -1,0 +1,38 @@
+{
+  "titre": "Cet arbre te déteste",
+  "legende": "Sur les plages des Caraïbes pousse le mancenillier, la « petite pomme de la mort » 🌳☠️ Sa sève brûle la peau, même quand il pleut, sa fumée peut rendre aveugle, et son fruit… une radiologue l'a goûté. Toi, tu t'abrites sous quel arbre quand il pleut ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#nature",
+    "#caraibes",
+    "#plante",
+    "#histoire",
+    "#anecdote"
+  ],
+  "duree_s": 67.0,
+  "couverture": {
+    "image_s": 0.9,
+    "texte": "SOUS CET ARBRE, LA PLUIE BRÛLE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Guinness World Records « Most dangerous tree » ; Wikipédia (en) « Manchineel » ; Britannica « manchineel » ; N. H. Strickland, « Eating a manchineel \"beach apple\" », BMJ 2000;321:428 ; G. Fernández de Oviedo, Historia general y natural de las Indias (flèches). La mort de Ponce de León par une flèche à la sève de mancenillier est une tradition non prouvée. Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6aec1d373ddb81d2210a86d1",
+    "prevue": "2026-11-06T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-05-arbre-mancenillier",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793858869/tiktok/fou-mais-vrai/2026-11-05-arbre-mancenillier.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-06T06:31:56.232Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7704942078819568928"
+  }
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, on vit dans une boule à neige.",
+  "debut": 0.25,
+  "fin": 1.79
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Et tous les soirs, à dix-huit heures, quelqu'un secoue la boule.",
+  "debut": 2.17,
+  "fin": 4.409
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le boulanger visse ses croissants. Le maire s'attache à sa propre statue. Maman sert la soupe au plafond.",
+  "debut": 4.789,
+  "fin": 8.898
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Mais le pire, c'est Noël.",
+  "debut": 9.278,
+  "fin": 10.185
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le Père Noël n'est jamais venu. Jamais. Aucune cheminée ne sort de la boule.",
+  "debut": 10.565,
+  "fin": 14.092
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Alors ici, on s'offre les cadeaux nous-mêmes. Maman m'offre une écharpe. Tous les ans. La même.",
+  "debut": 14.472,
+  "fin": 19.099
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Douze ans. Et à dix-huit heures, je ne m'attache jamais. C'est trop long.",
+  "debut": 19.479,
+  "fin": 22.659
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Alors quand on secoue la boule, je vole avec la neige. Jusqu'en haut. Contre le verre.",
+  "debut": 23.039,
+  "fin": 26.796
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Et de là-haut, on voit dehors. Un sapin énorme. Et une cheminée. Une vraie.",
+  "debut": 27.176,
+  "fin": 30.98
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Dehors, le Père Noël passe. Il faut juste qu'il sache qu'on existe.",
+  "debut": 31.36,
+  "fin": 34.069
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Alors j'ai écrit une lettre. Signée par toute la ville.",
+  "debut": 34.449,
+  "fin": 36.4
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Biscotte a mis sa patte. Le maire a signé trois fois. Et il a ajouté sa liste. Trois pages.",
+  "debut": 36.78,
+  "fin": 40.89
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Tout en haut de la boule, il y a une fissure. Grande comme une boîte aux lettres.",
+  "debut": 41.27,
+  "fin": 44.415
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Le vingt décembre, à dix-huit heures, la lettre dans les dents, j'ai volé.",
+  "debut": 44.795,
+  "fin": 47.264
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "J'ai poussé la lettre dans la fissure. Elle est passée.",
+  "debut": 47.644,
+  "fin": 49.842
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Le lendemain soir, personne n'a secoué la boule. Pour la première fois de l'histoire.",
+  "debut": 50.222,
+  "fin": 53.284
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "À minuit, une lumière s'est allumée dehors. Derrière le verre, il y avait un œil énorme.",
+  "debut": 53.664,
+  "fin": 57.839
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Puis un sourire. Avec une dent en moins.",
+  "debut": 58.219,
+  "fin": 59.88
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Une petite fille. C'était sa boule. Elle nous secouait tous les soirs… pour qu'on ait de la neige.",
+  "debut": 60.26,
+  "fin": 63.748
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Elle a écrit, en énorme : « Le 24, je vous mets sous le sapin. »",
+  "debut": 64.128,
+  "fin": 66.775
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Le vingt-quatre, à minuit, des bottes sont descendues dans sa cheminée.",
+  "debut": 67.155,
+  "fin": 69.849
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Le Père Noël s'est penché sur la boule. Il a lu la lettre. Même les trois pages du maire.",
+  "debut": 70.229,
+  "fin": 73.629
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Puis il a regardé la fissure. Et il a souri.",
+  "debut": 74.009,
+  "fin": 75.966
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Un Père Noël, ça passe par toutes les cheminées. Même les toutes petites.",
+  "debut": 76.346,
+  "fin": 78.998
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Le maire a eu ses trois pages. En charbon.",
+  "debut": 79.378,
+  "fin": 80.89
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Biscotte, une croquette de dehors. Plus grande que la mairie.",
+  "debut": 81.27,
+  "fin": 83.586
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Maman, une écharpe. La première de sa vie.",
+  "debut": 83.966,
+  "fin": 86.053
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Et moi, une ceinture. Pour m'attacher à dix-huit heures. Je ne l'ai jamais mise.",
+  "debut": 86.433,
+  "fin": 89.489
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "En partant, la petite fille voulait recoller la fissure.",
+  "debut": 89.869,
+  "fin": 91.818
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Il a dit : Non. Laisse-la. Comme ça, je pourrai revenir.",
+  "debut": 92.498,
+  "fin": 95.916
+ }
+]

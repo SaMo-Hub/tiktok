@@ -1,0 +1,35 @@
+{"duree_s": 63.1, "tonalite": "la mineur", "tempo": 96, "graine": 702, "sous_voix_lu": 16, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 7.3, "ambiance": "mystere"},
+  {"debut_s": 7.3, "fin_s": 15.47, "ambiance": "comique", "instrument": "sifflet"},
+  {"debut_s": 15.47, "fin_s": 25.75, "ambiance": "calme"},
+  {"debut_s": 25.75, "fin_s": 35.15, "ambiance": "revelation"},
+  {"debut_s": 35.15, "fin_s": 45.6, "ambiance": "revers"},
+  {"debut_s": 45.6, "fin_s": 52.33, "ambiance": "calme"},
+  {"debut_s": 52.33, "fin_s": 59.4, "ambiance": "tension", "cale": false},
+  {"debut_s": 59.4, "fin_s": 60.85, "ambiance": "silence", "cale": false},
+  {"debut_s": 60.85, "fin_s": 63.1, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 52.33, "type": "stab"},
+  {"t_s": 56.26, "type": "montee", "duree_s": 1.4, "accent": true}
+ ],
+ "bruitages": [
+  {"t_s": 0.3, "type": "whoosh"},
+  {"t_s": 3.9, "type": "pop"},
+  {"t_s": 5.4, "type": "whoosh", "sens": "droite"},
+  {"t_s": 8.6, "type": "pop"},
+  {"t_s": 9.7, "type": "whoosh"},
+  {"t_s": 11.5, "type": "papier", "variante": "feuille"},
+  {"t_s": 13.2, "type": "papier", "variante": "froisse"},
+  {"t_s": 18.9, "type": "boing"},
+  {"t_s": 21.0, "type": "papier", "variante": "feuille"},
+  {"t_s": 23.8, "type": "gratte"},
+  {"t_s": 30.0, "type": "whoosh"},
+  {"t_s": 35.5, "type": "foule", "variante": "rires"},
+  {"t_s": 39.6, "type": "pop"},
+  {"t_s": 45.7, "type": "foule", "variante": "acclamation"},
+  {"t_s": 52.4, "type": "impact"},
+  {"t_s": 59.6, "type": "pop"}, {"t_s": 59.95, "type": "pop"}, {"t_s": 60.3, "type": "pop"}
+ ]
+}

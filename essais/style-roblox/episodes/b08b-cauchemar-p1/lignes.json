@@ -1,0 +1,233 @@
+[
+ {
+  "ligne": 0,
+  "qui": "lucas",
+  "texte": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière.",
+  "debut": 0.25,
+  "fin": 2.585
+ },
+ {
+  "ligne": 1,
+  "qui": "lucas",
+  "texte": "Une veilleuse allumée, et ils restent derrière la porte. Ils grattent un peu. Et ils repartent.",
+  "debut": 2.665,
+  "fin": 6.432
+ },
+ {
+  "ligne": 2,
+  "qui": "lucas",
+  "texte": "Clic. Tu es tranquille.",
+  "debut": 6.812,
+  "fin": 7.892
+ },
+ {
+  "ligne": 3,
+  "qui": "lucas",
+  "texte": "Le principal dort avec un lampadaire dans sa chambre. Un vrai. Celui de la rue.",
+  "debut": 8.372,
+  "fin": 11.845
+ },
+ {
+  "ligne": 4,
+  "qui": "lucas",
+  "texte": "Papi dort avec la télé allumée depuis vingt ans. Il dit que c'est pour les cauchemars. Mamie dit que c'est pour le foot.",
+  "debut": 12.225,
+  "fin": 16.575
+ },
+ {
+  "ligne": 5,
+  "qui": "lucas",
+  "texte": "Le boulanger se lève à trois heures. Les cauchemars n'ont jamais eu le temps.",
+  "debut": 16.955,
+  "fin": 19.657
+ },
+ {
+  "ligne": 6,
+  "qui": "lucas",
+  "texte": "Et Hugo dort avec une lampe frontale. Il ne l'enlève jamais. Même sur la photo de classe.",
+  "debut": 20.037,
+  "fin": 23.866
+ },
+ {
+  "ligne": 7,
+  "qui": "lucas",
+  "texte": "Moi, c'est Lucas. Ma petite sœur, Clémence, a une veilleuse en forme de lapin.",
+  "debut": 24.446,
+  "fin": 28.064
+ },
+ {
+  "ligne": 8,
+  "qui": "lucas",
+  "texte": "Tous les soirs, elle me demande une histoire. Et tous les soirs, je m'endors avant la fin.",
+  "debut": 28.344,
+  "fin": 31.713
+ },
+ {
+  "ligne": 9,
+  "qui": "lucas",
+  "texte": "Elle me pince. Et elle dit toujours la même chose.",
+  "debut": 32.093,
+  "fin": 33.926
+ },
+ {
+  "ligne": 10,
+  "qui": "clemence",
+  "texte": "Et après ?",
+  "debut": 34.206,
+  "fin": 34.696
+ },
+ {
+  "ligne": 11,
+  "qui": "lucas",
+  "texte": "Je n'ai jamais su. Je n'ai jamais fini une histoire de ma vie.",
+  "debut": 35.276,
+  "fin": 37.467
+ },
+ {
+  "ligne": 12,
+  "qui": "lucas",
+  "texte": "Et puis un soir d'orage, grande panne. Toute la ville dans le noir.",
+  "debut": 38.047,
+  "fin": 40.766
+ },
+ {
+  "ligne": 13,
+  "qui": "lucas",
+  "texte": "Le boulanger, lui, dormait déjà. Tranquille.",
+  "debut": 41.146,
+  "fin": 43.495
+ },
+ {
+  "ligne": 14,
+  "qui": "lucas",
+  "texte": "Le lampadaire du principal s'est éteint. La télé de Papi aussi. Il a hurlé. C'était la mi-temps.",
+  "debut": 43.875,
+  "fin": 48.17
+ },
+ {
+  "ligne": 15,
+  "qui": "lucas",
+  "texte": "La frontale de Hugo a tenu quatre minutes.",
+  "debut": 48.55,
+  "fin": 50.188
+ },
+ {
+  "ligne": 16,
+  "qui": "lucas",
+  "texte": "Clic. Clic. Le lapin ne s'allumait plus.",
+  "debut": 50.668,
+  "fin": 52.996
+ },
+ {
+  "ligne": 17,
+  "qui": "lucas",
+  "texte": "Mon téléphone, un pour cent. Il s'est éteint sur la lampe torche.",
+  "debut": 53.576,
+  "fin": 56.131
+ },
+ {
+  "ligne": 18,
+  "qui": "lucas",
+  "texte": "Et sous la porte, quelque chose de noir s'est glissé.",
+  "debut": 56.611,
+  "fin": 58.453
+ },
+ {
+  "ligne": 19,
+  "qui": "lucas",
+  "texte": "Un cauchemar. Grand comme l'armoire. Avec des dents partout. Même sur la langue.",
+  "debut": 59.133,
+  "fin": 62.84
+ },
+ {
+  "ligne": 20,
+  "qui": "lucas",
+  "texte": "Il sentait le placard et la vieille chaussette.",
+  "debut": 63.42,
+  "fin": 64.958
+ },
+ {
+  "ligne": 21,
+  "qui": "lucas",
+  "texte": "Clémence n'a pas crié. Elle m'a juste tendu un livre.",
+  "debut": 65.438,
+  "fin": 67.601
+ },
+ {
+  "ligne": 22,
+  "qui": "clemence",
+  "texte": "Lucas. Raconte.",
+  "debut": 67.981,
+  "fin": 69.698
+ },
+ {
+  "ligne": 23,
+  "qui": "lucas",
+  "texte": "Il faisait noir. Je ne pouvais pas lire.",
+  "debut": 70.278,
+  "fin": 71.916
+ },
+ {
+  "ligne": 24,
+  "qui": "lucas",
+  "texte": "Le cauchemar s'est penché sur son lit. Ses dents à dix centimètres de sa joue.",
+  "debut": 72.296,
+  "fin": 75.123
+ },
+ {
+  "ligne": 25,
+  "qui": "lucas",
+  "texte": "Alors j'ai inventé.",
+  "debut": 75.603,
+  "fin": 76.39
+ },
+ {
+  "ligne": 26,
+  "qui": "lucas",
+  "texte": "Il était une fois un chevalier qui avait peur des poules.",
+  "debut": 76.77,
+  "fin": 78.443
+ },
+ {
+  "ligne": 27,
+  "qui": "lucas",
+  "texte": "Il avait une épée, un cheval, et un poulailler sous sa fenêtre.",
+  "debut": 79.023,
+  "fin": 81.431
+ },
+ {
+  "ligne": 28,
+  "qui": "lucas",
+  "texte": "Le cauchemar s'est arrêté. Il a tourné la tête vers moi.",
+  "debut": 81.911,
+  "fin": 84.116
+ },
+ {
+  "ligne": 29,
+  "qui": "lucas",
+  "texte": "Et il s'est assis.",
+  "debut": 84.596,
+  "fin": 85.202
+ },
+ {
+  "ligne": 30,
+  "qui": "lucas",
+  "texte": "Il écoutait.",
+  "debut": 85.882,
+  "fin": 86.546
+ },
+ {
+  "ligne": 31,
+  "qui": "lucas",
+  "texte": "Le problème, c'est que moi, je m'endors toujours avant la fin.",
+  "debut": 87.226,
+  "fin": 89.345
+ },
+ {
+  "ligne": 32,
+  "qui": "lucas",
+  "texte": "Et cette nuit, si je m'endormais…",
+  "debut": 89.825,
+  "fin": 90.985
+ }
+]

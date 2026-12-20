@@ -1,0 +1,146 @@
+[
+ {
+  "text": "Fuir, donc. Par la fenêtre des toilettes.",
+  "start": 0.11,
+  "end": 2.24,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Le sac passe. Toi… presque.",
+  "start": 2.558,
+  "end": 4.47,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Tu atterris dans la cour. Deux millions sur le dos, direction la frontière.",
+  "start": 4.73,
+  "end": 8.366,
+  "bloc": "la cour"
+ },
+ {
+  "text": "Devant l'immeuble, la berline n'a pas bougé. Il fixe toujours ta fenêtre.",
+  "start": 8.677,
+  "end": 12.382,
+  "bloc": "la cour"
+ },
+ {
+  "text": "Ta fenêtre vide.",
+  "start": 12.637,
+  "end": 13.595,
+  "bloc": "la cour"
+ },
+ {
+  "text": "À la gare, prochain train pour Bruxelles : dans vingt minutes.",
+  "start": 13.876,
+  "end": 17.011,
+  "bloc": "la gare"
+ },
+ {
+  "text": "Un autre pays. Une nouvelle vie.",
+  "start": 17.317,
+  "end": 18.951,
+  "bloc": "la gare"
+ },
+ {
+  "text": "Sauf que même vers la Belgique, plus de 10 000 € en liquide, ça se déclare à la douane.",
+  "start": 19.309,
+  "end": 23.835,
+  "bloc": "2 · la frontière"
+ },
+ {
+  "text": "Toi ? Deux cents fois plus.",
+  "start": 24.115,
+  "end": 26.436,
+  "bloc": "2 · la frontière"
+ },
+ {
+  "text": "Et dès 50 000 €, il faut prouver d'où vient l'argent.",
+  "start": 26.845,
+  "end": 29.802,
+  "bloc": "2 · la frontière"
+ },
+ {
+  "text": "Sinon, l'amende peut monter jusqu'à la moitié de la somme. Encore.",
+  "start": 30.133,
+  "end": 33.587,
+  "bloc": "2 · la frontière"
+ },
+ {
+  "text": "Avec le recel, ça fait deux millions d'amendes possibles. Pile le contenu du sac.",
+  "start": 33.877,
+  "end": 38.045,
+  "bloc": "2 · la frontière"
+ },
+ {
+  "text": "Ton téléphone vibre. Pas un message : une carte.",
+  "start": 38.326,
+  "end": 41.066,
+  "bloc": "le point bleu"
+ },
+ {
+  "text": "Un point bleu clignote dessus. Voie trois.",
+  "start": 41.357,
+  "end": 43.652,
+  "bloc": "le point bleu"
+ },
+ {
+  "text": "C'est toi.",
+  "start": 44.005,
+  "end": 44.329,
+  "bloc": "le point bleu"
+ },
+ {
+  "text": "Il y a une heure, sur ton palier, il a passé la main dans la doublure.",
+  "start": 44.692,
+  "end": 48.189,
+  "bloc": "la doublure"
+ },
+ {
+  "text": "Il ne cherchait rien. Il posait quelque chose.",
+  "start": 48.486,
+  "end": 50.456,
+  "bloc": "la doublure"
+ },
+ {
+  "text": "Une balise, cousue dans le sac.",
+  "start": 50.782,
+  "end": 52.529,
+  "bloc": "la doublure"
+ },
+ {
+  "text": "Il savait que tu remettrais les billets dedans.",
+  "start": 52.903,
+  "end": 54.802,
+  "bloc": "la doublure"
+ },
+ {
+  "text": "Le train entre en gare. Dix secondes pour choisir.",
+  "start": 55.072,
+  "end": 57.518,
+  "bloc": "le train"
+ },
+ {
+  "text": "Le sac, ou toi ?",
+  "start": 57.862,
+  "end": 58.95,
+  "bloc": "vote"
+ },
+ {
+  "text": "Lâcher, c'est partir libre… avec zéro euro.",
+  "start": 59.192,
+  "end": 61.764,
+  "bloc": "vote"
+ },
+ {
+  "text": "Garder, c'est garder deux millions… et lui dire où tu vas.",
+  "start": 62.146,
+  "end": 65.437,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode quatre.",
+  "start": 65.774,
+  "end": 69.473,
+  "bloc": "vote"
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "ligne": 0,
+  "qui": "jade",
+  "texte": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière.",
+  "debut": 0.25,
+  "fin": 2.594
+ },
+ {
+  "ligne": 1,
+  "qui": "jade",
+  "texte": "Clic. Une veilleuse, et tu es tranquille.",
+  "debut": 2.974,
+  "fin": 4.419
+ },
+ {
+  "ligne": 2,
+  "qui": "jade",
+  "texte": "Le maire dort avec trois lampadaires dans sa chambre.",
+  "debut": 4.999,
+  "fin": 6.626
+ },
+ {
+  "ligne": 3,
+  "qui": "jade",
+  "texte": "Papi dort avec la télé allumée depuis vingt ans. Il dit que c'est pour les cauchemars.",
+  "debut": 7.106,
+  "fin": 10.04
+ },
+ {
+  "ligne": 4,
+  "qui": "jade",
+  "texte": "Le boulanger se lève à trois heures. Les cauchemars n'ont jamais eu le temps.",
+  "debut": 10.62,
+  "fin": 13.279
+ },
+ {
+  "ligne": 5,
+  "qui": "jade",
+  "texte": "Moi, c'est Jade. Ma petite sœur, Clémence, a peur du noir. Très peur.",
+  "debut": 13.859,
+  "fin": 18.002
+ },
+ {
+  "ligne": 6,
+  "qui": "jade",
+  "texte": "Sa veilleuse en forme de lapin, c'est sa meilleure amie.",
+  "debut": 18.482,
+  "fin": 20.441
+ },
+ {
+  "ligne": 7,
+  "qui": "jade",
+  "texte": "Et puis un soir d'orage, grande panne. Plus de lumière dans toute la ville.",
+  "debut": 21.021,
+  "fin": 24.103
+ },
+ {
+  "ligne": 8,
+  "qui": "jade",
+  "texte": "Clic. Clic. La veilleuse ne s'allumait plus.",
+  "debut": 24.583,
+  "fin": 26.821
+ },
+ {
+  "ligne": 9,
+  "qui": "jade",
+  "texte": "Sous la porte, quelque chose de noir s'est glissé.",
+  "debut": 27.501,
+  "fin": 29.335
+ },
+ {
+  "ligne": 10,
+  "qui": "jade",
+  "texte": "Un cauchemar. Grand comme l'armoire. Avec des dents partout.",
+  "debut": 29.915,
+  "fin": 32.704
+ },
+ {
+  "ligne": 11,
+  "qui": "clemence",
+  "texte": "Jade… il est là.",
+  "debut": 33.284,
+  "fin": 34.338
+ },
+ {
+  "ligne": 12,
+  "qui": "jade",
+  "texte": "Pas de lampe. Pas de téléphone. Rien.",
+  "debut": 35.018,
+  "fin": 37.119
+ },
+ {
+  "ligne": 13,
+  "qui": "jade",
+  "texte": "Alors j'ai fait la seule chose que je savais faire. J'ai raconté une histoire.",
+  "debut": 37.599,
+  "fin": 40.283
+ },
+ {
+  "ligne": 14,
+  "qui": "jade",
+  "texte": "Celle du chevalier qui avait peur des poules.",
+  "debut": 40.763,
+  "fin": 42.145
+ },
+ {
+  "ligne": 15,
+  "qui": "jade",
+  "texte": "Le cauchemar s'est arrêté. Il s'est assis. Il écoutait.",
+  "debut": 42.725,
+  "fin": 45.58
+ },
+ {
+  "ligne": 16,
+  "qui": "jade",
+  "texte": "Alors j'en ai raconté une autre. Et une autre. Toute la nuit.",
+  "debut": 46.16,
+  "fin": 48.711
+ },
+ {
+  "ligne": 17,
+  "qui": "jade",
+  "texte": "Au matin, la lumière est revenue. Clémence dormait.",
+  "debut": 49.291,
+  "fin": 51.912
+ },
+ {
+  "ligne": 18,
+  "qui": "jade",
+  "texte": "Le cauchemar, lui, était encore là. Assis au pied du lit.",
+  "debut": 52.392,
+  "fin": 55.222
+ },
+ {
+  "ligne": 19,
+  "qui": "jade",
+  "texte": "Il n'avait pas peur de la lumière. Il avait peur de rater la fin.",
+  "debut": 55.802,
+  "fin": 58.176
+ },
+ {
+  "ligne": 20,
+  "qui": "jade",
+  "texte": "Quarante-sept histoires. Il voulait la suite.",
+  "debut": 58.956,
+  "fin": 60.912
+ },
+ {
+  "ligne": 21,
+  "qui": "jade",
+  "texte": "Maintenant, il revient tous les soirs. Avec des biscuits.",
+  "debut": 61.592,
+  "fin": 64.047
+ }
+]

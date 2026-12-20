@@ -1,0 +1,203 @@
+{
+  "slug": "2026-10-26-revenir-10-secondes",
+  "title": "Et si tu pouvais revenir 10 secondes en arrière ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "renverse",
+      "text": "Tu viens de renverser ton café sur ton patron.",
+      "pause": 0.07
+    },
+    {
+      "id": "s02",
+      "shot": "claque",
+      "text": "Tu claques des doigts…",
+      "pause": 0.05
+    },
+    {
+      "id": "s03",
+      "shot": "rembobine",
+      "text": "et le café n'est jamais tombé.",
+      "pause": 0.16
+    },
+    {
+      "id": "s04",
+      "shot": "frise",
+      "text": "Parce que toi, tu peux revenir dix secondes en arrière.",
+      "pause": 0.05
+    },
+    {
+      "id": "s05",
+      "shot": "sournois",
+      "text": "Autant de fois que tu veux.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "tagPlus",
+      "text": "Les avantages.",
+      "pause": 0.07
+    },
+    {
+      "id": "s07",
+      "shot": "copie",
+      "text": "Le contrôle surprise ?",
+      "pause": 0.02
+    },
+    {
+      "id": "s08",
+      "shot": "copieRetour",
+      "text": "Tu lis les questions, tu reviens, tu réponds.",
+      "pause": 0.05
+    },
+    {
+      "id": "s09",
+      "shot": "copieNote",
+      "text": "Vingt sur vingt.",
+      "pause": 0.16
+    },
+    {
+      "id": "s10",
+      "shot": "chifoumi",
+      "text": "Pierre, feuille, ciseaux ? Tu n'as jamais perdu.",
+      "pause": 0.16
+    },
+    {
+      "id": "s10b",
+      "shot": "loto",
+      "text": "Le loto ? Dix secondes, c'est trop court. Tu as essayé.",
+      "pause": 0.16
+    },
+    {
+      "id": "s11",
+      "shot": "blague",
+      "text": "Premier rendez-vous : ta blague tombe à plat.",
+      "pause": 0.05
+    },
+    {
+      "id": "s12",
+      "shot": "recommence",
+      "text": "Tu recommences. Encore. Et encore.",
+      "pause": 0.05
+    },
+    {
+      "id": "s13",
+      "shot": "rire",
+      "text": "Jusqu'à ce qu'elle rie.",
+      "pause": 0.07
+    },
+    {
+      "id": "s13b",
+      "shot": "rireFin",
+      "text": "Elle croit que tu es drôle du premier coup.",
+      "pause": 0.2
+    },
+    {
+      "id": "s14",
+      "shot": "tagMoins",
+      "text": "Le revers.",
+      "pause": 0.09
+    },
+    {
+      "id": "s15",
+      "shot": "inquiet",
+      "text": "Chaque retour, tu le vis vraiment.",
+      "pause": 0.09
+    },
+    {
+      "id": "s16",
+      "shot": "barres",
+      "text": "Pour les autres, ta journée a duré vingt-quatre heures.",
+      "pause": 0.02
+    },
+    {
+      "id": "s17",
+      "shot": "barresToi",
+      "text": "Pour toi, trente.",
+      "pause": 0.14
+    },
+    {
+      "id": "s18",
+      "shot": "horloges",
+      "text": "Tu as vu la même minute deux cents fois.",
+      "pause": 0.05
+    },
+    {
+      "id": "s19",
+      "shot": "blase",
+      "text": "Plus rien ne te surprend.",
+      "pause": 0.05
+    },
+    {
+      "id": "s19b",
+      "shot": "surprise",
+      "text": "Même les surprises, tu les as déjà vues.",
+      "pause": 0.14
+    },
+    {
+      "id": "s19c",
+      "shot": "bizarre",
+      "text": "Tes amis te trouvent bizarre : tu réponds avant qu'ils posent la question.",
+      "pause": 0.14
+    },
+    {
+      "id": "s20",
+      "shot": "versions",
+      "text": "Et tu commences à oublier quelle version… était la vraie.",
+      "pause": 0.23
+    },
+    {
+      "id": "s21",
+      "shot": "claqueRien",
+      "text": "Un matin, tu claques des doigts. Rien.",
+      "pause": 0.09
+    },
+    {
+      "id": "s22",
+      "shot": "panique",
+      "text": "Tu réessaies. Toujours rien.",
+      "pause": 0.14
+    },
+    {
+      "id": "s23",
+      "shot": "limite",
+      "text": "Le compteur affichait dix mille. C'était la limite.",
+      "pause": 0.09
+    },
+    {
+      "id": "s23b",
+      "shot": "gaspille",
+      "text": "Et les derniers, tu les as gaspillés… sur une blague.",
+      "pause": 0.14
+    },
+    {
+      "id": "s24",
+      "shot": "pourDeVrai",
+      "text": "Alors cette fois, c'est pour de vrai.",
+      "pause": 0.18
+    },
+    {
+      "id": "s25",
+      "shot": "titre",
+      "text": "",
+      "pause": 1.8
+    },
+    {
+      "id": "s26",
+      "shot": "approche",
+      "text": "Et justement…",
+      "pause": 0.05
+    },
+    {
+      "id": "s27",
+      "shot": "renverseFin",
+      "text": "tu viens de renverser ton café sur ton patron.",
+      "pause": 0.6
+    }
+  ]
+}

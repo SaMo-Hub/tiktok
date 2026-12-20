@@ -1,0 +1,32 @@
+{
+  "titre": "La montagne de cadeaux — partie 1",
+  "serie": "La montagne de cadeaux",
+  "source": "essais/style-roblox/out/t4/montagne/montagne-p1-v4.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Dans cette ville, un seul cadeau exauce un vœu… 🎁 Qui a parlé en premier, d'après toi ? Et toi, tu aurais souhaité quoi ? 👇\n#noel #histoire #animation #roblox #partie1",
+  "couverture": {
+    "image_s": 1.0,
+    "texte_a_ajouter_dans_l_appli": "UN SEUL CADEAU EXAUCE UN VŒU"
+  },
+  "publication": {
+    "buffer_post": "6b2473d34487d8c9690ab436",
+    "prevue": "2026-12-18T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-18-montagne-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797551057/tiktok/ville-absurde/2026-12-18-montagne-p1.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-18T06:32:04.105Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7720527641559731495"
+  },
+  "note": "v4 validée (retours de Sacha : relief de la montagne, mains écartées). Publication 18/12 à 7 h 30 sur @flagrantdelire (Buffer). Texte de couverture à ajouter dans l'appli : UN SEUL CADEAU EXAUCE UN VŒU.",
+  "statut": "publiée",
+  "rappel": false,
+  "musique": {
+    "fichier": "quirky-talking-cute.mp3",
+    "attribution": null,
+    "niveau": "-34 LUFS sous une voix à -14"
+  }
+}

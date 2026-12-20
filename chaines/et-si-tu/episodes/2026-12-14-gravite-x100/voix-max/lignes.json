@@ -1,0 +1,1115 @@
+[
+ {
+  "i": 0,
+  "texte": "Et si tu avais grandi avec une gravité fois cent ?",
+  "chapitre": "1. Accroche",
+  "debut": 0.0,
+  "fin": 2.285
+ },
+ {
+  "i": 1,
+  "texte": "Ce matin, le bus du collège est tombé en panne.",
+  "chapitre": "1. Accroche",
+  "debut": 2.445,
+  "fin": 5.262
+ },
+ {
+  "i": 2,
+  "texte": "Le chauffeur a demandé à tout le monde de descendre pousser.",
+  "chapitre": "1. Accroche",
+  "debut": 5.422,
+  "fin": 8.136
+ },
+ {
+  "i": 3,
+  "texte": "Toi, tu l'as posé sur ton épaule.",
+  "chapitre": "1. Accroche",
+  "debut": 8.296,
+  "fin": 10.003
+ },
+ {
+  "i": 4,
+  "texte": "Avec les trente-huit élèves dedans.",
+  "chapitre": "1. Accroche",
+  "debut": 10.163,
+  "fin": 11.822
+ },
+ {
+  "i": 5,
+  "texte": "Tu as fait les quatre kilomètres à pied, et tu es arrivé avec deux minutes d'avance.",
+  "chapitre": "1. Accroche",
+  "debut": 11.982,
+  "fin": 16.595
+ },
+ {
+  "i": 6,
+  "texte": "Devant le portail, il y a Enzo. Enzo, c'est le plus costaud du collège.",
+  "chapitre": "1. Accroche",
+  "debut": 16.755,
+  "fin": 21.493
+ },
+ {
+  "i": 7,
+  "texte": "Depuis le CP, il t'appelle la crevette.",
+  "chapitre": "1. Accroche",
+  "debut": 21.653,
+  "fin": 24.053
+ },
+ {
+  "i": 8,
+  "texte": "Il te regarde poser le bus sur sa place de parking. Délicatement. Entre deux vélos.",
+  "chapitre": "1. Accroche",
+  "debut": 24.213,
+  "fin": 28.943
+ },
+ {
+  "i": 9,
+  "texte": "Il regarde le bus. Il regarde tes bras. Il regarde encore le bus.",
+  "chapitre": "1. Accroche",
+  "debut": 29.103,
+  "fin": 33.814
+ },
+ {
+  "i": 10,
+  "texte": "C'est… c'est un bus en plastique ?",
+  "chapitre": "1. Accroche",
+  "debut": 33.974,
+  "fin": 35.792
+ },
+ {
+  "i": 11,
+  "texte": "Tu ouvres la porte. Trente-huit élèves descendent, un peu verts.",
+  "chapitre": "1. Accroche",
+  "debut": 35.952,
+  "fin": 39.806
+ },
+ {
+  "i": 12,
+  "texte": "Le chauffeur te tend sa casquette. Tiens. C'est toi le chauffeur, maintenant.",
+  "chapitre": "1. Accroche",
+  "debut": 39.966,
+  "fin": 44.213
+ },
+ {
+  "i": 13,
+  "texte": "Pour comprendre comment une crevette porte un bus, il faut revenir quinze ans en arrière.",
+  "chapitre": "1. Accroche",
+  "debut": 44.373,
+  "fin": 48.752
+ },
+ {
+  "i": 14,
+  "texte": "L'année de ta naissance, tes parents ont acheté une maison. Très grande. Et vraiment pas chère.",
+  "chapitre": "2. La molette",
+  "debut": 49.502,
+  "fin": 55.166
+ },
+ {
+  "i": 15,
+  "texte": "L'agent immobilier avait juste dit : il y a un petit défaut dans la chambre du fond.",
+  "chapitre": "2. La molette",
+  "debut": 55.326,
+  "fin": 59.51
+ },
+ {
+  "i": 16,
+  "texte": "Le petit défaut, c'est une molette. Sur le mur. Graduée de un à cent.",
+  "chapitre": "2. La molette",
+  "debut": 59.67,
+  "fin": 63.91
+ },
+ {
+  "i": 17,
+  "texte": "Personne n'a jamais su à quoi elle servait. Alors ils ont mis ton berceau juste en dessous.",
+  "chapitre": "2. La molette",
+  "debut": 64.07,
+  "fin": 68.321
+ },
+ {
+  "i": 18,
+  "texte": "Et puis il y a Papy René.",
+  "chapitre": "2. La molette",
+  "debut": 68.481,
+  "fin": 69.978
+ },
+ {
+  "i": 19,
+  "texte": "Papy René a toujours froid. Même en août. Même avec trois gilets.",
+  "chapitre": "2. La molette",
+  "debut": 70.138,
+  "fin": 74.218
+ },
+ {
+  "i": 20,
+  "texte": "Le premier hiver, il est entré dans ta chambre. Il a vu la molette. Il a dit : ah ! Le thermostat.",
+  "chapitre": "2. La molette",
+  "debut": 74.378,
+  "fin": 81.018
+ },
+ {
+  "i": 21,
+  "texte": "Et il a tourné d'un cran.",
+  "chapitre": "2. La molette",
+  "debut": 81.178,
+  "fin": 82.605
+ },
+ {
+  "i": 22,
+  "texte": "Ce n'était pas le thermostat.",
+  "chapitre": "2. La molette",
+  "debut": 82.765,
+  "fin": 84.205
+ },
+ {
+  "i": 23,
+  "texte": "C'était la gravité de la pièce.",
+  "chapitre": "2. La molette",
+  "debut": 84.365,
+  "fin": 85.995
+ },
+ {
+  "i": 24,
+  "texte": "À un, tout pèse normal. À deux, tout pèse le double. À cent… tu as compris.",
+  "chapitre": "2. La molette",
+  "debut": 86.155,
+  "fin": 93.195
+ },
+ {
+  "i": 25,
+  "texte": "Chaque hiver, Papy trouvait qu'il faisait frisquet. Et chaque hiver, il remettait quelques crans.",
+  "chapitre": "2. La molette",
+  "debut": 93.355,
+  "fin": 99.19
+ },
+ {
+  "i": 26,
+  "texte": "À trois ans, ta chambre était à dix. Ton doudou pesait le poids d'un cartable.",
+  "chapitre": "2. La molette",
+  "debut": 99.35,
+  "fin": 103.915
+ },
+ {
+  "i": 27,
+  "texte": "À sept ans, elle était à trente. Tu faisais tes devoirs avec un crayon de deux kilos.",
+  "chapitre": "2. La molette",
+  "debut": 104.075,
+  "fin": 108.97
+ },
+ {
+  "i": 28,
+  "texte": "À douze ans, soixante-dix. Ton oreiller pesait plus lourd que ton père.",
+  "chapitre": "2. La molette",
+  "debut": 109.13,
+  "fin": 113.351
+ },
+ {
+  "i": 29,
+  "texte": "Et le jour de tes quinze ans, Papy a soufflé dans ses mains, et il a tourné la molette à fond.",
+  "chapitre": "2. La molette",
+  "debut": 113.511,
+  "fin": 118.551
+ },
+ {
+  "i": 30,
+  "texte": "Cent.",
+  "chapitre": "2. La molette",
+  "debut": 118.711,
+  "fin": 119.158
+ },
+ {
+  "i": 31,
+  "texte": "Toi, tu n'as jamais rien remarqué. Quand tu grandis là-dedans, c'est juste ta chambre.",
+  "chapitre": "2. La molette",
+  "debut": 119.318,
+  "fin": 124.474
+ },
+ {
+  "i": 32,
+  "texte": "Les autres, si.",
+  "chapitre": "2. La molette",
+  "debut": 124.634,
+  "fin": 125.493
+ },
+ {
+  "i": 33,
+  "texte": "Ta mère n'y est plus entrée depuis tes quatre ans. Elle passe l'aspirateur depuis le couloir, avec un manche de six mètres.",
+  "chapitre": "2. La molette",
+  "debut": 125.653,
+  "fin": 131.813
+ },
+ {
+  "i": 34,
+  "texte": "Ton père a voulu te border, une fois. Il est resté collé à la moquette jusqu'au matin.",
+  "chapitre": "2. La molette",
+  "debut": 131.973,
+  "fin": 136.853
+ },
+ {
+  "i": 35,
+  "texte": "Le chat est entré un jour. Il est ressorti tout plat. Il a mis trois jours à regonfler.",
+  "chapitre": "2. La molette",
+  "debut": 137.013,
+  "fin": 142.533
+ },
+ {
+  "i": 36,
+  "texte": "Et le plancher a été refait quatorze fois. Parce que quand tu poses ton cartable, il descend dire bonjour à la cave.",
+  "chapitre": "2. La molette",
+  "debut": 142.693,
+  "fin": 149.265
+ },
+ {
+  "i": 37,
+  "texte": "Le vrai problème, c'est dehors.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 150.015,
+  "fin": 152.175
+ },
+ {
+  "i": 38,
+  "texte": "Dehors, pour toi, tout est cent fois trop léger.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 152.335,
+  "fin": 155.54
+ },
+ {
+  "i": 39,
+  "texte": "À la maternelle, tu as voulu ouvrir la porte de la classe. Tu es reparti avec.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 155.7,
+  "fin": 160.006
+ },
+ {
+  "i": 40,
+  "texte": "Tu as serré la main du directeur. Il a gardé un plâtre jusqu'à Noël.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 160.166,
+  "fin": 163.852
+ },
+ {
+  "i": 41,
+  "texte": "À la visite médicale, l'infirmière t'a demandé de serrer un appareil pour mesurer ta force. L'appareil a affiché le numéro d'un réparateur.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 164.012,
+  "fin": 171.372
+ },
+ {
+  "i": 42,
+  "texte": "Alors ta mère t'a appris une règle. Une seule.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 171.532,
+  "fin": 173.838
+ },
+ {
+  "i": 43,
+  "texte": "Dehors, tu fais tout du bout des doigts.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 173.998,
+  "fin": 176.398
+ },
+ {
+  "i": 44,
+  "texte": "Tu ouvres les portes avec un doigt. Tu portes ton plateau de cantine comme si c'était une bombe. Tu applaudis sans que tes mains se touchent.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 176.558,
+  "fin": 183.918
+ },
+ {
+  "i": 45,
+  "texte": "Et un garçon qui fait tout du bout des doigts, vu de l'extérieur, ça ressemble à quoi ?",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 184.078,
+  "fin": 187.898
+ },
+ {
+  "i": 46,
+  "texte": "À une crevette.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 188.058,
+  "fin": 188.858
+ },
+ {
+  "i": 47,
+  "texte": "C'est Enzo qui a trouvé le surnom. Au CP. Le jour où tu as mis onze minutes à ouvrir ta compote.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 189.018,
+  "fin": 195.89
+ },
+ {
+  "i": 48,
+  "texte": "Tu ne voulais pas l'ouvrir trop fort. La fois d'avant, il y avait eu de la pomme au plafond de la cantine.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 196.05,
+  "fin": 201.65
+ },
+ {
+  "i": 49,
+  "texte": "Et le pire, c'est que toi-même, tu y as cru.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 201.81,
+  "fin": 204.05
+ },
+ {
+  "i": 50,
+  "texte": "Tu pensais que tout le monde se retenait. Que tout le monde faisait semblant d'avoir du mal avec les packs d'eau.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 204.21,
+  "fin": 209.748
+ },
+ {
+  "i": 51,
+  "texte": "Tu te trouvais même un peu mou.",
+  "chapitre": "3. Du bout des doigts",
+  "debut": 209.908,
+  "fin": 211.344
+ },
+ {
+  "i": 52,
+  "texte": "Celle qui a tout compris, c'est ta petite sœur.",
+  "chapitre": "4. Lina",
+  "debut": 212.094,
+  "fin": 214.342
+ },
+ {
+  "i": 53,
+  "texte": "Lina. Neuf ans. Un carnet à spirale, et aucun respect pour toi.",
+  "chapitre": "4. Lina",
+  "debut": 214.502,
+  "fin": 219.079
+ },
+ {
+  "i": 54,
+  "texte": "Un soir, depuis le couloir, elle a fait rouler une bille dans ta chambre.",
+  "chapitre": "4. Lina",
+  "debut": 219.239,
+  "fin": 222.83
+ },
+ {
+  "i": 55,
+  "texte": "La bille a traversé le plancher. Puis la cave. On pense qu'elle descend encore.",
+  "chapitre": "4. Lina",
+  "debut": 222.99,
+  "fin": 227.884
+ },
+ {
+  "i": 56,
+  "texte": "Elle a écrit dans son carnet : expérience numéro un. Mon frère est bizarre.",
+  "chapitre": "4. Lina",
+  "debut": 228.044,
+  "fin": 232.942
+ },
+ {
+  "i": 57,
+  "texte": "Expérience numéro deux : le pèse-personne. Elle te l'a glissé sous les pieds. Il a affiché : un seul à la fois, s'il vous plaît. Puis il a fondu.",
+  "chapitre": "4. Lina",
+  "debut": 233.102,
+  "fin": 242.159
+ },
+ {
+  "i": 58,
+  "texte": "Expérience numéro trois. Elle t'a tendu un pot de cornichons. Ouvre-le normalement. Pour une fois.",
+  "chapitre": "4. Lina",
+  "debut": 242.319,
+  "fin": 248.229
+ },
+ {
+  "i": 59,
+  "texte": "Le couvercle est parti par la fenêtre. Il est en orbite. Certains soirs, on le voit passer.",
+  "chapitre": "4. Lina",
+  "debut": 248.389,
+  "fin": 253.732
+ },
+ {
+  "i": 60,
+  "texte": "Lina a refermé son carnet. Elle t'a regardé comme on regarde un ticket gagnant.",
+  "chapitre": "4. Lina",
+  "debut": 253.892,
+  "fin": 258.154
+ },
+ {
+  "i": 61,
+  "texte": "À partir de maintenant, je suis ta manageuse. Je prends vingt pour cent.",
+  "chapitre": "4. Lina",
+  "debut": 258.314,
+  "fin": 262.472
+ },
+ {
+  "i": 62,
+  "texte": "Vingt pour cent de quoi ?",
+  "chapitre": "4. Lina",
+  "debut": 262.632,
+  "fin": 263.642
+ },
+ {
+  "i": 63,
+  "texte": "De tout.",
+  "chapitre": "4. Lina",
+  "debut": 263.802,
+  "fin": 264.352
+ },
+ {
+  "i": 64,
+  "texte": "Le lendemain matin, le bus tombait en panne. Tu connais la suite.",
+  "chapitre": "4. Lina",
+  "debut": 264.512,
+  "fin": 268.816
+ },
+ {
+  "i": 65,
+  "texte": "En une semaine, tout le quartier connaît ton nom.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 269.566,
+  "fin": 272.126
+ },
+ {
+  "i": 66,
+  "texte": "Enfin, ton surnom. Lina a fait imprimer des cartes de visite. La Crevette. Déménagements, bocaux, urgences.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 272.286,
+  "fin": 280.126
+ },
+ {
+  "i": 67,
+  "texte": "Lundi, madame Pichon. Quatrième étage, sans ascenseur. Elle veut descendre son piano.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 280.286,
+  "fin": 286.596
+ },
+ {
+  "i": 68,
+  "texte": "Tu prends le piano sous un bras. Madame Pichon sous l'autre, parce qu'elle a mal aux genoux. Et tu descends par le balcon.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 286.756,
+  "fin": 293.332
+ },
+ {
+  "i": 69,
+  "texte": "Mardi, le camion des éboueurs ne démarre pas. Tu fais toute la tournée à pied. Avec le camion.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 293.492,
+  "fin": 298.795
+ },
+ {
+  "i": 70,
+  "texte": "Mercredi, toute la rue fait la queue devant chez toi. Avec des bocaux.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 298.955,
+  "fin": 302.71
+ },
+ {
+  "i": 71,
+  "texte": "Des cornichons. Des confitures de mille neuf cent quatre-vingt-sept. Un monsieur a même apporté un coffre-fort dont il a perdu la clé.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 302.87,
+  "fin": 309.898
+ },
+ {
+  "i": 72,
+  "texte": "Tu l'ouvres comme une boîte de thon.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 310.058,
+  "fin": 311.644
+ },
+ {
+  "i": 73,
+  "texte": "Jeudi, la fête foraine. Le stand du marteau. Celui où il faut faire monter le palet jusqu'à la cloche.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 311.804,
+  "fin": 317.984
+ },
+ {
+  "i": 74,
+  "texte": "Le forain te regarde. Il rigole. Vas-y, la crevette.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 318.144,
+  "fin": 322.694
+ },
+ {
+  "i": 75,
+  "texte": "Tu tapes. Du bout des doigts.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 322.854,
+  "fin": 324.879
+ },
+ {
+  "i": 76,
+  "texte": "La cloche s'en va. Avec le mât. Avec le stand.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 325.039,
+  "fin": 328.445
+ },
+ {
+  "i": 77,
+  "texte": "Le forain te donne toutes les peluches. Toutes. Même celle qu'il serrait dans ses bras.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 328.605,
+  "fin": 333.517
+ },
+ {
+  "i": 78,
+  "texte": "Lina repart avec quarante-deux licornes. Elle note : vingt pour cent, ça fait huit licornes virgule quatre.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 333.677,
+  "fin": 340.018
+ },
+ {
+  "i": 79,
+  "texte": "Vendredi, le maire t'appelle. Le vieux pont sur la rivière est fermé depuis six ans. Trop cher à réparer.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 340.178,
+  "fin": 346.739
+ },
+ {
+  "i": 80,
+  "texte": "Tu le soulèves. Tu le retournes, parce que le dessous est en meilleur état. Et tu le reposes.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 346.899,
+  "fin": 352.169
+ },
+ {
+  "i": 81,
+  "texte": "Le maire veut te remettre une médaille. Tu la prends du bout des doigts. Tu la plies quand même en deux.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 352.329,
+  "fin": 357.186
+ },
+ {
+  "i": 82,
+  "texte": "Samedi, le zoo. L'éléphant refuse de monter dans son camion. Alors tu le portes. Il a l'air vexé. Tu t'excuses.",
+  "chapitre": "5. La Crevette, déménagements, bocaux, urgences",
+  "debut": 357.346,
+  "fin": 365.186
+ },
+ {
+  "i": 83,
+  "texte": "Mais ta nouvelle vie a un petit inconvénient.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 365.936,
+  "fin": 368.299
+ },
+ {
+  "i": 84,
+  "texte": "Tu ne peux plus rien faire normalement.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 368.459,
+  "fin": 370.099
+ },
+ {
+  "i": 85,
+  "texte": "Tu appuies sur le tube de dentifrice. Tout le dentifrice sort d'un coup. Jusque sur le miroir du voisin.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 370.259,
+  "fin": 376.099
+ },
+ {
+  "i": 86,
+  "texte": "Tu fermes ton cartable. La fermeture éclair te reste dans la main. Avec le cartable autour.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 376.259,
+  "fin": 381.459
+ },
+ {
+  "i": 87,
+  "texte": "Tu fais un câlin à ta mère. Elle retrouve son souffle au moment du dessert.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 381.619,
+  "fin": 385.459
+ },
+ {
+  "i": 88,
+  "texte": "Tu t'assois en cours. Ta chaise s'enfonce dans le sol, et tu finis l'heure dans la salle du dessous. En espagnol. Toi, tu fais allemand.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 385.619,
+  "fin": 392.416
+ },
+ {
+  "i": 89,
+  "texte": "Et tes copains ont arrêté de te taper dans la main. Le dernier a fait trois tours sur lui-même.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 392.576,
+  "fin": 397.384
+ },
+ {
+  "i": 90,
+  "texte": "Alors Lina invente l'échelle de la crevette.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 397.544,
+  "fin": 399.673
+ },
+ {
+  "i": 91,
+  "texte": "Niveau un : tu caresses un papillon. Niveau deux : tu ouvres une porte. Niveau trois : tu ouvres un bocal. Niveau dix : tu portes un bus.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 399.833,
+  "fin": 410.617
+ },
+ {
+  "i": 92,
+  "texte": "Et au-dessus de dix ?",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 410.777,
+  "fin": 411.817
+ },
+ {
+  "i": 93,
+  "texte": "Au-dessus de dix, tu me demandes avant.",
+  "chapitre": "6. L'échelle de la crevette",
+  "debut": 411.977,
+  "fin": 414.135
+ },
+ {
+  "i": 94,
+  "texte": "Et Enzo, dans tout ça ?",
+  "chapitre": "7. Enzo",
+  "debut": 414.885,
+  "fin": 416.346
+ },
+ {
+  "i": 95,
+  "texte": "Enzo ne dort plus.",
+  "chapitre": "7. Enzo",
+  "debut": 416.506,
+  "fin": 417.533
+ },
+ {
+  "i": 96,
+  "texte": "Enzo fait deux cents pompes tous les matins depuis la sixième. Et il vient de se faire doubler par une crevette.",
+  "chapitre": "7. Enzo",
+  "debut": 417.693,
+  "fin": 423.129
+ },
+ {
+  "i": 97,
+  "texte": "Alors un soir, il sonne chez toi. Avec un sac de couchage.",
+  "chapitre": "7. Enzo",
+  "debut": 423.289,
+  "fin": 426.64
+ },
+ {
+  "i": 98,
+  "texte": "Ta sœur m'a tout expliqué. Le secret, c'est ta chambre. Je dors ici. Elle m'a pris dix euros.",
+  "chapitre": "7. Enzo",
+  "debut": 426.8,
+  "fin": 432.671
+ },
+ {
+  "i": 99,
+  "texte": "Tu essaies de le prévenir. Il te pousse. Il entre.",
+  "chapitre": "7. Enzo",
+  "debut": 432.831,
+  "fin": 436.351
+ },
+ {
+  "i": 100,
+  "texte": "Il fait un pas.",
+  "chapitre": "7. Enzo",
+  "debut": 436.511,
+  "fin": 437.264
+ },
+ {
+  "i": 101,
+  "texte": "Un seul.",
+  "chapitre": "7. Enzo",
+  "debut": 437.424,
+  "fin": 438.231
+ },
+ {
+  "i": 102,
+  "texte": "Et Enzo découvre ta moquette. De très près. Avec toute sa figure.",
+  "chapitre": "7. Enzo",
+  "debut": 438.391,
+  "fin": 443.339
+ },
+ {
+  "i": 103,
+  "texte": "Il ne peut plus lever un doigt. Même pas un sourcil. Il dit juste, très lentement : je… crois… que… j'ai… compris.",
+  "chapitre": "7. Enzo",
+  "debut": 443.499,
+  "fin": 452.249
+ },
+ {
+  "i": 104,
+  "texte": "Tu le ramasses avec deux doigts, et tu le poses dans le couloir.",
+  "chapitre": "7. Enzo",
+  "debut": 452.409,
+  "fin": 455.254
+ },
+ {
+  "i": 105,
+  "texte": "Lina passe la tête par sa porte. Ça, c'était l'essai gratuit. L'abonnement, c'est trente euros par mois.",
+  "chapitre": "7. Enzo",
+  "debut": 455.414,
+  "fin": 462.173
+ },
+ {
+  "i": 106,
+  "texte": "Mais ta force a un défaut. Et tu le découvres le pire jour possible.",
+  "chapitre": "8. La batterie",
+  "debut": 462.923,
+  "fin": 466.522
+ },
+ {
+  "i": 107,
+  "texte": "Lundi, départ en classe de neige. Cinq jours. À huit cents kilomètres de ta chambre.",
+  "chapitre": "8. La batterie",
+  "debut": 466.682,
+  "fin": 471.55
+ },
+ {
+  "i": 108,
+  "texte": "Le premier jour, tout va bien. Tu portes les valises de toute la classe. Et le car, dans les virages, pour que le chauffeur se repose.",
+  "chapitre": "8. La batterie",
+  "debut": 471.71,
+  "fin": 480.12
+ },
+ {
+  "i": 109,
+  "texte": "Le soir, tu lances une boule de neige. Elle n'est jamais retombée. Les astronomes l'ont appelée Jean-Michel.",
+  "chapitre": "8. La batterie",
+  "debut": 480.28,
+  "fin": 486.635
+ },
+ {
+  "i": 110,
+  "texte": "Le deuxième jour, tu te sens bizarre. Tout léger. Quand tu éternues, tu recules de trois mètres.",
+  "chapitre": "8. La batterie",
+  "debut": 486.795,
+  "fin": 492.9
+ },
+ {
+  "i": 111,
+  "texte": "Le troisième jour, tu fais un petit saut de joie devant la tartiflette. Tu redescends quatre minutes plus tard. Sur le toit du chalet d'à côté.",
+  "chapitre": "8. La batterie",
+  "debut": 493.06,
+  "fin": 500.576
+ },
+ {
+  "i": 112,
+  "texte": "Et le quatrième jour, au petit-déjeuner, tu n'arrives pas à ouvrir ta brique de jus d'orange.",
+  "chapitre": "8. La batterie",
+  "debut": 500.736,
+  "fin": 505.756
+ },
+ {
+  "i": 113,
+  "texte": "Tu forces. Rien. Tu forces à deux mains. Rien.",
+  "chapitre": "8. La batterie",
+  "debut": 505.916,
+  "fin": 509.676
+ },
+ {
+  "i": 114,
+  "texte": "Enzo te la prend. Il l'ouvre. Avec un seul doigt. En te regardant droit dans les yeux.",
+  "chapitre": "8. La batterie",
+  "debut": 509.836,
+  "fin": 515.197
+ },
+ {
+  "i": 115,
+  "texte": "C'est le plus beau jour de sa vie.",
+  "chapitre": "8. La batterie",
+  "debut": 515.357,
+  "fin": 517.155
+ },
+ {
+  "i": 116,
+  "texte": "Tu appelles ta manageuse. Elle a déjà compris. Elle a même fait un tableau.",
+  "chapitre": "8. La batterie",
+  "debut": 517.315,
+  "fin": 521.155
+ },
+ {
+  "i": 117,
+  "texte": "Ta force, c'est une batterie. Ta chambre, c'est le chargeur. Loin d'elle, tu te vides. Là, tu es à quatre pour cent.",
+  "chapitre": "8. La batterie",
+  "debut": 521.315,
+  "fin": 528.089
+ },
+ {
+  "i": 118,
+  "texte": "Et je fais quoi ?",
+  "chapitre": "8. La batterie",
+  "debut": 528.249,
+  "fin": 528.991
+ },
+ {
+  "i": 119,
+  "texte": "Tu économises. Tu ne portes plus rien. Même pas un jugement.",
+  "chapitre": "8. La batterie",
+  "debut": 529.151,
+  "fin": 532.831
+ },
+ {
+  "i": 120,
+  "texte": "C'est exactement le moment que choisit la montagne pour s'en mêler.",
+  "chapitre": "9. La coulée",
+  "debut": 533.581,
+  "fin": 536.724
+ },
+ {
+  "i": 121,
+  "texte": "Un grondement. Toute la classe se colle aux fenêtres.",
+  "chapitre": "9. La coulée",
+  "debut": 536.884,
+  "fin": 539.905
+ },
+ {
+  "i": 122,
+  "texte": "Une coulée de neige vient de recouvrir la route. La seule route. Avec le car dessous.",
+  "chapitre": "9. La coulée",
+  "debut": 540.065,
+  "fin": 545.185
+ },
+ {
+  "i": 123,
+  "texte": "Le moniteur fait ses comptes. Les secours arrivent demain soir. Il reste à manger pour un repas. C'est des épinards.",
+  "chapitre": "9. La coulée",
+  "debut": 545.345,
+  "fin": 551.571
+ },
+ {
+  "i": 124,
+  "texte": "Panique générale.",
+  "chapitre": "9. La coulée",
+  "debut": 551.731,
+  "fin": 552.691
+ },
+ {
+  "i": 125,
+  "texte": "Tout le monde se tourne vers toi. Toi, tu n'arrives même plus à soulever ta fourchette.",
+  "chapitre": "9. La coulée",
+  "debut": 552.851,
+  "fin": 556.808
+ },
+ {
+  "i": 126,
+  "texte": "Tu rappelles Lina. Elle soupire, comme si c'était évident.",
+  "chapitre": "9. La coulée",
+  "debut": 556.968,
+  "fin": 559.768
+ },
+ {
+  "i": 127,
+  "texte": "La gravité, c'est juste du poids. Ta chambre te pose cent fois ton poids sur le dos. Alors trouve du poids.",
+  "chapitre": "9. La coulée",
+  "debut": 559.928,
+  "fin": 566.618
+ },
+ {
+  "i": 128,
+  "texte": "Tu regardes autour de toi. Vingt-sept élèves. Une prof. Un moniteur. Quarante valises. Un piano, dans le salon du chalet.",
+  "chapitre": "9. La coulée",
+  "debut": 566.778,
+  "fin": 574.538
+ },
+ {
+  "i": 129,
+  "texte": "Et Enzo. Quatre-vingt-deux kilos de muscles et de mauvaise foi.",
+  "chapitre": "9. La coulée",
+  "debut": 574.698,
+  "fin": 578.142
+ },
+ {
+  "i": 130,
+  "texte": "Tu t'allonges par terre, au milieu du salon. Et tu prononces la phrase la plus bizarre de ta vie.",
+  "chapitre": "9. La coulée",
+  "debut": 578.302,
+  "fin": 583.008
+ },
+ {
+  "i": 131,
+  "texte": "Montez tous sur moi.",
+  "chapitre": "9. La coulée",
+  "debut": 583.168,
+  "fin": 584.494
+ },
+ {
+  "i": 132,
+  "texte": "Silence.",
+  "chapitre": "9. La coulée",
+  "debut": 584.654,
+  "fin": 585.513
+ },
+ {
+  "i": 133,
+  "texte": "Enzo est le premier. Il s'assoit sur ton ventre avec un sourire immense. J'attends ça depuis le CP.",
+  "chapitre": "9. La coulée",
+  "debut": 585.673,
+  "fin": 591.349
+ },
+ {
+  "i": 134,
+  "texte": "Puis la prof. Puis les valises. Puis le piano. Puis toute la classe, en pyramide, jusqu'au plafond.",
+  "chapitre": "9. La coulée",
+  "debut": 591.509,
+  "fin": 597.669
+ },
+ {
+  "i": 135,
+  "texte": "Tu passes la nuit comme ça. Écrasé. Heureux. Pour la première fois depuis quatre jours, tu te sens chez toi.",
+  "chapitre": "9. La coulée",
+  "debut": 597.829,
+  "fin": 603.989
+ },
+ {
+  "i": 136,
+  "texte": "À six heures du matin, tu ouvres un œil.",
+  "chapitre": "9. La coulée",
+  "debut": 604.149,
+  "fin": 606.71
+ },
+ {
+  "i": 137,
+  "texte": "Tu te relèves. Avec la pyramide sur le dos. Sans réveiller personne.",
+  "chapitre": "9. La coulée",
+  "debut": 606.87,
+  "fin": 610.559
+ },
+ {
+  "i": 138,
+  "texte": "Tu sors. Tu poses tes mains sur la coulée de neige.",
+  "chapitre": "9. La coulée",
+  "debut": 610.719,
+  "fin": 613.697
+ },
+ {
+  "i": 139,
+  "texte": "Et tu pousses. Du bout des doigts.",
+  "chapitre": "9. La coulée",
+  "debut": 613.857,
+  "fin": 616.011
+ },
+ {
+  "i": 140,
+  "texte": "La neige remonte la pente. Toute la pente. Elle se remet en place tout en haut de la montagne. Bien rangée.",
+  "chapitre": "9. La coulée",
+  "debut": 616.171,
+  "fin": 622.491
+ },
+ {
+  "i": 141,
+  "texte": "Tu sors le car. Tu le secoues un peu pour enlever la neige, comme un tapis.",
+  "chapitre": "9. La coulée",
+  "debut": 622.651,
+  "fin": 626.393
+ },
+ {
+  "i": 142,
+  "texte": "Quand la classe se réveille, les valises sont dans la soute et le moteur tourne.",
+  "chapitre": "9. La coulée",
+  "debut": 626.553,
+  "fin": 630.794
+ },
+ {
+  "i": 143,
+  "texte": "Enzo te regarde. Il se racle la gorge. C'est moi qui me suis assis le premier. Techniquement, c'est moi qui t'ai rechargé.",
+  "chapitre": "9. La coulée",
+  "debut": 630.954,
+  "fin": 638.634
+ },
+ {
+  "i": 144,
+  "texte": "Techniquement, oui.",
+  "chapitre": "9. La coulée",
+  "debut": 638.794,
+  "fin": 639.674
+ },
+ {
+  "i": 145,
+  "texte": "Depuis ce jour-là, il ne t'appelle plus la crevette. Il dit : mon associé. Lina lui prend quand même trente euros par mois.",
+  "chapitre": "9. La coulée",
+  "debut": 639.834,
+  "fin": 647.4
+ },
+ {
+  "i": 146,
+  "texte": "Vendredi soir, tu rentres à la maison. Tu montes dans ta chambre. Tu t'écroules sur ton lit.",
+  "chapitre": "10. Deux cents",
+  "debut": 648.15,
+  "fin": 652.95
+ },
+ {
+  "i": 147,
+  "texte": "Cent fois ton poids. Le bonheur.",
+  "chapitre": "10. Deux cents",
+  "debut": 653.11,
+  "fin": 655.307
+ },
+ {
+  "i": 148,
+  "texte": "Sauf que quelque chose a changé.",
+  "chapitre": "10. Deux cents",
+  "debut": 655.467,
+  "fin": 657.421
+ },
+ {
+  "i": 149,
+  "texte": "La molette. Elle n'est plus sur cent.",
+  "chapitre": "10. Deux cents",
+  "debut": 657.581,
+  "fin": 660.209
+ },
+ {
+  "i": 150,
+  "texte": "Quelqu'un a collé une étiquette, juste après le cent. Avec un nouveau chiffre, écrit au feutre.",
+  "chapitre": "10. Deux cents",
+  "debut": 660.369,
+  "fin": 665.711
+ },
+ {
+  "i": 151,
+  "texte": "Deux cents.",
+  "chapitre": "10. Deux cents",
+  "debut": 665.871,
+  "fin": 666.511
+ },
+ {
+  "i": 152,
+  "texte": "En bas, tu entends la voix de Papy. Ah, il est rentré, le petit ? Je lui ai monté un peu son chauffage. Ça caillait, là-haut.",
+  "chapitre": "10. Deux cents",
+  "debut": 666.671,
+  "fin": 674.742
+ },
+ {
+  "i": 153,
+  "texte": "Tu descends. Toute la famille est dans le salon, devant la télé. Collée au canapé. Incapable de bouger un orteil.",
+  "chapitre": "10. Deux cents",
+  "debut": 674.902,
+  "fin": 682.241
+ },
+ {
+  "i": 154,
+  "texte": "Parce que Papy a trouvé une deuxième molette. Derrière la télé.",
+  "chapitre": "10. Deux cents",
+  "debut": 682.401,
+  "fin": 685.681
+ },
+ {
+  "i": 155,
+  "texte": "Il est assis au milieu, tout sourire, aplati comme une crêpe. Ah, on est bien, là. Enfin une maison bien chauffée.",
+  "chapitre": "10. Deux cents",
+  "debut": 685.841,
+  "fin": 693.889
+ },
+ {
+  "i": 156,
+  "texte": "Et Lina, écrasée contre un coussin, arrive à bouger un doigt. Juste assez pour écrire dans son carnet.",
+  "chapitre": "10. Deux cents",
+  "debut": 694.049,
+  "fin": 699.672
+ },
+ {
+  "i": 157,
+  "texte": "Expérience numéro quarante-huit. Papy.",
+  "chapitre": "10. Deux cents",
+  "debut": 699.832,
+  "fin": 702.39
+ },
+ {
+  "i": 158,
+  "texte": "Et toi, tu la mettrais sur combien, la molette de ta chambre ? Dis-le en commentaire.",
+  "chapitre": "10. Deux cents",
+  "debut": 702.55,
+  "fin": 707.339
+ }
+]

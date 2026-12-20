@@ -1,0 +1,1639 @@
+{
+ "duration": 66.579,
+ "voix": "max",
+ "debit": null,
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.071,
+   "end": 0.152,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "viens",
+   "start": 0.213,
+   "end": 0.395,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 0.415,
+   "end": 0.476,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "trouver",
+   "start": 0.517,
+   "end": 0.841,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "deux",
+   "start": 0.962,
+   "end": 1.145,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": true
+  },
+  {
+   "text": "millions",
+   "start": 1.185,
+   "end": 1.509,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": true
+  },
+  {
+   "text": "d'euros.",
+   "start": 1.509,
+   "end": 1.793,
+   "ligne": 0,
+   "bloc": "accroche",
+   "fort": true
+  },
+  {
+   "text": "Dans",
+   "start": 2.08,
+   "end": 2.241,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "un",
+   "start": 2.282,
+   "end": 2.362,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "vieux",
+   "start": 2.402,
+   "end": 2.624,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "sac",
+   "start": 2.664,
+   "end": 2.825,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 2.885,
+   "end": 2.946,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "sport,",
+   "start": 3.006,
+   "end": 3.409,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "acheté",
+   "start": 3.709,
+   "end": 3.97,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "15 €",
+   "start": 4.091,
+   "end": 4.574,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "d'occasion.",
+   "start": 4.574,
+   "end": 4.997,
+   "ligne": 1,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 5.278,
+   "end": 5.338,
+   "ligne": 2,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "la",
+   "start": 5.379,
+   "end": 5.439,
+   "ligne": 2,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "suite,",
+   "start": 5.54,
+   "end": 5.863,
+   "ligne": 2,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "c'est",
+   "start": 6.163,
+   "end": 6.325,
+   "ligne": 2,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "toi",
+   "start": 6.365,
+   "end": 6.486,
+   "ligne": 2,
+   "bloc": "accroche",
+   "fort": true
+  },
+  {
+   "text": "qui",
+   "start": 6.547,
+   "end": 6.628,
+   "ligne": 2,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "l'écris.",
+   "start": 6.688,
+   "end": 6.991,
+   "ligne": 2,
+   "bloc": "accroche",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 7.191,
+   "end": 7.292,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "comptes.",
+   "start": 7.352,
+   "end": 7.755,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "Ça",
+   "start": 8.055,
+   "end": 8.116,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "te",
+   "start": 8.196,
+   "end": 8.277,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "prend",
+   "start": 8.337,
+   "end": 8.518,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "toute",
+   "start": 8.579,
+   "end": 8.78,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "la",
+   "start": 8.82,
+   "end": 8.881,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "nuit.",
+   "start": 8.941,
+   "end": 9.122,
+   "ligne": 3,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "40 000",
+   "start": 9.378,
+   "end": 10.062,
+   "ligne": 4,
+   "bloc": "1 · le volume",
+   "fort": true
+  },
+  {
+   "text": "billets",
+   "start": 10.082,
+   "end": 10.383,
+   "ligne": 4,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 10.383,
+   "end": 10.443,
+   "ligne": 4,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "50 €.",
+   "start": 10.524,
+   "end": 11.127,
+   "ligne": 4,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "Tous",
+   "start": 11.398,
+   "end": 11.62,
+   "ligne": 5,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "neufs.",
+   "start": 11.741,
+   "end": 12.104,
+   "ligne": 5,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 12.447,
+   "end": 12.528,
+   "ligne": 5,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "leurs",
+   "start": 12.568,
+   "end": 12.749,
+   "ligne": 5,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "numéros",
+   "start": 12.77,
+   "end": 13.193,
+   "ligne": 5,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "se",
+   "start": 13.213,
+   "end": 13.294,
+   "ligne": 5,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "suivent.",
+   "start": 13.395,
+   "end": 13.778,
+   "ligne": 5,
+   "bloc": "1 · le volume",
+   "fort": false
+  },
+  {
+   "text": "Premier",
+   "start": 14.008,
+   "end": 14.33,
+   "ligne": 6,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "réflexe :",
+   "start": 14.37,
+   "end": 14.812,
+   "ligne": 6,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "tout",
+   "start": 15.112,
+   "end": 15.253,
+   "ligne": 6,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "claquer.",
+   "start": 15.273,
+   "end": 15.635,
+   "ligne": 6,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "Sauf",
+   "start": 15.996,
+   "end": 16.176,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "qu'en",
+   "start": 16.236,
+   "end": 16.377,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "France,",
+   "start": 16.417,
+   "end": 16.839,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "tu",
+   "start": 17.139,
+   "end": 17.219,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "ne",
+   "start": 17.279,
+   "end": 17.339,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "peux",
+   "start": 17.38,
+   "end": 17.52,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "pas",
+   "start": 17.56,
+   "end": 17.681,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "payer",
+   "start": 17.721,
+   "end": 17.962,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "un",
+   "start": 17.982,
+   "end": 18.042,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "commerçant",
+   "start": 18.062,
+   "end": 18.524,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "plus",
+   "start": 18.564,
+   "end": 18.744,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 18.764,
+   "end": 18.845,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "1 000 €",
+   "start": 18.925,
+   "end": 19.367,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": true
+  },
+  {
+   "text": "en",
+   "start": 19.387,
+   "end": 19.427,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "liquide.",
+   "start": 19.467,
+   "end": 19.848,
+   "ligne": 7,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "Une",
+   "start": 20.194,
+   "end": 20.315,
+   "ligne": 8,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "voiture,",
+   "start": 20.335,
+   "end": 20.757,
+   "ligne": 8,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "un",
+   "start": 21.057,
+   "end": 21.137,
+   "ligne": 8,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "appart ?",
+   "start": 21.177,
+   "end": 21.519,
+   "ligne": 8,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "Impossible",
+   "start": 21.819,
+   "end": 22.361,
+   "ligne": 8,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "en",
+   "start": 22.401,
+   "end": 22.461,
+   "ligne": 8,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "billets.",
+   "start": 22.481,
+   "end": 22.803,
+   "ligne": 8,
+   "bloc": "2 · dépenser",
+   "fort": false
+  },
+  {
+   "text": "Alors,",
+   "start": 23.12,
+   "end": 23.424,
+   "ligne": 9,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "la",
+   "start": 23.724,
+   "end": 23.785,
+   "ligne": 9,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "banque ?",
+   "start": 23.845,
+   "end": 24.129,
+   "ligne": 9,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "Au-delà",
+   "start": 24.405,
+   "end": 24.707,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 24.787,
+   "end": 24.847,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "10 000 €",
+   "start": 24.968,
+   "end": 25.57,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": true
+  },
+  {
+   "text": "d'espèces",
+   "start": 25.59,
+   "end": 26.032,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "déposés",
+   "start": 26.052,
+   "end": 26.474,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "dans",
+   "start": 26.494,
+   "end": 26.594,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "le",
+   "start": 26.614,
+   "end": 26.675,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "mois,",
+   "start": 26.735,
+   "end": 26.976,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "elle",
+   "start": 27.276,
+   "end": 27.416,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "prévient",
+   "start": 27.436,
+   "end": 27.818,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "Tracfin.",
+   "start": 27.858,
+   "end": 28.32,
+   "ligne": 10,
+   "bloc": "3 · la banque",
+   "fort": true
+  },
+  {
+   "text": "Automatiquement.",
+   "start": 28.62,
+   "end": 29.284,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "Le",
+   "start": 29.584,
+   "end": 29.665,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "service",
+   "start": 29.745,
+   "end": 30.107,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 30.107,
+   "end": 30.167,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "l'État",
+   "start": 30.187,
+   "end": 30.509,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "qui",
+   "start": 30.55,
+   "end": 30.649,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "traque",
+   "start": 30.71,
+   "end": 30.972,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "l'argent",
+   "start": 30.992,
+   "end": 31.332,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "sale.",
+   "start": 31.433,
+   "end": 31.754,
+   "ligne": 11,
+   "bloc": "3 · la banque",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 32.049,
+   "end": 32.129,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "garder",
+   "start": 32.19,
+   "end": 32.492,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "de",
+   "start": 32.512,
+   "end": 32.572,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "l'argent",
+   "start": 32.592,
+   "end": 32.955,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "qui",
+   "start": 32.975,
+   "end": 33.055,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "n'est",
+   "start": 33.096,
+   "end": 33.237,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "pas",
+   "start": 33.237,
+   "end": 33.398,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "à",
+   "start": 33.458,
+   "end": 33.478,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "toi,",
+   "start": 33.559,
+   "end": 33.72,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "ça",
+   "start": 34.02,
+   "end": 34.1,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "peut",
+   "start": 34.161,
+   "end": 34.322,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "être",
+   "start": 34.362,
+   "end": 34.543,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "du",
+   "start": 34.584,
+   "end": 34.664,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "vol.",
+   "start": 34.725,
+   "end": 34.926,
+   "ligne": 12,
+   "bloc": "4 · la loi",
+   "fort": true
+  },
+  {
+   "text": "Jusqu'à",
+   "start": 35.306,
+   "end": 35.587,
+   "ligne": 13,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "trois",
+   "start": 35.648,
+   "end": 35.889,
+   "ligne": 13,
+   "bloc": "4 · la loi",
+   "fort": true
+  },
+  {
+   "text": "ans",
+   "start": 35.93,
+   "end": 36.03,
+   "ligne": 13,
+   "bloc": "4 · la loi",
+   "fort": true
+  },
+  {
+   "text": "de",
+   "start": 36.03,
+   "end": 36.071,
+   "ligne": 13,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "prison.",
+   "start": 36.111,
+   "end": 36.373,
+   "ligne": 13,
+   "bloc": "4 · la loi",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 36.654,
+   "end": 36.735,
+   "ligne": 14,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "repenses",
+   "start": 36.797,
+   "end": 37.164,
+   "ligne": 14,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "au",
+   "start": 37.204,
+   "end": 37.245,
+   "ligne": 14,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "vendeur.",
+   "start": 37.266,
+   "end": 37.612,
+   "ligne": 14,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "Un",
+   "start": 37.914,
+   "end": 37.994,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "type",
+   "start": 38.055,
+   "end": 38.276,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "pressé,",
+   "start": 38.336,
+   "end": 38.719,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "sur",
+   "start": 39.0,
+   "end": 39.141,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "un",
+   "start": 39.182,
+   "end": 39.262,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "parking.",
+   "start": 39.282,
+   "end": 39.685,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "Il",
+   "start": 39.985,
+   "end": 40.045,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "n'a",
+   "start": 40.085,
+   "end": 40.166,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "même",
+   "start": 40.246,
+   "end": 40.407,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "pas",
+   "start": 40.468,
+   "end": 40.589,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "compté",
+   "start": 40.609,
+   "end": 40.81,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "ta",
+   "start": 40.87,
+   "end": 40.931,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "monnaie.",
+   "start": 40.971,
+   "end": 41.212,
+   "ligne": 15,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 41.463,
+   "end": 41.544,
+   "ligne": 16,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "retournes",
+   "start": 41.604,
+   "end": 41.908,
+   "ligne": 16,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "voir",
+   "start": 41.929,
+   "end": 42.071,
+   "ligne": 16,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "l'annonce.",
+   "start": 42.091,
+   "end": 42.537,
+   "ligne": 16,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "Supprimée.",
+   "start": 42.883,
+   "end": 43.367,
+   "ligne": 17,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "Le",
+   "start": 43.667,
+   "end": 43.748,
+   "ligne": 17,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "compte",
+   "start": 43.808,
+   "end": 44.111,
+   "ligne": 17,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "du",
+   "start": 44.151,
+   "end": 44.232,
+   "ligne": 17,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "vendeur",
+   "start": 44.272,
+   "end": 44.675,
+   "ligne": 17,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "aussi.",
+   "start": 44.736,
+   "end": 44.957,
+   "ligne": 17,
+   "bloc": "relance",
+   "fort": false
+  },
+  {
+   "text": "Et",
+   "start": 45.278,
+   "end": 45.359,
+   "ligne": 18,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "là,",
+   "start": 45.399,
+   "end": 45.499,
+   "ligne": 18,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "ton",
+   "start": 45.799,
+   "end": 45.939,
+   "ligne": 18,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "téléphone",
+   "start": 45.98,
+   "end": 46.402,
+   "ligne": 18,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "vibre.",
+   "start": 46.442,
+   "end": 46.743,
+   "ligne": 18,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "Numéro",
+   "start": 47.043,
+   "end": 47.405,
+   "ligne": 18,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "inconnu.",
+   "start": 47.485,
+   "end": 47.826,
+   "ligne": 18,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "« Il",
+   "start": 48.183,
+   "end": 48.264,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "y",
+   "start": 48.324,
+   "end": 48.344,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "a",
+   "start": 48.384,
+   "end": 48.404,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "eu",
+   "start": 48.525,
+   "end": 48.565,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "une",
+   "start": 48.665,
+   "end": 48.786,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "erreur.",
+   "start": 48.826,
+   "end": 49.167,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "Ce",
+   "start": 49.467,
+   "end": 49.547,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "sac",
+   "start": 49.647,
+   "end": 49.848,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "n'était",
+   "start": 49.928,
+   "end": 50.169,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "pas",
+   "start": 50.189,
+   "end": 50.37,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "à",
+   "start": 50.43,
+   "end": 50.45,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "vendre. »",
+   "start": 50.511,
+   "end": 50.812,
+   "ligne": 19,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "« Je",
+   "start": 51.183,
+   "end": 51.284,
+   "ligne": 20,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "passe",
+   "start": 51.384,
+   "end": 51.606,
+   "ligne": 20,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "le",
+   "start": 51.647,
+   "end": 51.707,
+   "ligne": 20,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "récupérer",
+   "start": 51.747,
+   "end": 52.272,
+   "ligne": 20,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "à",
+   "start": 52.312,
+   "end": 52.332,
+   "ligne": 20,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "sept",
+   "start": 52.433,
+   "end": 52.615,
+   "ligne": 20,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "heures. »",
+   "start": 52.635,
+   "end": 52.877,
+   "ligne": 20,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "« *Ne",
+   "start": 53.173,
+   "end": 53.255,
+   "ligne": 21,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "l'ouvre",
+   "start": 53.337,
+   "end": 53.663,
+   "ligne": 21,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "pas.* »",
+   "start": 53.786,
+   "end": 54.031,
+   "ligne": 21,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 54.351,
+   "end": 54.431,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "ne",
+   "start": 54.492,
+   "end": 54.552,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "lui",
+   "start": 54.592,
+   "end": 54.712,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "as",
+   "start": 54.752,
+   "end": 54.853,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "jamais",
+   "start": 54.933,
+   "end": 55.254,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "donné",
+   "start": 55.314,
+   "end": 55.535,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "ton",
+   "start": 55.635,
+   "end": 55.735,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "numéro.",
+   "start": 55.775,
+   "end": 56.116,
+   "ligne": 22,
+   "bloc": "message",
+   "fort": false
+  },
+  {
+   "text": "Il",
+   "start": 56.481,
+   "end": 56.562,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "arrive",
+   "start": 56.602,
+   "end": 56.863,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "dans",
+   "start": 56.903,
+   "end": 57.024,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "quatre",
+   "start": 57.044,
+   "end": 57.285,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "heures.",
+   "start": 57.305,
+   "end": 57.586,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Tu",
+   "start": 57.886,
+   "end": 57.987,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "lui",
+   "start": 58.047,
+   "end": 58.147,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "dis",
+   "start": 58.187,
+   "end": 58.308,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "quoi ?",
+   "start": 58.328,
+   "end": 58.448,
+   "ligne": 23,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Avouer,",
+   "start": 58.81,
+   "end": 59.174,
+   "ligne": 24,
+   "bloc": "vote",
+   "fort": true
+  },
+  {
+   "text": "c'est",
+   "start": 59.474,
+   "end": 59.616,
+   "ligne": 24,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "perdre",
+   "start": 59.636,
+   "end": 59.899,
+   "ligne": 24,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "deux",
+   "start": 60.0,
+   "end": 60.121,
+   "ligne": 24,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "millions.",
+   "start": 60.161,
+   "end": 60.465,
+   "ligne": 24,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Mentir…",
+   "start": 60.807,
+   "end": 61.411,
+   "ligne": 25,
+   "bloc": "vote",
+   "fort": true
+  },
+  {
+   "text": "et",
+   "start": 61.711,
+   "end": 61.791,
+   "ligne": 25,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "s'il",
+   "start": 61.892,
+   "end": 62.093,
+   "ligne": 25,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "le",
+   "start": 62.174,
+   "end": 62.234,
+   "ligne": 25,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "savait",
+   "start": 62.315,
+   "end": 62.597,
+   "ligne": 25,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "déjà ?",
+   "start": 62.617,
+   "end": 62.798,
+   "ligne": 25,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "Écris",
+   "start": 63.139,
+   "end": 63.42,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "ton",
+   "start": 63.441,
+   "end": 63.581,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "choix",
+   "start": 63.642,
+   "end": 63.843,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "en",
+   "start": 63.884,
+   "end": 63.924,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "commentaire.",
+   "start": 63.964,
+   "end": 64.568,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "La",
+   "start": 64.868,
+   "end": 64.928,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "majorité",
+   "start": 64.989,
+   "end": 65.412,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "écrit",
+   "start": 65.512,
+   "end": 65.754,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "l'épisode",
+   "start": 65.774,
+   "end": 66.217,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  },
+  {
+   "text": "deux.",
+   "start": 66.277,
+   "end": 66.458,
+   "ligne": 26,
+   "bloc": "vote",
+   "fort": false
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "duree_s": 70.66,
+ "tonalite": "ré mineur",
+ "tempo": 120,
+ "graine": 1105,
+ "sous_voix_lu": 30,
+ "remontee_db": 0,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 70.66,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 15.408,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 16.339,
+   "type": "klaxon"
+  },
+  {
+   "t_s": 17.269,
+   "type": "clic",
+   "gain_db": 4
+  },
+  {
+   "t_s": 21.233,
+   "type": "impact"
+  },
+  {
+   "t_s": 22.459,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 24.743,
+   "type": "boing"
+  },
+  {
+   "t_s": 26.582,
+   "type": "impact"
+  },
+  {
+   "t_s": 27.668,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 29.951,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 30.572,
+   "type": "impact",
+   "gain_db": 4
+  },
+  {
+   "t_s": 36.588,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 39.732,
+   "type": "clic"
+  },
+  {
+   "t_s": 40.172,
+   "type": "clic"
+  },
+  {
+   "t_s": 40.631,
+   "type": "clic"
+  },
+  {
+   "t_s": 41.37,
+   "type": "impact"
+  },
+  {
+   "t_s": 42.462,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 45.078,
+   "type": "foule",
+   "variante": "rires"
+  },
+  {
+   "t_s": 46.833,
+   "type": "impact"
+  },
+  {
+   "t_s": 47.935,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 50.829,
+   "type": "tictac"
+  },
+  {
+   "t_s": 52.133,
+   "type": "ding"
+  },
+  {
+   "t_s": 52.749,
+   "type": "sirene",
+   "variante": "fr",
+   "gain_db": -6
+  },
+  {
+   "t_s": 56.428,
+   "type": "ding"
+  },
+  {
+   "t_s": 58.129,
+   "type": "pop"
+  },
+  {
+   "t_s": 58.887,
+   "type": "pop"
+  },
+  {
+   "t_s": 59.109,
+   "type": "pop"
+  },
+  {
+   "t_s": 59.732,
+   "type": "pop"
+  },
+  {
+   "t_s": 60.369,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 64.492,
+   "type": "grincement"
+  },
+  {
+   "t_s": 66.932,
+   "type": "impact"
+  },
+  {
+   "t_s": 69.429,
+   "type": "whoosh",
+   "sens": "droite"
+  }
+ ]
+}

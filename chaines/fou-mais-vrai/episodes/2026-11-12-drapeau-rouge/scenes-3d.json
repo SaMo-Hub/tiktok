@@ -1,0 +1,170 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "pieton",
+  "line": 0,
+  "word": "piéton"
+ },
+ {
+  "id": "homme",
+  "line": 1
+ },
+ {
+  "id": "laloi",
+  "line": 1,
+  "word": "c'était"
+ },
+ {
+  "id": "vapeur",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "machines",
+  "line": 2,
+  "word": "des"
+ },
+ {
+  "id": "chevaux",
+  "line": 3
+ },
+ {
+  "id": "parlement",
+  "line": 4,
+  "transition": "whip"
+ },
+ {
+  "id": "six",
+  "line": 4,
+  "word": "six",
+  "transition": "whip"
+ },
+ {
+  "id": "ville",
+  "line": 4,
+  "word": "trois"
+ },
+ {
+  "id": "equipage",
+  "line": 5,
+  "transition": "fade"
+ },
+ {
+  "id": "apied",
+  "line": 5,
+  "word": "un"
+ },
+ {
+  "id": "metres",
+  "line": 5,
+  "word": "cinquante"
+ },
+ {
+  "id": "siffler",
+  "line": 6
+ },
+ {
+  "id": "effrayer",
+  "line": 6,
+  "word": "pour"
+ },
+ {
+  "id": "an1878",
+  "line": 7,
+  "transition": "fade"
+ },
+ {
+  "id": "bonne",
+  "line": 7,
+  "word": "bonne"
+ },
+ {
+  "id": "mauvaise",
+  "line": 8
+ },
+ {
+  "id": "essence",
+  "line": 9,
+  "transition": "fade"
+ },
+ {
+  "id": "enfait",
+  "line": 10,
+  "transition": "whip"
+ },
+ {
+  "id": "trotti",
+  "line": 11
+ },
+ {
+  "id": "kent",
+  "line": 12,
+  "transition": "fade"
+ },
+ {
+  "id": "treize",
+  "line": 12,
+  "word": "roule"
+ },
+ {
+  "id": "personne",
+  "line": 12,
+  "word": "sans"
+ },
+ {
+  "id": "velo",
+  "line": 13
+ },
+ {
+  "id": "rattraper",
+  "line": 13,
+  "word": "et"
+ },
+ {
+  "id": "amende",
+  "line": 14,
+  "transition": "fade"
+ },
+ {
+  "id": "pression",
+  "line": 15,
+  "transition": "whip"
+ },
+ {
+  "id": "change",
+  "line": 15,
+  "word": "et"
+ },
+ {
+  "id": "pluspieton",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "triplee",
+  "line": 16,
+  "word": "et"
+ },
+ {
+  "id": "brighton",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "dixsept",
+  "line": 18
+ },
+ {
+  "id": "lord",
+  "line": 19,
+  "transition": "fade"
+ },
+ {
+  "id": "dechire",
+  "line": 19,
+  "word": "et"
+ }
+]

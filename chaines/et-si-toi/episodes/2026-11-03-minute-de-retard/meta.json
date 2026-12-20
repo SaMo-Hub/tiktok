@@ -1,0 +1,32 @@
+{
+  "titre": "Et si chaque minute de retard te coûtait un euro ?",
+  "texte_tiktok": "Chaque minute de retard te coûte un euro, versé à celui qui attend. Ton pote toujours en retard est ruiné en une semaine… jusqu'au jour de ton mariage ⏰ Tu connais un Léo, toi ?\n\n#etsitoi #etsi #superpouvoir #retard #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Rémy (Léo)",
+  "duree_s": 66.3,
+  "couverture": {
+    "image_s": 19.3,
+    "texte": "1 MINUTE = 1 €"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "funky-raspberry-jam.mp3",
+    "titre": "Raspberry Jam",
+    "auteur": "Jan125",
+    "licence": "CC0 1.0",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae97993c6212bc0ea30f8cf",
+    "prevue": "2026-11-05T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-03-minute-de-retard",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793685904/tiktok/et-si-toi/2026-11-03-minute-de-retard.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-05T06:32:08.013Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7704571044790586657"
+  },
+  "pret_a_publier": true
+}

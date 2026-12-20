@@ -1,0 +1,171 @@
+{
+  "slug": "2026-11-03-minute-de-retard",
+  "title": "Et si chaque minute de retard te coûtait un euro ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton pote est en retard.",
+      "pause": 0.1
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et toi, tu deviens riche.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Depuis ce matin, chaque minute de retard coûte un euro.",
+      "pause": 0.1
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Versé direct à celui qui attend.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "leo",
+      "text": "Et ton pote Léo n'a jamais été à l'heure de sa vie.",
+      "pause": 0.15
+    },
+    {
+      "id": "s03b",
+      "shot": "leo",
+      "text": "J'arrive dans deux minutes !",
+      "pause": 0.35,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Retard numéro un : le ciné.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "cine",
+      "text": "Séance à vingt heures. Léo arrive à vingt heures vingt-cinq, tout essoufflé.",
+      "pause": 0.1
+    },
+    {
+      "id": "s04b",
+      "shot": "cine",
+      "text": "Vingt-cinq euros pour toi.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "resto",
+      "text": "Le lendemain, au resto : quarante minutes de retard.",
+      "pause": 0.1
+    },
+    {
+      "id": "s05b",
+      "shot": "resto",
+      "text": "Tu paies l'addition… avec son argent.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Retard numéro deux : six heures du matin.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06",
+      "shot": "reveil",
+      "text": "Tu fais exprès : tu lui donnes rendez-vous à six heures du matin.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06b",
+      "shot": "reveil",
+      "text": "Il se réveille à midi.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06c",
+      "shot": "gain",
+      "text": "Six heures de retard : trois cent soixante euros.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "ruine",
+      "text": "Vendredi, son compte est vide. Il vend sa console pour payer ses retards.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08",
+      "shot": "avance",
+      "text": "Sauf que Léo a compris. Maintenant, il arrive partout une heure en avance… et c'est lui qui t'attend.",
+      "pause": 0.15
+    },
+    {
+      "id": "s08b",
+      "shot": "avance",
+      "text": "Toi, deux minutes de retard ? Deux euros pour lui.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Retard numéro trois : ton mariage.",
+      "pause": 0.3
+    },
+    {
+      "id": "s09",
+      "shot": "train",
+      "text": "Ton train a deux heures de retard. Deux cents invités t'attendent.",
+      "pause": 0.25
+    },
+    {
+      "id": "s10",
+      "shot": "facture",
+      "text": "Deux heures, fois deux cents personnes : vingt-quatre mille euros.",
+      "pause": 0.15
+    },
+    {
+      "id": "s10b",
+      "shot": "facture",
+      "text": "Ton compte plonge dans le rouge.",
+      "pause": 0.3
+    },
+    {
+      "id": "s11",
+      "shot": "temoin",
+      "text": "Et au premier rang, ton témoin encaisse avec le sourire.",
+      "pause": 0.15
+    },
+    {
+      "id": "s11b",
+      "shot": "temoin",
+      "text": "Léo.",
+      "pause": 0.35
+    },
+    {
+      "id": "s12",
+      "shot": "fin",
+      "text": "Depuis, c'est Léo qui t'attend au café. Il regarde son téléphone, et il sourit…",
+      "pause": 0.1
+    },
+    {
+      "id": "s12b",
+      "shot": "fin",
+      "text": "son pote est en retard.",
+      "pause": 0.4
+    }
+  ]
+}

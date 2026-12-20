@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque message laissé en « vu » te faisait perdre un cheveu ?",
+  "texte_tiktok": "Et si chaque message laissé en « vu » te faisait perdre un cheveu ? Le groupe de la famille te rend chauve en trois jours… et tu découvres enfin qui te laisse en vu 👀 Qui serait chauve le premier, autour de toi ?\n\n#etsitoi #etsi #superpouvoir #vu #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 %",
+  "duree_s": 64.8,
+  "couverture": {
+    "image_s": 14.6,
+    "texte": "1 VU = 1 CHEVEU"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aeb03109e12e98b309e59d7",
+    "prevue": "2026-11-05T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-04-message-en-vu",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793786637/tiktok/et-si-toi/2026-11-04-message-en-vu.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-05T18:05:24.794Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7704749767489850657"
+  },
+  "pret_a_publier": true
+}

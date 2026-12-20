@@ -1,0 +1,285 @@
+
+// ---------------------------------------------------------------- acteurs réutilisés
+/** Sursaut : buste en arrière, bras qui se lèvent. */
+const sursaut = (t: number, t0: number, force = 1): Angles4 => {
+	const e = imp(t, t0, 4.2, 0.3) * (1 - lis(k01(t, t0 + 0.8, t0 + 1.5))) * force;
+	return {taille: [-10 * e, 0, 4 * e], cou: [-8 * e, 0, 0], racine: [0, -5 * e, 0], brasD: mixA(REST_B, [28, 38, 48, 0, 0], e), brasG: mixA(REST_B, [26, 40, 52, 0, 0], e)};
+};
+/** Le boulanger derrière son étal : la pince et son flocon unique, fier. */
+const PROPS_BOUL = (t: number): AcT => P(BOULANGER_ETE, "boul", add(PONT.boulangerie, [2.6, 0, 0]), -115, t, {expr: "malice", a: {brasD: [88 + 3 * sin(t * 2.2), 14, 46 - 2 * sin(t * 2.2), 0, 0], brasG: [20, 4, 30, 0, 0], cou: [-4, 0, 0]}, objetD: <PinceSucre t={t} />, vif: 0.3});
+const MAIN_BOUL = new THREE.Vector3(0, -1.2, 0).applyMatrix4(repereMain4(PROPS_BOUL(1.3), -1)).toArray() as V3;
+const TETE_BOUL = hd(BOULANGER_ETE, add(PONT.boulangerie, [2.6, 0, 0]));
+const MILIEU_BOUL = [(MAIN_BOUL[0] + TETE_BOUL[0]) / 2, (MAIN_BOUL[1] + TETE_BOUL[1]) / 2, (MAIN_BOUL[2] + TETE_BOUL[2]) / 2] as V3;
+const FILE_ETAL = (t: number) => [0, 1, 2, 3].map((i) => <Ac key={i} {...P(figurantEte(20 + i, {genre: i % 2 ? "fille" : "garcon"}), `q${i}`, [26.8, 0, 26.2 + i * 2.5], -170, t, {expr: "sourire"})} />);
+const BATONS = {objetD: <BatonSki />, objetG: <BatonSki />};
+const PLAGE_M = PONT.plageMaire;
+/** Le maire : combinaison de ski, sueur à grosses gouttes qui coulent (t). */
+const maire = (t: number, o: Partial<AcT> = {}): AcT => P(maireSki({skis: true, t}), "maire", PLAGE_M, -50, t, {expr: "gene", ...o});
+/** Maman en été (plans 11-13) : écharpe remontée `r` 0…1. */
+const maman = (t: number, r = 0, o: Partial<AcT> = {}): AcT => P(mamanEte({remonte: r, t}), "maman", MAMAN_P, -70, t, o);
+const LEO_P2 = leoPull(false), LEO_P3 = leoPull(true);
+const MAIS_LEO: V3 = [39, 0, 76];                                     // Léo derrière la table de la terrasse, face à −x
+const T_18C = M(17, "Et") + 0.2;
+const leo18c = (t: number): AcT => P(LEO_P2, "leo", MAIS_LEO, -90, t, {a: {brasD: [96, 10, 76, 0, 0], cou: [6, 0, 0]}, expr: "determine", objetD: <Fleur p={[0, 0.02, 0.05]} s={1.25} h={0.8} />});
+const PALM_18C: V3 = (() => {const q = palmeDe(leo18c(T_18C), -1); return [q.x, q.y, q.z];})();
+const YB = (x: number) => yP(x);
+/** Léo au pont, la nuit (sac, pull, fleur) : `x` = abscisse sur le tablier. */
+const leoNuit = (t: number, x: number, lacet = -90, o: Partial<AcT> = {}): AcT => P(LEO_P3, "leo", [x, x > 24.5 ? 0.25 : YB(x), 0.4], lacet, t, {objetD: <Fleur p={[0, 0.02, 0.05]} s={1.0} h={0.8} rx={-8} />, ...o});
+const MAM_N: V3 = [0.6, YB(0.6), -0.6];
+const mamanNuit = (t: number, lacet: number, o: Partial<AcT> = {}): AcT => P(MAMAN_NUIT, "mamanN", MAM_N, lacet, t, {objetG: <EcharpeEnMain t={t} />, ...o});
+
+
+// ---------------------------------------------------------------- boule de neige de Lou (10a-10c), chemin de maman (13a), buée
+const louBoule = (t: number, o: Partial<AcT> = {}): AcT => P(LOU, "lou", LOU_P, 90, t, {expr: "malice", a: lancer(t, T_L10, "brasD", -1), objetD: t < T_L10 + 0.02 ? <BouleNeigeFond p={[0, -1.2, 0.05]} k={0} r={0.42} t={t} /> : undefined, ...o});
+const PALME_L10: V3 = (() => {const q = palmeDe(louBoule(T_L10), -1); return [q.x, q.y, q.z];})();
+const FACE_LEO: V3 = [LEO_P[0] - 0.7, LEO_P[1] + 4.7, LEO_P[2]];
+const BOULE_AT = (t: number): V3 => vol(t, T_L10, T_I10, PALME_L10, FACE_LEO, 2.4).p;
+/** La boule de neige en vol : elle fond (k 0 → 1) et arrive en boule d'eau sur le visage de Léo. */
+const BouleVol: React.FC<{t: number}> = ({t}) => t >= T_L10 && t < T_I10 + 0.04 ? <BouleNeigeFond p={BOULE_AT(t)} k={k01(t, T_L10, T_I10)} r={0.42} t={t} dir={[1, 0, 0]} /> : null;
+const DETOUR: V3[] = [[21, 0, 22], [23.5, 0, 25], [25.5, 0, 28.5], [23.5, 0, 32], [21, 0, 35]];
+const DROIT: V3[] = [[19.0, 0, 22], [19.0, 0, 35]];
+/** Buée qui sort de la bouche (froid côté hiver). */
+const Buee: React.FC<{p: V3; t: number}> = ({p, t}) => <Vapeur p={p} t={t} larg={0.5} haut={1.1} n={5} o={0.55} c="#ffffff" />;
+
+// ---------------------------------------------------------------- les plans
+const PLANS: Plan[] = [
+	// ======================================== ligne 0 : « Dans cette ville, il neige toujours… » l'image choc, la carte postale
+	{n: "1a", t: 0, vue: {de: [3, 60, 100], vers: [0, 4, -50], a: [3, 47, 93], aVers: [0, 4, -50], fov: 50, flou: 0}, lum: "aerien", lieu: {neigeTaille: 1.0, neigeProche: 0, rideau2: false, neigeLarge: true}, sujet: null, kf: lineaire,
+		jeu: () => null},
+	{n: "1b", t: M(0, "De") - 0.05, vue: {de: [0.5, 0.7, 48], vers: [0, 4, -10], a: [0.4, 1.4, 40], aVers: [0, 5.2, -10], fov: 52, flou: 0}, lum: "aerien", lieu: {neigeTaille: 0.5, neigeProche: 2500}, sujet: null, jeu: () => null},
+	// ======================================== ligne 1 : « Entre les deux, un seul pont… Pas de retour. »
+	{n: "2a", t: L(1) - 0.05, vue: {de: [13, 7.5, 34], vers: [0, 3.4, 0], a: [-3, 7.6, 34], aVers: [-2, 3.6, 0], fov: 44, flou: 0}, lum: "ete", sujet: null, kf: lineaire, jeu: () => null},
+	{n: "2b", t: M(1, "qu'une") - 0.12, vue: {de: [41.5, 5.1, 5.6], vers: [27.5, 4.9, 5], a: [36.5, 5.1, 5.4], aVers: [27.5, 4.9, 5], fov: 36, flou: 0}, lum: "ete", sujet: null, jeu: () => null},
+	{n: "2c", t: M(1, "Pas") - 0.1, vue: {de: [-15, 7.4, 6], vers: [-26.5, 4.2, -1], a: [-16.5, 7.2, 5], aVers: [-26.5, 4.3, -1], fov: 40, flou: 0}, lum: "hiver", sujet: [-26.5, 4.6, -1], rayon: 4,
+		jeu: ({t}) => {
+			const t0 = M(1, "Pas") - 0.1, tR = M(1, "retour"), arr = 1 - lis(k01(t, t0, t0 + 0.5)), rec = lis(k01(t, tR + 0.02, tR + 0.4));
+			const g = t < t0 + 0.5 ? marche(t, 6) : {a: {taille: [-9 * rec, 0, 0], cou: [-6 * rec, 0, 0], brasD: mixA(REST_B, [30, 30, 40, 0, 0], rec), brasG: mixA(REST_B, [26, 32, 44, 0, 0], rec)} as Angles4, parties: VIF.haut as Partie[]};
+			return <Ac {...P(figurantHiverPont(11), "h2c", [-26.5 - 3.0 * arr - 0.9 * rec, 0, -1], 110, t, {expr: [[0, "neutre"], [tR - 0.02, "peur"]] as never, ...g})} />;
+		}},
+	// ======================================== ligne 2 : « Côté hiver… Ils croient que les fleurs, ça se tricote. »
+	{n: "3a", t: L(2) - 0.05, vue: {de: [-19, 6.4, 40], vers: [-36, 2, 30], a: [-22, 6.1, 38.5], aVers: [-35.5, 2.6, 30.5], fov: 40, flou: 0}, lum: "hiver", sujet: [-34, 3.8, 31], rayon: 5,
+		jeu: ({t}) => <>
+			<Ac {...P(figurantHiverPont(4, {enfant: true}), "e1", [-34, 0, 32], 60, t, {expr: "joie", a: sautille(t, 1, 1.6), parties: VIF.haut as Partie[]})} />
+			<Ac {...P(figurantHiverPont(6, {genre: "fille", enfant: true}), "e2", [-37.5, 0, 28.5], 40, t, {expr: "sourire", a: {...coudre(t, 2)}, parties: VIF.haut as Partie[]})} /></>},
+	{n: "3b", t: M(2, "Ils") - 0.1, vue: gros([-33.4, 3.1, 33.2], 22, 7.0, {fov: 34, flou: 3, pas: 0.8, dy: 0.1}), lum: "hiver", sujet: [-33.4, 3.4, 33.2], rayon: 3, lieu: {neigeProche: 1500},
+		jeu: ({t}) => <Ac {...P(figurantHiverPont(6, {genre: "fille", enfant: true}), "e2", [-33.4, 0, 33.2], 22, t, {expr: "sourire", a: coudre(t, 0), parties: VIF.haut as Partie[], objetD: <AiguillesFleur c="#e86ab8" k={0.35 + 0.65 * k01(t, M(2, "Ils"), M(2, "tricote"))} />})} />},
+	{n: "3c", t: M(2, "tricote") - 0.2, vue: {de: [-29.6, 2.4, 36.4], vers: [-33.4, 1.1, 32.4], a: [-30.8, 2.0, 35.2], aVers: [-33.4, 1.3, 32.4], fov: 36, flou: 3}, lum: "hiver", sujet: null, lieu: {neigeProche: 1500},
+		jeu: ({t}) => <FleurLaine p={[-33.4, 0, 32.4]} c="#e86ab8" s={1.3 * (0.1 + 0.9 * Math.min(1.1, imp(t, M(2, "tricote") - 0.08, 4, 0.45)))} />},
+	// ======================================== ligne 3 : « Côté été… Trois euros le flocon. »
+	{n: "4a", t: L(3) - 0.05, vue: {de: [31, 6.5, 4], vers: [12, 5, 6], a: [28, 6.3, 6.5], aVers: [12, 5, 6], fov: 46, flou: 0}, lum: "ete", sujet: [21, 4.5, 5], rayon: 8,
+		jeu: ({t}) => <>
+			<Ac {...P(figurantEte(1), "g1", [20.8, 0, 2], -92, t, {expr: "surpris", a: {brasD: mixA(REST_B, [138, 10, 112, 0, 0], env(t, L(3), L(3) + 0.4, L(3) + 3, L(3) + 3.4)), cou: [-12, 0, 0]}})} />
+			<Ac {...P(figurantEte(2, {genre: "fille"}), "g2", [22.6, 0, 5.2], -80, t, {expr: "surpris", a: {cou: [-10, 4 * sin(t * 1.4), 0], brasD: mixA(REST_B, [86, 10, 4, 0, 0], env(t, L(3) + 0.3, L(3) + 0.7, L(3) + 3, L(3) + 3.4))}})} />
+			<Ac {...P(figurantEte(5), "g3", [20.4, 0, 8.4], -98, t, {expr: "joie", a: {cou: [-8, 0, 0]}})} />
+			<Ac {...P(figurantEte(7, {genre: "fille"}), "g4", [23.2, 0, 10.6], -86, t, {expr: "surpris", a: {cou: [-10, 0, 0]}})} /></>},
+	{n: "4b", t: M(3, "Le") - 0.1, vue: {de: [16, 5.4, 14], vers: [29.5, 3.8, 23], a: [18.5, 5.3, 15.8], aVers: [30, 3.9, 23], fov: 42, flou: 0}, lum: "ete", sujet: [31.6, 5.2, 22], rayon: 5,
+		jeu: ({t}) => <><Ac {...PROPS_BOUL(t)} />{FILE_ETAL(t)}</>},
+	{n: "4c", t: M(3, "Trois") - 0.1, vue: {de: add(MAIN_BOUL, [-5.8, 0.4, -2.6]), vers: MILIEU_BOUL, a: add(MAIN_BOUL, [-4.5, 0.3, -2.0]), aVers: MILIEU_BOUL, fov: 40, flou: 3}, lum: "ete", sujet: add(PONT.boulangerie, [2.6, 5.2, 0]), rayon: 3, lieu: {etal: false},
+		jeu: ({t}) => <Ac {...PROPS_BOUL(t)} />},
+	{n: "4d", t: M(3, "flocon") - 0.15, vue: {de: [25.8, 5.6, 16.6], vers: [28.4, 4.3, 22.6], a: [26.6, 5.4, 18.6], aVers: [28.4, 4.4, 22.6], fov: 40, flou: 2}, lum: "ete", sujet: [28.4, 4.4, 22.6], rayon: 4,
+		jeu: ({t}) => {
+			const t0 = M(3, "flocon") - 0.15, e = env(t, t0 + 0.1, t0 + 0.5, t0 + 3, t0 + 3.4);
+			return <>
+				<Ac {...merge(PROPS_BOUL(t), {a: {brasG: mixA(REST_B, [82, -8, 14, 0, 0], e)}})} />
+				<Ac {...P(figurantEte(20), "client", [27.2, 0, 22.4], 88, t, {expr: "joie", a: {brasD: mixA(REST_B, [92, 8, 8, 0, 0], e), cou: [4, 0, 0]}, objetD: <Piece />})} /></>;
+		}},
+	// ======================================== ligne 4 : « Le maire, lui… en combinaison de ski. »
+	{n: "5a", t: L(4) - 0.05, vue: {de: [14.5, 5.0, -21.5], vers: [22, 3.6, -30], a: [15.5, 4.8, -22.8], aVers: [22, 3.7, -30], fov: 42, flou: 0}, lum: "ete", sujet: [22, 5.2, -30], rayon: 5,
+		jeu: ({t}) => <Ac {...maire(t, {a: {brasD: [22 + 6 * sin(t * 1.6), 14, 20, 0, 0], brasG: [22 - 6 * sin(t * 1.6), 14, 20, 0, 0], racine: [0, 0, 2.5 * sin(t * 1.1)], cou: [0, 6 * sin(t * 0.9), 0]}, ...BATONS})} />},
+	{n: "5b", t: M(4, "vingt") - 0.1, vue: gros(hd(MAIRE_SKI, PLAGE_M, 0.15), -50, 7.2, {fov: 30, pas: 0.8, dy: 0.2}), lum: "ete", sujet: hd(MAIRE_SKI, PLAGE_M), rayon: 3,
+		jeu: ({t}) => {
+			const t0 = M(4, "vingt") - 0.1, e = env(t, t0 + 0.2, t0 + 0.6, t0 + 1.5, t0 + 1.9), fr = 8 * sin(t * 9) * e;
+			return <Ac {...maire(t, {a: {brasG: mixA(REST_B, [152 + fr, -4, 112, 0, 0], e), brasD: [22, 14, 20, 0, 0], cou: [-4 * e, 0, 5 * e]}, objetD: <BatonSki />, expr: "gene"})} />;
+		}},
+	{n: "5c", t: M(4, "combinaison") - 0.1, vue: {de: [27.5, 2.8, -24], vers: [21.5, 2.4, -30], a: [26.4, 2.6, -25.6], aVers: [21, 2.4, -30.5], fov: 42, flou: 0}, lum: "ete", sujet: [21.5, 3.6, -30], rayon: 5,
+		jeu: ({t}) => {
+			const t0 = M(4, "combinaison") - 0.1, s = 1.1 * (t - t0), p = chemin([[22, 0, -30], [19.4, 0, -29]], s);
+			const m = 0.5 + 0.5 * sin((t - t0) * 7);
+			return <Ac {...maire(t, {pos: [p.p[0], -0.14 * m, p.p[2]], lacet: -92, a: {...pose("marcher", t, {vitesse: 0.55, force: 0.7, sol: false}), taille: [10 + 6 * m, 0, 0], brasD: [30 + 24 * sin((t - t0) * 7), 14, 30, 0, 0], brasG: [30 - 24 * sin((t - t0) * 7), 14, 30, 0, 0]}, parties: VIF.marche as Partie[], ...BATONS})} />;
+		}},
+	// ======================================== ligne 5 : « Moi, c'est Léo… Et elle, c'est Lou. Côté hiver. »
+	{n: "6a", t: L(5) - 0.05, vue: {de: [12.5, 6.4, 74], vers: [7.7, 5, 62], a: [11.2, 6.2, 72.5], aVers: [7.7, 5, 62], fov: 38, flou: 0}, lum: "etroit", sujet: add(LEO_P, [0, 4.8, 0]), rayon: 3,
+		jeu: ({t}) => {
+			const t0 = L(5), c = env(t, t0 - 0.05, t0 + 0.25, t0 + 1.0, t0 + 1.3), d = env(t, t0 + 0.85, t0 + 1.15, t0 + 2.2, t0 + 2.5);
+			return <Ac {...P(LEO_ETE, "leo", LEO_P, -25, t, {qui: "narr", expr: "sourire", a: {brasD: mixA(mixA(REST_B, [30, -26, 112, 20, 0], c) as unknown as number[], [74, 34, 22, 0, 0], d), cou: [2 * c, -4 * c, 4 * c]}})} />;
+		}},
+	{n: "6a2", t: M(5, "Douze") - 0.1, vue: gros(hd(LEO_ETE, LEO_P), -25, 7.0, {fov: 30, pas: 0.8, dy: 0.2}), lum: "etroit", sujet: hd(LEO_ETE, LEO_P), rayon: 3,
+		jeu: ({t}) => <Ac {...P(LEO_ETE, "leo", LEO_P, -25, t, {qui: "narr", expr: "sourire", a: hausse(t, M(5, "Douze") + 0.05)})} />},
+	{n: "6b", t: M(5, "Et") - 0.1, vue: {de: [-3.2, 6.0, 73], vers: [-8.2, 4.4, 62], a: [-4.2, 5.8, 71.5], aVers: [-8.2, 4.5, 62], fov: 38, flou: 0}, lum: "hiver", sujet: add(LOU_P, [0, 4.6, 0]), rayon: 3, lieu: {neigeProche: 2500},
+		jeu: ({t}) => {
+			const t0 = M(5, "Lou") - 0.25, e = env(t, t0, t0 + 0.3, t0 + 1.8, t0 + 2.2);
+			return <Ac {...P(LOU, "lou", LOU_P, 30, t, {expr: "sourire", a: {brasD: mixA(REST_B, [150 + 14 * sin(t * 10), 22, 20 + 6 * sin(t * 10 + 1), 0, 0], e), cou: [0, 0, 5 * e]}})} />;
+		}},
+	// ======================================== ligne 6 : « Là où la rivière est la plus étroite… un coup de soleil. »
+	{n: "7a", t: L(6) - 0.05, vue: {de: [0, 6.4, 100], vers: [0, 3.6, 62], a: [0, 6.1, 90], aVers: [0, 3.8, 62], fov: 50, flou: 0}, lum: "etroit", sujet: [0, 4, 62], rayon: 12, lieu: {neigeProche: 1500},
+		jeu: ({t}) => {
+			const e = env(t, L(6), L(6) + 0.3, L(6) + 2.0, L(6) + 2.4);
+			return <>
+				<Ac {...P(LOU, "lou", LOU_P, 55, t, {expr: "sourire", a: {brasD: mixA(REST_B, [150 + 12 * sin(t * 9), 22, 24, 0, 0], e)}})} />
+				<Ac {...P(LEO_ETE, "leo", LEO_P, -55, t, {expr: "sourire", a: {brasG: mixA(REST_B, [150 + 12 * sin(t * 9 + 2), 22, 24, 0, 0], e)}})} /></>;
+		}},
+	{n: "7b", t: M(6, "Elle") - 0.1, vue: gros(hd(LOU, LOU_P), 30, 7.4, {fov: 30, pas: 0.8, dy: 0.2}), lum: "hiver", sujet: hd(LOU, LOU_P), rayon: 3, lieu: {neigeProche: 2500},
+		jeu: ({t}) => {
+			const t0 = M(6, "Elle") - 0.1, s = env(t, t0 + 0.2, t0 + 0.35, t0 + 1.0, t0 + 1.2), e = env(t, M(6, "rouge") - 0.05, M(6, "rouge") + 0.25, M(6, "rouge") + 0.9, M(6, "rouge") + 1.2);
+			return <Ac {...P(LOU, "lou", LOU_P, 30, t, {expr: "sourire", a: {cou: [-7 * Math.abs(sin(t * 15)) * s + 3 * e, 0, 4 * e], brasD: mixA(REST_B, [112, -6, 112, 0, 0], e), taille: [-2 * s, 0, 0]}})} />;
+		}},
+	{n: "7c", t: M(6, "Moi") - 0.1, vue: gros(hd(LEO_ETE, LEO_P), -50, 7.0, {fov: 30, pas: 0.8, dy: 0.2}), lum: "etroit", sujet: hd(LEO_ETE, LEO_P), rayon: 3,
+		jeu: ({t}) => {
+			const tS = M(6, "coup"), e = env(t, tS - 0.1, tS + 0.25, tS + 1.0, tS + 1.3);
+			return <Ac {...P(LEO_ETE, "leo", LEO_P, -50, t, {qui: "narr", expr: [[0, "sourire"], [tS - 0.05, "douleur"]] as never, a: {brasD: mixA(REST_B, [112, 6, 112, 0, 0], e), cou: [2 * e, 0, -5 * e], taille: [-3 * e, 0, 0]}})} />;
+		}},
+	// ======================================== ligne 7 : Lou « Elles sentent quoi, les vraies fleurs ? »
+	{n: "8a", t: L(7) - 0.06, vue: gros(hd(LOU, LOU_P), 55, 7.6, {fov: 28, pas: 1.2, dy: 0.2, tourne: -6}), lum: "hiver", sujet: hd(LOU, LOU_P), rayon: 3, lieu: {neigeProche: 2500},
+		jeu: ({t}) => <>
+			<Ac {...P(LOU, "lou", LOU_P, 55, t, {qui: "lou", expr: [[0, "sourire"], [M(7, "quoi"), "surpris"], [M(7, "vraies"), "sourire"]] as never, a: {cou: [-3, 0, 9 * env(t, L(7) - 0.1, L(7) + 0.4, L(7) + 1.5, L(7) + 2)], taille: [3 * env(t, L(7), L(7) + 0.4, L(7) + 1.4, L(7) + 1.9), 0, 0]}})} />
+			<Buee p={[LOU_P[0] + 0.5, LOU_P[1] + 4.0, LOU_P[2] + 0.35]} t={t} /></>},
+	// ======================================== ligne 8 : « Alors chaque jour, je lui en lance une… Ça les conserve. »
+	{n: "9a", t: L(8) - 0.05, vue: {de: [10.5, 5.2, 55.5], vers: [6.9, 5.0, 62], a: [9.5, 5.3, 56.5], aVers: [6.9, 5.0, 62], fov: 38, flou: 0}, lum: "etroit", sujet: add(LEO_P, [0, 4.8, 0]), rayon: 3,
+		jeu: ({t}) => <Ac {...leoLance(t)} />},
+	{n: "9a2", t: T_L9 - 0.03, vue: {de: [8, 5.8, 68], vers: PALME_L9, a: [-2, 5.6, 68], aVers: CATCH, fov: 46, flou: 0}, lum: "etroit", sujet: [0, 4.8, 62], rayon: 12,
+		jeu: ({t}) => {
+			const f = vol(t, T_L9, T_C9, PALME_L9, CATCH, 1.5), c = louCatch(t);
+			return <>
+				<Ac {...leoLance(t)} /><Ac {...c.lou} />
+				{t >= T_L9 && t < T_C9 && <Fleur p={f.p} rx={90 + 700 * f.u} ry={30 + 500 * f.u} s={1.1} h={0.8} />}
+				{c.fleur && <Fleur p={c.fleur} rx={-10} s={1.0} h={0.8} />}</>;
+		}},
+	{n: "9b", t: T_C9 - 0.04, vue: gros([LOU_P[0], LOU_P[1] + 4.1, LOU_P[2]], 62, 7.0, {fov: 30, pas: 1.0, dy: 0.2, flou: 3}), lum: "hiver", sujet: [LOU_P[0], 4.3, LOU_P[2]], rayon: 3, lieu: {neigeProche: 2500},
+		jeu: ({t}) => {const c = louCatch(t); return <><Ac {...c.lou} />{c.fleur && <Fleur p={c.fleur} rx={-10} s={1.0} h={0.8} />}</>;}},
+	{n: "9c", t: M(8, "dans") - 0.1, vue: {de: [-6.5, 3.4, 67], vers: [-11.5, 0.7, 60.5], a: [-8.8, 3.2, 66], aVers: [-11.8, 0.8, 60], fov: 40, flou: 2}, lum: "hiver", sujet: [-10.4, 1.8, 61], rayon: 5, lieu: {neigeProche: 2500},
+		jeu: ({t}) => {
+			const td = M(8, "dans") + 0.05, ku = lis(k01(t, M(8, "dans") - 0.1, M(8, "dans") + 0.3)), cible: V3 = [-10.4, 0.5, 60.5], kb = lis(k01(t, td, td + 0.45));
+			const pos: V3 = [mx(LOU_P[0], -9.2, ku), 0, mx(LOU_P[2], 61.2, ku)];
+			const base = P(LOU, "lou", pos, mx(62, 236, ku), t, {expr: "sourire", a: {taille: [30 * kb, 0, 0], cou: [-8 * kb, 0, 0]}});
+			const T = new THREE.Vector3(mx(pos[0] + 1.0, cible[0], kb), mx(pos[1] + 3.2, cible[1] + 0.6, kb), mx(pos[2] + 0.6, cible[2], kb));
+			const g = tendre(base, -1, T), q = palmeDe(g, -1);
+			const plantee = t > td + 0.5;
+			return <><Ac {...g} objetD={plantee ? undefined : <Fleur p={[0, 0.0, 0.05]} s={1.0} h={0.8} rx={20} />} />{plantee && <Fleur p={[cible[0], 0, cible[2]]} s={1.1} h={0.9} givre={0.6} />}</>;
+		}},
+	// ======================================== ligne 9 : « Elle, elle me lance des boules de neige… c'est de l'eau. »
+	{n: "10a", t: L(9) - 0.05, vue: {de: [-4.6, 5.6, 70], vers: [-8.2, 4.8, 62], a: [-5.6, 5.5, 68.5], aVers: [-8.2, 4.8, 62], fov: 38, flou: 0}, lum: "hiver", sujet: [-8, 4.6, 62], rayon: 3, lieu: {neigeProche: 2500},
+		jeu: ({t}) => <Ac {...louBoule(t)} />},
+	{n: "10b", t: M(9, "Le") - 0.1, vue: {de: [2, 4.8, 70], vers: BOULE_AT(M(9, "Le") - 0.1), a: [4.8, 5.0, 69], aVers: BOULE_AT(M(9, "c'est") - 0.05), fov: 36, flou: 2}, lum: "etroit", sujet: [0, 4.8, 62], rayon: 8,
+		jeu: ({t}) => <><Ac {...louBoule(t)} /><Ac {...P(LEO_ETE, "leo", LEO_P, -90, t, {expr: "sourire", qui: "narr"})} /><BouleVol t={t} /></>},
+	{n: "10c", t: M(9, "c'est") - 0.1, vue: gros(add(LEO_P, [0, 4.6, 0]), -90, 7.4, {fov: 30, pas: 1.0, dy: 0.2, flou: 3}), lum: "etroit", sujet: add(LEO_P, [0, 4.6, 0]), rayon: 3,
+		jeu: ({t}) => {
+			const imp1 = imp(t, T_I10, 4.2, 0.3) * (1 - lis(k01(t, T_I10 + 0.5, T_I10 + 1.1))), r = lis(k01(t, T_I10 + 0.25, T_I10 + 0.5)), ri = pose("rire", t, {sol: false});
+			const a: Angles4 = {taille: [-8 * imp1 + (ri.taille?.[0] ?? 0) * r, 0, 0], cou: [-10 * imp1 + (ri.cou?.[0] ?? 0) * r, 0, 0], brasD: mixA(REST_B, ri.brasD as number[], r), brasG: mixA(REST_B, ri.brasG as number[], r)};
+			return <>
+				<Ac {...P(LEO_ETE, "leo", LEO_P, -90, t, {qui: "narr", a, expr: [[0, "sourire"], [T_I10, "choque"], [T_I10 + 0.28, "rire"]] as never})} />
+				<BouleVol t={t} />
+				<GerbeEau p={[LEO_P[0] - 0.7, LEO_P[1] + 4.7, LEO_P[2]]} age={t - T_I10} dir={[-1, 0.4, 0]} n={34} />
+				{t > T_I10 && <Gouttes p={[LEO_P[0], LEO_P[1] + 4.6, LEO_P[2]]} t={t} k={1 - k01(t, T_I10 + 0.8, T_I10 + 1.8)} r={0.8} />}</>;
+		}},
+	// ======================================== ligne 10 : « Sur le pont, il y a une écharpe accrochée… Personne n'y touche. »
+	{n: "11a", t: L(10) - 0.05, vue: {de: [24, 5.6, 8.5], vers: [8, 5.6, 0], a: [13, 5.4, 5.5], aVers: [0.9, 5.6, 3.2], fov: 40, flou: 0}, lum: "ete", sujet: null, kf: lineaire, jeu: () => null},
+	{n: "11b", t: M(10, "écharpe") - 0.1, vue: {de: [2.9, 5.0, 8.4], vers: [0.9, 4.9, 3.4], a: [2.0, 4.3, 7.0], aVers: [0.95, 4.25, 3.5], fov: 34, flou: 3}, lum: "ete", sujet: null, jeu: () => null},
+	{n: "11b2", t: M(10, "Elle") - 0.08, vue: {de: [5, 5.8, 7.6], vers: [0.9, 4.8, 3.4], a: [11, 6.4, 14], aVers: [0.8, 4.8, 3.2], fov: 40, flou: 0}, lum: "ete", sujet: null, jeu: () => null},
+	{n: "11c", t: M(10, "Personne") - 0.1, vue: {de: [5.5, 6.6, 10.5], vers: [0.9, 5.0, 0.5], a: [4.2, 6.4, 9.5], aVers: [0.9, 5.0, 0.5], fov: 40, flou: 0}, lum: "ete", sujet: [0.9, 6, 0.5], rayon: 6,
+		jeu: ({t}) => {
+			const t0 = M(10, "Personne") - 0.1, x = mx(5.2, -3.2, (t - t0) / 1.4), zz = -0.6 - 1.4 * Math.exp(-((x - 0.9) ** 2) / 5), ev = Math.exp(-((x - 0.9) ** 2) / 4);
+			return <Ac {...P(figurantEte(3), "pass", [x, YB(x), zz], -90 - 22 * ev, t, {expr: "peur", ...marche(t, 5.4), a: {...pose("marcher", t, {vitesse: 1.35, sol: false}), taille: [0, 0, 0], cou: [0, -26 * ev, 0], racine: [0, 0, 5 * ev]}})} />;
+		}},
+	// ======================================== ligne 11 : « Maman, elle, porte une écharpe même quand il fait quarante degrés… frileuse. »
+	{n: "12a", t: L(11) - 0.05, vue: gros([MAMAN_P[0], 4.1, MAMAN_P[2]], -70, 6.4, {fov: 34, flou: 3, pas: 0.6, dy: 0.2}), lum: "ete", sujet: hd(MAMAN_ETE, MAMAN_P), rayon: 3,
+		jeu: ({t}) => {
+			const e = env(t, M(11, "porte") - 0.1, M(11, "porte") + 0.4, M(11, "même") + 0.9, M(11, "même") + 1.3);
+			return <Ac {...maman(t, e, {expr: "gene", a: {brasD: mixA(REST_B, [100, -4, 104, 0, 0], e), cou: [-3 * e, 0, 0]}})} />;
+		}},
+	{n: "12a2", t: M(11, "quarante") - 0.1, vue: {de: [15.5, 4.4, -10.5], vers: [24, 3.7, -12], a: [18.5, 4.1, -10.9], aVers: [24, 3.9, -12], fov: 28, flou: 2}, lum: "ete", sujet: null, jeu: () => null},
+	{n: "12b", t: M(11, "Elle") - 0.1, vue: gros(hd(MAMAN_ETE, MAMAN_P, -0.2), -45, 7.6, {fov: 34, pas: 0.8, dy: 0.2, tourne: 5, flou: 3}), lum: "ete", sujet: hd(MAMAN_ETE, MAMAN_P), rayon: 3,
+		jeu: ({t}) => {
+			const t0 = M(11, "Elle"), e = lis(k01(t, t0 - 0.1, t0 + 0.4)), sh = Math.sin(t * 38) * e, cr = pose("brasCroises", t, {sol: false});
+			return <Ac {...maman(t, 0.7, {expr: "sourire", a: {brasD: mixA(REST_B, cr.brasD as number[], e), brasG: mixA(REST_B, cr.brasG as number[], e), epaules: [0.75 * e, 0.12 * e, 0.6 * e], taille: [2 * sh, 0, 2 * sh], cou: [0, 0, 6 * e + 2 * sh]}})} />;
+		}},
+	// ======================================== ligne 12 : « Et maman ne s'approche jamais de la rivière. Jamais. »
+	{n: "13a", t: L(12) - 0.05, vue: {de: [4, 30, 40], vers: [23, 0, 29], a: [7, 30, 44], aVers: [23.5, 0, 29], fov: 42, flou: 0}, lum: "ete", sujet: [23, 4, 29], rayon: 14,
+		jeu: ({t}) => {
+			const t0 = L(12) - 0.05, dur = M(12, "Jamais") - 0.1 - t0, pm = DETOUR, s = longueur(pm) * k01(t, t0, t0 + dur), m = chemin(pm, s), l = chemin(DROIT, longueur(DROIT) * k01(t, t0, t0 + dur));
+			const v = longueur(pm) / dur;
+			return <>
+				<Ac {...P(mamanEte({t}), "maman", m.p, m.lacet, t, {expr: "neutre", ...marche(t, v)})} />
+				<Ac {...P(LEO_ETE, "leo", l.p, l.lacet - 8 * sin(t * 2), t, {expr: "sourire", ...marche(t, v, 0.4)})} /></>;
+		}},
+	{n: "13b", t: M(12, "Jamais") - 0.1, vue: gros([25.6, 4.5, 28.6], 35, 7.0, {fov: 32, pas: 0.8, dy: 0.2, flou: 3}), lum: "ete", sujet: [25.6, 4.7, 28.6], rayon: 3,
+		jeu: ({t}) => {
+			const e = lis(k01(t, M(12, "Jamais") - 0.1, M(12, "Jamais") + 0.35));
+			return <Ac {...P(mamanEte({t, remonte: 0.4}), "maman", [25.6, 0, 28.6], 35, t, {expr: [[0, "neutre"], [M(12, "Jamais"), "triste"]] as never, a: {cou: [3 * e, -34 * e, 4 * e], brasD: mixA(REST_B, [100, -4, 104, 0, 0], e), taille: [2 * e, 0, 0]}})} />;
+		}},
+	// ======================================== ligne 13 : « Un soir, Lou n'a pas attrapé ma fleur. Elle pleurait. »
+	{n: "14a", t: L(13) - 0.05, vue: {de: [-0.5, 4.4, 72], vers: [-5.2, 0.8, 62], a: [-3.2, 3.6, 70.5], aVers: [-4.4, -0.2, 63.5], fov: 40, flou: 2}, lum: "crepuscule", sujet: [-5.5, 2.4, 62], rayon: 6, lieu: {crep: true, neigeProche: 1500},
+		jeu: ({t}) => {
+			const f = vol(t, T_FL14, T_FL14 + 0.62, [3.4, 6.2, 62.6], [-4.6, -1.0, 62.4], 1.6), ta = T_FL14 + 0.62, fl = t - ta;
+			return <>
+				<Ac {...P(LOU, "lou", LOU_P, 70, t, {expr: "triste", a: {cou: [16, 0, 0], taille: [8, 0, 0], brasD: [12, 8, 16, 0, 0], brasG: [12, 8, 16, 0, 0]}})} />
+				{t < ta && <Fleur p={f.p} rx={90 + 600 * f.u} ry={20 + 500 * f.u} s={1.1} h={0.8} />}
+				{t >= ta && <FleurFlotte p={[-4.6 + 0.22 * fl, -1.3 + 0.04 * sin(fl * 3), 62.4 + 1.5 * fl]} t={t} />}
+				{t >= ta - 0.02 && <Eclaboussure p={[-4.6, -1.4, 62.4]} age={t - ta + 0.02} r={0.9} haut={1.6} />}</>;
+		}},
+	{n: "14b", t: M(13, "Elle") - 0.1, vue: gros(hd(LOU, LOU_P), 55, 6.8, {fov: 28, pas: 1.0, dy: 0.2, flou: 3}), lum: "crepuscule", sujet: hd(LOU, LOU_P), rayon: 3, lieu: {crep: true, neigeProche: 2500},
+		jeu: ({t}) => {
+			const sb = Math.abs(sin(t * 7)) * 0.7, e = env(t, M(13, "pleurait") + 0.1, M(13, "pleurait") + 0.4, 99, 100);
+			return <Ac {...P(LOU, "lou", LOU_P, 55, t, {expr: [[0, "triste"], [M(13, "pleurait") - 0.1, "pleure"]] as never, a: {cou: [10 + 3 * sb, 0, 5], taille: [6 + 2 * sb, 0, 0], brasD: mixA(REST_B, [118, -4, 114, 0, 0], e)}})} />;
+		}},
+	// ======================================== ligne 14 : Lou « Mes parents partent vivre dans la montagne… Dans trois jours. »
+	{n: "15a", t: L(14) - 0.05, vue: {de: [-4.5, 5.6, 71], vers: [-8.6, 4.2, 62.5], a: [-5.5, 5.5, 69.5], aVers: [-8.6, 4.3, 62.5], fov: 38, flou: 0}, lum: "crepuscule", sujet: add(LOU_P, [0, 4.6, 0]), rayon: 3, lieu: {crep: true, valise: true, neigeProche: 2500},
+		jeu: ({t}) => {
+			const e = env(t, M(14, "vivre") - 0.1, M(14, "vivre") + 0.35, M(14, "montagne") + 0.6, M(14, "montagne") + 1.0);
+			return <Ac {...P(LOU, "lou", LOU_P, 40, t, {qui: "lou", expr: "malheureux", a: {brasG: mixA(REST_B, [96, 34, 10, 0, 0], e), cou: [4, -8 * e, 0]}})} />;
+		}},
+	{n: "15b", t: M(14, "montagne") - 0.15, vue: {de: [-9, 24, 72], vers: [-380, 150, -400], a: [-9, 27, 66], aVers: [-380, 168, -400], fov: 44, flou: 0}, lum: "hiver", ecl: {brume: ["#cfd6e0", 300, 3000]} as Partial<Eclairage4Props>, sujet: null, lieu: {neigeProche: 0}, jeu: () => null},
+	{n: "15c", t: M(14, "Dans") - 0.1, vue: gros(hd(LOU, LOU_P), 55, 6.6, {fov: 27, pas: 0.8, dy: 0.2, flou: 3}), lum: "crepuscule", sujet: hd(LOU, LOU_P), rayon: 3, lieu: {crep: true, valise: true, neigeProche: 2500},
+		jeu: ({t}) => <Ac {...P(LOU, "lou", LOU_P, 55, t, {qui: "lou", expr: "pleure", a: {cou: [8 + 2 * Math.abs(sin(t * 6)), 0, 4], taille: [5, 0, 0]}})} />},
+	// ======================================== ligne 15 : « Trois jours. Après, plus de rivière étroite. Plus de fleurs. Plus rien. »
+	{n: "16a", t: L(15) - 0.05, vue: {de: [12.5, 6.2, 67], vers: [5.2, 4.7, 62], a: [14.5, 6.6, 70], aVers: [4.8, 4.6, 62], fov: 38, flou: 0}, lum: "crepuscule", sujet: add(LEO_P, [0, 4.7, 0]), rayon: 4, lieu: {crep: true, lampes: 0.2},
+		jeu: ({t}) => <Ac {...P(LEO_ETE, "leo", LEO_P, -80, t, {qui: "narr", expr: "triste", a: {cou: [10, 0, 0], taille: [4 + 1.5 * sin(t * 1.7), 0, 0], brasD: [10, 6, 16, 0, 0]}, objetD: <Fleur p={[0, 0.05, 0.05]} s={1.0} h={0.8} rx={170} />})} />},
+	{n: "16b", t: M(15, "Plus") - 0.1, vue: {de: [27, 9, 70], vers: [-6, 3.5, 60], a: [31, 9.5, 76], aVers: [-5, 3.4, 60], fov: 46, flou: 0}, lum: "crepuscule", sujet: [4, 3, 62], rayon: 12, lieu: {crep: true, lampes: 0.5},
+		jeu: ({t}) => <Ac {...P(LEO_ETE, "leo", LEO_P, -80, t, {qui: "narr", expr: "triste", a: {cou: [12, 0, 0], taille: [5 + 1.5 * sin(t * 1.7), 0, 0]}, objetD: <Fleur p={[0, 0.05, 0.05]} s={1.0} h={0.8} rx={170} />})} />},
+	// ======================================== ligne 16 : « On ne traverse le pont qu'une fois. Alors j'ai décidé de garder ma fois pour elle. »
+	{n: "17a", t: L(16) - 0.05, vue: gros(hd(LEO_ETE, LEO_P), 150, 8.2, {fov: 36, dy: -3.0, pas: 1.0, vy: -0.2, flou: 3}), lum: "crepuscule", sujet: hd(LEO_ETE, LEO_P), rayon: 3, lieu: {crep: true, lampes: 0.6},
+		jeu: ({t}) => {const e = lis(k01(t, L(16) + 1.6, L(16) + 2.4)); return <Ac {...P(LEO_ETE, "leo", LEO_P, 150, t, {qui: "narr", expr: "determine", a: {cou: [-6 - 3 * e, 0, 0], taille: [-3 * e, 0, 0]}, objetD: <Fleur p={[0, 0.05, 0.05]} s={1.0} h={0.8} rx={170} />})} />;}},
+	{n: "17b", t: M(16, "garder") - 0.1, vue: {de: [11.5, 4.2, 66.5], vers: [0, 4, 0], a: [11, 4.4, 67.6], aVers: [0, 4.2, 0], fov: 42, flou: 0}, lum: "crepuscule", sujet: [0, 4, 0], rayon: 30,
+		lieu: (t) => ({crep: true, lampes: k01(t, M(16, "garder") + 0.15, M(16, "garder") + 0.95)}),
+		jeu: ({t}) => <Ac {...P(LEO_ETE, "leo", LEO_P, 180, t, {expr: "determine", a: {cou: [-3, 0, 0]}})} />},
+	// ======================================== ligne 17 : « J'ai préparé mon sac. Mon pull le plus épais. Et une fleur. »
+	{n: "18a", t: L(17) - 0.05, vue: {de: [30.8, 7.2, 77.8], vers: [36.3, 3.6, 76], a: [31.8, 6.4, 77], aVers: [36.3, 3.5, 76], fov: 40, flou: 2}, lum: "crepuscule", sujet: [36.5, 3.6, 76], rayon: 5, lieu: {crep: true},
+		jeu: ({t}) => {
+			const base = P(LEO_ETE, "leo", MAIS_LEO, -90, t, {qui: "narr", expr: "determine", a: {taille: [18, 0, 0], cou: [22, 0, 0]}});
+			const osc = (ph: number) => 0.4 * sin(t * 7 + ph);
+			const g = tendre(tendre(base, -1, new THREE.Vector3(36.6, 4.0 + osc(0), 75.5)), 1, new THREE.Vector3(36.6, 4.0 + osc(2), 76.6));
+			return <><Ac {...g} /><SacRando p={[36.3, 2.69, 76]} ouvert={1} s={1.3} ry={-90} /><PullPlie p={[35.4, 2.69, 77.6]} ry={90} s={1.3} /></>;
+		}},
+	{n: "18b", t: M(17, "Mon") - 0.05, vue: gros([MAIS_LEO[0], 4.3, MAIS_LEO[2]], -90, 7.4, {fov: 34, pas: 1.0, dy: -0.2, flou: 3}), lum: "crepuscule", sujet: [39, 4.4, 76], rayon: 3, lieu: {crep: true},
+		jeu: ({t}) => {
+			const t0 = M(17, "Mon") - 0.05, up = env(t, t0 - 0.1, t0 + 0.05, t0 + 0.35, t0 + 0.75), tug = env(t, t0 + 0.6, t0 + 0.95, t0 + 1.5, t0 + 1.9);
+			return <><Ac {...P(LEO_P2, "leo", MAIS_LEO, -90, t, {qui: "narr", expr: "determine", a: {brasD: mixA(mixA(REST_B, [172, 12, 36, 0, 0], up) as unknown as number[], [58, 10, 112, 0, 0], tug), brasG: mixA(mixA(REST_B, [172, 12, 36, 0, 0], up) as unknown as number[], [58, 10, 112, 0, 0], tug), cou: [-6 * up + 8 * tug, 0, 0]}})} /></>;
+		}},
+	{n: "18c", t: M(17, "Et") - 0.08, vue: gros([PALM_18C[0], PALM_18C[1] + 0.7, PALM_18C[2]], -90, 3.9, {fov: 32, pas: 0.5, dy: 0.1, flou: 3}), lum: "crepuscule", sujet: [PALM_18C[0], PALM_18C[1] + 0.6, PALM_18C[2]], rayon: 2.5, lieu: {crep: true},
+		jeu: ({t}) => <Ac {...leo18c(t)} qui="narr" />},
+	// ======================================== ligne 18 : « À minuit, je suis allé au pont… il y avait quelqu'un. »
+	{n: "19a", t: L(18) - 0.05, vue: {de: [38, 5.8, 8], vers: [26.6, 4.4, 2.8], a: [31.5, 5.4, 10], aVers: [24.8, 4.6, 1.2], fov: 46, flou: 0}, lum: "nuitPont", sujet: [26, 4.8, 1], rayon: 8, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => {
+			const t0 = L(18) - 0.05, pts: V3[] = [[30, 0, 3.2], [26.5, 0.25, 1.0], [22, yP(22), 0.4]], s = 8.7 * k01(t, t0, t0 + 1.75), m = chemin(pts, s);
+			return <Ac {...leoNuit(t, 0, m.lacet, {pos: [m.p[0], m.p[1], m.p[2]], qui: "narr", expr: "determine", ...marche(t, 5.0)})} />;
+		}},
+	{n: "19b", t: M(18, "Au") - 0.08, vue: {de: [0.3, 6.8, 18], vers: [0.3, 5.2, -30], a: [0.3, 6.4, 12], aVers: [0.3, 5.2, -30], fov: 46, flou: 0}, lum: "nuitPont", sujet: [3, 6, 0], rayon: 10, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => {const x = mx(12, 3.6, k01(t, M(18, "Au") - 0.08, M(18, "il") - 0.05)); return <Ac {...leoNuit(t, x, -90, {pos: [x, YB(x), 0.5], qui: "narr", expr: "determine", ...marche(t, 4.3)})} />;}},
+	{n: "19c", t: M(18, "il") - 0.1, vue: {de: [19, 6.2, 1.2], vers: [0, 5.6, 0], a: [14.5, 6.0, 1.0], aVers: [0, 5.8, -0.3], fov: 36, flou: 0}, lum: "nuitPont", sujet: [0.6, 8.6, -0.6], rayon: 5, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => <Ac {...mamanNuit(t, -95, {expr: "neutre", a: {brasG: [14, 6, 22, 0, 0]}})} />},
+	// ======================================== ligne 19 : « Maman. Elle tenait l'écharpe brûlée. Et elle avait l'autre moitié autour du cou. »
+	{n: "20a", t: L(19) - 0.05, vue: {de: [8.4, 9.6, 3.4], vers: [0.6, 8.7, -0.3], a: [7.2, 9.4, 2.6], aVers: [0.6, 8.8, -0.4], fov: 34, flou: 3}, lum: "nuitProche", sujet: [0.6, 8.9, -0.6], rayon: 3, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => {
+			const k = lis(k01(t, L(19) - 0.1, L(19) + 0.55));
+			return <Ac {...mamanNuit(t, mx(-95, 75, k), {expr: [[0, "neutre"], [L(19) + 0.5, "triste"]] as never, a: {brasG: [40, 6, 60, 0, 0]}})} />;
+		}},
+	{n: "20b", t: M(19, "Elle") - 0.1, vue: gros([0.9, YB(0.6) + 3.8, -0.4], 70, 4.4, {fov: 34, pas: 0.6, dy: 0.2, flou: 3}), lum: "nuitProche", sujet: [0.9, YB(0.6) + 3.8, -0.4], rayon: 2.5, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => <Ac {...mamanNuit(t, 70, {expr: "triste", a: {brasG: [66, -14, 98, 0, 0]}})} />},
+	{n: "20b2", t: M(19, "Et") - 0.08, vue: gros([0.9, YB(0.6) + 3.8, -0.4], 70, 3.0, {fov: 32, pas: 0.4, dy: 0.2, flou: 3}), lum: "nuitProche", sujet: [0.9, YB(0.6) + 3.8, -0.4], rayon: 2.5, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => <Ac {...mamanNuit(t, 70, {expr: "triste", a: {brasG: [66, -14, 98, 0, 0]}})} />},
+	{n: "20c", t: M(19, "cou") - 0.12, vue: gros(hd(LEO_P3, [7.2, YB(7.2), 0.4]), -70, 7.2, {fov: 30, pas: 0.6, dy: 0.1, flou: 3}), lum: "nuitProche", sujet: hd(LEO_P3, [7.2, YB(7.2), 0.4]), rayon: 3, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => <Ac {...leoNuit(t, 7.2, -90, {expr: "choque", a: sursaut(t, M(19, "cou") - 0.05, 0.8)})} />},
+	// ======================================== ligne 20 : maman « Si tu traverses, tu ne reviens jamais, Léo. Je le sais. Moi, je l'ai fait. »
+	{n: "21a", t: L(20) - 0.06, vue: gros(hd(MAMAN_NUIT, MAM_N, 0.15), 45, 8.4, {fov: 28, pas: 1.8, dy: 0.1, flou: 3}), lum: "nuitProche", sujet: hd(MAMAN_NUIT, MAM_N), rayon: 3, lieu: {nuit: true, echarpe: false},
+		jeu: ({t}) => <Ac {...mamanNuit(t, 45, {qui: "mere", expr: [[0, "triste"], [M(20, "Moi") - 0.05, "malheureux"]] as never, a: {brasG: [66, -14, 98, 0, 0]}})} />},
+];
+PLANS.forEach((p, i) => {if (i > 0 && p.t < PLANS[i - 1].t) throw new Error(`plans dans le désordre : ${PLANS[i - 1].n} → ${p.n}`);});

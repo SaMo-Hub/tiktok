@@ -1,0 +1,176 @@
+// Personnage « tête ronde » de la chaîne « Et si tu… » (14/12/2026) : grosse tête sphérique, corps en volumes arrondis,
+// membres d'un seul bloc, contour d'encre épais (coque retournée) pour un rendu dessin animé posé sur des décors 3D.
+// Visage dessiné en code (Visages.ts), plaqué sur une calotte de sphère pour suivre la courbure de la tête.
+import React, {useEffect, useState} from "react";
+import {continueRender, delayRender, staticFile} from "remotion";
+import {useThree} from "@react-three/fiber";
+import * as THREE from "three";
+import {RoundedBoxGeometry} from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
+import {plusClair, plusFonce} from "./Textures";
+import {Bouche, Expression, Regard, bouche as calqueBouche, levres, yeux as calqueYeux} from "./Visages";
+
+const rad = THREE.MathUtils.degToRad;
+export const ENCRE = "#231a3d";
+
+// ---------------------------------------------------------------- chargement (fonte)
+let chargement: Promise<void> | null = null;
+const charger = () => {
+	if (!chargement) {
+		const fonte = new FontFace("Outfit", `url(${staticFile("Outfit-Black.ttf")})`, {weight: "900"});
+		chargement = fonte.load().then((f) => {document.fonts.add(f);});
+	}
+	return chargement;
+};
+/** À appeler une fois dans la scène : bloque le rendu jusqu'au chargement, puis force un redessin. */
+export const usePret = () => {
+	const [h] = useState(() => delayRender("fonte"));
+	const [pret, setPret] = useState(false);
+	const {advance} = useThree();
+	useEffect(() => {charger().then(() => setPret(true));}, []);
+	useEffect(() => {if (pret) {advance(performance.now()); requestAnimationFrame(() => requestAnimationFrame(() => continueRender(h)));}}, [pret, advance, h]);
+	return pret;
+};
+
+// ---------------------------------------------------------------- matières et géométries partagées
+const matieres = new Map<string, THREE.Material>();
+export const mat = (couleur: string, rug = 0.75, emissif = 0) => {
+	const cle = `${couleur}-${rug}-${emissif}`;
+	let m = matieres.get(cle);
+	if (!m) {m = new THREE.MeshStandardMaterial({color: couleur, roughness: rug, emissive: emissif ? couleur : "#000000", emissiveIntensity: emissif}); matieres.set(cle, m);}
+	return m;
+};
+/** Aplat de dessin animé : couleur pleine, sans aucun ombrage (retour de Sacha : « lumière flat »). */
+const aplats = new Map<string, THREE.Material>();
+export const aplat = (couleur: string) => {
+	let m = aplats.get(couleur);
+	if (!m) {m = new THREE.MeshBasicMaterial({color: couleur}); aplats.set(couleur, m);}
+	return m;
+};
+/** Contour d'encre : coque retournée, poussée le long des normales d'une épaisseur constante (en unités de scène),
+ * quelle que soit la taille ou l'échelle de la pièce. */
+const EPAISSEUR = 0.07;
+const MAT_ENCRE = new THREE.ShaderMaterial({
+	side: THREE.BackSide,
+	uniforms: {couleur: {value: new THREE.Color(ENCRE)}, ep: {value: EPAISSEUR}},
+	vertexShader: "uniform float ep; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); vec3 n = normalize(normalMatrix * normal); mv.xyz += n * ep; gl_Position = projectionMatrix * mv; }",
+	fragmentShader: "uniform vec3 couleur; void main() { gl_FragColor = vec4(couleur, 1.0); }",
+});
+const R = 1.0; // rayon de la tête
+const GEO = {
+	tete: new THREE.SphereGeometry(R, 48, 32),
+	visage: new THREE.SphereGeometry(R * 1.006, 40, 28, Math.PI / 2 - 1.24, 2.48, Math.PI / 2 - 1.2, 2.48),
+	torse: new RoundedBoxGeometry(1.5, 2.2, 1.0, 6, 0.42),
+	bras: new THREE.CapsuleGeometry(0.23, 1.45, 6, 16),
+	main: new THREE.SphereGeometry(0.34, 20, 14),
+	jambe: new THREE.CapsuleGeometry(0.27, 1.75, 6, 16),
+	pied: new RoundedBoxGeometry(0.7, 0.44, 1.15, 5, 0.2),
+	boule: new THREE.SphereGeometry(1, 24, 16),
+	capuche: new RoundedBoxGeometry(1.5, 0.5, 0.7, 5, 0.24),
+	poche: new RoundedBoxGeometry(0.9, 0.42, 0.1, 3, 0.05),
+};
+/** Volume + son contour d'encre (coque retournée, légèrement plus grande). */
+const Vol: React.FC<{geo: THREE.BufferGeometry; m: THREE.Material; pos?: [number, number, number]; scale?: [number, number, number]; rot?: [number, number, number]; c?: number; ombre?: boolean}> =
+	({geo, m, pos = [0, 0, 0], scale = [1, 1, 1], rot = [0, 0, 0], ombre = true}) => (
+	<group position={pos} rotation={rot} scale={scale}>
+		<mesh geometry={geo} material={m} castShadow={ombre} receiveShadow />
+		<mesh geometry={geo} material={MAT_ENCRE} />
+	</group>
+);
+
+// ---------------------------------------------------------------- coiffures (ellipsoïdes posés sur la tête, rayon 1)
+export type Coiffure = "epi" | "brosse" | "carre" | "couettes" | "couronne" | "chignon" | "boucles" | "meche" | "chauve";
+type Touffe = [number, number, number, number, number, number]; // x y z, sx sy sz
+const COIFFURES: Record<Coiffure, Touffe[]> = {
+	epi: [[0.05, 0.98, 0.1, 0.2, 0.34, 0.2], [-0.2, 0.93, 0.0, 0.17, 0.26, 0.17], [0.28, 0.9, 0.02, 0.16, 0.24, 0.16]],
+	brosse: [[0, 0.78, -0.05, 0.86, 0.42, 0.84], [0, 0.5, -0.5, 0.9, 0.6, 0.6]],
+	carre: [[0, 0.5, -0.12, 1.08, 0.74, 1.02], [-0.86, -0.1, -0.05, 0.34, 0.7, 0.62], [0.86, -0.1, -0.05, 0.34, 0.7, 0.62], [0, 0.72, 0.62, 0.74, 0.26, 0.4]],
+	couettes: [[0, 0.56, -0.14, 1.04, 0.66, 0.98], [0, 0.74, 0.6, 0.7, 0.24, 0.4], [-1.18, 0.3, -0.1, 0.36, 0.5, 0.36], [1.18, 0.3, -0.1, 0.36, 0.5, 0.36]],
+	couronne: [[-0.92, 0.1, -0.2, 0.26, 0.4, 0.56], [0.92, 0.1, -0.2, 0.26, 0.4, 0.56], [0, 0.12, -0.9, 0.8, 0.4, 0.26]],
+	chignon: [[0, 0.52, -0.14, 1.06, 0.7, 1.0], [0, 1.2, -0.3, 0.4, 0.36, 0.4], [0, 0.72, 0.6, 0.76, 0.26, 0.4]],
+	boucles: [[0, 0.7, -0.1, 0.95, 0.55, 0.9], [-0.6, 0.85, 0.3, 0.4, 0.38, 0.4], [0.6, 0.85, 0.3, 0.4, 0.38, 0.4], [0, 1.02, 0.2, 0.44, 0.36, 0.44],
+		[-0.9, 0.4, -0.1, 0.4, 0.44, 0.44], [0.9, 0.4, -0.1, 0.4, 0.44, 0.44], [-0.4, 0.5, -0.8, 0.46, 0.46, 0.4], [0.4, 0.5, -0.8, 0.46, 0.46, 0.4]],
+	meche: [[0, 0.6, -0.14, 1.03, 0.6, 0.98], [0.3, 0.74, 0.62, 0.62, 0.24, 0.38], [-0.5, 0.8, 0.5, 0.36, 0.2, 0.34]],
+	chauve: [],
+};
+
+// ---------------------------------------------------------------- le personnage
+export type Tenue = {tete: string; haut: string; hautType?: "sweat" | "tee" | "chemise" | "gilet"; bas: string; chaussures: string; cheveux: string; coiffure: Coiffure;
+	taille?: number; carrure?: number; joues?: boolean; lunettes?: boolean; moustache?: string; casquette?: string; bande?: string};
+export type Angles = {cou?: [number, number, number]; brasD?: [number, number]; brasG?: [number, number]; jambeD?: number; jambeG?: number; buste?: [number, number]};
+export type PersoProps = Tenue & {
+	nom: string; pos: THREE.Vector3 | [number, number, number]; lacet: number; t: number;
+	yeux?: Expression; bouche?: Bouche; regard?: Regard; ouverts?: boolean; energie?: number; a?: Angles; ampl?: number; couche?: boolean; dort?: boolean; assis?: boolean;
+};
+export const graine = (nom: string) => [...nom].reduce((s, c) => s + c.charCodeAt(0), 0) % 23;
+const cligne = (t: number, g: number) => ((t + g * 0.77) % (2.6 + (g % 5) * 0.35)) < 0.12;
+export const Perso: React.FC<PersoProps> = (p) => {
+	const g = graine(p.nom);
+	const am = p.ampl ?? 1, t = p.t, e = p.energie ?? 0;
+	const a = p.a ?? {};
+	const cou = [(a.cou?.[0] ?? 0) + Math.sin(t * 2.7 + g * 3) * 2.5 * am + e * 5, (a.cou?.[1] ?? 0) + Math.sin(t * 1.1 + g) * 5 * am + Math.sin(t * 2.6 + g) * 5 * e,
+		(a.cou?.[2] ?? 0) + Math.sin(t * 1.9 + g * 1.5) * 3 * am];
+	const buste = [(a.buste?.[0] ?? 0) + Math.sin(t * 2.1 + g) * 1.4 * am, (a.buste?.[1] ?? 0) + Math.sin(t * 0.9 + g * 2) * 2.5 * am];
+	const balance = Math.sin(t * 2.1 + g) * 3 * am;
+	const souffle = 1 + Math.sin(t * 2.2 + g) * 0.014 * am;
+	const ferme = !!p.dort || (!p.ouverts && cligne(t, g));
+	const texYeux = calqueYeux(p.yeux ?? "neutre", p.regard ?? "centre", ferme, !!p.joues);
+	const texBouche = calqueBouche(e > 0 ? levres(t, e, p.bouche ?? "ferme") : (p.bouche ?? "ferme"));
+	const peau = aplat(p.tete), haut = aplat(p.haut), bas = aplat(p.bas);
+	const k = p.carrure ?? 1;
+	const type = p.hautType ?? "sweat";
+	const Bras: React.FC<{cote: 1 | -1; ang: [number, number]}> = ({cote, ang}) => (
+		<group position={[0.9 * k * cote, 1.86, 0]} rotation={[rad(-ang[0] + balance * cote), 0, rad((ang[1] + 7) * cote)]}>
+			<Vol geo={GEO.bras} m={type === "tee" ? peau : haut} pos={[0, -0.82, 0]} c={1.17} />
+			{type === "tee" && <Vol geo={GEO.bras} m={haut} pos={[0, -0.36, 0]} scale={[1.16, 0.42, 1.16]} c={1.12} />}
+			<Vol geo={GEO.main} m={peau} pos={[0, -1.86, 0]} c={1.13} />
+		</group>
+	);
+	const Jambe: React.FC<{cote: 1 | -1; ang: number}> = ({cote, ang}) => (
+		<group position={[0.36 * cote, 2.55, 0]} rotation={[rad(p.assis ? -84 : ang), 0, 0]}>
+			<Vol geo={GEO.jambe} m={bas} pos={[0, -1.08, 0]} c={1.15} />
+			<Vol geo={GEO.pied} m={aplat(p.chaussures)} pos={[0, -2.3, 0.22]} c={1.1} />
+			<mesh geometry={GEO.pied} material={aplat("#ffffff")} position={[0, -2.47, 0.22]} scale={[1.04, 0.3, 1.04]} />
+		</group>
+	);
+	const pos = Array.isArray(p.pos) ? new THREE.Vector3(...p.pos) : p.pos;
+	return (
+		<group position={pos} rotation={[p.couche ? -Math.PI / 2 : 0, rad(p.lacet), 0]} rotation-order="YXZ" scale={p.taille ?? 1}>
+			<group position={[0, p.assis ? -2.1 : 0, 0]}>
+				<Jambe cote={-1} ang={a.jambeD ?? 0} />
+				<Jambe cote={1} ang={a.jambeG ?? 0} />
+				<group position={[0, 2.38, 0]} rotation={[rad(buste[0]), rad(buste[1]), 0]}>
+					<Vol geo={GEO.torse} m={haut} pos={[0, 1.06, 0]} scale={[k, souffle, k * 0.94 + 0.06]} c={1.075} />
+					{type === "sweat" && (<>
+						<Vol geo={GEO.capuche} m={aplat(plusFonce(p.haut, 0.86))} pos={[0, 2.02, -0.38]} c={1.07} />
+						<Vol geo={GEO.poche} m={aplat(plusFonce(p.haut, 0.84))} pos={[0, 0.5, 0.47 * k]} ombre={false} />
+						{[-0.16, 0.16].map((x) => <mesh key={x} material={aplat("#ffffff")} position={[x, 1.58, 0.52 * k]}><capsuleGeometry args={[0.035, 0.34, 3, 8]} /></mesh>)}
+					</>)}
+					{type === "chemise" && [0.6, 1.1, 1.6].map((y) => <mesh key={y} material={aplat("#ffffff")} position={[0, y, 0.52 * k]}><sphereGeometry args={[0.055, 10, 8]} /></mesh>)}
+					{type === "gilet" && <mesh geometry={GEO.poche} material={aplat(plusClair(p.haut, 1.3))} position={[0, 1.06, 0.51 * k]} scale={[0.5, 4.0, 1]} />}
+					{p.bande && <mesh geometry={GEO.poche} material={aplat(p.bande)} position={[0, 1.25, 0.515 * k]} scale={[1.6 * k, 0.9, 0.6]} />}
+					<Bras cote={-1} ang={a.brasD ?? [0, 0]} />
+					<Bras cote={1} ang={a.brasG ?? [0, 0]} />
+					{/* tête */}
+					<group position={[0, 2.12, 0]} rotation={[rad(cou[0]), rad(cou[1]), rad(cou[2])]}>
+						<group position={[0, R * 0.86, 0]}>
+							<Vol geo={GEO.tete} m={peau} c={1.055} />
+							{[texYeux, texBouche].map((m, i) => <mesh key={i} geometry={GEO.visage} scale={1 + i * 0.002}>
+								<meshBasicMaterial map={m} transparent depthWrite={false} toneMapped={false} /></mesh>)}
+							{p.lunettes && (<group position={[0, 0.12, R * 0.97]}>
+								{[-0.36, 0.36].map((x) => <mesh key={x} position={[x, 0, -0.03]} rotation={[0, x * 0.5, 0]}><torusGeometry args={[0.27, 0.045, 8, 28]} /><meshBasicMaterial color={ENCRE} /></mesh>)}
+								<mesh position={[0, 0.02, 0.02]}><boxGeometry args={[0.2, 0.05, 0.05]} /><meshBasicMaterial color={ENCRE} /></mesh>
+							</group>)}
+							{p.moustache && <Vol geo={GEO.boule} m={aplat(p.moustache)} pos={[0, -0.2, R * 0.99]} scale={[0.3, 0.08, 0.1]} c={1.2} />}
+							{COIFFURES[p.coiffure].map(([x, y, z, sx, sy, sz], i) =>
+								<Vol key={i} geo={GEO.boule} m={aplat(p.cheveux)} pos={[x * R, y * R, z * R]} scale={[sx * R, sy * R, sz * R]} c={1.1} />)}
+							{p.casquette && (<group position={[0, R * 0.62, 0]}>
+								<Vol geo={GEO.boule} m={aplat(p.casquette)} scale={[R * 0.92, R * 0.52, R * 0.92]} c={1.07} />
+								<Vol geo={GEO.capuche} m={aplat(plusFonce(p.casquette, 0.85))} pos={[0, -0.1, R * 0.9]} scale={[0.86, 0.26, 1.1]} c={1.1} />
+							</group>)}
+						</group>
+					</group>
+				</group>
+			</group>
+		</group>
+	);
+};

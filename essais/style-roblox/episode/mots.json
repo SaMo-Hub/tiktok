@@ -1,0 +1,407 @@
+{
+"duree": 22.594,
+"mots": [
+{
+"mot": "Dans",
+"debut": 0.126,
+"fin": 0.252,
+"phrase": 0
+},
+{
+"mot": "cette",
+"debut": 0.305,
+"fin": 0.468,
+"phrase": 0
+},
+{
+"mot": "ville",
+"debut": 0.486,
+"fin": 0.719,
+"phrase": 0
+},
+{
+"mot": "quand",
+"debut": 1.133,
+"fin": 1.295,
+"phrase": 0
+},
+{
+"mot": "tu",
+"debut": 1.33,
+"fin": 1.421,
+"phrase": 0
+},
+{
+"mot": "mens",
+"debut": 1.492,
+"fin": 1.708,
+"phrase": 0
+},
+{
+"mot": "ta",
+"debut": 1.816,
+"fin": 1.887,
+"phrase": 0
+},
+{
+"mot": "tête",
+"debut": 1.996,
+"fin": 2.212,
+"phrase": 0
+},
+{
+"mot": "devient",
+"debut": 2.247,
+"fin": 2.553,
+"phrase": 0
+},
+{
+"mot": "rouge",
+"debut": 2.607,
+"fin": 2.877,
+"phrase": 0
+},
+{
+"mot": "Une",
+"debut": 3.14,
+"fin": 3.248,
+"phrase": 1
+},
+{
+"mot": "seconde",
+"debut": 3.284,
+"fin": 3.642,
+"phrase": 1
+},
+{
+"mot": "Pas",
+"debut": 4.126,
+"fin": 4.215,
+"phrase": 1
+},
+{
+"mot": "plus",
+"debut": 4.233,
+"fin": 4.502,
+"phrase": 1
+},
+{
+"mot": "Le",
+"debut": 4.855,
+"fin": 4.926,
+"phrase": 2
+},
+{
+"mot": "boulanger",
+"debut": 4.963,
+"fin": 5.449,
+"phrase": 2
+},
+{
+"mot": "Jamais",
+"debut": 6.061,
+"fin": 6.385,
+"phrase": 2
+},
+{
+"mot": "rouge",
+"debut": 6.439,
+"fin": 6.763,
+"phrase": 2
+},
+{
+"mot": "Le",
+"debut": 7.028,
+"fin": 7.099,
+"phrase": 3
+},
+{
+"mot": "maire",
+"debut": 7.153,
+"fin": 7.441,
+"phrase": 3
+},
+{
+"mot": "Rouge",
+"debut": 7.998,
+"fin": 8.25,
+"phrase": 3
+},
+{
+"mot": "à",
+"debut": 8.286,
+"fin": 8.322,
+"phrase": 3
+},
+{
+"mot": "chaque",
+"debut": 8.376,
+"fin": 8.538,
+"phrase": 3
+},
+{
+"mot": "discours",
+"debut": 8.556,
+"fin": 8.952,
+"phrase": 3
+},
+{
+"mot": "Moi",
+"debut": 9.235,
+"fin": 9.416,
+"phrase": 4
+},
+{
+"mot": "c'est",
+"debut": 9.888,
+"fin": 10.015,
+"phrase": 4
+},
+{
+"mot": "Léo",
+"debut": 10.069,
+"fin": 10.269,
+"phrase": 4
+},
+{
+"mot": "Je",
+"debut": 10.57,
+"fin": 10.642,
+"phrase": 5
+},
+{
+"mot": "n'ai",
+"debut": 10.678,
+"fin": 10.804,
+"phrase": 5
+},
+{
+"mot": "jamais",
+"debut": 10.858,
+"fin": 11.128,
+"phrase": 5
+},
+{
+"mot": "menti",
+"debut": 11.146,
+"fin": 11.416,
+"phrase": 5
+},
+{
+"mot": "Lundi",
+"debut": 11.752,
+"fin": 12.041,
+"phrase": 6
+},
+{
+"mot": "Inès",
+"debut": 12.457,
+"fin": 12.727,
+"phrase": 6
+},
+{
+"mot": "m'a",
+"debut": 12.782,
+"fin": 12.854,
+"phrase": 6
+},
+{
+"mot": "demandé",
+"debut": 12.908,
+"fin": 13.233,
+"phrase": 6
+},
+{
+"mot": "Tu",
+"debut": 13.498,
+"fin": 13.571,
+"phrase": 7
+},
+{
+"mot": "m'aimes",
+"debut": 13.608,
+"fin": 13.772,
+"phrase": 7
+},
+{
+"mot": "bien",
+"debut": 13.79,
+"fin": 13.936,
+"phrase": 7
+},
+{
+"mot": "J'ai",
+"debut": 14.22,
+"fin": 14.331,
+"phrase": 8
+},
+{
+"mot": "dit",
+"debut": 14.35,
+"fin": 14.478,
+"phrase": 8
+},
+{
+"mot": "non",
+"debut": 14.515,
+"fin": 14.644,
+"phrase": 8
+},
+{
+"mot": "Et",
+"debut": 14.891,
+"fin": 14.945,
+"phrase": 9
+},
+{
+"mot": "ma",
+"debut": 14.999,
+"fin": 15.053,
+"phrase": 9
+},
+{
+"mot": "tête",
+"debut": 15.161,
+"fin": 15.432,
+"phrase": 9
+},
+{
+"mot": "est",
+"debut": 15.685,
+"fin": 15.775,
+"phrase": 9
+},
+{
+"mot": "devenue",
+"debut": 15.793,
+"fin": 16.1,
+"phrase": 9
+},
+{
+"mot": "rouge",
+"debut": 16.154,
+"fin": 16.461,
+"phrase": 9
+},
+{
+"mot": "Toute",
+"debut": 16.69,
+"fin": 16.906,
+"phrase": 10
+},
+{
+"mot": "la",
+"debut": 16.924,
+"fin": 16.979,
+"phrase": 10
+},
+{
+"mot": "classe",
+"debut": 17.015,
+"fin": 17.269,
+"phrase": 10
+},
+{
+"mot": "a",
+"debut": 17.305,
+"fin": 17.323,
+"phrase": 10
+},
+{
+"mot": "vu",
+"debut": 17.378,
+"fin": 17.468,
+"phrase": 10
+},
+{
+"mot": "Inès",
+"debut": 18.205,
+"fin": 18.514,
+"phrase": 11
+},
+{
+"mot": "m'a",
+"debut": 18.57,
+"fin": 18.642,
+"phrase": 11
+},
+{
+"mot": "regardé",
+"debut": 18.697,
+"fin": 19.044,
+"phrase": 11
+},
+{
+"mot": "Elle",
+"debut": 19.326,
+"fin": 19.452,
+"phrase": 12
+},
+{
+"mot": "a",
+"debut": 19.488,
+"fin": 19.506,
+"phrase": 12
+},
+{
+"mot": "dit",
+"debut": 19.596,
+"fin": 19.793,
+"phrase": 12
+},
+{
+"mot": "Moi",
+"debut": 20.332,
+"fin": 20.475,
+"phrase": 12
+},
+{
+"mot": "non",
+"debut": 20.529,
+"fin": 20.636,
+"phrase": 12
+},
+{
+"mot": "plus",
+"debut": 20.691,
+"fin": 20.869,
+"phrase": 12
+},
+{
+"mot": "Et",
+"debut": 21.134,
+"fin": 21.206,
+"phrase": 13
+},
+{
+"mot": "sa",
+"debut": 21.243,
+"fin": 21.315,
+"phrase": 13
+},
+{
+"mot": "tête",
+"debut": 21.442,
+"fin": 21.641,
+"phrase": 13
+},
+{
+"mot": "est",
+"debut": 21.66,
+"fin": 21.732,
+"phrase": 13
+},
+{
+"mot": "devenue",
+"debut": 21.75,
+"fin": 22.076,
+"phrase": 13
+},
+{
+"mot": "rouge",
+"debut": 22.148,
+"fin": 22.438,
+"phrase": 13
+}
+]
+}

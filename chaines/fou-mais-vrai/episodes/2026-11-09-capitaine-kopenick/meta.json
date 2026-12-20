@@ -1,0 +1,40 @@
+{
+  "titre": "Le cordonnier qui s'est déguisé en capitaine pour prendre une mairie",
+  "legende": "Un costume d'occasion, et une mairie entière obéit 🎖️ Le 16 octobre 1906, Wilhelm Voigt, cordonnier sorti de prison, enfile un uniforme de capitaine acheté chez des brocanteurs, prend le commandement d'une dizaine de soldats, fait arrêter le maire de Köpenick et repart avec la caisse… en signant le reçu du nom de son ancien directeur de prison. Et toi, tu aurais osé lui demander ses papiers ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#allemagne",
+    "#arnaque",
+    "#anecdote",
+    "#lesaviezvous"
+  ],
+  "duree_s": 69.0,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "UN COSTUME PREND LA MAIRIE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (de), « Hauptmann von Köpenick » ; Wikipédia (en), « Wilhelm Voigt » ; Berlin Stadtservice, « Hauptmann von Köpenick ». Personnages, décors et documents : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « les quatre ordres »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6afaa192a869c35e5bc158da",
+    "prevue": "2026-11-17T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-09-capitaine-kopenick",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794810256/tiktok/fou-mais-vrai/2026-11-09-capitaine-kopenick.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-17T06:32:02.743Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7709024032615714080"
+  },
+  "qa": "16/11/2026 : planche (29 plans) et 18 images du render.mp4 relues ; 8 images en mosaïque re-rendues et remplacées ; -15 LUFS, crête -1,8 dBFS, 69,0 s"
+}

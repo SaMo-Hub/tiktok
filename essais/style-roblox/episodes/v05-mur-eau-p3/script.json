@@ -1,0 +1,150 @@
+{
+ "titre": "Le mur d'eau — partie 3",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "nina": {
+   "voix": "nina",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  }
+ },
+ "affichage": {
+  "mille cinq cent vingt-six": "1526"
+ },
+ "vitesse_commune": 1.15,
+ "lignes": [
+  [
+   "narr",
+   "La fissure grandissait. Et toute la ville regardait en l'air.",
+   0.6
+  ],
+  [
+   "mere",
+   "En mille cinq cent vingt-six, il n'y avait pas de mur.",
+   0.6
+  ],
+  [
+   "narr",
+   "Une seule ville. Les gens de l'eau et les gens du sable se rendaient visite. Main dans la main.",
+   0.4
+  ],
+  [
+   "mere",
+   "Une fille de la mer et un garçon du sable se sont aimés. Anaïs et Martin.",
+   0.5
+  ],
+  [
+   "narr",
+   "A plus M. Le cœur sur le rocher.",
+   0.6
+  ],
+  [
+   "mere",
+   "Leurs familles ne voulaient pas. Devant toute la ville, on les a forcés à se lâcher la main.",
+   0.4
+  ],
+  [
+   "narr",
+   "À la seconde où leurs doigts se sont séparés, l'eau s'est dressée. Plus haut que les nuages.",
+   0.8
+  ],
+  [
+   "nina",
+   "Alors le mur… c'est leur chagrin ?",
+   0.5
+  ],
+  [
+   "mere",
+   "Cinq cents ans de chagrin. Et cette nuit, vous l'avez réveillé.",
+   0.7
+  ],
+  [
+   "narr",
+   "Le maire a crié : « Bouchez la fissure ! » Ses ouvriers ont lancé des sacs de sable. Dans l'eau. Ils sont remontés en flottant.",
+   0.35
+  ],
+  [
+   "narr",
+   "Une goutte est tombée. Grosse comme un bus.",
+   0.5
+  ],
+  [
+   "narr",
+   "Sur la voiture du maire.",
+   0.6
+  ],
+  [
+   "narr",
+   "Alors papi a sorti un collier de sa chemise. Un demi-coquillage. Avec un M gravé dessus.",
+   0.5
+  ],
+  [
+   "narr",
+   "Papi a murmuré que Martin, c'était son arrière-arrière… très arrière-grand-père. Que dans la famille, on se racontait l'histoire. Mais que plus personne n'y croyait.",
+   0.6
+  ],
+  [
+   "narr",
+   "De l'autre côté, la mère de Nina a ouvert la main. L'autre moitié. Avec un A.",
+   0.7
+  ],
+  [
+   "narr",
+   "On les avait séparés devant tout le monde. Alors il fallait faire l'inverse. Devant tout le monde.",
+   0.6
+  ],
+  [
+   "narr",
+   "J'ai passé ma main à travers le mur. Nina l'a prise. Et toute la ville nous regardait.",
+   1.2
+  ],
+  [
+   "narr",
+   "Papi a posé sa main à côté de la mienne. La mère de Nina, en face.",
+   0.4
+  ],
+  [
+   "narr",
+   "Puis le boulanger. Les pompiers de l'eau. Le homard.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le maire est resté derrière ses barrières. Il a regardé sa voiture. Et il a posé un doigt. Un seul.",
+   0.8
+  ],
+  [
+   "narr",
+   "La fissure s'est refermée. Et le mur ne s'est pas écroulé. Il s'est ouvert. Comme une porte.",
+   1.2
+  ],
+  [
+   "narr",
+   "Depuis, dans cette ville, il y a une porte dans le mur. Elle ne s'ouvre que pour deux mains.",
+   0.5
+  ],
+  [
+   "nina",
+   "Tu viens ?",
+   0.9
+  ],
+  [
+   "narr",
+   "Ce matin, sur le rocher, sous le cœur de mille cinq cent vingt-six, il y avait un nouveau cœur. L plus N.",
+   0.6
+  ],
+  [
+   "narr",
+   "Et en dessous, une date. Une date qui n'est pas encore arrivée.",
+   1.0
+  ]
+ ],
+ "prononcer": {
+  "Bouchez": "Bouché",
+  "deux": "deux,"
+ }
+}

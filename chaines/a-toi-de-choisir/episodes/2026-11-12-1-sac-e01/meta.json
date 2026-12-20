@@ -1,0 +1,67 @@
+{
+  "titre": "Le sac · épisode 1 — Ne l'ouvre pas",
+  "serie": "le-sac",
+  "episode": 1,
+  "composition": "SacE01",
+  "couverture": {
+    "composition": "SacE01Couverture",
+    "texte": "ÉPISODE 1 · LE SAC",
+    "image_s": 69.5
+  },
+  "vote": {
+    "options": [
+      "AVOUER",
+      "MENTIR"
+    ],
+    "synonymes": {
+      "AVOUER": [
+        "avoue",
+        "avoues",
+        "avouez"
+      ],
+      "MENTIR": [
+        "mens",
+        "ment",
+        "mentez"
+      ]
+    },
+    "si_egalite": "MENTIR",
+    "minimum": 20
+  },
+  "texte_tiktok": "Tu trouves 2 millions d'euros dans un sac de sport acheté 15 € d'occasion… et le vendeur te réécrit. Avouer ou mentir ? Commente ton choix : la majorité écrit l'épisode 2.\n\n#atoidechoisir #histoireinteractive #argent #storytime",
+  "commentaire_sources": "Sources : plafond de 1 000 € en espèces (service-public.gouv.fr, art. D112-3 CMF) ; dépôts d'espèces > 10 000 €/mois transmis à Tracfin (economie.gouv.fr, art. R561-31-2 CMF) ; garder de l'argent qui n'est pas à soi peut être un vol, jusqu'à 3 ans (Code pénal 311-1 et 311-3). Histoire fictive.",
+  "etiquette_ia": false,
+  "pret_a_publier": true,
+  "duree_s": 69.7,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af6ee917828e7ae1b0486da",
+    "prevue": "2026-11-13T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-12-1-sac-e01",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794567823/tiktok/a-toi-de-choisir/2026-11-12-1-sac-e01.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-13T18:03:35.077Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7707717805872909600"
+  },
+  "vote_resultat": {
+    "compte_le": "2026-11-14T13:50",
+    "video": "7707717805872909600",
+    "commentaires_lus": 1,
+    "commentaires_annonces": 1,
+    "votes": {
+      "AVOUER": 1,
+      "MENTIR": 0
+    },
+    "total_votes": 1,
+    "pourcentages": {
+      "AVOUER": 100,
+      "MENTIR": 0
+    },
+    "gagnant": "MENTIR",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi MENTIR."
+  }
+}

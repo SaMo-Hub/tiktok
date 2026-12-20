@@ -1,0 +1,33 @@
+{
+  "titre": "L'expérience folle d'un scientifique sur le temps",
+  "legende": "En 1962, Michel Siffre, 23 ans, passe deux mois sans montre ni soleil au fond d'un gouffre glacé des Alpes ⏳🧊 Le jour où on lui annonce que c'est fini, il est persuadé qu'on est le 20 août… on est le 14 septembre. Ce qu'il a découvert sur notre horloge interne a intéressé jusqu'à la NASA 🚀",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#science",
+    "#sommeil",
+    "#speleologie",
+    "#culturegenerale"
+  ],
+  "duree_s": 85.7,
+  "couverture": {
+    "image_s": 1.5,
+    "texte": "2 mois sans montre"
+  },
+  "etiquette_ia": false,
+  "commentaire_sources": "Sources : Wikipédia (FR et EN), « Michel Siffre » ; entretien de Michel Siffre par Joshua Foer, Cabinet n° 30 (2008), « Caveman ». Gouffre de Scarasson, 16 juillet – 14 septembre 1962 ; il croyait être le 20 août. Les membres de l'équipe de surface, le tableau et le calendrier sont des illustrations.",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae4697436e83ed1636b67c8",
+    "prevue": "2026-10-31T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-10-30-siffre-gouffre",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793354097/tiktok/fou-mais-vrai/2026-10-30-siffre-gouffre.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-10-31T18:03:50.688Z",
+    "lien": "https://www.tiktok.com/@foumaisvrai1/video/7702893820970650912?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  "pret_a_publier": true
+}

@@ -1,0 +1,267 @@
+{
+ "tonalite": "la mineur",
+ "tempo": 104,
+ "graine": 2012,
+ "sous_voix_lu": 20,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 5.34,
+   "ambiance": "mystere"
+  },
+  {
+   "debut_s": 5.34,
+   "fin_s": 14.45,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 14.45,
+   "fin_s": 20.95,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 20.95,
+   "fin_s": 35.38,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 35.38,
+   "fin_s": 39.39,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 39.39,
+   "fin_s": 47.4,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 47.4,
+   "fin_s": 55.6,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 55.6,
+   "fin_s": 62.46,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 62.46,
+   "fin_s": 66.39,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 0.28,
+   "type": "stab"
+  },
+  {
+   "t_s": 46.43,
+   "type": "stab"
+  },
+  {
+   "t_s": 59.79,
+   "type": "montee",
+   "duree_s": 1.0,
+   "accent": true
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.28,
+   "type": "impact"
+  },
+  {
+   "t_s": 1.06,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 1.99,
+   "type": "boing"
+  },
+  {
+   "t_s": 4.18,
+   "type": "pop"
+  },
+  {
+   "t_s": 5.99,
+   "type": "pop"
+  },
+  {
+   "t_s": 6.98,
+   "type": "ding"
+  },
+  {
+   "t_s": 10.24,
+   "type": "pop"
+  },
+  {
+   "t_s": 10.54,
+   "type": "pop"
+  },
+  {
+   "t_s": 10.84,
+   "type": "pop"
+  },
+  {
+   "t_s": 11.14,
+   "type": "pop"
+  },
+  {
+   "t_s": 13.01,
+   "type": "ding"
+  },
+  {
+   "t_s": 14.6,
+   "type": "impact"
+  },
+  {
+   "t_s": 14.85,
+   "type": "papier"
+  },
+  {
+   "t_s": 15.81,
+   "type": "tampon"
+  },
+  {
+   "t_s": 16.34,
+   "type": "impact"
+  },
+  {
+   "t_s": 18.44,
+   "type": "pop"
+  },
+  {
+   "t_s": 19.57,
+   "type": "ding"
+  },
+  {
+   "t_s": 20.24,
+   "type": "foule",
+   "variante": "acclamation",
+   "gain_db": -8
+  },
+  {
+   "t_s": 22.99,
+   "type": "pop"
+  },
+  {
+   "t_s": 25.78,
+   "type": "tampon"
+  },
+  {
+   "t_s": 26.72,
+   "type": "impact"
+  },
+  {
+   "t_s": 26.97,
+   "type": "papier"
+  },
+  {
+   "t_s": 27.92,
+   "type": "tampon"
+  },
+  {
+   "t_s": 28.45,
+   "type": "impact"
+  },
+  {
+   "t_s": 29.65,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 30.18,
+   "type": "impact"
+  },
+  {
+   "t_s": 30.93,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 31.6,
+   "type": "impact"
+  },
+  {
+   "t_s": 32.39,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 34.6,
+   "type": "pop"
+  },
+  {
+   "t_s": 35.79,
+   "type": "tampon"
+  },
+  {
+   "t_s": 37.8,
+   "type": "coulisse"
+  },
+  {
+   "t_s": 38.64,
+   "type": "coulisse"
+  },
+  {
+   "t_s": 40.13,
+   "type": "grincement"
+  },
+  {
+   "t_s": 41.65,
+   "type": "impact"
+  },
+  {
+   "t_s": 42.14,
+   "type": "pop"
+  },
+  {
+   "t_s": 44.15,
+   "type": "pop"
+  },
+  {
+   "t_s": 46.43,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 46.73,
+   "type": "tampon"
+  },
+  {
+   "t_s": 48.48,
+   "type": "pop"
+  },
+  {
+   "t_s": 51.97,
+   "type": "tampon"
+  },
+  {
+   "t_s": 55.75,
+   "type": "impact"
+  },
+  {
+   "t_s": 56.0,
+   "type": "papier"
+  },
+  {
+   "t_s": 57.18,
+   "type": "tampon"
+  },
+  {
+   "t_s": 60.86,
+   "type": "impact"
+  },
+  {
+   "t_s": 61.34,
+   "type": "pop"
+  },
+  {
+   "t_s": 62.73,
+   "type": "pop"
+  },
+  {
+   "t_s": 65.44,
+   "type": "ding"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+"duree": 5.542,
+"mots": [
+{
+"mot": "Mille",
+"debut": 0.338,
+"fin": 0.497,
+"ligne": 0,
+"qui": "orbe"
+},
+{
+"mot": "ans",
+"debut": 0.532,
+"fin": 0.638,
+"ligne": 0,
+"qui": "orbe"
+},
+{
+"mot": "que",
+"debut": 0.638,
+"fin": 0.708,
+"ligne": 0,
+"qui": "orbe"
+},
+{
+"mot": "personne",
+"debut": 0.832,
+"fin": 1.167,
+"ligne": 0,
+"qui": "orbe"
+},
+{
+"mot": "n'a",
+"debut": 1.167,
+"fin": 1.254,
+"ligne": 0,
+"qui": "orbe"
+},
+{
+"mot": "eu",
+"debut": 1.29,
+"fin": 1.325,
+"ligne": 0,
+"qui": "orbe"
+},
+{
+"mot": "l'ombre",
+"debut": 1.343,
+"fin": 1.554,
+"ligne": 0,
+"qui": "orbe"
+},
+{
+"mot": "Plus",
+"debut": 1.92,
+"fin": 2.043,
+"ligne": 1,
+"qui": "orbe"
+},
+{
+"mot": "ta",
+"debut": 2.06,
+"fin": 2.131,
+"ligne": 1,
+"qui": "orbe"
+},
+{
+"mot": "lumière",
+"debut": 2.184,
+"fin": 2.429,
+"ligne": 1,
+"qui": "orbe"
+},
+{
+"mot": "brillera",
+"debut": 2.464,
+"fin": 2.744,
+"ligne": 1,
+"qui": "orbe"
+},
+{
+"mot": "plus",
+"debut": 3.182,
+"fin": 3.305,
+"ligne": 1,
+"qui": "orbe"
+},
+{
+"mot": "ton",
+"debut": 3.322,
+"fin": 3.498,
+"ligne": 1,
+"qui": "orbe"
+},
+{
+"mot": "ombre",
+"debut": 3.533,
+"fin": 3.726,
+"ligne": 1,
+"qui": "orbe"
+},
+{
+"mot": "grandira",
+"debut": 3.813,
+"fin": 4.18,
+"ligne": 1,
+"qui": "orbe"
+}
+]
+}

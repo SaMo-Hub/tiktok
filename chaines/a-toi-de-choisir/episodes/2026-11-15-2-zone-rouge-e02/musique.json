@@ -1,0 +1,189 @@
+{
+ "duree_s": 71.7,
+ "tonalite": "ré mineur",
+ "tempo": 96,
+ "graine": 31,
+ "sous_voix_lu": 13,
+ "remontee_db": 3,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 3.853,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 3.853,
+   "fin_s": 17.774,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 17.774,
+   "fin_s": 28.725,
+   "ambiance": "regle"
+  },
+  {
+   "debut_s": 28.725,
+   "fin_s": 34.705,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 34.705,
+   "fin_s": 45.488,
+   "ambiance": "enquete",
+   "melodie": false
+  },
+  {
+   "debut_s": 45.488,
+   "fin_s": 52.528,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 53.531,
+   "fin_s": 55.544,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 55.544,
+   "fin_s": 71.7,
+   "ambiance": "tension"
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 32.784,
+   "type": "stop",
+   "reprise_s": 33.306
+  },
+  {
+   "t_s": 33.306,
+   "type": "stab"
+  },
+  {
+   "t_s": 52.528,
+   "type": "stop",
+   "reprise_s": 53.531
+  },
+  {
+   "t_s": 53.531,
+   "type": "stab"
+  },
+  {
+   "t_s": 55.544,
+   "type": "montee",
+   "duree_s": 1.0
+  },
+  {
+   "t_s": 3.853,
+   "type": "montee",
+   "duree_s": 1.2
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 1.277,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 4.357,
+   "type": "pop"
+  },
+  {
+   "t_s": 4.507,
+   "type": "ding",
+   "hz": 1320,
+   "gain_db": -6
+  },
+  {
+   "t_s": 5.213,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 8.948,
+   "type": "pop"
+  },
+  {
+   "t_s": 12.235,
+   "type": "pop",
+   "gain_db": -3
+  },
+  {
+   "t_s": 13.359,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 15.325,
+   "type": "ding",
+   "gain_db": -4
+  },
+  {
+   "t_s": 19.703,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 25.89,
+   "type": "pop"
+  },
+  {
+   "t_s": 28.063,
+   "type": "tampon",
+   "gain_db": -3
+  },
+  {
+   "t_s": 29.935,
+   "type": "grincement",
+   "gain_db": -6
+  },
+  {
+   "t_s": 32.141,
+   "type": "pop",
+   "gain_db": -6
+  },
+  {
+   "t_s": 32.784,
+   "type": "impact"
+  },
+  {
+   "t_s": 34.705,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 40.198,
+   "type": "gratte",
+   "gain_db": -4
+  },
+  {
+   "t_s": 41.298,
+   "type": "gratte",
+   "gain_db": -6
+  },
+  {
+   "t_s": 41.122,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 44.566,
+   "type": "impact"
+  },
+  {
+   "t_s": 45.488,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 48.353,
+   "type": "ding",
+   "gain_db": -6
+  },
+  {
+   "t_s": 55.544,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 58.052,
+   "type": "pop"
+  },
+  {
+   "t_s": 61.351,
+   "type": "pop"
+  }
+ ]
+}

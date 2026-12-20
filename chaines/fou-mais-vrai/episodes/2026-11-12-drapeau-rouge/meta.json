@@ -1,0 +1,39 @@
+{
+  "titre": "La loi qui obligeait quelqu'un à marcher devant chaque voiture",
+  "legende": "Angleterre, 1865 : toute machine à moteur doit rouler à 6 km/h… derrière un homme à pied qui agite un drapeau rouge 🚩 Trente ans plus tard, les premières voitures tombent sous la même loi. En 1896, un automobiliste se fait rattraper par un policier… à vélo. Et toi, tu aurais tenu combien de temps derrière le piéton ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#angleterre",
+    "#voiture",
+    "#loiabsurde",
+    "#anecdote"
+  ],
+  "duree_s": 71.8,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "UN PIÉTON DEVANT CHAQUE VOITURE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (en) « Locomotive Acts » et « London to Brighton Veteran Car Run » ; Historic UK, « Walter Arnold and the World's First Ever Speeding Ticket ». La limite de 1896 varie selon les sources (12 ou 14 mph). Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « le compteur de vitesse »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af54fdcbc9f3773a1c2b62f",
+    "prevue": "2026-11-12T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-12-drapeau-rouge",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794461657/tiktok/fou-mais-vrai/2026-11-12-drapeau-rouge.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-12T18:04:22.049Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7707347097879661856"
+  }
+}

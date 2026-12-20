@@ -1,0 +1,135 @@
+{
+  "slug": "2026-10-30-compteur-de-vie",
+  "title": "Et si tu voyais combien de temps il reste à vivre à chacun ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "passage",
+      "text": "Onze secondes.",
+      "pause": 0.2
+    },
+    {
+      "id": "s01b",
+      "shot": "passage",
+      "text": "C'est ce qu'il reste à vivre à cet homme.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02",
+      "shot": "passage",
+      "text": "Il traverse sans lever les yeux de son téléphone.",
+      "pause": 0.1
+    },
+    {
+      "id": "s02b",
+      "shot": "passage",
+      "text": "Tu l'attrapes par la capuche. Un camion passe à un centimètre.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02c",
+      "shot": "passage",
+      "text": "Au-dessus de sa tête, le compteur saute : quarante et un ans.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "pouvoir",
+      "text": "Depuis ce matin, tu vois combien de temps il reste à vivre à chacun.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04",
+      "shot": "foule",
+      "text": "La boulangère : trente-deux ans. Le petit au ballon : quatre-vingt-sept ans.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04b",
+      "shot": "chat",
+      "text": "Ton chat ? Le compteur hésite… puis affiche : neuf vies.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "question1",
+      "text": "Première question : est-ce que tu le dis ?",
+      "pause": 0.35
+    },
+    {
+      "id": "s05",
+      "shot": "pere",
+      "text": "Ton père rit à table, comme tous les soirs. Au-dessus de sa tête : quatre mois.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05b",
+      "shot": "bouche",
+      "text": "Tu ouvres la bouche… et tu la refermes.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "banc",
+      "text": "Alors tu ne dis rien. Mais tous les dimanches, tu viens le voir. Juste pour l'entendre rire.",
+      "pause": 0.4
+    },
+    {
+      "id": "c2",
+      "shot": "question2",
+      "text": "Deuxième question : est-ce que tu peux ne pas regarder ?",
+      "pause": 0.35
+    },
+    {
+      "id": "s07",
+      "shot": "resto",
+      "text": "Premier rendez-vous. Elle est drôle, elle est belle… et toi, tu fixes son front.",
+      "pause": 0.15
+    },
+    {
+      "id": "s07b",
+      "shot": "resto",
+      "text": "J'ai un truc sur le front ?",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s08",
+      "shot": "chiffres",
+      "text": "Aux mariages, aux anniversaires, tu ne vois plus les gens. Tu vois des chiffres. Des chiffres qui baissent.",
+      "pause": 0.4
+    },
+    {
+      "id": "c3",
+      "shot": "question3",
+      "text": "Dernière question : et le tien ?",
+      "pause": 0.35
+    },
+    {
+      "id": "s09",
+      "shot": "miroir",
+      "text": "Le tien, tu ne l'as jamais vu. Ni sur les photos, ni sur les vidéos.",
+      "pause": 0.2
+    },
+    {
+      "id": "s10",
+      "shot": "miroir",
+      "text": "Ce soir, tu te brosses les dents. Tu lèves les yeux vers le miroir.",
+      "pause": 0.2
+    },
+    {
+      "id": "s10b",
+      "shot": "miroir",
+      "text": "Au-dessus de ta tête, il y a un compteur. Il affiche…",
+      "pause": 0.6
+    }
+  ]
+}

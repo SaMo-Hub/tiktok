@@ -1,0 +1,156 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "On a touché le mur. Et pendant une seconde… rien.",
+  "debut": 0.25,
+  "fin": 2.469
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Puis ma main est passée à travers. Comme dans de l'eau tiède.",
+  "debut": 3.549,
+  "fin": 5.908
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Et j'ai senti sa main. Elle était chaude.",
+  "debut": 6.338,
+  "fin": 8.424
+ },
+ {
+  "ligne": 3,
+  "qui": "nina",
+  "texte": "Elle est chaude…",
+  "debut": 8.804,
+  "fin": 9.392
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Main dans la main, on a traversé. Et j'ai respiré… de l'eau. Sans me noyer.",
+  "debut": 10.172,
+  "fin": 13.348
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Tant qu'on se tenait la main, j'étais comme elle. Et elle, comme moi.",
+  "debut": 13.928,
+  "fin": 16.18
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Elle m'a montré sa ville. Les maisons de corail. Les méduses qui s'allument. Son école, où on apprend à nager avant de marcher.",
+  "debut": 16.66,
+  "fin": 21.72
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Les pompiers s'entraînaient toujours sur le homard. Il dormait.",
+  "debut": 22.1,
+  "fin": 24.499
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Puis on est passés de mon côté. Et pour la première fois, elle a senti le vent.",
+  "debut": 24.929,
+  "fin": 27.834
+ },
+ {
+  "ligne": 9,
+  "qui": "nina",
+  "texte": "C'est ça, le vent ? Ça chatouille !",
+  "debut": 28.264,
+  "fin": 30.23
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Elle a vu le désert sous la lune. Elle a goûté un grain de sable. Elle a dit que c'était nul.",
+  "debut": 30.71,
+  "fin": 34.33
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Toute la nuit, on ne s'est pas lâché la main.",
+  "debut": 34.91,
+  "fin": 36.253
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Mais à l'aube, il y a eu un bruit. Un grondement. Toute la ville l'a entendu.",
+  "debut": 37.733,
+  "fin": 41.117
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Le mur avait avancé. D'un mètre. Pour la première fois en cinq cents ans.",
+  "debut": 41.597,
+  "fin": 44.447
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Le maire a pointé son doigt sur moi. Toute la ville s'est tournée.",
+  "debut": 45.027,
+  "fin": 48.015
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Papi m'a regardé. Il n'était pas fâché. Il avait l'air triste. Comme s'il savait.",
+  "debut": 48.595,
+  "fin": 52.398
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "De l'autre côté, la mère de Nina est arrivée. Elle a vu nos mains.",
+  "debut": 53.278,
+  "fin": 55.823
+ },
+ {
+  "ligne": 17,
+  "qui": "mere",
+  "texte": "Pas encore… Pas comme en mille cinq cent vingt-six.",
+  "debut": 56.403,
+  "fin": 58.687
+ },
+ {
+  "ligne": 18,
+  "qui": "nina",
+  "texte": "Maman… Qu'est-ce qui s'est passé en mille cinq cent vingt-six ?",
+  "debut": 59.267,
+  "fin": 61.593
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Sa mère n'a pas répondu. Elle a regardé tout en haut du mur.",
+  "debut": 62.373,
+  "fin": 65.021
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Là-haut, là où personne ne regarde jamais, une fissure est apparue.",
+  "debut": 65.601,
+  "fin": 67.961
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Et elle grandissait.",
+  "debut": 68.541,
+  "fin": 69.433
+ }
+]

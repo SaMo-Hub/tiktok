@@ -1,0 +1,38 @@
+{
+  "titre": "Ce chevalier a trouvé la faille ultime",
+  "legende": "Un chevalier achète au moine Tetzel le pardon d'un péché… qu'il n'a pas encore commis. Puis il lui vole son coffre 😇💰 La légende est racontée dans trois villes d'Allemagne, avec trois chevaliers différents. Et toi, tu aurais acheté ton pardon d'avance ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#moyenage",
+    "#legende",
+    "#luther",
+    "#anecdote"
+  ],
+  "duree_s": 65.5,
+  "couverture": {
+    "image_s": 1.2,
+    "texte": "IL A PAYÉ SON PARDON AVANT LE CRIME"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (de) « Johann Tetzel » et « Tetzelstein » (légendes de Jüterbog, de l'Elm et de Trebbin ; coffres de Brunswick, Jüterbog, Görlitz, Annaberg) ; Th. Fontane, Wanderungen durch die Mark Brandenburg, t. 1 (1862) ; Catholic Encyclopedia, « Johann Tetzel » (pas d'indulgence pour un péché futur). Le vol est une légende sans preuve. Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6aec1d3f3ddb81d2210a89ff",
+    "prevue": "2026-11-06T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-05-chevalier-tetzel",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793858877/tiktok/fou-mais-vrai/2026-11-05-chevalier-tetzel.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-06T18:05:21.098Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7705120721768369441"
+  }
+}

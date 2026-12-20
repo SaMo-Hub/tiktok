@@ -1,0 +1,104 @@
+{
+ "titre": "Dans cette ville, à 13 ans, ton toi du futur t'appelle à minuit",
+ "affichage": {
+  "treize": "13",
+  "Vingt-trois heures cinquante-neuf": "23 h 59"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, le soir de tes treize ans, ton toi du futur t'appelle. À minuit."
+  ],
+  [
+   "narr",
+   "Un seul appel. Une seule phrase."
+  ],
+  [
+   "narr",
+   "Mon grand frère a entendu : « Ne mange jamais de moules. »"
+  ],
+  [
+   "narr",
+   "Il n'en a jamais mangé. Il ne sait toujours pas pourquoi."
+  ],
+  [
+   "narr",
+   "Ma mère a entendu : « Dis oui au garçon du bus. »"
+  ],
+  [
+   "narr",
+   "Le garçon du bus, c'est mon père."
+  ],
+  [
+   "narr",
+   "Mon père, lui, a entendu : « Assieds-toi au fond du bus. »"
+  ],
+  [
+   "narr",
+   "Hier soir, c'était mon tour."
+  ],
+  [
+   "narr",
+   "Vingt-trois heures cinquante-neuf. Je fixais le téléphone."
+  ],
+  [
+   "narr",
+   "Minuit pile. Ça a sonné.",
+   0.4
+  ],
+  [
+   "narr",
+   "J'ai décroché. Une voix d'homme. Fatiguée. Ma voix."
+  ],
+  [
+   "futur",
+   "Ne l'épouse pas.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et il a raccroché."
+  ],
+  [
+   "narr",
+   "Même pas un « salut »."
+  ],
+  [
+   "narr",
+   "J'ai treize ans. Je n'ai jamais eu de copine. Épouser qui ?"
+  ],
+  [
+   "narr",
+   "J'ai fait la liste de toutes les filles que je connais. Il y en avait deux. Ma cousine. Et la boulangère."
+  ],
+  [
+   "narr",
+   "Ce matin, une nouvelle est arrivée dans ma classe."
+  ],
+  [
+   "narr",
+   "Elle s'est assise à côté de moi. Elle m'a fixé longtemps."
+  ],
+  [
+   "rose",
+   "C'est toi, Léo ?"
+  ],
+  [
+   "narr",
+   "J'ai dit oui."
+  ],
+  [
+   "rose",
+   "Moi aussi, j'ai eu treize ans cette nuit."
+  ],
+  [
+   "rose",
+   "Mon futur m'a dit : épouse Léo. Quoi qu'il te dise.",
+   0.5
+  ],
+  [
+   "narr",
+   "Alors… je fais quoi, moi ?"
+  ]
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "titre": "Le cadeau vide — partie 1",
+ "voix_commune": {
+  "narr": "sacha",
+  "gaspard": {
+   "voix": "come"
+  },
+  "suie": {
+   "voix": "ombre",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, à quinze ans, un cadeau de Noël te donne ton pouvoir. Le mien était vide.",
+   0.5
+  ],
+  [
+   "narr",
+   "Tu l'ouvres sous le grand sapin. Devant toute la ville.",
+   0.45
+  ],
+  [
+   "narr",
+   "Ruban vert : tu fais pousser la vie. Direction les serres.",
+   0.45
+  ],
+  [
+   "narr",
+   "Ruban bleu : la glace. Tu deviens garde de la ville.",
+   0.45
+  ],
+  [
+   "narr",
+   "Ruban or : une étoile. Les héros t'attendent.",
+   0.45
+  ],
+  [
+   "narr",
+   "Personne ne sait qui pose les cadeaux. Et ils ne se trompent jamais.",
+   0
+  ],
+  [
+   "narr",
+   "Pia, ma meilleure amie, a eu l'or.",
+   0
+  ],
+  [
+   "narr",
+   "Sa première étoile a mis le feu au bonnet de Gaspard.",
+   0
+  ],
+  [
+   "gaspard",
+   "Mon bonnet !",
+   0
+  ],
+  [
+   "narr",
+   "Gaspard. Le fils du maire. Ruban bleu, évidemment.",
+   0
+  ],
+  [
+   "narr",
+   "Puis ça a été mon tour. Ruban blanc. Personne n'avait jamais vu de ruban blanc.",
+   0
+  ],
+  [
+   "narr",
+   "J'ai ouvert. Rien.",
+   0.4
+  ],
+  [
+   "narr",
+   "Pas une lumière. Pas une étincelle. Juste le fond de la boîte.",
+   0
+  ],
+  [
+   "gaspard",
+   "Même le sapin te trouve nul.",
+   0
+  ],
+  [
+   "narr",
+   "Toute la place a ri.",
+   0.5
+  ],
+  [
+   "narr",
+   "Sans pouvoir, pas d'école. Tu pelles la neige de la ville jusqu'à la fin de ta vie.",
+   0
+  ],
+  [
+   "narr",
+   "Ma mère pelle la neige depuis vingt ans. Elle m'avait dit : « Toi, tu auras mieux. »",
+   0
+  ],
+  [
+   "narr",
+   "Pia m'a pris la main. Son étoile a brillé deux fois plus fort. Personne n'a remarqué. Moi non plus.",
+   0
+  ],
+  [
+   "narr",
+   "Au fond de la boîte, gravé tout petit, il y avait quatre mots : « À toi de remplir. »",
+   0.5
+  ],
+  [
+   "narr",
+   "À dix heures, toutes les cheminées de la ville se sont mises à fumer noir. En même temps.",
+   0
+  ],
+  [
+   "narr",
+   "Des bonshommes sont sortis des toits. Pas des bonshommes de neige. Des bonshommes de suie.",
+   0
+  ],
+  [
+   "narr",
+   "Et derrière eux, lui. L'Homme de suie.",
+   0.3
+  ],
+  [
+   "narr",
+   "Il a tendu la main vers Gaspard. Sa glace lui est sortie du corps comme une fumée bleue.",
+   0
+  ],
+  [
+   "gaspard",
+   "Rends-la-moi !",
+   0
+  ],
+  [
+   "narr",
+   "Vert. Bleu. Bleu. Or. Les pouvoirs s'envolaient un par un.",
+   0
+  ],
+  [
+   "narr",
+   "Puis il s'est tourné vers Pia.",
+   0
+  ],
+  [
+   "narr",
+   "Je n'avais rien. Je me suis mis devant elle quand même.",
+   0
+  ],
+  [
+   "narr",
+   "Il s'est arrêté. Il a regardé ma boîte. Mon ruban blanc.",
+   0
+  ],
+  [
+   "narr",
+   "Il avait le même. Gris, usé, noué au poignet.",
+   0.3
+  ],
+  [
+   "suie",
+   "Toi aussi… ils t'ont donné une boîte vide ?",
+   0
+  ]
+ ]
+}

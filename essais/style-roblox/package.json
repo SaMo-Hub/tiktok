@@ -1,0 +1,5 @@
+{
+  "name": "essai-style-roblox",
+  "private": true,
+  "description": "Essai de style cubique façon Roblox : décor conçu dans Roblox Studio (MCP), exporté en JSON, rendu en Three.js/Remotion avec nos propres personnages. Pas un workspace : utilise le node_modules de la racine."
+}

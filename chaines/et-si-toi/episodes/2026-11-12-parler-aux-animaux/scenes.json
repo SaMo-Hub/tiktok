@@ -1,0 +1,175 @@
+{
+  "slug": "2026-11-12-parler-aux-animaux",
+  "title": "Et si tu pouvais parler aux animaux ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton chat t'a mis une étoile sur cinq.",
+      "pause": 0.12
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et il te l'a dit en face.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : tu comprends tous les animaux.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02b",
+      "shot": "animaux",
+      "text": "Le pigeon du balcon. Le chien du voisin.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02c",
+      "shot": "pacha",
+      "text": "Et surtout ton chat, Pacha.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02d",
+      "shot": "pacha",
+      "text": "Six ans que tu le nourris. Tu vas enfin savoir ce qu'il pense de toi.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Avis numéro un : le service.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "gamelle",
+      "text": "Sept heures. Tu remplis sa gamelle. Il renifle. Il soupire.",
+      "pause": 0.15
+    },
+    {
+      "id": "s03b",
+      "shot": "gamelle",
+      "text": "Encore du poulet ? Tu me prends pour un chien ?",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "-6%",
+        "pitch": "-8Hz"
+      }
+    },
+    {
+      "id": "s03c",
+      "shot": "serveur",
+      "text": "Deux étoiles. Tu n'es pas son maître. Tu es son serveur.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Avis numéro deux : la chasse.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "souris",
+      "text": "Le soir, il pose une souris morte sur ton oreiller.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04b",
+      "shot": "souris",
+      "text": "Tu croyais que c'était un cadeau.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04c",
+      "shot": "pitie",
+      "text": "Tu ne chasses jamais. Je ne veux pas que tu meures de faim.",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "-6%",
+        "pitch": "-8Hz"
+      }
+    },
+    {
+      "id": "s04d",
+      "shot": "chaton",
+      "text": "Il a pitié de toi. Pour lui, tu es un gros chaton qui ne sait pas chasser.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Avis numéro trois : les câlins.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "calin",
+      "text": "Il s'endort sur ton ventre. Il ronronne. Enfin, de l'amour.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05b",
+      "shot": "calin",
+      "text": "Bouge pas. T'es chaud.",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "-6%",
+        "pitch": "-8Hz"
+      }
+    },
+    {
+      "id": "s05c",
+      "shot": "radiateur",
+      "text": "Une étoile. Tu n'es pas son humain. Tu es son radiateur.",
+      "pause": 0.35
+    },
+    {
+      "id": "s06",
+      "shot": "ignore",
+      "text": "Alors tu arrêtes tout. Plus de câlins, plus de « mon bébé ». Tu l'ignores.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06b",
+      "shot": "ignore",
+      "text": "Et là, il vient se frotter contre tes jambes.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06c",
+      "shot": "ignore",
+      "text": "Enfin, tu as compris. Cinq étoiles.",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "-6%",
+        "pitch": "-8Hz"
+      }
+    },
+    {
+      "id": "s06d",
+      "shot": "adore",
+      "text": "Le seul jour où tu l'ignores, il t'adore.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "fin",
+      "text": "Le lendemain, tu craques. Tu lui fais un bisou sur la tête.",
+      "pause": 0.6
+    }
+  ]
+}

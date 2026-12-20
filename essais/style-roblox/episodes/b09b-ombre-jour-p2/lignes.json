@@ -1,0 +1,233 @@
+[
+ {
+  "ligne": 0,
+  "qui": "lucas",
+  "texte": "À minuit, l'ombre de ma sœur m'a demandé de choisir. La parfaite, ou la vraie.",
+  "debut": 0.25,
+  "fin": 3.614
+ },
+ {
+  "ligne": 1,
+  "qui": "lucas",
+  "texte": "J'ai dit : la vraie. Sans réfléchir.",
+  "debut": 3.994,
+  "fin": 5.838
+ },
+ {
+  "ligne": 2,
+  "qui": "lucas",
+  "texte": "Papa et Maman, eux, regardaient leurs pieds.",
+  "debut": 6.318,
+  "fin": 8.007
+ },
+ {
+  "ligne": 3,
+  "qui": "ombre",
+  "texte": "D'accord. Alors trouve-la.",
+  "debut": 8.487,
+  "fin": 10.755
+ },
+ {
+  "ligne": 4,
+  "qui": "lucas",
+  "texte": "Et la vraie Clémence s'est décollée du carrelage.",
+  "debut": 11.335,
+  "fin": 12.948
+ },
+ {
+  "ligne": 5,
+  "qui": "lucas",
+  "texte": "L'ombre a pris ses couleurs. Ses habits. Ses cheveux. Son sourire.",
+  "debut": 13.328,
+  "fin": 16.547
+ },
+ {
+  "ligne": 6,
+  "qui": "lucas",
+  "texte": "Devant moi, il y avait deux Clémence. Pareilles.",
+  "debut": 16.927,
+  "fin": 19.135
+ },
+ {
+  "ligne": 7,
+  "qui": "lucas",
+  "texte": "J'avais jusqu'à minuit et quart. Si je me trompais, la fausse restait. Pour toujours.",
+  "debut": 19.715,
+  "fin": 23.311
+ },
+ {
+  "ligne": 8,
+  "qui": "lucas",
+  "texte": "Premier test : les brocolis.",
+  "debut": 23.891,
+  "fin": 25.122
+ },
+ {
+  "ligne": 9,
+  "qui": "lucas",
+  "texte": "Elles ont fait la même grimace. Exactement la même.",
+  "debut": 25.402,
+  "fin": 27.451
+ },
+ {
+  "ligne": 10,
+  "qui": "lucas",
+  "texte": "Deuxième test : une partie de Uno.",
+  "debut": 27.931,
+  "fin": 29.457
+ },
+ {
+  "ligne": 11,
+  "qui": "lucas",
+  "texte": "Elles ont triché toutes les deux. Avec la même carte cachée dans la manche.",
+  "debut": 29.737,
+  "fin": 32.256
+ },
+ {
+  "ligne": 12,
+  "qui": "lucas",
+  "texte": "Troisième test : j'ai dit que leur dessin était moche.",
+  "debut": 32.736,
+  "fin": 34.606
+ },
+ {
+  "ligne": 13,
+  "qui": "lucas",
+  "texte": "Elles m'ont pincé. En même temps. Des deux côtés.",
+  "debut": 34.886,
+  "fin": 37.025
+ },
+ {
+  "ligne": 14,
+  "qui": "lucas",
+  "texte": "J'ai eu deux bleus. Pareils.",
+  "debut": 37.605,
+  "fin": 39.007
+ },
+ {
+  "ligne": 15,
+  "qui": "lucas",
+  "texte": "L'ombre avait passé toute la journée à la regarder. Elle savait tout.",
+  "debut": 39.487,
+  "fin": 41.997
+ },
+ {
+  "ligne": 16,
+  "qui": "lucas",
+  "texte": "Même où elle cache ses bonbons.",
+  "debut": 42.477,
+  "fin": 43.41
+ },
+ {
+  "ligne": 17,
+  "qui": "lucas",
+  "texte": "Sur le canapé, Papa et Maman s'étaient endormis devant la vidéo des brocolis.",
+  "debut": 43.89,
+  "fin": 46.589
+ },
+ {
+  "ligne": 18,
+  "qui": "lucas",
+  "texte": "Minuit dix.",
+  "debut": 47.069,
+  "fin": 47.671
+ },
+ {
+  "ligne": 19,
+  "qui": "lucas",
+  "texte": "Et là, je me suis rappelé un truc. Toute la journée, l'ombre avait évité les lampes.",
+  "debut": 48.251,
+  "fin": 51.513
+ },
+ {
+  "ligne": 20,
+  "qui": "lucas",
+  "texte": "J'ai allumé le grand lampadaire du salon.",
+  "debut": 51.993,
+  "fin": 53.342
+ },
+ {
+  "ligne": 21,
+  "qui": "lucas",
+  "texte": "Une des deux Clémence avait une ombre par terre. L'autre, rien.",
+  "debut": 54.022,
+  "fin": 56.653
+ },
+ {
+  "ligne": 22,
+  "qui": "lucas",
+  "texte": "Une ombre, ça n'a pas d'ombre.",
+  "debut": 57.233,
+  "fin": 58.326
+ },
+ {
+  "ligne": 23,
+  "qui": "lucas",
+  "texte": "J'ai montré la bonne.",
+  "debut": 59.006,
+  "fin": 59.721
+ },
+ {
+  "ligne": 24,
+  "qui": "ombre",
+  "texte": "Bien joué, grand frère.",
+  "debut": 60.101,
+  "fin": 61.763
+ },
+ {
+  "ligne": 25,
+  "qui": "lucas",
+  "texte": "Elle s'est couchée sous les pieds de Clémence. Et elle est redevenue son ombre. Normale.",
+  "debut": 62.243,
+  "fin": 65.645
+ },
+ {
+  "ligne": 26,
+  "qui": "lucas",
+  "texte": "Papa s'est réveillé. Il a dit : j'ai raté quelque chose ?",
+  "debut": 66.225,
+  "fin": 68.652
+ },
+ {
+  "ligne": 27,
+  "qui": "lucas",
+  "texte": "Le lendemain, Clémence a pleuré, elle a triché au Uno, et elle m'a pincé.",
+  "debut": 69.232,
+  "fin": 72.137
+ },
+ {
+  "ligne": 28,
+  "qui": "lucas",
+  "texte": "J'ai jamais été aussi content.",
+  "debut": 72.517,
+  "fin": 73.521
+ },
+ {
+  "ligne": 29,
+  "qui": "lucas",
+  "texte": "Maman a effacé la vidéo des brocolis. Enfin, presque toute.",
+  "debut": 74.101,
+  "fin": 76.967
+ },
+ {
+  "ligne": 30,
+  "qui": "lucas",
+  "texte": "Mais depuis, chaque soir, ses brocolis disparaissent de son assiette. Elle jure que c'est pas elle.",
+  "debut": 77.547,
+  "fin": 81.221
+ },
+ {
+  "ligne": 31,
+  "qui": "lucas",
+  "texte": "Je la crois.",
+  "debut": 81.701,
+  "fin": 82.149
+ },
+ {
+  "ligne": 32,
+  "qui": "lucas",
+  "texte": "Et toi, ton ombre, elle ferait quoi à ta place ?",
+  "debut": 82.829,
+  "fin": 84.642
+ }
+]

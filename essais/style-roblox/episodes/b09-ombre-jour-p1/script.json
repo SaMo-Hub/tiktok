@@ -1,0 +1,151 @@
+{
+ "titre": "Dans ce monde, un jour par an, ton ombre vit ta vie à ta place. (partie 1)",
+ "serie": "Dans ce monde…",
+ "partie": 1,
+ "affichage": {
+  "Sept ans": "7 ans",
+  "minuit moins cinq": "23 h 55"
+ },
+ "carton_final": "Tu choisis laquelle ?",
+ "suite": "vote A/B",
+ "lignes": [
+  [
+   "lucas",
+   "Dans ce monde, un jour par an, ton ombre vit ta vie à ta place."
+  ],
+  [
+   "lucas",
+   "Ce jour-là, c'est toi qui restes collé par terre. Tout plat. Et tu regardes.",
+   0.3
+  ],
+  [
+   "lucas",
+   "À minuit, elle te rend ton corps. Sauf si quelqu'un de ta famille la préfère.",
+   0.4
+  ],
+  [
+   "lucas",
+   "L'ombre du boulanger a fait des croissants en forme de cœur. Il les a jetés le lendemain.",
+   0.3
+  ],
+  [
+   "lucas",
+   "L'ombre du principal a annulé tous les contrôles. Le lendemain, il s'est collé deux heures.",
+   0.3
+  ],
+  [
+   "lucas",
+   "L'ombre de Papi a fait la vaisselle. À minuit, Mamie a hésité. Longtemps.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Et l'ombre de Hugo a dit merci. Trois fois. Le prof a appelé ses parents.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Moi, c'est Lucas. Mon ombre a rangé ma chambre. Ma mère a pleuré.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Cette année, c'était le jour de Clémence. Ma petite sœur. Sept ans.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Le matin, elle s'est retrouvée collée au sol de sa chambre. Toute plate. Et son ombre s'est levée.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Elle était parfaite.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Elle a mangé ses brocolis. Elle a dit bonjour à la voisine. Elle m'a fait un bisou sans que je demande.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Maman l'a filmée toute la journée.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Papa a dit : enfin une enfant calme.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Par terre, la vraie Clémence me suivait partout. Plate. Sur les murs, sous les tables.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Elle tapait sur le carrelage. Je croyais qu'elle jouait.",
+   0.4
+  ],
+  [
+   "lucas",
+   "L'ombre, elle, évitait toutes les lampes.",
+   0.5
+  ],
+  [
+   "lucas",
+   "À minuit moins cinq, toute la famille attendait dans le salon.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Minuit. Dans toute la ville, les ombres sont retournées par terre.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Pas celle de Clémence.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Maman a hésité. Papa aussi. Ils regardaient la vidéo des brocolis.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Par terre, la vraie Clémence a écrit avec son doigt, sur le carrelage. Mon prénom.",
+   0.4
+  ],
+  [
+   "lucas",
+   "L'ombre m'a pris la main. Elle était froide. Elle a dit :",
+   0.3
+  ],
+  [
+   "ombre",
+   "Eux, ils ont hésité. Il reste toi. Choisis.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Une seule pourrait être ma sœur demain matin.",
+   0.4
+  ],
+  [
+   "lucas",
+   "A, la vraie. Celle qui pleure, qui triche au Uno, et qui me pince.",
+   0.3
+  ],
+  [
+   "lucas",
+   "B, l'ombre. Parfaite. Pour toujours.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Toi, tu choisis laquelle ?"
+  ]
+ ]
+}

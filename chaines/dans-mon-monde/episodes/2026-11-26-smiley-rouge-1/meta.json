@@ -1,0 +1,28 @@
+{
+  "titre": "Dans mon monde, un tueur signe chacun de ses crimes d'un smiley rouge (partie 1).",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 103.6
+  },
+  "musique": {
+    "fichier": "TEMPOREX « Numbers » (essais/style-roblox/musique-gta/, même musique que les autres vidéos Roblox), posée par outils/musique_coupee.py",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/c04-smiley-rouge (tournage Roblox Studio image par image à 30 i/s, studio/C04.lua + C04Plans.lua), adaptation française du script de cyro7223 (Instagram DfnGfRioISC), choix de Sacha du 26/11/2026 ; parties 2 et 3 transcrites dans docs/veille/mentaliste-2026-11-26/",
+  "texte_tiktok": "Dans mon monde, un tueur signe chacun de ses crimes d'un smiley rouge 🔴 Partie 1. Tu as deviné qui c'est ? #roblox #robloxstory #dansmonmonde #enquete #thriller",
+  "statut": "publiée",
+  "blocage": "attente de la validation de Sacha",
+  "publication": {
+    "buffer_post": "6b083d50f0d87308ee4eba7c",
+    "prevue": "2026-11-26T17:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-mon-monde/2026-11-26-smiley-rouge-1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795702086/tiktok/dans-mon-monde/2026-11-26-smiley-rouge-1.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-26T16:34:18.059Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7712518928957820199"
+  }
+}

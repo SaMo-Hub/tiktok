@@ -1,0 +1,125 @@
+{
+ "titre": "Dans cette ville, personne ne pouvait mourir avant la sortie de GTA 6",
+ "affichage": {
+  "GTA six": "GTA 6",
+  "GTA cinq": "GTA 5",
+  "deux mille treize": "2013",
+  "deux mille vingt-cinq": "2025",
+  "deux mille vingt-six": "2026",
+  "cent quatre": "104",
+  "Vingt-trois heures cinquante-neuf": "23 h 59"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, personne ne pouvait mourir avant la sortie de GTA six."
+  ],
+  [
+   "narr",
+   "Et hier soir, à minuit, il est sorti."
+  ],
+  [
+   "narr",
+   "Mon papi a cent quatre ans."
+  ],
+  [
+   "narr",
+   "En deux mille treize, il a fini GTA cinq. Il a posé la manette, et il a dit :"
+  ],
+  [
+   "papi",
+   "Je partirai après le six."
+  ],
+  [
+   "narr",
+   "Le six devait sortir en deux mille vingt-cinq."
+  ],
+  [
+   "narr",
+   "Reporté."
+  ],
+  [
+   "narr",
+   "Puis en mai deux mille vingt-six."
+  ],
+  [
+   "narr",
+   "Reporté !"
+  ],
+  [
+   "narr",
+   "Papi a envoyé une lettre de remerciement à Rockstar."
+  ],
+  [
+   "narr",
+   "Mercredi soir, toute la ville faisait la queue devant le magasin de jeux."
+  ],
+  [
+   "narr",
+   "Les jeunes, pour acheter le jeu."
+  ],
+  [
+   "narr",
+   "Les vieux, pour dire au revoir."
+  ],
+  [
+   "narr",
+   "Ma voisine a caché la console de sa mamie dans le congélateur."
+  ],
+  [
+   "narr",
+   "Le boulanger distribuait des croissants gratuits. « Pour la route », il disait."
+  ],
+  [
+   "narr",
+   "Le maire a même fait un discours."
+  ],
+  [
+   "maire",
+   "Merci pour tout, les anciens."
+  ],
+  [
+   "narr",
+   "Vingt-trois heures cinquante-neuf. J'ai pris la main de papi."
+  ],
+  [
+   "papi",
+   "Prends soin de ma sauvegarde."
+  ],
+  [
+   "narr",
+   "Minuit.",
+   0.5
+  ],
+  [
+   "narr",
+   "Dans toute la rue, les lumières se sont éteintes. Une par une."
+  ],
+  [
+   "narr",
+   "J'ai fermé les yeux. Et j'ai entendu :",
+   0.3
+  ],
+  [
+   "papi",
+   "Bon. Il est où, mon café ?"
+  ],
+  [
+   "narr",
+   "Papi était toujours là. Il a haussé les épaules."
+  ],
+  [
+   "papi",
+   "Moi, je joue sur PC."
+  ],
+  [
+   "narr",
+   "Et sur PC, GTA six n'est toujours pas sorti.",
+   0.5
+  ],
+  [
+   "narr",
+   "Tu l'attends sur quoi, toi ?"
+  ]
+ ]
+}

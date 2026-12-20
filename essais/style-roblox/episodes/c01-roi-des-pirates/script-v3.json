@@ -1,0 +1,228 @@
+{
+ "titre": "Dans mon monde, pour tes dix ans, tu as droit à un fruit.",
+ "serie": "Dans mon monde…",
+ "oeuvre": "One Piece (jamais nommée : ni noms, ni logo, ni musique de l'animé). Arc repris de l'œuvre : le dieu de la foudre vaincu par le caoutchouc.",
+ "version": "v3 (22/11/2026) : début sur la règle du fruit, comme yougplat (la règle d'abord, pour « toi ») ; le roi des pirates retiré",
+ "accroche_type": "règle du monde qui te concerne (âge + fruit), dite dès la 1re phrase",
+ "affichage": {
+  "trente millions": "30 000 000",
+  "dix ans": "10 ans",
+  "zéro virgule deux seconde": "0,2 s"
+ },
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, pour tes dix ans, tu as droit à un fruit."
+  ],
+  [
+   "heros",
+   "Il est couvert de spirales, et il a le goût d'une vieille gomme.",
+   0.2
+  ],
+  [
+   "heros",
+   "Tu le croques, tu as un pouvoir. Pour toujours.",
+   0.3
+  ],
+  [
+   "heros",
+   "Ma prof de maths peut tout geler. Les bavards finissent en glaçons.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le boulanger, lui, explose quand il éternue. On achète le pain de loin.",
+   0.2
+  ],
+  [
+   "heros",
+   "Et le coiffeur a des lames à la place des bras. Une coupe en zéro virgule deux seconde.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mais il y a un piège.",
+   0.3
+  ],
+  [
+   "heros",
+   "Si tu manges un fruit, la mer te déteste. Tu tombes à l'eau, tu coules comme un caillou.",
+   0.2
+  ],
+  [
+   "heros",
+   "Et c'est bête, parce qu'ici, tout le monde veut être pirate.",
+   0.2
+  ],
+  [
+   "heros",
+   "Des milliers de pirates qui ne savent pas nager.",
+   0.5
+  ],
+  [
+   "heros",
+   "Le jour de mes dix ans, tout le quartier est venu me regarder croquer le mien.",
+   0.3
+  ],
+  [
+   "heros",
+   "J'ai tiré sur ma joue. Elle est descendue jusqu'à mes genoux.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'étais en caoutchouc.",
+   0.4
+  ],
+  [
+   "heros",
+   "Le pouvoir le plus nul du monde.",
+   0.3
+  ],
+  [
+   "heros",
+   "À la fête foraine, on me loue comme trampoline.",
+   0.2
+  ],
+  [
+   "heros",
+   "Mon grand-père, soldat de la Marine, m'a jeté d'une falaise pour m'endurcir.",
+   0.2
+  ],
+  [
+   "heros",
+   "J'ai rebondi jusque chez le voisin.",
+   0.6
+  ],
+  [
+   "heros",
+   "Et puis un jour, un homme est descendu du ciel.",
+   0.3
+  ],
+  [
+   "heros",
+   "Des oreilles qui tombent jusqu'aux épaules. Des tambours dans le dos.",
+   0.2
+  ],
+  [
+   "heros",
+   "Il s'est posé sur la mairie et il a dit :",
+   0.1
+  ],
+  [
+   "dieu",
+   "Je suis Dieu. Cette ville m'appartient.",
+   0.4
+  ],
+  [
+   "heros",
+   "Un pêcheur a rigolé.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le ciel est devenu noir. Et la foudre l'a transformé en barbecue.",
+   0.5
+  ],
+  [
+   "heros",
+   "Ma prof l'a gelé de la tête aux pieds. Il a fait fondre la glace en une seconde.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le boulanger s'est jeté sur lui et il a éternué. Boum. Pas une égratignure.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le coiffeur l'a attaqué avec ses lames. Du métal. Contre la foudre.",
+   0.3
+  ],
+  [
+   "heros",
+   "Ça sentait le cheveu brûlé dans toute la rue.",
+   0.5
+  ],
+  [
+   "heros",
+   "Il ne restait plus que moi.",
+   0.4
+  ],
+  [
+   "heros",
+   "Il m'a attrapé par le col. Il a souri. Et il m'a envoyé un million de volts.",
+   0.6
+  ],
+  [
+   "heros",
+   "J'ai rien senti.",
+   0.5
+  ],
+  [
+   "heros",
+   "Ses yeux sont sortis de sa tête. Sa bouche s'est ouverte jusqu'au menton.",
+   0.3
+  ],
+  [
+   "heros",
+   "Le caoutchouc, ça ne laisse pas passer l'électricité.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mon pouvoir nul était le seul qui pouvait le battre.",
+   0.4
+  ],
+  [
+   "heros",
+   "J'ai tiré mon bras en arrière. Jusqu'au bout de la rue. Après la boulangerie. Après le port.",
+   0.3
+  ],
+  [
+   "heros",
+   "Il a voulu s'envoler.",
+   0.2
+  ],
+  [
+   "heros",
+   "Trop tard.",
+   0.2
+  ],
+  [
+   "heros",
+   "Mon poing l'a renvoyé dans le ciel. On ne l'a jamais revu.",
+   0.6
+  ],
+  [
+   "heros",
+   "Maintenant, je navigue avec mes amis.",
+   0.2
+  ],
+  [
+   "heros",
+   "La prof gèle la mer pour nous faire des routes. Le boulanger fait la cuisine. De loin.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le coiffeur coupe les cordes. Et les cheveux. Gratuitement.",
+   0.4
+  ],
+  [
+   "heros",
+   "Je ne sais toujours pas nager.",
+   0.3
+  ],
+  [
+   "heros",
+   "Mais ce matin, j'ai reçu ma première affiche. Avis de recherche. Trente millions.",
+   0.4
+  ],
+  [
+   "heros",
+   "Et mon grand-père vient de la voir.",
+   0.1
+  ]
+ ]
+}

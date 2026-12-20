@@ -1,0 +1,784 @@
+// « La flamme blanche » partie 1 (a22) — v5 (16/12/2026) : rythme de la référence (plans de 0,5 à 1,5 s, ~76 plans pour 79 s,
+// chaque plan déjà lancé à sa première image), une seule horloge (temps de la voix actuelle : lignes.json / mots.json), histoire
+// réécrite : lumière = pouvoir commun et utilitaire, ombre = pouvoir rare et craint ; la mère fait des ombres chinoises (il lui
+// faut une bougie) ; Milo a la lumière ET l'ombre, l'ombre cachée (indices : restée devant l'orbe, géante sur la ville).
+// Décors Decors4 / Lieu*.tsx, lumière Eclairage4, effets FX5 (+ FX5Extra, Pluie5), ombres Ombre5, expulsion Expulsion4, poses Poses4,
+// visages animés (bouche = énergie de la voix du locuteur, jamais pour la voix off de Milo).
+// Un plan = {n, t (début, s), lieu, vue (repère LOCAL du lieu), jeu}. Relecture : RelectureFlamme (3 instants par plan, ou `liste`).
+// v4 (deux horloges, recalage.json) : episodes/a22-flamme-blanche/v4/FlammeBlanche-v4.tsx.txt.
+import React from "react";
+import {AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
+import {ThreeCanvas} from "@remotion/three";
+import * as THREE from "three";
+import {Angles4, Perso4, Perso4Props, Tenue4, repereMain4, usePret4} from "./Perso4";
+import {Cam4, V, V3, Vue4, cibleVue, Bougie} from "./Decor4";
+import {BASTIEN, COME, DIRECTRICE4, GARDE4_A, GARDE4_B, MERE4, MILO, NAIA, ZEPHINE, figurant} from "./Troupe4";
+import type {Maison} from "./Tenues4";
+import {Eclairage4, Eclairage4Props} from "./Eclairage4";
+import {LIEUX, NomLieu} from "./Decors4";
+import {GrandeSalle, SALLE2} from "./LieuSalle";
+import {ChaumiereNuit} from "./LieuChaumiere";
+import {COUR, TerrasseNuit} from "./LieuNuit";
+import {Vide} from "./Lieux4";
+import {Yeux} from "./FX4";
+import {Anneau5, Eau5, Eclats5, Etincelles5, Feu5, Foudre5, Lumiere5, Poussiere5, Terre5} from "./FX5";
+import {CercleFlammes5, GrandOeil5} from "./FX5Extra";
+import {Eclabousses5, Flaques, Gerbe5, Pluie5} from "./Pluie5";
+import {OmbreChinoise, OmbrePlate, projeter} from "./Ombre5";
+import {etendu, gardeTire, saisi, traine, vol} from "./Expulsion4";
+import {combiner, enchainer, miroir, pose, poser} from "./Poses4";
+import mots from "../../episodes/a22-flamme-blanche/mots.json";
+import bouches from "../../episodes/a22-flamme-blanche/bouche.json";
+import lignesVoix from "../../episodes/a22-flamme-blanche/lignes.json";
+import {boite, murPerce, panneauOgive} from "./Archi4";
+import {matJeu, matLumi, matUni, pierre2, PAL} from "./Mat4";
+
+const SLUG = "a22-flamme-blanche";
+// ---------------------------------------------------------------- horloge : la voix
+const LG = lignesVoix as {debut: number; fin: number}[];
+const MT = (mots as {mots: {mot: string; debut: number; fin: number; ligne: number}[]}).mots;
+/** Début de la ligne i (+ fraction k de sa durée). */
+const L = (i: number, k = 0) => LG[i].debut + k * (LG[i].fin - LG[i].debut);
+/** Début du mot `m` de la ligne i (n-ième occurrence `n`, + fraction k de sa durée). */
+const M = (i: number, m: string, k = 0, n = 0) => {const w = MT.filter((q) => q.ligne === i && q.mot === m)[n]; if (!w) throw new Error(`mot absent : ${i} ${m}`); return w.debut + k * (w.fin - w.debut);};
+/** La directrice souffle la bougie sur « tournoi » : noir immédiat. */
+const T_NOIR = M(33, "tournoi", 0.6);
+/** Fin : dernier mot + 0,3 s, coupure nette. */
+const FIN = LG[LG.length - 1].fin + 0.3;
+export const DUREE_FLAMME = Math.round(FIN * 30) / 30;
+const rad = THREE.MathUtils.degToRad;
+const cl = THREE.MathUtils.clamp;
+const k01 = (t: number, a: number, b: number) => cl((t - a) / (b - a), 0, 1);
+const lis = (k: number) => k * k * (3 - 2 * k);
+const mx = (a: number, b: number, s: number) => a + (b - a) * s;
+
+// ---------------------------------------------------------------- voix : énergie lissée par locuteur
+const B = bouches as unknown as Record<string, string>;
+const brut = (s: string, i: number) => (i >= 0 && i < s.length ? (s.charCodeAt(i) - 48) / 9 : 0);
+const en = (qui: string, t: number) => {
+	const s = B[qui]; if (!s) return 0;
+	const i = Math.round(t * 30), m = (j: number) => Math.max(brut(s, j - 2), brut(s, j - 1), brut(s, j), brut(s, j + 1), brut(s, j + 2));
+	return (m(i - 1) + 2 * m(i) + m(i + 1)) / 4;
+};
+const sp = (t: number, t0: number, raideur = 170) => (t < t0 ? 0 : spring({frame: (t - t0) * 30, fps: 30, config: {damping: 9, stiffness: raideur, mass: 0.55}}));
+const lev = (t: number, t0: number, raideur = 170) => {if (t < t0) return 0; const u = t - t0; return sp(t, t0 + 0.1, raideur) - (u < 0.12 ? 0.14 * Math.sin((u / 0.12) * Math.PI) : 0);};
+
+// ---------------------------------------------------------------- distribution
+const ELEVE_FEU = figurant(11, {maison: "feu"}), ELEVE_EAU = figurant(24, {maison: "eau"}), ELEVE_TERRE = figurant(37, {maison: "terre"});
+const ELEVE_LUMIERE = figurant(44, {maison: "air", genre: "garcon"}), ALLUMEUR = figurant(58, {maison: "village"}), PASSANT = figurant(66, {maison: "village", genre: "fille"});
+const VILLAGEOIS = figurant(52, {maison: "village"});
+const MAISONS5: Maison[] = ["feu", "eau", "terre", "foudre", "air"];
+const fig = (i: number) => figurant(1000 + i * 13, {maison: MAISONS5[i % 5]});
+type Pi = Perso4Props["expr"];
+
+// ---------------------------------------------------------------- repères (locaux)
+const ORBE: V3 = [SALLE2.orbe[0], 3.95, SALLE2.orbe[2]];
+const TOUCHE: V3 = [-1.5, 0, -18.9];
+const TETE_T: V3 = [TOUCHE[0], 4.7, TOUCHE[2]];
+const MILO_FILE: V3 = [2.6, 0, -12];
+const DIR_P: V3 = [0, 1.1, -45.5];
+const TETE_DIR: V3 = [0, 6.2, -45.5];
+const MERE_C: V3 = [-2.8, 0.62, -6.1], MILO_CH: V3 = [-6.9, 0.8, -3.2];
+const FLAMME_CH: V3 = [-2.0, 4.42, -2.7];      // flamme de la bougie de la grande table (chaumière, ouvrage)
+const MUR_FOND = -7.5;   // devant les colombages (poutres jusqu’à −7,59) : l’ombre passe par-dessus le bois comme sur l’enduit                         // face intérieure du mur du fond de la chaumière
+/** Terrasse (v5) : Milo dos à la ville, face à +z, près du parapet ; l'étoile devant lui projette son ombre sur la ville. */
+const MILO_TER: V3 = [3, 0, -19.4], LACET_TER = 4;
+const ZF = COUR.ZF;
+
+// ---------------------------------------------------------------- types de plan
+type Ctx = {t: number; d: number; k: number; dur: number};
+type Vue = {de: V3; vers: V3; a?: V3; aVers?: V3; fov?: number; flou?: number; penche?: number};
+type Plan = {
+	n: string; t: number; lieu: NomLieu; vue: Vue;
+	sujet?: V3 | null; rayon?: number; ecl?: Partial<Eclairage4Props>; chocs?: number[]; jeu: (c: Ctx) => React.ReactNode;
+	st?: number;
+	/** courbe d'avancement de la caméra (défaut : `vif`, déjà lancée à la première image) */ kf?: (k: number) => number;
+};
+/** Inverse du lissage de Cam4 : la caméra suit alors exactement u. */
+const invLis = (u: number) => 0.5 - Math.sin(Math.asin(1 - 2 * cl(u, 0, 1)) / 3);
+/** Règle de rythme v5 : la caméra est déjà en mouvement à la première image (départ franc, fin douce). */
+const vif = (k: number) => invLis(1 - Math.pow(1 - cl(k, 0, 1), 1.7));
+const lineaire = (k: number) => invLis(k);
+const accel = (p: number) => (k: number) => invLis(Math.pow(cl(k, 0, 1), p));
+const choc = (t: number, chocs?: number[]) => (chocs ?? []).reduce((s, c) => s + (t >= c ? 0.35 * Math.exp(-(t - c) * 7) : 0), 0);
+/** Gros plan : caméra à `d` du point visé, côté `az` (degrés, 0 = +z ; az = lacet du personnage → de face), qui s'approche de `pas`. */
+const gros = (c: V3, az: number, d = 10, o: {fov?: number; flou?: number; dy?: number; pas?: number; penche?: number; vy?: number; tourne?: number} = {}): Vue => {
+	const s = Math.sin(rad(az)), co = Math.cos(rad(az)), dy = o.dy ?? 0.2, pas = o.pas ?? 0.9, vers: V3 = [c[0], c[1] + (o.vy ?? 0), c[2]];
+	const az2 = az + (o.tourne ?? 0), s2 = Math.sin(rad(az2)), c2 = Math.cos(rad(az2));
+	return {de: [c[0] + s * d, c[1] + dy, c[2] + co * d], vers, a: [c[0] + s2 * (d - pas), c[1] + dy, c[2] + c2 * (d - pas)], fov: o.fov ?? 32, flou: o.flou ?? 5, penche: o.penche};
+};
+
+// ---------------------------------------------------------------- état de l'orbe
+type EtatOrbe = {c: string; k: number};
+const ROUGE = "#ff4a1a", BLEU = "#3aa0ff", VERT = "#3ad05a", VIOLET = "#a45cff", BLANC = "#fff6e0";
+const T_ALLUME = M(1, "s'allume"), T_BLANC = M(3, "blanc");
+const orbeA = (t: number): EtatOrbe => {
+	const flash = (t0: number) => 1 + 1.3 * Math.exp(-(t - t0) * 5);
+	const pas: [number, string][] = [[T_ALLUME, ROUGE], [M(2, "Bleu"), BLEU], [M(2, "Vert"), VERT], [M(2, "Violet"), VIOLET], [T_BLANC, BLANC], [L(3, 0) + 2.0, ""],
+		[M(9, "Naïa"), BLEU], [M(10, "Bastien"), VERT], [M(10, "deux") + 0.4, ""], [M(11, "Sa") + 0.05, ROUGE], [L(12, 0) + 1.2, ""]];
+	let e: EtatOrbe = {c: ROUGE, k: 0};
+	for (const [t0, c] of pas) if (t >= t0) e = c ? {c, k: c === BLANC ? 0.6 + 0.5 * Math.exp(-(t - t0) * 5) : flash(t0)} : {c: e.c, k: 0};
+	if (t >= M(11, "Sa") && t < L(12, 0) + 1.2) e.k *= 1 - k01(t, L(12, 0) + 0.5, L(12, 0) + 1.2);
+	return e;
+};
+/** Lueur blanche au cœur de l'orbe éteinte : minuscule à « Ni que dedans », grandit pendant le travelling jusqu'à remplir l'orbe. */
+const T_LUEUR = L(22, 0), T_PLONGE = M(22, "quelque");
+const lueurA = (t: number) => t < T_LUEUR ? 0 : t < T_PLONGE + 0.3 ? 0.035 * lis(k01(t, T_LUEUR, T_LUEUR + 0.25)) * (1 + 0.25 * Math.sin(t * 17)) : Math.min(1, 0.035 + 0.965 * Math.pow(k01(t, T_PLONGE + 0.3, L(23, 0) - 0.1), 2.4));
+
+const Rebond: React.FC = () => <pointLight position={[5.5, 5.2, -21.5]} color="#ffc890" intensity={22} distance={11} decay={1.6} />;
+const RebondFace: React.FC<{p: V3; i?: number}> = ({p, i = 14}) => <pointLight position={p} color="#ffd2a0" intensity={i} distance={9} decay={1.6} />;
+const ROC = new THREE.MeshStandardMaterial({color: "#6e5c48", roughness: 0.92, flatShading: true});
+
+// ---------------------------------------------------------------- figurants de la salle
+const ALLEE = Array.from({length: 32}, (_, i) => {const cote = i % 2 ? 1 : -1, k = Math.floor(i / 2), col = k % 2, rang = Math.floor(k / 2); return {i, cote, x: cote * (7.4 + col * 2.5), z: 15 - rang * 3.6 - col * 1.6, tenue: fig(i)};}).filter((e) => e.z > -13.5);
+/** Élèves en rangs de chaque côté de l'allée. `vers` = point que tous regardent ; `rire` ; `pointe` = les plus proches pointent. */
+const Allee: React.FC<{t: number; ecarte?: (x: number, z: number) => number; vers?: V3; expr?: Pi; rire?: boolean; pointe?: boolean}> = ({t, ecarte, vers, expr = "neutre", rire, pointe}) => (
+	<>{ALLEE.map((e) => {
+		const ec = ecarte ? ecarte(e.x, e.z) : 0, x = e.x + e.cote * 1.6 * ec;
+		const lacet = vers ? THREE.MathUtils.radToDeg(Math.atan2(vers[0] - x, vers[2] - e.z)) : e.cote > 0 ? -90 : 90;
+		const a = rire ? (pointe && e.i % 3 === 0 ? combiner(pose("rire", t, {phase: e.i * 0.13}), pose("pointer", t), ["brasD"]) : pose("rire", t, {phase: e.i * 0.13}))
+			: ec > 0.05 ? combiner(pose("repos"), {brasD: [10, 14 * ec, 20], brasG: [10, 14 * ec, 20]}, ["brasD", "brasG"]) : pose("repos", t);
+		return <Perso4 key={e.i} nom={"A" + e.i} {...e.tenue} pos={[x, 0, e.z]} lacet={lacet} t={t + e.i * 0.37} ampl={0.35} expr={rire ? (e.i % 4 === 1 ? "moqueur" : "rire") : expr} a={a} incline={[0, -e.cote * 6 * ec]} />;
+	})}</>
+);
+/** Tribune vivante (côté gauche) : `mode` calme (debout, sourires), leve (se lève d'un bond à t0, bras levés), rire. */
+const TRIB = (() => {
+	const out: {i: number; x: number; y: number; z: number; tenue: Tenue4}[] = [];
+	let i = 0;
+	for (let k = 0; k < 4; k++) for (let z = -15.5 + (k % 2) * 2.6; z < 10.5; z += 5.2) {const g = 300 + i * 41; out.push({i: i++, x: -(20.4 + k * 2.1), y: 1.1 * (k + 1), z: z + ((g % 7) - 3) * 0.12, tenue: figurant(g, {maison: MAISONS5[(i * 2 + k) % 5], genre: i % 2 ? "fille" : "garcon"})});}
+	return out;
+})();
+const TRIB_Z: [number, number] = [-17, 11];
+const filtreFoule = (q: {x: number; z: number}) => !(q.x < 0 && q.z > TRIB_Z[0] && q.z < TRIB_Z[1]);
+const BRAS_LEVES: Angles4 = combiner(pose("poingLeve", 0), miroir(pose("poingLeve", 0)), ["brasG"]);
+const Tribune: React.FC<{t: number; t0?: number; mode: "calme" | "leve" | "rire"}> = ({t, t0 = 0, mode}) => (
+	<>{TRIB.map((p) => {
+		const td = t0 + (p.i % 7) * 0.05 + Math.floor(p.i / 7) * 0.03;
+		const a = mode === "rire" ? pose("rire", t, {phase: p.i * 0.17}) : mode === "calme" ? combiner(pose("repos", t), {cou: [-4, (p.i % 3 - 1) * 8, 0]}, ["cou"])
+			: enchainer([{t: -1, pose: "aGenoux"}, {t: td, pose: (u: number) => ({...BRAS_LEVES, cou: [-14, 0, 0], taille: [-4, 0, 0], brasD: [160 + Math.sin(u * 9 + p.i) * 8, 14, 20], brasG: [156 + Math.sin(u * 9 + p.i + 1) * 8, 14, 22]}), raideur: 170}], t);
+		const e: Pi = mode === "rire" ? (p.i % 4 === 1 ? "moqueur" : "rire") : mode === "calme" ? (["sourire", "neutre", "joie"] as Pi[])[p.i % 3] : t > td + 0.1 ? (["joie", "surpris", "joie", "sourire"] as Pi[])[p.i % 4] : "neutre";
+		return <Perso4 key={p.i} nom={"T" + p.i} {...p.tenue} pos={[p.x, p.y, p.z]} lacet={90 + (p.i % 3 - 1) * 10} t={t + p.i * 0.3} ampl={0.5} expr={e} a={a} />;
+	})}</>
+);
+type PlacePR = {p: V3; lacet: number; g: number; m: Maison};
+const PR_18: PlacePR[] = [{p: [-16.6, 0, 0.7], lacet: 78, g: 71, m: "eau"}, {p: [-17.2, 0, -2.7], lacet: 100, g: 83, m: "foudre"}];
+const PR_25: PlacePR[] = [{p: [-16.4, 0, -2.9], lacet: 96, g: 113, m: "terre"}, {p: [-17.0, 0, 0.8], lacet: 80, g: 127, m: "feu"}];
+const TENUES_PR = new Map<number, Tenue4>();
+const tenuePR = (q: PlacePR) => {let v = TENUES_PR.get(q.g); if (!v) {v = figurant(q.g, {maison: q.m, genre: q.g % 2 ? "fille" : "garcon"}); TENUES_PR.set(q.g, v);} return v;};
+const PremierRang: React.FC<{t: number; t0?: number; rire?: boolean; places: PlacePR[]}> = ({t, t0 = 0, rire, places}) => (
+	<>{places.map((q, i) => {
+		const a = rire ? (i === 0 ? combiner(pose("rire", t, {phase: i * 0.31}), pose("pointer", t), ["brasD"]) : pose("rire", t, {phase: i * 0.31}))
+			: enchainer([{t: -1, pose: "repos"}, {t: t0 + i * 0.07, pose: (u: number) => ({...BRAS_LEVES, cou: [-10, 0, 0], brasD: [158 + Math.sin(u * 8 + i) * 8, 14, 22], brasG: [152 + Math.sin(u * 8 + i + 1) * 8, 14, 24]}), raideur: 170}], t);
+		return <Perso4 key={i} nom={"P" + i} {...tenuePR(q)} pos={q.p} lacet={q.lacet} t={t + i * 0.5} ampl={0.5} expr={rire ? (["rire", "moqueur", "rire"] as Pi[])[i] : (["joie", "surpris", "joie"] as Pi[])[i]} a={a} />;
+	})}</>
+);
+const Gardes: React.FC<{t: number}> = ({t}) => <>
+	<Perso4 nom="GA" {...GARDE4_A} pos={[-7, 0, -27]} lacet={20} t={t} ampl={0.4} expr="neutre" a={pose("repos", t)} />
+	<Perso4 nom="GB" {...GARDE4_B} pos={[7, 0, -27]} lacet={-20} t={t + 1} ampl={0.4} expr="neutre" a={pose("repos", t)} />
+</>;
+const T_SORTEZ = M(17, "Sortez-le");
+const Directrice: React.FC<{t: number; parle?: boolean; pointe?: boolean}> = ({t, parle, pointe}) => <Perso4 nom="Dir" {...DIRECTRICE4} pos={DIR_P} lacet={0} t={t} ampl={0.5}
+	expr={pointe ? [[0, "mepris"], [T_SORTEZ, "colere"]] : "mepris"} parle={parle ? en("directrice", t) : 0}
+	a={pointe ? enchainer([{t: 0, pose: "repos"}, {t: T_SORTEZ - 0.12, pose: (u: number) => ({...pose("pointer", u), brasD: [84, -26, 0, 0, 4], cou: [4, -18, 0]}), raideur: 210}], t) : {...pose("repos", t), cou: [parle ? 6 : 2, 0, 0]}} />;
+/** Élève qui touche l'orbe : bras droit qui se lève jusqu'à l'orbe (`l` 0…1), paume ouverte. */
+const mainOrbe = (l: number, extra: Angles4 = {}): Angles4 => ({...pose("repos"), brasD: [mx(4, 84, l), mx(3, -2, l), mx(8, 6, l), 0, mx(4, -30, l)], taille: [mx(0, 4, l), 0, mx(0, 6, l)], ...extra});
+const Toucheur: React.FC<{tenue: Tenue4; t: number; l: number; nom: string; expr?: Pi; extra?: Angles4; incline?: [number, number]; parle?: number; regard?: [number, number]}> = ({tenue, t, l, nom, expr = "determine", extra, incline, parle, regard}) => (
+	<Perso4 nom={nom} {...tenue} pos={TOUCHE} lacet={180} t={t} ampl={0.4} expr={expr} a={mainOrbe(l, extra)} incline={incline} parle={parle} regard={regard} />
+);
+const MiloFile: React.FC<{t: number; expr?: Pi}> = ({t, expr = "determine"}) => <Perso4 nom="Mi" {...MILO} pos={MILO_FILE} lacet={180} t={t} ampl={0.5} expr={expr} a={pose("repos", t)} />;
+/** Point de la paume droite (repère local) + décalage monde (sinon la main cache l'effet). */
+const paume = (p: Perso4Props, dz = 0.45, dy = -0.15): V3 => {const m = repereMain4(p, -1), v = new THREE.Vector3(0, dy, dz).applyMatrix4(m); return [v.x, v.y, v.z];};
+
+// ---------------------------------------------------------------- expulsion (Expulsion4, d'après la référence)
+const T_PRISE = M(18, "attrapé") - 0.02;                 // les mains se referment
+const T_TRAINE = L(20, 0);                               // ils le traînent (salle)
+const T_JET = M(20, "jeté") - 0.06;                      // lâché par la porte (cour)
+const T_SOL = T_JET + 0.5;                               // impact sur les pavés
+const VIT_TRAINE = 4.6;
+const zTraine = (t: number) => -11 + (t - T_TRAINE) * VIT_TRAINE;
+/** Milo saisi puis traîné dans l'allée (face à l'orbe, tiré en arrière vers la porte) ; gardes de part et d'autre. */
+const Trainee: React.FC<{t: number; z?: number; x?: number; expr?: Pi}> = ({t, z, x = 0, expr = "douleur"}) => {
+	const zz = z ?? zTraine(t);
+	const am = poser(traine(t));
+	return <>
+		<Perso4 nom="Mi" {...MILO} pos={[x, 0, zz]} lacet={180} t={t} ampl={0} expr={expr} a={am} regard={[0.5 * Math.sin(t * 2.4), 0.2]} />
+		{([1, -1] as const).map((c) => {
+			const ag = poser({...gardeTire(t, c), ...(c > 0 ? {brasG: [-28, -30, 36, 10, 0]} : {brasD: [-28, -30, 36, 10, 0]})} as Angles4);
+			return <Perso4 key={c} nom={c > 0 ? "GA" : "GB"} {...(c > 0 ? GARDE4_A : GARDE4_B)} pos={[x + c * 2.05, 0, zz + 0.95]} lacet={c * -4} t={t} ampl={0} expr="neutre" a={ag} />;
+		})}
+	</>;
+};
+/** La prise devant l'orbe : gardes qui arrivent en courant depuis l'estrade (`t0` = départ), puis saisie à T_PRISE. */
+const Prise: React.FC<{t: number; t0: number}> = ({t, t0}) => {
+	const u = t - T_PRISE;
+	const am = u < 0 ? mainOrbe(0.0, {cou: [12, 0, 0]}) : poser(saisi(u));
+	return <>
+		<Perso4 nom="Mi" {...MILO} pos={TOUCHE} lacet={180} t={t} ampl={u < 0 ? 0.3 : 0} expr={u < 0 ? "malheureux" : u < 0.5 ? "douleur" : "peur"} a={am} />
+		{([1, -1] as const).map((c) => {
+			const dep: V3 = [c * 7, 0, -27], arr: V3 = [TOUCHE[0] + c * 2.0, 0, TOUCHE[2] + 0.9];
+			const k = lis(k01(t, t0, T_PRISE - 0.06));
+			const p: V3 = [mx(dep[0], arr[0], k), 0, mx(dep[2], arr[2], k)];
+			const course = t < T_PRISE - 0.06;
+			const lacet = course ? THREE.MathUtils.radToDeg(Math.atan2(arr[0] - dep[0], arr[2] - dep[2])) : 180;
+			const a = course ? pose("courir", t, {vitesse: 1.2, phase: c * 0.2}) : poser(gardeTire(t, c > 0 ? -1 : 1, false));
+			return <Perso4 key={c} nom={c > 0 ? "GA" : "GB"} {...(c > 0 ? GARDE4_A : GARDE4_B)} pos={p} lacet={lacet} t={t} ampl={0.2} expr={course ? "colere" : "neutre"} a={a} />;
+		})}
+	</>;
+};
+
+// ---------------------------------------------------------------- dehors, sous la pluie (cour)
+const ATTERRIT: V3 = [0.4, 0, ZF + 10.6];
+/** Milo jeté par la porte : vol en arc (un tour complet en arrière), impact, rebond, glissade, puis étendu sur le dos. */
+const Jete: React.FC<{t: number}> = ({t}) => {
+	const u = t - T_JET, dV = T_SOL - T_JET;
+	let pos: V3, rx: number, a: Angles4;
+	const P0: V3 = [0, 3.4, ZF + 2.4];
+	if (u < 0) {pos = P0; rx = 0; a = vol(0);}
+	else if (u < dV) {const k = u / dV; pos = [mx(P0[0], ATTERRIT[0], k), mx(P0[1], 0.55, k) + 4.2 * 4 * k * (1 - k), mx(P0[2], ATTERRIT[2] - 0.6, k)]; rx = 450 * Math.pow(k, 0.85); a = vol(u);}
+	else {
+		const w = u - dV, rebond = w < 0.35 ? Math.sin((w / 0.35) * Math.PI) * 0.55 * Math.exp(-w * 2) : 0, gl = 1.4 * (1 - Math.exp(-w * 7));
+		pos = [ATTERRIT[0], 0.55 + rebond, ATTERRIT[2] - 0.6 + gl]; rx = 450 + (w < 0.35 ? -14 * Math.sin((w / 0.35) * Math.PI) : 0);
+		a = w < 0.25 ? vol(u) : etendu(t);
+	}
+	return <group position={pos} rotation={[rad(rx), 0, rad(u > dV ? 8 : 0)]}>
+		<Perso4 nom="Mi" {...MILO} pos={[0, -2.1, 0]} lacet={180} t={t} ampl={0} expr={u < dV + 0.4 ? "douleur" : [[0, "douleur"], [T_SOL + 0.9, "triste"]]} a={a} ouverts={u < dV} />
+	</group>;
+};
+/** Porte de la façade ouverte sur la salle chaude (plan lumineux dans l'ogive), deux gardes debout dans l'encadrement ; `ferme` 0…1. */
+const PorteCour: React.FC<{t: number; ferme?: number; jette?: boolean}> = ({t, ferme = 0, jette}) => {
+	const o = 1 - lis(ferme);
+	return <>
+		{o > 0.01 && <mesh geometry={panneauOgive(7.0 * o, 7.9, 1.5)} material={matLumi("#ffc878", 1.6)} position={[0, 0, ZF - 0.35]} />}
+		{o > 0.01 && <pointLight position={[0, 4, ZF + 3]} color="#ffb870" intensity={60 * o} distance={22} decay={1.4} />}
+		{[-1, 1].map((c) => <Perso4 key={c} nom={c > 0 ? "GA" : "GB"} {...(c > 0 ? GARDE4_A : GARDE4_B)} pos={[c * 1.7, 1.5, ZF + 2.4]} lacet={-c * 8} t={t} ampl={0.2} expr="mepris"
+			a={jette ? enchainer([{t: -1, pose: (u) => ({...pose("repos", u), brasD: [40, -20, 60], brasG: [40, -20, 60]})}, {t: T_JET - 0.05, pose: {brasD: [96, -10, 4, 0, -20], brasG: [96, -10, 4, 0, -20], taille: [10, 0, 0], jambeD: [-24, 10]}, raideur: 230}, {t: T_JET + 0.7, pose: "repos"}], t) : pose("repos", t)} />)}
+	</>;
+};
+const Averse: React.FC<{t: number; c?: V3}> = ({t, c = [0, 9, ZF + 12]}) => <>
+	<Pluie5 centre={c} etendue={[36, 22, 36]} n={1100} t={t} />
+	<Eclabousses5 centre={[c[0], 0, c[2]]} etendue={[26, 26]} n={220} t={t} />
+	<Flaques centre={[0, 0, ZF + 11]} etendue={[16, 16]} />
+</>;
+
+// ---------------------------------------------------------------- ombres
+/** Pose de l'ombre restée devant l'orbe : debout, bras le long du corps, tête qui pivote (`tourne` en degrés, dans le plan du sol). */
+/** L'ombre part de ses pieds à l'opposé de l'orbe (comme si l'orbe l'éclairait), étirée de 1,7 : sa tête tombe sur le damier. */
+const OMBRE_DIR = -26;
+const ombreAngles = (tourne: number): Angles4 => ({...pose("repos"), cou: [0, 0, tourne]});
+/** Ombre géante sur la ville (terrasse) : de ses pieds vers −z, longueur du front `front` (unités), posée au-dessus des toits. */
+const T_OMBRE0 = M(27, "toutes") - 0.08, T_OMBRE1 = M(28, "lumière");
+const frontOmbre = (t: number) => 6 + 205 * k01(t, T_OMBRE0, T_OMBRE1);
+const lumVille = (t: number) => (x: number, z: number) => {
+	const d = MILO_TER[2] - z + Math.abs(x - MILO_TER[0]) * 0.15, f = frontOmbre(t);
+	return t < T_OMBRE0 ? 1 : 1 - cl((f - d) / 6, 0, 1);
+};
+const Y_OMBRE = -6.8;
+/** Lune plus forte sur la ville (v5) : les toits restent lisibles une fois les lumières éteintes, l'ombre noire s'y découpe. */
+const NUIT_CLAIRE: Partial<Eclairage4Props> = {hemi: ["#7a8cff", "#1c2454", 0.62], soleil: {c: "#c4ceff", i: 3.6, dir: [-10, 16, 12], ombre: 30}};
+const OISEAU0 = M(29, "faisait") - 0.05, OISEAU1 = M(29, "ville") - 0.1;
+const OmbreVille: React.FC<{t: number; a: Angles4}> = ({t, a}) => {
+	const f = frontOmbre(t), s = f / 5.4;
+	const oiseau = t > OISEAU0 && t < OISEAU1 ? lis(k01(t, OISEAU0, OISEAU0 + 0.15)) * (1 - lis(k01(t, OISEAU1 - 0.15, OISEAU1))) : 0;
+	return <>
+		{oiseau < 0.5 && <OmbrePlate tenue={MILO} p={[MILO_TER[0], Y_OMBRE, -22.5]} dir={180} long={s} large={s * 0.85} a={a} t={t} nom="OmbreVille" />}
+		{oiseau > 0 && <group position={[MILO_TER[0], Y_OMBRE + 0.4, -22.5 - 105]} rotation={[-Math.PI / 2, 0, Math.PI / 2]}>
+			<OmbreChinoise p={[0, 0, 0]} taille={130} ph={t * Math.PI * 2 * 1.1} o={0.96 * oiseau} flou={2} c="#05040a" />
+		</group>}
+	</>;
+};
+
+// ---------------------------------------------------------------- chaumière : la mère et ses ombres chinoises
+const T_MAINS = M(6, "Son") - 0.2, T_MAINS_BAS = L(7, 0) + 0.15;
+const angMere = (t: number, coud: boolean): Angles4 => {
+	const c = Math.sin(t * 5.2) * 7, ph = t * Math.PI * 2 * 1.6, w = Math.sin(ph) * 22;
+	const coudre: Angles4 = {...pose("assis", t, {sol: false}), brasD: [34 + c, -24, 46, 10, 10], brasG: [31 - c, -24, 50, 12, 10], cou: [24, 0, 0], taille: [8, 0, 0]};
+	if (coud) return coudre;
+	const oiseau: Angles4 = {...pose("assis", t, {sol: false}), brasD: [102, 30, 46, 40, w], brasG: [100, -50, 48, 40, -w], cou: [-8, -22, 0], taille: [-2, 4, -10]};
+	return enchainer([{t: 0, pose: coudre}, {t: T_MAINS, pose: () => oiseau, raideur: 150}, {t: T_MAINS_BAS, pose: () => ({...coudre, cou: [2, 0, 0]}), raideur: 120}], t);
+};
+const propsMere = (t: number, coud: boolean, parle = false): Perso4Props => ({nom: "Mere", ...MERE4, pos: MERE_C, lacet: 10, t, ampl: 0.5, parle: parle ? en("mere", t) : 0, a: angMere(t, coud)});
+const DEBUG_OISEAU = false;
+/** Où les mains de la mère forment l'oiseau (repère local) : au-dessus de la flamme, entre elle et la bougie ; projeté sur le mur
+ * du fond, l'oiseau tombe à gauche de sa tête (x ≈ −6,7, y ≈ 6,8), grossi ×2,7. */
+const MAINS_OISEAU: V3 = [-3.7, 5.3, -4.6];
+/** Flaque de lumière de la bougie sur le mur, derrière l'oiseau (un vrai théâtre d'ombres : l'ombre se lit dans le rond éclairé). */
+const MAT_FLAQUE_LUMIERE = (() => {const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d")!; const r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, "rgba(255,190,110,0.55)"); r.addColorStop(0.6, "rgba(255,150,70,0.2)"); r.addColorStop(1, "rgba(255,140,60,0)"); g.fillStyle = r; g.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return new THREE.MeshBasicMaterial({map: t, transparent: true, depthWrite: false, toneMapped: false, blending: THREE.AdditiveBlending});})();
+/** Oiseau en ombre chinoise : projeté depuis la flamme à travers le milieu des deux mains sur le mur du fond. */
+const OiseauMur: React.FC<{t: number}> = ({t}) => {
+	const pm = propsMere(t, false);
+	const hD = new THREE.Vector3(0, -0.2, 0).applyMatrix4(repereMain4(pm, -1)), hG = new THREE.Vector3(0, -0.2, 0).applyMatrix4(repereMain4(pm, 1));
+	const h = hD.add(hG).multiplyScalar(0.5);
+	// point de projection = MAINS_OISEAU (près des vraies mains, à leur droite) : place et taille réglées une fois pour toutes
+	const {p, s} = projeter(FLAMME_CH, MAINS_OISEAU, MUR_FOND);
+	const o = lis(k01(t, T_MAINS + 0.15, T_MAINS + 0.45)) * (1 - lis(k01(t, T_MAINS_BAS, T_MAINS_BAS + 0.3)));
+	if (!DEBUG_OISEAU && (o <= 0.01 || !isFinite(s) || s < 0)) return null;
+	if (DEBUG_OISEAU) return <><mesh position={[h.x, h.y, h.z]}><sphereGeometry args={[0.15]} /><meshBasicMaterial color="red" depthTest={false} /></mesh><mesh position={p}><sphereGeometry args={[0.25]} /><meshBasicMaterial color="lime" depthTest={false} /></mesh><OmbreChinoise p={[p[0], p[1], MUR_FOND + 0.03]} taille={0.5 * s} ph={t * Math.PI * 2 * 1.6} o={0.82 * o} flou={2 + s} roule={rad(-8)} /></>;
+	return <><mesh position={[p[0], p[1], MUR_FOND + 0.02]} scale={[3.6 * s, 3.0 * s, 1]} material={MAT_FLAQUE_LUMIERE} renderOrder={2}><planeGeometry args={[1, 1]} /></mesh><OmbreChinoise p={[p[0], p[1], MUR_FOND + 0.03]} taille={0.62 * s} ph={t * Math.PI * 2 * 1.6} o={0.85 * o} flou={2 + s} roule={rad(-8)} /></>;
+};
+
+// ---------------------------------------------------------------- fenêtre de la directrice (fin)
+const SET: V3 = [0, 150, 260];
+const DIR_FEN: V3 = [SET[0], SET[1], SET[2] - 1.15];
+const TETE_FEN: V3 = [SET[0], SET[1] + 5.1, SET[2] - 1.15];
+const MAT_FOND = new THREE.MeshStandardMaterial({color: "#1a1318", roughness: 0.95, side: THREE.BackSide});
+const FenetreDirectrice: React.FC<{t: number; expr: Perso4Props["expr"]; souffle?: number}> = ({t, expr, souffle = 0}) => {
+	const pm = matJeu("nuit-pierre", pierre2("bleue", PAL.bleue, "#262836", 6), 6, {relief: 1.1});
+	const allumee = t < T_NOIR, s = lis(souffle);
+	return <>
+		<mesh geometry={murPerce(14, 18, 1.0, [{x: 0, y: 9.3, w: 2.8, h: 2.2, k: 1.5}])} material={pm} position={[SET[0], SET[1] - 6, SET[2]]} />
+		<mesh geometry={boite(3.6, 0.22, 1.5)} material={pm} position={[SET[0], SET[1] + 3.2, SET[2] + 0.15]} />
+		<mesh material={MAT_FOND} position={[SET[0], SET[1] + 4, SET[2] - 4.2]}><boxGeometry args={[9, 9, 7]} /></mesh>
+		<group position={[SET[0] - 0.8, SET[1] + 3.33, SET[2] + 0.1]} rotation={[0, 0.25, 0]}>
+			<mesh geometry={boite(1.15, 0.06, 0.82)} material={matUni("#3a1a12", 0.8)} />
+			{[-1, 1].map((c) => <mesh key={c} geometry={boite(0.54, 0.05, 0.74)} material={matUni("#e2d4ae", 0.9)} position={[c * 0.28, 0.05, 0]} rotation={[0, 0, -c * 0.07]} />)}
+		</group>
+		{allumee ? <Bougie p={[SET[0] + 0.85, SET[1] + 3.31, SET[2] + 0.25]} h={0.42} t={t} g={2} lumiere={10} />
+			: <mesh geometry={boite(0.22, 0.42, 0.22)} material={matUni("#f3ead2", 0.6)} position={[SET[0] + 0.85, SET[1] + 3.52, SET[2] + 0.25]} />}
+		<Perso4 nom="DirF" {...DIRECTRICE4} pos={DIR_FEN} lacet={0} t={t} ampl={0.3} expr={expr} parle={en("directrice", t)} regard={[0.15, -0.22]}
+			a={{...pose("repos", t), cou: [2 + 16 * s, -10 * s, 0], taille: [6 * s, 0, 0]}} />
+	</>;
+};
+
+// ---------------------------------------------------------------- acteurs réutilisés
+const Fil: React.FC<{de: V3; vers: V3}> = ({de, vers}) => {
+	const geo = React.useMemo(() => {
+		const a = new THREE.Vector3(...de), b = new THREE.Vector3(...vers), m = a.clone().lerp(b, 0.5); m.y -= 0.12;
+		return new THREE.TubeGeometry(new THREE.CatmullRomCurve3([a, a.clone().lerp(m, 0.5).add(new THREE.Vector3(0, 0.04, 0)), m, b]), 24, 0.024, 5, false);
+	}, [de[0], de[1], de[2], vers[0], vers[1], vers[2]]);
+	React.useEffect(() => () => geo.dispose(), [geo]);
+	return <mesh geometry={geo} material={MAT_FIL} />;
+};
+const MAT_FIL = new THREE.MeshStandardMaterial({color: "#ffd860", emissive: "#a87a18", roughness: 0.4, metalness: 0.3});
+const MAT_AIGUILLE = new THREE.MeshStandardMaterial({color: "#f4f0fa", emissive: "#3a3020", metalness: 0.85, roughness: 0.18});
+const AIGUILLE: V3 = [0, -0.38, 0.16];
+const Etoffe: React.FC = () => <>
+	<mesh position={[-3.0, 3.42, -3.8]} rotation={[-Math.PI / 2, 0, 0.3]} castShadow receiveShadow><planeGeometry args={[2.6, 1.7, 1, 1]} /><meshStandardMaterial color="#8a1a3a" roughness={0.75} side={THREE.DoubleSide} /></mesh>
+	<mesh position={[-3.6, 3.46, -3.5]} rotation={[-Math.PI / 2, 0, 0.3]}><planeGeometry args={[1.2, 0.12]} /><meshStandardMaterial color="#e2b84a" roughness={0.4} metalness={0.5} side={THREE.DoubleSide} /></mesh>
+</>;
+/** La mère : coud (`coud`), ou fait l'oiseau devant la bougie (de T_MAINS à T_MAINS_BAS) ; `parle` = bouche sur sa voix. */
+const Mere: React.FC<{t: number; coud?: boolean; parle?: boolean}> = ({t, coud = false, parle}) => {
+	const pm = propsMere(t, coud, parle);
+	const couture = coud || t < T_MAINS + 0.05 || t > T_MAINS_BAS + 0.4;
+	const bout = new THREE.Vector3(...AIGUILLE).add(new THREE.Vector3(0, -0.3, 0.17)).applyMatrix4(repereMain4(pm, -1));
+	const leve = !coud && t > T_MAINS + 0.1 && t < T_MAINS_BAS + 0.2;
+	return <>
+		<Perso4 {...pm} expr={parle ? "sourire" : leve ? "sourire" : "calme"} regard={parle ? [0.5, 0.1] : leve ? [-0.3, 0.6] : [0, -0.6]}
+			objetD={couture ? <mesh position={AIGUILLE} rotation={[0.5, 0, 0]} material={MAT_AIGUILLE}><cylinderGeometry args={[0.035, 0.012, 0.95, 6]} /></mesh> : undefined} />
+		{couture && <Fil de={[bout.x, bout.y, bout.z]} vers={[-3.25, 3.44, -3.75]} />}
+		<Etoffe />
+		{!coud && <OiseauMur t={t} />}
+	</>;
+};
+const MereDort: React.FC<{t: number}> = ({t}) => <>
+	<Perso4 nom="Mere" {...MERE4} pos={MERE_C} lacet={10} t={t * 0.4} expr="endormi" ampl={0.25}
+		a={{...pose("assis", t, {sol: false}), brasD: [72, -6, 88, 70], brasG: [72, 6, 88, 70], cou: [30, 8, 14], taille: [22, 0, 0]}} />
+	<mesh position={[-3.0, 3.42, -3.8]} rotation={[-Math.PI / 2, 0, 0.3]} receiveShadow><planeGeometry args={[2.6, 1.7]} /><meshStandardMaterial color="#8a1a3a" roughness={0.75} side={THREE.DoubleSide} /></mesh>
+</>;
+const MiloChaise: React.FC<{t: number; expr: Pi; lacet?: number; regard?: [number, number]}> = ({t, expr, lacet = 90, regard = [0.3, 0]}) => <Perso4 nom="Mi" {...MILO} pos={MILO_CH} lacet={lacet} t={t} expr={expr} ampl={0.5} regard={regard} a={{...pose("assis", t, {sol: false}), cou: [lacet > 100 ? -14 : 0, 0, 0]}} />;
+const T_ETOILE_VIDE = M(24, "lumière");
+const propsMiloVide = (t: number, lacet: number, main?: boolean): Perso4Props => ({nom: "Mi", ...MILO, pos: [0, 0, 0], lacet, t,
+	a: main ? {...pose("repos", t), brasD: [mx(8, 74, lis(k01(t, T_ETOILE_VIDE - 0.4, T_ETOILE_VIDE + 0.1))), -8, mx(0, 62, lis(k01(t, T_ETOILE_VIDE - 0.4, T_ETOILE_VIDE + 0.1))), 16, mx(0, -40, lis(k01(t, T_ETOILE_VIDE - 0.4, T_ETOILE_VIDE + 0.1)))], brasG: [6, 10, 10]} : {...pose("repos", t), brasD: [6, 14, 10], brasG: [6, 14, 10]}});
+const MiloVide: React.FC<{t: number; lacet: number; main?: boolean; expr: Pi; regard?: [number, number]; reflet?: boolean}> = ({t, lacet, main, expr, regard, reflet = true}) => {
+	const p = propsMiloVide(t, lacet, main);
+	return <><Perso4 {...p} expr={expr} regard={regard} />{reflet && <group position={[0, -0.4, 0]} scale={[1, -1, 1]}><Perso4 {...p} expr={expr} regard={regard} /></group>}</>;
+};
+const AnneauxVoix: React.FC<{t: number}> = ({t}) => {
+	const e = en("orbe", t);
+	return <group position={[0, 0.05, 0]} rotation={[-Math.PI / 2, 0, 0]}>{[3.2, 6.5, 10.5, 15].map((r, i) => <mesh key={r}><ringGeometry args={[r - 0.09, r + 0.09, 72]} /><meshBasicMaterial color={new THREE.Color("#b070ff").multiplyScalar(0.4 + 2.6 * e * (1 - i * 0.15))} toneMapped={false} transparent depthWrite={false} /></mesh>)}</group>;
+};
+/** Sol du vide qui luit (violet, dégradé radial) : l'ombre de Milo s'y découpe. */
+const SolLueur: React.FC = () => {
+	const tex = React.useMemo(() => {const c = document.createElement("canvas"); c.width = c.height = 256; const g = c.getContext("2d")!; const r = g.createRadialGradient(128, 128, 0, 128, 128, 128); r.addColorStop(0, "#5a2aa8"); r.addColorStop(0.55, "#2a1260"); r.addColorStop(1, "rgba(10,4,30,0)"); g.fillStyle = r; g.fillRect(0, 0, 256, 256); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;}, []);
+	return <mesh position={[0, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[34, 48]} /><meshBasicMaterial map={tex} transparent toneMapped={false} depthWrite={false} /></mesh>;
+};
+/** Milo sur le toit (v5 : face à +z, la ville derrière lui) ; `etoile` = taille de l'étoile ; `poitrine` = main devant la poitrine. */
+const T_MAIN_TOIT = M(26, "ouvert") - 0.1;
+const angTerrasse = (t: number, poitrine: boolean, haut: boolean): Angles4 => {
+	const devant: Angles4 = {...pose("repos", t), brasD: [46, -16, 70, 18, -36], brasG: [6, 6, 10], cou: [10, 0, 0]};
+	const leve: Angles4 = {...pose("repos", t), brasD: [96, -6, 30, 10, -40], brasG: [8, 8, 12], cou: [-6, 0, 0]};
+	if (poitrine) return enchainer([{t: 0, pose: {...pose("repos", t), brasD: [20, -10, 40, 18, 0]}}, {t: T_MAIN_TOIT, pose: devant, raideur: 150}], t);
+	return haut ? leve : enchainer([{t: 0, pose: "repos"}, {t: T_MAIN_TOIT, pose: devant, raideur: 150}], t);
+};
+const propsTerrasse = (t: number, poitrine = false, haut = false): Perso4Props => ({nom: "Mi", ...MILO, pos: MILO_TER, lacet: LACET_TER, t, ampl: 0.4, a: angTerrasse(t, poitrine, haut)});
+const MiloTerrasse: React.FC<{t: number; poitrine?: boolean; haut?: boolean; etoile?: number; expr?: Pi}> = ({t, poitrine = false, haut = false, etoile = 0.5, expr = "determine"}) => {
+	const p = propsTerrasse(t, poitrine, haut);
+	const pm = paume(p, poitrine ? 0.75 : 0.5, poitrine ? 0.25 : 0.1);
+	return <><Perso4 {...p} expr={expr} regard={poitrine ? [0, -0.5] : [0, 0]} />{etoile > 0 && t > T_MAIN_TOIT + 0.1 && <Lumiere5 p={pm} age={t - T_MAIN_TOIT - 0.1} dur={40} forme="etoile" s={etoile} lumiere={poitrine ? 60 : 40} />}</>;
+};
+/** Petite lanterne de rue (allumeur) : `on` 0…1. */
+const LanterneRue: React.FC<{p: V3; on: number; t: number}> = ({p, on, t}) => (
+	<group position={p}>
+		<mesh position={[0, 3.4, 0]} castShadow><cylinderGeometry args={[0.13, 0.16, 6.8, 8]} /><meshStandardMaterial color="#1e1b22" metalness={0.7} roughness={0.5} /></mesh>
+		<mesh position={[0, 7.2, 0]}><sphereGeometry args={[0.5, 16, 12]} /><meshStandardMaterial color="#3a3440" emissive="#ffc070" emissiveIntensity={3.2 * on * (1 + 0.04 * Math.sin(t * 9))} roughness={0.4} toneMapped={false} /></mesh>
+		{on > 0.02 && <pointLight position={[0, 7.2, 0]} color="#ffc070" intensity={45 * on} distance={16} decay={1.5} />}
+	</group>
+);
+
+// ---------------------------------------------------------------- plans
+const S = "salle" as const, CH = "chaumiere" as const, TE = "terrasse" as const, VI = "vide" as const, CO = "cour" as const;
+const ecart = (zc: number) => (x: number, z: number) => Math.abs(x) < 9.5 ? lis(1 - cl((Math.abs(z - zc) - 1) / 3.5, 0, 1)) : 0;
+const T_COME_MARCHE = L(11, 0);
+const zCome = (t: number) => mx(3, -9.5, lis(k01(t, T_COME_MARCHE - 0.3, M(11, "Sa"))));
+const T_FEU_COME = M(11, "Sa") + 0.04;
+const T_DEBOUT = L(12, 0) + 0.05;
+const T_RIRE = L(21, 0);
+
+const PLANS: Plan[] = [
+	// ======================================== A. les pouvoirs (0-13 s) : un plan par couleur, déjà lancé
+	// 1 : la main d'un élève qui se pose sur l'orbe (le geste est en cours à la 1re image)
+	{n: "1", t: 0, lieu: S, vue: {de: [-7.0, 4.5, -27.8], vers: [-0.9, 4.3, -20.6], a: [-5.6, 4.6, -26.0], aVers: [-0.9, 4.3, -20.6], fov: 36, flou: 3}, sujet: TETE_T, rayon: 2.6, ecl: {forcePerso: 1.6, etal: {expo: 1.12}},
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_FEU} t={t} l={lis(k01(t, -0.45, 0.85))} nom="E1" /><Rebond /><RebondFace p={[-4.0, 5.6, -24.0]} /></>},
+	// 2 : la salle entière, grue qui recule et monte (« l'orbe de l'académie »)
+	{n: "2", t: M(0, "l'orbe") - 0.25, lieu: S, vue: {de: [0, 8.5, -8], vers: [0, 6, -40], a: [0, 17, 24], aVers: [0, 8, -40], fov: 56, flou: 0}, sujet: null,
+		jeu: ({t}) => <><Allee t={t} expr="sourire" /><Toucheur tenue={ELEVE_FEU} t={t} l={1} nom="E1" /><Gardes t={t} /><Directrice t={t} /></>},
+	// 3 : l'orbe s'allume en rouge, vue de derrière : visage de l'élève derrière le verre
+	{n: "3", t: L(1, 0), lieu: S, vue: {de: [2.6, 6.2, -35.0], vers: [-0.6, 4.0, -21], a: [2.0, 5.4, -32.6], aVers: [-0.6, 4.2, -21], fov: 42, flou: 0}, sujet: TETE_T, rayon: 2.8, chocs: [T_ALLUME], ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <Toucheur tenue={ELEVE_FEU} t={t} l={1} nom="E1" expr={[[0, "determine"], [T_ALLUME + 0.04, "surpris"]]} incline={[t > T_ALLUME ? -6 * sp(t, T_ALLUME) : 0, 0]} />},
+	// 4 : son visage, rouge, qui passe de la surprise à la joie (« décide de toute ta vie »)
+	{n: "4", t: M(1, "décide"), lieu: S, vue: gros([TOUCHE[0], 4.75, TOUCHE[2]], 214, 10, {flou: 3, pas: 1.6, fov: 34, tourne: -10}), sujet: TETE_T, rayon: 2.6,
+		jeu: ({t}) => <Toucheur tenue={ELEVE_FEU} t={t} l={1} nom="E1" expr={[[0, "surpris"], [M(1, "toute"), "joie"]]} incline={[-6, 0]} />},
+	{n: "5", t: M(2, "Rouge") - 0.06, lieu: S, vue: {de: [9.6, 1.2, -25.2], vers: [-1.4, 6.2, -20.2], a: [8.4, 0.9, -23.8], aVers: [-1.4, 8.0, -20.2], fov: 58, flou: 1}, sujet: TETE_T, rayon: 3, chocs: [M(2, "Rouge")],
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_FEU} t={t} l={1} nom="E1" expr="joie" incline={[-8, 0]} /><Feu5 p={[0, 5.0, -22]} age={t - M(2, "Rouge") + 0.12} dur={1.4} forme="colonne" s={0.75} lumiere={110} /><Etincelles5 p={[0, 7, -22]} age={t - M(2, "Rouge") + 0.06} n={22} /></>},
+	{n: "6", t: M(2, "Bleu") - 0.06, lieu: S, vue: {de: [-9.8, 4.6, -26.4], vers: [-0.2, 5.6, -20.0], a: [-8.4, 5.2, -24.8], aVers: [-0.2, 6.6, -20.0], fov: 50, flou: 1}, sujet: TETE_T, rayon: 3,
+		jeu: ({t}) => <><Toucheur tenue={ELEVE_EAU} t={t} l={1} nom="E2" expr={[[0, "surpris"], [M(2, "l'eau"), "joie"]]} incline={[-6, 0]} /><Eau5 p={[0, 5.0, -22]} age={t - M(2, "Bleu") + 0.12} dur={1.4} forme="colonne" s={0.8} /></>},
+	{n: "7", t: M(2, "Vert") - 0.06, lieu: S, vue: {de: [2.4, 6.6, -36.5], vers: [-0.4, 3.4, -21.5], a: [1.9, 6.0, -34.4], aVers: [-0.4, 3.8, -21.5], fov: 46, flou: 0}, sujet: TETE_T, rayon: 3, chocs: [M(2, "Vert"), M(2, "terre")], ecl: {forcePerso: 1.3},
+		jeu: ({t}) => {const t0 = M(2, "Vert") - 0.08; return <><Toucheur tenue={ELEVE_TERRE} t={t} l={1} nom="E3" expr={[[0, "surpris"], [M(2, "terre"), "joie"]]} /><Terre5 p={[0.9, 0, -27.6]} age={t - t0} dur={1.4} taille={1.25} n={7} /><Poussiere5 p={[0.9, 0, -27.6]} age={t - t0 - 0.04} rayon={2.6} n={8} taille={0.6} c="#a89478" /><Eclats5 p={[0.9, 0.6, -27.6]} age={t - t0 - 0.02} n={12} vitesse={8} taille={0.3} seed={3} mat={ROC} /></>;}},
+	{n: "8", t: M(2, "Violet") - 0.06, lieu: S, vue: gros([TOUCHE[0], 4.75, TOUCHE[2]], 214, 10, {flou: 3, pas: 1.8, fov: 34, tourne: 12}), sujet: [TOUCHE[0], 4.7, TOUCHE[2]], rayon: 2.6, chocs: [M(2, "foudre")],
+		jeu: ({t}) => <><Toucheur tenue={ZEPHINE} t={t} l={1} nom="Ze" expr="malice" incline={[-5, 0]} /><Foudre5 p={[0, 5.1, -22]} age={t - M(2, "Violet") + 0.1} dur={1.0} forme="eclair" h={11} lumiere={180} /></>},
+	// 9 : « Et blanc, la lumière » : l'orbe blanchit, un élève quelconque, blasé, ouvre la main : une petite lueur, sans plus
+	{n: "9", t: L(3, 0) - 0.02, lieu: S, vue: gros([TOUCHE[0], 4.1, TOUCHE[2]], 188, 10.5, {flou: 4, pas: 1.2, fov: 36, tourne: -8, dy: 0.6}), sujet: [TOUCHE[0], 4.6, TOUCHE[2]], rayon: 2.6, ecl: {forcePerso: 1.3},
+		jeu: ({t}) => {
+			const tm = M(3, "lumière") - 0.25;
+			const a = enchainer([{t: -1, pose: mainOrbe(1)}, {t: tm, pose: {...pose("repos", t), brasD: [44, -34, 74, 18, -36], cou: [8, 0, 6]}, raideur: 120}], t);
+			const p: Perso4Props = {nom: "El", ...ELEVE_LUMIERE, pos: TOUCHE, lacet: 180, t, ampl: 0.3, a};
+			return <><Perso4 {...p} expr={[[0, "calme"], [M(3, "comme"), "vide"]]} regard={[0.6, -0.2]} />{t > tm + 0.3 && <Lumiere5 p={paume(p, 0.7, 0.2)} age={t - tm - 0.3} dur={6} forme="etoile" s={0.24} lumiere={16} />}<RebondFace p={[-3.4, 5.2, -24.0]} /></>;
+		}},
+	// 10 : « comme presque tout le monde » : dans la cour, le soir, un allumeur allume une lanterne d'une pichenette de lumière, en bâillant
+	{n: "10", t: M(3, "comme") - 0.04, lieu: CO, vue: {de: [12.0, 5.0, 4.4], vers: [2.0, 5.8, 4.6], a: [10.8, 5.4, 4.0], aVers: [2.2, 6.2, 4.4], fov: 40, flou: 3}, sujet: [1.0, 4.7, 5.6], rayon: 3,
+		jeu: ({t}) => {
+			const t0 = M(3, "comme") - 0.2, tA = M(3, "tout");
+			const a = enchainer([{t: -1, pose: "repos"}, {t: t0, pose: {...pose("repos", t), brasD: [150, -6, 20, 0, -30], cou: [-14, 10, 0]}, raideur: 140}], t);
+			const pA: Perso4Props = {nom: "Al", ...ALLUMEUR, pos: [1.0, 0, 5.6], lacet: 125, t, ampl: 0.3, a};
+			const doigt = paume(pA, 0.2, -0.3), lamp: V3 = [3.2, 7.2, 4.0], k = lis(k01(t, t0 + 0.25, tA));
+			const p: V3 = [mx(doigt[0], lamp[0], k), mx(doigt[1], lamp[1], k) + Math.sin(k * Math.PI) * 0.6, mx(doigt[2], lamp[2], k)];
+			return <>
+				<Perso4 {...pA} expr={[[0, "calme"], [tA, "endormi"]]} />
+				<LanterneRue p={[3.2, 0, 4.0]} on={lis(k01(t, tA - 0.05, tA + 0.2))} t={t} />
+				{t > t0 + 0.2 && t < tA + 0.1 && <Lumiere5 p={p} age={t - t0 - 0.2} dur={2} forme="etoile" s={0.13} lumiere={10} />}
+				<Perso4 nom="Pa" {...PASSANT} pos={[-3.4, 0, -2]} lacet={150} t={t} ampl={0.4} expr="calme" a={{...pose("marcher", t, {vitesse: 0.7, force: 0.7}), brasD: [40, -14, 70, 18, -36]}} />
+				<Lumiere5 p={[-3.0, 3.6, -1.2]} age={2} dur={10} forme="etoile" s={0.11} lumiere={8} />
+			</>;
+		}},
+	// 11 : « Et si rien ne s'allume… » : le villageois, main sur l'orbe grise ; rien
+	{n: "11", t: L(4, 0), lieu: S, vue: {de: [-9.2, 5.0, -30.8], vers: [-0.7, 4.4, -20.8], a: [-8.0, 4.8, -29.0], aVers: [-0.9, 4.6, -20.6], fov: 40, flou: 2}, sujet: TETE_T, rayon: 2.8, ecl: {forcePerso: 1.4},
+		jeu: ({t}) => <><Toucheur tenue={VILLAGEOIS} t={t} l={1} nom="Vi" expr={[[0, "determine"], [M(4, "s'allume"), "malheureux"]]} extra={{cou: [mx(0, 14, k01(t, M(4, "s'allume"), M(4, "tu"))), 0, 0]}} /><Rebond /><RebondFace p={[-4.0, 5.6, -24.0]} /></>},
+	// 12 : les gardes l'emmènent ; il se retourne vers la salle ; la porte ouverte sur le jour
+	{n: "12", t: M(4, "tu"), lieu: S, vue: {de: [-3.4, 5.0, 11.5], vers: [0.4, 5.2, 24.0], a: [-3.0, 5.0, 14.2], aVers: [0.4, 5.2, 26.0], fov: 40, flou: 3}, sujet: [0, 4.7, 23], rayon: 2.6, ecl: {forcePerso: 1.5},
+		jeu: ({t, d}) => {const z = mx(22, 25.5, d / 1.0); return <>
+			<Perso4 nom="Vi" {...VILLAGEOIS} pos={[0, 0, z]} lacet={-12} t={t} expr="malheureux" regard={[-0.6, -0.1]} a={{...pose("marcher", t, {vitesse: 0.8, force: 0.6}), cou: [10, -48, 0], taille: [4, 0, -12]}} />
+			{[-1, 1].map((c) => <Perso4 key={c} nom={"Gd" + c} {...(c < 0 ? GARDE4_A : GARDE4_B)} pos={[c * 2.3, 0, z - 0.2]} lacet={0} t={t} expr="neutre" a={combiner(pose("marcher", t, {vitesse: 0.8, phase: 0.3, force: 0.6}), c > 0 ? {brasD: [34, -42, 34]} : {brasG: [34, -42, 34]}, [c > 0 ? "brasD" : "brasG"])} />)}
+		</>;}},
+	// 13 : « Pour toujours » : il passe le seuil, les vantaux se referment, noir
+	{n: "13", t: M(4, "Pour") - 0.1, lieu: S, vue: {de: [1.4, 4.6, 22.5], vers: [0, 5.6, 40], a: [1.0, 4.7, 26.0], aVers: [0, 5.6, 40], fov: 44, flou: 0}, sujet: null,
+		jeu: ({t}) => {const z = mx(36.5, 42.5, k01(t, M(4, "Pour") - 0.1, L(5, 0))); return <>
+			<Perso4 nom="Vi" {...VILLAGEOIS} pos={[0, 0, z]} lacet={0} t={t} expr="triste" a={{...pose("marcher", t, {vitesse: 0.7, force: 0.6}), cou: [18, 0, 0]}} />
+			{[-1, 1].map((c) => <Perso4 key={c} nom={"Gd" + c} {...(c < 0 ? GARDE4_A : GARDE4_B)} pos={[c * 6.8, 0, 35.5]} lacet={c * 30} t={t} expr="neutre" ampl={0.3} a={pose("repos", t)} />)}</>;}},
+	// ======================================== B. la chaumière (13-22,6 s)
+	{n: "14", t: L(5, 0), lieu: CH, vue: gros([MILO_CH[0], MILO_CH[1] + 4.7, MILO_CH[2]], 45, 10, {flou: 5, pas: 1.8}), sujet: [MILO_CH[0], MILO_CH[1] + 4.7, MILO_CH[2]], rayon: 2.4, ecl: {etal: {expo: 1.1}},
+		jeu: ({t}) => <><Mere t={t} coud /><MiloChaise t={t} expr={[[0, "calme"], [M(5, "Milo"), "sourire"]]} /></>},
+	{n: "15", t: M(5, "Ma"), lieu: CH, vue: {de: [5.6, 6.6, 4.2], vers: [-3.6, 3.8, -3.8], a: [4.2, 6.1, 2.8], aVers: [-3.6, 3.9, -4.0], fov: 54, flou: 0}, sujet: [-2.8, 5.0, -5.6], rayon: 4,
+		jeu: ({t}) => <><Mere t={t} coud /><MiloChaise t={t} expr="calme" /></>},
+	{n: "16", t: M(5, "la", 0, 0) - 0.05, lieu: CH, vue: {de: [3.0, 5.3, 0.9], vers: [-2.95, 4.0, -4.4], a: [2.5, 5.1, 0.2], aVers: [-2.95, 4.0, -4.4], fov: 40, flou: 6}, sujet: [-2.8, 3.75, -4.4], rayon: 2.0, ecl: {forcePerso: 0.45, etal: {expo: 0.85}}, st: 1500,
+		jeu: ({t}) => <><Mere t={t} coud /><MiloChaise t={t} expr="calme" /></>},
+	// 17 : « Son seul pouvoir » : elle pose l'aiguille et lève les mains devant la bougie (geste lancé à la 1re image)
+	{n: "17", t: L(6, 0), lieu: CH, vue: gros([-3.4, 5.2, -6.0], -28, 11, {flou: 4, pas: 1.6, dy: 0.5, fov: 40}), sujet: [MERE_C[0], 5.0, MERE_C[2]], rayon: 2.6, ecl: {forcePerso: 0.7, etal: {expo: 1.0}},
+		jeu: ({t}) => <><Mere t={t} /><MiloChaise t={t} expr="calme" /></>},
+	// 18 : l'oiseau bat des ailes sur le mur, au-dessus d'elle ; Milo le regarde en souriant
+	{n: "18", t: M(6, "faire") - 0.04, lieu: CH, vue: {de: [3.4, 6.4, 4.6], vers: [-5.4, 5.4, -6.2], a: [2.6, 6.8, 3.6], aVers: [-5.6, 5.6, -6.2], fov: 52, flou: 0}, sujet: [-2.8, 5.2, -6.0], rayon: 4, ecl: {forcePerso: 0.8, etal: {expo: 1.0}},
+		jeu: ({t}) => <><Mere t={t} /><MiloChaise t={t} lacet={140} regard={[0.2, 0.7]} expr={[[0, "surpris"], [M(6, "ombres"), "joie"]]} /></>},
+	{n: "19", t: L(7, 0), lieu: CH, vue: gros([MERE_C[0], 5.0, MERE_C[2]], 48, 11, {flou: 5, pas: 1.2, dy: 0.2}), sujet: [MERE_C[0], 5.0, MERE_C[2]], rayon: 2.4, ecl: {forcePerso: 0.7, etal: {expo: 1.0}},
+		jeu: ({t}) => <><Mere t={t} parle /><MiloChaise t={t} expr="sourire" /></>},
+	{n: "20", t: M(7, "Tu") - 0.1, lieu: CH, vue: gros([MILO_CH[0], MILO_CH[1] + 4.7, MILO_CH[2]], 60, 9.5, {flou: 5, pas: 1.4}), sujet: [MILO_CH[0], MILO_CH[1] + 4.7, MILO_CH[2]], rayon: 2.4, ecl: {etal: {expo: 1.1}},
+		jeu: ({t}) => <><Mere t={t} coud parle /><MiloChaise t={t} expr={[[0, "sourire"], [M(7, "verras"), "joie"]]} /></>},
+	// ======================================== C. la cérémonie (22,6-34,5 s)
+	{n: "21", t: L(8, 0), lieu: S, vue: {de: [0, 22, 26], vers: [0, 6, -30], a: [0, 10, -2], aVers: [0, 6, -40], fov: 54, flou: 0}, sujet: null,
+		jeu: ({t}) => <><Allee t={t} expr="sourire" /><MiloFile t={t} /><Gardes t={t} /><Directrice t={t} /></>},
+	{n: "22", t: M(8, "toute"), lieu: S, vue: {de: [-6.0, 7.6, 3.5], vers: [-23.5, 7.0, -0.5], a: [-7.4, 7.9, 0.2], aVers: [-23.5, 7.2, -3.2], fov: 42, flou: 0}, sujet: [-21.5, 6.3, -1], rayon: 8, ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><Tribune t={t} mode="calme" /><PremierRang t={t} t0={-5} places={PR_18} /></>},
+	{n: "23", t: L(9, 0), lieu: S, vue: {de: [5.2, 1.4, -8.4], vers: [-0.6, 11, -40], a: [4.8, 1.3, -10.2], aVers: [-0.6, 13.5, -40], fov: 60, flou: 0}, sujet: TETE_T, rayon: 3,
+		jeu: ({t}) => <><Toucheur tenue={NAIA} t={t} l={1} nom="Na" expr="calme" incline={[-6, 0]} /><Eau5 p={[0, 4.9, -22.6]} age={t - L(9, 0) + 0.15} dur={1.9} forme="colonne" s={2.0} lumiere={110} /><Gardes t={t} /></>},
+	// 24 : la vague monte jusqu'aux vitraux : contre-plongée qui suit le sommet
+	{n: "24", t: M(9, "vague"), lieu: S, vue: {de: [9.0, 3.0, -9.0], vers: [0, 12, -22.6], a: [8.0, 2.6, -10.5], aVers: [0, 22, -22.6], fov: 62, flou: 0}, sujet: null, chocs: [M(9, "vitraux")],
+		jeu: ({t}) => <><Toucheur tenue={NAIA} t={t} l={1} nom="Na" expr="joie" incline={[-8, 0]} /><Eau5 p={[0, 4.9, -22.6]} age={t - L(9, 0) + 0.15} dur={2.5} forme="colonne" s={2.0} lumiere={110} /><Etincelles5 p={[0, 18, -22.6]} age={t - M(9, "vitraux")} n={26} c="#bfe4ff" vitesse={10} /></>},
+	{n: "25", t: L(10, 0), lieu: S, vue: {de: [-6.8, 2.0, -35.0], vers: [-1.2, 4.6, -19.6], a: [-6.0, 1.7, -33.4], aVers: [-1.2, 4.9, -19.6], fov: 46, flou: 0}, sujet: [TOUCHE[0], 4.8, TOUCHE[2]], rayon: 3, chocs: [M(10, "fendu")], ecl: {forcePerso: 1.3},
+		jeu: ({t}) => {const t0 = M(10, "fendu") - 0.12; return <><Toucheur tenue={BASTIEN} t={t} l={1} nom="Ba" expr="determine" extra={{brasG: [20, 10, 40]}} /><Terre5 p={[-3.2, 0, -27.6]} age={t - t0} dur={1.4} taille={1.5} n={7} lumiere={70} seed={5} /><Poussiere5 p={[-3.2, 0, -27.6]} age={t - t0 - 0.04} rayon={2.4} n={7} taille={0.42} seed={6} c="#a89478" /><Eclats5 p={[-3.2, 0.6, -27.6]} age={t - t0 - 0.02} n={14} vitesse={9} taille={0.32} seed={8} mat={ROC} /></>;}},
+	// 26 : réaction : trois élèves du premier rang reculent, éclats de pierre devant eux
+	{n: "26", t: M(10, "sol") - 0.06, lieu: S, vue: gros([5.6, 4.6, -12.2], -100, 11, {flou: 3, pas: -1.2, fov: 38}), sujet: [5.6, 4.7, -12.2], rayon: 3.4, chocs: [M(10, "sol")], ecl: {forcePerso: 1.4},
+		jeu: ({t}) => {const r = sp(t, M(10, "sol") - 0.1, 220); return <>
+			{[[5.0, -12.6, -70], [6.6, -10.4, -80], [6.2, -14.6, -60]].map(([x, z, l0], i) => <Perso4 key={i} nom={"R" + i} {...fig(70 + i)} pos={[x, 0, z]} lacet={l0} t={t + i} ampl={0.3} expr={(["choque", "peur", "surpris"] as Pi[])[i]}
+				a={poser({...pose("repos", t), racine: [0, -12 * r, 0], brasD: [70 * r, 10, 90 * r, 20, 0], brasG: [60 * r, 14, 100 * r, 20, 0], cou: [-10 * r, 0, 0]})} />)}
+			<Eclats5 p={[0.5, 1.5, -13]} age={t - M(10, "sol") + 0.2} n={16} vitesse={11} taille={0.3} seed={12} mat={ROC} />
+		</>;}},
+	{n: "27", t: L(11, 0), lieu: S, vue: {de: [1.4, 4.7, -9.6], vers: [0, 4.5, 3], a: [1.2, 4.7, -15.0], aVers: [0, 4.5, -3.5], fov: 40, flou: 2}, sujet: null,
+		jeu: ({t}) => {const z = zCome(t); return <><Perso4 nom="Come" {...COME} pos={[-1.2, 0, z]} lacet={180} t={t} expr="moqueur" a={pose("marcher", t, {vitesse: 1.15})} /><Allee t={t} ecarte={ecart(z)} expr="surpris" /></>;}},
+	// 28 : « le fils du gouverneur » : gros plan de Côme qui avance, caméra qui recule devant lui
+	{n: "28", t: M(11, "le", 0, 0) - 0.04, lieu: S, vue: gros([-1.2, 4.75, -6.6], 180, 8.5, {flou: 5, pas: -1.6, fov: 34}), sujet: [-1.2, 4.7, -6.6], rayon: 2.4, ecl: {forcePerso: 1.4},
+		jeu: ({t}) => <Perso4 nom="Come" {...COME} pos={[-1.2, 0, zCome(t)]} lacet={180} t={t} expr={[[0, "moqueur"], [M(11, "gouverneur"), "mepris"]]} a={pose("marcher", t, {vitesse: 1.15})} />},
+	// 29 : la main de Côme, la flamme jaillit (contre-plongée basse)
+	{n: "29", t: M(11, "Sa") - 0.04, lieu: S, vue: {de: [3.0, 0.9, -6.0], vers: [-0.6, 9, -22], a: [2.8, 0.9, -7.0], aVers: [-0.6, 11, -22], fov: 66, flou: 0}, sujet: [TOUCHE[0], 4.7, TOUCHE[2]], rayon: 3, chocs: [T_FEU_COME],
+		jeu: ({t}) => <><Toucheur tenue={COME} t={t} l={1} nom="Come" expr="joie" incline={[-8, 0]} /><Feu5 p={[0, 4.9, -23.5]} age={t - T_FEU_COME} dur={3.0} forme="colonne" s={2.4} lumiere={140} /><Anneau5 p={[0, 0, -22]} age={t - T_FEU_COME} rayon={16} c="#fff0c0" /></>},
+	// 30 : la flamme lèche le plafond : la caméra monte avec elle jusqu'aux poutres
+	{n: "30", t: M(11, "léché") - 0.04, lieu: S, vue: {de: [7.0, 6, -9.5], vers: [0, 12, -23], a: [6.4, 9, -10.0], aVers: [0, 24, -23], fov: 64, flou: 0}, sujet: null, chocs: [M(11, "plafond")],
+		jeu: ({t}) => <><Toucheur tenue={COME} t={t} l={1} nom="Come" expr="joie" incline={[-8, 0]} /><Feu5 p={[0, 4.9, -23.5]} age={t - T_FEU_COME} dur={3.0} forme="colonne" s={2.4} lumiere={140} /><Etincelles5 p={[0, 24, -23]} age={t - M(11, "plafond") + 0.1} n={40} vitesse={14} /></>},
+	{n: "31", t: L(12, 0), lieu: S, vue: {de: [-6.0, 7.6, 1.5], vers: [-23.5, 7.0, -2.5], a: [-7.4, 8.0, 0.2], aVers: [-23.5, 7.4, -3.4], fov: 42, flou: 0}, sujet: [-21.5, 6.3, -1], rayon: 8, ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><Tribune t={t} t0={T_DEBOUT - 0.15} mode="leve" /><PremierRang t={t} t0={T_DEBOUT - 0.1} places={PR_18} /><Feu5 p={[0, 4.9, -23.5]} age={t - T_FEU_COME} dur={3.0} forme="colonne" s={2.4} lumiere={140} /></>},
+	{n: "32", t: M(12, "d'un") - 0.04, lieu: S, vue: gros([-16.9, 4.9, -1.0], 88, 10, {flou: 4, pas: 1.4, fov: 40}), sujet: [-16.9, 4.9, -1.0], rayon: 3, ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><Tribune t={t} t0={T_DEBOUT - 0.15} mode="leve" /><PremierRang t={t} t0={T_DEBOUT - 0.1} places={PR_18} /></>},
+	// 33 : « Dépêche-toi, le paysan » : Côme revient, bouscule Milo
+	{n: "33", t: L(13, 0) - 0.04, lieu: S, vue: {de: [10.5, 5.2, -21.5], vers: [1.4, 4.2, -11.2], a: [9.4, 5.2, -20.6], aVers: [1.4, 4.2, -10.6], fov: 44, flou: 1}, sujet: [1.4, 4.7, -11.5], rayon: 4,
+		jeu: ({t}) => {const t0 = L(13, 0) - 0.3, z = mx(-17.5, -6.5, lis(k01(t, t0, t0 + 1.35))), s = lev(t, M(13, "le") - 0.1, 200), s1 = Math.min(1, s);
+			return <>
+				<Perso4 nom="Mi" {...MILO} pos={[MILO_FILE[0] + 0.9 * s1, 0, MILO_FILE[2] + 0.3 * s]} lacet={180 - 22 * s} t={t} expr={s > 0.1 ? "surpris" : "determine"} a={{...pose("repos", t), racine: [0, 0, -10 * s], taille: [-4 * s, -6 * s, 0], brasD: [s * 26, 18 * s, 20], brasG: [s * 34, 14, 20], jambeD: [-14 * s, 10 * s], jambeG: [8 * s, 4]}} />
+				<Perso4 nom="Come" {...COME} pos={[0.4, 0, z]} lacet={-8} t={t} expr="moqueur" parle={en("come", t)} a={combiner(pose("marcher", t), {brasG: [s > 0.1 ? 26 : 10, 12, 30]}, ["brasG"])} /></>;}},
+	{n: "34", t: M(13, "On") - 0.1, lieu: S, vue: gros([0.4, 4.75, -6.5], 150, 10, {flou: 5, pas: 1.4}), sujet: [0.4, 4.7, -6.5], rayon: 2.5,
+		jeu: ({t}) => {const t0 = M(13, "On") - 0.1; return <><Perso4 nom="Come" {...COME} pos={[0.4, 0, -6.5]} lacet={mx(60, 196, lis(k01(t, t0 - 0.1, t0 + 0.25)))} t={t} expr={[[0, "moqueur"], [M(13, "faim"), "mepris"]]} parle={en("come", t)} a={pose("brasCroises", t)} /><Allee t={t} /></>;}},
+	// ======================================== D. rien (34,5-38,9 s)
+	{n: "35", t: L(14, 0), lieu: S, vue: {de: [-9.8, 5.0, -24.2], vers: [-0.9, 4.4, -20.5], a: [-9.0, 4.95, -23.7], aVers: [-0.9, 4.4, -20.5], fov: 34, flou: 7}, sujet: [-0.7, 4.4, -20.6], rayon: 2.4, ecl: {forcePerso: 1.2},
+		jeu: ({t}) => <><Toucheur tenue={MILO} t={t} l={lis(k01(t, L(14, 0) - 0.25, M(14, "main")))} nom="Mi" expr="determine" /><Rebond /><RebondFace p={[-4.5, 5.8, -23.5]} /></>},
+	{n: "36", t: L(15, 0), lieu: S, vue: {de: [-2.4, 3.4, -27.8], vers: [-1.5, 4.7, -18.9], a: [-2.1, 3.5, -26.8], aVers: [-1.5, 4.7, -18.9], fov: 34, flou: 6}, sujet: TETE_T, rayon: 2.4, ecl: {forcePerso: 1.2},
+		jeu: ({t}) => <><Toucheur tenue={MILO} t={t} l={1} nom="Mi" expr={[[0, "determine"], [M(15, "fermé"), "fermes"]]} extra={{cou: [mx(2, 6, k01(t, L(15, 0), L(15, 1))), 0, 0]}} /><RebondFace p={[-3.0, 4.2, -24.5]} /></>},
+	{n: "37", t: M(15, "J'ai", 0, 1) - 0.06, lieu: S, vue: {de: [0, 21, 18], vers: [0, 1.5, -22], a: [0, 23, 24], aVers: [0, 1.5, -22], fov: 42, flou: 0}, sujet: null, ecl: {force: 0.8},
+		jeu: ({t}) => <><Toucheur tenue={MILO} t={t} l={1} nom="Mi" expr="fermes" extra={{cou: [16, 0, 0]}} /><Allee t={t} vers={TETE_T} /><Gardes t={t} /><Directrice t={t} /></>},
+	// 38 : « Rien. » : l'orbe, grise, ne fait rien
+	{n: "38", t: L(16, 0) - 0.06, lieu: S, vue: {de: [2.55, 5.15, -7.3], vers: [0, 3.15, -22], a: [1.9, 4.9, -10.2], aVers: [0, 3.35, -22], fov: 34, flou: 4}, sujet: ORBE, rayon: 2, ecl: {force: 0.85},
+		jeu: ({t}) => <Toucheur tenue={MILO} t={t} l={1} nom="Mi" expr="fermes" />},
+	// 39 : « Pas même la lumière. » : il rouvre les yeux, le visage tombe
+	{n: "39", t: M(16, "Pas"), lieu: S, vue: gros(TETE_T, 222, 9, {flou: 4, pas: 1.6, fov: 34}), sujet: TETE_T, rayon: 2.4, ecl: {forcePerso: 1.2},
+		jeu: ({t}) => <><Toucheur tenue={MILO} t={t} l={1} nom="Mi" expr={[[0, "fermes"], [M(16, "même"), "choque"], [M(16, "lumière") + 0.2, "malheureux"]]} /><RebondFace p={[-4.5, 5.4, -23.5]} /></>},
+	{n: "40", t: L(17, 0) - 0.04, lieu: S, vue: {de: [2.6, 2.4, -36.6], vers: [0, 6.5, -45.5], a: [2.1, 2.2, -37.8], aVers: [0, 6.6, -45.5], fov: 40, flou: 3}, sujet: TETE_DIR, rayon: 2.8,
+		ecl: {cle: {c: "#c8d8ff", i: 2.6}, cleAuto: false, contre: {c: "#9ab8ff", i: 2.6}, etal: {ombres: ["#1a2a7a", 0.05], sat: 0.25}},
+		jeu: ({t}) => <><Directrice t={t} parle /><Gardes t={t} /></>},
+	// 41 : « Sortez-le. » : elle tend le bras vers la porte ; caméra à 65° du geste (visage libre)
+	{n: "41", t: T_SORTEZ - 0.08, lieu: S, vue: gros(TETE_DIR, 64, 10, {flou: 4, pas: 1.6, fov: 34, dy: -0.6}), sujet: TETE_DIR, rayon: 2.6,
+		ecl: {cle: {c: "#c8d8ff", i: 2.6}, cleAuto: false, contre: {c: "#9ab8ff", i: 2.6}, etal: {ombres: ["#1a2a7a", 0.05], sat: 0.25}},
+		jeu: ({t}) => <Directrice t={t} parle pointe />},
+	// ======================================== E. l'expulsion (41,2-47,9 s), mécanique de la référence
+	// 42 : de dos, les deux gardes foncent sur lui depuis l'estrade
+	{n: "42", t: L(18, 0), lieu: S, vue: {de: [3.0, 10.5, -3.0], vers: [-1.2, 3.0, -23], a: [2.4, 9.0, -6.0], aVers: [-1.3, 3.2, -23], fov: 52, flou: 0}, sujet: TETE_T, rayon: 4,
+		jeu: ({t}) => <><Prise t={t} t0={L(18, 0) - 0.3} /><Directrice t={t} /></>},
+	// 43 : la prise, en face : les bras partent en arrière d'un coup, secousse, yeux serrés
+	{n: "43", t: M(18, "m'ont") + 0.02, lieu: S, vue: gros([TETE_T[0], 4.0, TETE_T[2]], 202, 11.5, {flou: 3, pas: 1.8, fov: 38, tourne: 6}), sujet: [TETE_T[0], 4.4, TETE_T[2]], rayon: 3, chocs: [T_PRISE], ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><Prise t={t} t0={L(18, 0) - 0.3} /><RebondFace p={[-4.5, 5.4, -23.5]} /></>},
+	// 44 : Côme pointe et rit
+	{n: "44", t: L(19, 0), lieu: S, vue: gros([4.6, 4.75, -12.4], -85, 11, {flou: 3, pas: 1.4, fov: 36}), sujet: [4.6, 4.7, -12.4], rayon: 2.8, ecl: {forcePerso: 1.6, cleAuto: false, cle: {c: "#ffd0a0", i: 3.6, az: 25, el: 20}, etal: {expo: 1.15}},
+		jeu: ({t}) => <><Perso4 nom="Come" {...COME} pos={[4.6, 0, -12.4]} lacet={-27} t={t} expr={[[0, "moqueur"], [M(19, "brille"), "rire"]]} parle={en("come", t)} a={enchainer([{t: L(19, 0) - 0.5, pose: "repos"}, {t: L(19, 0) - 0.12, pose: "pointer", raideur: 200}], t)} />
+			{[[8.6, -10.2], [9.2, -14.6], [3.4, -8.0], [7.8, -6.2]].map(([x, z], i) => <Perso4 key={i} nom={"F" + i} {...fig(60 + i)} pos={[x, 0, z]} lacet={THREE.MathUtils.radToDeg(Math.atan2(TOUCHE[0] - x, TOUCHE[2] - z))} t={t + i} ampl={0.4} expr={i % 2 ? "rire" : "moqueur"} a={pose("rire", t, {phase: i * 0.2, force: 0.7})} />)}</>},
+	// 45 : la tribune rit
+	{n: "45", t: M(19, "brille") - 0.05, lieu: S, vue: {de: [-5.8, 9.4, -2.6], vers: [-23.5, 7.4, -0.6], a: [-6.4, 9.8, -4.2], aVers: [-23.5, 7.6, -0.2], fov: 44, flou: 0}, sujet: [-21.5, 6.6, -4], rayon: 8, ecl: {forcePerso: 1.3},
+		jeu: ({t}) => <><Tribune t={t} mode="rire" /><PremierRang t={t} rire places={PR_25} /></>},
+	// 46 : traîné dans l'allée : la caméra recule avec eux, devant son visage ; talons qui raclent ; rangs qui rient derrière
+	{n: "46", t: L(20, 0), lieu: S, vue: {de: [1.6, 3.9, zTraine(L(20, 0)) - 8.5], vers: [0, 3.4, zTraine(L(20, 0)) + 2], a: [1.6, 3.9, zTraine(M(20, "l'académie")) - 8.5], aVers: [0, 3.4, zTraine(M(20, "l'académie")) + 2], fov: 46, flou: 2}, sujet: [0, 4.2, -10], rayon: 3.4, ecl: {forcePerso: 1.3}, kf: lineaire,
+		jeu: ({t}) => <><Trainee t={t} /><Allee t={t} rire pointe vers={[0, 0, zTraine(t)]} /></>},
+	// 47 : au ras du sol, devant lui : les talons qui raclent le damier, le trio qui recule vers la porte entre deux haies de rieurs (travelling)
+	{n: "47", t: M(20, "l'académie"), lieu: S, vue: {de: [1.0, 1.2, zTraine(M(20, "l'académie")) - 5.5], vers: [0, 3.0, zTraine(M(20, "l'académie")) + 1], a: [1.0, 1.2, zTraine(M(20, "jeté")) - 5.5], aVers: [0, 3.0, zTraine(M(20, "jeté")) + 1], fov: 60, flou: 0, penche: 5}, sujet: [0, 2.5, 0], rayon: 4, ecl: {forcePerso: 1.2}, kf: lineaire,
+		jeu: ({t}) => <><Trainee t={t} /><Allee t={t} rire pointe vers={[0, 0, zTraine(t)]} /></>},
+	// 48 : dehors, caméra basse sur les pavés mouillés : il est jeté par la porte, fait un tour en l'air et s'écrase vers nous
+	{n: "48", t: M(20, "jeté") - 0.1, lieu: CO, vue: {de: [2.8, 1.3, ZF + 21], vers: [0, 3.2, ZF], a: [3.2, 1.0, ZF + 22.5], aVers: [0, 2.2, ZF + 6], fov: 46, flou: 0, penche: -3}, sujet: [0, 3, ZF + 8], rayon: 6, chocs: [T_SOL],
+		ecl: {etal: {expo: 1.05}},
+		jeu: ({t}) => <><PorteCour t={t} jette /><Jete t={t} /><Averse t={t} /><Gerbe5 p={[ATTERRIT[0], 0, ATTERRIT[2]]} age={t - T_SOL} s={1.1} /></>},
+	// 49 : étendu sous la pluie, vu de derrière sa tête ; au fond la porte se referme sur la lumière et les gardes
+	{n: "49", t: M(20, "sous") - 0.06, lieu: CO, vue: {de: [3.0, 5.4, ATTERRIT[2] + 9.5], vers: [0.3, 0.8, ATTERRIT[2] - 1.5], a: [2.6, 4.8, ATTERRIT[2] + 8.7], aVers: [0.3, 0.8, ATTERRIT[2] - 1.5], fov: 44, flou: 2, penche: 6}, sujet: [0.4, 0.8, ATTERRIT[2] + 1.6], rayon: 2.6, ecl: {forcePerso: 0.9, etal: {expo: 1.0}},
+		jeu: ({t}) => <><PorteCour t={t} ferme={k01(t, L(20, 1) + 0.25, L(21, 0) - 0.05)} /><Jete t={t} /><Averse t={t} c={[0.4, 8, ATTERRIT[2]]} /></>},
+	// ======================================== F. l'ombre restée devant l'orbe (47,9-53,6 s)
+	{n: "50", t: L(21, 0), lieu: S, vue: {de: [0, 9.5, -30], vers: [0, 4.0, 12], a: [0, 9.0, -27], aVers: [0, 4.2, 14], fov: 48, flou: 0}, sujet: null,
+		jeu: ({t}) => <><Allee t={t} rire pointe vers={[0, 0, 40]} /><Directrice t={t} /></>},
+	// 51 : plongée sur le damier devant l'orbe : l'ombre de Milo est restée, seule ; des pieds d'élèves qui passent en riant
+	{n: "51", t: M(21, "Personne") - 0.04, lieu: S, vue: {de: [-3.0, 18.5, -10.0], vers: [-3.3, 0, -15.4], a: [-3.0, 16.0, -10.8], aVers: [-3.3, 0, -15.2], fov: 40, flou: 0}, sujet: null, ecl: {force: 1.0},
+		jeu: ({t}) => <><OmbrePlate tenue={MILO} p={TOUCHE} dir={OMBRE_DIR} long={1.7} a={ombreAngles(0)} t={t} />{[0, 1].map((i) => <Perso4 key={i} nom={"Pr" + i} {...fig(90 + i)} pos={[3.2 + i * 1.4, 0, mx(-8 - i * 3, -22, k01(t, M(21, "Personne") - 0.5, L(21, 1) + 1))]} lacet={180} t={t} ampl={0.4} expr="rire" a={pose("marcher", t, {phase: i * 0.4})} />)}</>},
+	// 52 : au ras du sol : l'ombre tourne lentement la tête
+	{n: "52", t: M(21, "elle") - 0.04, lieu: S, vue: {de: [-5.8, 12.5, -8.2], vers: [-4.6, 0.0, -12.8], a: [-5.7, 10.8, -8.8], aVers: [-4.6, 0.0, -12.8], fov: 38, flou: 0}, sujet: null, ecl: {force: 0.9},
+		jeu: ({t}) => <OmbrePlate tenue={MILO} p={TOUCHE} dir={OMBRE_DIR} long={1.7} a={ombreAngles(36 * lis(k01(t, M(21, "elle") + 0.2, L(21, 1) + 0.1)))} t={t} />},
+	{n: "53", t: L(22, 0), lieu: S, vue: {de: [2.55, 5.15, -7.3], vers: [0, 3.15, -22], a: [2.15, 5.0, -9.6], aVers: [0, 3.35, -22], fov: 34, flou: 4}, sujet: ORBE, rayon: 2, ecl: {force: 0.85},
+		jeu: () => null},
+	{n: "54", t: T_PLONGE, lieu: S, vue: {de: [2.15, 5.0, -9.6], vers: [0, 3.35, -22], a: [0.3, 4.1, -20.3], aVers: [0, 3.95, -22], fov: 34, flou: 2}, sujet: ORBE, rayon: 2, ecl: {force: 0.8}, kf: accel(1.7),
+		jeu: () => null},
+	// ======================================== G. le vide (53,6-58,9 s)
+	{n: "55", t: L(23, 0), lieu: VI, vue: {de: [9, 17, 19], vers: [0, 2.2, 0], a: [6.6, 14.6, 15.4], aVers: [0, 2.6, 0], fov: 50, flou: 0}, sujet: [0, 4.4, 0], rayon: 3,
+		jeu: ({t}) => <><MiloVide t={t} lacet={mx(0, 40, k01(t, L(23, 0), L(23, 1)))} expr="surpris" regard={[Math.sin(t * 3) * 0.6, 0.2]} /><Yeux centre={[0, 0, 0]} age={t - L(23, 0) + 0.3} n={44} etale={1.2} /></>},
+	{n: "56", t: M(23, "n'a") - 0.04, lieu: VI, vue: {de: [2.4, 6.0, 8.0], vers: [-3.8, 8.0, -26], a: [2.1, 5.9, 7.0], aVers: [-3.6, 8.2, -26], fov: 50, flou: 0}, sujet: [0, 4.7, 0], rayon: 2.6, ecl: {contre: {c: "#d0a0ff", i: 6.5}},
+		jeu: ({t}) => <><MiloVide t={t} lacet={180} expr="choque" /><GrandOeil5 p={[0, 9.5, -26]} s={6.5} ouvre={lis(k01(t, M(23, "n'a") - 0.3, M(23, "n'a") + 0.1))} t={t} pulse={en("orbe", t)} regard={[0, -0.6]} /><AnneauxVoix t={t} /><Yeux centre={[0, 0, 0]} age={4} n={44} etale={1.2} /></>},
+	{n: "57", t: L(24, 0), lieu: VI, vue: {de: [0, 11.5, 18.5], vers: [0, 2.8, 0], a: [0, 9.2, 15.0], aVers: [0, 3.4, 0], fov: 50, flou: 0}, sujet: [0, 4.4, 0], rayon: 3,
+		jeu: ({t}) => {const pp = propsMiloVide(t, 0, true), pm = paume(pp, 0.5, 0.1); return <>
+			<SolLueur /><MiloVide t={t} lacet={0} main expr={[[0, "surpris"], [T_ETOILE_VIDE, "determine"]]} />
+			<CercleFlammes5 centre={[0, 0, 0]} r={4.3} n={12} t={t} eteintes={[]} apparition={L(24, 0) - 0.5} />
+			{t > T_ETOILE_VIDE && <Lumiere5 p={[pm[0], pm[1], pm[2] + 0.3]} age={t - T_ETOILE_VIDE} dur={8} forme="etoile" s={0.42} lumiere={40} />}
+			<AnneauxVoix t={t} /><Yeux centre={[0, 0, 0]} age={6} n={44} etale={1.2} /></>;}},
+	// 58 : « plus ton ombre grandira » : vue haute ; derrière lui son ombre s'étire sur le sol qui luit et éteint les flammes une à une
+	{n: "58", t: M(24, "plus", 0, 0) - 0.04, lieu: VI, vue: {de: [7, 13, 15], vers: [0, 0, -6], a: [8.5, 19, 18], aVers: [0, 0, -12], fov: 52, flou: 0}, sujet: [0, 4.4, 0], rayon: 3,
+		jeu: ({t}) => {const t0 = M(24, "plus", 0, 0), g = 1 + 6.5 * Math.pow(k01(t, t0, L(25, 0) - 0.1), 1.3), pp = propsMiloVide(t, 0, true), pm = paume(pp, 0.5, 0.1); return <>
+			<SolLueur /><MiloVide t={t} lacet={0} main expr="determine" reflet={false} />
+			<OmbrePlate tenue={MILO} p={[0, 0.08, -0.3]} dir={180} long={g} large={1 + (g - 1) * 0.5} a={pp.a} t={t} />
+			<CercleFlammes5 centre={[0, 0, 0]} r={4.3} n={12} t={t} eteintes={Array.from({length: 12}, (_, i) => {const ang = (i / 12) * Math.PI * 2, z = Math.cos(ang); return z < -0.2 ? t0 + 0.2 + (1 + z) * 0.6 : 99;})} apparition={-99} />
+			<Lumiere5 p={[pm[0], pm[1], pm[2] + 0.3]} age={t - T_ETOILE_VIDE} dur={8} forme="etoile" s={0.42} lumiere={40} />
+			<Yeux centre={[0, 0, 0]} age={6} n={44} etale={1.2} /></>;}},
+	// ======================================== H. la nuit, le toit (58,9-69,8 s)
+	{n: "59", t: L(25, 0), lieu: CH, vue: {de: [3.6, 8.2, 3.2], vers: [-4.4, 4.3, -6.8], a: [3.8, 8.0, 2.4], aVers: [-2.0, 4.3, -7.0], fov: 46, flou: 0}, sujet: [-3.4, 4.6, -7.2], rayon: 3.5, ecl: {force: 0.85, etal: {expo: 0.98}},
+		jeu: ({t}) => {const x = mx(-7.2, 0.6, k01(t, L(25, 0) - 0.3, L(25, 0) + 1.6)); return <><MereDort t={t} /><Perso4 nom="Mi" {...MILO} pos={[x, 0, -7.35]} lacet={90} t={t} expr="triste" regard={[0.4, -0.4]} a={{...pose("marcher", t, {vitesse: 0.55, force: 0.6}), cou: [10, 38, 0]}} /></>;}},
+	{n: "60", t: M(25, "Pas") - 0.04, lieu: CH, vue: {de: [3.0, 5.3, 0.9], vers: [-2.95, 4.0, -4.4], a: [2.4, 5.1, 0.2], aVers: [-2.95, 4.0, -4.4], fov: 40, flou: 6}, sujet: [MERE_C[0], 4.0, MERE_C[2] + 0.8], rayon: 2.4, ecl: {forcePerso: 0.5, etal: {expo: 0.95}},
+		jeu: ({t}) => <MereDort t={t} />},
+	// 61 : sur le toit, la ville allumée derrière lui, en contrebas
+	{n: "61", t: L(26, 0), lieu: TE, vue: {de: [11, 6.5, -4], vers: [-1, -2, -40], a: [9.5, 6.0, -6.5], aVers: [-1, -2, -42], fov: 48, flou: 0}, sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 3,
+		jeu: ({t}) => <MiloTerrasse t={t} etoile={0} />},
+	// 62 : la main s'ouvre devant sa poitrine : l'étoile naît
+	{n: "62", t: M(26, "j'ai") - 0.04, lieu: TE, vue: gros([MILO_TER[0], 4.2, MILO_TER[2]], LACET_TER + 18, 8.5, {flou: 6, pas: 1.4, dy: -0.4, fov: 34}), sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 2.4,
+		ecl: {forcePerso: 0.35, force: 0.7, etal: {expo: 0.9}}, st: 1330,
+		jeu: ({t}) => <MiloTerrasse t={t} poitrine etoile={0.5} />},
+	// 63 : son ombre se déploie derrière lui sur toute la ville et avale les lumières
+	{n: "63", t: L(27, 0) - 0.04, lieu: TE, vue: {de: [9, 12, 3], vers: [-2, -16, -95], a: [8, 15, 6], aVers: [-2, -17, -110], fov: 52, flou: 0}, sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 3,
+		jeu: ({t}) => <><MiloTerrasse t={t} poitrine etoile={0.5} /><OmbreVille t={t} a={angTerrasse(t, true, false)} /></>},
+	// 64 : au-dessus des toits : le bord de l'ombre passe, les fenêtres et les réverbères meurent
+	{n: "64", t: M(27, "éteintes") - 0.06, lieu: TE, vue: {de: [26, 4, -66], vers: [-14, -18, -150], a: [22, 3, -78], aVers: [-14, -18, -165], fov: 50, flou: 0}, sujet: null,
+		jeu: ({t}) => <OmbreVille t={t} a={angTerrasse(t, true, false)} />},
+	// 65 : « Il ne restait qu'une lumière » : tout est noir ; une seule étoile sur le toit
+	{n: "65", t: L(28, 0), lieu: TE, vue: {de: [58, 34, 46], vers: [0, -6, -40], a: [52, 30, 40], aVers: [2, -6, -36], fov: 44, flou: 0}, sujet: null, ecl: {force: 0.75},
+		jeu: ({t}) => <><MiloTerrasse t={t} poitrine etoile={0.7} /><OmbreVille t={t} a={angTerrasse(t, true, false)} /></>},
+	{n: "66", t: M(28, "La") - 0.04, lieu: TE, vue: gros([MILO_TER[0], 4.5, MILO_TER[2]], LACET_TER - 14, 9.5, {flou: 6, pas: 1.4, dy: -0.7}), sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 2.4,
+		ecl: {forcePerso: 0.3, force: 0.65, etal: {expo: 0.85}}, st: 1330,
+		jeu: ({t}) => <MiloTerrasse t={t} poitrine etoile={0.5} />},
+	// 67 : « Et derrière moi, sur les toits » : contrechamp haut, lui au premier plan, l'ombre immense sur la ville
+	{n: "67", t: L(29, 0) - 0.04, lieu: TE, vue: {de: [12, 11, 2], vers: [-3, -12, -80], a: [10, 13.5, 5], aVers: [-3, -14, -95], fov: 50, flou: 0}, sujet: [MILO_TER[0], 4.6, MILO_TER[2]], rayon: 3,
+		jeu: ({t}) => <><MiloTerrasse t={t} poitrine etoile={0.6} expr="vide" /><OmbreVille t={t} a={angTerrasse(t, true, false)} /></>},
+	// 68 : vue d'oiseau : l'ombre fait la taille de la ville ; un instant, c'est l'oiseau de sa mère
+	{n: "68", t: M(29, "mon") - 0.04, lieu: TE, vue: {de: [10, 120, 30], vers: [0, -18, -95], a: [8, 140, 40], aVers: [0, -18, -100], fov: 50, flou: 0}, sujet: null, ecl: {force: 1.1, etal: {expo: 1.15}},
+		jeu: ({t}) => <><MiloTerrasse t={t} poitrine etoile={0.9} /><OmbreVille t={t} a={angTerrasse(t, true, false)} /></>},
+	// ======================================== I. la fenêtre de la directrice (69,8-fin)
+	{n: "69", t: L(30, 0), lieu: TE, vue: {de: [9, 6.5, -12], vers: [36.2, 44, -221.6], a: [11, 8.5, -30], aVers: [36.0, 45, -221.6], fov: 17, flou: 0}, sujet: null, ecl: {force: 0.8},
+		jeu: ({t}) => <OmbreVille t={t} a={angTerrasse(t, true, false)} />},
+	{n: "69b", t: M(30, "une") - 0.04, lieu: TE, vue: {de: [12.5, 9.5, -40], vers: [36.2, 44, -221.6], a: [14.5, 11.5, -62], aVers: [36.0, 45.5, -221.6], fov: 12, flou: 0}, sujet: null, ecl: {force: 0.8},
+		jeu: () => null},
+	{n: "70", t: L(31, 0), lieu: TE, vue: gros(TETE_FEN, -22, 11, {flou: 5, pas: 1.0, dy: 0.15, fov: 32}), sujet: TETE_FEN, rayon: 2.4, st: 1560, ecl: {forcePerso: 0.9},
+		jeu: ({t}) => <FenetreDirectrice t={t} expr={[[0, "mepris"], [M(31, "l'ombre"), "determine"]]} />},
+	{n: "71", t: L(32, 0), lieu: TE, vue: {de: [-30, 105, 50], vers: [0, -18, -105], a: [-24, 118, 58], aVers: [0, -18, -108], fov: 50, flou: 0}, sujet: null, ecl: {force: 1.1, etal: {expo: 1.15}},
+		jeu: ({t}) => <OmbreVille t={t} a={angTerrasse(t, true, false)} />},
+	{n: "72", t: M(32, "ville") - 0.04, lieu: TE, vue: gros(TETE_FEN, 14, 10, {flou: 5, pas: 0.8, dy: 0.1, fov: 32}), sujet: TETE_FEN, rayon: 2.4, st: 1560, ecl: {forcePerso: 0.9},
+		jeu: ({t}) => <FenetreDirectrice t={t} expr="determine" />},
+	{n: "73", t: L(33, 0) - 0.04, lieu: TE, vue: gros(TETE_FEN, -8, 8.6, {flou: 6, pas: 0.8, dy: 0.05, fov: 30}), sujet: TETE_FEN, rayon: 2.2, st: 1560, ecl: {forcePerso: 0.9},
+		jeu: ({t}) => <FenetreDirectrice t={t} expr="determine" souffle={k01(t, T_NOIR - 0.32, T_NOIR - 0.08)} />},
+];
+
+// ---------------------------------------------------------------- scène
+const Scene: React.FC<{t: number}> = ({t: tv}) => {
+	const pret = usePret4();
+	const t = Math.min(tv, FIN - 0.02);
+	let i = 0; for (let j = 0; j < PLANS.length; j++) if (t >= PLANS[j].t) i = j;
+	const p = PLANS[i], fin = i + 1 < PLANS.length ? PLANS[i + 1].t : FIN, d = t - p.t, k = d / (fin - p.t);
+	const Lx = LIEUX[p.lieu], O = Lx.O;
+	const w = (q: V3) => V(q[0] + O[0], q[1] + O[1], q[2] + O[2]);
+	const vue: Vue4 = {de: w(p.vue.de), vers: w(p.vue.vers), a: p.vue.a ? w(p.vue.a) : undefined, aVers: p.vue.aVers ? w(p.vue.aVers) : undefined, fov: p.vue.fov, flou: p.vue.flou, penche: p.vue.penche, secousse: choc(t, p.chocs)};
+	const kc = (p.kf ?? vif)(k);
+	const cam = cibleVue(vue, kc);
+	const sujet = p.sujet === null ? null : p.sujet ? w(p.sujet) : cam;
+	const net = sujet ?? cam;
+	let decor: React.ReactNode = null, ecl: Partial<Eclairage4Props> = {};
+	if (p.lieu === "salle") {
+		const o = orbeA(t), debout = t >= T_DEBOUT && t < L(14, 0), vivante = (t >= M(8, "toute") && t < L(9, 0)) || (t >= T_DEBOUT && t < L(13, 0)) || (t >= M(19, "brille") - 0.1 && t < L(20, 0));
+		const porte = t >= L(4, 0) && t < L(5, 0) ? (t < M(4, "Pour") + 0.3 ? 1 : 1 - lis(k01(t, M(4, "Pour") + 0.3, L(5, 0) - 0.1))) : undefined;
+		decor = <GrandeSalle t={t} orbe={o.c} orbeK={o.k} orbeLueur={lueurA(t)} eleves={false} exalte={debout ? 0.8 : t >= M(19, "brille") - 0.1 && t < L(20, 0) ? 0.5 : 0} porte={porte} foulePlaces={vivante ? filtreFoule : undefined} />;
+		ecl = o.k > 0.05 ? {source: {p: [ORBE[0] + O[0], ORBE[1], ORBE[2] + O[2] + 1.2], c: o.c, i: 22 * Math.min(o.k, 1.6), portee: 12}} : {};
+		if (t >= L(15, 0) && t < L(23, 0)) ecl = {...ecl, etal: {sat: 0.28, ombres: ["#1a1a50", 0.04]}};
+	} else if (p.lieu === "chaumiere") {decor = <ChaumiereNuit t={t} bougie={t > L(25, 0) - 0.5 ? 0.28 : 0.9} ouvrage />; ecl = {etal: {expo: 1.28}};}
+	else if (p.lieu === "terrasse") {const tf = M(30, "rallumée"); decor = <TerrasseNuit t={t} ville lum={lumVille(t)} fenetre={lis(k01(t, tf, tf + 0.28))} />; ecl = NUIT_CLAIRE;}
+	else if (p.lieu === "cour") decor = <Lx.Comp t={t} />;
+	return (<>
+		<Cam4 v={vue} k={kc} t={t} />
+		<Eclairage4 amb="salle" {...Lx.ecl} {...ecl} cible={(sujet ?? cam).toArray() as V3} sujets={sujet ? [sujet] : []} rayon={p.rayon ?? 3} flou={p.vue.flou ?? 0} net={net} {...p.ecl}
+			etal={{...(ecl.etal ?? {}), ...(p.ecl?.etal ?? {})}} />
+		{p.lieu === "vide" ? <Vide t={t} /> : null}
+		<group position={O}>
+			{decor}
+			{pret && p.jeu({t, d, k, dur: fin - p.t})}
+		</group>
+	</>);
+};
+
+// ---------------------------------------------------------------- sous-titres : un ou deux mots à la fois
+type Mot = {mot: string; debut: number; fin: number; ligne: number};
+const MOTS = (mots as {mots: Mot[]}).mots;
+type Bloc = {m: string; debut: number; fin: number};
+const BLOCS: Bloc[] = (() => {
+	const out: Bloc[] = [];
+	for (let i = 0; i < MOTS.length; i++) {
+		const a = MOTS[i], b = MOTS[i + 1];
+		if (b && b.ligne === a.ligne && a.mot.length + b.mot.length <= 10 && b.debut - a.fin < 0.25) {out.push({m: `${a.mot} ${b.mot}`, debut: a.debut, fin: b.fin}); i++;}
+		else out.push({m: a.mot, debut: a.debut, fin: a.fin});
+	}
+	return out;
+})();
+const COUL: [RegExp, string][] = [[/^rouge|feu|flamme$/i, "#ff6a4a"], [/^bleu|l'eau|vague/i, "#6ab4ff"], [/^vert|terre|sol/i, "#6ae07a"], [/^violet|foudre/i, "#c08aff"], [/ombre/i, "#9b8cff"], [/lumière|blanc|étincelle|mienne/i, "#fff4c8"], [/orbe|rien|yeux|tournoi|éteint|pluie/i, "#ffd93b"]];
+const SousTitres: React.FC<{f: number}> = ({f}) => {
+	const t = f / 30;
+	let j = -1; for (let q = 0; q < BLOCS.length; q++) if (t >= BLOCS[q].debut - 0.03) j = q; else break;
+	if (j < 0) return null;
+	const b = BLOCS[j], suiv = BLOCS[j + 1];
+	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
+	let pi = 0; for (let q = 0; q < PLANS.length; q++) if (t >= PLANS[q].t) pi = q;
+	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
+	const c = COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
+	return (
+		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1250}}>
+			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>
+		</AbsoluteFill>
+	);
+};
+/** Voiles : flash de l'orbe, passage par le blanc dans l'orbe, noir après la porte, noir final. */
+const Voiles: React.FC<{t: number}> = ({t}) => {
+	const fl = (t0: number, f = 0.55) => t >= t0 && t < t0 + 0.32 ? f * (1 - (t - t0) / 0.32) : 0;
+	const flash = fl(T_ALLUME) + fl(T_BLANC, 0.35);
+	const tb = L(23, 0);
+	const blanc = t >= tb - 0.45 && t < tb ? lis(k01(t, tb - 0.45, tb)) : t >= tb && t < tb + 0.4 ? 1 - lis(k01(t, tb, tb + 0.4)) : 0;
+	const noir = t >= T_NOIR ? 1 : t >= L(5, 0) - 0.25 && t < L(5, 0) ? lis(k01(t, L(5, 0) - 0.25, L(5, 0) - 0.05)) * 0.9 : 0;
+	return <>{flash + blanc > 0 && <AbsoluteFill style={{backgroundColor: "#fffaf0", opacity: Math.min(1, flash + blanc)}} />}{noir > 0 && <AbsoluteFill style={{backgroundColor: "#000", opacity: noir}} />}</>;
+};
+
+const rendu = (t: number) => (
+	<ThreeCanvas width={1080} height={1920} shadows dpr={1} gl={{antialias: false}}>
+		<Scene t={t} />
+	</ThreeCanvas>
+);
+/** Bruitages ponctuels [temps, fichier, volume] (le reste est dans bruitages.mp3, composé par outils/musique/compose.py). */
+const SFX: [number, string, number][] = [[M(2, "foudre"), "k_tonnerre.wav", 0.3]];
+export const FlammeBlanche: React.FC = () => {
+	const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps;
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(t)}
+			<Voiles t={t} />
+			<SousTitres f={f} />
+			<Audio src={staticFile(`ep/${SLUG}/voice.mp3`)} />
+			<Audio src={staticFile(`ep/${SLUG}/musique.mp3`)} volume={0.72} />
+			<Audio src={staticFile(`ep/${SLUG}/bruitages.mp3`)} />
+			{SFX.map(([s, n, vol], j) => <Sequence key={j} from={Math.round(s * fps)} durationInFrames={60}><Audio src={staticFile(`sfx/${n}`)} volume={vol} /></Sequence>)}
+		</AbsoluteFill>
+	);
+};
+
+/** Relecture : sans props, images 0…N-1 à 12 %, N…2N-1 à 50 %, 2N…3N-1 à 92 % de chaque plan ; `pos` = même instant pour tous ;
+ * `liste` = [[n° du plan, instant 0…1], …] (image f = liste[f]). */
+export const N_RELECTURE_FLAMME = PLANS.length * 3;
+/** Débuts des plans (pour les planches et le contrôle du rythme). */
+export const PLANS_FLAMME = PLANS.map((p) => ({n: p.n, t: p.t}));
+const POS3 = [0.12, 0.5, 0.92];
+export const RelectureFlamme: React.FC<{pos?: number; liste?: [string, number][]}> = ({pos, liste}) => {
+	const f = useCurrentFrame(), N = PLANS.length;
+	let i = f % N, u = pos ?? POS3[Math.floor(f / N) % 3];
+	if (liste) {const e = liste[Math.min(f, liste.length - 1)]; i = Math.max(0, PLANS.findIndex((q) => q.n === e[0])); u = e[1];}
+	const a = PLANS[i].t, b = i + 1 < N ? PLANS[i + 1].t : FIN, t = a + (b - a) * u;
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(t)}
+			<Voiles t={t} />
+			<SousTitres f={Math.round(t * 30)} />
+			<div style={{position: "absolute", top: 40, left: 40, fontSize: 90, fontFamily: "Outfit", fontWeight: 900, color: "#fff", WebkitTextStroke: "8px #000", paintOrder: "stroke fill"}}>{PLANS[i].n}<span style={{fontSize: 50}}> {Math.round(u * 100)}%</span></div>
+		</AbsoluteFill>
+	);
+};

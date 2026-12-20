@@ -1,0 +1,74 @@
+{
+  "titre": "Le sac · épisode 3 — La balise",
+  "serie": "le-sac",
+  "episode": 3,
+  "composition": "SacE03",
+  "vote_recu": {
+    "episode_precedent": "2026-11-14-1-sac-e02",
+    "gagnant": "FUIR",
+    "regle": "0 vote compté le 15/11/2026, sous le minimum de 20 → si_egalite"
+  },
+  "duree_s": 72.7,
+  "couverture": {
+    "composition": "SacE03Couverture",
+    "texte": "ÉPISODE 3 · LA BALISE",
+    "image_s": 72.43
+  },
+  "vote": {
+    "options": [
+      "LÂCHER",
+      "GARDER"
+    ],
+    "synonymes": {
+      "LÂCHER": [
+        "lache",
+        "laches",
+        "lachez",
+        "laisse",
+        "laisser"
+      ],
+      "GARDER": [
+        "garde",
+        "gardes",
+        "gardez"
+      ]
+    },
+    "si_egalite": "GARDER",
+    "minimum": 20
+  },
+  "texte_tiktok": "Vous avez choisi FUIR. Par la fenêtre des toilettes, deux millions sur le dos… mais il y avait une balise cousue dans le sac.\nNouveau ? Commence par l'épisode 1 (épinglé).\nLe train arrive, la balise clignote : LÂCHER le sac ou le GARDER ? Commente un mot, la majorité écrit l'épisode 4.\n\n#atoidechoisir #lesac #histoireinteractive #storytime",
+  "commentaire_sources": "Sources : transporter au moins 10 000 € en liquide vers ou depuis un autre pays de l'UE (Belgique comprise) oblige à le déclarer à la douane (Code monétaire et financier, art. L152-1) — douane.gouv.fr, selectra.info. Dès 50 000 €, il faut un justificatif de provenance — service-public.gouv.fr, selectra.info. Sans déclaration : amende jusqu'à 50 % de la somme et retenue de l'argent (CMF, art. L152-4) — douane.gouv.fr, service-public.gouv.fr. « 200 fois plus » : calcul (2 000 000 € ÷ 10 000 €). « 2 millions d'amendes » : calcul (1 000 000 € de recel, ép. 2, + 1 000 000 € de douane), maximums cumulés sur le papier. Histoire fictive.",
+  "etiquette_ia": false,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af9d150e5a113497af76943",
+    "prevue": "2026-11-15T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-15-1-sac-e03",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794756941/tiktok/a-toi-de-choisir/2026-11-15-1-sac-e03.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-15T18:03:18.165Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7708459698420288801"
+  },
+  "pret_a_publier": true,
+  "vote_resultat": {
+    "compte_le": "2026-11-16T06:26",
+    "video": "7708459698420288801",
+    "commentaires_lus": 1,
+    "commentaires_annonces": 1,
+    "votes": {
+      "LÂCHER": 1,
+      "GARDER": 0
+    },
+    "total_votes": 1,
+    "pourcentages": {
+      "LÂCHER": 100,
+      "GARDER": 0
+    },
+    "gagnant": "GARDER",
+    "regle": "trop peu de votes",
+    "phrase": "Vous avez choisi GARDER."
+  }
+}

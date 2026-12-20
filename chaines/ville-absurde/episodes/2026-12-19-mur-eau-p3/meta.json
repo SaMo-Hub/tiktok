@@ -1,0 +1,28 @@
+{
+  "titre": "Le mur d'eau — partie 3",
+  "serie": "Le mur d'eau",
+  "source": "essais/style-roblox/out/t4/mureau/mur-eau-p3-v4.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Partie 3 (fin) 🌊🏜️ Le mur ne s'est pas écroulé… il s'est ouvert. C'est quoi, la date sous le cœur, d'après toi ? 👇 #histoire #animation #roblox #partie3",
+  "couverture": {
+    "image_s": 80.6
+  },
+  "note": "v4 (sépia sans accroc, séparation refaite, goutte cartoon, sous-titres sous le menton). Publication 19/12/2026 à 17 h (@flagrantdelire), rappel à 16 h. Texte de couverture à ajouter dans l'appli : LE MUR S'EST OUVERT. Sans musique (voix + bruitages). Carton de fin raccourci le 19/12 (ffmpeg, sans nouveau rendu) : noir et apparition du texte retirés, 1 s de carton avec la question déjà affichée ; 99,6 → 97,0 s. Ancienne version non gardée dans l'épisode.",
+  "statut": "publiée",
+  "rappel": true,
+  "publication": {
+    "buffer_post": "6b268f699083c9d1d6aedc06",
+    "prevue": "2026-12-19T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-19-mur-eau-p3",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797689191/tiktok/ville-absurde/2026-12-19-mur-eau-p3.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "notification": "2026-12-19T16:00:00+01:00",
+    "publiee_le": "2026-12-19T15:00:34.301Z",
+    "lien": null
+  },
+  "duree_s": 97.0
+}

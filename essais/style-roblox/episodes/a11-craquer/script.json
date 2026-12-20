@@ -1,0 +1,145 @@
+{
+ "titre": "Dans cette ville, chaque fois que tu craques, tu gagnes 100 €.",
+ "serie": "Dans cette ville…",
+ "affichage": {
+  "cent euros": "100 €",
+  "seize heures": "16 h",
+  "trois mille euros": "3 000 €",
+  "mille euros": "1 000 €",
+  "deux mille": "2 000",
+  "deux cents": "200",
+  "cinq cents": "500",
+  "trente": "30"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, chaque fois que tu craques, tu gagnes cent euros.",
+   0.2
+  ],
+  [
+   "narr",
+   "Crac ! Cent euros. C'est la loi.",
+   0.4
+  ],
+  [
+   "narr",
+   "Maman craque pour un éclair au chocolat. Tous les jours, à seize heures.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le boulanger craque ses doigts avant chaque baguette. Il a une piscine.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le maire craque à la télé tous les mardis. C'est noté dans son agenda.",
+   0.5
+  ],
+  [
+   "narr",
+   "Papi, lui, craque du dos en se levant. Il est millionnaire.",
+   0.5
+  ],
+  [
+   "narr",
+   "Même le chat des voisins craque pour ses croquettes. Il a un compte en banque.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Moi, je ne craque jamais. Zéro euro.",
+   0.4
+  ],
+  [
+   "narr",
+   "J'ai essayé de craquer mes doigts. Rien. Pas un bruit.",
+   0.4
+  ],
+  [
+   "narr",
+   "Devant une glace trois boules, je suis resté calme. La glace a fondu. Moi, non.",
+   0.5
+  ],
+  [
+   "narr",
+   "Au contrôle de maths, toute la classe a craqué.",
+   0.3
+  ],
+  [
+   "narr",
+   "Crac ! Cent euros. Trente élèves. Trois mille euros.",
+   0.3
+  ],
+  [
+   "narr",
+   "Moi, j'avais fini en dix minutes. Zéro euro.",
+   0.5
+  ],
+  [
+   "narr",
+   "Même le prof a craqué. Il s'est acheté une moto.",
+   0.5
+  ],
+  [
+   "narr",
+   "Papi m'a pris à part.",
+   0.2
+  ],
+  [
+   "papi",
+   "Un jour, tu craqueras, gamin. Pour de vrai.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et puis lundi, Rose est arrivée au collège.",
+   0.4
+  ],
+  [
+   "rose",
+   "Tu me prêtes un stylo ?",
+   0.4
+  ],
+  [
+   "narr",
+   "Et là… Crac !",
+   0.4
+  ],
+  [
+   "narr",
+   "Cent euros. Deux cents. Cinq cents. Le compteur ne s'arrêtait plus.",
+   0.3
+  ],
+  [
+   "narr",
+   "Devant tout le collège. Mille euros. Deux mille.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le soir même, le maire l'a annoncé à la télé.",
+   0.2
+  ],
+  [
+   "maire",
+   "Le petit Léo craque pour la nouvelle.",
+   0.5
+  ],
+  [
+   "narr",
+   "J'ai voulu disparaître. Et derrière moi, j'ai entendu un petit bruit.",
+   0.5
+  ],
+  [
+   "narr",
+   "Crac.",
+   0.7
+  ],
+  [
+   "narr",
+   "Cent euros. Elle a craqué aussi."
+  ]
+ ]
+}

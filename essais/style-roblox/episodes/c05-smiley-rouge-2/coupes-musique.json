@@ -1,0 +1,24 @@
+{
+ "coupes_musique": [
+  [
+   34.4,
+   35.95
+  ],
+  [
+   58.5,
+   60.85
+  ]
+ ],
+ "baisses_musique": [
+  [
+   18.2,
+   20.7
+  ],
+  [
+   63.4,
+   65.0
+  ]
+ ],
+ "baisse_db": -12,
+ "pourquoi": "TEMPOREX - Numbers. Coupures nettes sur la coupure de courant et sous le message du tueur ; baisse de 12 dB sous le bluff du héros et sur « Quelqu'un que je connaissais très bien »."
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "2026-11-09-excuse-devient-vraie",
+  "title": "Et si chaque excuse que tu inventes devenait vraie ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "« J'ai la gastro. » Tu l'avais inventé.",
+      "pause": 0.2
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Maintenant, tu l'as vraiment.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : chaque excuse que tu inventes devient vraie.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Pour tout le monde.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02c",
+      "shot": "toi",
+      "text": "Fausse panne, faux bouchons, fausse fièvre : on en a tous une.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Excuse numéro un : le boulot.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "sms",
+      "text": "Lundi, pas envie d'y aller.",
+      "pause": 0.15
+    },
+    {
+      "id": "s03b",
+      "shot": "sms",
+      "text": "Tu écris à ton patron : « J'ai la gastro. »",
+      "pause": 0.25
+    },
+    {
+      "id": "s03c",
+      "shot": "ventre",
+      "text": "Dix minutes plus tard, ton ventre gargouille.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03d",
+      "shot": "wc",
+      "text": "Deux jours aux toilettes.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03e",
+      "shot": "wc",
+      "text": "Ton patron t'écrit : « Courage ! »",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Excuse numéro deux : Léo.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "leo",
+      "text": "Ton pote Léo annule toutes les soirées.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04b",
+      "shot": "leo",
+      "text": "Toujours la même excuse : « C'est l'anniversaire de ma grand-mère. »",
+      "pause": 0.2
+    },
+    {
+      "id": "s04c",
+      "shot": "leo",
+      "text": "Douze soirées annulées cette année.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04d",
+      "shot": "mamie",
+      "text": "Alors sa grand-mère a fêté douze anniversaires.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04e",
+      "shot": "mamie",
+      "text": "Elle a pris douze ans en un an.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Excuse numéro trois : le dossier.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "dossier",
+      "text": "Ton patron réclame le dossier que tu n'as jamais commencé.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05b",
+      "shot": "dossier",
+      "text": "Tu paniques : « Mon chien l'a mangé. »",
+      "pause": 0.25
+    },
+    {
+      "id": "s05c",
+      "shot": "chien",
+      "text": "Tu n'as pas de chien.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05d",
+      "shot": "chien",
+      "text": "Un chien apparaît. Il mange le dossier. Puis la cravate du patron.",
+      "pause": 0.35
+    },
+    {
+      "id": "s06",
+      "shot": "voeu",
+      "text": "Alors tu comprends : une excuse, c'est un vœu.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06b",
+      "shot": "maman",
+      "text": "Dimanche, ta mère t'invite au repas de famille.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06c",
+      "shot": "maman",
+      "text": "Tu trouves l'excuse parfaite : « Désolé maman, j'ai gagné au loto. »",
+      "pause": 0.25
+    },
+    {
+      "id": "s06d",
+      "shot": "loto",
+      "text": "Ding. Ton ticket vaut dix millions.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "reponse",
+      "text": "Ta mère répond :",
+      "pause": 0.15
+    },
+    {
+      "id": "s07b",
+      "shot": "reponse",
+      "text": "« Génial ! Alors c'est toi qui invites toute la famille. »",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "-4%",
+        "pitch": "+4Hz"
+      }
+    },
+    {
+      "id": "s07c",
+      "shot": "cousins",
+      "text": "Quarante-sept cousins. Dans ton salon.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "fin",
+      "text": "Alors tu reprends ton téléphone, et tu écris : « Désolé maman. J'ai la gastro. »",
+      "pause": 0.5
+    }
+  ]
+}

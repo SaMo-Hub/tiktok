@@ -1,0 +1,33 @@
+{
+  "titre": "La montagne de cadeaux — partie 2",
+  "serie": "La montagne de cadeaux",
+  "source": "essais/style-roblox/out/t4/montagne-p2/render.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Partie 2 (fin) 🎁 Le vœu de Léo avait déjà été fait… il y a 100 ans. Et toi, ton seul cadeau, ce serait quoi ? 👇\n#noel #histoire #animation #roblox #partie2",
+  "couverture": {
+    "image_s": 44.6,
+    "texte_a_ajouter_dans_l_appli": "LA MONTAGNE S'ENVOLE"
+  },
+  "publier_avant": "2026-12-24",
+  "rappel": false,
+  "musique": {
+    "fichier": "lofi-florist.mp3",
+    "attribution": null,
+    "niveau": "-34 LUFS sous une voix à -14"
+  },
+  "note": "Fabriqué le 18/12/2026 (essais/style-roblox, episodes/v04-montagne-p2, src/t4/MontagneP2.tsx). Prévu le 19/12 à 10 h.",
+  "publication": {
+    "buffer_post": "6b24e7c893eccca857bfd1d2",
+    "prevue": "2026-12-19T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-19-montagne-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797580740/tiktok/ville-absurde/2026-12-19-montagne-p2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-19T09:03:47.932Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7720937840489549089"
+  },
+  "statut": "publiée"
+}

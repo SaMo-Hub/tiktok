@@ -1,0 +1,303 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, au-dessus de chaque tête, il y a un écran.",
+  "debut": 0.25,
+  "fin": 2.525
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ton nom. Ta classe. Ton niveau.",
+  "debut": 2.775,
+  "fin": 4.987
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Au-dessus de la mienne…",
+  "debut": 5.207,
+  "fin": 6.044
+ },
+ {
+  "ligne": 3,
+  "qui": "systeme",
+  "texte": "Erreur.",
+  "debut": 6.364,
+  "fin": 6.803
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Moi, c'est Noa. Dix-sept ans. Le seul bug du pays.",
+  "debut": 7.233,
+  "fin": 10.13
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "À l'académie, quand je passe, les gens changent de couloir.",
+  "debut": 10.35,
+  "fin": 12.857
+ },
+ {
+  "ligne": 6,
+  "qui": "seraphin",
+  "texte": "Reculez ! Ça s'attrape !",
+  "debut": 12.937,
+  "fin": 14.152
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Séraphin. Épéiste, niveau quatre-vingt-dix-neuf. Le meilleur de l'académie. Son sport préféré : moi.",
+  "debut": 14.792,
+  "fin": 20.093
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Dans sept jours, l'examen. Sous le niveau dix, on te renvoie.",
+  "debut": 20.383,
+  "fin": 22.993
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Moi, je n'avais même pas de niveau.",
+  "debut": 23.173,
+  "fin": 24.33
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Mon seul ami, c'est Bao. Soigneur, niveau six. Il soigne tout. Il mange tout.",
+  "debut": 24.69,
+  "fin": 28.787
+ },
+ {
+  "ligne": 11,
+  "qui": "bao",
+  "texte": "Tu finis pas ta tartine ?",
+  "debut": 28.937,
+  "fin": 30.047
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Puis un matin, une fenêtre s'est ouverte. Rien que pour moi.",
+  "debut": 30.407,
+  "fin": 33.041
+ },
+ {
+  "ligne": 13,
+  "qui": "systeme",
+  "texte": "Quête du jour : mange trois tartines. Récompense : force, plus un.",
+  "debut": 33.261,
+  "fin": 36.772
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Dix-sept ans de silence… pour des tartines.",
+  "debut": 37.062,
+  "fin": 39.025
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "J'en ai mangé deux. Bao a mangé la troisième.",
+  "debut": 39.315,
+  "fin": 41.518
+ },
+ {
+  "ligne": 16,
+  "qui": "systeme",
+  "texte": "Quête échouée.",
+  "debut": 41.738,
+  "fin": 42.337
+ },
+ {
+  "ligne": 17,
+  "qui": "bao",
+  "texte": "Elle était bonne, pourtant.",
+  "debut": 42.517,
+  "fin": 43.625
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Le lendemain, j'ai défendu mon assiette comme ma vie.",
+  "debut": 43.985,
+  "fin": 46.16
+ },
+ {
+  "ligne": 19,
+  "qui": "systeme",
+  "texte": "Quête réussie. Force, plus un.",
+  "debut": 46.38,
+  "fin": 48.051
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Et pour la première fois, mes bras ont chauffé.",
+  "debut": 48.271,
+  "fin": 50.176
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Alors j'ai tout fait.",
+  "debut": 50.396,
+  "fin": 51.07
+ },
+ {
+  "ligne": 22,
+  "qui": "systeme",
+  "texte": "Dis bonjour à dix pigeons. Agilité, plus trois.",
+  "debut": 51.25,
+  "fin": 54.025
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Le dixième m'a mordu.",
+  "debut": 54.205,
+  "fin": 55.201
+ },
+ {
+  "ligne": 24,
+  "qui": "systeme",
+  "texte": "Dors neuf heures. Endurance, plus cinq.",
+  "debut": 55.491,
+  "fin": 58.012
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Facile.",
+  "debut": 58.192,
+  "fin": 58.67
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Le quatrième jour, je soulevais la charrette du boulanger. Avec le boulanger dessus.",
+  "debut": 58.96,
+  "fin": 62.656
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Le sixième, j'attrapais les mouches avec des baguettes.",
+  "debut": 62.876,
+  "fin": 64.983
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Et au-dessus de ma tête… toujours le même mot.",
+  "debut": 65.203,
+  "fin": 67.337
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Ce midi-là, Séraphin a renversé le plateau de Bao.",
+  "debut": 67.697,
+  "fin": 69.914
+ },
+ {
+  "ligne": 30,
+  "qui": "seraphin",
+  "texte": "Un soigneur qui traîne avec un bug… C'est toi qu'il faut soigner.",
+  "debut": 70.064,
+  "fin": 72.488
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Il a levé son épée. Sur Bao. Devant toute la cantine.",
+  "debut": 72.708,
+  "fin": 75.294
+ },
+ {
+  "ligne": 32,
+  "qui": "systeme",
+  "texte": "Quête urgente : arrête la lame. Avec deux doigts.",
+  "debut": 75.474,
+  "fin": 77.994
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Deux doigts. Évidemment.",
+  "debut": 78.214,
+  "fin": 79.422
+ },
+ {
+  "ligne": 34,
+  "qui": "narr",
+  "texte": "La lame s'est arrêtée. Entre mon index et mon majeur.",
+  "debut": 79.712,
+  "fin": 82.066
+ },
+ {
+  "ligne": 35,
+  "qui": "narr",
+  "texte": "Séraphin a poussé. Pas un millimètre.",
+  "debut": 82.286,
+  "fin": 84.24
+ },
+ {
+  "ligne": 36,
+  "qui": "narr",
+  "texte": "Dans l'autre main, j'avais encore ma tartine.",
+  "debut": 84.46,
+  "fin": 86.155
+ },
+ {
+  "ligne": 37,
+  "qui": "narr",
+  "texte": "Toute la cantine regardait au-dessus de ma tête.",
+  "debut": 86.515,
+  "fin": 88.313
+ },
+ {
+  "ligne": 38,
+  "qui": "systeme",
+  "texte": "Niveau… calcul impossible. Anomalie signalée.",
+  "debut": 88.533,
+  "fin": 90.967
+ },
+ {
+  "ligne": 39,
+  "qui": "narr",
+  "texte": "Loin d'ici, dans une salle toute blanche, quelqu'un a ouvert les yeux.",
+  "debut": 91.327,
+  "fin": 94.076
+ },
+ {
+  "ligne": 40,
+  "qui": "narr",
+  "texte": "Séraphin a lâché son épée. Pas de rage. De la peur.",
+  "debut": 94.506,
+  "fin": 97.255
+ },
+ {
+  "ligne": 41,
+  "qui": "seraphin",
+  "texte": "T'as pas compris ? Les Correcteurs vont venir te chercher.",
+  "debut": 97.475,
+  "fin": 99.673
+ },
+ {
+  "ligne": 42,
+  "qui": "narr",
+  "texte": "Et au-dessus de sa tête, pendant une seconde… j'ai lu le même mot que sur la mienne.",
+  "debut": 99.963,
+  "fin": 102.923
+ }
+]

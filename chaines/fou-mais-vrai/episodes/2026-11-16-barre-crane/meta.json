@@ -1,0 +1,39 @@
+{
+  "titre": "L'homme qui a survécu à une barre de fer dans le crâne",
+  "legende": "Vermont, 1848 : une barre de fer de 1,10 m traverse le crâne de Phineas Gage, contremaître du chemin de fer… et quelques minutes plus tard, il parle. Ses amis disent qu'il n'est « plus Gage », et les manuels en font un monstre. Sauf que presque aucun ne raconte la suite : sept ans comme cocher de diligence au Chili 🐎 Tu savais qu'il avait fini comme ça ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#cerveau",
+    "#psychologie",
+    "#neurosciences",
+    "#anecdote"
+  ],
+  "duree_s": 63.9,
+  "couverture": {
+    "image_s": 0.6,
+    "texte": "VIVANT, LA TÊTE TRANSPERCÉE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : J. M. Harlow (1848 et 1868) ; Wikipédia (en) « Phineas Gage » ; M. Macmillan, An Odd Kind of Fame (2000) ; R. Griggs (2015), Teaching of Psychology, résumé par la BPS Research Digest (21 manuels, 4 parlent du Chili) ; Science History Institute. Crâne et barre : Warren Anatomical Museum, Harvard. Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « la fiche de personnage »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6afa924ca869c35e5bbc8836",
+    "prevue": "2026-11-16T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-16-barre-crane",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794806345/tiktok/fou-mais-vrai/2026-11-16-barre-crane.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-16T18:04:47.551Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7708831628084120865"
+  }
+}

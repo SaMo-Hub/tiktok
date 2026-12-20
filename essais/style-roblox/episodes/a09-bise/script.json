@@ -1,0 +1,131 @@
+{
+ "titre": "Dans cette ville, pour dire bonjour, tout le monde se fait la bise.",
+ "serie": "Dans cette ville…",
+ "affichage": {
+  "douze": "12",
+  "quarante-huit": "48",
+  "vingt-huit": "28",
+  "cinquante-six": "56"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, pour dire bonjour, tout le monde se fait la bise. Tout le monde.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le boulanger. Le contrôleur du bus. Le dentiste, juste avant de t'arracher une dent.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le problème, c'est le nombre.",
+   0.4
+  ],
+  [
+   "narr",
+   "Rue du Nord, on en fait deux. Rue du Sud, quatre.",
+   0.3
+  ],
+  [
+   "narr",
+   "Deux voisins se sont croisés sur le pont, au milieu. Ils y sont encore.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le maire en fait trois, pour ne fâcher personne. Ça fâche tout le monde.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Deux bises. Comme papa.",
+   0.3
+  ],
+  [
+   "narr",
+   "Maman en fait quatre. Mamie, cinq. Papi, zéro. Il serre la main. On le surveille.",
+   0.5
+  ],
+  [
+   "narr",
+   "Lundi, mon correspondant anglais est arrivé. Oliver.",
+   0.3
+  ],
+  [
+   "narr",
+   "Oliver ne fait pas la bise. Oliver dit « hello ».",
+   0.4
+  ],
+  [
+   "narr",
+   "Il tend la main. Comme papi.",
+   0.4
+  ],
+  [
+   "narr",
+   "À la gare, maman lui a fait quatre bises.",
+   0.3
+  ],
+  [
+   "narr",
+   "Oliver a reculé. Droit dans les bras du maire. Trois bises.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le soir, à table, on était douze. Quatre bises chacun.",
+   0.4
+  ],
+  [
+   "narr",
+   "Quarante-huit bises.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mercredi, il a croisé toute ma classe. Vingt-huit élèves. Deux bises.",
+   0.4
+  ],
+  [
+   "narr",
+   "Cinquante-six.",
+   0.6
+  ],
+  [
+   "narr",
+   "Jeudi matin, Oliver avait pris le premier train.",
+   0.4
+  ],
+  [
+   "narr",
+   "Il a laissé un mot : « Trop de joues. »",
+   0.6
+  ],
+  [
+   "narr",
+   "Et il n'est pas parti seul.",
+   0.5
+  ],
+  [
+   "narr",
+   "Papi est parti avec lui. À Londres.",
+   0.4
+  ],
+  [
+   "narr",
+   "Là-bas, personne ne le surveille.",
+   0.5
+  ],
+  [
+   "narr",
+   "Il nous envoie des cartes postales. Sans bisous.",
+   0.8
+  ],
+  [
+   "narr",
+   "Et chez toi, c'est combien ?"
+  ]
+ ]
+}

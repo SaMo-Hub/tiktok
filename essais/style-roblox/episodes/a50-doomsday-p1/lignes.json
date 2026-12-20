@@ -1,0 +1,142 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, il n'y a pas un seul univers. Il y en a des milliers. Empilés comme les pages d'un livre.",
+  "debut": 0.25,
+  "fin": 5.024
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Et depuis une semaine, ils se rentrent dedans. Chaque choc efface un monde entier.",
+  "debut": 5.454,
+  "fin": 8.803
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Derrière les chocs, il y a un seul homme. Docteur Fatalis.",
+  "debut": 9.183,
+  "fin": 11.94
+ },
+ {
+  "ligne": 3,
+  "qui": "fatalis",
+  "texte": "S'il ne doit rester qu'un monde… ce sera le mien.",
+  "debut": 12.32,
+  "fin": 14.871
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Alors Captain America a fait ce que personne n'avait jamais fait. Il a appelé tout le monde. De tous les univers.",
+  "debut": 15.401,
+  "fin": 20.213
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Doctor Strange a ouvert les portes. Et ils sont arrivés.",
+  "debut": 20.543,
+  "fin": 23.217
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Thor, par la foudre. Black Panther, depuis le Wakanda. Wolverine… par la mauvaise porte.",
+  "debut": 23.497,
+  "fin": 28.88
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Les Quatre Fantastiques, d'un univers où on ne les connaît pas encore. Un homme élastique. Une femme invisible. Un homme en feu. Et un rocher qui parle.",
+  "debut": 29.21,
+  "fin": 35.836
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Et Spider-Man. En retard. Évidemment.",
+  "debut": 36.166,
+  "fin": 38.282
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Ils étaient cent contre un. Fatalis n'a même pas bougé.",
+  "debut": 38.712,
+  "fin": 41.196
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Thor a frappé. La foudre est entrée dans l'armure… et elle est ressortie contre lui.",
+  "debut": 41.576,
+  "fin": 45.243
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "La Torche l'a enflammé. Les flammes sont devenues vertes. Et elles lui obéissaient.",
+  "debut": 45.523,
+  "fin": 48.875
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Captain America a lancé son bouclier. Fatalis l'a arrêté. D'un doigt.",
+  "debut": 49.155,
+  "fin": 52.779
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "En trois minutes, la moitié des héros était à terre.",
+  "debut": 53.209,
+  "fin": 55.288
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Il ne restait que Spider-Man. Seul.",
+  "debut": 55.718,
+  "fin": 57.773
+ },
+ {
+  "ligne": 15,
+  "qui": "spidey",
+  "texte": "Vous voulez tous nous effacer… Mais pourquoi ?",
+  "debut": 58.303,
+  "fin": 60.274
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Fatalis a posé la main sur son masque. Et il l'a enlevé.",
+  "debut": 60.804,
+  "fin": 63.255
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Spider-Man a lâché sa toile. Ce visage, il le connaissait. Il l'avait vu mourir.",
+  "debut": 63.835,
+  "fin": 68.204
+ },
+ {
+  "ligne": 18,
+  "qui": "spidey",
+  "texte": "Monsieur Stark ?",
+  "debut": 68.634,
+  "fin": 69.313
+ },
+ {
+  "ligne": 19,
+  "qui": "fatalis",
+  "texte": "Pas tout à fait, gamin.",
+  "debut": 69.993,
+  "fin": 71.021
+ }
+]

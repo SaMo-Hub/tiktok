@@ -1,0 +1,21 @@
+{"duree_s": 62.1, "tonalite": "sol majeur", "tempo": 122, "graine": 1010, "sous_voix_lu": 17, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 28.4, "ambiance": "comique", "instrument": "sifflet"},
+  {"debut_s": 28.4, "fin_s": 41.9, "ambiance": "mystere"},
+  {"debut_s": 41.9, "fin_s": 53.0, "ambiance": "tension"},
+  {"debut_s": 54.8, "fin_s": 59.8, "ambiance": "revelation", "cale": false},
+  {"debut_s": 59.8, "fin_s": 62.1, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 0.9, "type": "stop", "reprise_s": 1.5},
+  {"t_s": 53.0, "type": "stop", "reprise_s": 54.8},
+  {"t_s": 54.85, "type": "stab"}
+ ],
+ "bruitages": [
+  {"t_s": 0.3, "type": "whoosh"}, {"t_s": 1.0, "type": "tampon"}, {"t_s": 3.0, "type": "tictac"}, {"t_s": 5.1, "type": "impact"},
+  {"t_s": 8.7, "type": "boing"}, {"t_s": 12.9, "type": "ding"}, {"t_s": 16.8, "type": "whoosh", "sens": "droite"},
+  {"t_s": 19.2, "type": "tampon"}, {"t_s": 21.2, "type": "pop"}, {"t_s": 24.8, "type": "ding"}, {"t_s": 27.5, "type": "boing"},
+  {"t_s": 31.1, "type": "ding"}, {"t_s": 34.2, "type": "tictac"}, {"t_s": 37.3, "type": "tampon"}, {"t_s": 42.0, "type": "whoosh"},
+  {"t_s": 44.6, "type": "impact"}, {"t_s": 46.2, "type": "pop"}, {"t_s": 48.6, "type": "grincement"}, {"t_s": 50.3, "type": "pop"},
+  {"t_s": 56.2, "type": "foule", "variante": "oh"}, {"t_s": 58.1, "type": "klaxon"}, {"t_s": 59.9, "type": "ding"}
+ ]}

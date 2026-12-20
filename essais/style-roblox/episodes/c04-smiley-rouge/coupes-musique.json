@@ -1,0 +1,36 @@
+{
+ "coupes_musique": [
+  [
+   28.25,
+   29.9
+  ],
+  [
+   102.25,
+   104.8
+  ],
+  [
+   108.3,
+   110.4
+  ]
+ ],
+ "baisses_musique": [
+  [
+   40.7,
+   42.2
+  ],
+  [
+   59.7,
+   61.0
+  ],
+  [
+   80.0,
+   83.7
+  ],
+  [
+   95.6,
+   100.6
+  ]
+ ],
+ "baisse_db": -12,
+ "pourquoi": "Musique commune des vidéos Roblox (TEMPOREX - Numbers). Coupures nettes sous « Vous ne m'attraperez jamais », sous « Je sais ce que tu as fait il y a des années » et sur « Il me surveillait, moi » ; baisse de 12 dB sous les répliques de la cheffe, sur le piège des suspects et sous le premier message"
+}

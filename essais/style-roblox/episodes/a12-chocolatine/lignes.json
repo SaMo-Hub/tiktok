@@ -1,0 +1,163 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, tu dois choisir ton camp : pain au chocolat ou chocolatine.",
+  "debut": 0.25,
+  "fin": 2.906
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Une seule boulangerie. Deux portes. Deux files.",
+  "debut": 3.286,
+  "fin": 5.63
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "À gauche, les « pain au chocolat ». À droite, les « chocolatine ». Et on ne se parle pas.",
+  "debut": 6.11,
+  "fin": 10.427
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Au collège, deux cantines. Au stade, deux tribunes. Le facteur fait deux tournées.",
+  "debut": 11.007,
+  "fin": 14.957
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "À la mairie, il y a deux maires. Ils se croisent dans l'escalier. Ils ne se disent pas bonjour.",
+  "debut": 15.537,
+  "fin": 19.106
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Même les pigeons ont choisi. Ceux de gauche ne mangent pas les miettes de droite.",
+  "debut": 19.686,
+  "fin": 22.401
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Le dimanche, les deux camps se lancent des croissants par-dessus la rue. Le croissant, lui, n'a rien demandé.",
+  "debut": 22.981,
+  "fin": 27.019
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Et chez moi, c'est la guerre.",
+  "debut": 27.599,
+  "fin": 29.732
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Maman est pain au chocolat. Papi est chocolatine.",
+  "debut": 30.212,
+  "fin": 32.35
+ },
+ {
+  "ligne": 9,
+  "qui": "mere",
+  "texte": "Pain au chocolat.",
+  "debut": 32.73,
+  "fin": 33.546
+ },
+ {
+  "ligne": 10,
+  "qui": "papi",
+  "texte": "Chocolatine.",
+  "debut": 33.826,
+  "fin": 34.74
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "À Noël, ils ont mangé dos à dos. Pendant six heures.",
+  "debut": 35.32,
+  "fin": 37.422
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Le sapin était coupé en deux. La bûche, personne n'a osé lui donner de nom.",
+  "debut": 37.902,
+  "fin": 40.907
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Ce matin, maman m'a envoyé à la boulangerie. Papi aussi. En même temps.",
+  "debut": 41.587,
+  "fin": 44.86
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Devant les deux portes, je n'ai pas su choisir.",
+  "debut": 45.34,
+  "fin": 46.928
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Alors je suis passé par derrière.",
+  "debut": 47.408,
+  "fin": 48.48
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Derrière le comptoir, il n'y avait qu'un seul four.",
+  "debut": 49.16,
+  "fin": 50.894
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Les mêmes viennoiseries, versées dans deux paniers. Une étiquette à gauche. Une étiquette à droite.",
+  "debut": 51.474,
+  "fin": 55.42
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "À gauche : un euro vingt. À droite : un euro quatre-vingts.",
+  "debut": 55.9,
+  "fin": 58.474
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Le boulanger m'a fait un clin d'œil.",
+  "debut": 59.054,
+  "fin": 60.234
+ },
+ {
+  "ligne": 20,
+  "qui": "boulanger",
+  "texte": "Chut. Tu veux un croissant ?",
+  "debut": 60.514,
+  "fin": 62.609
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Même viennoiserie. Deux prix. Le boulanger est très riche.",
+  "debut": 63.289,
+  "fin": 66.026
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Et toi, tu es quel camp ?",
+  "debut": 66.606,
+  "fin": 67.55
+ }
+]

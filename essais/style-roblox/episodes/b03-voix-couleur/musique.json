@@ -1,0 +1,24 @@
+{"duree_s": 74.2, "tonalite": "la mineur", "tempo": 100, "graine": 1313, "sous_voix_lu": 17, "remontee_db": 5,
+ "sections": [
+  {"debut_s": 0, "fin_s": 14.3, "ambiance": "comique"},
+  {"debut_s": 14.3, "fin_s": 32.3, "ambiance": "calme"},
+  {"debut_s": 32.3, "fin_s": 38.9, "ambiance": "calme", "melodie": false},
+  {"debut_s": 38.9, "fin_s": 50.4, "ambiance": "tension"},
+  {"debut_s": 50.6, "fin_s": 64.4, "ambiance": "revelation", "cale": false},
+  {"debut_s": 64.4, "fin_s": 72.3, "ambiance": "calme"},
+  {"debut_s": 72.3, "fin_s": 74.2, "ambiance": "final", "cale": false}
+ ],
+ "evenements": [
+  {"t_s": 19.2, "type": "stop", "reprise_s": 20.4},
+  {"t_s": 50.3, "type": "stop", "reprise_s": 50.6},
+  {"t_s": 50.6, "type": "stab"}
+ ],
+ "bruitages": [
+  {"t_s": 0.3, "type": "whoosh"}, {"t_s": 2.5, "type": "ding"}, {"t_s": 3.6, "type": "impact"}, {"t_s": 5.3, "type": "ding"},
+  {"t_s": 8.1, "type": "tampon"}, {"t_s": 11.8, "type": "boing"}, {"t_s": 14.4, "type": "foule", "variante": "murmure"},
+  {"t_s": 19.3, "type": "coulisse", "variante": "descend"}, {"t_s": 23.0, "type": "foule", "variante": "rires", "gain_db": -4},
+  {"t_s": 24.9, "type": "pop"}, {"t_s": 41.3, "type": "papier", "variante": "froisse"}, {"t_s": 44.5, "type": "coulisse", "variante": "monte"},
+  {"t_s": 48.8, "type": "pop"}, {"t_s": 50.6, "type": "impact", "gain_db": 3}, {"t_s": 54.7, "type": "impact"},
+  {"t_s": 56.5, "type": "boing"}, {"t_s": 59.3, "type": "bip"}, {"t_s": 64.5, "type": "ding"}, {"t_s": 69.8, "type": "pop"},
+  {"t_s": 72.5, "type": "ding"}
+ ]}

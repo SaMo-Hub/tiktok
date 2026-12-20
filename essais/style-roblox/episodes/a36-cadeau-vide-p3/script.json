@@ -1,0 +1,141 @@
+{
+ "titre": "Le cadeau vide — partie 3 : Minuit",
+ "voix_commune": {
+  "narr": "sacha",
+  "gaspard": {
+   "voix": "come"
+  },
+  "suie": {
+   "voix": "ombre",
+   "niveau_db": 0
+  },
+  "pia": {
+   "voix": "nina",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, ce que l'Homme de suie vole avant minuit, il le garde pour toujours. Il était minuit moins dix.",
+   0.4
+  ],
+  [
+   "suie",
+   "Moi aussi, j'avais une lettre. Je n'ai jamais compris comment on remplit une boîte.",
+   0
+  ],
+  [
+   "narr",
+   "Moi non plus. Alors j'ai pensé à Pia.",
+   0
+  ],
+  [
+   "narr",
+   "Pas à son étoile. À elle. À sa main dans la mienne, sous le sapin.",
+   0
+  ],
+  [
+   "narr",
+   "Le fond de la boîte s'est allumé.",
+   0.3
+  ],
+  [
+   "narr",
+   "J'ai ouvert le bocal au-dessus. L'étoile est entrée dans la boîte… et elle est ressortie deux fois plus grande.",
+   0.4
+  ],
+  [
+   "narr",
+   "La porte a explosé.",
+   0
+  ],
+  [
+   "suie",
+   "Donne-moi ça !",
+   0
+  ],
+  [
+   "gaspard",
+   "C'est quoi le plan ?",
+   0
+  ],
+  [
+   "narr",
+   "Je remplis. Toi, tu lances.",
+   0
+  ],
+  [
+   "narr",
+   "Gaspard me lançait les boîtes vides. Moi, je les ouvrais vers lui.",
+   0
+  ],
+  [
+   "narr",
+   "Et à chaque boîte, une lumière quittait son manteau. Vert. Bleu. Bleu. Or. Les pouvoirs rentraient à la maison.",
+   0
+  ],
+  [
+   "narr",
+   "Il rapetissait. La suie tombait de lui comme de la neige sale.",
+   0.3
+  ],
+  [
+   "narr",
+   "Minuit moins une. Il ne restait qu'un vieux monsieur. Avec un ruban blanc au poignet.",
+   0
+  ],
+  [
+   "suie",
+   "Cent ans… et personne ne m'a jamais rien offert.",
+   0.5
+  ],
+  [
+   "narr",
+   "Il me restait une boîte. La mienne. Je n'avais plus rien à mettre dedans.",
+   0
+  ],
+  [
+   "narr",
+   "Alors j'y ai mis ce qu'il n'avait jamais eu. Une étiquette. Avec son nom.",
+   0
+  ],
+  [
+   "narr",
+   "« Pour Anselme. »",
+   0.9
+  ],
+  [
+   "narr",
+   "Minuit. Toutes les boîtes de l'atelier sont parties par les cheminées.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le matin de Noël, toute la ville avait retrouvé ses pouvoirs. Et personne ne savait qui les avait posés.",
+   0.4
+  ],
+  [
+   "narr",
+   "Sous le sapin, il y avait une boîte de plus. Ruban or. Pour ma mère.",
+   0
+  ],
+  [
+   "mere",
+   "Sam… c'est toi ?",
+   0.4
+  ],
+  [
+   "narr",
+   "Personne ne sait qui pose les cadeaux. Moi, si.",
+   0
+  ]
+ ]
+}

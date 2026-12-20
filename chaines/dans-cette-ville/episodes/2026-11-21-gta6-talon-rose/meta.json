@@ -1,0 +1,31 @@
+{
+  "titre": "Dans cette ville, tout le monde joue à GTA 6. Sauf moi.",
+  "texte_tiktok": "Dans cette ville, tout le monde joue à GTA 6. Sauf moi 👠 Le magasin de chaussures… mais oui. Hush hush hush.\n\n#gta6 #roblox #robloxstory #dansCetteVille #humour",
+  "pret_a_publier": true,
+  "publier_avant": "2026-11-23",
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 62.7
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (fourni par Sacha)",
+    "attribution": null,
+    "extrait_tiers": "mème « hush hush hush » (fourni par Sacha, 22/11/2026), musique de fond retirée, à la place des « hush » du narrateur à 68,1 s"
+  },
+  "source": "essais/style-roblox/episodes/06-gta6-v3 (tournage Roblox Studio, studio/Ep06.lua), version 3b du 22/11/2026 : musique baissée plutôt que coupée (coupures sur maman, « Zéro », fin) et mème « hush » de Sacha",
+  "publication": {
+    "buffer_post": "6b0246d7cc364169c11bcedf",
+    "prevue": "2026-11-22T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-cette-ville/2026-11-21-gta6-talon-rose",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795311316/tiktok/dans-cette-ville/2026-11-21-gta6-talon-rose.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-22T16:03:58.238Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7711026625156042016"
+  },
+  "statut": "publiée",
+  "remplace": "première version (talon rose v1) supprimée de Buffer le 21/11/2026 à 14 h 30 : visages, rythme et voix refaits",
+  "blocage": null
+}

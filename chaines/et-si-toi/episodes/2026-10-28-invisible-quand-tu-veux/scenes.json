@@ -1,0 +1,169 @@
+{
+  "slug": "2026-10-28-invisible-quand-tu-veux",
+  "title": "Et si tu pouvais devenir invisible quand tu veux ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "photo",
+      "text": "Regarde bien cette photo. Quatre amis, un soir d'été.",
+      "pause": 0.25
+    },
+    {
+      "id": "s01b",
+      "shot": "photo",
+      "text": "Maintenant, regarde encore. Ils ne sont plus que trois.",
+      "pause": 0.2
+    },
+    {
+      "id": "s01c",
+      "shot": "photo",
+      "text": "Et aucun d'eux ne se demande où est passé le quatrième.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02",
+      "shot": "salon",
+      "text": "Le quatrième, c'est toi. Depuis ce matin, tu peux devenir invisible. Il suffit d'y penser.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "salon",
+      "text": "Tu y repenses… et tu reviens.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "jour1",
+      "text": "Jour un.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04",
+      "shot": "reunion",
+      "text": "Réunion de deux heures ? Tu disparais. Personne ne te cherche.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05",
+      "shot": "porte",
+      "text": "Ton pote rentre chez lui. Tu claques la porte derrière lui.",
+      "pause": 0.1
+    },
+    {
+      "id": "s05b",
+      "shot": "porte",
+      "text": "« Ah ! Il y a quelqu'un ? »",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s05c",
+      "shot": "porte",
+      "text": "Tu ris pendant dix minutes.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "rue",
+      "text": "Dans la rue, plus de regards. Plus de jugements. Tu es libre.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "jour12",
+      "text": "Jour douze.",
+      "pause": 0.15
+    },
+    {
+      "id": "s07b",
+      "shot": "canape",
+      "text": "Tu restes invisible des journées entières. C'est tellement reposant.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "stagiaire",
+      "text": "Un matin, tu réapparais au bureau. Ta collègue te sourit :",
+      "pause": 0.1
+    },
+    {
+      "id": "s08b",
+      "shot": "stagiaire",
+      "text": "« Bonjour ! Vous êtes le nouveau stagiaire ? »",
+      "pause": 0.3,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+0%"
+      }
+    },
+    {
+      "id": "s09",
+      "shot": "table",
+      "text": "Chez ta mère, la table est mise. Trois assiettes.",
+      "pause": 0.15
+    },
+    {
+      "id": "s09b",
+      "shot": "table",
+      "text": "La tienne n'y est plus.",
+      "pause": 0.3
+    },
+    {
+      "id": "s10",
+      "shot": "telephone",
+      "text": "Ton anniversaire passe. Zéro message.",
+      "pause": 0.3
+    },
+    {
+      "id": "s11",
+      "shot": "cerveau",
+      "text": "Ton pouvoir n'efface pas seulement ton corps. Il t'efface… de la tête des autres.",
+      "pause": 0.35
+    },
+    {
+      "id": "s12",
+      "shot": "jour40",
+      "text": "Jour quarante.",
+      "pause": 0.15
+    },
+    {
+      "id": "s13",
+      "shot": "cri",
+      "text": "Tu restes visible, de toutes tes forces.",
+      "pause": 0.15
+    },
+    {
+      "id": "s13b",
+      "shot": "cri",
+      "text": "Tu cries ton prénom au milieu de la rue.",
+      "pause": 0.2
+    },
+    {
+      "id": "s13c",
+      "shot": "cri",
+      "text": "Personne ne se retourne.",
+      "pause": 0.4
+    },
+    {
+      "id": "s14",
+      "shot": "photoFin",
+      "text": "Ce soir, ton meilleur ami retrouve une vieille photo. Il la regarde longtemps.",
+      "pause": 0.2
+    },
+    {
+      "id": "s14b",
+      "shot": "photoFin",
+      "text": "Sur la photo, il ne voit plus que trois amis.",
+      "pause": 0.6
+    }
+  ]
+}

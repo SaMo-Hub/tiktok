@@ -1,0 +1,42 @@
+# Système
+._*
+.DS_Store
+
+# Dépendances et environnements (se réinstallent)
+node_modules/
+outils/python/.venv*/
+**/pipeline/.venv
+__pycache__/
+*.pyc
+.cache/
+dist/
+*.map
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Rendus et sorties (trop lourds, se refabriquent)
+out/
+**/remotion/out/
+*.mp4
+*.webm
+*.mov
+*.log
+.voix-max/
+
+# Médias générés ou de référence : exclus partout…
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.raw
+*.npz
+
+# … sauf les briques nécessaires pour fabriquer sur une autre machine
+!assets/voix/**
+!**/public/**
+!bibliotheque/**
+!chaines/pas-un-radis/marque/**

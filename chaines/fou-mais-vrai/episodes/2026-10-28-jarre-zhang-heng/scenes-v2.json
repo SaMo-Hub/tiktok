@@ -1,0 +1,116 @@
+[
+ {
+  "id": "accroche",
+  "line": 0,
+  "decor": "salle du trône, très gros plan",
+  "cadrage": "image de contrôle, lente avancée vers le dragon",
+  "action": "la bille tombe sur « tombe »"
+ },
+ {
+  "id": "cour",
+  "line": 1,
+  "decor": "salle du trône",
+  "cadrage": "plan d'ensemble",
+  "action": "carton « CHINE · AN 132 »"
+ },
+ {
+  "id": "zhang",
+  "line": 1,
+  "word": "Zhang",
+  "decor": "salle du trône",
+  "cadrage": "plan moyen",
+  "action": "étiquette « ZHANG HENG, astronome de l'empereur »"
+ },
+ {
+  "id": "jarre",
+  "line": 2,
+  "decor": "salle du trône",
+  "cadrage": "la jarre tourne, zoom sur une gueule puis sur le crapaud",
+  "action": "« Chacun » → dragon, « crapaud » → crapaud"
+ },
+ {
+  "id": "idee",
+  "line": 3,
+  "decor": "parchemin, vue du dessus",
+  "cadrage": "frontal",
+  "action": "la bille de l'ouest tombe, flèche « SÉISME À L'OUEST »"
+ },
+ {
+  "id": "nuit",
+  "line": 4,
+  "decor": "salle du trône, la nuit (décor peint)",
+  "cadrage": "lente avancée",
+  "action": "la jarre seule sous la lune"
+ },
+ {
+  "id": "clac",
+  "line": 4,
+  "decor": "gros plan du dragon, étalonné nuit",
+  "cadrage": "avancée vers la jarre",
+  "action": "« CLAC ! », la bille tombe dans la gueule du crapaud",
+  "word": "clac"
+ },
+ {
+  "id": "rien",
+  "line": 5,
+  "decor": "salle du trône",
+  "cadrage": "plan d'ensemble",
+  "action": "la cour immobile, le vase ne bouge pas"
+ },
+ {
+  "id": "rivaux",
+  "line": 6,
+  "decor": "salle du trône",
+  "cadrage": "gros plan sur les rivaux",
+  "action": "ils rient, Zhang Heng grimace au fond"
+ },
+ {
+  "id": "messager",
+  "line": 7,
+  "decor": "porte du palais",
+  "cadrage": "plan latéral",
+  "action": "le messager au galop dans la poussière"
+ },
+ {
+  "id": "carte",
+  "line": 8,
+  "decor": "carte de la Chine des Han",
+  "cadrage": "frontal",
+  "action": "ondes sur Longxi, distance jusqu'à Luoyang"
+ },
+ {
+  "id": "triomphe",
+  "line": 9,
+  "decor": "salle du trône",
+  "cadrage": "recul",
+  "action": "toute la cour en choc, Zhang Heng ravi"
+ },
+ {
+  "id": "coupe",
+  "line": 10,
+  "decor": "vue en coupe (plan bleu)",
+  "cadrage": "frontal",
+  "action": "le pendule penche sur « pencher », la gueule s'ouvre sur « ouvrait »"
+ },
+ {
+  "id": "disparu",
+  "line": 11,
+  "decor": "salle du trône, la nuit",
+  "cadrage": "fixe",
+  "action": "la jarre s'efface, points d'interrogation"
+ },
+ {
+  "id": "sismo",
+  "line": 12,
+  "decor": "sismographe moderne",
+  "cadrage": "frontal",
+  "action": "tracé du séisme, carton « ≈ 2 000 ANS »"
+ },
+ {
+  "id": "boucle",
+  "line": 13,
+  "decor": "salle du trône, très gros plan",
+  "cadrage": "retour exact au cadrage de l'accroche",
+  "action": "la vidéo boucle"
+ }
+]

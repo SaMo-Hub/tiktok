@@ -1,0 +1,191 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, en décembre, si tu mesures moins d'un mètre cinquante… tu deviens un lutin.",
+  "debut": 0.25,
+  "fin": 3.764
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Le boulanger s'est fait une banane de cheveux. Pouf. La banane aussi.",
+  "debut": 4.144,
+  "fin": 7.701
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Maman fait un mètre cinquante et un. En décembre, elle ne se baisse plus. Jamais.",
+  "debut": 8.081,
+  "fin": 11.131
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le maire, lui, ne quitte jamais ses chaussures. Même au lit.",
+  "debut": 11.511,
+  "fin": 13.933
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Un mètre cinquante-deux. Tranquille.",
+  "debut": 14.313,
+  "fin": 16.863
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Papi, lui, fait un mètre cinquante-cinq. Mais chaque premier décembre, il a mal au dos.",
+  "debut": 17.243,
+  "fin": 20.857
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Tous les ans, il part avec les lutins. Et il revient le vingt-cinq au matin.",
+  "debut": 21.237,
+  "fin": 24.199
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Mamie aussi partait avec eux. Un mètre quarante-cinq. Il y a dix ans, elle n'est pas revenue.",
+  "debut": 24.579,
+  "fin": 28.463
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Papi n'en parle jamais.",
+  "debut": 28.843,
+  "fin": 29.656
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Mais cette année, le vingt décembre, une lettre est arrivée.",
+  "debut": 30.036,
+  "fin": 31.918
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "« Commande spéciale : un million de cadeaux. Les lutins rentreront en mars. »",
+  "debut": 32.298,
+  "fin": 35.479
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Signé : le maire.",
+  "debut": 35.859,
+  "fin": 36.766
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Un Noël sans papi. Le premier de ma vie.",
+  "debut": 37.146,
+  "fin": 39.094
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Alors j'ai décidé de rapetisser.",
+  "debut": 39.474,
+  "fin": 40.632
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Sans chaussures : un mètre cinquante et un. La tête rentrée : un mètre cinquante et demi.",
+  "debut": 41.012,
+  "fin": 44.384
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Le soir, on est plus petit d'un centimètre. C'est vrai. C'est la science.",
+  "debut": 44.764,
+  "fin": 47.584
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Et avec le sac de croquettes de Biscotte sur la tête… un mètre quarante-neuf.",
+  "debut": 47.964,
+  "fin": 50.755
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Pouf.",
+  "debut": 51.235,
+  "fin": 51.58
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "L'atelier, c'était une usine immense. Des milliers de lutins. Que des gens de ma ville.",
+  "debut": 51.96,
+  "fin": 56.263
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Le boulanger faisait des peluches en forme de croissant.",
+  "debut": 56.643,
+  "fin": 58.556
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Mais papi n'était pas à son établi. Juste son bonnet, sur le tabouret.",
+  "debut": 58.936,
+  "fin": 62.197
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Un vieux lutin m'a dit : « Ton papi ? Tous les soirs, il monte là-haut. Dans le bureau du Père Noël. »",
+  "debut": 62.577,
+  "fin": 67.206
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "En haut, la porte était entrouverte.",
+  "debut": 67.586,
+  "fin": 68.893
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Papi était là. Il portait le manteau rouge. Le vrai.",
+  "debut": 69.273,
+  "fin": 71.528
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Derrière le bureau, le grand fauteuil était tourné vers la fenêtre.",
+  "debut": 71.908,
+  "fin": 74.184
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Et une voix a dit : « Il te va bien, mon chéri. »",
+  "debut": 74.564,
+  "fin": 76.551
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Le fauteuil a commencé à tourner.",
+  "debut": 77.231,
+  "fin": 78.483
+ }
+]

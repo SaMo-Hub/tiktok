@@ -1,0 +1,131 @@
+{
+  "slug": "2026-11-03-batterie-ton-energie",
+  "title": "Et si ta batterie de téléphone était ta propre énergie ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton téléphone est à un pour cent.",
+      "pause": 0.1
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et toi aussi.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Depuis ce matin, ta batterie, c'est ton énergie.",
+      "pause": 0.1
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Ton téléphone se vide ? Tu te vides avec lui.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "matin",
+      "text": "À cent pour cent, tu es une fusée : tu montes les escaliers en courant, tu réponds à tous tes messages.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03b",
+      "shot": "scroll",
+      "text": "Sauf que chaque vidéo que tu regardes te coûte un pour cent.",
+      "pause": 0.1
+    },
+    {
+      "id": "s03c",
+      "shot": "scroll",
+      "text": "Comme celle-ci.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Batterie faible : vingt pour cent.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "reunion",
+      "text": "En pleine réunion, tu bâilles. Tes paupières pèsent une tonne.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04b",
+      "shot": "reunion",
+      "text": "Alors tu passes en mode économie d'énergie. Ton visage devient tout gris.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04c",
+      "shot": "reunion",
+      "text": "Ton patron te pose une question. Tu réponds… trois minutes plus tard.",
+      "pause": 0.35
+    },
+    {
+      "id": "s04d",
+      "shot": "maman",
+      "text": "Là-dessus, ta mère t'appelle. Quarante-cinq minutes. Tu t'endors pendant qu'elle parle.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Batterie faible : cinq pour cent.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "prise",
+      "text": "Tu rampes jusqu'à la seule prise du bureau. Ton collègue te prête son chargeur.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05b",
+      "shot": "cable",
+      "text": "Mauvais câble.",
+      "pause": 0.4
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Batterie critique : un pour cent.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06",
+      "shot": "metro",
+      "text": "Dans le métro, tes jambes lâchent. Tu glisses le long de la barre, devant tout le wagon.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "heros",
+      "text": "Et là, un inconnu s'agenouille, et sort une batterie externe. Avec le bon câble. Tout le wagon applaudit.",
+      "pause": 0.2
+    },
+    {
+      "id": "s07b",
+      "shot": "heros",
+      "text": "Deux pour cent : tu rouvres les yeux. Dix pour cent : tu lui demandes d'être ton meilleur ami.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "fin",
+      "text": "Tu te relèves, tu le remercies… et tu rouvres TikTok.",
+      "pause": 0.5
+    }
+  ]
+}

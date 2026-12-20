@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque fois que tu ouvrais le frigo pour rien, tu prenais un kilo ?",
+  "texte_tiktok": "Et si chaque fois que tu ouvrais le frigo pour rien, tu prenais un kilo ? L'ennui de minuit, le télétravail, le cadenas… et samedi, le costume du mariage doit encore fermer 🧊 Tu l'ouvres combien de fois par soir, toi ?\n\n#etsitoi #etsi #superpouvoir #frigo #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; réplique du chef : fr-FR-HenriNeural +2 % −12 Hz",
+  "duree_s": 68.5,
+  "couverture": {
+    "image_s": 25.2,
+    "texte": "+1 KG PAR OUVERTURE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6afaa18ca869c35e5bc1584b",
+    "prevue": "2026-11-17T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-16-frigo-pour-rien",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794810250/tiktok/et-si-toi/2026-11-16-frigo-pour-rien.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-17T06:32:02.815Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7709024041704688929"
+  },
+  "pret_a_publier": true
+}

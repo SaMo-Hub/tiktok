@@ -1,0 +1,28 @@
+{
+  "titre": "Dans mon monde, pour tes dix ans, la mer t'apporte un fruit.",
+  "texte_tiktok": "Dans mon monde, pour tes 10 ans, la mer t'apporte un fruit 🌀 Moi, j'ai eu le pouvoir le plus nul… jusqu'au jour où l'homme de sable est arrivé. Toi, tu aurais voulu quel pouvoir ?\n\n#roblox #robloxstory #dansmonmonde #pirate #anime",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 108.8
+  },
+  "musique": {
+    "fichier": "TEMPOREX « Numbers » (essais/style-roblox/musique-gta/, même musique que les autres vidéos Roblox), posée par outils/musique_coupee.py",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/c01-roi-des-pirates (tournage Roblox Studio image par image à 30 i/s, studio/C01.lua), adaptation française du script de la vidéo One Piece de yougplat, décision de Sacha du 22/11/2026",
+  "publication": {
+    "buffer_post": "6b0452a5386e40cc7f027202",
+    "prevue": "2026-11-23T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-mon-monde/2026-11-23-fruit-a-spirales",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795445408/tiktok/dans-mon-monde/2026-11-23-fruit-a-spirales.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-23T18:05:42.323Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7711428806996757793"
+  },
+  "statut": "publiée",
+  "blocage": null
+}

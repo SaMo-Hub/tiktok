@@ -1,0 +1,2630 @@
+{
+"duree": 106.278,
+"mots": [
+{
+"mot": "Dans",
+"debut": 0.25,
+"fin": 0.334,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "ce",
+"debut": 0.334,
+"fin": 0.449,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "monde",
+"debut": 0.449,
+"fin": 0.671,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "à",
+"debut": 0.819,
+"fin": 0.844,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "treize",
+"debut": 0.844,
+"fin": 1.058,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "ans",
+"debut": 1.058,
+"fin": 1.189,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "ta",
+"debut": 1.428,
+"fin": 1.493,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "voix",
+"debut": 1.493,
+"fin": 1.617,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "prend",
+"debut": 1.617,
+"fin": 1.74,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "une",
+"debut": 1.74,
+"fin": 1.806,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "couleur",
+"debut": 1.806,
+"fin": 2.201,
+"ligne": 0,
+"qui": "lucas"
+},
+{
+"mot": "La",
+"debut": 2.237,
+"fin": 2.301,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "mienne",
+"debut": 2.301,
+"fin": 2.515,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "est",
+"debut": 2.515,
+"fin": 2.556,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "sortie",
+"debut": 2.556,
+"fin": 2.787,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "grise",
+"debut": 2.787,
+"fin": 3.181,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "Et",
+"debut": 3.416,
+"fin": 3.515,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "devant",
+"debut": 3.515,
+"fin": 3.704,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "Hugo",
+"debut": 3.704,
+"fin": 3.975,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "j'allais",
+"debut": 4.214,
+"fin": 4.395,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 4.395,
+"fin": 4.469,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "rendre",
+"debut": 4.469,
+"fin": 4.674,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "rouge",
+"debut": 4.674,
+"fin": 5.003,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "Pour",
+"debut": 5.23,
+"fin": 5.386,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 5.386,
+"fin": 5.46,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "vie",
+"debut": 5.46,
+"fin": 5.715,
+"ligne": 1,
+"qui": "lucas"
+},
+{
+"mot": "J'ai",
+"debut": 5.96,
+"fin": 6.066,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "ouvert",
+"debut": 6.066,
+"fin": 6.255,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 6.255,
+"fin": 6.321,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "bouche",
+"debut": 6.321,
+"fin": 6.675,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "Et",
+"debut": 6.914,
+"fin": 7.037,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "Clémence",
+"debut": 7.037,
+"fin": 7.44,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "m'a",
+"debut": 7.44,
+"fin": 7.539,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "pris",
+"debut": 7.539,
+"fin": 7.654,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 7.654,
+"fin": 7.728,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 7.728,
+"fin": 7.958,
+"ligne": 2,
+"qui": "lucas"
+},
+{
+"mot": "Pouf",
+"debut": 8.43,
+"fin": 8.796,
+"ligne": 3,
+"qui": "lucas"
+},
+{
+"mot": "Violet",
+"debut": 9.488,
+"fin": 9.986,
+"ligne": 4,
+"qui": "lucas"
+},
+{
+"mot": "Hugo",
+"debut": 10.694,
+"fin": 10.925,
+"ligne": 5,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 10.925,
+"fin": 10.991,
+"ligne": 5,
+"qui": "lucas"
+},
+{
+"mot": "voulu",
+"debut": 10.991,
+"fin": 11.164,
+"ligne": 5,
+"qui": "lucas"
+},
+{
+"mot": "rire",
+"debut": 11.164,
+"fin": 11.517,
+"ligne": 5,
+"qui": "lucas"
+},
+{
+"mot": "Pouf",
+"debut": 11.744,
+"fin": 12.097,
+"ligne": 5,
+"qui": "lucas"
+},
+{
+"mot": "rose",
+"debut": 12.278,
+"fin": 12.475,
+"ligne": 5,
+"qui": "lucas"
+},
+{
+"mot": "pâle",
+"debut": 12.475,
+"fin": 12.813,
+"ligne": 5,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 13.311,
+"fin": 13.384,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "violet",
+"debut": 13.384,
+"fin": 13.664,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "ça",
+"debut": 13.886,
+"fin": 13.976,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "n'existait",
+"debut": 13.976,
+"fin": 14.297,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "pas.",
+"debut": 14.297,
+"fin": 14.511,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 14.766,
+"fin": 14.873,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "soir",
+"debut": 14.873,
+"fin": 15.037,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "même",
+"debut": 15.037,
+"fin": 15.292,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "j'étais",
+"debut": 15.473,
+"fin": 15.671,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "aux",
+"debut": 15.671,
+"fin": 15.72,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "infos",
+"debut": 15.72,
+"fin": 16.09,
+"ligne": 6,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 16.479,
+"fin": 16.535,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "présentateur",
+"debut": 16.535,
+"fin": 17.077,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "m'a",
+"debut": 17.086,
+"fin": 17.176,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "demandé",
+"debut": 17.176,
+"fin": 17.439,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 17.439,
+"fin": 17.521,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "dire",
+"debut": 17.521,
+"fin": 17.653,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "bonjour",
+"debut": 17.653,
+"fin": 18.089,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "Ma",
+"debut": 18.344,
+"fin": 18.442,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 18.443,
+"fin": 18.566,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "gauche",
+"debut": 18.566,
+"fin": 18.854,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "sortait",
+"debut": 18.862,
+"fin": 19.109,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "du",
+"debut": 19.109,
+"fin": 19.183,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "cadre",
+"debut": 19.183,
+"fin": 19.561,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "Clémence",
+"debut": 19.796,
+"fin": 20.223,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "était",
+"debut": 20.265,
+"fin": 20.396,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "sous",
+"debut": 20.396,
+"fin": 20.487,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 20.487,
+"fin": 20.569,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "table",
+"debut": 20.569,
+"fin": 20.964,
+"ligne": 7,
+"qui": "lucas"
+},
+{
+"mot": "Toute",
+"debut": 21.409,
+"fin": 21.508,
+"ligne": 8,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 21.508,
+"fin": 21.599,
+"ligne": 8,
+"qui": "lucas"
+},
+{
+"mot": "ville",
+"debut": 21.599,
+"fin": 21.821,
+"ligne": 8,
+"qui": "lucas"
+},
+{
+"mot": "voulait",
+"debut": 21.821,
+"fin": 21.994,
+"ligne": 8,
+"qui": "lucas"
+},
+{
+"mot": "du",
+"debut": 21.994,
+"fin": 22.068,
+"ligne": 8,
+"qui": "lucas"
+},
+{
+"mot": "violet",
+"debut": 22.068,
+"fin": 22.397,
+"ligne": 8,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 22.457,
+"fin": 22.522,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "principal",
+"debut": 22.522,
+"fin": 22.991,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 23.032,
+"fin": 23.081,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "tenu",
+"debut": 23.081,
+"fin": 23.262,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 23.262,
+"fin": 23.336,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 23.336,
+"fin": 23.451,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "du",
+"debut": 23.451,
+"fin": 23.525,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "boulanger",
+"debut": 23.525,
+"fin": 23.969,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "Pouf",
+"debut": 24.209,
+"fin": 24.644,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "Marron",
+"debut": 24.866,
+"fin": 25.294,
+"ligne": 9,
+"qui": "lucas"
+},
+{
+"mot": "Les",
+"debut": 25.789,
+"fin": 25.861,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "menteurs",
+"debut": 25.861,
+"fin": 26.223,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "ont",
+"debut": 26.264,
+"fin": 26.306,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "essayé",
+"debut": 26.306,
+"fin": 26.61,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "à",
+"debut": 26.61,
+"fin": 26.667,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "deux",
+"debut": 26.667,
+"fin": 26.906,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "Pouf",
+"debut": 27.145,
+"fin": 27.458,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "rouge",
+"debut": 27.68,
+"fin": 28.025,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "Mais",
+"debut": 28.255,
+"fin": 28.378,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "en",
+"debut": 28.378,
+"fin": 28.452,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "stéréo",
+"debut": 28.452,
+"fin": 28.904,
+"ligne": 10,
+"qui": "lucas"
+},
+{
+"mot": "Papi",
+"debut": 29.38,
+"fin": 29.606,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 29.606,
+"fin": 29.647,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "pris",
+"debut": 29.647,
+"fin": 29.77,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 29.77,
+"fin": 29.844,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 29.844,
+"fin": 29.959,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 29.959,
+"fin": 30.025,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "Mamie",
+"debut": 30.025,
+"fin": 30.296,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "pendant",
+"debut": 30.305,
+"fin": 30.494,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "le",
+"debut": 30.494,
+"fin": 30.543,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "Monopoly",
+"debut": 30.543,
+"fin": 30.987,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "Rouge",
+"debut": 31.209,
+"fin": 31.62,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "Elle",
+"debut": 31.838,
+"fin": 31.994,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "l'a",
+"debut": 31.994,
+"fin": 32.068,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "lâchée",
+"debut": 32.068,
+"fin": 32.455,
+"ligne": 11,
+"qui": "lucas"
+},
+{
+"mot": "Les",
+"debut": 32.926,
+"fin": 33.015,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "jumelles",
+"debut": 33.015,
+"fin": 33.279,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 33.279,
+"fin": 33.336,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 33.336,
+"fin": 33.402,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "boulangerie",
+"debut": 33.402,
+"fin": 33.821,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "ont",
+"debut": 33.862,
+"fin": 33.912,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "essayé",
+"debut": 33.912,
+"fin": 34.372,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "Pouf",
+"debut": 34.611,
+"fin": 35.047,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "Beige",
+"debut": 35.269,
+"fin": 35.722,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "Elles",
+"debut": 35.959,
+"fin": 36.058,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "en",
+"debut": 36.058,
+"fin": 36.165,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "ont",
+"debut": 36.165,
+"fin": 36.256,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "pleuré",
+"debut": 36.256,
+"fin": 36.617,
+"ligne": 12,
+"qui": "lucas"
+},
+{
+"mot": "Hugo",
+"debut": 37.08,
+"fin": 37.311,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 37.344,
+"fin": 37.426,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "essayé",
+"debut": 37.426,
+"fin": 37.722,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "avec",
+"debut": 37.722,
+"fin": 37.878,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "toute",
+"debut": 37.878,
+"fin": 38.001,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "sa",
+"debut": 38.001,
+"fin": 38.084,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "bande",
+"debut": 38.084,
+"fin": 38.413,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "Pouf",
+"debut": 38.652,
+"fin": 38.956,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "pouf",
+"debut": 38.956,
+"fin": 39.269,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "pouf",
+"debut": 39.277,
+"fin": 39.639,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "Rouge",
+"debut": 39.861,
+"fin": 40.223,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "rouge",
+"debut": 40.42,
+"fin": 40.708,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "rouge",
+"debut": 40.889,
+"fin": 41.218,
+"ligne": 13,
+"qui": "lucas"
+},
+{
+"mot": "Moi",
+"debut": 41.62,
+"fin": 41.798,
+"ligne": 14,
+"qui": "lucas"
+},
+{
+"mot": "il",
+"debut": 42.029,
+"fin": 42.103,
+"ligne": 14,
+"qui": "lucas"
+},
+{
+"mot": "me",
+"debut": 42.103,
+"fin": 42.177,
+"ligne": 14,
+"qui": "lucas"
+},
+{
+"mot": "suffisait",
+"debut": 42.177,
+"fin": 42.489,
+"ligne": 14,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 42.489,
+"fin": 42.555,
+"ligne": 14,
+"qui": "lucas"
+},
+{
+"mot": "Clémence",
+"debut": 42.555,
+"fin": 43.048,
+"ligne": 14,
+"qui": "lucas"
+},
+{
+"mot": "À",
+"debut": 43.648,
+"fin": 43.657,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 43.657,
+"fin": 43.731,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "cantine",
+"debut": 43.731,
+"fin": 44.109,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "on",
+"debut": 44.323,
+"fin": 44.339,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "me",
+"debut": 44.339,
+"fin": 44.413,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "servait",
+"debut": 44.413,
+"fin": 44.611,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "en",
+"debut": 44.611,
+"fin": 44.66,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "premier",
+"debut": 44.66,
+"fin": 45.013,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 45.268,
+"fin": 45.375,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "prof",
+"debut": 45.375,
+"fin": 45.589,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "m'interrogeait",
+"debut": 45.589,
+"fin": 46.058,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "juste",
+"debut": 46.099,
+"fin": 46.362,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "pour",
+"debut": 46.362,
+"fin": 46.453,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 46.453,
+"fin": 46.502,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "couleur",
+"debut": 46.502,
+"fin": 46.921,
+"ligne": 15,
+"qui": "lucas"
+},
+{
+"mot": "Hugo",
+"debut": 47.167,
+"fin": 47.356,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "mangeait",
+"debut": 47.356,
+"fin": 47.57,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "tout",
+"debut": 47.57,
+"fin": 47.66,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "seul",
+"debut": 47.66,
+"fin": 48.014,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "Plus",
+"debut": 48.249,
+"fin": 48.38,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "personne",
+"debut": 48.38,
+"fin": 48.734,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "ne",
+"debut": 48.734,
+"fin": 48.808,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "voulait",
+"debut": 48.808,
+"fin": 48.956,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 48.956,
+"fin": 49.03,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "son",
+"debut": 49.03,
+"fin": 49.137,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "rouge",
+"debut": 49.137,
+"fin": 49.49,
+"ligne": 16,
+"qui": "lucas"
+},
+{
+"mot": "On",
+"debut": 49.955,
+"fin": 49.99,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "me",
+"debut": 49.99,
+"fin": 50.089,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "demandait",
+"debut": 50.089,
+"fin": 50.377,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "des",
+"debut": 50.377,
+"fin": 50.442,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "autographes",
+"debut": 50.442,
+"fin": 51.01,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "Je",
+"debut": 51.257,
+"fin": 51.396,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "signais",
+"debut": 51.396,
+"fin": 51.651,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 51.651,
+"fin": 51.717,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 51.717,
+"fin": 51.783,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 51.783,
+"fin": 51.881,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "droite",
+"debut": 51.882,
+"fin": 52.284,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "La",
+"debut": 52.519,
+"fin": 52.692,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "gauche",
+"debut": 52.692,
+"fin": 52.914,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "était",
+"debut": 52.914,
+"fin": 53.037,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "prise",
+"debut": 53.037,
+"fin": 53.449,
+"ligne": 17,
+"qui": "lucas"
+},
+{
+"mot": "Une",
+"debut": 53.816,
+"fin": 53.92,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "marque",
+"debut": 53.92,
+"fin": 54.167,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 54.167,
+"fin": 54.266,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "feutres",
+"debut": 54.266,
+"fin": 54.529,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "m'a",
+"debut": 54.529,
+"fin": 54.595,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "proposé",
+"debut": 54.595,
+"fin": 54.891,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "un",
+"debut": 54.891,
+"fin": 54.94,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "contrat",
+"debut": 54.94,
+"fin": 55.302,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "Violets",
+"debut": 55.528,
+"fin": 56.038,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "évidemment",
+"debut": 56.219,
+"fin": 56.737,
+"ligne": 18,
+"qui": "lucas"
+},
+{
+"mot": "Alors",
+"debut": 57.25,
+"fin": 57.471,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "j'ai",
+"debut": 57.471,
+"fin": 57.57,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "parlé",
+"debut": 57.57,
+"fin": 57.931,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "Tout",
+"debut": 58.166,
+"fin": 58.29,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "le",
+"debut": 58.29,
+"fin": 58.38,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "temps",
+"debut": 58.38,
+"fin": 58.619,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "Partout",
+"debut": 58.845,
+"fin": 59.281,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "Clémence",
+"debut": 59.499,
+"fin": 59.869,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "accrochée",
+"debut": 59.877,
+"fin": 60.214,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "à",
+"debut": 60.214,
+"fin": 60.255,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "ma",
+"debut": 60.255,
+"fin": 60.337,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 60.337,
+"fin": 60.568,
+"ligne": 19,
+"qui": "lucas"
+},
+{
+"mot": "Elle",
+"debut": 61.042,
+"fin": 61.108,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "ne",
+"debut": 61.108,
+"fin": 61.182,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "lâchait",
+"debut": 61.182,
+"fin": 61.404,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "jamais",
+"debut": 61.404,
+"fin": 61.733,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "Même",
+"debut": 61.979,
+"fin": 62.193,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "quand",
+"debut": 62.193,
+"fin": 62.3,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "elle",
+"debut": 62.3,
+"fin": 62.432,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "bâillait",
+"debut": 62.432,
+"fin": 62.752,
+"ligne": 20,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 63.139,
+"fin": 63.212,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "soir",
+"debut": 63.212,
+"fin": 63.533,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "elle",
+"debut": 63.788,
+"fin": 63.829,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "ne",
+"debut": 63.829,
+"fin": 63.911,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "chantonnait",
+"debut": 63.911,
+"fin": 64.207,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "plus",
+"debut": 64.207,
+"fin": 64.331,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "en",
+"debut": 64.331,
+"fin": 64.438,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "se",
+"debut": 64.438,
+"fin": 64.536,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "brossant",
+"debut": 64.536,
+"fin": 64.783,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "les",
+"debut": 64.783,
+"fin": 64.857,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "dents",
+"debut": 64.857,
+"fin": 65.071,
+"ligne": 21,
+"qui": "lucas"
+},
+{
+"mot": "En",
+"debut": 65.461,
+"fin": 65.503,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "classe",
+"debut": 65.503,
+"fin": 65.84,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "elle",
+"debut": 66.037,
+"fin": 66.095,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "s'endormait",
+"debut": 66.095,
+"fin": 66.547,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "La",
+"debut": 66.802,
+"fin": 66.892,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "maîtresse",
+"debut": 66.893,
+"fin": 67.197,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 67.197,
+"fin": 67.246,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "écrit",
+"debut": 67.246,
+"fin": 67.402,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "dans",
+"debut": 67.402,
+"fin": 67.476,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "son",
+"debut": 67.476,
+"fin": 67.575,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "cahier",
+"debut": 67.575,
+"fin": 67.888,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "Clémence",
+"debut": 68.093,
+"fin": 68.397,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "est",
+"debut": 68.397,
+"fin": 68.43,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "toute",
+"debut": 68.43,
+"fin": 68.578,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "pâle",
+"debut": 68.578,
+"fin": 68.891,
+"ligne": 22,
+"qui": "lucas"
+},
+{
+"mot": "Ses",
+"debut": 69.281,
+"fin": 69.378,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "dessins",
+"debut": 69.378,
+"fin": 69.658,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "n'avaient",
+"debut": 69.658,
+"fin": 69.814,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "plus",
+"debut": 69.814,
+"fin": 69.938,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "de",
+"debut": 69.938,
+"fin": 69.995,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "couleur",
+"debut": 69.995,
+"fin": 70.415,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "Que",
+"debut": 70.65,
+"fin": 70.773,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "des",
+"debut": 70.773,
+"fin": 70.855,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "traits",
+"debut": 70.855,
+"fin": 71.143,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "Je",
+"debut": 71.377,
+"fin": 71.5,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "croyais",
+"debut": 71.5,
+"fin": 71.78,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "qu'elle",
+"debut": 71.78,
+"fin": 71.911,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "grandissait",
+"debut": 71.911,
+"fin": 72.405,
+"ligne": 23,
+"qui": "lucas"
+},
+{
+"mot": "Un",
+"debut": 73.009,
+"fin": 73.08,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "soir",
+"debut": 73.08,
+"fin": 73.409,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "elle",
+"debut": 73.648,
+"fin": 73.689,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "m'a",
+"debut": 73.689,
+"fin": 73.755,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "demandé",
+"debut": 73.755,
+"fin": 74.018,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "une",
+"debut": 74.018,
+"fin": 74.083,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "histoire",
+"debut": 74.083,
+"fin": 74.544,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "Sans",
+"debut": 74.778,
+"fin": 74.934,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "me",
+"debut": 74.934,
+"fin": 75.008,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "tenir",
+"debut": 75.008,
+"fin": 75.23,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 75.23,
+"fin": 75.304,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 75.304,
+"fin": 75.526,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "En",
+"debut": 75.765,
+"fin": 75.938,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "gris",
+"debut": 75.938,
+"fin": 76.333,
+"ligne": 24,
+"qui": "lucas"
+},
+{
+"mot": "J'ai",
+"debut": 76.719,
+"fin": 76.834,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "dit",
+"debut": 76.834,
+"fin": 77.048,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "demain",
+"debut": 77.253,
+"fin": 77.566,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "En",
+"debut": 77.812,
+"fin": 77.878,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "violet",
+"debut": 77.878,
+"fin": 78.158,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "c'est",
+"debut": 78.339,
+"fin": 78.437,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "plus",
+"debut": 78.437,
+"fin": 78.569,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "joli",
+"debut": 78.569,
+"fin": 78.881,
+"ligne": 25,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 79.556,
+"fin": 79.621,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "lendemain",
+"debut": 79.621,
+"fin": 79.991,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "elle",
+"debut": 80.287,
+"fin": 80.369,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "ne",
+"debut": 80.369,
+"fin": 80.427,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "m'a",
+"debut": 80.427,
+"fin": 80.501,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "pas",
+"debut": 80.501,
+"fin": 80.592,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "réveillé",
+"debut": 80.592,
+"fin": 80.879,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "à",
+"debut": 80.879,
+"fin": 80.929,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "six",
+"debut": 80.929,
+"fin": 81.06,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "heures",
+"debut": 81.06,
+"fin": 81.406,
+"ligne": 26,
+"qui": "lucas"
+},
+{
+"mot": "À",
+"debut": 82.038,
+"fin": 82.054,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "l'hôpital",
+"debut": 82.054,
+"fin": 82.506,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "le",
+"debut": 82.786,
+"fin": 82.852,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "docteur",
+"debut": 82.852,
+"fin": 83.156,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 83.156,
+"fin": 83.189,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "sorti",
+"debut": 83.189,
+"fin": 83.394,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 83.394,
+"fin": 83.444,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "machine",
+"debut": 83.444,
+"fin": 83.896,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "Celle",
+"debut": 84.143,
+"fin": 84.381,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "qui",
+"debut": 84.381,
+"fin": 84.496,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "lit",
+"debut": 84.496,
+"fin": 84.612,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "les",
+"debut": 84.612,
+"fin": 84.677,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "couleurs",
+"debut": 84.677,
+"fin": 84.891,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "cachées",
+"debut": 84.891,
+"fin": 85.269,
+"ligne": 27,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 85.647,
+"fin": 85.728,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "docteur",
+"debut": 85.728,
+"fin": 86.04,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 86.04,
+"fin": 86.073,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "soupiré",
+"debut": 86.073,
+"fin": 86.526,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "Un",
+"debut": 86.772,
+"fin": 86.863,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "gris",
+"debut": 86.863,
+"fin": 87.093,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "ça",
+"debut": 87.315,
+"fin": 87.406,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "change",
+"debut": 87.406,
+"fin": 87.595,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "une",
+"debut": 87.595,
+"fin": 87.669,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "fois",
+"debut": 87.669,
+"fin": 87.94,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "Un",
+"debut": 88.187,
+"fin": 88.277,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "bleu",
+"debut": 88.277,
+"fin": 88.483,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "ça",
+"debut": 88.713,
+"fin": 88.812,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "s'use",
+"debut": 88.812,
+"fin": 89.174,
+"ligne": 28,
+"qui": "lucas"
+},
+{
+"mot": "Sa",
+"debut": 89.669,
+"fin": 89.772,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "voix",
+"debut": 89.773,
+"fin": 89.978,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "à",
+"debut": 89.978,
+"fin": 90.069,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "elle",
+"debut": 90.069,
+"fin": 90.159,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "était",
+"debut": 90.159,
+"fin": 90.291,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "bleue",
+"debut": 90.291,
+"fin": 90.545,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "Bleu",
+"debut": 90.785,
+"fin": 90.99,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "clair",
+"debut": 90.99,
+"fin": 91.41,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "Il",
+"debut": 91.648,
+"fin": 91.746,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "n'en",
+"debut": 91.746,
+"fin": 91.845,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "restait",
+"debut": 91.845,
+"fin": 92.059,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "presque",
+"debut": 92.059,
+"fin": 92.322,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "plus",
+"debut": 92.322,
+"fin": 92.585,
+"ligne": 29,
+"qui": "lucas"
+},
+{
+"mot": "Le",
+"debut": 93.276,
+"fin": 93.347,
+"ligne": 30,
+"qui": "lucas"
+},
+{
+"mot": "violet",
+"debut": 93.347,
+"fin": 93.619,
+"ligne": 30,
+"qui": "lucas"
+},
+{
+"mot": "ce",
+"debut": 93.824,
+"fin": 93.907,
+"ligne": 30,
+"qui": "lucas"
+},
+{
+"mot": "n'était",
+"debut": 93.907,
+"fin": 94.055,
+"ligne": 30,
+"qui": "lucas"
+},
+{
+"mot": "pas",
+"debut": 94.055,
+"fin": 94.153,
+"ligne": 30,
+"qui": "lucas"
+},
+{
+"mot": "moi",
+"debut": 94.153,
+"fin": 94.4,
+"ligne": 30,
+"qui": "lucas"
+},
+{
+"mot": "C'était",
+"debut": 94.875,
+"fin": 95.063,
+"ligne": 31,
+"qui": "lucas"
+},
+{
+"mot": "son",
+"debut": 95.063,
+"fin": 95.211,
+"ligne": 31,
+"qui": "lucas"
+},
+{
+"mot": "bleu",
+"debut": 95.211,
+"fin": 95.482,
+"ligne": 31,
+"qui": "lucas"
+},
+{
+"mot": "Mélangé",
+"debut": 95.737,
+"fin": 96.116,
+"ligne": 31,
+"qui": "lucas"
+},
+{
+"mot": "à",
+"debut": 96.116,
+"fin": 96.157,
+"ligne": 31,
+"qui": "lucas"
+},
+{
+"mot": "mon",
+"debut": 96.157,
+"fin": 96.264,
+"ligne": 31,
+"qui": "lucas"
+},
+{
+"mot": "gris",
+"debut": 96.264,
+"fin": 96.535,
+"ligne": 31,
+"qui": "lucas"
+},
+{
+"mot": "Chaque",
+"debut": 97.209,
+"fin": 97.373,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "mot",
+"debut": 97.373,
+"fin": 97.488,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "que",
+"debut": 97.489,
+"fin": 97.571,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "je",
+"debut": 97.571,
+"fin": 97.653,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "disais",
+"debut": 97.653,
+"fin": 97.941,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "c'est",
+"debut": 98.138,
+"fin": 98.229,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "elle",
+"debut": 98.229,
+"fin": 98.36,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "qui",
+"debut": 98.36,
+"fin": 98.442,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "le",
+"debut": 98.442,
+"fin": 98.5,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "payait",
+"debut": 98.5,
+"fin": 98.821,
+"ligne": 32,
+"qui": "lucas"
+},
+{
+"mot": "Elle",
+"debut": 99.49,
+"fin": 99.561,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "a",
+"debut": 99.561,
+"fin": 99.619,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "ouvert",
+"debut": 99.619,
+"fin": 99.841,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "les",
+"debut": 99.841,
+"fin": 99.931,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "yeux",
+"debut": 99.931,
+"fin": 100.211,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "Elle",
+"debut": 100.433,
+"fin": 100.622,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "m'a",
+"debut": 100.622,
+"fin": 100.712,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "tendu",
+"debut": 100.712,
+"fin": 100.91,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 100.91,
+"fin": 100.992,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "main",
+"debut": 100.992,
+"fin": 101.214,
+"ligne": 33,
+"qui": "lucas"
+},
+{
+"mot": "Prends",
+"debut": 101.598,
+"fin": 101.844,
+"ligne": 34,
+"qui": "clemence"
+},
+{
+"mot": "Ça",
+"debut": 102.608,
+"fin": 102.787,
+"ligne": 34,
+"qui": "clemence"
+},
+{
+"mot": "ne",
+"debut": 102.798,
+"fin": 102.899,
+"ligne": 34,
+"qui": "clemence"
+},
+{
+"mot": "fait",
+"debut": 102.91,
+"fin": 103.032,
+"ligne": 34,
+"qui": "clemence"
+},
+{
+"mot": "pas",
+"debut": 103.044,
+"fin": 103.166,
+"ligne": 34,
+"qui": "clemence"
+},
+{
+"mot": "mal",
+"debut": 103.178,
+"fin": 103.546,
+"ligne": 34,
+"qui": "clemence"
+},
+{
+"mot": "Demain",
+"debut": 104.48,
+"fin": 104.727,
+"ligne": 35,
+"qui": "lucas"
+},
+{
+"mot": "je",
+"debut": 105.04,
+"fin": 105.13,
+"ligne": 35,
+"qui": "lucas"
+},
+{
+"mot": "passe",
+"debut": 105.13,
+"fin": 105.295,
+"ligne": 35,
+"qui": "lucas"
+},
+{
+"mot": "à",
+"debut": 105.295,
+"fin": 105.328,
+"ligne": 35,
+"qui": "lucas"
+},
+{
+"mot": "la",
+"debut": 105.328,
+"fin": 105.393,
+"ligne": 35,
+"qui": "lucas"
+},
+{
+"mot": "télé",
+"debut": 105.393,
+"fin": 105.706,
+"ligne": 35,
+"qui": "lucas"
+}
+]
+}

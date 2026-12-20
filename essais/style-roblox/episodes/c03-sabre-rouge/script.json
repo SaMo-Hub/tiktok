@@ -1,0 +1,304 @@
+{
+ "titre": "Dans mon monde, la couleur de ton sabre décide qui tu deviens.",
+ "serie": "Dans mon monde…",
+ "oeuvre": "Star Wars, jamais nommée",
+ "version": "v1 (25/11/2026) : adaptation française presque mot pour mot du script de deadframetales (Instagram Df6Vfl9NmWh), choix de Sacha. Retouches de reconnaissance : le Grand Maître devient le vieux maître vert aux grandes oreilles (syntaxe inversée, neuf cents ans), cicatrice sur l'œil, caïd chauve au sabre violet.",
+ "personnages": {
+  "heros": "notre héros récurrent (cheveux roses) en tunique et cape brunes d'apprenti, petite tresse derrière l'oreille ; cicatrice sur l'œil après le duel ; yeux jaunes à la fin",
+  "maitre": "le vieux maître vert aux grandes oreilles, petit, canne, robe brune",
+  "caid": "le caïd chauve au sabre violet, grand, tunique sombre",
+  "eleves": "élèves en tuniques claires, sabres bleus, verts, jaunes"
+ },
+ "affichage": {},
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, tout le monde reçoit un sabre laser à 18 ans."
+  ],
+  [
+   "heros",
+   "Et sa couleur décide du héros que tu vas devenir.",
+   0.15
+  ],
+  [
+   "heros",
+   "Bleu, c'est guerrier."
+  ],
+  [
+   "heros",
+   "Vert, c'est gardien."
+  ],
+  [
+   "heros",
+   "Jaune, c'est protecteur."
+  ],
+  [
+   "heros",
+   "Et violet ?",
+   0.1
+  ],
+  [
+   "heros",
+   "Seules les plus grandes légendes ont le violet."
+  ],
+  [
+   "heros",
+   "Depuis tout petit, je rêve d'avoir le mien.",
+   0.2
+  ],
+  [
+   "heros",
+   "Mais il y avait un problème."
+  ],
+  [
+   "heros",
+   "J'étais l'élève le plus nul de toute l'académie.",
+   0.1
+  ],
+  [
+   "heros",
+   "Les autres soulevaient des rochers par la pensée."
+  ],
+  [
+   "heros",
+   "Moi, j'arrivais à peine à soulever un caillou."
+  ],
+  [
+   "heros",
+   "Ils se moquaient de moi, me bousculaient, m'appelaient « le nul ».",
+   0.1
+  ],
+  [
+   "heros",
+   "Mais je continuais à m'entraîner. Je pensais que tout changerait le jour de mes 18 ans."
+  ],
+  [
+   "heros",
+   "Enfin, le jour est arrivé !",
+   0.2
+  ],
+  [
+   "heros",
+   "Un par un, mes camarades ont reçu leur sabre."
+  ],
+  [
+   "heros",
+   "Bleu, vert, jaune."
+  ],
+  [
+   "heros",
+   "Même le pire caïd de l'académie a eu le violet."
+  ],
+  [
+   "heros",
+   "Puis ils ont appelé mon nom.",
+   0.2
+  ],
+  [
+   "heros",
+   "Je me suis avancé, j'ai pris mon sabre, et j'ai appuyé sur le bouton."
+  ],
+  [
+   "heros",
+   "Rien.",
+   0.3
+  ],
+  [
+   "heros",
+   "J'ai réappuyé.",
+   0.2
+  ],
+  [
+   "heros",
+   "Toujours rien.",
+   0.3
+  ],
+  [
+   "heros",
+   "Toute l'académie s'est tue. Puis quelqu'un a ri, et très vite, tout le monde riait.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le vieux maître vert aux grandes oreilles a regardé mon sabre, et il a dit une phrase que je n'oublierai jamais.",
+   0.1
+  ],
+  [
+   "maitre",
+   "En neuf cents ans, une lame rejeter son maître, jamais je n'ai vu.",
+   0.15
+  ],
+  [
+   "heros",
+   "Mais j'ai refusé d'abandonner.",
+   0.25
+  ],
+  [
+   "heros",
+   "Chaque nuit, je me glissais dans la salle d'entraînement. J'étudiais les vieux livres, je m'entraînais jusqu'à avoir les mains en sang."
+  ],
+  [
+   "heros",
+   "J'ai tout essayé. Mais la lame ne s'allumait jamais, et ils me harcelaient de plus en plus."
+  ],
+  [
+   "heros",
+   "Un jour, le garçon au sabre violet m'a défié devant tout le monde.",
+   0.2
+  ],
+  [
+   "heros",
+   "Je lui ai dit que je ne voulais pas me battre."
+  ],
+  [
+   "heros",
+   "Il a ri.",
+   0.1
+  ],
+  [
+   "caid",
+   "C'est parce que t'es pas des nôtres.",
+   0.1
+  ],
+  [
+   "heros",
+   "Avant que je puisse bouger, sa lame m'a frappé en travers du visage.",
+   0.1
+  ],
+  [
+   "heros",
+   "Je suis tombé par terre.",
+   0.15
+  ],
+  [
+   "heros",
+   "Personne ne m'a aidé.",
+   0.15
+  ],
+  [
+   "heros",
+   "Pas même les maîtres.",
+   0.15
+  ],
+  [
+   "heros",
+   "Ce soir-là, j'ai regardé dans le miroir la cicatrice qu'il m'avait laissée sur l'œil.",
+   0.3
+  ],
+  [
+   "heros",
+   "Et pour la première fois, je ne voulais plus devenir un héros.",
+   0.1
+  ],
+  [
+   "heros",
+   "Je voulais juste être assez fort pour qu'ils aient peur de moi.",
+   0.1
+  ],
+  [
+   "heros",
+   "Le lendemain matin, je suis retourné à l'académie une dernière fois.",
+   0.4
+  ],
+  [
+   "heros",
+   "Les autres m'attendaient déjà."
+  ],
+  [
+   "caid",
+   "Regardez qui revient ! Tu traînes toujours ton jouet cassé ?",
+   0.1
+  ],
+  [
+   "heros",
+   "Je n'ai pas répondu.",
+   0.15
+  ],
+  [
+   "heros",
+   "J'ai juste fixé mon sabre.",
+   0.15
+  ],
+  [
+   "heros",
+   "Et d'un coup, j'ai compris.",
+   0.2
+  ],
+  [
+   "heros",
+   "Chaque fois que j'essayais de l'allumer, je pensais à devenir un héros."
+  ],
+  [
+   "heros",
+   "Mais là, je ne pensais pas à sauver qui que ce soit."
+  ],
+  [
+   "heros",
+   "Je pensais à tout ce qu'ils m'avaient fait.",
+   0.1
+  ],
+  [
+   "heros",
+   "Chaque insulte."
+  ],
+  [
+   "heros",
+   "Chaque humiliation."
+  ],
+  [
+   "heros",
+   "Chaque fois que je les avais suppliés d'arrêter. Ma main s'est mise à trembler.",
+   0.1
+  ],
+  [
+   "heros",
+   "Le sol a commencé à trembler.",
+   0.2
+  ],
+  [
+   "heros",
+   "Et pour la première fois de ma vie, mon sabre s'est allumé.",
+   0.4
+  ],
+  [
+   "heros",
+   "Rouge.",
+   0.6
+  ],
+  [
+   "heros",
+   "Plus personne ne riait.",
+   0.2
+  ],
+  [
+   "heros",
+   "Le vieux maître vert a regardé ma lame, et il a reculé.",
+   0.1
+  ],
+  [
+   "maitre",
+   "Impossible, cela est.",
+   0.25
+  ],
+  [
+   "heros",
+   "J'ai relevé la tête.",
+   0.2
+  ],
+  [
+   "heros",
+   "Mes yeux brillaient en jaune. Et pendant que tous les sabres de l'académie se mettaient à clignoter…",
+   0.1
+  ],
+  [
+   "heros",
+   "j'ai souri.",
+   0.5
+  ],
+  [
+   "heros",
+   "Qui est le nul maintenant ?",
+   0.3
+  ]
+ ]
+}

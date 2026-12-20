@@ -1,0 +1,297 @@
+{
+ "duree_s": 66.87,
+ "tonalite": "la mineur",
+ "tempo": 104,
+ "graine": 77,
+ "sous_voix_lu": 12,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 2.4,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 2.4,
+   "fin_s": 6.0,
+   "ambiance": "comique",
+   "cale": false,
+   "instrument": "fifre"
+  },
+  {
+   "debut_s": 6.0,
+   "fin_s": 14.2,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 14.2,
+   "fin_s": 21.8,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 21.8,
+   "fin_s": 27.4,
+   "ambiance": "tension",
+   "cale": false,
+   "melodie": false
+  },
+  {
+   "debut_s": 27.4,
+   "fin_s": 34.7,
+   "ambiance": "comique",
+   "cale": false,
+   "instrument": "fifre"
+  },
+  {
+   "debut_s": 34.7,
+   "fin_s": 39.1,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 39.1,
+   "fin_s": 47.8,
+   "ambiance": "revelation",
+   "cale": false
+  },
+  {
+   "debut_s": 47.8,
+   "fin_s": 54.3,
+   "ambiance": "comique",
+   "cale": false,
+   "instrument": "sifflet"
+  },
+  {
+   "debut_s": 54.3,
+   "fin_s": 62.8,
+   "ambiance": "calme",
+   "cale": false
+  },
+  {
+   "debut_s": 62.8,
+   "fin_s": 66.87,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 2.06,
+   "type": "stab"
+  },
+  {
+   "t_s": 5.16,
+   "type": "stab"
+  },
+  {
+   "t_s": 9.86,
+   "type": "stab"
+  },
+  {
+   "t_s": 15.84,
+   "type": "stab"
+  },
+  {
+   "t_s": 25.14,
+   "type": "stab"
+  },
+  {
+   "t_s": 26.78,
+   "type": "stab"
+  },
+  {
+   "t_s": 39.18,
+   "type": "stop",
+   "reprise_s": 39.48
+  },
+  {
+   "t_s": 40.92,
+   "type": "stab"
+  },
+  {
+   "t_s": 56.69,
+   "type": "stop",
+   "reprise_s": 57.04
+  },
+  {
+   "t_s": 66.06,
+   "type": "montee",
+   "duree_s": 1.0,
+   "accent": true
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 2.06,
+   "type": "impact"
+  },
+  {
+   "t_s": 2.11,
+   "type": "foule",
+   "variante": "acclamation",
+   "gain_db": -6
+  },
+  {
+   "t_s": 4.0,
+   "type": "boing"
+  },
+  {
+   "t_s": 5.16,
+   "type": "pop"
+  },
+  {
+   "t_s": 6.2,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 9.86,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 10.9,
+   "type": "grincement"
+  },
+  {
+   "t_s": 13.64,
+   "type": "pop"
+  },
+  {
+   "t_s": 18.0,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 18.46,
+   "type": "pop"
+  },
+  {
+   "t_s": 19.1,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 21.06,
+   "type": "ding",
+   "hz": 1400
+  },
+  {
+   "t_s": 25.14,
+   "type": "impact"
+  },
+  {
+   "t_s": 26.78,
+   "type": "foule",
+   "variante": "oh"
+  },
+  {
+   "t_s": 30.009999999999998,
+   "type": "impact",
+   "gain_db": -2
+  },
+  {
+   "t_s": 32.44,
+   "type": "foule",
+   "variante": "acclamation",
+   "gain_db": -6
+  },
+  {
+   "t_s": 33.3,
+   "type": "boing"
+  },
+  {
+   "t_s": 35.58,
+   "type": "pop"
+  },
+  {
+   "t_s": 36.6,
+   "type": "grincement"
+  },
+  {
+   "t_s": 37.22,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 38.16,
+   "type": "foule",
+   "variante": "acclamation",
+   "gain_db": -5
+  },
+  {
+   "t_s": 39.1,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 40.92,
+   "type": "pop"
+  },
+  {
+   "t_s": 41.190000000000005,
+   "type": "tampon"
+  },
+  {
+   "t_s": 42.65,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 45.59,
+   "type": "coulisse",
+   "variante": "monte"
+  },
+  {
+   "t_s": 47.35,
+   "type": "foule",
+   "variante": "rires",
+   "gain_db": -5
+  },
+  {
+   "t_s": 48.67,
+   "type": "gratte"
+  },
+  {
+   "t_s": 51.19,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 53.23,
+   "type": "ding",
+   "hz": 1200
+  },
+  {
+   "t_s": 55.55,
+   "type": "ding",
+   "hz": 1600
+  },
+  {
+   "t_s": 56.69,
+   "type": "boing"
+  },
+  {
+   "t_s": 58.11,
+   "type": "tampon"
+  },
+  {
+   "t_s": 61.09,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 63.53,
+   "type": "grincement",
+   "gain_db": -4
+  },
+  {
+   "t_s": 66.45,
+   "type": "impact",
+   "gain_db": -3
+  }
+ ]
+}

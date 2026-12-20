@@ -1,0 +1,278 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "pont, par-dessus l'épaule : le canonnier glisse un boulet dans la gueule du canon, le navire marchand au loin"
+ },
+ {
+  "id": "capitaine",
+  "line": 0,
+  "transition": "whip",
+  "action": "gros plan du capitaine pirate qui hurle, doigt levé, rouge de colère",
+  "word": "capitaine"
+ },
+ {
+  "id": "surtout",
+  "line": 0,
+  "transition": "cut",
+  "action": "gros plan du canonnier, boulet en main, yeux ronds",
+  "word": "surtout"
+ },
+ {
+  "id": "navire",
+  "line": 1,
+  "transition": "cut",
+  "action": "plan d'échelle en mer : le navire marchand toutes voiles dehors, la proue du pirate au premier plan"
+ },
+ {
+  "id": "lunette",
+  "line": 1,
+  "transition": "cut",
+  "action": "vue dans la longue-vue : le pont du navire marchand, caisses, tonneaux et coffre d'or",
+  "word": "il"
+ },
+ {
+  "id": "gamme",
+  "line": 2,
+  "transition": "fade",
+  "action": "entrepont aux lanternes : le canonnier présente le râtelier à boulets"
+ },
+ {
+  "id": "n1",
+  "line": 2,
+  "transition": "cut",
+  "action": "NIVEAU 1 : macro sur la pyramide de boulets pleins, au soleil sur le pont",
+  "word": "niveau"
+ },
+ {
+  "id": "fer",
+  "line": 3,
+  "transition": "cut",
+  "action": "le canonnier soulève un boulet à deux mains, il peine"
+ },
+ {
+  "id": "douze",
+  "line": 3,
+  "transition": "cut",
+  "action": "macro sur l'affût : plaque CANON DE 12 et boulet de 12 livres",
+  "word": "12"
+ },
+ {
+  "id": "coque",
+  "line": 4,
+  "transition": "cut",
+  "action": "en mer, au ras de l'eau : le boulet frappe la coque du marchand, éclats"
+ },
+ {
+  "id": "coule",
+  "line": 4,
+  "transition": "cut",
+  "action": "sous l'eau : la coque trouée au-dessus, le coffre d'or coule vers le fond",
+  "word": "mais"
+ },
+ {
+  "id": "n2",
+  "line": 5,
+  "transition": "fade",
+  "action": "NIVEAU 2 : macro sur les boulets ramés du râtelier"
+ },
+ {
+  "id": "rameVol",
+  "line": 5,
+  "transition": "cut",
+  "action": "travelling aérien à côté du boulet ramé qui tournoie vers les voiles",
+  "word": "qui"
+ },
+ {
+  "id": "n3",
+  "line": 6,
+  "transition": "cut",
+  "action": "NIVEAU 3 : le boulet enchaîné posé sur un tonneau, la chaîne qui pend"
+ },
+ {
+  "id": "chaine",
+  "line": 6,
+  "transition": "cut",
+  "action": "le boulet enchaîné arrive vers la caméra, la chaîne se déploie",
+  "word": "une"
+ },
+ {
+  "id": "voiles",
+  "line": 6,
+  "transition": "cut",
+  "action": "contre-plongée depuis le pont du marchand : voiles déchirées, marin paniqué",
+  "word": "cordages"
+ },
+ {
+  "id": "mat",
+  "line": 6,
+  "transition": "cut",
+  "action": "le grand mât du marchand bascule",
+  "word": "parfois"
+ },
+ {
+  "id": "fuite",
+  "line": 7,
+  "transition": "cut",
+  "action": "plongée : le marchand dérive, voiles en lambeaux, le pirate approche"
+ },
+ {
+  "id": "defaut",
+  "line": 7,
+  "transition": "cut",
+  "action": "le canonnier tire, le boulet tournoie et rate : gerbe d'eau, il grimace",
+  "word": "seul"
+ },
+ {
+  "id": "pres",
+  "line": 7,
+  "transition": "cut",
+  "action": "vue du dessus : les deux navires bord à bord",
+  "word": "faut"
+ },
+ {
+  "id": "n4",
+  "line": 8,
+  "transition": "fade",
+  "action": "NIVEAU 4 : la mitraille, sac de toile ficelé sur un tonneau"
+ },
+ {
+  "id": "sac",
+  "line": 8,
+  "word": "balles",
+  "transition": "cut",
+  "action": "entrepont : le canonnier tient la mitraille à deux mains, fier"
+ },
+ {
+  "id": "raisin",
+  "line": 8,
+  "transition": "cut",
+  "action": "macro : la mitraille à côté d'une vraie grappe de raisin",
+  "word": "grappe"
+ },
+ {
+  "id": "eclate",
+  "line": 8,
+  "transition": "cut",
+  "action": "depuis l'extérieur de la coque : le canon tire, les balles s'écartent",
+  "word": "éclate"
+ },
+ {
+  "id": "equipage",
+  "line": 9,
+  "transition": "cut",
+  "action": "pont du marchand : l'équipage se jette à terre sous les balles"
+ },
+ {
+  "id": "manquent",
+  "line": 10,
+  "transition": "fade",
+  "action": "entrepont : le râtelier est vide, le canonnier se gratte le menton"
+ },
+ {
+  "id": "clous",
+  "line": 10,
+  "transition": "cut",
+  "action": "macro sur la gueule du canon : clous, verre et ferraille",
+  "word": "clous"
+ },
+ {
+  "id": "epave",
+  "line": 11,
+  "transition": "fade",
+  "action": "sous l'eau : l'épave du navire de Barbe Noire, canons sur le sable"
+ },
+ {
+  "id": "archeo",
+  "line": 11,
+  "transition": "fade",
+  "action": "labo de conservation : l'archéologue examine le canon C19",
+  "word": "archéologues"
+ },
+ {
+  "id": "boulons",
+  "line": 11,
+  "transition": "cut",
+  "action": "macro : le boulet et les trois boulons ficelés",
+  "word": "boulet"
+ },
+ {
+  "id": "n5",
+  "line": 12,
+  "transition": "fade",
+  "action": "NIVEAU 5 : macro sur les boulets rouges dans la bouche du four, au fort"
+ },
+ {
+  "id": "four",
+  "line": 12,
+  "transition": "cut",
+  "action": "l'artilleur sort un boulet rouge du four",
+  "word": "chauffe"
+ },
+ {
+  "id": "brule",
+  "line": 12,
+  "transition": "cut",
+  "action": "en mer au crépuscule : un navire de bois prend feu",
+  "word": "feu"
+ },
+ {
+  "id": "poudre",
+  "line": 13,
+  "transition": "fade",
+  "action": "pont pirate : le canonnier tient un boulet rouge à côté des tonneaux de poudre, panique"
+ },
+ {
+  "id": "fort",
+  "line": 14,
+  "transition": "cut",
+  "action": "depuis la mer : le fort sur sa falaise tire, fumée"
+ },
+ {
+  "id": "horsPortee",
+  "line": 14,
+  "transition": "cut",
+  "action": "le capitaine à la barre, inquiet, une gerbe d'eau derrière",
+  "word": "pirate"
+ },
+ {
+  "id": "ultime",
+  "line": 15,
+  "transition": "fade",
+  "action": "NIVEAU ULTIME : le capitaine en contre-plongée au soleil couchant"
+ },
+ {
+  "id": "hisse",
+  "line": 15,
+  "transition": "cut",
+  "action": "contre-plongée le long du grand mât : le drapeau noir monte",
+  "word": "hisse"
+ },
+ {
+  "id": "rend",
+  "line": 16,
+  "transition": "cut",
+  "action": "pont du marchand au soleil couchant : l'équipage lève les mains, drapeau blanc"
+ },
+ {
+  "id": "meilleur",
+  "line": 17,
+  "transition": "cut",
+  "action": "le canonnier accoudé au canon, le boulet posé dans la gueule"
+ },
+ {
+  "id": "sauf",
+  "line": 17,
+  "transition": "whip",
+  "action": "le capitaine marchand refuse, poing levé",
+  "word": "sauf"
+ },
+ {
+  "id": "boucle",
+  "line": 17,
+  "transition": "cut",
+  "action": "même cadrage que l'ouverture : le canonnier glisse un boulet",
+  "word": "alors"
+ }
+]

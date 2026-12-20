@@ -1,0 +1,152 @@
+[
+ {
+  "text": "6 h 12. Les sirènes sonnent dans toute la ville.",
+  "start": 0.181,
+  "end": 3.255,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Et on n'est pas mercredi midi.",
+  "start": 3.588,
+  "end": 4.865,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Avant la fin de cette vidéo, tu vas devoir prendre une décision.",
+  "start": 5.218,
+  "end": 8.015,
+  "bloc": "accroche"
+ },
+ {
+  "text": "L'essai, c'est le premier mercredi du mois. Une seule fois.",
+  "start": 8.368,
+  "end": 11.344,
+  "bloc": "1 · le signal"
+ },
+ {
+  "text": "Là, ça dure 1 min 41. Silence. Et ça repart.",
+  "start": 11.684,
+  "end": 15.291,
+  "bloc": "1 · le signal"
+ },
+ {
+  "text": "Trois fois. Ça, c'est la vraie alerte.",
+  "start": 15.549,
+  "end": 17.656,
+  "bloc": "1 · le signal"
+ },
+ {
+  "text": "Ton téléphone hurle, même en silencieux.",
+  "start": 17.887,
+  "end": 20.282,
+  "bloc": "2 · le téléphone"
+ },
+ {
+  "text": "FR-Alert* : « Restez chez vous. »",
+  "start": 20.687,
+  "end": 22.53,
+  "bloc": "2 · le téléphone"
+ },
+ {
+  "text": "Tu regardes dehors.",
+  "start": 22.796,
+  "end": 23.854,
+  "bloc": "3 · la fenêtre"
+ },
+ {
+  "text": "Le voisin du troisième marche au milieu de la rue.",
+  "start": 24.094,
+  "end": 26.46,
+  "bloc": "3 · la fenêtre"
+ },
+ {
+  "text": "Tous les matins, il te dit bonjour. Ce matin, il grogne.",
+  "start": 26.693,
+  "end": 30.159,
+  "bloc": "3 · la fenêtre"
+ },
+ {
+  "text": "Les bras tendus devant lui.",
+  "start": 30.481,
+  "end": 31.595,
+  "bloc": "3 · la fenêtre"
+ },
+ {
+  "text": "Il renifle l'air. Et il se tourne vers ton immeuble.",
+  "start": 31.91,
+  "end": 34.597,
+  "bloc": "3 · la fenêtre"
+ },
+ {
+  "text": "L'État conseille d'avoir chez soi de quoi tenir 72 heures.",
+  "start": 35.141,
+  "end": 38.079,
+  "bloc": "4 · le kit"
+ },
+ {
+  "text": "De l'eau, des conserves, une radio, une lampe, une trousse de secours.",
+  "start": 38.4,
+  "end": 42.433,
+  "bloc": "4 · le kit"
+ },
+ {
+  "text": "Toi, tu as deux paquets de pâtes. Et un fond de pâte à tartiner.",
+  "start": 42.688,
+  "end": 45.902,
+  "bloc": "4 · le kit"
+ },
+ {
+  "text": "La consigne officielle : tu fermes tout, tu écoutes la radio, tu ne sors pas.",
+  "start": 46.232,
+  "end": 50.106,
+  "bloc": "5 · la consigne"
+ },
+ {
+  "text": "Quelqu'un frappe à ta porte.",
+  "start": 50.339,
+  "end": 51.507,
+  "bloc": "porte"
+ },
+ {
+  "text": "« C'est madame Morel, du deuxième ! Ouvre-moi ! »",
+  "start": 51.829,
+  "end": 54.335,
+  "bloc": "porte"
+ },
+ {
+  "text": "Elle respire fort. Elle garde une main dans sa poche.",
+  "start": 54.696,
+  "end": 57.53,
+  "bloc": "porte"
+ },
+ {
+  "text": "« Je te jure, je ne suis pas mordue ! »",
+  "start": 57.832,
+  "end": 59.749,
+  "bloc": "porte"
+ },
+ {
+  "text": "Tu lui ouvres ?",
+  "start": 60.032,
+  "end": 60.561,
+  "bloc": "vote"
+ },
+ {
+  "text": "Ouvrir, et vous êtes deux.",
+  "start": 60.841,
+  "end": 62.185,
+  "bloc": "vote"
+ },
+ {
+  "text": "Laisser… et l'entendre rester derrière la porte.",
+  "start": 62.498,
+  "end": 65.003,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode deux.",
+  "start": 65.296,
+  "end": 69.121,
+  "bloc": "vote"
+ }
+]

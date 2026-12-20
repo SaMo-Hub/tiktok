@@ -1,0 +1,12 @@
+ressemblance 0.944 2254 2219
+replace deux kilos à douze => 2 kg a 12
+replace vingt pour cent vingt pour cent => 20 20
+replace déménagements bocaux => déménagement beaucoup aux
+replace mille neuf cent quatre vingt sept => 1987
+replace celle qu il serrait => celles qui se serraient
+replace vingt pour cent => 20
+replace à huit cents => a 800
+replace quatre pour cent => 4
+replace quatre vingt deux => 82
+replace à six heures => a 6h
+delete techniquement c est moi qui t ai rechargé techniquement oui => 

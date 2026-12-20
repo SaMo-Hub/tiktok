@@ -1,0 +1,5 @@
+{
+  "name": "et-si-tu-remotion",
+  "private": true,
+  "description": "Chaîne YouTube longue « Et si tu… » : Three.js/Remotion en 16:9. Pas un workspace : utilise le node_modules de la racine."
+}

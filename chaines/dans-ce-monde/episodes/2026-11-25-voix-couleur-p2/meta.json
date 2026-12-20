@@ -1,0 +1,27 @@
+{
+  "titre": "Dans ce monde, à 13 ans, ta voix prend une couleur. (partie 2)",
+  "texte_tiktok": "Partie 2 : ma petite sœur m'a pris la main… et ma voix est sortie violette 💜 Une couleur que personne n'avait jamais vue. Toute la ville voulait du violet. Personne n'a demandé ce que ça lui coûtait, à elle.\n\nTu lui aurais lâché la main ? A ou B 👇\n\n#roblox #robloxstory #danscemonde #histoire #partie2",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 9.2
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/src/t3/CouleurP2.tsx (Three.js, style cubique fait maison), voix episodes/b03c-voix-couleur-p2, 24/11/2026",
+  "publication": {
+    "buffer_post": "6b062480615ec212af705f61",
+    "prevue": "2026-11-25T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-ce-monde/2026-11-25-voix-couleur-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795564670/tiktok/dans-ce-monde/2026-11-25-voix-couleur-p2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-25T06:31:55.811Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7711992694175763745"
+  },
+  "statut": "publiée"
+}

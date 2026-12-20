@@ -1,0 +1,17 @@
+{
+  "titre": "Dans ce monde, ton prénom, c'est ton super-pouvoir.",
+  "texte_tiktok": "Dans ce monde, ton prénom, c'est ton super-pouvoir ✨ Et toi, il te donnerait quoi, le tien ?\n\n#roblox #robloxstory #dansCeMonde #prénom #histoire",
+  "pret_a_publier": false,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 39.6
+  },
+  "musique": {
+    "fichier": "musique originale composée (outils/musique/compose.py)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/b01b-prenom-garcons (animé image par image à 30 i/s, studio/B01B.lua), 22/11/2026",
+  "publication": null,
+  "statut": "à valider",
+  "blocage": "version animée (Lucas narrateur, pouvoirs visibles) jugée « good » par Sacha le 22/11/2026 ; reste à brancher Buffer"
+}

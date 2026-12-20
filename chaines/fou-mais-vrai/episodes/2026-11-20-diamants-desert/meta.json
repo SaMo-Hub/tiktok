@@ -1,0 +1,39 @@
+{
+  "titre": "Les deux cousins qui ont semé des diamants dans le désert",
+  "legende": "En 1872, deux cousins du Kentucky ont fait croire à toute l'Amérique qu'ils avaient trouvé une mine de diamants… en enterrant eux-mêmes les pierres. Tiffany, des banquiers et un ingénieur des mines y ont cru, jusqu'à ce qu'un géologue creuse un peu plus profond. Toi, tu aurais flairé l'arnaque ? 💎",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#arnaque",
+    "#diamants",
+    "#farwest",
+    "#anecdote"
+  ],
+  "duree_s": 66.0,
+  "couverture": {
+    "image_s": 40.8,
+    "texte": "ILS ONT PLANTÉ DES DIAMANTS"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "voix": "max",
+  "style": "v2",
+  "composition": "Diamants3D",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6b001d1fa666fef46ab71cff",
+    "prevue": "2026-11-20T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-20-diamants-desert",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795169564/tiktok/fou-mais-vrai/2026-11-20-diamants-desert.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-20T18:04:44.201Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7710315548990754081"
+  }
+}

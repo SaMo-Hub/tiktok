@@ -1,0 +1,110 @@
+{
+ "titre": "Doomsday (épisode unique)",
+ "voix_commune": {
+  "narr": "sacha"
+ },
+ "prononcer": {
+  "Doomsday": "Doumzdé",
+  "Avengers": "Avèndjeurs",
+  "Riku": "Rikou"
+ },
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, avant chaque fin du monde, les Avengers viennent recruter dans les villages.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et la prochaine, c'était le dix-huit décembre. Doomsday. Le jour où Docteur Fatalis attaque.",
+   0.45
+  ],
+  [
+   "narr",
+   "Le marchand de ramen a passé l'audition. Son pouvoir : lancer des nouilles. Refusé.",
+   0.35
+  ],
+  [
+   "narr",
+   "Le chef du village a juré qu'il savait voler. Il a sauté du toit du temple. Refusé. Et plâtré.",
+   0.35
+  ],
+  [
+   "narr",
+   "Ma mère a crié sur Hulk parce qu'il n'avait pas enlevé ses chaussures. Hulk s'est excusé. Elle est prise.",
+   0.45
+  ],
+  [
+   "narr",
+   "Moi, c'est Riku. Quatorze ans. Aucun pouvoir. Ils m'ont donné un badge « visiteur ».",
+   0.45
+  ],
+  [
+   "narr",
+   "Et ma mère est partie s'entraîner avec les Avengers. Avec sa louche.",
+   0.55
+  ],
+  [
+   "narr",
+   "Le soir, à la télé, on voyait Fatalis. Mon grand-père a souri : « Il a bien grandi, le petit Victor. » Je n'ai pas fait attention.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le dix-huit au matin, le ciel est devenu vert.",
+   0.35
+  ],
+  [
+   "narr",
+   "Fatalis est descendu sur la place. Thor a lancé son marteau. Fatalis l'a attrapé. Et il l'a gardé.",
+   0.35
+  ],
+  [
+   "narr",
+   "Ma mère a levé sa louche. Les Avengers ont reculé. Fatalis aussi. Un peu.",
+   0.45
+  ],
+  [
+   "narr",
+   "Moi, je n'avais pas de pouvoir. Alors j'ai couru chercher mon grand-père.",
+   0.3
+  ],
+  [
+   "narr",
+   "Il est arrivé en sandales, au milieu de la place. Il a regardé Fatalis. Et il a dit : « Victor. »",
+   0.5
+  ],
+  [
+   "narr",
+   "Fatalis s'est arrêté net.",
+   0.55
+  ],
+  [
+   "narr",
+   "« Victor, ta mère ne serait pas fière de toi. Rentre. Et range ta cape. »",
+   0.35
+  ],
+  [
+   "narr",
+   "Fatalis a baissé la tête. Il a rendu le marteau. Et il est parti.",
+   0.5
+  ],
+  [
+   "narr",
+   "La fin du monde a duré douze minutes.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le soir, les Avengers ont voulu recruter mon grand-père. Il a dit non. Il avait un dîner.",
+   0.65
+  ],
+  [
+   "narr",
+   "Avec Victor.",
+   0
+  ]
+ ]
+}

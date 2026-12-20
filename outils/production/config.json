@@ -1,0 +1,36 @@
+{
+  "claude_version": "2.1.317",
+  "modele": "opus",
+  "modele_execution": "sonnet",
+  "relecture_finale": true,
+  "modele_titres": "opus",
+  "timeout_minutes": 150,
+  "disque_min_go": 15,
+  "sessions_paralleles": 2,
+  "chaines": {
+    "et-si-toi": {
+      "episodes_par_jour": 2,
+      "reserve_plafond": 14,
+      "titres_min": 5,
+      "titres_a_generer": 15,
+      "a_partir_du": "2099-12-31",
+      "note": "En pause depuis le 21/11/2026 : le compte @etsitoivideo publie désormais « Dans cette ville » (Roblox). Retirer a_partir_du pour reprendre."
+    },
+    "fou-mais-vrai": {
+      "episodes_par_jour": 2,
+      "reserve_plafond": 14,
+      "titres_min": 5,
+      "titres_a_generer": 15,
+      "a_partir_du": "2099-12-31",
+      "note": "En pause depuis le 22/11/2026 : son compte TikTok va publier la 2e chaîne Roblox (décision de Sacha). Les posts déjà programmés dans Buffer partent normalement. Retirer a_partir_du pour reprendre."
+    },
+    "a-toi-de-choisir": {
+      "episodes_par_jour": 2,
+      "reserve_plafond": 2,
+      "titres_min": 2,
+      "titres_a_generer": 4,
+      "a_partir_du": "2099-01-01",
+      "pause": "2026-11-22 : @flagrantdelire passe à la série Roblox « univers d'œuvres » (décision de Sacha)"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+ "titre": "La flamme blanche — partie 6 : La flamme blanche (fin de la saison 1)",
+ "voix_commune": {
+  "narr": "sacha",
+  "come": {
+   "voix": "come"
+  },
+  "orbe": {
+   "voix": "ombre",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  },
+  "directrice": {
+   "voix": "directrice",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, plus ta lumière est forte… plus ton ombre est grande."
+  ],
+  [
+   "narr",
+   "Et la mienne venait d'éteindre toute la ville."
+  ],
+  [
+   "orbe",
+   "Mille ans enfermée dans une orbe. Ce soir, je mange toutes vos lumières."
+  ],
+  [
+   "narr",
+   "Elle avalait les lanternes, les torches, les fenêtres. Rue après rue."
+  ],
+  [
+   "narr",
+   "Puis elle s'est mise à avaler les ombres des gens. Et sans ombre… on s'efface."
+  ],
+  [
+   "narr",
+   "La première qu'elle a tirée, c'était celle de ma mère."
+  ],
+  [
+   "directrice",
+   "Le feu ! Toute l'académie, brûlez-la !"
+  ],
+  [
+   "narr",
+   "Côme et tous les élèves de feu ont tiré en même temps."
+  ],
+  [
+   "narr",
+   "L'ombre a doublé. Plus on l'éclairait… plus elle grandissait."
+  ],
+  [
+   "orbe",
+   "Encore. Votre feu me nourrit."
+  ],
+  [
+   "narr",
+   "Contre une ombre, une lumière forte ne sert à rien."
+  ],
+  [
+   "narr",
+   "Il fallait une lumière qui vient de partout à la fois. Celle-là ne fait pas d'ombre."
+  ],
+  [
+   "narr",
+   "Alors je suis monté sur le plus haut toit, et j'ai crié."
+  ],
+  [
+   "narr",
+   "« Tous ceux qui ont la lumière… allumez-vous ! »"
+  ],
+  [
+   "narr",
+   "Personne n'a bougé. La lumière, c'est le pouvoir des allumeurs. Des gens comme moi."
+  ],
+  [
+   "narr",
+   "Puis une fillette a levé la main. Une toute petite lueur."
+  ],
+  [
+   "narr",
+   "Puis l'allumeur. Puis le boulanger. Puis toute la rue."
+  ],
+  [
+   "narr",
+   "Même ma mère a allumé sa bougie."
+  ],
+  [
+   "narr",
+   "Mille lumières. Dix mille. De tous les côtés à la fois."
+  ],
+  [
+   "narr",
+   "Et sous dix mille lumières… plus rien n'avait d'ombre."
+  ],
+  [
+   "narr",
+   "Même pas elle."
+  ],
+  [
+   "orbe",
+   "Non… Non !"
+  ],
+  [
+   "narr",
+   "J'ai pris toutes ces lumières dans ma main. Elles sont devenues blanches."
+  ],
+  [
+   "narr",
+   "Une flamme blanche. Et je l'ai posée sur son cœur."
+  ],
+  [
+   "narr",
+   "Elle n'a pas disparu. Elle a rendu toutes les ombres."
+  ],
+  [
+   "narr",
+   "Puis elle est redevenue petite. Juste assez pour tenir derrière moi."
+  ],
+  [
+   "orbe",
+   "Tu aurais pu me détruire. Pourquoi ?"
+  ],
+  [
+   "narr",
+   "Parce qu'une lumière sans ombre, ça n'existe pas."
+  ],
+  [
+   "narr",
+   "Le lendemain, la directrice m'a donné l'insigne de l'académie. Le premier insigne blanc de l'histoire."
+  ],
+  [
+   "narr",
+   "Le soir, ma mère a fait un oiseau sur le mur. Mon ombre en a fait un deuxième."
+  ],
+  [
+   "narr",
+   "Et ils se sont envolés ensemble."
+  ],
+  [
+   "narr",
+   "Mais dans sa tour, la directrice a ouvert un livre fermé depuis mille ans."
+  ],
+  [
+   "directrice",
+   "Il y avait deux ombres. Où est la deuxième ?"
+  ],
+  [
+   "narr",
+   "Dans la rue, Côme rentrait seul. Et derrière lui, son ombre s'est arrêtée."
+  ]
+ ]
+}

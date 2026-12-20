@@ -1,0 +1,5 @@
+{
+ "source": "ElevenLabs, voix créée par Sacha le 16/12/2026 (original-elevenlabs.mp3)",
+ "note": "référence clonable par outils/voix (Qwen3-TTS)",
+ "precision": "float32"
+}

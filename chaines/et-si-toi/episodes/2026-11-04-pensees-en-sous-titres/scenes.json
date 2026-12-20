@@ -1,0 +1,163 @@
+{
+  "slug": "2026-11-04-pensees-en-sous-titres",
+  "title": "Et si tes pensées s'affichaient en sous-titres au-dessus de ta tête ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Tu dis que c'est délicieux.",
+      "pause": 0.1
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Au-dessus de ta tête, tout le monde lit l'inverse.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Depuis ce matin, tout ce que tu penses s'affiche en sous-titres au-dessus de toi.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Mot pour mot. Lisible par tous.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "rien",
+      "text": "Facile : il suffit de ne penser à rien. Essaie, pour voir…",
+      "pause": 0.9
+    },
+    {
+      "id": "s03b",
+      "shot": "rien",
+      "text": "Impossible.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "metro",
+      "text": "Dans le métro, un type t'écrase le pied. Tu dis : « Pardon. » Tes sous-titres, eux, sont censurés.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Scène un : le repas de famille.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05",
+      "shot": "famille",
+      "text": "Alors, c'est pour quand, le mariage ?",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s05b",
+      "shot": "famille",
+      "text": "Tu souris. Tes sous-titres : « Et toi, le divorce ? »",
+      "pause": 0.2
+    },
+    {
+      "id": "s05c",
+      "shot": "famille",
+      "text": "Tata lâche sa fourchette. Mamie range le gâteau. Privé de dessert, à vingt-cinq ans.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Scène deux : l'entretien d'embauche.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "entretien",
+      "text": "Pourquoi notre entreprise ?",
+      "pause": 0.1,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "-10Hz"
+      }
+    },
+    {
+      "id": "s06b",
+      "shot": "entretien",
+      "text": "Toi : « Pour vos valeurs. » Tes sous-titres : « Vous êtes les seuls à m'avoir répondu. »",
+      "pause": 0.15
+    },
+    {
+      "id": "s06c",
+      "shot": "entretien",
+      "text": "Votre pire défaut ?",
+      "pause": 0.1,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "-10Hz"
+      }
+    },
+    {
+      "id": "s06d",
+      "shot": "entretien",
+      "text": "« Perfectionniste. » Sous-titres : « Je vole des stylos. »",
+      "pause": 0.2
+    },
+    {
+      "id": "s06e",
+      "shot": "entretien",
+      "text": "Le recruteur te fixe… et t'embauche. Premier candidat honnête de l'année.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Scène trois : ton crush.",
+      "pause": 0.25
+    },
+    {
+      "id": "s07",
+      "shot": "crush",
+      "text": "Tu as répété ta phrase toute la nuit : « Salut, ça va ? » Trop tard : tes sous-titres parlent avant toi.",
+      "pause": 0.1
+    },
+    {
+      "id": "s07b",
+      "shot": "crush",
+      "text": "« Je t'aime depuis le CE2. »",
+      "pause": 0.3
+    },
+    {
+      "id": "s07c",
+      "shot": "crush",
+      "text": "Elle lit. Elle rougit… et elle t'invite à dîner chez elle.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08",
+      "shot": "fin",
+      "text": "Elle a cuisiné rien que pour toi.",
+      "pause": 0.1
+    },
+    {
+      "id": "s08b",
+      "shot": "fin",
+      "text": "De la purée.",
+      "pause": 0.7
+    }
+  ]
+}

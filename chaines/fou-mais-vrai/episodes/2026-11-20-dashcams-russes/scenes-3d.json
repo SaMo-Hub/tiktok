@@ -1,0 +1,201 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "arnaqueurs",
+  "line": 0,
+  "word": "arnaqueurs"
+ },
+ {
+  "id": "monte",
+  "line": 1
+ },
+ {
+  "id": "voiture",
+  "line": 1,
+  "word": "voiture"
+ },
+ {
+  "id": "roule",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "jette",
+  "line": 2,
+  "word": "piéton"
+ },
+ {
+  "id": "hurle",
+  "line": 3
+ },
+ {
+  "id": "temoins",
+  "line": 3,
+  "word": "témoins"
+ },
+ {
+  "id": "jurent",
+  "line": 4
+ },
+ {
+  "id": "loi",
+  "line": 5,
+  "transition": "whip"
+ },
+ {
+  "id": "blesse",
+  "line": 5,
+  "word": "blessé"
+ },
+ {
+  "id": "paie",
+  "line": 5,
+  "word": "conducteur"
+ },
+ {
+  "id": "liquide",
+  "line": 6
+ },
+ {
+  "id": "police",
+  "line": 7,
+  "transition": "whip"
+ },
+ {
+  "id": "potsdevin",
+  "line": 7,
+  "word": "elle"
+ },
+ {
+  "id": "tribunal",
+  "line": 8,
+  "transition": "fade"
+ },
+ {
+  "id": "rien",
+  "line": 8,
+  "word": "parole"
+ },
+ {
+  "id": "reglement",
+  "line": 9,
+  "transition": "whip"
+ },
+ {
+  "id": "autorise",
+  "line": 9,
+  "word": "autorise"
+ },
+ {
+  "id": "camera",
+  "line": 9,
+  "word": "caméras"
+ },
+ {
+  "id": "ventes",
+  "line": 10,
+  "transition": "whip"
+ },
+ {
+  "id": "million",
+  "line": 10,
+  "word": "million"
+ },
+ {
+  "id": "enfait",
+  "line": 11,
+  "transition": "fade"
+ },
+ {
+  "id": "temoin",
+  "line": 11,
+  "word": "témoin"
+ },
+ {
+  "id": "ticket",
+  "line": 12,
+  "transition": "fade"
+ },
+ {
+  "id": "prouver",
+  "line": 12,
+  "word": "impossible"
+ },
+ {
+  "id": "internet",
+  "line": 13,
+  "transition": "whip"
+ },
+ {
+  "id": "fevrier",
+  "line": 14,
+  "transition": "fade"
+ },
+ {
+  "id": "ciel",
+  "line": 14,
+  "word": "s'allume"
+ },
+ {
+  "id": "tournent",
+  "line": 14,
+  "word": "caméras"
+ },
+ {
+  "id": "pierre",
+  "line": 15
+ },
+ {
+  "id": "explose",
+  "line": 15,
+  "word": "explose"
+ },
+ {
+  "id": "hiroshima",
+  "line": 15,
+  "word": "fois"
+ },
+ {
+  "id": "bonne",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "mauvaise",
+  "line": 16,
+  "word": "mauvaise"
+ },
+ {
+  "id": "deuxmin",
+  "line": 16,
+  "word": "deux"
+ },
+ {
+  "id": "souffle",
+  "line": 16,
+  "word": "souffle"
+ },
+ {
+  "id": "blesses",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "science",
+  "line": 18,
+  "transition": "whip"
+ },
+ {
+  "id": "trajectoire",
+  "line": 18,
+  "word": "retracent"
+ },
+ {
+  "id": "chute",
+  "line": 19,
+  "transition": "fade"
+ }
+]

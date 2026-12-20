@@ -1,0 +1,191 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "teteenbas",
+  "line": 0,
+  "word": "tuer"
+ },
+ {
+  "id": "forme",
+  "line": 1
+ },
+ {
+  "id": "centfois",
+  "line": 1,
+  "word": "tu"
+ },
+ {
+  "id": "coney",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "flipflap",
+  "line": 2,
+  "word": "voici"
+ },
+ {
+  "id": "premiers",
+  "line": 2,
+  "word": "un"
+ },
+ {
+  "id": "ronde",
+  "line": 3
+ },
+ {
+  "id": "huit",
+  "line": 3,
+  "word": "presque"
+ },
+ {
+  "id": "haut",
+  "line": 4
+ },
+ {
+  "id": "vite",
+  "line": 4,
+  "word": "doit"
+ },
+ {
+  "id": "bas",
+  "line": 5
+ },
+ {
+  "id": "clac",
+  "line": 5,
+  "word": "tombe"
+ },
+ {
+  "id": "bonne",
+  "line": 6
+ },
+ {
+  "id": "mauvaise",
+  "line": 6,
+  "word": "mauvaise",
+  "transition": "whip"
+ },
+ {
+  "id": "lapin",
+  "line": 7,
+  "transition": "fade"
+ },
+ {
+  "id": "ferme",
+  "line": 7,
+  "word": "et"
+ },
+ {
+  "id": "l1901",
+  "line": 8,
+  "transition": "fade"
+ },
+ {
+  "id": "etiree",
+  "line": 8,
+  "word": "essaie"
+ },
+ {
+  "id": "doux",
+  "line": 9
+ },
+ {
+  "id": "queue",
+  "line": 9,
+  "word": "mais"
+ },
+ {
+  "id": "rentable",
+  "line": 9,
+  "word": "pas"
+ },
+ {
+  "id": "enfait",
+  "line": 10,
+  "transition": "whip"
+ },
+ {
+  "id": "cercle",
+  "line": 10,
+  "word": "c'était"
+ },
+ {
+  "id": "volant",
+  "line": 11
+ },
+ {
+  "id": "ligne",
+  "line": 11,
+  "word": "en"
+ },
+ {
+  "id": "stengel",
+  "line": 12,
+  "transition": "fade"
+ },
+ {
+  "id": "dessine",
+  "line": 12,
+  "word": "dessine"
+ },
+ {
+  "id": "cali",
+  "line": 12,
+  "word": "revolution",
+  "transition": "fade"
+ },
+ {
+  "id": "clotho",
+  "line": 13
+ },
+ {
+  "id": "bretelle",
+  "line": 13,
+  "word": "la",
+  "transition": "whip"
+ },
+ {
+  "id": "large",
+  "line": 13,
+  "word": "large",
+  "transition": "whip"
+ },
+ {
+  "id": "douceur",
+  "line": 14,
+  "transition": "fade"
+ },
+ {
+  "id": "cou",
+  "line": 14,
+  "word": "et"
+ },
+ {
+  "id": "revient",
+  "line": 15
+ },
+ {
+  "id": "plupart",
+  "line": 15,
+  "word": "c'est",
+  "transition": "whip"
+ },
+ {
+  "id": "regarde",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "pascercle",
+  "line": 16,
+  "word": "ce"
+ },
+ {
+  "id": "goutte",
+  "line": 17
+ }
+]

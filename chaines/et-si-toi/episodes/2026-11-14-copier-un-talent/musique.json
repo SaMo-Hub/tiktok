@@ -1,0 +1,214 @@
+{
+ "duree_s": 64.87,
+ "tonalite": "mi mineur",
+ "tempo": 98,
+ "graine": 131,
+ "sous_voix_lu": 20,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 3.71,
+   "ambiance": "mystere"
+  },
+  {
+   "debut_s": 3.71,
+   "fin_s": 7.17,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 7.17,
+   "fin_s": 13.59,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 13.59,
+   "fin_s": 19.29,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 19.29,
+   "fin_s": 26.26,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 26.26,
+   "fin_s": 29.89,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 29.89,
+   "fin_s": 31.76,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 31.76,
+   "fin_s": 36.96,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 36.96,
+   "fin_s": 41.51,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 41.51,
+   "fin_s": 46.75,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 46.75,
+   "fin_s": 52.59,
+   "ambiance": "revers"
+  },
+  {
+   "debut_s": 52.59,
+   "fin_s": 57.97,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 57.97,
+   "fin_s": 61.76,
+   "ambiance": "revelation"
+  },
+  {
+   "debut_s": 61.76,
+   "fin_s": 64.87,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 3.71,
+   "type": "stab"
+  },
+  {
+   "t_s": 36.96,
+   "type": "stab"
+  },
+  {
+   "t_s": 51.33,
+   "type": "stab"
+  },
+  {
+   "t_s": 60.98,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 6.13,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 7.42,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 8.95,
+   "type": "tampon"
+  },
+  {
+   "t_s": 12.22,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 14.88,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 2.5
+  },
+  {
+   "t_s": 18.74,
+   "type": "tampon"
+  },
+  {
+   "t_s": 19.54,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 21.26,
+   "type": "tampon"
+  },
+  {
+   "t_s": 22.0,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 30.14,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 31.49,
+   "type": "tampon"
+  },
+  {
+   "t_s": 35.21,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 35.87,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 2.0
+  },
+  {
+   "t_s": 36.96,
+   "type": "impact"
+  },
+  {
+   "t_s": 41.1,
+   "type": "tampon"
+  },
+  {
+   "t_s": 42.76,
+   "type": "pop"
+  },
+  {
+   "t_s": 43.32,
+   "type": "pop"
+  },
+  {
+   "t_s": 43.87,
+   "type": "pop"
+  },
+  {
+   "t_s": 50.11,
+   "type": "bip",
+   "duree_s": 0.5
+  },
+  {
+   "t_s": 53.32,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 56.23,
+   "type": "gratte"
+  },
+  {
+   "t_s": 59.07,
+   "type": "tampon"
+  },
+  {
+   "t_s": 61.08,
+   "type": "tampon"
+  },
+  {
+   "t_s": 61.13,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 1.5
+  },
+  {
+   "t_s": 61.96,
+   "type": "whoosh"
+  }
+ ]
+}

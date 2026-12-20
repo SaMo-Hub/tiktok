@@ -1,0 +1,247 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Le jour où je suis devenu roi, mon meilleur ami m'a planté une épée dans le dos.",
+  "debut": 0.25,
+  "fin": 3.411
+ },
+ {
+  "ligne": 1,
+  "qui": "aurel",
+  "texte": "Pardon, Kael.",
+  "debut": 3.491,
+  "fin": 4.039
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Puis j'ai ouvert les yeux. Dans mon lit. Trois ans plus tôt.",
+  "debut": 4.119,
+  "fin": 6.68
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Dans ce monde, à seize ans, un cristal te donne ton rang.",
+  "debut": 6.76,
+  "fin": 8.71
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Gris, rang F : tu descends aux mines.",
+  "debut": 8.79,
+  "fin": 10.568
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Bleu, rang B : l'armée te paie.",
+  "debut": 10.648,
+  "fin": 12.114
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Or, rang S : tu gardes le roi.",
+  "debut": 12.194,
+  "fin": 13.665
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "La première fois, j'avais eu F.",
+  "debut": 13.745,
+  "fin": 14.791
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Et pendant que j'étais au fond de la mine, mon village a brûlé. Avec ma petite sœur dedans.",
+  "debut": 14.871,
+  "fin": 18.069
+ },
+ {
+  "ligne": 9,
+  "qui": "lina",
+  "texte": "Debout, Votre Majesté !",
+  "debut": 18.149,
+  "fin": 19.312
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Lina. Vivante. Elle m'avait dessiné une couronne au charbon sur la joue.",
+  "debut": 19.392,
+  "fin": 22.549
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Mais la première fois… elle m'avait dessiné une épée.",
+  "debut": 22.629,
+  "fin": 24.507
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "À la cérémonie, tout s'est passé comme la première fois.",
+  "debut": 24.587,
+  "fin": 26.601
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Aurel a posé la main. Or. Rang S. Toute la place a crié son nom.",
+  "debut": 26.681,
+  "fin": 30.261
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Varen, le fils du gouverneur. Le feu. Rang S.",
+  "debut": 30.341,
+  "fin": 33.111
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Puis moi. Le cristal est devenu gris.",
+  "debut": 33.191,
+  "fin": 34.574
+ },
+ {
+  "ligne": 16,
+  "qui": "varen",
+  "texte": "Rang F ! Prends ta pioche, le paysan.",
+  "debut": 34.654,
+  "fin": 36.423
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Mais cette fois, je connaissais une règle que tout le monde oublie.",
+  "debut": 36.503,
+  "fin": 38.66
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Un rang F peut défier n'importe qui. S'il gagne, il prend son rang.",
+  "debut": 38.74,
+  "fin": 41.45
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Personne n'avait jamais gagné.",
+  "debut": 41.53,
+  "fin": 42.559
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "J'ai montré Varen du doigt.",
+  "debut": 42.639,
+  "fin": 43.553
+ },
+ {
+  "ligne": 21,
+  "qui": "varen",
+  "texte": "Toi ? Contre moi ?",
+  "debut": 43.633,
+  "fin": 44.369
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Varen, je l'avais eu sous mes ordres pendant trois ans de guerre. Je connaissais tous ses coups.",
+  "debut": 44.449,
+  "fin": 47.785
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Première boule de feu : à gauche. Toujours à gauche. J'ai fait un pas à droite.",
+  "debut": 47.865,
+  "fin": 51.228
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "La deuxième, il la lance en sautant. Je me suis baissé avant qu'il saute.",
+  "debut": 51.308,
+  "fin": 53.816
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Avant la troisième, il hésite. Une seconde. C'est tout ce qu'il me fallait.",
+  "debut": 53.896,
+  "fin": 56.589
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Un coup de balai. Celui de la boulangère. Varen dans la fontaine.",
+  "debut": 56.669,
+  "fin": 59.377
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Silence. Puis le cristal est devenu or. Et celui de Varen… gris.",
+  "debut": 59.457,
+  "fin": 63.155
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Lina hurlait plus fort que toute la place.",
+  "debut": 63.235,
+  "fin": 64.87
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Mais quelque chose clochait. La première fois, Aurel n'avait pas regardé ce duel. Il était déjà parti.",
+  "debut": 64.95,
+  "fin": 69.275
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Là, il était au premier rang. Et il n'avait pas l'air surpris. Pas du tout.",
+  "debut": 69.355,
+  "fin": 72.734
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Il s'est approché. Il m'a tendu la main.",
+  "debut": 72.814,
+  "fin": 74.345
+ },
+ {
+  "ligne": 32,
+  "qui": "aurel",
+  "texte": "Gauche, saut, hésitation. Bien joué, Majesté.",
+  "debut": 74.425,
+  "fin": 76.937
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Majesté. Dans cette vie, personne ne m'avait jamais appelé comme ça.",
+  "debut": 77.017,
+  "fin": 79.527
+ },
+ {
+  "ligne": 34,
+  "qui": "aurel",
+  "texte": "Toi aussi… tu te souviens ?",
+  "debut": 79.607,
+  "fin": 80.799
+ }
+]

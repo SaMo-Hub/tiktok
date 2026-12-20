@@ -1,0 +1,33 @@
+{
+  "titre": "Les lutins — partie 1",
+  "serie": "Les lutins",
+  "source": "essais/style-roblox/out/t4/lutins/lutins-p1-v3-muet.mp4",
+  "pret_a_publier": true,
+  "publier_avant": "2026-12-24",
+  "etiquette_ia": false,
+  "texte_tiktok": "Dans cette ville, moins d'1 m 50 en décembre = lutin 🎄 Qui est dans le fauteuil, d'après toi ? Et toi, tu fais combien ? 👇\n#noel #histoire #animation #roblox #partie1",
+  "couverture": {
+    "image_s": 50.2,
+    "texte_a_ajouter_dans_l_appli": "MOINS D'1 M 50 = LUTIN"
+  },
+  "note": "v3 (18/12/2026) : plan tribune 11b rallongé (36,0-37,6 s, bras levés animés, affiche « UN CADEAU PAR ÉLECTEUR »), carton EN MARS remonté au-dessus de la lettre, musique ukulele-etirwer à -34 LUFS (matin 10 h). Original sans musique : render-sans-musique.mp4.",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6b2543aa2967ee21eeeda2f6",
+    "prevue": "2026-12-20T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-20-lutins-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797604252/tiktok/ville-absurde/2026-12-20-lutins-p1.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-19T18:03:16.224Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721076866836221217"
+  },
+  "musique": {
+    "fichier": "ukulele-etirwer.mp3",
+    "attribution": null,
+    "niveau": "-34 LUFS sous une voix à -14"
+  },
+  "rappel": false
+}

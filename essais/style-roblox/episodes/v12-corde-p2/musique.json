@@ -1,0 +1,707 @@
+{
+ "duree_s": 79.832,
+ "tonalite": "ré majeur",
+ "tempo": 84,
+ "graine": 1966,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 79.832,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.05,
+   "type": "whoosh",
+   "gain_db": -24
+  },
+  {
+   "t_s": 1.747,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -25
+  },
+  {
+   "t_s": 1.966,
+   "type": "ombre",
+   "duree_s": 4.023,
+   "gain_db": -21
+  },
+  {
+   "t_s": 3.488,
+   "type": "grincement",
+   "gain_db": -20
+  },
+  {
+   "t_s": 3.954,
+   "type": "clic",
+   "gain_db": -8
+  },
+  {
+   "t_s": 3.984,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 4.034,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -12
+  },
+  {
+   "t_s": 5.223,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 5.573,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -17
+  },
+  {
+   "t_s": 6.808,
+   "type": "ding",
+   "hz": 1047,
+   "gain_db": -20
+  },
+  {
+   "t_s": 7.454,
+   "type": "ombre",
+   "duree_s": 6.003,
+   "gain_db": -23
+  },
+  {
+   "t_s": 7.704,
+   "type": "gratte",
+   "gain_db": -14
+  },
+  {
+   "t_s": 7.89,
+   "type": "gratte",
+   "gain_db": -15
+  },
+  {
+   "t_s": 9.496,
+   "type": "whoosh",
+   "gain_db": -13
+  },
+  {
+   "t_s": 9.802,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 10.437,
+   "type": "coulisse",
+   "variante": "descend",
+   "duree_s": 0.9,
+   "gain_db": -22
+  },
+  {
+   "t_s": 11.392,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -16.0
+  },
+  {
+   "t_s": 11.512,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -16.3
+  },
+  {
+   "t_s": 11.632,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -16.6
+  },
+  {
+   "t_s": 11.752,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -16.9
+  },
+  {
+   "t_s": 11.872,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -17.2
+  },
+  {
+   "t_s": 11.992,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -17.5
+  },
+  {
+   "t_s": 12.112,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -17.8
+  },
+  {
+   "t_s": 12.232,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -18.1
+  },
+  {
+   "t_s": 12.352,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -18.4
+  },
+  {
+   "t_s": 11.806,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -13
+  },
+  {
+   "t_s": 12.337,
+   "type": "ding",
+   "hz": 392,
+   "gain_db": -20
+  },
+  {
+   "t_s": 13.657,
+   "type": "ding",
+   "hz": 1319,
+   "gain_db": -22
+  },
+  {
+   "t_s": 14.057,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -22
+  },
+  {
+   "t_s": 16.664,
+   "type": "gratte",
+   "gain_db": -19
+  },
+  {
+   "t_s": 17.214,
+   "type": "gratte",
+   "gain_db": -20
+  },
+  {
+   "t_s": 18.536,
+   "type": "bois",
+   "gain_db": -20
+  },
+  {
+   "t_s": 19.87,
+   "type": "ombre",
+   "duree_s": 2.9879999999999995,
+   "gain_db": -24
+  },
+  {
+   "t_s": 21.629,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -15
+  },
+  {
+   "t_s": 22.858,
+   "type": "ombre",
+   "duree_s": 4.997,
+   "gain_db": -22
+  },
+  {
+   "t_s": 23.993,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 24.345,
+   "type": "gratte",
+   "gain_db": -15
+  },
+  {
+   "t_s": 25.028,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -15
+  },
+  {
+   "t_s": 25.635,
+   "type": "grincement",
+   "gain_db": -20
+  },
+  {
+   "t_s": 25.854,
+   "type": "whoosh",
+   "gain_db": -18
+  },
+  {
+   "t_s": 26.515,
+   "type": "ding",
+   "hz": 523,
+   "gain_db": -17
+  },
+  {
+   "t_s": 26.815,
+   "type": "ding",
+   "hz": 659,
+   "gain_db": -18
+  },
+  {
+   "t_s": 27.048,
+   "type": "ding",
+   "hz": 784,
+   "gain_db": -17
+  },
+  {
+   "t_s": 27.655,
+   "type": "ombre",
+   "duree_s": 2.0,
+   "gain_db": -23
+  },
+  {
+   "t_s": 28.59,
+   "type": "ding",
+   "hz": 1047,
+   "gain_db": -17
+  },
+  {
+   "t_s": 28.986,
+   "type": "whoosh",
+   "gain_db": -16
+  },
+  {
+   "t_s": 29.436,
+   "type": "boing",
+   "gain_db": -20
+  },
+  {
+   "t_s": 31.652,
+   "type": "ombre",
+   "duree_s": 2.9200000000000017,
+   "gain_db": -21
+  },
+  {
+   "t_s": 33.37,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 34.217,
+   "type": "coulisse",
+   "variante": "descend",
+   "duree_s": 0.6,
+   "gain_db": -20
+  },
+  {
+   "t_s": 34.351,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 34.391,
+   "type": "impact",
+   "gain_db": -17
+  },
+  {
+   "t_s": 34.892,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -14
+  },
+  {
+   "t_s": 36.233,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 37.035,
+   "type": "whoosh",
+   "gain_db": -17
+  },
+  {
+   "t_s": 37.485,
+   "type": "boing",
+   "gain_db": -16
+  },
+  {
+   "t_s": 37.747,
+   "type": "ding",
+   "hz": 330,
+   "gain_db": -20
+  },
+  {
+   "t_s": 38.326,
+   "type": "ombre",
+   "duree_s": 6.040999999999997,
+   "gain_db": -23
+  },
+  {
+   "t_s": 38.526,
+   "type": "gratte",
+   "gain_db": -17
+  },
+  {
+   "t_s": 38.976,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -18
+  },
+  {
+   "t_s": 39.426,
+   "type": "gratte",
+   "gain_db": -19
+  },
+  {
+   "t_s": 39.876,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -17
+  },
+  {
+   "t_s": 40.326,
+   "type": "gratte",
+   "gain_db": -18
+  },
+  {
+   "t_s": 40.776,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -19
+  },
+  {
+   "t_s": 41.226,
+   "type": "gratte",
+   "gain_db": -17
+  },
+  {
+   "t_s": 41.676,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -18
+  },
+  {
+   "t_s": 42.126,
+   "type": "gratte",
+   "gain_db": -19
+  },
+  {
+   "t_s": 42.576,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -17
+  },
+  {
+   "t_s": 43.026,
+   "type": "gratte",
+   "gain_db": -18
+  },
+  {
+   "t_s": 43.476,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -19
+  },
+  {
+   "t_s": 43.926,
+   "type": "gratte",
+   "gain_db": -17
+  },
+  {
+   "t_s": 41.32,
+   "type": "bois",
+   "gain_db": -18
+  },
+  {
+   "t_s": 42.994,
+   "type": "pop",
+   "gain_db": -16
+  },
+  {
+   "t_s": 44.64,
+   "type": "bois",
+   "gain_db": -7
+  },
+  {
+   "t_s": 44.66,
+   "type": "clic",
+   "gain_db": -11
+  },
+  {
+   "t_s": 45.284,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -20
+  },
+  {
+   "t_s": 46.307,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -16
+  },
+  {
+   "t_s": 46.644,
+   "type": "ding",
+   "hz": 880,
+   "gain_db": -22
+  },
+  {
+   "t_s": 47.191,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -14
+  },
+  {
+   "t_s": 47.86,
+   "type": "pop",
+   "gain_db": -14
+  },
+  {
+   "t_s": 48.11,
+   "type": "boing",
+   "gain_db": -19
+  },
+  {
+   "t_s": 48.21,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 48.36,
+   "type": "coulisse",
+   "variante": "monte",
+   "duree_s": 0.9,
+   "gain_db": -20
+  },
+  {
+   "t_s": 48.648,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -23
+  },
+  {
+   "t_s": 48.898,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -23
+  },
+  {
+   "t_s": 49.479,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 49.629,
+   "type": "grincement",
+   "gain_db": -17
+  },
+  {
+   "t_s": 50.344,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -24
+  },
+  {
+   "t_s": 51.334,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -24
+  },
+  {
+   "t_s": 53.265,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -14
+  },
+  {
+   "t_s": 53.9,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -13
+  },
+  {
+   "t_s": 54.389,
+   "type": "ding",
+   "hz": 494,
+   "gain_db": -17
+  },
+  {
+   "t_s": 54.886,
+   "type": "ding",
+   "hz": 1047,
+   "gain_db": -15
+  },
+  {
+   "t_s": 55.534,
+   "type": "ding",
+   "hz": 1319,
+   "gain_db": -14
+  },
+  {
+   "t_s": 56.473,
+   "type": "whoosh",
+   "gain_db": -17
+  },
+  {
+   "t_s": 57.439,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -15
+  },
+  {
+   "t_s": 58.301,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -24
+  },
+  {
+   "t_s": 58.882,
+   "type": "impact",
+   "gain_db": -11
+  },
+  {
+   "t_s": 58.942,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -14
+  },
+  {
+   "t_s": 60.261,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -24
+  },
+  {
+   "t_s": 62.643,
+   "type": "grincement",
+   "gain_db": -14
+  },
+  {
+   "t_s": 63.136,
+   "type": "grincement",
+   "gain_db": -15
+  },
+  {
+   "t_s": 63.783,
+   "type": "clic",
+   "gain_db": -13
+  },
+  {
+   "t_s": 64.033,
+   "type": "impact",
+   "gain_db": -15
+  },
+  {
+   "t_s": 65.247,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 66.506,
+   "type": "ding",
+   "hz": 1319,
+   "gain_db": -15
+  },
+  {
+   "t_s": 67.054,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -16
+  },
+  {
+   "t_s": 67.771,
+   "type": "gratte",
+   "gain_db": -16
+  },
+  {
+   "t_s": 68.833,
+   "type": "gratte",
+   "gain_db": -17
+  },
+  {
+   "t_s": 69.306,
+   "type": "gratte",
+   "gain_db": -14
+  },
+  {
+   "t_s": 70.879,
+   "type": "ombre",
+   "duree_s": 3.1650000000000063,
+   "gain_db": -23
+  },
+  {
+   "t_s": 72.44,
+   "type": "ding",
+   "hz": 784,
+   "gain_db": -20
+  },
+  {
+   "t_s": 73.403,
+   "type": "ding",
+   "hz": 1047,
+   "gain_db": -18
+  },
+  {
+   "t_s": 76.144,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -12
+  },
+  {
+   "t_s": 76.644,
+   "type": "impact",
+   "gain_db": -16
+  },
+  {
+   "t_s": 76.794,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -14
+  },
+  {
+   "t_s": 77.244,
+   "type": "pop",
+   "gain_db": -20
+  },
+  {
+   "t_s": 77.437,
+   "type": "gratte",
+   "gain_db": -14
+  },
+  {
+   "t_s": 77.787,
+   "type": "gratte",
+   "gain_db": -16
+  },
+  {
+   "t_s": 77.637,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -16
+  },
+  {
+   "t_s": 74.344,
+   "type": "ombre",
+   "duree_s": 4.787999999999997,
+   "gain_db": -24
+  },
+  {
+   "t_s": 78.832,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 78.882,
+   "type": "ding",
+   "hz": 523,
+   "gain_db": -14
+  }
+ ]
+}

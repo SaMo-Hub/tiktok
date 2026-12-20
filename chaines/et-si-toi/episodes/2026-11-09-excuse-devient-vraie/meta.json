@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque excuse que tu inventes devenait vraie ?",
+  "texte_tiktok": "Et si chaque excuse que tu inventes devenait vraie ? La fausse gastro pour sécher le boulot, le chien qui a mangé le dossier, Léo et l'anniversaire de sa grand-mère… et le loto pour échapper au repas de famille 🤢 C'est quoi ta pire excuse, toi ?\n\n#etsitoi #etsi #superpouvoir #excuse #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; réplique de maman : fr-FR-DeniseNeural -4 %, +4 Hz",
+  "duree_s": 68.5,
+  "couverture": {
+    "image_s": 2.8,
+    "texte": "SA FAUSSE GASTRO EST DEVENUE VRAIE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af2a71605af22d72609c564",
+    "prevue": "2026-11-10T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-09-excuse-devient-vraie",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794287378/tiktok/et-si-toi/2026-11-09-excuse-devient-vraie.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-10T18:04:48.050Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7706604811247963424"
+  },
+  "pret_a_publier": true
+}

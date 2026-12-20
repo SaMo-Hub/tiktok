@@ -1,0 +1,22 @@
+{
+  "titre": "Le Système — partie 1 (Erreur)",
+  "serie": "Le Système",
+  "source": "essais/style-roblox/out/t4/sys1/systeme-p1-v5.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 0.5
+  },
+  "texte_tiktok": "Au-dessus de ma tête : ERREUR. Partie 1 🟥\nÉcris ce qu'il y aurait au-dessus de ta tête 👇 (classe + niveau)\n#anime #animation #roblox #pouvoirs #histoire #fyp #pourtoi",
+  "statut": "programmée",
+  "publication": {
+    "buffer_post": "6b27ff3bc7a6e541bd4a0ef2",
+    "prevue": "2026-12-23T14:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-23-systeme-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797783352/tiktok/anime-cube/2026-12-23-systeme-p1.mp4"
+    },
+    "statut": "programmée"
+  },
+  "note": "v5 du 20/12/2026 : sans flou, voix ElevenLabs de Bao"
+}

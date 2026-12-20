@@ -1,0 +1,403 @@
+{
+ "duree_s": 73.766,
+ "tonalite": "mi mineur",
+ "tempo": 96,
+ "graine": 23,
+ "sous_voix_lu": 21.5,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 73.766,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.3,
+   "type": "pop",
+   "gain_db": -8
+  },
+  {
+   "t_s": 0.5,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -8
+  },
+  {
+   "t_s": 0.481,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 0.731,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 1.357,
+   "type": "pluie",
+   "duree_s": 0.8,
+   "gain_db": -8
+  },
+  {
+   "t_s": 1.926,
+   "type": "whoosh",
+   "sens": "gauche",
+   "gain_db": -8
+  },
+  {
+   "t_s": 2.39,
+   "type": "extinction",
+   "gain_db": -8
+  },
+  {
+   "t_s": 3.848,
+   "type": "pluie",
+   "duree_s": 2.4,
+   "gain_db": -9
+  },
+  {
+   "t_s": 3.948,
+   "type": "whoosh",
+   "sens": "droite",
+   "gain_db": 0
+  },
+  {
+   "t_s": 4.498,
+   "type": "chute",
+   "gain_db": 2
+  },
+  {
+   "t_s": 4.796,
+   "type": "raclement",
+   "duree_s": 2.0,
+   "gain_db": -8
+  },
+  {
+   "t_s": 6.088,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -8
+  },
+  {
+   "t_s": 8.198,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 8.498,
+   "type": "whoosh",
+   "sens": "droite",
+   "gain_db": -8
+  },
+  {
+   "t_s": 9.731,
+   "type": "toux",
+   "n": 4,
+   "gain_db": -3
+  },
+  {
+   "t_s": 11.971,
+   "type": "impact",
+   "gain_db": 0
+  },
+  {
+   "t_s": 11.951,
+   "type": "grincement",
+   "gain_db": -10
+  },
+  {
+   "t_s": 12.686,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -8
+  },
+  {
+   "t_s": 14.53,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -8
+  },
+  {
+   "t_s": 17.461,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -12
+  },
+  {
+   "t_s": 19.94,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -10
+  },
+  {
+   "t_s": 22.77,
+   "type": "foudre",
+   "duree_s": 0.4,
+   "gain_db": -3
+  },
+  {
+   "t_s": 22.78,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 24.474,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -4
+  },
+  {
+   "t_s": 25.46,
+   "type": "whoosh",
+   "gain_db": 1
+  },
+  {
+   "t_s": 25.48,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 26.685,
+   "type": "whoosh",
+   "gain_db": -2,
+   "sens": "droite"
+  },
+  {
+   "t_s": 27.221,
+   "type": "whoosh",
+   "gain_db": -2,
+   "sens": "gauche"
+  },
+  {
+   "t_s": 27.625,
+   "type": "whoosh",
+   "gain_db": -2,
+   "sens": "droite"
+  },
+  {
+   "t_s": 28.003,
+   "type": "whoosh",
+   "gain_db": -2,
+   "sens": "gauche"
+  },
+  {
+   "t_s": 28.218,
+   "type": "whoosh",
+   "gain_db": -2,
+   "sens": "droite"
+  },
+  {
+   "t_s": 26.725,
+   "type": "foudre",
+   "duree_s": 0.25,
+   "gain_db": -7
+  },
+  {
+   "t_s": 27.261,
+   "type": "foudre",
+   "duree_s": 0.25,
+   "gain_db": -7
+  },
+  {
+   "t_s": 27.665,
+   "type": "foudre",
+   "duree_s": 0.25,
+   "gain_db": -7
+  },
+  {
+   "t_s": 28.043,
+   "type": "foudre",
+   "duree_s": 0.25,
+   "gain_db": -7
+  },
+  {
+   "t_s": 28.258,
+   "type": "foudre",
+   "duree_s": 0.25,
+   "gain_db": -7
+  },
+  {
+   "t_s": 29.095,
+   "type": "ombre",
+   "duree_s": 2.2,
+   "gain_db": -9
+  },
+  {
+   "t_s": 31.324,
+   "type": "roche",
+   "duree_s": 1.4,
+   "gain_db": -1
+  },
+  {
+   "t_s": 32.224,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 33.039,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -2
+  },
+  {
+   "t_s": 33.139,
+   "type": "roche",
+   "duree_s": 0.5,
+   "gain_db": -6
+  },
+  {
+   "t_s": 34.52,
+   "type": "ombre",
+   "duree_s": 2.8,
+   "gain_db": -3
+  },
+  {
+   "t_s": 37.563,
+   "type": "extinction",
+   "gain_db": -3
+  },
+  {
+   "t_s": 38.563,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.4,
+   "gain_db": -8
+  },
+  {
+   "t_s": 43.073,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -8
+  },
+  {
+   "t_s": 43.799,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rires-foule-v10-a.wav",
+   "duree_s": 1.8,
+   "gain_db": -2
+  },
+  {
+   "t_s": 44.555,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rires-village-v10.wav",
+   "duree_s": 0.9,
+   "gain_db": -8
+  },
+  {
+   "t_s": 45.574,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 46.724,
+   "type": "fichier",
+   "fichier": "episodes/a22-flamme-blanche/rire-come-v10.wav",
+   "duree_s": 1.0,
+   "gain_db": -2
+  },
+  {
+   "t_s": 47.034,
+   "type": "raclement",
+   "duree_s": 1.8,
+   "gain_db": -12
+  },
+  {
+   "t_s": 52.743,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -4
+  },
+  {
+   "t_s": 55.584,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -6
+  },
+  {
+   "t_s": 55.564,
+   "type": "ombre",
+   "duree_s": 0.8,
+   "gain_db": -4
+  },
+  {
+   "t_s": 56.419,
+   "type": "toux",
+   "n": 5,
+   "gain_db": -1
+  },
+  {
+   "t_s": 56.519,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 58.205,
+   "type": "ombre",
+   "duree_s": 1.0,
+   "gain_db": -8
+  },
+  {
+   "t_s": 59.504,
+   "type": "ombre",
+   "duree_s": 2.6,
+   "gain_db": -4
+  },
+  {
+   "t_s": 60.4,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 61.519,
+   "type": "whoosh",
+   "sens": "gauche",
+   "gain_db": -4
+  },
+  {
+   "t_s": 61.949,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -5
+  },
+  {
+   "t_s": 65.077,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -12
+  },
+  {
+   "t_s": 66.681,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 69.711,
+   "type": "extinction",
+   "gain_db": -4
+  },
+  {
+   "t_s": 69.811,
+   "type": "ombre",
+   "duree_s": 2.0,
+   "gain_db": -8
+  },
+  {
+   "t_s": 72.043,
+   "type": "ombre",
+   "duree_s": 1.8,
+   "gain_db": -2
+  },
+  {
+   "t_s": 73.366,
+   "type": "impact",
+   "gain_db": -3
+  }
+ ]
+}

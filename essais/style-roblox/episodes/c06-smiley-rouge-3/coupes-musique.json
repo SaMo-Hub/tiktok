@@ -1,0 +1,28 @@
+{
+ "coupes_musique": [
+  [
+   39.3,
+   40.75
+  ],
+  [
+   97.9,
+   102.75
+  ]
+ ],
+ "baisses_musique": [
+  [
+   53.1,
+   54.6
+  ],
+  [
+   62.9,
+   64.0
+  ],
+  [
+   107.4,
+   109.1
+  ]
+ ],
+ "baisse_db": -12,
+ "pourquoi": "TEMPOREX - Numbers. Coupures nettes sur la coupure de courant et sous le dernier message du tueur ; baisse de 12 dB sous les répliques du directeur et sur « Le directeur. »."
+}

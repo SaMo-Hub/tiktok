@@ -1,0 +1,343 @@
+{
+ "duree_s": 67.69,
+ "tonalite": "mi mineur",
+ "tempo": 96,
+ "graine": 61,
+ "sous_voix_lu": 12,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 2.5,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 2.5,
+   "fin_s": 10.4,
+   "ambiance": "calme",
+   "cale": false
+  },
+  {
+   "debut_s": 10.4,
+   "fin_s": 15.5,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 15.5,
+   "fin_s": 21.08,
+   "ambiance": "comique",
+   "cale": false
+  },
+  {
+   "debut_s": 21.08,
+   "fin_s": 27.26,
+   "ambiance": "tension",
+   "cale": false,
+   "melodie": false
+  },
+  {
+   "debut_s": 27.26,
+   "fin_s": 32.97,
+   "ambiance": "comique",
+   "cale": false
+  },
+  {
+   "debut_s": 32.97,
+   "fin_s": 38.37,
+   "ambiance": "calme",
+   "cale": false
+  },
+  {
+   "debut_s": 38.37,
+   "fin_s": 40.45,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 40.45,
+   "fin_s": 47.89,
+   "ambiance": "revelation",
+   "cale": false
+  },
+  {
+   "debut_s": 47.89,
+   "fin_s": 52.23,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 52.23,
+   "fin_s": 59.33,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 59.33,
+   "fin_s": 63.07,
+   "ambiance": "comique",
+   "cale": false
+  },
+  {
+   "debut_s": 63.07,
+   "fin_s": 67.69,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 1.68,
+   "type": "stab"
+  },
+  {
+   "t_s": 2.5,
+   "type": "stop",
+   "reprise_s": 2.7
+  },
+  {
+   "t_s": 12.8,
+   "type": "stab"
+  },
+  {
+   "t_s": 16.48,
+   "type": "stab"
+  },
+  {
+   "t_s": 20.48,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  },
+  {
+   "t_s": 26.91,
+   "type": "stab"
+  },
+  {
+   "t_s": 28.75,
+   "type": "stab"
+  },
+  {
+   "t_s": 32.29,
+   "type": "stab"
+  },
+  {
+   "t_s": 40.03,
+   "type": "stab"
+  },
+  {
+   "t_s": 40.45,
+   "type": "stop",
+   "reprise_s": 40.75
+  },
+  {
+   "t_s": 43.91,
+   "type": "stab"
+  },
+  {
+   "t_s": 52.33,
+   "type": "stop",
+   "reprise_s": 52.629999999999995
+  },
+  {
+   "t_s": 58.49,
+   "type": "stab"
+  },
+  {
+   "t_s": 62.07,
+   "type": "stab"
+  },
+  {
+   "t_s": 66.85,
+   "type": "stab"
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.6,
+   "type": "grincement"
+  },
+  {
+   "t_s": 1.68,
+   "type": "impact"
+  },
+  {
+   "t_s": 2.5,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 3.2,
+   "type": "pop"
+  },
+  {
+   "t_s": 3.6,
+   "type": "pop"
+  },
+  {
+   "t_s": 4.0,
+   "type": "pop"
+  },
+  {
+   "t_s": 6.66,
+   "type": "pop"
+  },
+  {
+   "t_s": 8.3,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 12.8,
+   "type": "impact"
+  },
+  {
+   "t_s": 14.2,
+   "type": "pop"
+  },
+  {
+   "t_s": 14.2,
+   "type": "tampon"
+  },
+  {
+   "t_s": 16.48,
+   "type": "tampon"
+  },
+  {
+   "t_s": 16.68,
+   "type": "foule",
+   "variante": "oh"
+  },
+  {
+   "t_s": 20.48,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 24.98,
+   "type": "pop"
+  },
+  {
+   "t_s": 26.91,
+   "type": "boing"
+  },
+  {
+   "t_s": 28.75,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 30.6,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 30.8,
+   "type": "tampon"
+  },
+  {
+   "t_s": 31.1,
+   "type": "tampon"
+  },
+  {
+   "t_s": 32.29,
+   "type": "ding",
+   "hz": 1500
+  },
+  {
+   "t_s": 34.57,
+   "type": "pop"
+  },
+  {
+   "t_s": 35.5,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 36.83,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 40.03,
+   "type": "impact"
+  },
+  {
+   "t_s": 40.45,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 42.13,
+   "type": "grincement"
+  },
+  {
+   "t_s": 43.91,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 45.01,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 45.53,
+   "type": "clic"
+  },
+  {
+   "t_s": 47.03,
+   "type": "grincement"
+  },
+  {
+   "t_s": 47.89,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 49.41,
+   "type": "tictac"
+  },
+  {
+   "t_s": 50.3,
+   "type": "pop"
+  },
+  {
+   "t_s": 53.79,
+   "type": "coulisse",
+   "variante": "monte"
+  },
+  {
+   "t_s": 56.11,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 58.49,
+   "type": "impact"
+  },
+  {
+   "t_s": 58.59,
+   "type": "boing"
+  },
+  {
+   "t_s": 62.07,
+   "type": "ding",
+   "hz": 900
+  },
+  {
+   "t_s": 63.3,
+   "type": "tampon"
+  },
+  {
+   "t_s": 64.63,
+   "type": "tampon"
+  },
+  {
+   "t_s": 66.85,
+   "type": "ding",
+   "hz": 1700
+  }
+ ]
+}

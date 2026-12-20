@@ -1,0 +1,31 @@
+{
+ "titre": "Dans ce monde, ton ombre montre qui tu es vraiment.",
+ "serie": "Dans ce monde…",
+ "affichage": {"trois semaines": "3 semaines"},
+ "lignes": [
+  ["jade", "Dans ce monde, ton ombre montre qui tu es vraiment.", 0.3],
+  ["jade", "Pas ce que tu dis. Ce que tu es.", 0.5],
+  ["jade", "Le boulanger, tout couvert de farine, a une ombre de danseuse étoile.", 0.4],
+  ["jade", "Le principal du collège, si sévère, a une ombre d'enfant qui boude.", 0.4],
+  ["jade", "L'ombre du maire vote pour l'autre candidat.", 0.5],
+  ["jade", "Papi a une ombre de chevalier. Il dit que c'est la lumière.", 0.5],
+  ["jade", "Moi, c'est Jade. Mon ombre ? Une fille, les bras croisés. Pfff.", 0.4],
+  ["jade", "Et ma petite sœur, Clémence, cachait la sienne.", 0.5],
+  ["jade", "Elle marchait toujours collée aux murs, du côté de l'ombre.", 0.3],
+  ["jade", "Elle sortait avec un parapluie. Même quand il ne pleuvait pas.", 0.4],
+  ["jade", "Le soir, elle me regardait faire mes devoirs. Elle tenait son stylo comme moi.", 0.5],
+  ["jade", "Moi, je n'avais pas le temps pour elle.", 0.3],
+  ["jade", "Je claquais les portes. Je lui disais de me laisser tranquille.", 0.4],
+  ["jade", "Et mon ombre croisait les bras un peu plus fort. Pfff.", 0.6],
+  ["jade", "Un dimanche, au parc, un coup de vent a emporté son parapluie.", 0.4],
+  ["jade", "En plein soleil, tout le monde a vu son ombre.", 0.5],
+  ["jade", "Pas une princesse. Pas une danseuse.", 0.8],
+  ["jade", "C'était moi.", 0.6],
+  ["jade", "Mes cheveux. Mon sac. Ma façon de marcher.", 0.5],
+  ["clemence", "Pardon… Je voulais juste te ressembler.", 0.7],
+  ["jade", "Ton ombre, c'est ce que tu veux devenir.", 0.4],
+  ["jade", "Et ma sœur voulait devenir une fille qui claque les portes.", 0.6],
+  ["jade", "Ce soir-là, j'ai décroisé les bras. Il fallait que je devienne quelqu'un de bien. Vite.", 0.6],
+  ["jade", "Mon ombre, elle, a mis trois semaines. Pfff."]
+ ]
+}

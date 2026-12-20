@@ -1,0 +1,33 @@
+{
+  "titre": "La flamme blanche — partie 4 : La foudre",
+  "serie": "La flamme blanche",
+  "source": "essais/style-roblox/out/t4/flamme4/foudre-p4-v5.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Partie 4 — La foudre ⚡\nTu aurais dit oui à Côme ? 👇\n#anime #animation #roblox #pouvoirs #histoire #fyp #pourtoi",
+  "publication": {
+    "buffer_post": "6b272ebf425e7504c471c486",
+    "prevue": "2026-12-20T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-19-flamme-blanche-p4",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797729716/tiktok/anime-cube/2026-12-19-flamme-blanche-p4.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-20T16:02:23.977Z",
+    "lien": null
+  },
+  "statut": "publiée",
+  "publication_precedente": {
+    "buffer_post": "6b25308c3eb12fc3b6f3edbe",
+    "prevue": "2026-12-20T18:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-19-flamme-blanche-p4",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797599369/tiktok/anime-cube/2026-12-19-flamme-blanche-p4.mp4",
+      "supprime": true
+    },
+    "statut": "notifiée, non publiée (post parti trop tôt le 19/12 à 18 h 51)",
+    "publiee_le": "2026-12-19T17:51:36.097Z",
+    "lien": null
+  }
+}

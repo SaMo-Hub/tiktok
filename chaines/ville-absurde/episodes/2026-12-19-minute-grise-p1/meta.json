@@ -1,0 +1,24 @@
+{
+  "titre": "La minute grise — partie 1",
+  "serie": "La minute grise",
+  "source": "essais/style-roblox/out/t4/minute/minute-grise-p1-v6.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Dans cette ville, une moitié vit le jour, l'autre la nuit… et une seule minute par jour pour se voir 🌞🌙 C'est qui, la vieille dame, d'après toi ? 👇 #histoire #animation #roblox #partie1",
+  "couverture": {
+    "image_s": 77.3
+  },
+  "note": "v6 validée par Sacha le 20/12/2026 (v5 + sauts de bras et de têtes corrigés : couche vivante sans changement de parties par seuil, expressions en fondu, IK stable). Texte de couverture à ajouter dans l'appli : UNE MINUTE PAR JOUR POUR SE VOIR (image 21a, ~77,3 s). Sans musique (voix + bruitages), aucun rire. Carton de fin 1 s (À SUIVRE… / PARTIE 1 / C'EST QUI, D'APRÈS TOI ?).",
+  "duree_s": 104.81,
+  "publication": {
+    "buffer_post": "6b27de9e544619e160107a4e",
+    "prevue": "2026-12-21T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-19-minute-grise-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797775003/tiktok/ville-absurde/2026-12-19-minute-grise-p1.mp4"
+    },
+    "statut": "programmée",
+    "notification": "2026-12-21T06:30:00+01:00"
+  },
+  "statut": "programmée"
+}

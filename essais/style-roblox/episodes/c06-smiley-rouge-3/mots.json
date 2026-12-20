@@ -1,0 +1,3470 @@
+{
+"duree": 115.119,
+"mots": [
+{
+"mot": "Dans",
+"debut": 0.25,
+"fin": 0.328,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "mon",
+"debut": 0.328,
+"fin": 0.419,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "monde",
+"debut": 0.419,
+"fin": 0.706,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "tout",
+"debut": 0.937,
+"fin": 1.011,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 1.011,
+"fin": 1.06,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "monde",
+"debut": 1.06,
+"fin": 1.216,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 1.216,
+"fin": 1.266,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 1.266,
+"fin": 1.315,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "secret",
+"debut": 1.315,
+"fin": 1.652,
+"ligne": 0,
+"qui": "heros"
+},
+{
+"mot": "Mais",
+"debut": 1.841,
+"fin": 1.895,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "cette",
+"debut": 1.895,
+"fin": 2.019,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "fois",
+"debut": 2.019,
+"fin": 2.232,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "j'étais",
+"debut": 2.471,
+"fin": 2.611,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "prêt",
+"debut": 2.611,
+"fin": 2.742,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 2.742,
+"fin": 2.792,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "découvrir",
+"debut": 2.792,
+"fin": 3.195,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "qui",
+"debut": 3.195,
+"fin": 3.285,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "était",
+"debut": 3.285,
+"fin": 3.4,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "vraiment",
+"debut": 3.4,
+"fin": 3.614,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 3.614,
+"fin": 3.68,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "tueur",
+"debut": 3.68,
+"fin": 3.91,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "au",
+"debut": 3.91,
+"fin": 3.951,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "smiley",
+"debut": 3.951,
+"fin": 4.181,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "rouge",
+"debut": 4.181,
+"fin": 4.502,
+"ligne": 1,
+"qui": "heros"
+},
+{
+"mot": "Sur",
+"debut": 4.898,
+"fin": 5.007,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 5.007,
+"fin": 5.073,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "photo",
+"debut": 5.073,
+"fin": 5.377,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "derrière",
+"debut": 5.55,
+"fin": 5.763,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "moi",
+"debut": 5.763,
+"fin": 5.944,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "c'était",
+"debut": 6.208,
+"fin": 6.372,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 6.372,
+"fin": 6.438,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "grand",
+"debut": 6.438,
+"fin": 6.569,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "costaud",
+"debut": 6.569,
+"fin": 6.948,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "Celui",
+"debut": 7.186,
+"fin": 7.441,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "qui",
+"debut": 7.441,
+"fin": 7.54,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "mange",
+"debut": 7.54,
+"fin": 7.737,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "tout",
+"debut": 7.737,
+"fin": 7.828,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 7.828,
+"fin": 7.893,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "temps",
+"debut": 7.893,
+"fin": 8.115,
+"ligne": 2,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 8.36,
+"fin": 8.409,
+"ligne": 3,
+"qui": "heros"
+},
+{
+"mot": "travaillait",
+"debut": 8.409,
+"fin": 8.73,
+"ligne": 3,
+"qui": "heros"
+},
+{
+"mot": "en",
+"debut": 8.73,
+"fin": 8.788,
+"ligne": 3,
+"qui": "heros"
+},
+{
+"mot": "secret",
+"debut": 8.788,
+"fin": 9.059,
+"ligne": 3,
+"qui": "heros"
+},
+{
+"mot": "pour",
+"debut": 9.059,
+"fin": 9.166,
+"ligne": 3,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 9.166,
+"fin": 9.223,
+"ligne": 3,
+"qui": "heros"
+},
+{
+"mot": "tueur",
+"debut": 9.223,
+"fin": 9.626,
+"ligne": 3,
+"qui": "heros"
+},
+{
+"mot": "On",
+"debut": 9.967,
+"fin": 9.995,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "l'a",
+"debut": 9.995,
+"fin": 10.086,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "enfermé",
+"debut": 10.086,
+"fin": 10.513,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 10.768,
+"fin": 10.818,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 10.818,
+"fin": 10.892,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "cheffe",
+"debut": 10.892,
+"fin": 11.138,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "voulait",
+"debut": 11.138,
+"fin": 11.295,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "l'interroger",
+"debut": 11.295,
+"fin": 11.648,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "tout",
+"debut": 11.648,
+"fin": 11.722,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 11.722,
+"fin": 11.763,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "suite",
+"debut": 11.763,
+"fin": 12.125,
+"ligne": 4,
+"qui": "heros"
+},
+{
+"mot": "Mais",
+"debut": 12.286,
+"fin": 12.385,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "je",
+"debut": 12.385,
+"fin": 12.475,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "l'ai",
+"debut": 12.475,
+"fin": 12.566,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "arrêtée",
+"debut": 12.566,
+"fin": 12.977,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "J'avais",
+"debut": 13.232,
+"fin": 13.454,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 13.454,
+"fin": 13.52,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "meilleur",
+"debut": 13.52,
+"fin": 13.717,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "plan",
+"debut": 13.717,
+"fin": 13.972,
+"ligne": 5,
+"qui": "heros"
+},
+{
+"mot": "Je",
+"debut": 14.271,
+"fin": 14.351,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "voulais",
+"debut": 14.351,
+"fin": 14.524,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "que",
+"debut": 14.524,
+"fin": 14.598,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 14.598,
+"fin": 14.664,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "tueur",
+"debut": 14.664,
+"fin": 14.837,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "croie",
+"debut": 14.837,
+"fin": 15.083,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "qu'on",
+"debut": 15.083,
+"fin": 15.174,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "avait",
+"debut": 15.174,
+"fin": 15.305,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "découvert",
+"debut": 15.305,
+"fin": 15.642,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "qui",
+"debut": 15.642,
+"fin": 15.749,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "il",
+"debut": 15.749,
+"fin": 15.807,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "était",
+"debut": 15.807,
+"fin": 16.087,
+"ligne": 6,
+"qui": "heros"
+},
+{
+"mot": "Alors",
+"debut": 16.266,
+"fin": 16.397,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "j'ai",
+"debut": 16.397,
+"fin": 16.471,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "annoncé",
+"debut": 16.471,
+"fin": 16.734,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 16.734,
+"fin": 16.783,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "toute",
+"debut": 16.783,
+"fin": 16.907,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "l'équipe",
+"debut": 16.907,
+"fin": 17.211,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "qu'on",
+"debut": 17.211,
+"fin": 17.285,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "avait",
+"debut": 17.285,
+"fin": 17.408,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "trouvé",
+"debut": 17.408,
+"fin": 17.606,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 17.606,
+"fin": 17.655,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "dossier",
+"debut": 17.655,
+"fin": 17.852,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "secret",
+"debut": 17.852,
+"fin": 18.074,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "avec",
+"debut": 18.074,
+"fin": 18.206,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "son",
+"debut": 18.206,
+"fin": 18.313,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "nom",
+"debut": 18.313,
+"fin": 18.477,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 18.757,
+"fin": 18.79,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "qu'on",
+"debut": 18.79,
+"fin": 18.889,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "l'ouvrirait",
+"debut": 18.889,
+"fin": 19.16,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 19.16,
+"fin": 19.201,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "minuit",
+"debut": 19.201,
+"fin": 19.53,
+"ligne": 7,
+"qui": "heros"
+},
+{
+"mot": "Je",
+"debut": 19.757,
+"fin": 19.846,
+"ligne": 8,
+"qui": "heros"
+},
+{
+"mot": "savais",
+"debut": 19.846,
+"fin": 20.052,
+"ligne": 8,
+"qui": "heros"
+},
+{
+"mot": "qu'il",
+"debut": 20.052,
+"fin": 20.175,
+"ligne": 8,
+"qui": "heros"
+},
+{
+"mot": "ne",
+"debut": 20.175,
+"fin": 20.233,
+"ligne": 8,
+"qui": "heros"
+},
+{
+"mot": "pourrait",
+"debut": 20.233,
+"fin": 20.397,
+"ligne": 8,
+"qui": "heros"
+},
+{
+"mot": "pas",
+"debut": 20.397,
+"fin": 20.488,
+"ligne": 8,
+"qui": "heros"
+},
+{
+"mot": "résister",
+"debut": 20.488,
+"fin": 20.973,
+"ligne": 8,
+"qui": "heros"
+},
+{
+"mot": "Cette",
+"debut": 21.338,
+"fin": 21.478,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "nuit-là",
+"debut": 21.478,
+"fin": 21.774,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "tout",
+"debut": 22.012,
+"fin": 22.086,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 22.086,
+"fin": 22.136,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "monde",
+"debut": 22.136,
+"fin": 22.308,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "est",
+"debut": 22.308,
+"fin": 22.341,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "resté",
+"debut": 22.341,
+"fin": 22.563,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "au",
+"debut": 22.563,
+"fin": 22.596,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "bureau",
+"debut": 22.596,
+"fin": 22.925,
+"ligne": 9,
+"qui": "heros"
+},
+{
+"mot": "L'interrogateur",
+"debut": 23.087,
+"fin": 23.579,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "gardait",
+"debut": 23.579,
+"fin": 23.76,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "l'entrée",
+"debut": 23.76,
+"fin": 24.114,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 24.336,
+"fin": 24.401,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "rousse",
+"debut": 24.401,
+"fin": 24.599,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "surveillait",
+"debut": 24.599,
+"fin": 24.878,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 24.878,
+"fin": 24.928,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "caméras",
+"debut": 24.928,
+"fin": 25.273,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 25.52,
+"fin": 25.561,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 25.561,
+"fin": 25.635,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "cheffe",
+"debut": 25.635,
+"fin": 25.832,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "attendait",
+"debut": 25.832,
+"fin": 26.079,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "dans",
+"debut": 26.079,
+"fin": 26.145,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "mon",
+"debut": 26.145,
+"fin": 26.219,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "bureau",
+"debut": 26.219,
+"fin": 26.531,
+"ligne": 10,
+"qui": "heros"
+},
+{
+"mot": "À",
+"debut": 26.91,
+"fin": 26.934,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "minuit",
+"debut": 26.934,
+"fin": 27.14,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "pile",
+"debut": 27.14,
+"fin": 27.436,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "tous",
+"debut": 27.682,
+"fin": 27.756,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 27.756,
+"fin": 27.83,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "ordinateurs",
+"debut": 27.83,
+"fin": 28.316,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "se",
+"debut": 28.316,
+"fin": 28.398,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "sont",
+"debut": 28.398,
+"fin": 28.48,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "allumés",
+"debut": 28.48,
+"fin": 28.768,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "en",
+"debut": 28.768,
+"fin": 28.817,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "même",
+"debut": 28.817,
+"fin": 28.949,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "temps",
+"debut": 28.949,
+"fin": 29.163,
+"ligne": 11,
+"qui": "heros"
+},
+{
+"mot": "Un",
+"debut": 29.416,
+"fin": 29.503,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "smiley",
+"debut": 29.503,
+"fin": 29.791,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "rouge",
+"debut": 29.791,
+"fin": 30.087,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "est",
+"debut": 30.169,
+"fin": 30.202,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "apparu",
+"debut": 30.202,
+"fin": 30.498,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "sur",
+"debut": 30.498,
+"fin": 30.613,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 30.613,
+"fin": 30.671,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "écrans",
+"debut": 30.671,
+"fin": 31.008,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "Puis",
+"debut": 31.234,
+"fin": 31.423,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 31.423,
+"fin": 31.514,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "message",
+"debut": 31.514,
+"fin": 32.007,
+"ligne": 12,
+"qui": "heros"
+},
+{
+"mot": "Tu",
+"debut": 32.285,
+"fin": 32.37,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "crois",
+"debut": 32.386,
+"fin": 32.667,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "que",
+"debut": 32.683,
+"fin": 32.823,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "tu",
+"debut": 32.839,
+"fin": 33.011,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "peux",
+"debut": 33.026,
+"fin": 33.183,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "m'attraper",
+"debut": 33.198,
+"fin": 33.901,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "petit",
+"debut": 34.229,
+"fin": 34.558,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "génie",
+"debut": 34.573,
+"fin": 35.042,
+"ligne": 13,
+"qui": "tueur"
+},
+{
+"mot": "J'ai",
+"debut": 35.441,
+"fin": 35.538,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "souri",
+"debut": 35.538,
+"fin": 35.851,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 36.089,
+"fin": 36.139,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "j'ai",
+"debut": 36.139,
+"fin": 36.221,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "répondu",
+"debut": 36.221,
+"fin": 36.599,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "je",
+"debut": 36.788,
+"fin": 36.854,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "ne",
+"debut": 36.854,
+"fin": 36.903,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "crois",
+"debut": 36.903,
+"fin": 37.01,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "pas.",
+"debut": 37.01,
+"fin": 37.191,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "Je",
+"debut": 37.43,
+"fin": 37.611,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "sais",
+"debut": 37.611,
+"fin": 37.858,
+"ligne": 14,
+"qui": "heros"
+},
+{
+"mot": "D'un",
+"debut": 38.35,
+"fin": 38.475,
+"ligne": 15,
+"qui": "heros"
+},
+{
+"mot": "coup",
+"debut": 38.475,
+"fin": 38.672,
+"ligne": 15,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 38.886,
+"fin": 38.943,
+"ligne": 15,
+"qui": "heros"
+},
+{
+"mot": "lumières",
+"debut": 38.943,
+"fin": 39.223,
+"ligne": 15,
+"qui": "heros"
+},
+{
+"mot": "se",
+"debut": 39.223,
+"fin": 39.305,
+"ligne": 15,
+"qui": "heros"
+},
+{
+"mot": "sont",
+"debut": 39.305,
+"fin": 39.388,
+"ligne": 15,
+"qui": "heros"
+},
+{
+"mot": "éteintes",
+"debut": 39.388,
+"fin": 39.832,
+"ligne": 15,
+"qui": "heros"
+},
+{
+"mot": "Quand",
+"debut": 40.31,
+"fin": 40.365,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "elles",
+"debut": 40.365,
+"fin": 40.48,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "se",
+"debut": 40.48,
+"fin": 40.57,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "sont",
+"debut": 40.57,
+"fin": 40.669,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "rallumées",
+"debut": 40.669,
+"fin": 41.039,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 41.311,
+"fin": 41.368,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "costaud",
+"debut": 41.368,
+"fin": 41.672,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "avait",
+"debut": 41.672,
+"fin": 41.812,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "disparu",
+"debut": 41.812,
+"fin": 42.117,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 42.117,
+"fin": 42.182,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "sa",
+"debut": 42.182,
+"fin": 42.265,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "cellule",
+"debut": 42.265,
+"fin": 42.511,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "fermée",
+"debut": 42.511,
+"fin": 42.733,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 42.733,
+"fin": 42.774,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "clé",
+"debut": 42.774,
+"fin": 43.046,
+"ligne": 16,
+"qui": "heros"
+},
+{
+"mot": "La",
+"debut": 43.252,
+"fin": 43.326,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "cheffe",
+"debut": 43.326,
+"fin": 43.581,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 43.589,
+"fin": 43.631,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "fait",
+"debut": 43.631,
+"fin": 43.713,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "fouiller",
+"debut": 43.713,
+"fin": 43.935,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "tout",
+"debut": 43.935,
+"fin": 44.025,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 44.025,
+"fin": 44.075,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "bâtiment",
+"debut": 44.075,
+"fin": 44.461,
+"ligne": 17,
+"qui": "heros"
+},
+{
+"mot": "Mais",
+"debut": 44.761,
+"fin": 44.833,
+"ligne": 18,
+"qui": "heros"
+},
+{
+"mot": "moi",
+"debut": 44.833,
+"fin": 45.006,
+"ligne": 18,
+"qui": "heros"
+},
+{
+"mot": "j'avais",
+"debut": 45.245,
+"fin": 45.409,
+"ligne": 18,
+"qui": "heros"
+},
+{
+"mot": "remarqué",
+"debut": 45.409,
+"fin": 45.73,
+"ligne": 18,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 45.73,
+"fin": 45.771,
+"ligne": 18,
+"qui": "heros"
+},
+{
+"mot": "détail",
+"debut": 45.771,
+"fin": 46.182,
+"ligne": 18,
+"qui": "heros"
+},
+{
+"mot": "Le",
+"debut": 46.326,
+"fin": 46.39,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "message",
+"debut": 46.39,
+"fin": 46.695,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "était",
+"debut": 46.695,
+"fin": 46.802,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "apparu",
+"debut": 46.802,
+"fin": 47.122,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "sur",
+"debut": 47.122,
+"fin": 47.262,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "tous",
+"debut": 47.262,
+"fin": 47.344,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 47.344,
+"fin": 47.418,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "ordinateurs",
+"debut": 47.418,
+"fin": 47.961,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "sauf",
+"debut": 48.175,
+"fin": 48.364,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 48.364,
+"fin": 48.512,
+"ligne": 19,
+"qui": "heros"
+},
+{
+"mot": "Celui",
+"debut": 48.779,
+"fin": 49.027,
+"ligne": 20,
+"qui": "heros"
+},
+{
+"mot": "du",
+"debut": 49.027,
+"fin": 49.101,
+"ligne": 20,
+"qui": "heros"
+},
+{
+"mot": "directeur",
+"debut": 49.101,
+"fin": 49.677,
+"ligne": 20,
+"qui": "heros"
+},
+{
+"mot": "Je",
+"debut": 50.107,
+"fin": 50.189,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "suis",
+"debut": 50.189,
+"fin": 50.28,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "entré",
+"debut": 50.28,
+"fin": 50.485,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "doucement",
+"debut": 50.485,
+"fin": 50.773,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "dans",
+"debut": 50.773,
+"fin": 50.847,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "son",
+"debut": 50.847,
+"fin": 50.962,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "bureau",
+"debut": 50.962,
+"fin": 51.283,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 51.538,
+"fin": 51.628,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "était",
+"debut": 51.628,
+"fin": 51.76,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "debout",
+"debut": 51.76,
+"fin": 52.048,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 52.245,
+"fin": 52.311,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "côté",
+"debut": 52.311,
+"fin": 52.492,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 52.492,
+"fin": 52.566,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "sa",
+"debut": 52.566,
+"fin": 52.648,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "table",
+"debut": 52.648,
+"fin": 53.035,
+"ligne": 21,
+"qui": "heros"
+},
+{
+"mot": "Tu",
+"debut": 53.205,
+"fin": 53.305,
+"ligne": 22,
+"qui": "directeur"
+},
+{
+"mot": "as",
+"debut": 53.317,
+"fin": 53.38,
+"ligne": 22,
+"qui": "directeur"
+},
+{
+"mot": "trouvé",
+"debut": 53.392,
+"fin": 53.68,
+"ligne": 22,
+"qui": "directeur"
+},
+{
+"mot": "quelque",
+"debut": 53.692,
+"fin": 53.992,
+"ligne": 22,
+"qui": "directeur"
+},
+{
+"mot": "chose",
+"debut": 54.005,
+"fin": 54.467,
+"ligne": 22,
+"qui": "directeur"
+},
+{
+"mot": "J'ai",
+"debut": 54.759,
+"fin": 54.867,
+"ligne": 23,
+"qui": "heros"
+},
+{
+"mot": "souri",
+"debut": 54.867,
+"fin": 55.229,
+"ligne": 23,
+"qui": "heros"
+},
+{
+"mot": "En",
+"debut": 55.458,
+"fin": 55.532,
+"ligne": 23,
+"qui": "heros"
+},
+{
+"mot": "fait",
+"debut": 55.532,
+"fin": 55.828,
+"ligne": 23,
+"qui": "heros"
+},
+{
+"mot": "j'ai",
+"debut": 56.042,
+"fin": 56.149,
+"ligne": 23,
+"qui": "heros"
+},
+{
+"mot": "tout",
+"debut": 56.149,
+"fin": 56.231,
+"ligne": 23,
+"qui": "heros"
+},
+{
+"mot": "trouvé",
+"debut": 56.231,
+"fin": 56.585,
+"ligne": 23,
+"qui": "heros"
+},
+{
+"mot": "Le",
+"debut": 56.96,
+"fin": 57.033,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "tueur",
+"debut": 57.033,
+"fin": 57.321,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "se",
+"debut": 57.321,
+"fin": 57.411,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "servait",
+"debut": 57.411,
+"fin": 57.608,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "du",
+"debut": 57.608,
+"fin": 57.691,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "code",
+"debut": 57.691,
+"fin": 57.855,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "d'un",
+"debut": 57.855,
+"fin": 57.937,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "employé",
+"debut": 57.937,
+"fin": 58.34,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "pour",
+"debut": 58.34,
+"fin": 58.472,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "contrôler",
+"debut": 58.472,
+"fin": 58.76,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 58.76,
+"fin": 58.809,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "bâtiment",
+"debut": 58.809,
+"fin": 59.196,
+"ligne": 24,
+"qui": "heros"
+},
+{
+"mot": "Mais",
+"debut": 59.394,
+"fin": 59.49,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "une",
+"debut": 59.49,
+"fin": 59.596,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "seule",
+"debut": 59.596,
+"fin": 59.736,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "personne",
+"debut": 59.736,
+"fin": 60.065,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "avait",
+"debut": 60.065,
+"fin": 60.156,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "accès",
+"debut": 60.156,
+"fin": 60.386,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 60.386,
+"fin": 60.444,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "tous",
+"debut": 60.444,
+"fin": 60.518,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 60.518,
+"fin": 60.592,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "services",
+"debut": 60.592,
+"fin": 61.003,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 61.266,
+"fin": 61.307,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "toutes",
+"debut": 61.307,
+"fin": 61.439,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 61.439,
+"fin": 61.488,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "caméras",
+"debut": 61.488,
+"fin": 61.866,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 61.94,
+"fin": 61.998,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 61.998,
+"fin": 62.039,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "toutes",
+"debut": 62.039,
+"fin": 62.17,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 62.17,
+"fin": 62.212,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "enquêtes",
+"debut": 62.212,
+"fin": 62.425,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "secrètes",
+"debut": 62.425,
+"fin": 62.861,
+"ligne": 25,
+"qui": "heros"
+},
+{
+"mot": "Le",
+"debut": 63.126,
+"fin": 63.207,
+"ligne": 26,
+"qui": "heros"
+},
+{
+"mot": "directeur",
+"debut": 63.207,
+"fin": 63.799,
+"ligne": 26,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 64.245,
+"fin": 64.316,
+"ligne": 27,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 64.316,
+"fin": 64.366,
+"ligne": 27,
+"qui": "heros"
+},
+{
+"mot": "éclaté",
+"debut": 64.366,
+"fin": 64.612,
+"ligne": 27,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 64.612,
+"fin": 64.695,
+"ligne": 27,
+"qui": "heros"
+},
+{
+"mot": "rire",
+"debut": 64.695,
+"fin": 65.048,
+"ligne": 27,
+"qui": "heros"
+},
+{
+"mot": "Puis",
+"debut": 65.189,
+"fin": 65.273,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "il",
+"debut": 65.273,
+"fin": 65.347,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 65.347,
+"fin": 65.379,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "sorti",
+"debut": 65.379,
+"fin": 65.593,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 65.593,
+"fin": 65.667,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "son",
+"debut": 65.667,
+"fin": 65.75,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "tiroir",
+"debut": 65.75,
+"fin": 66.062,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 66.062,
+"fin": 66.111,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "petit",
+"debut": 66.111,
+"fin": 66.284,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "masque",
+"debut": 66.284,
+"fin": 66.465,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "noir",
+"debut": 66.465,
+"fin": 66.761,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "avec",
+"debut": 67.041,
+"fin": 67.156,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 67.156,
+"fin": 67.222,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "smiley",
+"debut": 67.222,
+"fin": 67.444,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "rouge",
+"debut": 67.444,
+"fin": 67.592,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "dessus",
+"debut": 67.592,
+"fin": 67.896,
+"ligne": 28,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 68.3,
+"fin": 68.366,
+"ligne": 29,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 68.366,
+"fin": 68.407,
+"ligne": 29,
+"qui": "heros"
+},
+{
+"mot": "tout",
+"debut": 68.407,
+"fin": 68.505,
+"ligne": 29,
+"qui": "heros"
+},
+{
+"mot": "avoué",
+"debut": 68.505,
+"fin": 68.892,
+"ligne": 29,
+"qui": "heros"
+},
+{
+"mot": "C'était",
+"debut": 69.063,
+"fin": 69.227,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "lui",
+"debut": 69.227,
+"fin": 69.342,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "qui",
+"debut": 69.342,
+"fin": 69.424,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "sabotait",
+"debut": 69.424,
+"fin": 69.704,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "chaque",
+"debut": 69.704,
+"fin": 69.876,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "enquête",
+"debut": 69.876,
+"fin": 70.082,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 70.082,
+"fin": 70.14,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "l'intérieur",
+"debut": 70.14,
+"fin": 70.617,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 70.921,
+"fin": 70.937,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "qui",
+"debut": 70.937,
+"fin": 71.02,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "se",
+"debut": 71.02,
+"fin": 71.102,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "servait",
+"debut": 71.102,
+"fin": 71.291,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "du",
+"debut": 71.291,
+"fin": 71.348,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "costaud",
+"debut": 71.348,
+"fin": 71.628,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "pour",
+"debut": 71.628,
+"fin": 71.735,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "nous",
+"debut": 71.735,
+"fin": 71.784,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "mener",
+"debut": 71.784,
+"fin": 71.932,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "en",
+"debut": 71.932,
+"fin": 71.973,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "bateau",
+"debut": 71.973,
+"fin": 72.302,
+"ligne": 30,
+"qui": "heros"
+},
+{
+"mot": "Mais",
+"debut": 72.581,
+"fin": 72.647,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "il",
+"debut": 72.647,
+"fin": 72.754,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "avait",
+"debut": 72.754,
+"fin": 72.869,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "fait",
+"debut": 72.869,
+"fin": 72.984,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "une",
+"debut": 72.992,
+"fin": 73.074,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "erreur",
+"debut": 73.074,
+"fin": 73.461,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 73.716,
+"fin": 73.814,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "croyait",
+"debut": 73.814,
+"fin": 74.094,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "que",
+"debut": 74.094,
+"fin": 74.193,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "j'enquêtais",
+"debut": 74.193,
+"fin": 74.489,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "sur",
+"debut": 74.489,
+"fin": 74.637,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "lui",
+"debut": 74.637,
+"fin": 74.892,
+"ligne": 31,
+"qui": "heros"
+},
+{
+"mot": "En",
+"debut": 75.049,
+"fin": 75.085,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "réalité",
+"debut": 75.085,
+"fin": 75.529,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "je",
+"debut": 75.784,
+"fin": 75.85,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 75.85,
+"fin": 75.924,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "surveillais",
+"debut": 75.924,
+"fin": 76.253,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "depuis",
+"debut": 76.253,
+"fin": 76.425,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 76.425,
+"fin": 76.483,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "début",
+"debut": 76.483,
+"fin": 76.762,
+"ligne": 32,
+"qui": "heros"
+},
+{
+"mot": "La",
+"debut": 77.16,
+"fin": 77.234,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "cheffe",
+"debut": 77.234,
+"fin": 77.588,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "l'interrogateur",
+"debut": 77.802,
+"fin": 78.377,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 78.386,
+"fin": 78.41,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 78.41,
+"fin": 78.484,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "rousse",
+"debut": 78.484,
+"fin": 78.706,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "sont",
+"debut": 78.706,
+"fin": 78.821,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "entrés",
+"debut": 78.821,
+"fin": 79.208,
+"ligne": 33,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 79.377,
+"fin": 79.431,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 79.431,
+"fin": 79.448,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "voulu",
+"debut": 79.448,
+"fin": 79.596,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "s'enfuir",
+"debut": 79.596,
+"fin": 80.04,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "mais",
+"debut": 80.262,
+"fin": 80.328,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "l'interrogateur",
+"debut": 80.328,
+"fin": 80.829,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 80.829,
+"fin": 80.854,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "bloqué",
+"debut": 80.854,
+"fin": 81.019,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 81.019,
+"fin": 81.084,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "porte",
+"debut": 81.084,
+"fin": 81.372,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 81.635,
+"fin": 81.652,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 81.652,
+"fin": 81.726,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "cheffe",
+"debut": 81.726,
+"fin": 81.948,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "lui",
+"debut": 81.948,
+"fin": 82.03,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 82.03,
+"fin": 82.063,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "passé",
+"debut": 82.063,
+"fin": 82.252,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "les",
+"debut": 82.252,
+"fin": 82.31,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "menottes",
+"debut": 82.31,
+"fin": 82.704,
+"ligne": 34,
+"qui": "heros"
+},
+{
+"mot": "Quelques",
+"debut": 82.986,
+"fin": 83.146,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "minutes",
+"debut": 83.146,
+"fin": 83.344,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "plus",
+"debut": 83.344,
+"fin": 83.443,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "tard",
+"debut": 83.443,
+"fin": 83.722,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "on",
+"debut": 84.002,
+"fin": 84.026,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 84.026,
+"fin": 84.109,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "ramené",
+"debut": 84.109,
+"fin": 84.314,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 84.314,
+"fin": 84.372,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "costaud",
+"debut": 84.372,
+"fin": 84.758,
+"ligne": 35,
+"qui": "heros"
+},
+{
+"mot": "Je",
+"debut": 84.922,
+"fin": 85.004,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "lui",
+"debut": 85.004,
+"fin": 85.136,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "ai",
+"debut": 85.136,
+"fin": 85.168,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "demandé",
+"debut": 85.168,
+"fin": 85.555,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "tu",
+"debut": 85.81,
+"fin": 85.884,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "croyais",
+"debut": 85.884,
+"fin": 86.106,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "vraiment",
+"debut": 86.106,
+"fin": 86.353,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "pouvoir",
+"debut": 86.353,
+"fin": 86.542,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "me",
+"debut": 86.542,
+"fin": 86.599,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "tromper",
+"debut": 86.599,
+"fin": 86.937,
+"ligne": 36,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 87.14,
+"fin": 87.21,
+"ligne": 37,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 87.21,
+"fin": 87.243,
+"ligne": 37,
+"qui": "heros"
+},
+{
+"mot": "baissé",
+"debut": 87.243,
+"fin": 87.432,
+"ligne": 37,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 87.432,
+"fin": 87.506,
+"ligne": 37,
+"qui": "heros"
+},
+{
+"mot": "tête",
+"debut": 87.506,
+"fin": 87.892,
+"ligne": 37,
+"qui": "heros"
+},
+{
+"mot": "Mais",
+"debut": 88.354,
+"fin": 88.434,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "au",
+"debut": 88.434,
+"fin": 88.475,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "moment",
+"debut": 88.475,
+"fin": 88.697,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "où",
+"debut": 88.697,
+"fin": 88.738,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "on",
+"debut": 88.738,
+"fin": 88.787,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "pensait",
+"debut": 88.787,
+"fin": 89.001,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "que",
+"debut": 89.001,
+"fin": 89.075,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "c'était",
+"debut": 89.075,
+"fin": 89.223,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "fini",
+"debut": 89.223,
+"fin": 89.519,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "la",
+"debut": 89.749,
+"fin": 89.823,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "rousse",
+"debut": 89.823,
+"fin": 89.996,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "est",
+"debut": 89.996,
+"fin": 90.029,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "arrivée",
+"debut": 90.029,
+"fin": 90.267,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "en",
+"debut": 90.267,
+"fin": 90.317,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "courant",
+"debut": 90.317,
+"fin": 90.621,
+"ligne": 38,
+"qui": "heros"
+},
+{
+"mot": "Le",
+"debut": 90.823,
+"fin": 90.887,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "message",
+"debut": 90.887,
+"fin": 91.134,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 91.134,
+"fin": 91.199,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "minuit",
+"debut": 91.199,
+"fin": 91.52,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "ne",
+"debut": 91.586,
+"fin": 91.668,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "venait",
+"debut": 91.668,
+"fin": 91.816,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "pas",
+"debut": 91.816,
+"fin": 91.915,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "du",
+"debut": 91.915,
+"fin": 91.989,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "bureau",
+"debut": 91.989,
+"fin": 92.178,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "du",
+"debut": 92.178,
+"fin": 92.244,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "directeur",
+"debut": 92.244,
+"fin": 92.778,
+"ligne": 39,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 92.917,
+"fin": 92.98,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "venait",
+"debut": 92.98,
+"fin": 93.144,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "d'un",
+"debut": 93.144,
+"fin": 93.227,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "endroit",
+"debut": 93.227,
+"fin": 93.473,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "inconnu",
+"debut": 93.473,
+"fin": 93.819,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "envoyé",
+"debut": 94.033,
+"fin": 94.263,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "quelques",
+"debut": 94.263,
+"fin": 94.46,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "secondes",
+"debut": 94.46,
+"fin": 94.781,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "avant",
+"debut": 94.839,
+"fin": 94.962,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "son",
+"debut": 94.962,
+"fin": 95.052,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "arrestation",
+"debut": 95.052,
+"fin": 95.579,
+"ligne": 40,
+"qui": "heros"
+},
+{
+"mot": "Sur",
+"debut": 95.966,
+"fin": 96.097,
+"ligne": 41,
+"qui": "heros"
+},
+{
+"mot": "l'écran",
+"debut": 96.097,
+"fin": 96.434,
+"ligne": 41,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 96.664,
+"fin": 96.755,
+"ligne": 41,
+"qui": "heros"
+},
+{
+"mot": "dernier",
+"debut": 96.755,
+"fin": 96.952,
+"ligne": 41,
+"qui": "heros"
+},
+{
+"mot": "message",
+"debut": 96.952,
+"fin": 97.265,
+"ligne": 41,
+"qui": "heros"
+},
+{
+"mot": "est",
+"debut": 97.265,
+"fin": 97.289,
+"ligne": 41,
+"qui": "heros"
+},
+{
+"mot": "apparu",
+"debut": 97.289,
+"fin": 97.684,
+"ligne": 41,
+"qui": "heros"
+},
+{
+"mot": "Bien",
+"debut": 97.974,
+"fin": 98.257,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "joué",
+"debut": 98.272,
+"fin": 98.616,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "petit",
+"debut": 98.944,
+"fin": 99.272,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "génie",
+"debut": 99.288,
+"fin": 99.772,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "Mais",
+"debut": 100.863,
+"fin": 101.129,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "tu",
+"debut": 101.144,
+"fin": 101.363,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "as",
+"debut": 101.379,
+"fin": 101.457,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "attrapé",
+"debut": 101.472,
+"fin": 102.019,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "le",
+"debut": 102.035,
+"fin": 102.129,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "mauvais",
+"debut": 102.144,
+"fin": 102.66,
+"ligne": 42,
+"qui": "tueur"
+},
+{
+"mot": "Mon",
+"debut": 103.221,
+"fin": 103.311,
+"ligne": 43,
+"qui": "heros"
+},
+{
+"mot": "sourire",
+"debut": 103.311,
+"fin": 103.607,
+"ligne": 43,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 103.607,
+"fin": 103.64,
+"ligne": 43,
+"qui": "heros"
+},
+{
+"mot": "disparu",
+"debut": 103.64,
+"fin": 104.084,
+"ligne": 43,
+"qui": "heros"
+},
+{
+"mot": "Je",
+"debut": 104.384,
+"fin": 104.464,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "me",
+"debut": 104.464,
+"fin": 104.538,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "suis",
+"debut": 104.538,
+"fin": 104.645,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "tourné",
+"debut": 104.645,
+"fin": 104.933,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "vers",
+"debut": 104.933,
+"fin": 105.048,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 105.048,
+"fin": 105.106,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "directeur",
+"debut": 105.106,
+"fin": 105.657,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "Il",
+"debut": 105.903,
+"fin": 106.01,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "s'est",
+"debut": 106.01,
+"fin": 106.101,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "mis",
+"debut": 106.101,
+"fin": 106.224,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "à",
+"debut": 106.224,
+"fin": 106.273,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "rire",
+"debut": 106.273,
+"fin": 106.545,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "et",
+"debut": 106.791,
+"fin": 106.816,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "il",
+"debut": 106.816,
+"fin": 106.898,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "a",
+"debut": 106.898,
+"fin": 106.923,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "murmuré",
+"debut": 106.923,
+"fin": 107.375,
+"ligne": 44,
+"qui": "heros"
+},
+{
+"mot": "Maintenant",
+"debut": 107.555,
+"fin": 108.069,
+"ligne": 45,
+"qui": "directeur"
+},
+{
+"mot": "tu",
+"debut": 108.294,
+"fin": 108.419,
+"ligne": 45,
+"qui": "directeur"
+},
+{
+"mot": "comprends",
+"debut": 108.431,
+"fin": 108.919,
+"ligne": 45,
+"qui": "directeur"
+},
+{
+"mot": "Ce",
+"debut": 109.423,
+"fin": 109.499,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "n'était",
+"debut": 109.499,
+"fin": 109.656,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "pas",
+"debut": 109.656,
+"fin": 109.754,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "lui",
+"debut": 109.754,
+"fin": 109.976,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 110.149,
+"fin": 110.215,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "cerveau",
+"debut": 110.215,
+"fin": 110.585,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "Juste",
+"debut": 110.84,
+"fin": 111.078,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "un",
+"debut": 111.078,
+"fin": 111.136,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "pion",
+"debut": 111.136,
+"fin": 111.267,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "de",
+"debut": 111.267,
+"fin": 111.35,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "plus",
+"debut": 111.35,
+"fin": 111.555,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "dans",
+"debut": 111.555,
+"fin": 111.646,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "son",
+"debut": 111.646,
+"fin": 111.761,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "jeu",
+"debut": 111.761,
+"fin": 112.024,
+"ligne": 46,
+"qui": "heros"
+},
+{
+"mot": "Et",
+"debut": 112.398,
+"fin": 112.414,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "le",
+"debut": 112.414,
+"fin": 112.488,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "vrai",
+"debut": 112.488,
+"fin": 112.611,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "tueur",
+"debut": 112.611,
+"fin": 112.85,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "au",
+"debut": 112.85,
+"fin": 112.891,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "smiley",
+"debut": 112.891,
+"fin": 113.146,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "rouge",
+"debut": 113.146,
+"fin": 113.409,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "est",
+"debut": 113.483,
+"fin": 113.508,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "toujours",
+"debut": 113.508,
+"fin": 113.722,
+"ligne": 47,
+"qui": "heros"
+},
+{
+"mot": "dehors",
+"debut": 113.722,
+"fin": 114.092,
+"ligne": 47,
+"qui": "heros"
+}
+]
+}

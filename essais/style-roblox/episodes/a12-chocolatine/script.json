@@ -1,0 +1,125 @@
+{
+ "titre": "Dans cette ville, tu dois choisir ton camp : pain au chocolat ou chocolatine.",
+ "serie": "Dans cette ville…",
+ "affichage": {
+  "un euro vingt": "1,20 €",
+  "un euro quatre-vingts": "1,80 €",
+  "six heures": "6 heures"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, tu dois choisir ton camp : pain au chocolat ou chocolatine.",
+   0.3
+  ],
+  [
+   "narr",
+   "Une seule boulangerie. Deux portes. Deux files.",
+   0.4
+  ],
+  [
+   "narr",
+   "À gauche, les « pain au chocolat ». À droite, les « chocolatine ». Et on ne se parle pas.",
+   0.5
+  ],
+  [
+   "narr",
+   "Au collège, deux cantines. Au stade, deux tribunes. Le facteur fait deux tournées.",
+   0.5
+  ],
+  [
+   "narr",
+   "À la mairie, il y a deux maires. Ils se croisent dans l'escalier. Ils ne se disent pas bonjour.",
+   0.5
+  ],
+  [
+   "narr",
+   "Même les pigeons ont choisi. Ceux de gauche ne mangent pas les miettes de droite.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le dimanche, les deux camps se lancent des croissants par-dessus la rue. Le croissant, lui, n'a rien demandé.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Et chez moi, c'est la guerre.",
+   0.4
+  ],
+  [
+   "narr",
+   "Maman est pain au chocolat. Papi est chocolatine.",
+   0.3
+  ],
+  [
+   "mere",
+   "Pain au chocolat.",
+   0.2
+  ],
+  [
+   "papi",
+   "Chocolatine.",
+   0.5
+  ],
+  [
+   "narr",
+   "À Noël, ils ont mangé dos à dos. Pendant six heures.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le sapin était coupé en deux. La bûche, personne n'a osé lui donner de nom.",
+   0.6
+  ],
+  [
+   "narr",
+   "Ce matin, maman m'a envoyé à la boulangerie. Papi aussi. En même temps.",
+   0.4
+  ],
+  [
+   "narr",
+   "Devant les deux portes, je n'ai pas su choisir.",
+   0.4
+  ],
+  [
+   "narr",
+   "Alors je suis passé par derrière.",
+   0.6
+  ],
+  [
+   "narr",
+   "Derrière le comptoir, il n'y avait qu'un seul four.",
+   0.5
+  ],
+  [
+   "narr",
+   "Les mêmes viennoiseries, versées dans deux paniers. Une étiquette à gauche. Une étiquette à droite.",
+   0.4
+  ],
+  [
+   "narr",
+   "À gauche : un euro vingt. À droite : un euro quatre-vingts.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le boulanger m'a fait un clin d'œil.",
+   0.2
+  ],
+  [
+   "boulanger",
+   "Chut. Tu veux un croissant ?",
+   0.6
+  ],
+  [
+   "narr",
+   "Même viennoiserie. Deux prix. Le boulanger est très riche.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et toi, tu es quel camp ?"
+  ]
+ ]
+}

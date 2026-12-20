@@ -1,0 +1,421 @@
+[
+ {
+  "texte": "Dans cette ville, quand tu mens, ta tête devient rouge.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/6788814b19c7bbf3.mp3",
+  "bornes": [
+   {
+    "text": "Dans",
+    "start": 0.141,
+    "end": 0.282
+   },
+   {
+    "text": "cette",
+    "start": 0.342,
+    "end": 0.524
+   },
+   {
+    "text": "ville",
+    "start": 0.544,
+    "end": 0.805
+   },
+   {
+    "text": "quand",
+    "start": 1.269,
+    "end": 1.45
+   },
+   {
+    "text": "tu",
+    "start": 1.49,
+    "end": 1.591
+   },
+   {
+    "text": "mens",
+    "start": 1.671,
+    "end": 1.913
+   },
+   {
+    "text": "ta",
+    "start": 2.034,
+    "end": 2.114
+   },
+   {
+    "text": "tête",
+    "start": 2.235,
+    "end": 2.477
+   },
+   {
+    "text": "devient",
+    "start": 2.517,
+    "end": 2.859
+   },
+   {
+    "text": "rouge",
+    "start": 2.92,
+    "end": 3.222
+   }
+  ]
+ },
+ {
+  "texte": "Une seconde. Pas plus.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/94d73352c943419c.mp3",
+  "bornes": [
+   {
+    "text": "Une",
+    "start": 0.08,
+    "end": 0.201
+   },
+   {
+    "text": "seconde",
+    "start": 0.241,
+    "end": 0.642
+   },
+   {
+    "text": "Pas",
+    "start": 1.184,
+    "end": 1.284
+   },
+   {
+    "text": "plus",
+    "start": 1.304,
+    "end": 1.605
+   }
+  ]
+ },
+ {
+  "texte": "Le boulanger ? Jamais rouge.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/498d0072bfa0e7cd.mp3",
+  "bornes": [
+   {
+    "text": "Le",
+    "start": 0.101,
+    "end": 0.181
+   },
+   {
+    "text": "boulanger",
+    "start": 0.222,
+    "end": 0.766
+   },
+   {
+    "text": "Jamais",
+    "start": 1.452,
+    "end": 1.815
+   },
+   {
+    "text": "rouge",
+    "start": 1.875,
+    "end": 2.238
+   }
+  ]
+ },
+ {
+  "texte": "Le maire ? Rouge à chaque discours.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/213db736a8ec5bf6.mp3",
+  "bornes": [
+   {
+    "text": "Le",
+    "start": 0.101,
+    "end": 0.181
+   },
+   {
+    "text": "maire",
+    "start": 0.242,
+    "end": 0.564
+   },
+   {
+    "text": "Rouge",
+    "start": 1.188,
+    "end": 1.47
+   },
+   {
+    "text": "à",
+    "start": 1.511,
+    "end": 1.551
+   },
+   {
+    "text": "chaque",
+    "start": 1.611,
+    "end": 1.793
+   },
+   {
+    "text": "discours",
+    "start": 1.813,
+    "end": 2.256
+   }
+  ]
+ },
+ {
+  "texte": "Moi, c'est Léo.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/0857d24673471394.mp3",
+  "bornes": [
+   {
+    "text": "Moi",
+    "start": 0.102,
+    "end": 0.305
+   },
+   {
+    "text": "c'est",
+    "start": 0.834,
+    "end": 0.976
+   },
+   {
+    "text": "Léo",
+    "start": 1.037,
+    "end": 1.261
+   }
+  ]
+ },
+ {
+  "texte": "Je n'ai jamais menti.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/eea7efe3a666e30e.mp3",
+  "bornes": [
+   {
+    "text": "Je",
+    "start": 0.06,
+    "end": 0.141
+   },
+   {
+    "text": "n'ai",
+    "start": 0.181,
+    "end": 0.322
+   },
+   {
+    "text": "jamais",
+    "start": 0.383,
+    "end": 0.685
+   },
+   {
+    "text": "menti",
+    "start": 0.705,
+    "end": 1.008
+   }
+  ]
+ },
+ {
+  "texte": "Lundi, Inès m'a demandé :",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/d36feb55d9398f14.mp3",
+  "bornes": [
+   {
+    "text": "Lundi",
+    "start": 0.101,
+    "end": 0.425
+   },
+   {
+    "text": "Inès",
+    "start": 0.89,
+    "end": 1.193
+   },
+   {
+    "text": "m'a",
+    "start": 1.254,
+    "end": 1.335
+   },
+   {
+    "text": "demandé",
+    "start": 1.396,
+    "end": 1.76
+   }
+  ]
+ },
+ {
+  "texte": "« Tu m'aimes bien ? »",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/580bff553a327f0f.mp3",
+  "bornes": [
+   {
+    "text": "Tu",
+    "start": 0.061,
+    "end": 0.143
+   },
+   {
+    "text": "m'aimes",
+    "start": 0.184,
+    "end": 0.368
+   },
+   {
+    "text": "bien",
+    "start": 0.388,
+    "end": 0.552
+   }
+  ]
+ },
+ {
+  "texte": "J'ai dit non.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/bd01f33ca83f56da.mp3",
+  "bornes": [
+   {
+    "text": "J'ai",
+    "start": 0.082,
+    "end": 0.206
+   },
+   {
+    "text": "dit",
+    "start": 0.227,
+    "end": 0.371
+   },
+   {
+    "text": "non",
+    "start": 0.412,
+    "end": 0.556
+   }
+  ]
+ },
+ {
+  "texte": "Et ma tête est devenue rouge.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/f7b07d74dbfab16f.mp3",
+  "bornes": [
+   {
+    "text": "Et",
+    "start": 0.081,
+    "end": 0.141
+   },
+   {
+    "text": "ma",
+    "start": 0.202,
+    "end": 0.263
+   },
+   {
+    "text": "tête",
+    "start": 0.384,
+    "end": 0.687
+   },
+   {
+    "text": "est",
+    "start": 0.97,
+    "end": 1.071
+   },
+   {
+    "text": "devenue",
+    "start": 1.091,
+    "end": 1.435
+   },
+   {
+    "text": "rouge",
+    "start": 1.496,
+    "end": 1.839
+   }
+  ]
+ },
+ {
+  "texte": "Toute la classe a vu.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/0c94b00a3b5098d0.mp3",
+  "bornes": [
+   {
+    "text": "Toute",
+    "start": 0.041,
+    "end": 0.284
+   },
+   {
+    "text": "la",
+    "start": 0.304,
+    "end": 0.365
+   },
+   {
+    "text": "classe",
+    "start": 0.406,
+    "end": 0.69
+   },
+   {
+    "text": "a",
+    "start": 0.73,
+    "end": 0.751
+   },
+   {
+    "text": "vu",
+    "start": 0.812,
+    "end": 0.913
+   }
+  ]
+ },
+ {
+  "texte": "Inès m'a regardé.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/79d145ec45fc8e83.mp3",
+  "bornes": [
+   {
+    "text": "Inès",
+    "start": 0.102,
+    "end": 0.449
+   },
+   {
+    "text": "m'a",
+    "start": 0.511,
+    "end": 0.592
+   },
+   {
+    "text": "regardé",
+    "start": 0.654,
+    "end": 1.042
+   }
+  ]
+ },
+ {
+  "texte": "Elle a dit : « Moi non plus. »",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/4beb4cba02591cb6.mp3",
+  "bornes": [
+   {
+    "text": "Elle",
+    "start": 0.08,
+    "end": 0.221
+   },
+   {
+    "text": "a",
+    "start": 0.261,
+    "end": 0.281
+   },
+   {
+    "text": "dit",
+    "start": 0.382,
+    "end": 0.603
+   },
+   {
+    "text": "Moi",
+    "start": 1.206,
+    "end": 1.366
+   },
+   {
+    "text": "non",
+    "start": 1.427,
+    "end": 1.547
+   },
+   {
+    "text": "plus",
+    "start": 1.608,
+    "end": 1.808
+   }
+  ]
+ },
+ {
+  "texte": "Et sa tête est devenue rouge.",
+  "mp3": "/Users/smoricet/Documents/PERSO/Tiktok/essais/style-roblox/episode/.voix-max/7e7f51ee616cf0d3.mp3",
+  "bornes": [
+   {
+    "text": "Et",
+    "start": 0.081,
+    "end": 0.162
+   },
+   {
+    "text": "sa",
+    "start": 0.203,
+    "end": 0.284
+   },
+   {
+    "text": "tête",
+    "start": 0.426,
+    "end": 0.649
+   },
+   {
+    "text": "est",
+    "start": 0.67,
+    "end": 0.751
+   },
+   {
+    "text": "devenue",
+    "start": 0.771,
+    "end": 1.136
+   },
+   {
+    "text": "rouge",
+    "start": 1.217,
+    "end": 1.542
+   }
+  ]
+ }
+]

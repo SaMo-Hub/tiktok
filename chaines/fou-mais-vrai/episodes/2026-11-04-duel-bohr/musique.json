@@ -1,0 +1,389 @@
+{
+ "duree_s": 63.4,
+ "tonalite": "sol mineur",
+ "tempo": 96,
+ "graine": 17,
+ "sous_voix_lu": 12,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 2.7,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 2.7,
+   "fin_s": 8.0,
+   "ambiance": "comique",
+   "cale": false
+  },
+  {
+   "debut_s": 8.0,
+   "fin_s": 11.7,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 11.7,
+   "fin_s": 17.4,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 17.4,
+   "fin_s": 26.25,
+   "ambiance": "comique",
+   "cale": false,
+   "instrument": "fifre"
+  },
+  {
+   "debut_s": 26.25,
+   "fin_s": 33.5,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 33.5,
+   "fin_s": 38.05,
+   "ambiance": "revelation",
+   "cale": false
+  },
+  {
+   "debut_s": 38.3,
+   "fin_s": 46.45,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 46.45,
+   "fin_s": 49.95,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 49.95,
+   "fin_s": 52.65,
+   "ambiance": "comique",
+   "cale": false
+  },
+  {
+   "debut_s": 52.65,
+   "fin_s": 55.4,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 55.4,
+   "fin_s": 57.9,
+   "ambiance": "comique",
+   "cale": false,
+   "instrument": "sifflet"
+  },
+  {
+   "debut_s": 57.9,
+   "fin_s": 62.15,
+   "ambiance": "tension",
+   "cale": false,
+   "melodie": false
+  },
+  {
+   "debut_s": 62.2,
+   "fin_s": 63.4,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 5.1,
+   "type": "stab"
+  },
+  {
+   "t_s": 33.5,
+   "type": "montee",
+   "duree_s": 1.2,
+   "accent": true
+  },
+  {
+   "t_s": 38.05,
+   "type": "stop",
+   "reprise_s": 38.3
+  },
+  {
+   "t_s": 38.5,
+   "type": "stab",
+   "force": 1.0
+  },
+  {
+   "t_s": 62.15,
+   "type": "stop",
+   "reprise_s": 62.2
+  },
+  {
+   "t_s": 62.25,
+   "type": "stab",
+   "force": 1.0
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 1.5,
+   "type": "whoosh",
+   "sens": "droite",
+   "gain_db": -4
+  },
+  {
+   "t_s": 2.0,
+   "type": "impact",
+   "gain_db": 3
+  },
+  {
+   "t_s": 2.45,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 3.05,
+   "type": "pop"
+  },
+  {
+   "t_s": 5.1,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 7.1,
+   "type": "foule",
+   "variante": "rires",
+   "gain_db": -6
+  },
+  {
+   "t_s": 9.67,
+   "type": "impact",
+   "gain_db": 2
+  },
+  {
+   "t_s": 10.6,
+   "type": "impact",
+   "gain_db": 2
+  },
+  {
+   "t_s": 11.2,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 12.3,
+   "type": "gratte",
+   "duree_s": 0.6
+  },
+  {
+   "t_s": 13.4,
+   "type": "gratte",
+   "duree_s": 0.6
+  },
+  {
+   "t_s": 14.65,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 17.8,
+   "type": "pop"
+  },
+  {
+   "t_s": 19.85,
+   "type": "boing",
+   "gain_db": -4
+  },
+  {
+   "t_s": 22.2,
+   "type": "pop"
+  },
+  {
+   "t_s": 23.5,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 24.3,
+   "type": "pop",
+   "gain_db": 4
+  },
+  {
+   "t_s": 25.4,
+   "type": "pop",
+   "gain_db": 2
+  },
+  {
+   "t_s": 25.6,
+   "type": "pop",
+   "gain_db": 2
+  },
+  {
+   "t_s": 25.8,
+   "type": "pop",
+   "gain_db": 2
+  },
+  {
+   "t_s": 26.25,
+   "type": "whoosh",
+   "sens": "gauche",
+   "gain_db": -4
+  },
+  {
+   "t_s": 27.0,
+   "type": "pop"
+  },
+  {
+   "t_s": 31.2,
+   "type": "clic",
+   "gain_db": 3
+  },
+  {
+   "t_s": 31.4,
+   "type": "clic",
+   "gain_db": 3
+  },
+  {
+   "t_s": 31.6,
+   "type": "clic",
+   "gain_db": 3
+  },
+  {
+   "t_s": 31.8,
+   "type": "clic",
+   "gain_db": 3
+  },
+  {
+   "t_s": 34.6,
+   "type": "clic",
+   "gain_db": 3
+  },
+  {
+   "t_s": 34.75,
+   "type": "clic",
+   "gain_db": 3
+  },
+  {
+   "t_s": 34.9,
+   "type": "clic",
+   "gain_db": 3
+  },
+  {
+   "t_s": 35.2,
+   "type": "impact",
+   "gain_db": 1
+  },
+  {
+   "t_s": 35.55,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 37.2,
+   "type": "ding",
+   "hz": 2400,
+   "gain_db": -4
+  },
+  {
+   "t_s": 39.15,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 41.9,
+   "type": "ding",
+   "hz": 1800,
+   "gain_db": -4
+  },
+  {
+   "t_s": 43.1,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 44.1,
+   "type": "coulisse",
+   "variante": "monte",
+   "gain_db": -4
+  },
+  {
+   "t_s": 45.8,
+   "type": "coulisse",
+   "variante": "descend",
+   "gain_db": -4
+  },
+  {
+   "t_s": 46.4,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 47.4,
+   "type": "ding",
+   "hz": 2600,
+   "gain_db": -6
+  },
+  {
+   "t_s": 48.6,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 50.0,
+   "type": "ding",
+   "hz": 2400,
+   "gain_db": -4
+  },
+  {
+   "t_s": 52.65,
+   "type": "whoosh",
+   "sens": "droite",
+   "gain_db": -4
+  },
+  {
+   "t_s": 54.0,
+   "type": "impact",
+   "gain_db": 3
+  },
+  {
+   "t_s": 54.6,
+   "type": "coulisse",
+   "variante": "descend",
+   "gain_db": -3
+  },
+  {
+   "t_s": 56.2,
+   "type": "boing"
+  },
+  {
+   "t_s": 56.5,
+   "type": "whoosh",
+   "sens": "droite",
+   "duree_s": 0.9
+  },
+  {
+   "t_s": 57.9,
+   "type": "whoosh",
+   "sens": "gauche",
+   "gain_db": -6
+  },
+  {
+   "t_s": 59.8,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 62.15,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 62.3,
+   "type": "impact",
+   "gain_db": 0
+  }
+ ]
+}

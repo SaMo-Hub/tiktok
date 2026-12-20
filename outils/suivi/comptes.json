@@ -1,0 +1,10 @@
+{
+  "objectif_abonnes": 10000,
+  "objectif_vues_30j": 100000,
+  "comptes": [
+    {"pseudo": "flagrantdelire", "publie": "ville-absurde", "anciens": []},
+    {"pseudo": "foumaisvrai1", "publie": "anime-cube", "anciens": []},
+    {"pseudo": "histoirefolle37", "publie": "dans-cette-ville (en pause)", "anciens": ["etsitoivideo"]},
+    {"pseudo": "onenconnaittousun", "publie": "rien (on-en-connait-tous-un arrêtée)", "anciens": ["jspjsp035"]}
+  ]
+}

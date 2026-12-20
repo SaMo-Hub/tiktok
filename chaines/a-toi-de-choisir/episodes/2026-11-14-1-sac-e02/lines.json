@@ -1,0 +1,164 @@
+[
+ {
+  "text": "Tu as menti. Et il a souri.",
+  "start": 0.081,
+  "end": 1.732,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Sept heures pile, sur ton palier : le vendeur du sac aux deux millions.",
+  "start": 2.133,
+  "end": 6.453,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Tu lui tends le sac. Vide.",
+  "start": 6.693,
+  "end": 8.158,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Les billets, tu les as glissés sous ton matelas. Tous.",
+  "start": 8.519,
+  "end": 11.468,
+  "bloc": "la cachette"
+ },
+ {
+  "text": "Il soupèse le sac. Il passe la main dans la doublure.",
+  "start": 11.898,
+  "end": 14.684,
+  "bloc": "la cachette"
+ },
+ {
+  "text": "Rien.",
+  "start": 15.03,
+  "end": 15.296,
+  "bloc": "la cachette"
+ },
+ {
+  "text": "« Vide ? Alors tu n'as rien à craindre. »",
+  "start": 15.567,
+  "end": 17.696,
+  "bloc": "la cachette"
+ },
+ {
+  "text": "Il repart. Tu respires.",
+  "start": 17.936,
+  "end": 19.552,
+  "bloc": "la cachette"
+ },
+ {
+  "text": "Sauf que maintenant, tu sais : cet argent est sale.",
+  "start": 19.843,
+  "end": 22.442,
+  "bloc": "1 · le recel"
+ },
+ {
+  "text": "Et garder une chose qui vient d'un délit, en le sachant, c'est du recel.",
+  "start": 22.702,
+  "end": 26.316,
+  "bloc": "1 · le recel"
+ },
+ {
+  "text": "Cinq ans de prison.",
+  "start": 26.753,
+  "end": 27.459,
+  "bloc": "1 · le recel"
+ },
+ {
+  "text": "Et l'amende peut monter jusqu'à la moitié de la somme gardée.",
+  "start": 27.782,
+  "end": 30.516,
+  "bloc": "1 · le recel"
+ },
+ {
+  "text": "Pour toi : un million.",
+  "start": 30.772,
+  "end": 32.059,
+  "bloc": "1 · le recel"
+ },
+ {
+  "text": "Tu regardes par la fenêtre.",
+  "start": 32.342,
+  "end": 33.41,
+  "bloc": "la fenêtre"
+ },
+ {
+  "text": "Il n'est pas parti. Il est assis dans une voiture, juste en bas.",
+  "start": 33.702,
+  "end": 36.836,
+  "bloc": "la fenêtre"
+ },
+ {
+  "text": "Et il fixe ta fenêtre.",
+  "start": 37.116,
+  "end": 38.222,
+  "bloc": "la fenêtre"
+ },
+ {
+  "text": "Ton téléphone vibre. C'est lui.",
+  "start": 38.506,
+  "end": 40.09,
+  "bloc": "le message"
+ },
+ {
+  "text": "« Les numéros se suivent. »",
+  "start": 40.404,
+  "end": 41.878,
+  "bloc": "le message"
+ },
+ {
+  "text": "« Dépense un seul billet, et je saurai où tu es. »",
+  "start": 41.919,
+  "end": 45.154,
+  "bloc": "le message"
+ },
+ {
+  "text": "Il savait.",
+  "start": 45.256,
+  "end": 45.766,
+  "bloc": "le message"
+ },
+ {
+  "text": "Et là, quelque chose glisse sous ta porte.",
+  "start": 46.044,
+  "end": 48.07,
+  "bloc": "la carte"
+ },
+ {
+  "text": "Une carte. Police judiciaire.",
+  "start": 48.373,
+  "end": 50.032,
+  "bloc": "la carte"
+ },
+ {
+  "text": "Au dos, à la main : « Appelez-moi. Avant lui. »",
+  "start": 50.322,
+  "end": 53.277,
+  "bloc": "la carte"
+ },
+ {
+  "text": "Lui en bas, la police à ta porte. Tu fais quoi ?",
+  "start": 53.478,
+  "end": 56.465,
+  "bloc": "vote"
+ },
+ {
+  "text": "Appeler, c'est avouer que tu as menti.",
+  "start": 56.586,
+  "end": 58.392,
+  "bloc": "vote"
+ },
+ {
+  "text": "Fuir, c'est garder deux millions… et l'avoir sur le dos.",
+  "start": 58.766,
+  "end": 61.292,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode trois.",
+  "start": 61.605,
+  "end": 65.622,
+  "bloc": "vote"
+ }
+]

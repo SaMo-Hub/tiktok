@@ -1,0 +1,137 @@
+{
+ "titre": "Dans cette ville, tout le monde a un portable depuis le CP. Sauf moi.",
+ "serie": "Dans cette ville…",
+ "affichage": {
+  "mille neuf cent quatre-vingt-dix-neuf": "1999",
+  "vingt secondes": "20 secondes",
+  "douze ans": "12 ans",
+  "onze fois": "11 fois",
+  "cinquante centimes": "50 centimes"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, tout le monde a un portable depuis le CP. Sauf moi.",
+   0.3
+  ],
+  [
+   "narr",
+   "À la maternité, on donne le code du wifi avant le prénom.",
+   0.4
+  ],
+  [
+   "narr",
+   "À la cantine, on commande sa purée sur une appli.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le maire fait ses discours en story. Vingt secondes, pas plus.",
+   0.4
+  ],
+  [
+   "narr",
+   "Papi a un téléphone pliable. Il l'a plié en quatre. Il ne sait pas le déplier.",
+   0.5
+  ],
+  [
+   "narr",
+   "Même le chien a une montre connectée. Elle compte ses siestes.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Douze ans. Zéro portable.",
+   0.3
+  ],
+  [
+   "narr",
+   "Maman a dit : au collège. J'y suis depuis deux ans.",
+   0.2
+  ],
+  [
+   "mere",
+   "Quand tu seras grand.",
+   0.5
+  ],
+  [
+   "narr",
+   "Alors papi m'a donné son vieux téléphone. De mille neuf cent quatre-vingt-dix-neuf.",
+   0.4
+  ],
+  [
+   "narr",
+   "Bip bip. Un Nokia. Une antenne. Un seul jeu : le serpent.",
+   0.5
+  ],
+  [
+   "narr",
+   "Au collège, on m'appelait le dinosaure.",
+   0.4
+  ],
+  [
+   "narr",
+   "Personne ne pouvait m'ajouter. Il n'y avait rien à ajouter.",
+   0.4
+  ],
+  [
+   "narr",
+   "Pour écrire « salut », il faut appuyer onze fois.",
+   0.6
+  ],
+  [
+   "narr",
+   "Et puis mardi, grande panne. Plus de réseau. Dans toute la ville.",
+   0.4
+  ],
+  [
+   "narr",
+   "Plus d'appli. Plus de wifi. Plus de purée.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le maire a fait un discours en vrai. Personne ne l'a reconnu.",
+   0.5
+  ],
+  [
+   "narr",
+   "Il a dû montrer sa carte d'identité.",
+   0.5
+  ],
+  [
+   "narr",
+   "Un seul téléphone marchait encore. Le mien.",
+   0.4
+  ],
+  [
+   "narr",
+   "Bip bip. Il capte même dans la cave.",
+   0.5
+  ],
+  [
+   "narr",
+   "Toute la ville a fait la queue devant ma chambre. Pour appeler sa mère.",
+   0.4
+  ],
+  [
+   "narr",
+   "J'ai fait payer cinquante centimes la minute.",
+   0.4
+  ],
+  [
+   "narr",
+   "Bip bip. Le serpent a battu son record.",
+   0.5
+  ],
+  [
+   "narr",
+   "Maintenant, tout le monde veut un Nokia.",
+   0.4
+  ],
+  [
+   "narr",
+   "Sauf moi. Je me suis payé un smartphone."
+  ]
+ ]
+}

@@ -1,0 +1,118 @@
+
+// ---------------------------------------------------------------- scène
+const Scene: React.FC<{t: number}> = ({t: tv}) => {
+	const pret = usePret4();
+	const t = Math.min(tv, T_FIGE);
+	let i = 0; for (let j = 0; j < PLANS.length; j++) if (t >= PLANS[j].t) i = j;
+	const p = PLANS[i]; CUR = p.n; const fin = i + 1 < PLANS.length ? PLANS[i + 1].t : T_FIGE + 0.5, d = t - p.t, k = d / (fin - p.t);
+	// caméra à la main (bruit lent)
+	const hn = (g: number, am: number): V3 => [bruit(t * 0.9, g) * am, bruit(t * 1.1, g + 3) * am * 0.8, bruit(t * 0.8, g + 6) * am];
+	const od = hn(1, 0.07), ov = hn(5, 0.1);
+	const ad = (q: V3, o: V3): V3 => [q[0] + o[0], q[1] + o[1], q[2] + o[2]];
+	const vue: Vue4 = {de: w(ad(p.vue.de, od)), vers: w(ad(p.vue.vers, ov)), a: p.vue.a ? w(ad(p.vue.a, od)) : undefined, aVers: p.vue.aVers ? w(ad(p.vue.aVers, ov)) : undefined, fov: p.vue.fov, flou: p.vue.flou, penche: p.vue.penche, near: 0.3, far: 6000};
+	const kc = (p.kf ?? vif)(Math.min(1, k));
+	const cam = cibleVue(vue, kc);
+	const sujet = p.sujet === null ? null : p.sujet ? w(p.sujet) : cam;
+	const base = ECL_PONT[p.lum ?? "ete"];
+	const ecl = {...base, ...(p.ecl ?? {})};
+	const lieu = typeof p.lieu === "function" ? p.lieu(t) : p.lieu ?? {};
+	return (<>
+		<Cam4 v={vue} k={kc} t={t} />
+		<Eclairage4 amb="jour" {...ecl} cible={(sujet ?? cam).toArray() as V3} sujets={sujet ? [sujet] : []} rayon={p.rayon ?? 3} flou={p.vue.flou ?? 0} net={sujet ?? cam} plageNette={p.vue.flou ? undefined : 4000} {...(getInputProps() as Partial<Eclairage4Props>)} />
+		<group position={O3}>
+			<LieuPont t={t} {...lieu} />
+			{pret && <HumeurCtx.Provider value={humeurDe(t)}>{p.jeu({t, d, k, dur: fin - p.t})}</HumeurCtx.Provider>}
+		</group>
+	</>);
+};
+
+// ---------------------------------------------------------------- sous-titres
+const AFF: [string[], string][] = [[["quarante", "degrés"], "40 degrés"]];
+/** Mots jaunes : une fois (l. 2 et 17), retour, fleur(s) (l. 3), flocon, ski (2ᵉ), Lou, écharpe (l. 11-12), Jamais, trois jours, pour elle, Maman (l. 20), Moi je l'ai fait ; Lou en rose. */
+const JAUNES: [number, string, number?][] = [[1, "qu'une"], [1, "fois"], [1, "retour"], [2, "fleur"], [2, "fleurs"], [3, "flocon"], [4, "ski", 1], [5, "Lou"], [10, "écharpe"], [11, "écharpe"], [12, "Jamais"],
+	[14, "trois"], [14, "jours"], [15, "Trois"], [15, "jours"], [16, "qu'une", 0], [16, "fois", 0], [16, "pour"], [16, "elle"], [19, "Maman"], [20, "Moi"], [20, "je"], [20, "l'ai"], [20, "fait"]];
+type MotJ = Mot & {jaune?: boolean};
+const MOTS: MotJ[] = (() => {
+	const out: MotJ[] = [];
+	for (let i = 0; i < MT.length; i++) {
+		const f = AFF.find(([ws]) => ws.every((x, j) => MT[i + j] && MT[i + j].ligne === MT[i].ligne && MT[i + j].mot === x));
+		if (f) {out.push({mot: f[1], debut: MT[i].debut, fin: MT[i + f[0].length - 1].fin, ligne: MT[i].ligne, fp: MT[i + f[0].length - 1].fp}); i += f[0].length - 1;} else out.push({...MT[i]});
+	}
+	const vu = new Map<string, number>();
+	out.forEach((m) => {
+		const cle = `${m.ligne}|${m.mot}`, n = vu.get(cle) ?? 0; vu.set(cle, n + 1);
+		if (JAUNES.some(([l, mo, o]) => l === m.ligne && mo === m.mot && (o === undefined || o === n))) m.jaune = true;
+	});
+	return out;
+})();
+type Bloc = {m: string; debut: number; fin: number; ligne: number; jaune?: boolean};
+const BLOCS: Bloc[] = (() => {
+	const out: Bloc[] = [];
+	for (let i = 0; i < MOTS.length; i++) {
+		const a = MOTS[i], b = MOTS[i + 1];
+		if (b && !a.fp && b.ligne === a.ligne && !!a.jaune === !!b.jaune && a.mot.length + b.mot.length <= 10 && b.debut - a.fin < 0.25) {out.push({m: `${a.mot} ${b.mot}`, debut: a.debut, fin: b.fin, ligne: a.ligne, jaune: a.jaune}); i++;}
+		else out.push({m: a.mot, debut: a.debut, fin: a.fin, ligne: a.ligne, jaune: a.jaune});
+	}
+	return out;
+})();
+const SousTitres: React.FC<{f: number}> = ({f}) => {
+	const t = f / 30;
+	let j = -1; for (let q = 0; q < BLOCS.length; q++) if (t >= BLOCS[q].debut - 0.03) j = q; else break;
+	if (j < 0 || t > T_NOIR) return null;
+	const b = BLOCS[j], suiv = BLOCS[j + 1];
+	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
+	let pi = 0; for (let q = 0; q < PLANS.length; q++) if (Math.min(t, T_FIGE) >= PLANS[q].t) pi = q;
+	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
+	const c = b.jaune ? "#ffd93b" : LG[b.ligne].qui === "lou" ? "#ff9ad0" : "#ffffff";
+	return (
+		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1250}}>
+			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>
+		</AbsoluteFill>
+	);
+};
+/** Coupe sèche après le dernier mot. */
+const Voiles: React.FC<{t: number}> = ({t}) => t >= T_NOIR ? <AbsoluteFill style={{backgroundColor: "#000"}} /> : null;
+const rendu = (t: number) => (
+	<ThreeCanvas width={1080} height={1920} shadows dpr={1} gl={{antialias: false}}>
+		<Scene t={t} />
+	</ThreeCanvas>
+);
+export const PontP1: React.FC = () => {
+	const f = useCurrentFrame(), t = f / 30;
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			<Sequence from={0} durationInFrames={Math.round(FIN * 30)}>
+				{rendu(t)}
+				<Voiles t={t} />
+				<SousTitres f={f} />
+			</Sequence>
+			<Audio src={staticFile(`ep/${SLUG}/voice.mp3`)} />
+			{/* sans musique (règle de la chaîne) : voix et bruitages seulement */}
+			<Audio src={staticFile(`ep/${SLUG}/bruitages.mp3`)} />
+			<Sequence from={Math.round(FIN * 30)} durationInFrames={DUREE_CARTON_FIN}>
+				<CartonFin fond={`ep/${SLUG}/fond-carton.jpg`} partie={1} titre="Maman a traversé pour qui, d'après toi ?" />
+			</Sequence>
+		</AbsoluteFill>
+	);
+};
+
+/** Relecture : sans props, images 0…N-1 à 12 %, N…2N-1 à 50 %, 2N…3N-1 à 92 % de chaque plan ; `liste` = [[n° du plan, instant 0…1], …] ;
+ * `pas` = une image tous les `pas` secondes (à partir de `t0`) ; `sansTexte` (image sans sous-titres, pour le fond du carton). */
+export const N_RELECTURE_PONT_P1 = PLANS.length * 3;
+export const PLANS_PONT_P1 = PLANS.map((p) => ({n: p.n, t: p.t}));
+const POS3 = [0.12, 0.5, 0.92];
+export const RelecturePontP1: React.FC<{pos?: number; liste?: [string, number][]; pas?: number; t0?: number; sansTexte?: boolean}> = ({pos, liste, pas, t0 = 0, sansTexte}) => {
+	const f = useCurrentFrame(), N = PLANS.length;
+	let i = f % N, u = pos ?? POS3[Math.floor(f / N) % 3];
+	if (liste) {const e = liste[Math.min(f, liste.length - 1)]; i = Math.max(0, PLANS.findIndex((q) => q.n === e[0])); u = e[1];}
+	let t = 0;
+	if (pas) {t = Math.min(t0 + f * pas, T_FIGE); i = 0; for (let j = 0; j < N; j++) if (t >= PLANS[j].t) i = j; u = (t - PLANS[i].t) / ((i + 1 < N ? PLANS[i + 1].t : T_FIGE + 0.5) - PLANS[i].t);}
+	else {const a = PLANS[i].t, b = i + 1 < N ? PLANS[i + 1].t : T_FIGE + 0.5; t = a + (b - a) * u;}
+	return (
+		<AbsoluteFill style={{backgroundColor: "#000"}}>
+			{rendu(t)}
+			{!sansTexte && <><SousTitres f={Math.round(t * 30)} />
+				<div style={{position: "absolute", top: 40, left: 40, fontSize: 90, fontFamily: "Outfit", fontWeight: 900, color: "#fff", WebkitTextStroke: "8px #000", paintOrder: "stroke fill"}}>{PLANS[i].n}<span style={{fontSize: 50}}> {Math.round(u * 100)}%</span></div></>}
+		</AbsoluteFill>
+	);
+};

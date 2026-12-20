@@ -1,0 +1,30 @@
+{
+  "titre": "Et si tu savais toujours quand on te ment ?",
+  "legende": "🔴 Un bip à chaque mensonge… et tu découvres qu'on te ment plus de 200 fois par jour. Quel mensonge tu préférerais ne jamais entendre ?",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#mensonge",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Rémy, Éloïse, Denise, Vivienne (répliques)",
+  "duree_s": 62.4,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae0b0693f5015fb43bc264e",
+    "prevue": "2026-10-27T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/stickman/2026-10-26-detecteur-de-mensonges",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793110118/tiktok/stickman/2026-10-26-detecteur-de-mensonges.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-10-27T18:03:18.930Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7701409341642919201"
+  },
+  "texte_tiktok": "🔴 Un bip à chaque mensonge… et tu découvres qu'on te ment plus de 200 fois par jour. Quel mensonge tu préférerais ne jamais entendre ?\n\n#etsitoi #etsi #superpouvoir #mensonge #stickman #animation #pourtoi",
+  "pret_a_publier": true
+}

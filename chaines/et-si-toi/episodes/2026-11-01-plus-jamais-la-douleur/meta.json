@@ -1,0 +1,36 @@
+{
+  "titre": "Et si tu ne ressentais plus jamais la douleur ?",
+  "legende": "Plus jamais mal… sauf que ton corps ne te prévient plus de rien : brûlure, cheville cassée, appendice 🩻 Tu voudrais quand même ne plus jamais avoir mal ?\n\nMusique : « Investigations » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#douleur",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Vivienne (la médecin des urgences)",
+  "duree_s": 62.2,
+  "couverture": {
+    "image_s": 5.3,
+    "texte": "Plus jamais mal… et c'est un problème"
+  },
+  "etiquette_ia": false,
+  "musique": "Investigations — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "texte_tiktok": "Plus jamais mal… sauf que ton corps ne te prévient plus de rien : brûlure, cheville cassée, appendice 🩻 Tu voudrais quand même ne plus jamais avoir mal ?\n\n#etsitoi #etsi #superpouvoir #douleur #stickman #animation #pourtoi\n\nMusique : « Investigations » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae79809026a1294e55cd70c",
+    "prevue": "2026-11-03T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-01-plus-jamais-la-douleur",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793562631/tiktok/et-si-toi/2026-11-01-plus-jamais-la-douleur.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-03T06:31:53.120Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7703828797346417953"
+  },
+  "pret_a_publier": true
+}

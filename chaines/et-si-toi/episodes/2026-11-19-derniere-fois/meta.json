@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque « c'est la dernière fois » l'était vraiment, pour toujours ?",
+  "texte_tiktok": "Et si chaque « c'est la dernière fois » l'était vraiment, pour toujours ? Le dernier kebab à 3 h, la dernière soirée, le dernier épisode… jusqu'au jour où tu le dis à la personne que tu aimes 💔 C'est quoi, ta « dernière fois » qui n'a jamais été la dernière ?\n\n#etsitoi #etsi #superpouvoir #dernierefois #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; copine : fr-FR-DeniseNeural +2 %",
+  "duree_s": 65.7,
+  "couverture": {
+    "image_s": 2.4,
+    "texte": "TON DERNIER KEBAB. POUR TOUJOURS."
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6afee09834f1a439bb9e4da0",
+    "prevue": "2026-11-19T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-19-derniere-fois",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795088534/tiktok/et-si-toi/2026-11-19-derniere-fois.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-19T18:03:55.855Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7709944549614849312"
+  },
+  "pret_a_publier": true
+}

@@ -1,0 +1,184 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, chaque fois que tu craques, tu gagnes cent euros.",
+  "debut": 0.25,
+  "fin": 2.454
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Crac ! Cent euros. C'est la loi.",
+  "debut": 2.734,
+  "fin": 4.8
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Maman craque pour un éclair au chocolat. Tous les jours, à seize heures.",
+  "debut": 5.28,
+  "fin": 7.99
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le boulanger craque ses doigts avant chaque baguette. Il a une piscine.",
+  "debut": 8.47,
+  "fin": 11.049
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le maire craque à la télé tous les mardis. C'est noté dans son agenda.",
+  "debut": 11.629,
+  "fin": 14.187
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Papi, lui, craque du dos en se levant. Il est millionnaire.",
+  "debut": 14.767,
+  "fin": 17.387
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Même le chat des voisins craque pour ses croquettes. Il a un compte en banque.",
+  "debut": 17.967,
+  "fin": 20.56
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Moi, je ne craque jamais. Zéro euro.",
+  "debut": 21.14,
+  "fin": 24.335
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "J'ai essayé de craquer mes doigts. Rien. Pas un bruit.",
+  "debut": 24.815,
+  "fin": 27.122
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Devant une glace trois boules, je suis resté calme. La glace a fondu. Moi, non.",
+  "debut": 27.602,
+  "fin": 31.319
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Au contrôle de maths, toute la classe a craqué.",
+  "debut": 31.899,
+  "fin": 33.528
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Crac ! Cent euros. Trente élèves. Trois mille euros.",
+  "debut": 33.908,
+  "fin": 36.858
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Moi, j'avais fini en dix minutes. Zéro euro.",
+  "debut": 37.238,
+  "fin": 39.606
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Même le prof a craqué. Il s'est acheté une moto.",
+  "debut": 40.186,
+  "fin": 42.153
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Papi m'a pris à part.",
+  "debut": 42.733,
+  "fin": 43.483
+ },
+ {
+  "ligne": 15,
+  "qui": "papi",
+  "texte": "Un jour, tu craqueras, gamin. Pour de vrai.",
+  "debut": 43.763,
+  "fin": 47.49
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Et puis lundi, Rose est arrivée au collège.",
+  "debut": 48.07,
+  "fin": 49.704
+ },
+ {
+  "ligne": 17,
+  "qui": "rose",
+  "texte": "Tu me prêtes un stylo ?",
+  "debut": 50.184,
+  "fin": 51.219
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Et là… Crac !",
+  "debut": 51.699,
+  "fin": 52.638
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Cent euros. Deux cents. Cinq cents. Le compteur ne s'arrêtait plus.",
+  "debut": 53.118,
+  "fin": 56.473
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Devant tout le collège. Mille euros. Deux mille.",
+  "debut": 56.853,
+  "fin": 59.12
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Le soir même, le maire l'a annoncé à la télé.",
+  "debut": 59.6,
+  "fin": 61.313
+ },
+ {
+  "ligne": 22,
+  "qui": "maire",
+  "texte": "Le petit Léo craque pour la nouvelle.",
+  "debut": 61.593,
+  "fin": 63.282
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "J'ai voulu disparaître. Et derrière moi, j'ai entendu un petit bruit.",
+  "debut": 63.862,
+  "fin": 66.56
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Crac.",
+  "debut": 67.14,
+  "fin": 67.534
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Cent euros. Elle a craqué aussi.",
+  "debut": 68.314,
+  "fin": 69.952
+ }
+]

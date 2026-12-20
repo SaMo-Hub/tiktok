@@ -1,0 +1,37 @@
+{
+  "titre": "Il repérait les tickets gagnants rien qu'en les regardant",
+  "legende": "Il repérait les tickets à gratter gagnants sans les gratter 🎟️ En 2003 à Toronto, un statisticien trouve la faille du jeu « morpion »… et l'envoie à la loterie au lieu de devenir riche 🤓 Tu aurais fait pareil ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#loterie",
+    "#ticketagratter",
+    "#maths",
+    "#histoirevraie"
+  ],
+  "duree_s": 68.2,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "IL LISAIT LES TICKETS"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Jonah Lehrer, « Cracking the Scratch Lottery Code », Wired, février 2011 ; interview NPR/KUNC du 19/02/2011 ; Open Magazine, « The Man Who Cracked a Lottery ». Mohan Srivastava, géostatisticien à Toronto, juin 2003 : deux tickets offerts, 3 $ gagnés ; les nombres qui n'apparaissent qu'une fois sur les grilles visibles (« solitaires ») trahissent les gagnants ; 20 tickets non grattés triés et envoyés à la loterie de l'Ontario, 19 justes ; jeu retiré en quelques jours. Ticket et personnages : illustrations, pas le vrai design.",
+  "style": "v2 (03/11/2026) : rendu encré, caméra en glissés, marionnette toon2, musique composée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6ae9b21ac4e7dc18825f1c79",
+    "prevue": "2026-11-03T12:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-03-tickets-gagnants",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793700374/tiktok/fou-mais-vrai/2026-11-03-tickets-gagnants.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-03T11:32:07.195Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7703906114231864608"
+  },
+  "statut": "publiée"
+}

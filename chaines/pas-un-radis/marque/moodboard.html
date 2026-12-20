@@ -1,0 +1,425 @@
+<title>Pas un Radis</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Inter:wght@400;600&family=Lilita+One&family=Nunito:wght@400;700;900&family=Unbounded:wght@600;800&display=swap">
+<style>
+/* Mise en page : une planche par direction, posée sur un fond neutre de cahier de tendances.
+   Le cadre suit le thème ; chaque planche garde ses propres couleurs (c'est l'échantillon). */
+:root{
+  --bg:#F5F6F2; --fg:#1A1C1F; --muted:#5D625C; --line:rgba(26,28,31,.12); --card:#FFFFFF; --chip:#E9ECE5;
+  --f-chrome:"DM Sans",system-ui,sans-serif; --f-mono:"DM Mono",ui-monospace,monospace;
+  /* Direction A : Potager punk */
+  --a-papier:#EEF2EC; --a-encre:#1D1E3A; --a-radis:#FF3D7F; --a-feuille:#12A150; --a-btc:#F7931A;
+  /* Direction B : Le petit monde */
+  --b-nuit:#23224A; --b-radis:#FF4F79; --b-menthe:#3DDC97; --b-or:#FFC93C; --b-craie:#F6F3EA; --b-btc:#F7931A;
+  /* Direction C : Sou malin */
+  --c-blanc:#FFFFFF; --c-encre:#111827; --c-bleu:#2D6BFF; --c-radis:#FF5C8A; --c-btc:#F7931A; --c-gris:#F2F0EB;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141614;--fg:#E8EAE6;--muted:#A0A69E;--line:rgba(232,234,230,.14);--card:#1D201D;--chip:#262A26;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141614;--fg:#E8EAE6;--muted:#A0A69E;--line:rgba(232,234,230,.14);--card:#1D201D;--chip:#262A26;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.55 var(--f-chrome)}
+.wrap{max-width:1180px;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{text-wrap:pretty;margin:0}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.eyebrow{font:500 12px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono)}
+
+/* En-tête */
+header.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end;padding-bottom:32px;border-bottom:1px solid var(--line)}
+header.top h1{font:800 clamp(44px,8vw,92px)/.9 "Bricolage Grotesque",var(--f-chrome);letter-spacing:-.03em;margin-top:12px}
+header.top .pitch{color:var(--muted);max-width:52ch;margin-top:16px}
+.test48{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:14px}
+.test48 .row{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.av{border-radius:50%;display:grid;place-items:center;overflow:hidden;flex:none}
+.av svg{width:78%;height:78%}
+.test48 .lab{font:500 12px var(--f-mono);color:var(--muted);text-align:center;margin-top:6px}
+.test48 figure{margin:0}
+
+/* Sommaire */
+nav.toc{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 8px}
+nav.toc a{background:var(--chip);border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+@media (hover:hover) and (pointer:fine){nav.toc a{transition:background-color .15s ease}nav.toc a:hover{background:var(--line)}}
+
+/* Direction */
+section.dir{padding-top:56px;scroll-margin-top:16px}
+.dir-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start;margin-bottom:24px}
+.letter{font:800 56px/1 "Bricolage Grotesque",var(--f-chrome);color:var(--muted)}
+.dir-head h2{font:700 30px/1.15 var(--f-chrome);letter-spacing:-.01em}
+.dir-head .idea{color:var(--muted);max-width:70ch;margin-top:8px}
+
+.board{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px}
+.hero-masc{border-radius:20px;display:grid;place-items:center;padding:28px;min-height:360px;position:relative;overflow:hidden}
+.hero-masc svg.m{width:min(260px,70%);height:auto;position:relative}
+.hero-masc .tag{position:absolute;left:16px;bottom:14px;font:500 12px var(--f-mono)}
+.side{display:grid;gap:16px;min-width:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}
+.panel h3{font:500 12px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.sw{display:grid;gap:6px;min-width:0;align-content:start}
+.sw .chip{aspect-ratio:1/1.05;border-radius:10px;border:1px solid var(--line)}
+.sw b{font:500 13px/1.2 var(--f-chrome)}
+.sw span{font:400 12px/1.3 var(--f-mono);color:var(--muted);overflow-wrap:anywhere}
+.contrast{margin-top:12px;font:400 12.5px/1.5 var(--f-mono);color:var(--muted)}
+
+.spec{display:grid;gap:10px}
+.spec .disp{font-size:clamp(26px,3.4vw,36px);line-height:1.02}
+.spec .body{font-size:16px;line-height:1.55;max-width:60ch}
+.spec .fonts{font:400 12.5px var(--f-mono);color:var(--muted)}
+
+.lower{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;margin-top:16px}
+.univers ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.refs{margin-top:16px;display:grid;gap:6px;font-size:14px}
+.refs a{color:var(--fg)}
+.refs small{color:var(--muted)}
+
+/* Miniature YouTube 16:9, tout en unités du conteneur */
+.thumb{aspect-ratio:16/9;max-width:100%;border-radius:12px;position:relative;overflow:hidden;container-type:inline-size}
+.thumb .t-masc{position:absolute;height:88%;bottom:-6%;right:2%}
+.thumb .t-piz{position:absolute}
+.thumb .t-txt{position:absolute;left:5%;top:9%;width:58%}
+.thumb .big{display:block;line-height:.88}
+.thumb .small{display:block;margin-top:2cqw}
+.thumb-meta{display:flex;gap:10px;margin-top:10px;align-items:flex-start}
+.thumb-meta .t{font:600 15px/1.3 var(--f-chrome)}
+.thumb-meta .c{font-size:13px;color:var(--muted)}
+
+/* A : Potager punk (risographie) */
+.a-bg{background-color:var(--a-papier);background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .11 0 0 0 0 .12 0 0 0 0 .23 0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");color:var(--a-encre)}
+.a-disp{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.03em}
+.a-body{font-family:"DM Sans",sans-serif}
+.thumb.a .big{font:800 15cqw/.86 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;color:var(--a-encre);text-shadow:.9cqw .6cqw 0 var(--a-radis)}
+.thumb.a .small{font:800 4.6cqw/1 "Bricolage Grotesque",sans-serif;background:var(--a-encre);color:var(--a-papier);display:inline-block;padding:1cqw 2cqw;transform:rotate(-2deg)}
+.thumb.a .t-piz{width:24%;left:40%;bottom:6%;transform:rotate(-12deg)}
+
+/* B : Le petit monde (vectoriel pédagogique) */
+.b-bg{background:radial-gradient(120% 90% at 70% 20%,#2E2C63 0%,var(--b-nuit) 60%);color:var(--b-craie)}
+.b-disp{font-family:"Lilita One",sans-serif;letter-spacing:.005em}
+.b-body{font-family:"Nunito",sans-serif}
+.thumb.b .big{font:400 14.5cqw/.9 "Lilita One",sans-serif;color:var(--b-or)}
+.thumb.b .small{font:900 5cqw/1.05 "Nunito",sans-serif;color:var(--b-craie)}
+.thumb.b .t-piz{width:22%;left:41%;bottom:10%}
+
+/* C : Sou malin (net, trait noir) */
+.c-bg{background:var(--c-blanc);color:var(--c-encre)}
+.c-bg.alt{background:var(--c-bleu)}
+.c-disp{font-family:"Unbounded",sans-serif;font-weight:800;letter-spacing:-.02em}
+.c-body{font-family:"Inter",sans-serif}
+.thumb.c{background:var(--c-blanc);border:1px solid var(--line)}
+.thumb.c::before{content:"";position:absolute;right:0;top:0;bottom:0;width:44%;background:var(--c-bleu)}
+.thumb.c .t-txt{width:52%}
+.thumb.c .big{font:800 8.4cqw/1 "Unbounded",sans-serif;color:var(--c-encre);letter-spacing:-.03em}
+.thumb.c .big em{font-style:normal;color:var(--c-btc);white-space:nowrap}
+.thumb.c .small{font:600 4.6cqw/1.1 "Inter",sans-serif;color:var(--c-encre)}
+.thumb.c .t-piz{width:16%;left:7%;bottom:7%;transform:rotate(-10deg)}
+
+.avatars{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px}
+
+/* Choix */
+.choose{margin-top:64px;padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:grid;gap:10px}
+.choose h2{font:700 24px/1.2 var(--f-chrome)}
+.choose p{color:var(--muted);max-width:70ch}
+
+@media (max-width:860px){
+  header.top,.board,.lower{grid-template-columns:minmax(0,1fr)}
+  .hero-masc{min-height:280px}
+}
+@media (max-width:480px){
+  .swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .dir-head{grid-template-columns:minmax(0,1fr)}
+  .letter{font-size:40px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero-masc svg.m{animation:respire 3.2s cubic-bezier(.45,0,.55,1) infinite alternate;transform-origin:50% 100%}
+  @keyframes respire{to{transform:scale(1.02,.985)}}
+}
+</style>
+
+<!-- Mascottes et accessoires, définis une fois -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- A : radis risographié, contour décalé, regard en coin -->
+    <symbol id="radis-a" viewBox="0 0 200 245">
+      <path d="M100 80 C88 56 72 38 56 18 C84 20 100 44 106 76Z" fill="#12A150"/>
+      <path d="M102 78 C104 48 112 24 134 8 C140 34 126 60 110 80Z" fill="#12A150"/>
+      <path d="M108 82 C126 66 150 58 176 64 C162 82 136 90 112 86Z" fill="#12A150"/>
+      <path d="M100 74 C152 74 178 108 173 148 C168 188 132 206 108 226 L100 242 L92 226 C68 206 32 188 27 148 C22 108 48 74 100 74Z" fill="#FF3D7F"/>
+      <circle cx="58" cy="170" r="3" fill="#D92A66"/><circle cx="70" cy="186" r="2.4" fill="#D92A66"/><circle cx="146" cy="176" r="3" fill="#D92A66"/><circle cx="136" cy="194" r="2.2" fill="#D92A66"/>
+      <g transform="translate(-6 -4)" fill="none" stroke="#1D1E3A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M100 74 C152 74 178 108 173 148 C168 188 132 206 108 226 L100 242 L92 226 C68 206 32 188 27 148 C22 108 48 74 100 74Z"/>
+        <path d="M100 80 C88 56 72 38 56 18 C84 20 100 44 106 76"/>
+        <path d="M102 78 C104 48 112 24 134 8 C140 34 126 60 110 80"/>
+        <path d="M108 82 C126 66 150 58 176 64 C162 82 136 90 112 86"/>
+      </g>
+      <ellipse cx="76" cy="136" rx="17" ry="14" fill="#fff" stroke="#1D1E3A" stroke-width="4.5"/>
+      <ellipse cx="122" cy="136" rx="17" ry="14" fill="#fff" stroke="#1D1E3A" stroke-width="4.5"/>
+      <circle cx="84" cy="140" r="6.5" fill="#1D1E3A"/><circle cx="130" cy="140" r="6.5" fill="#1D1E3A"/>
+      <path d="M58 134 Q76 118 94 134Z" fill="#FF3D7F" stroke="#1D1E3A" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M104 134 Q122 118 140 134Z" fill="#FF3D7F" stroke="#1D1E3A" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M82 172 Q104 182 128 162" fill="none" stroke="#1D1E3A" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M124 160 l7 -2" stroke="#1D1E3A" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- B : radis vectoriel à deux tons, grands yeux, pièce orange -->
+    <symbol id="radis-b" viewBox="0 0 220 250">
+      <path d="M100 82 C84 60 74 36 70 12 C96 22 108 50 106 78Z" fill="#22B07D"/>
+      <path d="M104 80 C106 52 118 28 140 14 C142 44 128 66 110 82Z" fill="#3DDC97"/>
+      <path d="M100 82 C88 66 70 58 48 58 C56 76 78 86 98 86Z" fill="#3DDC97"/>
+      <path d="M84 214 l-8 22" stroke="#C8325A" stroke-width="8" stroke-linecap="round"/>
+      <path d="M116 214 l8 22" stroke="#C8325A" stroke-width="8" stroke-linecap="round"/>
+      <path d="M100 76 C152 76 178 110 173 150 C168 190 132 208 108 228 L100 244 L92 228 C68 208 32 190 27 150 C22 110 48 76 100 76Z" fill="#FF4F79"/>
+      <path d="M100 76 C152 76 178 110 173 150 C168 190 132 208 108 228 L100 244 C120 206 150 176 142 126 C138 102 124 86 100 76Z" fill="#E63B67"/>
+      <path d="M92 228 L100 244 L108 228 Q100 233 92 228Z" fill="#FFD6E0"/>
+      <ellipse cx="58" cy="160" rx="11" ry="7" fill="#FF8FAB"/><ellipse cx="142" cy="160" rx="11" ry="7" fill="#FF8FAB" opacity=".7"/>
+      <circle cx="78" cy="134" r="19" fill="#fff"/><circle cx="122" cy="134" r="19" fill="#fff"/>
+      <circle cx="83" cy="137" r="9.5" fill="#1B1A33"/><circle cx="127" cy="137" r="9.5" fill="#1B1A33"/>
+      <circle cx="86.5" cy="133" r="3.2" fill="#fff"/><circle cx="130.5" cy="133" r="3.2" fill="#fff"/>
+      <path d="M86 164 Q100 182 116 164 Z" fill="#4A1530"/>
+      <path d="M94 171 Q101 176 108 171" fill="none" stroke="#FF8FAB" stroke-width="4" stroke-linecap="round"/>
+      <path d="M166 160 Q182 168 184 178" fill="none" stroke="#C8325A" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="190" cy="190" r="22" fill="#F7931A"/><circle cx="190" cy="190" r="16" fill="none" stroke="#FFC46B" stroke-width="3"/>
+      <text x="190" y="199" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="24" fill="#fff">₿</text>
+    </symbol>
+
+    <!-- C : radis au trait noir, sourcil levé -->
+    <symbol id="radis-c" viewBox="0 0 200 245">
+      <g stroke="#111827" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M100 80 C90 58 78 40 64 20 C88 26 100 48 104 76Z" fill="#2BB673"/>
+        <path d="M104 78 C108 52 118 30 140 18 C142 44 128 64 110 80Z" fill="#2BB673"/>
+        <path d="M100 74 C152 74 178 108 173 148 C168 188 132 206 108 226 L100 242 L92 226 C68 206 32 188 27 148 C22 108 48 74 100 74Z" fill="#FF5C8A"/>
+        <path d="M70 124 L92 126" fill="none"/>
+        <path d="M108 118 Q120 108 134 116" fill="none"/>
+        <path d="M86 168 Q106 176 122 160" fill="none"/>
+        <path d="M94 216 l-10 4 M106 216 l10 4" fill="none" stroke-width="4"/>
+      </g>
+      <circle cx="82" cy="142" r="6.5" fill="#111827"/><circle cx="122" cy="140" r="6.5" fill="#111827"/>
+      <path d="M44 120 Q48 100 64 92" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+
+    <!-- Pizza commune aux miniatures -->
+    <symbol id="pizza" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#E9A23B"/><circle cx="50" cy="50" r="38" fill="#FFD36B"/>
+      <g fill="#D8342C"><circle cx="36" cy="36" r="7"/><circle cx="62" cy="32" r="6"/><circle cx="64" cy="62" r="7"/><circle cx="38" cy="64" r="6"/><circle cx="52" cy="48" r="5"/></g>
+      <g stroke="#E9A23B" stroke-width="2.5"><path d="M50 12 V88 M12 50 H88 M23 23 L77 77 M77 23 L23 77"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Chaîne YouTube · étape 4 : directions créatives</p>
+      <h1>Pas un Radis</h1>
+      <p class="pitch">Les plus grandes histoires de l’argent et de la crypto, racontées en dessin animé par un radis qui a tout vu. Trois directions vraiment différentes : choisis-en une, ou mélange-les.</p>
+    </div>
+    <div class="test48" aria-label="Test de lisibilité des trois mascottes en avatar">
+      <p class="eyebrow">Le test qui compte : l’avatar à 48 px</p>
+      <div class="row">
+        <figure><div class="av a-bg" style="width:48px;height:48px"><svg viewBox="0 0 200 245"><use href="#radis-a"/></svg></div><figcaption class="lab">A</figcaption></figure>
+        <figure><div class="av b-bg" style="width:48px;height:48px"><svg viewBox="0 0 220 250"><use href="#radis-b"/></svg></div><figcaption class="lab">B</figcaption></figure>
+        <figure><div class="av" style="width:48px;height:48px;background:var(--c-bleu)"><svg viewBox="0 0 200 245"><use href="#radis-c"/></svg></div><figcaption class="lab">C</figcaption></figure>
+        <span style="width:1px;align-self:stretch;background:var(--line)"></span>
+        <figure><div class="av a-bg" style="width:72px;height:72px"><svg viewBox="0 0 200 245"><use href="#radis-a"/></svg></div><figcaption class="lab">A · 72 px</figcaption></figure>
+        <figure><div class="av b-bg" style="width:72px;height:72px"><svg viewBox="0 0 220 250"><use href="#radis-b"/></svg></div><figcaption class="lab">B · 72 px</figcaption></figure>
+        <figure><div class="av" style="width:72px;height:72px;background:var(--c-bleu)"><svg viewBox="0 0 200 245"><use href="#radis-c"/></svg></div><figcaption class="lab">C · 72 px</figcaption></figure>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Directions">
+    <a href="#potager-punk">A · Potager punk</a>
+    <a href="#petit-monde">B · Le petit monde</a>
+    <a href="#sou-malin">C · Sou malin</a>
+  </nav>
+
+  <!-- ========== A ========== -->
+  <section class="dir" id="potager-punk">
+    <div class="dir-head">
+      <span class="letter" aria-hidden="true">A</span>
+      <div>
+        <h2>Potager punk</h2>
+        <p class="idea">Un fanzine imprimé en risographie : papier grenu, contour qui déborde de la couleur, typo serrée qui crie. C’est la direction la plus insolente : le radis est un sale gosse qui se moque des gourous, et la chaîne a l’air faite à la main, à l’opposé du néon froid de la crypto.</p>
+      </div>
+    </div>
+    <div class="board">
+      <div class="hero-masc a-bg">
+        <svg class="m" viewBox="0 0 200 245" role="img" aria-label="Mascotte A : radis rose au regard en coin, contour noir décalé"><use href="#radis-a"/></svg>
+        <span class="tag">Regard en coin, mèche de feuille rebelle, contour décalé</span>
+      </div>
+      <div class="side">
+        <div class="panel">
+          <h3>Palette</h3>
+          <div class="swatches">
+            <div class="sw"><div class="chip" style="background:#EEF2EC"></div><b>Papier</b><span>#EEF2EC · fond</span></div>
+            <div class="sw"><div class="chip" style="background:#1D1E3A"></div><b>Encre</b><span>#1D1E3A · texte, contours</span></div>
+            <div class="sw"><div class="chip" style="background:#FF3D7F"></div><b>Radis</b><span>#FF3D7F · couleur signature</span></div>
+            <div class="sw"><div class="chip" style="background:#12A150"></div><b>Fane</b><span>#12A150 · secondaire</span></div>
+            <div class="sw"><div class="chip" style="background:#F7931A"></div><b>Bitcoin</b><span>#F7931A · touche, chiffres</span></div>
+          </div>
+          <p class="contrast">Encre sur papier 14,3:1 · encre sur radis 4,8:1 · radis sur papier 3,0:1, donc grands titres seulement</p>
+        </div>
+        <div class="panel spec">
+          <h3>Typographie</h3>
+          <p class="disp a-disp">Il a payé deux pizzas 10 000 bitcoins.</p>
+          <p class="body a-body">Le 22 mai 2010, un programmeur de Floride échange 10 000 bitcoins contre deux pizzas. Personne ne rit encore. Le radis, lui, a déjà compris.</p>
+          <p class="fonts">Titres : Bricolage Grotesque ExtraBold · Texte : DM Sans</p>
+        </div>
+      </div>
+    </div>
+    <div class="lower">
+      <div class="panel">
+        <h3>En situation : miniature YouTube</h3>
+        <div class="thumb a a-bg" role="img" aria-label="Miniature A : 10 000 bitcoins pour 2 pizzas">
+          <div class="t-txt"><span class="big">10 000 ₿</span><span class="small">pour 2 pizzas</span></div>
+          <svg class="t-piz" viewBox="0 0 100 100"><use href="#pizza"/></svg>
+          <svg class="t-masc" viewBox="0 0 200 245"><use href="#radis-a"/></svg>
+        </div>
+        <div class="thumb-meta"><div><p class="t">Il a payé 2 pizzas avec une fortune</p><p class="c">Pas un Radis · 18 min</p></div></div>
+      </div>
+      <div class="panel univers">
+        <h3>Univers d’image</h3>
+        <ul>
+          <li>Aplats imprimés, grain de papier, légers décalages de couleur.</li>
+          <li>Décors découpés comme du collage, personnages au contour épais.</li>
+          <li>Motion saccadé (12 images par seconde), tampons, flèches tracées à la main.</li>
+        </ul>
+        <div class="refs">
+          <a href="https://www.itsnicethat.com/news/mailchimp-collins-brand-system-graphic-design-270918">Mailchimp par Collins</a><small>trait imparfait, couleur franche, mascotte simplifiée</small>
+          <a href="https://www.itsnicethat.com/news/ragged-edge-monzo-graphic-design-021122">Monzo par Ragged Edge</a><small>une couleur signature, ton qui ose</small>
+          <a href="https://posthog.com/handbook/brand/style-guide">Guide de marque PostHog</a><small>mascotte insolente, règles écrites</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== B ========== -->
+  <section class="dir" id="petit-monde">
+    <div class="dir-head">
+      <span class="letter" aria-hidden="true">B</span>
+      <div>
+        <h2>Le petit monde</h2>
+        <p class="idea">Un Kurzgesagt du potager : scènes vectorielles sur fond de nuit, couleurs vives et mates, petits personnages attachants qui vivent l’histoire. C’est la direction la plus « série » : chaque épisode est un monde, et le radis y est le guide curieux qui tient une pièce de bitcoin.</p>
+      </div>
+    </div>
+    <div class="board">
+      <div class="hero-masc b-bg">
+        <svg class="m" viewBox="0 0 220 250" role="img" aria-label="Mascotte B : radis rose à deux tons, grands yeux brillants, pièce de bitcoin à la main"><use href="#radis-b"/></svg>
+        <span class="tag" style="color:#F6F3EA">Grands yeux, joues roses, petites jambes, pièce orange</span>
+      </div>
+      <div class="side">
+        <div class="panel">
+          <h3>Palette</h3>
+          <div class="swatches">
+            <div class="sw"><div class="chip" style="background:#23224A"></div><b>Nuit</b><span>#23224A · fond des scènes</span></div>
+            <div class="sw"><div class="chip" style="background:#FF4F79"></div><b>Radis</b><span>#FF4F79 · mascotte</span></div>
+            <div class="sw"><div class="chip" style="background:#3DDC97"></div><b>Menthe</b><span>#3DDC97 · gains, nature</span></div>
+            <div class="sw"><div class="chip" style="background:#FFC93C"></div><b>Or</b><span>#FFC93C · chiffres-chocs</span></div>
+            <div class="sw"><div class="chip" style="background:#F6F3EA"></div><b>Craie</b><span>#F6F3EA · texte</span></div>
+          </div>
+          <p class="contrast">Craie sur nuit 13,5:1 · or sur nuit 9,8:1 · menthe sur nuit 8,5:1 · radis sur nuit 4,8:1</p>
+        </div>
+        <div class="panel spec">
+          <h3>Typographie</h3>
+          <p class="disp b-disp">Il a payé deux pizzas 10 000 bitcoins.</p>
+          <p class="body b-body">Le 22 mai 2010, un programmeur de Floride échange 10 000 bitcoins contre deux pizzas. Personne ne rit encore. Le radis, lui, a déjà compris.</p>
+          <p class="fonts">Titres : Lilita One · Texte : Nunito</p>
+        </div>
+      </div>
+    </div>
+    <div class="lower">
+      <div class="panel">
+        <h3>En situation : miniature YouTube</h3>
+        <div class="thumb b b-bg" role="img" aria-label="Miniature B : 10 000 bitcoins pour 2 pizzas">
+          <div class="t-txt"><span class="big">10 000 ₿</span><span class="small">pour 2 pizzas</span></div>
+          <svg class="t-piz" viewBox="0 0 100 100"><use href="#pizza"/></svg>
+          <svg class="t-masc" viewBox="0 0 220 250"><use href="#radis-b"/></svg>
+        </div>
+        <div class="thumb-meta"><div><p class="t">Il a payé 2 pizzas avec une fortune</p><p class="c">Pas un Radis · 18 min</p></div></div>
+      </div>
+      <div class="panel univers">
+        <h3>Univers d’image</h3>
+        <ul>
+          <li>Scènes vectorielles en profondeur : villes, salles de marché, serveurs, en petits mondes lisibles.</li>
+          <li>Aplats mats, une seule lumière douce, aucune lueur néon.</li>
+          <li>Motion fluide : la caméra traverse les décors, les chiffres poussent comme des plantes.</li>
+        </ul>
+        <div class="refs">
+          <a href="https://kurzgesagt.org/youtube/">Kurzgesagt</a><small>vecteur vif, métaphores claires, petits personnages</small>
+          <a href="https://www.purrweb.com/portfolio/wit/">WIT, mascotte poulpe</a><small>mascotte crypto drôle, 4 émotions clés</small>
+          <a href="https://artsatmichigan.umich.edu/ink/2019/09/27/simple-bright-beautiful-the-work-of-kurzgesagt">Le style Kurzgesagt expliqué</a><small>pourquoi la simplicité vive marche</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== C ========== -->
+  <section class="dir" id="sou-malin">
+    <div class="dir-head">
+      <span class="letter" aria-hidden="true">C</span>
+      <div>
+        <h2>Sou malin</h2>
+        <p class="idea">Finary, mais drôle : fond blanc, bleu franc, trait noir épais, typo large et moderne. C’est la direction la plus « fiable » pour les marques : elle a l’air d’une fintech sérieuse, et c’est le radis au sourcil levé qui apporte l’insolence.</p>
+      </div>
+    </div>
+    <div class="board">
+      <div class="hero-masc c-bg alt">
+        <svg class="m" viewBox="0 0 200 245" role="img" aria-label="Mascotte C : radis rose au trait noir, un sourcil levé"><use href="#radis-c"/></svg>
+        <span class="tag" style="color:#fff">Trait noir constant, sourcil levé, demi-sourire</span>
+      </div>
+      <div class="side">
+        <div class="panel">
+          <h3>Palette</h3>
+          <div class="swatches">
+            <div class="sw"><div class="chip" style="background:#FFFFFF"></div><b>Blanc</b><span>#FFFFFF · fond</span></div>
+            <div class="sw"><div class="chip" style="background:#111827"></div><b>Encre</b><span>#111827 · texte, trait</span></div>
+            <div class="sw"><div class="chip" style="background:#2D6BFF"></div><b>Bleu</b><span>#2D6BFF · couleur signature</span></div>
+            <div class="sw"><div class="chip" style="background:#FF5C8A"></div><b>Radis</b><span>#FF5C8A · mascotte</span></div>
+            <div class="sw"><div class="chip" style="background:#F7931A"></div><b>Bitcoin</b><span>#F7931A · chiffres</span></div>
+          </div>
+          <p class="contrast">Encre sur blanc 17,7:1 · blanc sur bleu 4,5:1 · encre sur bitcoin 7,7:1</p>
+        </div>
+        <div class="panel spec">
+          <h3>Typographie</h3>
+          <p class="disp c-disp">Il a payé deux pizzas 10 000 bitcoins.</p>
+          <p class="body c-body">Le 22 mai 2010, un programmeur de Floride échange 10 000 bitcoins contre deux pizzas. Personne ne rit encore. Le radis, lui, a déjà compris.</p>
+          <p class="fonts">Titres : Unbounded ExtraBold · Texte : Inter</p>
+        </div>
+      </div>
+    </div>
+    <div class="lower">
+      <div class="panel">
+        <h3>En situation : miniature YouTube</h3>
+        <div class="thumb c" role="img" aria-label="Miniature C : 10 000 bitcoins pour 2 pizzas">
+          <div class="t-txt"><span class="big"><em>10 000 ₿</em><br>pour 2 pizzas</span></div>
+          <svg class="t-piz" viewBox="0 0 100 100"><use href="#pizza"/></svg>
+          <svg class="t-masc" viewBox="0 0 200 245"><use href="#radis-c"/></svg>
+        </div>
+        <div class="thumb-meta"><div><p class="t">Il a payé 2 pizzas avec une fortune</p><p class="c">Pas un Radis · 18 min</p></div></div>
+      </div>
+      <div class="panel univers">
+        <h3>Univers d’image</h3>
+        <ul>
+          <li>Illustrations au trait noir constant sur blanc, une seule couleur forte par plan.</li>
+          <li>Schémas et graphiques propres, étiquetés : la crédibilité d’une fintech.</li>
+          <li>Motion net et rapide, à la façon d’une interface : glissements, compteurs qui défilent.</li>
+        </ul>
+        <div class="refs">
+          <a href="https://www.finary.com">Finary</a><small>ton direct et rassurant</small>
+          <a href="https://www.itsnicethat.com/news/moniker-coinbase-rebrand-graphic-design-250322">Coinbase par Moniker</a><small>rupture avec le style mème de la crypto</small>
+          <a href="https://www.creativebloq.com/news/feather-bold">Duolingo, Feather Bold</a><small>typo et mascotte qui parlent la même langue</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="choose" aria-labelledby="choix">
+    <h2 id="choix">À toi de choisir</h2>
+    <p>Réponds A, B ou C, ou compose un mélange, par exemple « la mascotte B avec la palette C ». Ensuite, je dessine le logo, je fixe la palette et les typos, et je fais la planche de référence complète du radis : face, profil, expressions et poses.</p>
+    <p class="mono" style="font-size:13px">Recherche : docs/veille/2026-12-14-crypto-marche.md · docs/veille/2026-12-14-crypto-visuel.md</p>
+  </section>
+</div>

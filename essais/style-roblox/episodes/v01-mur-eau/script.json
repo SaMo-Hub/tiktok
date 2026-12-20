@@ -1,0 +1,199 @@
+{
+ "titre": "Le mur d'eau — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "nina": {
+   "voix": "nina",
+   "niveau_db": 0
+  }
+ },
+ "affichage": {
+  "mille cinq cent vingt-six": "1526",
+  "seize heures": "16 h",
+  "Douze ans": "12 ans"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, une moitié vit sous l'eau. L'autre, dans le sable.",
+   0.2
+  ],
+  [
+   "narr",
+   "Entre les deux, un mur d'eau. Plus haut que les nuages. Et une seule règle : ne jamais le toucher.",
+   0.3
+  ],
+  [
+   "narr",
+   "Sinon, l'océan entier s'écroule sur nous. C'est ce que dit papi.",
+   0.3
+  ],
+  [
+   "narr",
+   "Côté sable, il ne pleut jamais. On se lave avec du sable. On est propres, mais on gratte.",
+   0.3
+  ],
+  [
+   "narr",
+   "Côté eau, ils respirent l'eau. Pour eux, l'air, c'est la noyade. Ils ont peur du vent.",
+   0.3
+  ],
+  [
+   "narr",
+   "Leurs pompiers n'ont jamais vu de feu. Ils s'entraînent sur des homards.",
+   0.4
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Côté sable. Douze ans. Et le jour de la rentrée, je l'ai vue.",
+   0.3
+  ],
+  [
+   "narr",
+   "De l'autre côté du mur. Une fille. Les cheveux qui flottaient comme des algues. Elle me regardait.",
+   0.4
+  ],
+  [
+   "narr",
+   "À travers le mur, on ne s'entend pas. Alors j'écrivais dans le sable. Elle répondait avec des bulles. Nina.",
+   0.4
+  ],
+  [
+   "narr",
+   "Une semaine plus tard, elle m'a fait signe de la suivre. Tout au bout de la ville, derrière les vieux rochers.",
+   0.3
+  ],
+  [
+   "narr",
+   "Là, le mur est plus fin. Et on s'entend.",
+   0.5
+  ],
+  [
+   "nina",
+   "Tu m'entends ?",
+   0.5
+  ],
+  [
+   "narr",
+   "Sa voix faisait des bulles.",
+   0.4
+  ],
+  [
+   "narr",
+   "Depuis, on se retrouve là tous les jours, à seize heures.",
+   0.3
+  ],
+  [
+   "nina",
+   "C'est quoi, le soleil ?",
+   0.3
+  ],
+  [
+   "narr",
+   "Imagine un bain chaud… mais dans le ciel.",
+   0.3
+  ],
+  [
+   "narr",
+   "Elle a ri. Des bulles partout.",
+   0.5
+  ],
+  [
+   "nina",
+   "Et toi… tu as la main chaude ?",
+   0.5
+  ],
+  [
+   "narr",
+   "Je ne savais pas. Personne ne m'avait jamais tenu la main.",
+   0.5
+  ],
+  [
+   "narr",
+   "Sur le rocher, juste entre nous, il y a un cœur gravé. Deux initiales. Et une date : mille cinq cent vingt-six.",
+   0.3
+  ],
+  [
+   "narr",
+   "Quelqu'un s'est déjà parlé ici. Avant nous.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mais quelqu'un nous avait vus. Le maire.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le lendemain, il y avait des barrières devant les rochers. Et une affiche : « Demain matin, on bouche le passage. Pour toujours. »",
+   0.4
+  ],
+  [
+   "narr",
+   "De l'autre côté, la mère de Nina l'a tirée par le bras. Elle n'avait pas l'air fâchée. Elle avait l'air terrifiée.",
+   0.4
+  ],
+  [
+   "nina",
+   "Ce soir. Minuit.",
+   0.5
+  ],
+  [
+   "narr",
+   "À minuit, je suis passé sous les barrières. Elle était là.",
+   0.5
+  ],
+  [
+   "nina",
+   "Demain, on ne se verra plus jamais.",
+   0.5
+  ],
+  [
+   "nina",
+   "Mais avant… je veux savoir. Si ta main est chaude.",
+   0.5
+  ],
+  [
+   "narr",
+   "Elle a levé sa main. Tout près du mur. À un centimètre.",
+   0.4
+  ],
+  [
+   "narr",
+   "Papi dit que l'océan va s'écrouler. Le maire dit qu'on ira en prison. Sa mère, elle, avait peur d'autre chose.",
+   0.6
+  ],
+  [
+   "narr",
+   "T'es sûre ? On n'a pas le droit…",
+   0.5
+  ],
+  [
+   "nina",
+   "Je sais. T'as pas envie ?",
+   0.6
+  ],
+  [
+   "narr",
+   "… Si.",
+   0.6
+  ],
+  [
+   "nina",
+   "Alors ensemble. Un…",
+   1.0
+  ],
+  [
+   "narr",
+   "Deux…",
+   1.1
+  ],
+  [
+   "nina",
+   "Trois."
+  ]
+ ],
+ "vitesse_commune": 1.15,
+ "notes": "Dernière ligne : au montage, superposer le « Trois. » de Léo (narr, prise du cache) sur celui de Nina, au même instant."
+}

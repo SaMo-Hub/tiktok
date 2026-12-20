@@ -1,0 +1,128 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, il neige d'un côté de la rivière, c'est l'été de l'autre. Et le pont, on ne le traverse qu'une fois.",
+  "debut": 0.25,
+  "fin": 4.891
+ },
+ {
+  "ligne": 1,
+  "qui": "mere",
+  "texte": "Je suis née de l'autre côté, Léo. Dans la neige.",
+  "debut": 5.471,
+  "fin": 7.625
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "À douze ans, à la rivière étroite, elle a rencontré un garçon de l'été. Il lui lançait des cerises.",
+  "debut": 8.305,
+  "fin": 11.874
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le garçon aux cerises, c'était papa.",
+  "debut": 12.354,
+  "fin": 13.825
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "À dix-huit ans, elle a traversé. Sa mère la retenait par l'écharpe. L'écharpe s'est déchirée. Au soleil, le bout a brûlé.",
+  "debut": 14.505,
+  "fin": 19.569
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Depuis, sa mère accroche sa moitié au pont. Et maman porte la sienne. Même à quarante degrés.",
+  "debut": 20.149,
+  "fin": 24.285
+ },
+ {
+  "ligne": 6,
+  "qui": "mere",
+  "texte": "Je n'ai jamais regretté ton père. Mais je n'ai jamais revu ma mère.",
+  "debut": 24.865,
+  "fin": 27.921
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Je suis rentré avec elle. Je n'ai pas dormi. J'ai regardé le pont toute la nuit.",
+  "debut": 28.701,
+  "fin": 31.981
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Et j'ai compris. On ne traverse le pont qu'une fois. Mais personne n'a jamais dit qu'il n'y avait qu'un seul pont.",
+  "debut": 32.461,
+  "fin": 36.397
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le lendemain, avec Lou, on en a construit un. Des planches, de la ficelle, la porte du garage. Chacun de son côté. On s'est rejoints au milieu.",
+  "debut": 37.077,
+  "fin": 43.056
+ },
+ {
+  "ligne": 10,
+  "qui": "lou",
+  "texte": "Il est un peu moche, ton pont.",
+  "debut": 43.536,
+  "fin": 44.907
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "J'ai traversé. Et je suis revenu. Ça marchait.",
+  "debut": 45.387,
+  "fin": 47.316
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Deux jours plus tard, toute la ville construisait des ponts. Le boulanger, un pont en baguettes. Le maire, un pont payant.",
+  "debut": 47.896,
+  "fin": 52.832
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Pour maman, j'en ai fait un en carton. Elle l'a regardé pendant une heure.",
+  "debut": 53.412,
+  "fin": 56.043
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Puis elle a traversé. De l'autre côté, une vieille dame l'attendait. Avec la moitié d'une écharpe.",
+  "debut": 56.623,
+  "fin": 60.46
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Elles ont noué les deux moitiés. Ça a fait une écharpe un peu courte. Elles s'en fichaient.",
+  "debut": 61.04,
+  "fin": 64.525
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Lou est partie dans la montagne. Mais maintenant, des ponts, il y en a partout. La ville en a mille deux cents.",
+  "debut": 65.205,
+  "fin": 69.651
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Elle garde toujours mes fleurs dans la neige. Elle dit que c'est la plus grande collection de l'hiver. Il en manque une. Je la lui apporte demain. Par mon pont.",
+  "debut": 70.131,
+  "fin": 75.792
+ }
+]

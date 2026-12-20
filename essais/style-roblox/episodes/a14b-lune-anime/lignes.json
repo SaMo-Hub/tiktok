@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "leo",
+  "texte": "Dans cette ville, les soirs de pleine lune, la lune descend regarder par les fenêtres.",
+  "debut": 0.25,
+  "fin": 3.133
+ },
+ {
+  "ligne": 1,
+  "qui": "leo",
+  "texte": "Toc toc. Un œil géant contre ta vitre.",
+  "debut": 3.513,
+  "fin": 5.46
+ },
+ {
+  "ligne": 2,
+  "qui": "leo",
+  "texte": "Alors tout le monde ferme ses volets. À vingt heures pile.",
+  "debut": 6.04,
+  "fin": 8.053
+ },
+ {
+  "ligne": 3,
+  "qui": "leo",
+  "texte": "Le boulanger dort dans son four. Éteint, quand même.",
+  "debut": 8.533,
+  "fin": 10.741
+ },
+ {
+  "ligne": 4,
+  "qui": "leo",
+  "texte": "Le maire dort dans son coffre-fort. Avec ses médailles.",
+  "debut": 11.321,
+  "fin": 13.521
+ },
+ {
+  "ligne": 5,
+  "qui": "leo",
+  "texte": "Les chats rentrent tout seuls. Les pigeons aussi.",
+  "debut": 14.101,
+  "fin": 15.948
+ },
+ {
+  "ligne": 6,
+  "qui": "leo",
+  "texte": "Et la lune regarde. Elle prend des notes. Personne ne sait lesquelles.",
+  "debut": 16.528,
+  "fin": 19.365
+ },
+ {
+  "ligne": 7,
+  "qui": "leo",
+  "texte": "Moi, c'est Léo. Et moi, je ne ferme jamais mes volets.",
+  "debut": 19.945,
+  "fin": 22.444
+ },
+ {
+  "ligne": 8,
+  "qui": "leo",
+  "texte": "Pas par courage. Par flemme.",
+  "debut": 22.824,
+  "fin": 24.247
+ },
+ {
+  "ligne": 9,
+  "qui": "leo",
+  "texte": "Ce soir-là, la lune est descendue. Juste devant ma fenêtre.",
+  "debut": 24.927,
+  "fin": 27.518
+ },
+ {
+  "ligne": 10,
+  "qui": "leo",
+  "texte": "Toc toc. Un œil gros comme un bus.",
+  "debut": 27.998,
+  "fin": 29.778
+ },
+ {
+  "ligne": 11,
+  "qui": "leo",
+  "texte": "Elle ne m'a pas mangé. Elle a regardé sous mon lit. Dans mes tiroirs. Dans mon cartable.",
+  "debut": 30.458,
+  "fin": 34.275
+ },
+ {
+  "ligne": 12,
+  "qui": "leo",
+  "texte": "Elle cherchait quelque chose.",
+  "debut": 34.755,
+  "fin": 35.651
+ },
+ {
+  "ligne": 13,
+  "qui": "leo",
+  "texte": "Elle m'a montré un dessin. Une télécommande grise, avec un gros bouton rouge.",
+  "debut": 36.231,
+  "fin": 39.185
+ },
+ {
+  "ligne": 14,
+  "qui": "leo",
+  "texte": "Elle l'avait perdue en mille neuf cent soixante-neuf, le jour où des gens étaient venus la visiter.",
+  "debut": 39.665,
+  "fin": 42.484
+ },
+ {
+  "ligne": 15,
+  "qui": "leo",
+  "texte": "Sans elle, impossible de s'éteindre. Elle n'a pas dormi depuis cinquante ans.",
+  "debut": 42.964,
+  "fin": 45.801
+ },
+ {
+  "ligne": 16,
+  "qui": "leo",
+  "texte": "Alors, depuis, elle fouille toutes les fenêtres.",
+  "debut": 46.381,
+  "fin": 48.23
+ },
+ {
+  "ligne": 17,
+  "qui": "leo",
+  "texte": "J'ai cherché avec elle. Le grenier. La cave. Le garage.",
+  "debut": 48.71,
+  "fin": 51.942
+ },
+ {
+  "ligne": 18,
+  "qui": "leo",
+  "texte": "Rien.",
+  "debut": 52.522,
+  "fin": 52.874
+ },
+ {
+  "ligne": 19,
+  "qui": "leo",
+  "texte": "Elle a soupiré. Toutes les marées de la planète ont bougé.",
+  "debut": 53.554,
+  "fin": 55.619
+ },
+ {
+  "ligne": 20,
+  "qui": "leo",
+  "texte": "Et puis papi est descendu en pyjama. Il a allumé la télé.",
+  "debut": 56.199,
+  "fin": 58.589
+ },
+ {
+  "ligne": 21,
+  "qui": "leo",
+  "texte": "Avec une télécommande grise. Un gros bouton rouge.",
+  "debut": 59.069,
+  "fin": 61.22
+ },
+ {
+  "ligne": 22,
+  "qui": "papi",
+  "texte": "Elle marche super bien, celle-là.",
+  "debut": 61.6,
+  "fin": 63.454
+ },
+ {
+  "ligne": 23,
+  "qui": "leo",
+  "texte": "Toc toc.",
+  "debut": 64.134,
+  "fin": 64.718
+ },
+ {
+  "ligne": 24,
+  "qui": "leo",
+  "texte": "Papi l'avait. Depuis mille neuf cent soixante-neuf.",
+  "debut": 65.398,
+  "fin": 67.44
+ }
+]

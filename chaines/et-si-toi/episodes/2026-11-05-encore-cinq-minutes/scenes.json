@@ -1,0 +1,131 @@
+{
+  "slug": "2026-11-05-encore-cinq-minutes",
+  "title": "Et si chaque « encore cinq minutes » au réveil durait une heure ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Trois fois « encore cinq minutes »…",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et tu te réveilles mardi.",
+      "pause": 0.4
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : chaque « encore cinq minutes » dure une heure.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Cinq minutes pour toi. Une heure pour le reste du monde.",
+      "pause": 0.35
+    },
+    {
+      "id": "s03",
+      "shot": "reunion",
+      "text": "Au début, c'est génial. Réunion interminable ? Tu mets un réveil, tu appuies une fois…",
+      "pause": 0.25
+    },
+    {
+      "id": "s03b",
+      "shot": "reunion",
+      "text": "Tu rouvres les yeux : la réunion est finie, tout le monde est parti. Et tu as une peau de bébé.",
+      "pause": 0.35
+    },
+    {
+      "id": "s04",
+      "shot": "main",
+      "text": "Le problème, c'est le matin. À moitié endormi, ta main appuie toute seule.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Réveil numéro un : ton premier rendez-vous.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05",
+      "shot": "date",
+      "text": "Un seul appui. Une heure de retard.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05b",
+      "shot": "date",
+      "text": "Elle est déjà assise… avec Léo. Il a pris ta chaise, ton dessert, et son numéro.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Réveil numéro deux : ton permis de conduire.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06",
+      "shot": "permis",
+      "text": "Trois appuis. Tu arrives en courant : l'examinateur est déjà reparti.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06b",
+      "shot": "permis",
+      "text": "Prochaine date : dans huit mois. Huit mois de bus.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Réveil numéro trois : ton premier jour dans ton nouveau travail.",
+      "pause": 0.25
+    },
+    {
+      "id": "s07",
+      "shot": "lundi",
+      "text": "Cette fois, tu mets cinq réveils. Tu appuies trois fois. Enfin… tu crois.",
+      "pause": 0.15
+    },
+    {
+      "id": "s07b",
+      "shot": "lundi",
+      "text": "Ton réveil, lui, a compté vingt-sept appuis.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08",
+      "shot": "course",
+      "text": "Mardi, dix heures. Tu cours au bureau, en pyjama.",
+      "pause": 0.15
+    },
+    {
+      "id": "s08b",
+      "shot": "course",
+      "text": "Devant la porte, ton nouveau patron arrive en même temps que toi.",
+      "pause": 0.3
+    },
+    {
+      "id": "s09",
+      "shot": "fin",
+      "text": "En pyjama, lui aussi. La trace de l'oreiller sur la joue.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09b",
+      "shot": "boucle",
+      "text": "Lui aussi, il a appuyé trois fois.",
+      "pause": 0.6
+    }
+  ]
+}

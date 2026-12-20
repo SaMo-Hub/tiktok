@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tes pensées s'affichaient en sous-titres au-dessus de ta tête ?",
+  "texte_tiktok": "Et si tes pensées s'affichaient en sous-titres au-dessus de ta tête ? Repas de famille, entretien d'embauche, ton crush : tout le monde lit ce que tu penses vraiment 😳 Tu tiendrais combien de temps, toi ?\n\n#etsitoi #etsi #superpouvoir #pensées #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (répliques : fr-FR-RemyMultilingualNeural)",
+  "duree_s": 63.0,
+  "couverture": {
+    "image_s": 1.5,
+    "texte": "TES PENSÉES EN SOUS-TITRES"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aeb18ae108e302037fcfdab",
+    "prevue": "2026-11-06T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-04-pensees-en-sous-titres",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793792171/tiktok/et-si-toi/2026-11-04-pensees-en-sous-titres.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-06T06:31:57.194Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7704942057709686048"
+  },
+  "pret_a_publier": true
+}

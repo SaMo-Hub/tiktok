@@ -1,0 +1,234 @@
+[
+{
+"debut": 0.126,
+"fin": 0.719,
+"texte": "DANS CETTE VILLE,",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 1.133,
+"fin": 1.708,
+"texte": "QUAND TU MENS,",
+"cle": "MENS,",
+"couleur": "#ff3b30",
+"seul": false
+},
+{
+"debut": 1.816,
+"fin": 2.553,
+"texte": "TA TÊTE DEVIENT",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 2.607,
+"fin": 2.877,
+"texte": "ROUGE.",
+"cle": "ROUGE.",
+"couleur": "#ff3b30",
+"seul": true
+},
+{
+"debut": 3.14,
+"fin": 3.642,
+"texte": "UNE SECONDE.",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 4.126,
+"fin": 4.502,
+"texte": "PAS PLUS.",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 4.855,
+"fin": 5.449,
+"texte": "LE BOULANGER ?",
+"cle": "BOULANGER",
+"couleur": "#ffd32a",
+"seul": false
+},
+{
+"debut": 6.061,
+"fin": 6.763,
+"texte": "JAMAIS ROUGE.",
+"cle": "JAMAIS",
+"couleur": "#4cd964",
+"seul": false
+},
+{
+"debut": 7.028,
+"fin": 7.441,
+"texte": "LE MAIRE ?",
+"cle": "MAIRE",
+"couleur": "#4fc3ff",
+"seul": false
+},
+{
+"debut": 7.998,
+"fin": 8.538,
+"texte": "ROUGE À CHAQUE",
+"cle": "ROUGE",
+"couleur": "#ff3b30",
+"seul": false
+},
+{
+"debut": 8.556,
+"fin": 8.952,
+"texte": "DISCOURS.",
+"cle": null,
+"couleur": null,
+"seul": true
+},
+{
+"debut": 9.235,
+"fin": 10.269,
+"texte": "MOI, C'EST LÉO.",
+"cle": "LÉO.",
+"couleur": "#ffd32a",
+"seul": false
+},
+{
+"debut": 10.57,
+"fin": 11.128,
+"texte": "JE N'AI JAMAIS",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 11.146,
+"fin": 11.416,
+"texte": "MENTI.",
+"cle": "MENTI.",
+"couleur": "#ffd32a",
+"seul": true
+},
+{
+"debut": 11.752,
+"fin": 12.041,
+"texte": "LUNDI,",
+"cle": null,
+"couleur": null,
+"seul": true
+},
+{
+"debut": 12.457,
+"fin": 13.233,
+"texte": "INÈS M'A DEMANDÉ :",
+"cle": "INÈS",
+"couleur": "#ff7ad9",
+"seul": false
+},
+{
+"debut": 13.498,
+"fin": 13.936,
+"texte": "« TU M'AIMES BIEN ? »",
+"cle": "M'AIMES",
+"couleur": "#ff7ad9",
+"seul": false
+},
+{
+"debut": 14.22,
+"fin": 14.644,
+"texte": "J'AI DIT NON.",
+"cle": "NON.",
+"couleur": "#ffd32a",
+"seul": false
+},
+{
+"debut": 14.891,
+"fin": 15.432,
+"texte": "ET MA TÊTE",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 15.685,
+"fin": 16.1,
+"texte": "EST DEVENUE",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 16.154,
+"fin": 16.461,
+"texte": "ROUGE.",
+"cle": "ROUGE.",
+"couleur": "#ff3b30",
+"seul": true
+},
+{
+"debut": 16.69,
+"fin": 17.269,
+"texte": "TOUTE LA CLASSE",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 17.305,
+"fin": 17.468,
+"texte": "A VU.",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 18.205,
+"fin": 19.044,
+"texte": "INÈS M'A REGARDÉ.",
+"cle": "INÈS",
+"couleur": "#ff7ad9",
+"seul": false
+},
+{
+"debut": 19.326,
+"fin": 19.793,
+"texte": "ELLE A DIT :",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 20.332,
+"fin": 20.869,
+"texte": "« MOI NON PLUS. »",
+"cle": "PLUS.",
+"couleur": "#ff7ad9",
+"seul": false
+},
+{
+"debut": 21.134,
+"fin": 21.641,
+"texte": "ET SA TÊTE",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 21.66,
+"fin": 22.076,
+"texte": "EST DEVENUE",
+"cle": null,
+"couleur": null,
+"seul": false
+},
+{
+"debut": 22.148,
+"fin": 22.438,
+"texte": "ROUGE.",
+"cle": "ROUGE.",
+"couleur": "#ff3b30",
+"seul": true
+}
+]

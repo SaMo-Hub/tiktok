@@ -1,0 +1,38 @@
+{
+  "titre": "Pourquoi les rails parfaits ne marchent pas",
+  "legende": "Des rails collés bout à bout, sans le moindre espace… et la voie se tord en plein été 🚆☀️ Le tac-tac des vieux trains, c'était la solution. Celle d'aujourd'hui est bien plus étrange : on étire les rails avant de les fixer. Tu avais remarqué que les trains ne font presque plus tac-tac ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#train",
+    "#ingenierie",
+    "#physique",
+    "#sncf",
+    "#anecdote"
+  ],
+  "duree_s": 66.0,
+  "couverture": {
+    "image_s": 1.5,
+    "texte": "CETTE VOIE VA SE TORDRE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Network Rail (« Buckled rail », rails peints en blanc) ; NTSB, rapport RAR-03/02 (déraillement de l'Auto Train, Crescent City, Floride, 18 avril 2002) ; Wikipédia (en) « Rail stressing » ; techno-science.net « Long rail soudé ». Les « plans A, B, C » sont une mise en récit ; personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6aedb8f2e68314120e80a111",
+    "prevue": "2026-11-07T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-06-rails-parfaits",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793964270/tiktok/fou-mais-vrai/2026-11-06-rails-parfaits.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-07T18:04:37.564Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7705491521889471776"
+  }
+}

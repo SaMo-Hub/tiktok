@@ -1,0 +1,26 @@
+{
+  "titre": "Le cadeau vide — partie 1",
+  "serie": "Le cadeau vide",
+  "source": "essais/style-roblox/out/t4/cv1/cadeau-vide-p1-v6.mp4",
+  "pret_a_publier": true,
+  "note": "Avancé le 20/12/2026 à la demande de Sacha : programmé dans Buffer le dim. 20/12 à 14 h (mode rappel), via la Régie. Le nom du dossier garde l'ancienne date.",
+  "publier_avant": "2026-12-25",
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 0.5
+  },
+  "texte_tiktok": "Le soir de Noël, mon cadeau était vide… Partie 1 🎁\nQuel ruban tu aurais eu ? 🟢🔵🟡\n#anime #animation #roblox #noel #pouvoirs #histoire #fyp #pourtoi",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6b272cc6cdca2b4c2a4f2775",
+    "prevue": "2026-12-20T14:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-22-cadeau-vide-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797729476/tiktok/anime-cube/2026-12-22-cadeau-vide-p1.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-20T12:05:45.369Z",
+    "lien": null
+  }
+}

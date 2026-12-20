@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque « encore cinq minutes » au réveil durait une heure ?",
+  "texte_tiktok": "Et si chaque « encore cinq minutes » au réveil durait une heure ? Cinq minutes pour toi, une heure pour le reste du monde : ton rendez-vous, ton permis, ton premier jour de boulot… 😴⏰ Tu appuies combien de fois le matin, toi ?\n\n#etsitoi #etsi #superpouvoir #reveil #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 %",
+  "duree_s": 64.1,
+  "couverture": {
+    "image_s": 2.9,
+    "texte": "5 MIN = 1 HEURE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aec1d2b7877e0eab27a5dfa",
+    "prevue": "2026-11-06T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-05-encore-cinq-minutes",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793858856/tiktok/et-si-toi/2026-11-05-encore-cinq-minutes.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-06T18:05:22.862Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7705120703468686624"
+  },
+  "pret_a_publier": true
+}

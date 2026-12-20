@@ -1,0 +1,1304 @@
+[
+ {
+  "text": "Pour",
+  "start": 0.04,
+  "end": 0.16,
+  "line": 0
+ },
+ {
+  "text": "trouver",
+  "start": 0.22,
+  "end": 0.52,
+  "line": 0
+ },
+ {
+  "text": "des",
+  "start": 0.54,
+  "end": 0.64,
+  "line": 0
+ },
+ {
+  "text": "diamants,",
+  "start": 0.64,
+  "end": 1.0,
+  "line": 0
+ },
+ {
+  "text": "ces",
+  "start": 1.12,
+  "end": 1.26,
+  "line": 0
+ },
+ {
+  "text": "deux",
+  "start": 1.3,
+  "end": 1.42,
+  "line": 0
+ },
+ {
+  "text": "cousins",
+  "start": 1.44,
+  "end": 1.781,
+  "line": 0
+ },
+ {
+  "text": "les",
+  "start": 1.801,
+  "end": 1.901,
+  "line": 0
+ },
+ {
+  "text": "ont",
+  "start": 1.941,
+  "end": 2.041,
+  "line": 0
+ },
+ {
+  "text": "d'abord",
+  "start": 2.041,
+  "end": 2.341,
+  "line": 0
+ },
+ {
+  "text": "enterrés.",
+  "start": 2.361,
+  "end": 2.741,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.961,
+  "end": 3.081,
+  "line": 1
+ },
+ {
+  "text": "les",
+  "start": 3.181,
+  "end": 3.281,
+  "line": 1
+ },
+ {
+  "text": "plus",
+  "start": 3.321,
+  "end": 3.501,
+  "line": 1
+ },
+ {
+  "text": "grands",
+  "start": 3.541,
+  "end": 3.901,
+  "line": 1
+ },
+ {
+  "text": "experts",
+  "start": 3.921,
+  "end": 4.341,
+  "line": 1
+ },
+ {
+  "text": "d'Amérique",
+  "start": 4.341,
+  "end": 4.841,
+  "line": 1
+ },
+ {
+  "text": "se",
+  "start": 4.982,
+  "end": 5.062,
+  "line": 1
+ },
+ {
+  "text": "sont",
+  "start": 5.142,
+  "end": 5.302,
+  "line": 1
+ },
+ {
+  "text": "fait",
+  "start": 5.342,
+  "end": 5.502,
+  "line": 1
+ },
+ {
+  "text": "avoir.",
+  "start": 5.582,
+  "end": 5.982,
+  "line": 1
+ },
+ {
+  "text": "San",
+  "start": 6.202,
+  "end": 6.342,
+  "line": 2
+ },
+ {
+  "text": "Francisco,",
+  "start": 6.382,
+  "end": 6.922,
+  "line": 2
+ },
+ {
+  "text": "1872 :",
+  "start": 7.042,
+  "end": 8.223,
+  "line": 2
+ },
+ {
+  "text": "Philip",
+  "start": 8.343,
+  "end": 8.623,
+  "line": 2
+ },
+ {
+  "text": "Arnold",
+  "start": 8.703,
+  "end": 9.083,
+  "line": 2
+ },
+ {
+  "text": "et",
+  "start": 9.103,
+  "end": 9.163,
+  "line": 2
+ },
+ {
+  "text": "John",
+  "start": 9.223,
+  "end": 9.403,
+  "line": 2
+ },
+ {
+  "text": "Slack",
+  "start": 9.503,
+  "end": 9.763,
+  "line": 2
+ },
+ {
+  "text": "montrent",
+  "start": 9.903,
+  "end": 10.223,
+  "line": 2
+ },
+ {
+  "text": "un",
+  "start": 10.263,
+  "end": 10.343,
+  "line": 2
+ },
+ {
+  "text": "sac",
+  "start": 10.383,
+  "end": 10.543,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 10.603,
+  "end": 10.663,
+  "line": 2
+ },
+ {
+  "text": "pierres",
+  "start": 10.703,
+  "end": 11.003,
+  "line": 2
+ },
+ {
+  "text": "à",
+  "start": 11.003,
+  "end": 11.044,
+  "line": 2
+ },
+ {
+  "text": "des",
+  "start": 11.064,
+  "end": 11.164,
+  "line": 2
+ },
+ {
+  "text": "banquiers.",
+  "start": 11.164,
+  "end": 11.524,
+  "line": 2
+ },
+ {
+  "text": "Des",
+  "start": 11.744,
+  "end": 11.864,
+  "line": 3
+ },
+ {
+  "text": "diamants,",
+  "start": 11.884,
+  "end": 12.304,
+  "line": 3
+ },
+ {
+  "text": "trouvés,",
+  "start": 12.424,
+  "end": 12.804,
+  "line": 3
+ },
+ {
+  "text": "disent-ils,",
+  "start": 12.924,
+  "end": 13.424,
+  "line": 3
+ },
+ {
+  "text": "dans",
+  "start": 13.544,
+  "end": 13.745,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 13.805,
+  "end": 13.885,
+  "line": 3
+ },
+ {
+  "text": "désert",
+  "start": 13.925,
+  "end": 14.305,
+  "line": 3
+ },
+ {
+  "text": "secret.",
+  "start": 14.365,
+  "end": 14.745,
+  "line": 3
+ },
+ {
+  "text": "Mais",
+  "start": 14.965,
+  "end": 15.105,
+  "line": 4
+ },
+ {
+  "text": "en",
+  "start": 15.145,
+  "end": 15.205,
+  "line": 4
+ },
+ {
+  "text": "vrai,",
+  "start": 15.265,
+  "end": 15.485,
+  "line": 4
+ },
+ {
+  "text": "ils",
+  "start": 15.605,
+  "end": 15.705,
+  "line": 4
+ },
+ {
+  "text": "les",
+  "start": 15.725,
+  "end": 15.865,
+  "line": 4
+ },
+ {
+  "text": "ont",
+  "start": 15.905,
+  "end": 16.005,
+  "line": 4
+ },
+ {
+  "text": "achetés",
+  "start": 16.025,
+  "end": 16.325,
+  "line": 4
+ },
+ {
+  "text": "en",
+  "start": 16.345,
+  "end": 16.425,
+  "line": 4
+ },
+ {
+  "text": "Angleterre,",
+  "start": 16.465,
+  "end": 17.066,
+  "line": 4
+ },
+ {
+  "text": "pour",
+  "start": 17.126,
+  "end": 17.286,
+  "line": 4
+ },
+ {
+  "text": "vingt",
+  "start": 17.386,
+  "end": 17.546,
+  "line": 4
+ },
+ {
+  "text": "mille",
+  "start": 17.566,
+  "end": 17.706,
+  "line": 4
+ },
+ {
+  "text": "dollars.",
+  "start": 17.746,
+  "end": 18.166,
+  "line": 4
+ },
+ {
+  "text": "Le",
+  "start": 18.386,
+  "end": 18.466,
+  "line": 5
+ },
+ {
+  "text": "bijoutier",
+  "start": 18.586,
+  "end": 19.066,
+  "line": 5
+ },
+ {
+  "text": "Tiffany",
+  "start": 19.106,
+  "end": 19.526,
+  "line": 5
+ },
+ {
+  "text": "examine",
+  "start": 19.726,
+  "end": 20.167,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 20.207,
+  "end": 20.287,
+  "line": 5
+ },
+ {
+  "text": "échantillon :",
+  "start": 20.327,
+  "end": 20.887,
+  "line": 5
+ },
+ {
+  "text": "cent",
+  "start": 21.007,
+  "end": 21.187,
+  "line": 5
+ },
+ {
+  "text": "cinquante",
+  "start": 21.267,
+  "end": 21.647,
+  "line": 5
+ },
+ {
+  "text": "mille",
+  "start": 21.707,
+  "end": 21.847,
+  "line": 5
+ },
+ {
+  "text": "dollars.",
+  "start": 21.887,
+  "end": 22.287,
+  "line": 5
+ },
+ {
+  "text": "Donc",
+  "start": 22.507,
+  "end": 22.687,
+  "line": 6
+ },
+ {
+  "text": "les",
+  "start": 22.747,
+  "end": 22.847,
+  "line": 6
+ },
+ {
+  "text": "banquiers",
+  "start": 22.847,
+  "end": 23.208,
+  "line": 6
+ },
+ {
+  "text": "envoient",
+  "start": 23.228,
+  "end": 23.548,
+  "line": 6
+ },
+ {
+  "text": "un",
+  "start": 23.548,
+  "end": 23.628,
+  "line": 6
+ },
+ {
+  "text": "ingénieur",
+  "start": 23.668,
+  "end": 24.028,
+  "line": 6
+ },
+ {
+  "text": "sur",
+  "start": 24.088,
+  "end": 24.208,
+  "line": 6
+ },
+ {
+  "text": "place,",
+  "start": 24.248,
+  "end": 24.588,
+  "line": 6
+ },
+ {
+  "text": "sur",
+  "start": 24.708,
+  "end": 24.848,
+  "line": 6
+ },
+ {
+  "text": "un",
+  "start": 24.868,
+  "end": 24.948,
+  "line": 6
+ },
+ {
+  "text": "plateau",
+  "start": 24.948,
+  "end": 25.228,
+  "line": 6
+ },
+ {
+  "text": "perdu",
+  "start": 25.268,
+  "end": 25.508,
+  "line": 6
+ },
+ {
+  "text": "du",
+  "start": 25.588,
+  "end": 25.628,
+  "line": 6
+ },
+ {
+  "text": "Colorado.",
+  "start": 25.668,
+  "end": 26.088,
+  "line": 6
+ },
+ {
+  "text": "Il",
+  "start": 26.308,
+  "end": 26.388,
+  "line": 7
+ },
+ {
+  "text": "creuse,",
+  "start": 26.468,
+  "end": 26.928,
+  "line": 7
+ },
+ {
+  "text": "trouve",
+  "start": 27.048,
+  "end": 27.268,
+  "line": 7
+ },
+ {
+  "text": "des",
+  "start": 27.328,
+  "end": 27.428,
+  "line": 7
+ },
+ {
+  "text": "pierres",
+  "start": 27.448,
+  "end": 27.748,
+  "line": 7
+ },
+ {
+  "text": "partout,",
+  "start": 27.768,
+  "end": 28.168,
+  "line": 7
+ },
+ {
+  "text": "et",
+  "start": 28.288,
+  "end": 28.368,
+  "line": 7
+ },
+ {
+  "text": "écrit :",
+  "start": 28.428,
+  "end": 28.768,
+  "line": 7
+ },
+ {
+  "text": "merveilleusement",
+  "start": 28.888,
+  "end": 29.588,
+  "line": 7
+ },
+ {
+  "text": "riche.",
+  "start": 29.628,
+  "end": 29.928,
+  "line": 7
+ },
+ {
+  "text": "Les",
+  "start": 30.148,
+  "end": 30.248,
+  "line": 8
+ },
+ {
+  "text": "cousins",
+  "start": 30.268,
+  "end": 30.568,
+  "line": 8
+ },
+ {
+  "text": "revendent",
+  "start": 30.608,
+  "end": 30.908,
+  "line": 8
+ },
+ {
+  "text": "leur",
+  "start": 30.908,
+  "end": 31.008,
+  "line": 8
+ },
+ {
+  "text": "part :",
+  "start": 31.068,
+  "end": 31.348,
+  "line": 8
+ },
+ {
+  "text": "six",
+  "start": 31.368,
+  "end": 31.848,
+  "line": 8
+ },
+ {
+  "text": "cent",
+  "start": 31.909,
+  "end": 32.069,
+  "line": 8
+ },
+ {
+  "text": "soixante",
+  "start": 32.109,
+  "end": 32.489,
+  "line": 8
+ },
+ {
+  "text": "mille",
+  "start": 32.529,
+  "end": 32.669,
+  "line": 8
+ },
+ {
+  "text": "dollars.",
+  "start": 32.709,
+  "end": 33.109,
+  "line": 8
+ },
+ {
+  "text": "Sauf",
+  "start": 33.329,
+  "end": 33.529,
+  "line": 9
+ },
+ {
+  "text": "qu'un",
+  "start": 33.629,
+  "end": 33.789,
+  "line": 9
+ },
+ {
+  "text": "géologue,",
+  "start": 33.829,
+  "end": 34.369,
+  "line": 9
+ },
+ {
+  "text": "Clarence",
+  "start": 34.489,
+  "end": 34.929,
+  "line": 9
+ },
+ {
+  "text": "King,",
+  "start": 34.99,
+  "end": 35.25,
+  "line": 9
+ },
+ {
+  "text": "va",
+  "start": 35.37,
+  "end": 35.45,
+  "line": 9
+ },
+ {
+  "text": "creuser",
+  "start": 35.53,
+  "end": 35.97,
+  "line": 9
+ },
+ {
+  "text": "à",
+  "start": 36.01,
+  "end": 36.03,
+  "line": 9
+ },
+ {
+  "text": "son",
+  "start": 36.09,
+  "end": 36.21,
+  "line": 9
+ },
+ {
+  "text": "tour.",
+  "start": 36.27,
+  "end": 36.53,
+  "line": 9
+ },
+ {
+  "text": "Bonne",
+  "start": 36.75,
+  "end": 36.95,
+  "line": 10
+ },
+ {
+  "text": "nouvelle :",
+  "start": 36.99,
+  "end": 37.37,
+  "line": 10
+ },
+ {
+  "text": "il",
+  "start": 37.49,
+  "end": 37.57,
+  "line": 10
+ },
+ {
+  "text": "trouve",
+  "start": 37.651,
+  "end": 37.891,
+  "line": 10
+ },
+ {
+  "text": "des",
+  "start": 37.951,
+  "end": 38.031,
+  "line": 10
+ },
+ {
+  "text": "diamants.",
+  "start": 38.051,
+  "end": 38.471,
+  "line": 10
+ },
+ {
+  "text": "Mauvaise",
+  "start": 38.651,
+  "end": 39.091,
+  "line": 10
+ },
+ {
+  "text": "nouvelle :",
+  "start": 39.131,
+  "end": 39.551,
+  "line": 10
+ },
+ {
+  "text": "il",
+  "start": 39.671,
+  "end": 39.751,
+  "line": 10
+ },
+ {
+  "text": "trouve",
+  "start": 39.811,
+  "end": 40.011,
+  "line": 10
+ },
+ {
+  "text": "aussi",
+  "start": 40.071,
+  "end": 40.271,
+  "line": 10
+ },
+ {
+  "text": "des",
+  "start": 40.331,
+  "end": 40.451,
+  "line": 10
+ },
+ {
+  "text": "rubis",
+  "start": 40.471,
+  "end": 40.852,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 40.872,
+  "end": 40.932,
+  "line": 10
+ },
+ {
+  "text": "des",
+  "start": 40.952,
+  "end": 41.072,
+  "line": 10
+ },
+ {
+  "text": "émeraudes,",
+  "start": 41.132,
+  "end": 41.592,
+  "line": 10
+ },
+ {
+  "text": "au",
+  "start": 41.712,
+  "end": 41.772,
+  "line": 10
+ },
+ {
+  "text": "même",
+  "start": 41.832,
+  "end": 42.012,
+  "line": 10
+ },
+ {
+  "text": "endroit.",
+  "start": 42.052,
+  "end": 42.372,
+  "line": 10
+ },
+ {
+  "text": "En",
+  "start": 42.592,
+  "end": 42.652,
+  "line": 11
+ },
+ {
+  "text": "fait,",
+  "start": 42.712,
+  "end": 42.952,
+  "line": 11
+ },
+ {
+  "text": "ces",
+  "start": 43.072,
+  "end": 43.212,
+  "line": 11
+ },
+ {
+  "text": "pierres",
+  "start": 43.232,
+  "end": 43.513,
+  "line": 11
+ },
+ {
+  "text": "ne",
+  "start": 43.533,
+  "end": 43.593,
+  "line": 11
+ },
+ {
+  "text": "naissent",
+  "start": 43.633,
+  "end": 43.893,
+  "line": 11
+ },
+ {
+  "text": "jamais",
+  "start": 43.913,
+  "end": 44.173,
+  "line": 11
+ },
+ {
+  "text": "ensemble",
+  "start": 44.213,
+  "end": 44.613,
+  "line": 11
+ },
+ {
+  "text": "dans",
+  "start": 44.653,
+  "end": 44.773,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 44.793,
+  "end": 44.853,
+  "line": 11
+ },
+ {
+  "text": "nature.",
+  "start": 44.893,
+  "end": 45.313,
+  "line": 11
+ },
+ {
+  "text": "C'est",
+  "start": 45.533,
+  "end": 45.713,
+  "line": 12
+ },
+ {
+  "text": "comme",
+  "start": 45.773,
+  "end": 45.993,
+  "line": 12
+ },
+ {
+  "text": "trouver",
+  "start": 46.033,
+  "end": 46.333,
+  "line": 12
+ },
+ {
+  "text": "des",
+  "start": 46.353,
+  "end": 46.533,
+  "line": 12
+ },
+ {
+  "text": "œufs",
+  "start": 46.613,
+  "end": 46.754,
+  "line": 12
+ },
+ {
+  "text": "en",
+  "start": 46.754,
+  "end": 46.814,
+  "line": 12
+ },
+ {
+  "text": "chocolat",
+  "start": 46.874,
+  "end": 47.254,
+  "line": 12
+ },
+ {
+  "text": "dans",
+  "start": 47.274,
+  "end": 47.394,
+  "line": 12
+ },
+ {
+  "text": "ton",
+  "start": 47.414,
+  "end": 47.514,
+  "line": 12
+ },
+ {
+  "text": "jardin :",
+  "start": 47.554,
+  "end": 47.854,
+  "line": 12
+ },
+ {
+  "text": "quelqu'un",
+  "start": 47.974,
+  "end": 48.314,
+  "line": 12
+ },
+ {
+  "text": "les",
+  "start": 48.354,
+  "end": 48.454,
+  "line": 12
+ },
+ {
+  "text": "a",
+  "start": 48.494,
+  "end": 48.534,
+  "line": 12
+ },
+ {
+  "text": "cachés.",
+  "start": 48.594,
+  "end": 48.954,
+  "line": 12
+ },
+ {
+  "text": "Plus",
+  "start": 49.174,
+  "end": 49.314,
+  "line": 13
+ },
+ {
+  "text": "profond,",
+  "start": 49.334,
+  "end": 49.754,
+  "line": 13
+ },
+ {
+  "text": "il",
+  "start": 49.874,
+  "end": 49.934,
+  "line": 13
+ },
+ {
+  "text": "n'y",
+  "start": 49.974,
+  "end": 50.054,
+  "line": 13
+ },
+ {
+  "text": "a",
+  "start": 50.094,
+  "end": 50.114,
+  "line": 13
+ },
+ {
+  "text": "rien :",
+  "start": 50.214,
+  "end": 50.454,
+  "line": 13
+ },
+ {
+  "text": "les",
+  "start": 50.574,
+  "end": 50.694,
+  "line": 13
+ },
+ {
+  "text": "pierres",
+  "start": 50.734,
+  "end": 51.074,
+  "line": 13
+ },
+ {
+  "text": "sont",
+  "start": 51.114,
+  "end": 51.254,
+  "line": 13
+ },
+ {
+  "text": "seulement",
+  "start": 51.314,
+  "end": 51.634,
+  "line": 13
+ },
+ {
+  "text": "dans",
+  "start": 51.654,
+  "end": 51.754,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 51.774,
+  "end": 51.834,
+  "line": 13
+ },
+ {
+  "text": "terre",
+  "start": 51.934,
+  "end": 52.195,
+  "line": 13
+ },
+ {
+  "text": "déjà",
+  "start": 52.235,
+  "end": 52.435,
+  "line": 13
+ },
+ {
+  "text": "retournée.",
+  "start": 52.495,
+  "end": 52.915,
+  "line": 13
+ },
+ {
+  "text": "Et",
+  "start": 53.135,
+  "end": 53.195,
+  "line": 14
+ },
+ {
+  "text": "certaines",
+  "start": 53.255,
+  "end": 53.655,
+  "line": 14
+ },
+ {
+  "text": "portent",
+  "start": 53.695,
+  "end": 54.055,
+  "line": 14
+ },
+ {
+  "text": "même",
+  "start": 54.095,
+  "end": 54.255,
+  "line": 14
+ },
+ {
+  "text": "des",
+  "start": 54.295,
+  "end": 54.395,
+  "line": 14
+ },
+ {
+  "text": "traces",
+  "start": 54.415,
+  "end": 54.675,
+  "line": 14
+ },
+ {
+  "text": "d'outil",
+  "start": 54.675,
+  "end": 54.935,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 54.955,
+  "end": 54.995,
+  "line": 14
+ },
+ {
+  "text": "tailleur.",
+  "start": 55.035,
+  "end": 55.436,
+  "line": 14
+ },
+ {
+  "text": "En",
+  "start": 55.656,
+  "end": 55.716,
+  "line": 15
+ },
+ {
+  "text": "novembre,",
+  "start": 55.776,
+  "end": 56.276,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 56.396,
+  "end": 56.476,
+  "line": 15
+ },
+ {
+  "text": "fraude",
+  "start": 56.556,
+  "end": 56.876,
+  "line": 15
+ },
+ {
+  "text": "fait",
+  "start": 56.916,
+  "end": 57.076,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 57.076,
+  "end": 57.136,
+  "line": 15
+ },
+ {
+  "text": "une",
+  "start": 57.316,
+  "end": 57.456,
+  "line": 15
+ },
+ {
+  "text": "des",
+  "start": 57.516,
+  "end": 57.616,
+  "line": 15
+ },
+ {
+  "text": "journaux.",
+  "start": 57.616,
+  "end": 57.976,
+  "line": 15
+ },
+ {
+  "text": "Arnold",
+  "start": 58.196,
+  "end": 58.636,
+  "line": 16
+ },
+ {
+  "text": "rend",
+  "start": 58.716,
+  "end": 58.856,
+  "line": 16
+ },
+ {
+  "text": "cent",
+  "start": 58.856,
+  "end": 58.956,
+  "line": 16
+ },
+ {
+  "text": "cinquante",
+  "start": 59.156,
+  "end": 59.516,
+  "line": 16
+ },
+ {
+  "text": "mille",
+  "start": 59.576,
+  "end": 59.716,
+  "line": 16
+ },
+ {
+  "text": "dollars,",
+  "start": 59.756,
+  "end": 60.196,
+  "line": 16
+ },
+ {
+  "text": "et",
+  "start": 60.316,
+  "end": 60.416,
+  "line": 16
+ },
+ {
+  "text": "garde",
+  "start": 60.456,
+  "end": 60.776,
+  "line": 16
+ },
+ {
+  "text": "tout",
+  "start": 60.876,
+  "end": 60.996,
+  "line": 16
+ },
+ {
+  "text": "le",
+  "start": 61.016,
+  "end": 61.076,
+  "line": 16
+ },
+ {
+  "text": "reste.",
+  "start": 61.136,
+  "end": 61.456,
+  "line": 16
+ },
+ {
+  "text": "Ce",
+  "start": 61.676,
+  "end": 61.756,
+  "line": 17
+ },
+ {
+  "text": "désert",
+  "start": 61.816,
+  "end": 62.196,
+  "line": 17
+ },
+ {
+  "text": "a",
+  "start": 62.236,
+  "end": 62.256,
+  "line": 17
+ },
+ {
+  "text": "bien",
+  "start": 62.316,
+  "end": 62.516,
+  "line": 17
+ },
+ {
+  "text": "rapporté",
+  "start": 62.556,
+  "end": 62.936,
+  "line": 17
+ },
+ {
+  "text": "une",
+  "start": 62.976,
+  "end": 63.096,
+  "line": 17
+ },
+ {
+  "text": "fortune",
+  "start": 63.116,
+  "end": 63.496,
+  "line": 17
+ },
+ {
+  "text": "en",
+  "start": 63.536,
+  "end": 63.596,
+  "line": 17
+ },
+ {
+  "text": "diamants,",
+  "start": 63.616,
+  "end": 63.976,
+  "line": 17
+ },
+ {
+  "text": "mais",
+  "start": 64.096,
+  "end": 64.216,
+  "line": 17
+ },
+ {
+  "text": "seulement",
+  "start": 64.276,
+  "end": 64.596,
+  "line": 17
+ },
+ {
+  "text": "à",
+  "start": 64.637,
+  "end": 64.657,
+  "line": 17
+ },
+ {
+  "text": "ceux",
+  "start": 64.737,
+  "end": 64.877,
+  "line": 17
+ },
+ {
+  "text": "qui",
+  "start": 64.877,
+  "end": 64.957,
+  "line": 17
+ },
+ {
+  "text": "les",
+  "start": 64.997,
+  "end": 65.097,
+  "line": 17
+ },
+ {
+  "text": "avaient",
+  "start": 65.137,
+  "end": 65.317,
+  "line": 17
+ },
+ {
+  "text": "enterrés.",
+  "start": 65.357,
+  "end": 65.677,
+  "line": 17
+ }
+]

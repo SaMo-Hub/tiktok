@@ -1,0 +1,32 @@
+{
+ "titre": "Dans ce monde, à 14 ans, ton reflet sort du miroir pour te protéger.",
+ "serie": "Dans ce monde…",
+ "affichage": {
+  "quatorze ans": "14 ans",
+  "huit ans": "8 ans",
+  "mille neuf cent soixante": "1960"
+ },
+ "lignes": [
+  ["jade", "Dans ce monde, à quatorze ans, ton reflet sort du miroir pour te protéger.", 0.3],
+  ["jade", "Shling ! Et il ne te quitte plus.", 0.5],
+  ["jade", "Le reflet du boulanger pétrit le pain à sa place. Lui, il fait la sieste.", 0.4],
+  ["jade", "Celui du maire répond aux journalistes. Il est beaucoup plus poli.", 0.4],
+  ["jade", "Papi a eu le sien en mille neuf cent soixante. Ils jouent aux cartes. Papi perd toujours.", 0.5],
+  ["jade", "À la récré, les reflets se battent pour défendre leur propriétaire.", 0.5],
+  ["jade", "Moi, c'est Jade. Le jour de mes quatorze ans, je me suis plantée devant le miroir.", 0.4],
+  ["jade", "Rien. Pas de Shling. Juste moi, en pyjama.", 0.6],
+  ["jade", "Le lendemain, tout le collège savait. « La fille sans reflet. »", 0.6],
+  ["jade", "Ma petite sœur, Clémence, avait huit ans. Elle avait peur d'aller à l'école.", 0.4],
+  ["jade", "Des grands lui prenaient son goûter. Tous les jours.", 0.4],
+  ["jade", "Elle ne disait rien. Moi non plus. J'avais assez de mes problèmes.", 0.5],
+  ["jade", "Mais chaque soir, devant le miroir, je pensais : si seulement quelqu'un pouvait la protéger.", 0.6],
+  ["jade", "Un mardi, Clémence est rentrée en souriant. Avec son goûter. Intact.", 0.4],
+  ["clemence", "Il y a une grande fille qui me suit partout. Elle te ressemble.", 0.8],
+  ["jade", "Shling. Mon reflet était bien sorti. Le jour de mes quatorze ans.", 0.5],
+  ["jade", "Mais il n'était pas venu me protéger, moi.", 0.5],
+  ["jade", "Il avait fait ce que je voulais vraiment.", 0.6],
+  ["jade", "Depuis, les grands ne s'approchent plus de Clémence.", 0.4],
+  ["jade", "Mon reflet l'attend devant l'école. Il lui fait aussi ses devoirs.", 0.5],
+  ["jade", "Ça, je n'ai rien demandé."]
+ ]
+}

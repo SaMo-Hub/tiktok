@@ -1,0 +1,16 @@
+[
+ {
+  "ligne": 0,
+  "qui": "come",
+  "texte": "Dépêche-toi, le paysan. On a tous faim.",
+  "debut": 0.25,
+  "fin": 2.195
+ },
+ {
+  "ligne": 1,
+  "qui": "come",
+  "texte": "Même la bougie de ta mère brille plus que toi !",
+  "debut": 2.525,
+  "fin": 4.453
+ }
+]

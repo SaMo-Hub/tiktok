@@ -1,0 +1,167 @@
+{
+  "slug": "2026-11-01-clone-en-un-claquement",
+  "title": "Et si tu pouvais te cloner en un claquement de doigts ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "claquement",
+      "text": "Tu claques des doigts…",
+      "pause": 0.05
+    },
+    {
+      "id": "s01b",
+      "shot": "claquement",
+      "text": "et maintenant, vous êtes deux.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02",
+      "shot": "claquement",
+      "text": "Même tête, même voix, mêmes souvenirs.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "claquement",
+      "text": "Sauf que lui ne se fatigue jamais, et il fait tout ce que tu lui demandes.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03",
+      "shot": "lundi",
+      "text": "Lundi, sept heures. Ton réveil sonne. Clac : c'est ton clone qui part au boulot.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04",
+      "shot": "lundi",
+      "text": "Toi, tu te rendors jusqu'à midi.",
+      "pause": 0.3
+    },
+    {
+      "id": "c1",
+      "shot": "manche1",
+      "text": "Première manche : le boulot.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "bureau",
+      "text": "Ton clone arrive en avance. Il répond à deux cents mails. Il rit même aux blagues du chef.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06",
+      "shot": "augmente",
+      "text": "Toi, je t'augmente !",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s06b",
+      "shot": "pyjama",
+      "text": "Toi, le vrai, tu as passé la journée en pyjama. Un point pour lui.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "manche2",
+      "text": "Deuxième manche : la famille.",
+      "pause": 0.3
+    },
+    {
+      "id": "s07",
+      "shot": "flemme",
+      "text": "Dimanche, déjeuner chez ta mère. Tu as la flemme… Clac.",
+      "pause": 0.2
+    },
+    {
+      "id": "s08",
+      "shot": "dejeuner",
+      "text": "Ton clone apporte des fleurs, finit ses haricots, écoute les histoires de tante Josette et fait la vaisselle.",
+      "pause": 0.15
+    },
+    {
+      "id": "s09",
+      "shot": "mere",
+      "text": "Tu as changé, mon chéri… En mieux !",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s09b",
+      "shot": "mere",
+      "text": "Deux points pour lui.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "manche3",
+      "text": "Dernière manche : ta vie.",
+      "pause": 0.3
+    },
+    {
+      "id": "s10",
+      "shot": "porte",
+      "text": "Un soir, tu rentres chez toi.",
+      "pause": 0.1
+    },
+    {
+      "id": "s10b",
+      "shot": "canape",
+      "text": "Ton clone est sur ton canapé, avec tes amis. Ils rient à ses blagues… tes blagues, mais mieux racontées.",
+      "pause": 0.15
+    },
+    {
+      "id": "s11",
+      "shot": "cri",
+      "text": "Tu cries : « C'est moi, le vrai ! »",
+      "pause": 0.15
+    },
+    {
+      "id": "s11b",
+      "shot": "amie",
+      "text": "Ouais… mais lui, il est plus drôle.",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-VivienneMultilingualNeural",
+        "rate": "+5%"
+      }
+    },
+    {
+      "id": "s12",
+      "shot": "score",
+      "text": "Trois à zéro.",
+      "pause": 0.35
+    },
+    {
+      "id": "s13",
+      "shot": "rate",
+      "text": "Alors tu claques des doigts pour le faire disparaître. Rien ne se passe.",
+      "pause": 0.2
+    },
+    {
+      "id": "s14",
+      "shot": "fin",
+      "text": "Ton clone te regarde. Il sourit. Il lève la main…",
+      "pause": 0.1
+    },
+    {
+      "id": "s14b",
+      "shot": "fin",
+      "text": "et c'est lui qui claque des doigts.",
+      "pause": 0.5
+    }
+  ]
+}

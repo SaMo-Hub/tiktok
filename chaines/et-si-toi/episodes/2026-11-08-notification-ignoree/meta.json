@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque notification ignorée sonnait deux fois plus fort ?",
+  "texte_tiktok": "Et si chaque notification ignorée sonnait deux fois plus fort ? Le groupe famille en sourdine, les applis, et à 3 h du matin tout l'immeuble est réveillé par ton téléphone 📱 Tu as combien de notifications non lues, toi ?\n\n#etsitoi #etsi #superpouvoir #notification #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; réplique de Tata : fr-FR-DeniseNeural -6 %, +6 Hz",
+  "duree_s": 67.7,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "TOUT L'IMMEUBLE RÉVEILLÉ"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af0722051492b796e3b2f75",
+    "prevue": "2026-11-10T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-08-notification-ignoree",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794142750/tiktok/et-si-toi/2026-11-08-notification-ignoree.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-10T06:32:11.007Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7706426453331594528"
+  },
+  "pret_a_publier": true
+}

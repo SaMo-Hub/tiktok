@@ -1,0 +1,1448 @@
+[
+ {
+  "text": "Ton",
+  "start": 0.18,
+  "end": 0.3,
+  "line": 0
+ },
+ {
+  "text": "réveil",
+  "start": 0.34,
+  "end": 0.58,
+  "line": 0
+ },
+ {
+  "text": "était",
+  "start": 0.62,
+  "end": 0.84,
+  "line": 0
+ },
+ {
+  "text": "une",
+  "start": 0.9,
+  "end": 1.02,
+  "line": 0
+ },
+ {
+  "text": "dame",
+  "start": 1.02,
+  "end": 1.2,
+  "line": 0
+ },
+ {
+  "text": "armée",
+  "start": 1.24,
+  "end": 1.44,
+  "line": 0
+ },
+ {
+  "text": "d'une",
+  "start": 1.46,
+  "end": 1.6,
+  "line": 0
+ },
+ {
+  "text": "sarbacane.",
+  "start": 1.62,
+  "end": 2.24,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.46,
+  "end": 2.52,
+  "line": 1
+ },
+ {
+  "text": "son",
+  "start": 2.58,
+  "end": 2.68,
+  "line": 1
+ },
+ {
+  "text": "métier",
+  "start": 2.7,
+  "end": 2.96,
+  "line": 1
+ },
+ {
+  "text": "cachait",
+  "start": 3.0,
+  "end": 3.3,
+  "line": 1
+ },
+ {
+  "text": "une",
+  "start": 3.32,
+  "end": 3.4,
+  "line": 1
+ },
+ {
+  "text": "énigme :",
+  "start": 3.42,
+  "end": 3.72,
+  "line": 1
+ },
+ {
+  "text": "qui",
+  "start": 3.84,
+  "end": 3.94,
+  "line": 1
+ },
+ {
+  "text": "réveille",
+  "start": 4.02,
+  "end": 4.3,
+  "line": 1
+ },
+ {
+  "text": "le",
+  "start": 4.32,
+  "end": 4.36,
+  "line": 1
+ },
+ {
+  "text": "réveilleur ?",
+  "start": 4.4,
+  "end": 4.86,
+  "line": 1
+ },
+ {
+  "text": "Angleterre,",
+  "start": 5.08,
+  "end": 5.68,
+  "line": 2
+ },
+ {
+  "text": "au",
+  "start": 5.8,
+  "end": 5.86,
+  "line": 2
+ },
+ {
+  "text": "temps",
+  "start": 5.9,
+  "end": 6.06,
+  "line": 2
+ },
+ {
+  "text": "des",
+  "start": 6.06,
+  "end": 6.18,
+  "line": 2
+ },
+ {
+  "text": "usines.",
+  "start": 6.24,
+  "end": 6.62,
+  "line": 2
+ },
+ {
+  "text": "L'usine",
+  "start": 6.84,
+  "end": 7.16,
+  "line": 3
+ },
+ {
+  "text": "ouvre",
+  "start": 7.18,
+  "end": 7.32,
+  "line": 3
+ },
+ {
+  "text": "à",
+  "start": 7.34,
+  "end": 7.36,
+  "line": 3
+ },
+ {
+  "text": "l'aube,",
+  "start": 7.4,
+  "end": 7.66,
+  "line": 3
+ },
+ {
+  "text": "et",
+  "start": 7.78,
+  "end": 7.84,
+  "line": 3
+ },
+ {
+  "text": "le",
+  "start": 7.86,
+  "end": 7.92,
+  "line": 3
+ },
+ {
+  "text": "retard",
+  "start": 7.96,
+  "end": 8.26,
+  "line": 3
+ },
+ {
+  "text": "se",
+  "start": 8.3,
+  "end": 8.36,
+  "line": 3
+ },
+ {
+  "text": "paie.",
+  "start": 8.44,
+  "end": 8.62,
+  "line": 3
+ },
+ {
+  "text": "Mais",
+  "start": 8.84,
+  "end": 8.96,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 9.0,
+  "end": 9.08,
+  "line": 4
+ },
+ {
+  "text": "réveil",
+  "start": 9.1,
+  "end": 9.34,
+  "line": 4
+ },
+ {
+  "text": "coûte",
+  "start": 9.38,
+  "end": 9.58,
+  "line": 4
+ },
+ {
+  "text": "cher,",
+  "start": 9.62,
+  "end": 9.86,
+  "line": 4
+ },
+ {
+  "text": "et",
+  "start": 9.98,
+  "end": 10.06,
+  "line": 4
+ },
+ {
+  "text": "il",
+  "start": 10.08,
+  "end": 10.16,
+  "line": 4
+ },
+ {
+  "text": "tombe",
+  "start": 10.22,
+  "end": 10.4,
+  "line": 4
+ },
+ {
+  "text": "en",
+  "start": 10.44,
+  "end": 10.5,
+  "line": 4
+ },
+ {
+  "text": "panne.",
+  "start": 10.52,
+  "end": 10.8,
+  "line": 4
+ },
+ {
+  "text": "Donc",
+  "start": 11.02,
+  "end": 11.26,
+  "line": 5
+ },
+ {
+  "text": "on",
+  "start": 11.28,
+  "end": 11.34,
+  "line": 5
+ },
+ {
+  "text": "paie",
+  "start": 11.38,
+  "end": 11.5,
+  "line": 5
+ },
+ {
+  "text": "quelqu'un",
+  "start": 11.54,
+  "end": 11.88,
+  "line": 5
+ },
+ {
+  "text": "pour",
+  "start": 11.92,
+  "end": 12.04,
+  "line": 5
+ },
+ {
+  "text": "taper",
+  "start": 12.08,
+  "end": 12.36,
+  "line": 5
+ },
+ {
+  "text": "à",
+  "start": 12.4,
+  "end": 12.42,
+  "line": 5
+ },
+ {
+  "text": "ta",
+  "start": 12.461,
+  "end": 12.541,
+  "line": 5
+ },
+ {
+  "text": "fenêtre.",
+  "start": 12.601,
+  "end": 13.001,
+  "line": 5
+ },
+ {
+  "text": "Le",
+  "start": 13.221,
+  "end": 13.281,
+  "line": 6
+ },
+ {
+  "text": "knocker-up.",
+  "start": 13.321,
+  "end": 13.861,
+  "line": 6
+ },
+ {
+  "text": "Quelques",
+  "start": 14.041,
+  "end": 14.361,
+  "line": 6
+ },
+ {
+  "text": "sous",
+  "start": 14.401,
+  "end": 14.541,
+  "line": 6
+ },
+ {
+  "text": "par",
+  "start": 14.561,
+  "end": 14.681,
+  "line": 6
+ },
+ {
+  "text": "semaine.",
+  "start": 14.721,
+  "end": 15.101,
+  "line": 6
+ },
+ {
+  "text": "Son",
+  "start": 15.321,
+  "end": 15.481,
+  "line": 7
+ },
+ {
+  "text": "arme :",
+  "start": 15.541,
+  "end": 15.721,
+  "line": 7
+ },
+ {
+  "text": "une",
+  "start": 15.841,
+  "end": 15.961,
+  "line": 7
+ },
+ {
+  "text": "longue",
+  "start": 15.981,
+  "end": 16.161,
+  "line": 7
+ },
+ {
+  "text": "perche,",
+  "start": 16.201,
+  "end": 16.581,
+  "line": 7
+ },
+ {
+  "text": "avec",
+  "start": 16.701,
+  "end": 16.881,
+  "line": 7
+ },
+ {
+  "text": "du",
+  "start": 16.921,
+  "end": 16.981,
+  "line": 7
+ },
+ {
+  "text": "fil",
+  "start": 17.061,
+  "end": 17.201,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 17.261,
+  "end": 17.321,
+  "line": 7
+ },
+ {
+  "text": "fer",
+  "start": 17.381,
+  "end": 17.541,
+  "line": 7
+ },
+ {
+  "text": "au",
+  "start": 17.581,
+  "end": 17.641,
+  "line": 7
+ },
+ {
+  "text": "bout.",
+  "start": 17.661,
+  "end": 17.821,
+  "line": 7
+ },
+ {
+  "text": "Tic,",
+  "start": 18.041,
+  "end": 18.281,
+  "line": 8
+ },
+ {
+  "text": "tic,",
+  "start": 18.401,
+  "end": 18.621,
+  "line": 8
+ },
+ {
+  "text": "tic,",
+  "start": 18.741,
+  "end": 18.961,
+  "line": 8
+ },
+ {
+  "text": "jusqu'au",
+  "start": 19.081,
+  "end": 19.421,
+  "line": 8
+ },
+ {
+  "text": "premier",
+  "start": 19.441,
+  "end": 19.701,
+  "line": 8
+ },
+ {
+  "text": "étage.",
+  "start": 19.741,
+  "end": 20.142,
+  "line": 8
+ },
+ {
+  "text": "Toi",
+  "start": 20.362,
+  "end": 20.522,
+  "line": 9
+ },
+ {
+  "text": "qui",
+  "start": 20.582,
+  "end": 20.682,
+  "line": 9
+ },
+ {
+  "text": "dis",
+  "start": 20.742,
+  "end": 20.902,
+  "line": 9
+ },
+ {
+  "text": "« encore",
+  "start": 21.142,
+  "end": 21.422,
+  "line": 9
+ },
+ {
+  "text": "cinq",
+  "start": 21.462,
+  "end": 21.602,
+  "line": 9
+ },
+ {
+  "text": "minutes » ?",
+  "start": 21.642,
+  "end": 22.042,
+  "line": 9
+ },
+ {
+  "text": "Certains",
+  "start": 22.222,
+  "end": 22.542,
+  "line": 9
+ },
+ {
+  "text": "ne",
+  "start": 22.562,
+  "end": 22.622,
+  "line": 9
+ },
+ {
+  "text": "partaient",
+  "start": 22.642,
+  "end": 22.962,
+  "line": 9
+ },
+ {
+  "text": "pas",
+  "start": 22.962,
+  "end": 23.102,
+  "line": 9
+ },
+ {
+  "text": "avant",
+  "start": 23.142,
+  "end": 23.302,
+  "line": 9
+ },
+ {
+  "text": "d'avoir",
+  "start": 23.322,
+  "end": 23.542,
+  "line": 9
+ },
+ {
+  "text": "vu",
+  "start": 23.582,
+  "end": 23.662,
+  "line": 9
+ },
+ {
+  "text": "ta",
+  "start": 23.702,
+  "end": 23.782,
+  "line": 9
+ },
+ {
+  "text": "tête.",
+  "start": 23.842,
+  "end": 24.182,
+  "line": 9
+ },
+ {
+  "text": "À",
+  "start": 24.402,
+  "end": 24.422,
+  "line": 10
+ },
+ {
+  "text": "Londres,",
+  "start": 24.502,
+  "end": 24.822,
+  "line": 10
+ },
+ {
+  "text": "Mary Smith",
+  "start": 24.942,
+  "end": 25.502,
+  "line": 10
+ },
+ {
+  "text": "a",
+  "start": 25.542,
+  "end": 25.562,
+  "line": 10
+ },
+ {
+  "text": "trouvé",
+  "start": 25.622,
+  "end": 25.822,
+  "line": 10
+ },
+ {
+  "text": "mieux.",
+  "start": 25.922,
+  "end": 26.142,
+  "line": 10
+ },
+ {
+  "text": "Une",
+  "start": 26.362,
+  "end": 26.482,
+  "line": 11
+ },
+ {
+  "text": "sarbacane,",
+  "start": 26.522,
+  "end": 27.162,
+  "line": 11
+ },
+ {
+  "text": "et",
+  "start": 27.282,
+  "end": 27.362,
+  "line": 11
+ },
+ {
+  "text": "des",
+  "start": 27.382,
+  "end": 27.482,
+  "line": 11
+ },
+ {
+  "text": "pois",
+  "start": 27.502,
+  "end": 27.682,
+  "line": 11
+ },
+ {
+  "text": "secs,",
+  "start": 27.722,
+  "end": 28.022,
+  "line": 11
+ },
+ {
+  "text": "tirés",
+  "start": 28.142,
+  "end": 28.442,
+  "line": 11
+ },
+ {
+  "text": "dans",
+  "start": 28.442,
+  "end": 28.542,
+  "line": 11
+ },
+ {
+  "text": "les",
+  "start": 28.542,
+  "end": 28.642,
+  "line": 11
+ },
+ {
+  "text": "vitres.",
+  "start": 28.642,
+  "end": 28.962,
+  "line": 11
+ },
+ {
+  "text": "Six pence",
+  "start": 29.182,
+  "end": 29.562,
+  "line": 12
+ },
+ {
+  "text": "par",
+  "start": 29.602,
+  "end": 29.702,
+  "line": 12
+ },
+ {
+  "text": "semaine,",
+  "start": 29.762,
+  "end": 30.122,
+  "line": 12
+ },
+ {
+  "text": "et",
+  "start": 30.242,
+  "end": 30.302,
+  "line": 12
+ },
+ {
+  "text": "toute",
+  "start": 30.362,
+  "end": 30.542,
+  "line": 12
+ },
+ {
+  "text": "la",
+  "start": 30.582,
+  "end": 30.642,
+  "line": 12
+ },
+ {
+  "text": "rue",
+  "start": 30.682,
+  "end": 30.802,
+  "line": 12
+ },
+ {
+  "text": "debout",
+  "start": 30.822,
+  "end": 31.062,
+  "line": 12
+ },
+ {
+  "text": "avant",
+  "start": 31.082,
+  "end": 31.242,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 31.262,
+  "end": 31.302,
+  "line": 12
+ },
+ {
+  "text": "jour.",
+  "start": 31.362,
+  "end": 31.602,
+  "line": 12
+ },
+ {
+  "text": "Même",
+  "start": 31.822,
+  "end": 32.022,
+  "line": 13
+ },
+ {
+  "text": "des",
+  "start": 32.042,
+  "end": 32.142,
+  "line": 13
+ },
+ {
+  "text": "policiers",
+  "start": 32.162,
+  "end": 32.602,
+  "line": 13
+ },
+ {
+  "text": "s'y",
+  "start": 32.622,
+  "end": 32.702,
+  "line": 13
+ },
+ {
+  "text": "mettent,",
+  "start": 32.762,
+  "end": 33.082,
+  "line": 13
+ },
+ {
+  "text": "pendant",
+  "start": 33.202,
+  "end": 33.462,
+  "line": 13
+ },
+ {
+  "text": "leur",
+  "start": 33.482,
+  "end": 33.582,
+  "line": 13
+ },
+ {
+  "text": "ronde,",
+  "start": 33.602,
+  "end": 33.882,
+  "line": 13
+ },
+ {
+  "text": "pour",
+  "start": 34.002,
+  "end": 34.162,
+  "line": 13
+ },
+ {
+  "text": "arrondir",
+  "start": 34.182,
+  "end": 34.482,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 34.522,
+  "end": 34.582,
+  "line": 13
+ },
+ {
+  "text": "paie.",
+  "start": 34.642,
+  "end": 34.822,
+  "line": 13
+ },
+ {
+  "text": "Mais",
+  "start": 35.042,
+  "end": 35.202,
+  "line": 14
+ },
+ {
+  "text": "alors,",
+  "start": 35.242,
+  "end": 35.522,
+  "line": 14
+ },
+ {
+  "text": "qui",
+  "start": 35.642,
+  "end": 35.742,
+  "line": 14
+ },
+ {
+  "text": "réveille",
+  "start": 35.822,
+  "end": 36.082,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 36.102,
+  "end": 36.162,
+  "line": 14
+ },
+ {
+  "text": "réveilleur ?",
+  "start": 36.202,
+  "end": 36.643,
+  "line": 14
+ },
+ {
+  "text": "En",
+  "start": 36.863,
+  "end": 36.943,
+  "line": 15
+ },
+ {
+  "text": "fait,",
+  "start": 37.003,
+  "end": 37.223,
+  "line": 15
+ },
+ {
+  "text": "beaucoup",
+  "start": 37.343,
+  "end": 37.643,
+  "line": 15
+ },
+ {
+  "text": "ne",
+  "start": 37.643,
+  "end": 37.703,
+  "line": 15
+ },
+ {
+  "text": "dormaient",
+  "start": 37.763,
+  "end": 38.063,
+  "line": 15
+ },
+ {
+  "text": "pas",
+  "start": 38.083,
+  "end": 38.183,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 38.183,
+  "end": 38.243,
+  "line": 15
+ },
+ {
+  "text": "nuit.",
+  "start": 38.283,
+  "end": 38.443,
+  "line": 15
+ },
+ {
+  "text": "Ils",
+  "start": 38.663,
+  "end": 38.783,
+  "line": 16
+ },
+ {
+  "text": "faisaient",
+  "start": 38.803,
+  "end": 39.063,
+  "line": 16
+ },
+ {
+  "text": "leur",
+  "start": 39.063,
+  "end": 39.143,
+  "line": 16
+ },
+ {
+  "text": "tournée,",
+  "start": 39.183,
+  "end": 39.503,
+  "line": 16
+ },
+ {
+  "text": "puis",
+  "start": 39.623,
+  "end": 39.783,
+  "line": 16
+ },
+ {
+  "text": "se",
+  "start": 39.823,
+  "end": 39.883,
+  "line": 16
+ },
+ {
+  "text": "couchaient",
+  "start": 39.923,
+  "end": 40.263,
+  "line": 16
+ },
+ {
+  "text": "quand",
+  "start": 40.263,
+  "end": 40.383,
+  "line": 16
+ },
+ {
+  "text": "la",
+  "start": 40.403,
+  "end": 40.463,
+  "line": 16
+ },
+ {
+  "text": "ville",
+  "start": 40.503,
+  "end": 40.683,
+  "line": 16
+ },
+ {
+  "text": "partait",
+  "start": 40.703,
+  "end": 40.983,
+  "line": 16
+ },
+ {
+  "text": "travailler.",
+  "start": 41.003,
+  "end": 41.423,
+  "line": 16
+ },
+ {
+  "text": "Comme",
+  "start": 41.643,
+  "end": 41.823,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 41.843,
+  "end": 41.903,
+  "line": 17
+ },
+ {
+  "text": "boulanger :",
+  "start": 41.963,
+  "end": 42.403,
+  "line": 17
+ },
+ {
+  "text": "quand",
+  "start": 42.523,
+  "end": 42.683,
+  "line": 17
+ },
+ {
+  "text": "tu",
+  "start": 42.703,
+  "end": 42.763,
+  "line": 17
+ },
+ {
+  "text": "manges",
+  "start": 42.823,
+  "end": 43.043,
+  "line": 17
+ },
+ {
+  "text": "son",
+  "start": 43.063,
+  "end": 43.163,
+  "line": 17
+ },
+ {
+  "text": "pain,",
+  "start": 43.223,
+  "end": 43.383,
+  "line": 17
+ },
+ {
+  "text": "lui,",
+  "start": 43.503,
+  "end": 43.623,
+  "line": 17
+ },
+ {
+  "text": "il",
+  "start": 43.743,
+  "end": 43.823,
+  "line": 17
+ },
+ {
+  "text": "dort.",
+  "start": 43.863,
+  "end": 44.183,
+  "line": 17
+ },
+ {
+  "text": "Sauf",
+  "start": 44.403,
+  "end": 44.583,
+  "line": 18
+ },
+ {
+  "text": "qu'un",
+  "start": 44.643,
+  "end": 44.783,
+  "line": 18
+ },
+ {
+  "text": "ennemi",
+  "start": 44.823,
+  "end": 45.003,
+  "line": 18
+ },
+ {
+  "text": "arrive",
+  "start": 45.083,
+  "end": 45.303,
+  "line": 18
+ },
+ {
+  "text": "d'Amérique :",
+  "start": 45.323,
+  "end": 45.803,
+  "line": 18
+ },
+ {
+  "text": "le",
+  "start": 45.943,
+  "end": 46.023,
+  "line": 18
+ },
+ {
+  "text": "réveil",
+  "start": 46.063,
+  "end": 46.303,
+  "line": 18
+ },
+ {
+  "text": "pas",
+  "start": 46.343,
+  "end": 46.483,
+  "line": 18
+ },
+ {
+  "text": "cher.",
+  "start": 46.523,
+  "end": 46.783,
+  "line": 18
+ },
+ {
+  "text": "En",
+  "start": 47.03,
+  "end": 47.13,
+  "line": 19
+ },
+ {
+  "text": "mille",
+  "start": 47.13,
+  "end": 47.3,
+  "line": 19
+ },
+ {
+  "text": "neuf",
+  "start": 47.3,
+  "end": 47.44,
+  "line": 19
+ },
+ {
+  "text": "cent",
+  "start": 47.44,
+  "end": 47.58,
+  "line": 19
+ },
+ {
+  "text": "quatorze,",
+  "start": 47.583,
+  "end": 48.063,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 48.183,
+  "end": 48.263,
+  "line": 19
+ },
+ {
+  "text": "journal",
+  "start": 48.283,
+  "end": 48.583,
+  "line": 19
+ },
+ {
+  "text": "anglais",
+  "start": 48.643,
+  "end": 48.883,
+  "line": 19
+ },
+ {
+  "text": "s'en",
+  "start": 48.923,
+  "end": 49.023,
+  "line": 19
+ },
+ {
+  "text": "lamente :",
+  "start": 49.063,
+  "end": 49.443,
+  "line": 19
+ },
+ {
+  "text": "il",
+  "start": 49.563,
+  "end": 49.643,
+  "line": 19
+ },
+ {
+  "text": "tue",
+  "start": 49.683,
+  "end": 49.803,
+  "line": 19
+ },
+ {
+  "text": "le",
+  "start": 49.823,
+  "end": 49.883,
+  "line": 19
+ },
+ {
+  "text": "métier.",
+  "start": 49.883,
+  "end": 50.223,
+  "line": 19
+ },
+ {
+  "text": "Bonne",
+  "start": 50.443,
+  "end": 50.643,
+  "line": 20
+ },
+ {
+  "text": "nouvelle",
+  "start": 50.683,
+  "end": 50.983,
+  "line": 20
+ },
+ {
+  "text": "pour",
+  "start": 51.003,
+  "end": 51.123,
+  "line": 20
+ },
+ {
+  "text": "les",
+  "start": 51.163,
+  "end": 51.263,
+  "line": 20
+ },
+ {
+  "text": "ouvriers :",
+  "start": 51.303,
+  "end": 51.723,
+  "line": 20
+ },
+ {
+  "text": "plus",
+  "start": 51.843,
+  "end": 52.043,
+  "line": 20
+ },
+ {
+  "text": "de",
+  "start": 52.103,
+  "end": 52.163,
+  "line": 20
+ },
+ {
+  "text": "pois",
+  "start": 52.243,
+  "end": 52.403,
+  "line": 20
+ },
+ {
+  "text": "dans",
+  "start": 52.423,
+  "end": 52.523,
+  "line": 20
+ },
+ {
+  "text": "les",
+  "start": 52.523,
+  "end": 52.603,
+  "line": 20
+ },
+ {
+  "text": "vitres.",
+  "start": 52.623,
+  "end": 52.963,
+  "line": 20
+ },
+ {
+  "text": "Mauvaise",
+  "start": 53.183,
+  "end": 53.523,
+  "line": 21
+ },
+ {
+  "text": "nouvelle",
+  "start": 53.543,
+  "end": 53.823,
+  "line": 21
+ },
+ {
+  "text": "pour",
+  "start": 53.863,
+  "end": 53.983,
+  "line": 21
+ },
+ {
+  "text": "Mary :",
+  "start": 54.023,
+  "end": 54.243,
+  "line": 21
+ },
+ {
+  "text": "plus",
+  "start": 54.363,
+  "end": 54.563,
+  "line": 21
+ },
+ {
+  "text": "de",
+  "start": 54.623,
+  "end": 54.683,
+  "line": 21
+ },
+ {
+  "text": "clients.",
+  "start": 54.743,
+  "end": 55.083,
+  "line": 21
+ },
+ {
+  "text": "Le",
+  "start": 55.303,
+  "end": 55.363,
+  "line": 22
+ },
+ {
+  "text": "métier",
+  "start": 55.403,
+  "end": 55.683,
+  "line": 22
+ },
+ {
+  "text": "s'éteint,",
+  "start": 55.703,
+  "end": 56.063,
+  "line": 22
+ },
+ {
+  "text": "rue",
+  "start": 56.183,
+  "end": 56.323,
+  "line": 22
+ },
+ {
+  "text": "après",
+  "start": 56.343,
+  "end": 56.563,
+  "line": 22
+ },
+ {
+  "text": "rue,",
+  "start": 56.603,
+  "end": 56.743,
+  "line": 22
+ },
+ {
+  "text": "jusqu'aux",
+  "start": 56.863,
+  "end": 57.203,
+  "line": 22
+ },
+ {
+  "text": "années",
+  "start": 57.243,
+  "end": 57.463,
+  "line": 22
+ },
+ {
+  "text": "soixante-dix.",
+  "start": 57.483,
+  "end": 57.923,
+  "line": 22
+ },
+ {
+  "text": "À",
+  "start": 58.143,
+  "end": 58.163,
+  "line": 23
+ },
+ {
+  "text": "Bolton,",
+  "start": 58.243,
+  "end": 58.723,
+  "line": 23
+ },
+ {
+  "text": "le",
+  "start": 58.843,
+  "end": 58.903,
+  "line": 23
+ },
+ {
+  "text": "doyen,",
+  "start": 58.943,
+  "end": 59.283,
+  "line": 23
+ },
+ {
+  "text": "William,",
+  "start": 59.403,
+  "end": 59.803,
+  "line": 23
+ },
+ {
+  "text": "soixante-douze",
+  "start": 59.923,
+  "end": 60.463,
+  "line": 23
+ },
+ {
+  "text": "ans,",
+  "start": 60.523,
+  "end": 60.623,
+  "line": 23
+ },
+ {
+  "text": "tient",
+  "start": 60.743,
+  "end": 60.964,
+  "line": 23
+ },
+ {
+  "text": "encore.",
+  "start": 60.964,
+  "end": 61.364,
+  "line": 23
+ },
+ {
+  "text": "Debout",
+  "start": 61.584,
+  "end": 61.864,
+  "line": 24
+ },
+ {
+  "text": "chaque",
+  "start": 61.924,
+  "end": 62.124,
+  "line": 24
+ },
+ {
+  "text": "nuit",
+  "start": 62.144,
+  "end": 62.304,
+  "line": 24
+ },
+ {
+  "text": "à",
+  "start": 62.344,
+  "end": 62.364,
+  "line": 24
+ },
+ {
+  "text": "quatre",
+  "start": 62.424,
+  "end": 62.664,
+  "line": 24
+ },
+ {
+  "text": "heures",
+  "start": 62.664,
+  "end": 62.804,
+  "line": 24
+ },
+ {
+  "text": "moins",
+  "start": 62.804,
+  "end": 62.944,
+  "line": 24
+ },
+ {
+  "text": "le",
+  "start": 62.964,
+  "end": 63.024,
+  "line": 24
+ },
+ {
+  "text": "quart.",
+  "start": 63.084,
+  "end": 63.404,
+  "line": 24
+ },
+ {
+  "text": "Et",
+  "start": 63.624,
+  "end": 63.704,
+  "line": 25
+ },
+ {
+  "text": "qui",
+  "start": 63.724,
+  "end": 63.824,
+  "line": 25
+ },
+ {
+  "text": "le",
+  "start": 63.864,
+  "end": 63.924,
+  "line": 25
+ },
+ {
+  "text": "réveille,",
+  "start": 63.984,
+  "end": 64.344,
+  "line": 25
+ },
+ {
+  "text": "lui ?",
+  "start": 64.464,
+  "end": 64.584,
+  "line": 25
+ },
+ {
+  "text": "Un",
+  "start": 64.804,
+  "end": 64.884,
+  "line": 26
+ },
+ {
+  "text": "réveil.",
+  "start": 64.924,
+  "end": 65.264,
+  "line": 26
+ }
+]

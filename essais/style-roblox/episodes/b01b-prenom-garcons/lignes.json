@@ -1,0 +1,261 @@
+[
+ {
+  "ligne": 0,
+  "qui": "lucas",
+  "texte": "Dans ce monde, ton prénom, c'est ton super-pouvoir.",
+  "debut": 0.25,
+  "fin": 2.322
+ },
+ {
+  "ligne": 1,
+  "qui": "lucas",
+  "texte": "Et il fait exactement ce que veut dire ton prénom.",
+  "debut": 2.402,
+  "fin": 3.862
+ },
+ {
+  "ligne": 2,
+  "qui": "lucas",
+  "texte": "Léo, ça veut dire lion. Quand Léo éternue, toute la rue se couche.",
+  "debut": 4.142,
+  "fin": 7.039
+ },
+ {
+  "ligne": 3,
+  "qui": "lucas",
+  "texte": "Pierre a la peau en pierre. Il ne sent rien. Même pas les vaccins.",
+  "debut": 7.119,
+  "fin": 9.798
+ },
+ {
+  "ligne": 4,
+  "qui": "lucas",
+  "texte": "Victor, ça veut dire vainqueur. Il gagne tout. Le loto. Les procès. Même à cache-cache, alors qu'il est nul.",
+  "debut": 10.078,
+  "fin": 15.538
+ },
+ {
+  "ligne": 5,
+  "qui": "lucas",
+  "texte": "Et Kevin.",
+  "debut": 15.918,
+  "fin": 16.576
+ },
+ {
+  "ligne": 6,
+  "qui": "lucas",
+  "texte": "Personne ne sait ce que veut dire Kevin.",
+  "debut": 17.156,
+  "fin": 18.417
+ },
+ {
+  "ligne": 7,
+  "qui": "lucas",
+  "texte": "Même pas Kevin.",
+  "debut": 18.797,
+  "fin": 19.464
+ },
+ {
+  "ligne": 8,
+  "qui": "lucas",
+  "texte": "Moi, c'est Lucas. Ça veut dire lumière.",
+  "debut": 20.144,
+  "fin": 22.117
+ },
+ {
+  "ligne": 9,
+  "qui": "lucas",
+  "texte": "Mon pouvoir ? Je brille.",
+  "debut": 22.197,
+  "fin": 23.547
+ },
+ {
+  "ligne": 10,
+  "qui": "lucas",
+  "texte": "Un peu. Dans le noir. Comme une veilleuse.",
+  "debut": 24.027,
+  "fin": 26.165
+ },
+ {
+  "ligne": 11,
+  "qui": "lucas",
+  "texte": "Les voisins me louent pour les nuits d'orage.",
+  "debut": 26.545,
+  "fin": 27.819
+ },
+ {
+  "ligne": 12,
+  "qui": "lucas",
+  "texte": "Ma petite sœur s'appelle Clémence. Ça veut dire celle qui pardonne.",
+  "debut": 28.399,
+  "fin": 30.961
+ },
+ {
+  "ligne": 13,
+  "qui": "lucas",
+  "texte": "Elle pardonne tout. J'ai mangé son gâteau d'anniversaire. Elle m'a fait un câlin.",
+  "debut": 31.041,
+  "fin": 34.094
+ },
+ {
+  "ligne": 14,
+  "qui": "lucas",
+  "texte": "Un jour, une nouvelle famille a emménagé en face. Leur fils s'appelait Maxime.",
+  "debut": 34.674,
+  "fin": 37.903
+ },
+ {
+  "ligne": 15,
+  "qui": "lucas",
+  "texte": "Maxime, ça veut dire le plus grand.",
+  "debut": 37.983,
+  "fin": 39.394
+ },
+ {
+  "ligne": 16,
+  "qui": "lucas",
+  "texte": "Lundi, il faisait deux mètres. Mardi, plus haut que la mairie. Mercredi, il marchait dans les nuages.",
+  "debut": 39.874,
+  "fin": 44.384
+ },
+ {
+  "ligne": 17,
+  "qui": "lucas",
+  "texte": "Et il avait faim. Tout le temps.",
+  "debut": 44.764,
+  "fin": 45.997
+ },
+ {
+  "ligne": 18,
+  "qui": "lucas",
+  "texte": "Il a mangé le stade de foot. Avec les cages.",
+  "debut": 46.077,
+  "fin": 48.108
+ },
+ {
+  "ligne": 19,
+  "qui": "lucas",
+  "texte": "Léo a rugi. Maxime a ri.",
+  "debut": 48.688,
+  "fin": 50.4
+ },
+ {
+  "ligne": 20,
+  "qui": "lucas",
+  "texte": "Pierre l'a frappé. Pierre s'est cassé.",
+  "debut": 50.48,
+  "fin": 52.089
+ },
+ {
+  "ligne": 21,
+  "qui": "lucas",
+  "texte": "Victor a voulu le battre. Mais Victor gagne toujours.",
+  "debut": 52.469,
+  "fin": 54.779
+ },
+ {
+  "ligne": 22,
+  "qui": "lucas",
+  "texte": "Alors il a gagné le droit d'être mangé en premier.",
+  "debut": 54.859,
+  "fin": 56.363
+ },
+ {
+  "ligne": 23,
+  "qui": "lucas",
+  "texte": "Et Kevin ?",
+  "debut": 56.943,
+  "fin": 57.558
+ },
+ {
+  "ligne": 24,
+  "qui": "lucas",
+  "texte": "Kevin a regardé Maxime. Et Kevin est parti.",
+  "debut": 57.938,
+  "fin": 59.967
+ },
+ {
+  "ligne": 25,
+  "qui": "lucas",
+  "texte": "Il ne restait plus que moi. Et Clémence.",
+  "debut": 60.647,
+  "fin": 62.306
+ },
+ {
+  "ligne": 26,
+  "qui": "lucas",
+  "texte": "Maxime s'est penché sur nous. Sa bouche faisait la taille du collège.",
+  "debut": 62.386,
+  "fin": 64.953
+ },
+ {
+  "ligne": 27,
+  "qui": "lucas",
+  "texte": "Moi, j'ai fait la seule chose que je sais faire. J'ai éclairé.",
+  "debut": 65.433,
+  "fin": 67.889
+ },
+ {
+  "ligne": 28,
+  "qui": "lucas",
+  "texte": "Et Clémence a levé la tête.",
+  "debut": 68.369,
+  "fin": 69.413
+ },
+ {
+  "ligne": 29,
+  "qui": "clemence",
+  "texte": "Je te pardonne.",
+  "debut": 69.493,
+  "fin": 70.315
+ },
+ {
+  "ligne": 30,
+  "qui": "lucas",
+  "texte": "Le stade. Victor. Tout.",
+  "debut": 70.995,
+  "fin": 72.763
+ },
+ {
+  "ligne": 31,
+  "qui": "lucas",
+  "texte": "Maxime s'est mis à pleurer. Personne ne lui avait jamais pardonné.",
+  "debut": 72.843,
+  "fin": 75.314
+ },
+ {
+  "ligne": 32,
+  "qui": "lucas",
+  "texte": "Et il a rétréci. Jusqu'à la taille d'un enfant de sept ans.",
+  "debut": 75.394,
+  "fin": 77.563
+ },
+ {
+  "ligne": 33,
+  "qui": "lucas",
+  "texte": "Parce que c'en était un.",
+  "debut": 77.943,
+  "fin": 78.684
+ },
+ {
+  "ligne": 34,
+  "qui": "lucas",
+  "texte": "Depuis, Maxime habite chez nous. Il dort avec ma lumière allumée.",
+  "debut": 79.464,
+  "fin": 82.196
+ },
+ {
+  "ligne": 35,
+  "qui": "lucas",
+  "texte": "Et ce matin, on a enfin découvert ce que voulait dire Kevin.",
+  "debut": 82.676,
+  "fin": 84.795
+ },
+ {
+  "ligne": 36,
+  "qui": "lucas",
+  "texte": "On ne retrouve plus la boulangerie.",
+  "debut": 85.475,
+  "fin": 86.517
+ }
+]

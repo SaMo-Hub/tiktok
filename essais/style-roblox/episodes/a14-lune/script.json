@@ -1,0 +1,135 @@
+{
+ "titre": "Dans cette ville, les soirs de pleine lune, la lune descend regarder par les fenêtres.",
+ "serie": "Dans cette ville…",
+ "affichage": {
+  "mille neuf cent soixante-neuf": "1969",
+  "vingt heures": "20 h",
+  "cinquante ans": "50 ans"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, les soirs de pleine lune, la lune descend regarder par les fenêtres.",
+   0.3
+  ],
+  [
+   "narr",
+   "Toc toc. Un œil géant contre ta vitre.",
+   0.5
+  ],
+  [
+   "narr",
+   "Alors tout le monde ferme ses volets. À vingt heures pile.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le boulanger dort dans son four. Éteint, quand même.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le maire dort dans son coffre-fort. Avec ses médailles.",
+   0.5
+  ],
+  [
+   "narr",
+   "Les chats rentrent tout seuls. Les pigeons aussi.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et la lune regarde. Elle prend des notes. Personne ne sait lesquelles.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Et moi, je ne ferme jamais mes volets.",
+   0.3
+  ],
+  [
+   "narr",
+   "Pas par courage. Par flemme.",
+   0.6
+  ],
+  [
+   "narr",
+   "Ce soir-là, la lune est descendue. Juste devant ma fenêtre.",
+   0.4
+  ],
+  [
+   "narr",
+   "Toc toc. Un œil gros comme un bus.",
+   0.6
+  ],
+  [
+   "narr",
+   "Elle ne m'a pas mangé. Elle a regardé sous mon lit. Dans mes tiroirs. Dans mon cartable.",
+   0.4
+  ],
+  [
+   "narr",
+   "Elle cherchait quelque chose.",
+   0.5
+  ],
+  [
+   "narr",
+   "Elle m'a montré un dessin. Une télécommande grise, avec un gros bouton rouge.",
+   0.4
+  ],
+  [
+   "narr",
+   "Elle l'avait perdue en mille neuf cent soixante-neuf, le jour où des gens étaient venus la visiter.",
+   0.4
+  ],
+  [
+   "narr",
+   "Sans elle, impossible de s'éteindre. Elle n'a pas dormi depuis cinquante ans.",
+   0.5
+  ],
+  [
+   "narr",
+   "Alors, depuis, elle fouille toutes les fenêtres.",
+   0.4
+  ],
+  [
+   "narr",
+   "J'ai cherché avec elle. Le grenier. La cave. Le garage.",
+   0.5
+  ],
+  [
+   "narr",
+   "Rien.",
+   0.6
+  ],
+  [
+   "narr",
+   "Elle a soupiré. Toutes les marées de la planète ont bougé.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et puis papi est descendu en pyjama. Il a allumé la télé.",
+   0.4
+  ],
+  [
+   "narr",
+   "Avec une télécommande grise. Un gros bouton rouge.",
+   0.3
+  ],
+  [
+   "papi",
+   "Elle marche super bien, celle-là.",
+   0.6
+  ],
+  [
+   "narr",
+   "Toc toc.",
+   0.6
+  ],
+  [
+   "narr",
+   "Papi l'avait. Depuis mille neuf cent soixante-neuf."
+  ]
+ ]
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "2026-11-10-loyer-en-sommeil",
+  "title": "Et si tu payais ton loyer en heures de sommeil ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton propriétaire dort douze heures par nuit.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Grâce à toi.",
+      "pause": 0.35
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : ton loyer ne se paie plus en euros.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Il se paie en heures de sommeil.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02d",
+      "shot": "regle",
+      "text": "Prélevées chaque nuit.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02c",
+      "shot": "toi",
+      "text": "Le loyer, c'est déjà la moitié de ton salaire. Là, c'est la moitié de tes nuits.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Loyer numéro un : le studio.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "studio",
+      "text": "Vingt mètres carrés : quatre heures par nuit.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03b",
+      "shot": "reveil",
+      "text": "Tu te couches à minuit. À quatre heures, tes yeux s'ouvrent tout seuls.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03c",
+      "shot": "dessus",
+      "text": "Au-dessus, ton proprio ronfle jusqu'à midi.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03d",
+      "shot": "metro",
+      "text": "Toi, tu t'endors dans le métro. Tu te réveilles au terminus.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Loyer numéro deux : les charges.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "charges",
+      "text": "L'eau chaude, le chauffage, l'ascenseur : une demi-heure chacun.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04b",
+      "shot": "charges",
+      "text": "Il te reste deux heures et demie.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04c",
+      "shot": "reunion",
+      "text": "Tu t'endors en réunion, la tête dans ton café.",
+      "pause": 0.25
+    },
+    {
+      "id": "s04d",
+      "shot": "proprio",
+      "text": "Ton proprio, lui, dort douze heures. Il a rajeuni de dix ans.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Loyer numéro trois : le trois-pièces.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "agence",
+      "text": "Tu veux déménager. L'agence t'annonce le prix.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05b",
+      "shot": "agence",
+      "text": "Trois-pièces à Paris ? Vingt-cinq heures par nuit.",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-VivienneMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s05c",
+      "shot": "horloge",
+      "text": "Il n'y a que vingt-quatre heures dans une journée.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05d",
+      "shot": "horloge",
+      "text": "Même sans jamais dormir, tu serais à découvert.",
+      "pause": 0.35
+    },
+    {
+      "id": "s06",
+      "shot": "idee",
+      "text": "Alors tu as une idée. Tu ne déménages pas.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06b",
+      "shot": "souslocation",
+      "text": "Tu loues ton canapé à Léo : six heures par nuit.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06c",
+      "shot": "souslocation",
+      "text": "La baignoire à son cousin : deux heures.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06d",
+      "shot": "souslocation",
+      "text": "Le placard à son chat : une heure et demie.",
+      "pause": 0.35
+    },
+    {
+      "id": "s07",
+      "shot": "leo",
+      "text": "Léo ne dort plus. Il a des cernes jusqu'au menton.",
+      "pause": 0.25
+    },
+    {
+      "id": "s07b",
+      "shot": "fin",
+      "text": "Et toi, maintenant, tu dors douze heures par nuit. Grâce à lui.",
+      "pause": 0.4
+    }
+  ]
+}

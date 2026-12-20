@@ -1,0 +1,187 @@
+{
+ "duree_s": 87.5,
+ "tonalite": "fa majeur",
+ "tempo": 108,
+ "graine": 2211,
+ "sous_voix_lu": 17,
+ "remontee_db": 5,
+ "sections": [
+  {
+   "debut_s": 0.0,
+   "fin_s": 20.107,
+   "ambiance": "comique"
+  },
+  {
+   "debut_s": 20.107,
+   "fin_s": 34.682,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 34.682,
+   "fin_s": 44.7,
+   "ambiance": "mystere"
+  },
+  {
+   "debut_s": 44.7,
+   "fin_s": 60.631,
+   "ambiance": "comique",
+   "instrument": "sifflet"
+  },
+  {
+   "debut_s": 60.631,
+   "fin_s": 69.421,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 70.925,
+   "fin_s": 79.441,
+   "ambiance": "revelation",
+   "cale": false
+  },
+  {
+   "debut_s": 79.441,
+   "fin_s": 85.388,
+   "ambiance": "calme"
+  },
+  {
+   "debut_s": 85.388,
+   "fin_s": 87.406,
+   "ambiance": "final",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 39.862,
+   "type": "stab"
+  },
+  {
+   "t_s": 60.631,
+   "type": "montee",
+   "duree_s": 1.4,
+   "accent": true
+  },
+  {
+   "t_s": 69.421,
+   "type": "stop",
+   "reprise_s": 70.925
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.297,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 4.179,
+   "type": "pop"
+  },
+  {
+   "t_s": 5.685,
+   "type": "impact"
+  },
+  {
+   "t_s": 7.202,
+   "type": "pop"
+  },
+  {
+   "t_s": 10.138,
+   "type": "pop"
+  },
+  {
+   "t_s": 12.449,
+   "type": "tampon"
+  },
+  {
+   "t_s": 13.924,
+   "type": "boing"
+  },
+  {
+   "t_s": 15.993,
+   "type": "pop"
+  },
+  {
+   "t_s": 18.842,
+   "type": "coulisse",
+   "variante": "descend"
+  },
+  {
+   "t_s": 20.197,
+   "type": "pop"
+  },
+  {
+   "t_s": 22.334,
+   "type": "ding"
+  },
+  {
+   "t_s": 28.416,
+   "type": "pop"
+  },
+  {
+   "t_s": 34.682,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 38.014,
+   "type": "pop"
+  },
+  {
+   "t_s": 39.909,
+   "type": "impact"
+  },
+  {
+   "t_s": 41.39,
+   "type": "impact"
+  },
+  {
+   "t_s": 42.871,
+   "type": "impact",
+   "gain_db": 3
+  },
+  {
+   "t_s": 46.154,
+   "type": "impact"
+  },
+  {
+   "t_s": 48.726,
+   "type": "impact"
+  },
+  {
+   "t_s": 51.415,
+   "type": "impact",
+   "gain_db": 2
+  },
+  {
+   "t_s": 54.927,
+   "type": "ding"
+  },
+  {
+   "t_s": 58.494,
+   "type": "coulisse",
+   "variante": "descend"
+  },
+  {
+   "t_s": 62.461,
+   "type": "impact"
+  },
+  {
+   "t_s": 66.872,
+   "type": "ding"
+  },
+  {
+   "t_s": 75.496,
+   "type": "coulisse",
+   "variante": "descend"
+  },
+  {
+   "t_s": 82.736,
+   "type": "pop"
+  },
+  {
+   "t_s": 85.533,
+   "type": "whoosh",
+   "sens": "gauche"
+  }
+ ]
+}

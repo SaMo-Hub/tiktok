@@ -1,0 +1,153 @@
+{
+  "slug": "2026-10-29-tout-en-or",
+  "title": "Et si tout ce que tu touchais se changeait en or ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "pomme",
+      "text": "Cette pomme coûte cinquante centimes.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "pomme",
+      "text": "Tu la touches… Elle vaut maintenant le prix d'un appartement.",
+      "pause": 0.25
+    },
+    {
+      "id": "s02",
+      "shot": "mains",
+      "text": "Depuis ce matin, tout ce que tu touches se change en or.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03",
+      "shot": "touche",
+      "text": "Ta tasse. Ta chaise. La poignée de la porte.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04",
+      "shot": "riche",
+      "text": "En une heure, tu es multimillionnaire.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04b",
+      "shot": "loyer",
+      "text": "Tu paies ton loyer avec une fourchette. Ton propriétaire en pleure de joie.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "interdit1",
+      "text": "Interdit numéro un : manger.",
+      "pause": 0.35
+    },
+    {
+      "id": "s05",
+      "shot": "tartine",
+      "text": "Ta tartine se change en or avant d'arriver à ta bouche.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06",
+      "shot": "soupe",
+      "text": "Ta soupe ? Un bloc de métal. Même l'eau se fige sur tes lèvres.",
+      "pause": 0.2
+    },
+    {
+      "id": "s07",
+      "shot": "faim",
+      "text": "Trois jours plus tard, tu as des millions… et tu meurs de faim.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "interdit2",
+      "text": "Interdit numéro deux : serrer une main.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08",
+      "shot": "banquier",
+      "text": "Ton banquier te tend la main. Par réflexe, tu la serres.",
+      "pause": 0.1
+    },
+    {
+      "id": "s09",
+      "shot": "banquier",
+      "text": "Sa main devient de l'or jusqu'au poignet. Il hurle.",
+      "pause": 0.25
+    },
+    {
+      "id": "s10",
+      "shot": "dos",
+      "text": "Depuis, tu gardes les mains derrière le dos. Tout le temps.",
+      "pause": 0.15
+    },
+    {
+      "id": "s10b",
+      "shot": "dos",
+      "text": "Plus de bises. Plus de tapes dans le dos. Plus de poignées de main.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "interdit3",
+      "text": "Interdit numéro trois : un câlin.",
+      "pause": 0.35
+    },
+    {
+      "id": "s11",
+      "shot": "soeur",
+      "text": "Ta petite sœur court vers toi, les bras grands ouverts.",
+      "pause": 0.1
+    },
+    {
+      "id": "s12",
+      "shot": "soeur",
+      "text": "Tu recules d'un bond. Elle s'arrête, les larmes aux yeux :",
+      "pause": 0.15
+    },
+    {
+      "id": "s12b",
+      "shot": "soeur",
+      "text": "Tu ne m'aimes plus ?",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-EloiseNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s12c",
+      "shot": "soeur",
+      "text": "Tu voudrais la serrer contre toi. Tu ne peux même pas essuyer ses larmes.",
+      "pause": 0.3
+    },
+    {
+      "id": "s13",
+      "shot": "seul",
+      "text": "Tu as tout l'or du monde… et personne à serrer dans tes bras.",
+      "pause": 0.4
+    },
+    {
+      "id": "s14",
+      "shot": "fin",
+      "text": "Ce soir, dans ta cuisine en or, une seule chose n'a pas changé.",
+      "pause": 0.2
+    },
+    {
+      "id": "s15",
+      "shot": "fin",
+      "text": "Une pomme. Tu as faim. Tu tends la main…",
+      "pause": 0.5
+    }
+  ]
+}

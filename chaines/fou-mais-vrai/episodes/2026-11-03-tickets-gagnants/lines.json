@@ -1,0 +1,182 @@
+[
+ {
+  "line": 0,
+  "text": "Cet homme repérait les tickets gagnants… sans les gratter.",
+  "start": 0.26,
+  "end": 2.58
+ },
+ {
+  "line": 1,
+  "text": "Et son secret, il l'a envoyé à la loterie.",
+  "start": 2.8,
+  "end": 4.58
+ },
+ {
+  "line": 2,
+  "text": "Toronto, deux mille trois. Mohan est statisticien.",
+  "start": 4.8,
+  "end": 7.12
+ },
+ {
+  "line": 3,
+  "text": "Un ami lui offre deux tickets à gratter, pour rire.",
+  "start": 7.34,
+  "end": 9.5
+ },
+ {
+  "line": 4,
+  "text": "Le premier : perdu.",
+  "start": 9.72,
+  "end": 10.58
+ },
+ {
+  "line": 5,
+  "text": "Le second : trois dollars.",
+  "start": 10.8,
+  "end": 12.0
+ },
+ {
+  "line": 6,
+  "text": "Mohan se sent le roi du monde.",
+  "start": 12.22,
+  "end": 13.5
+ },
+ {
+  "line": 7,
+  "text": "Et en allant l'encaisser, une question l'obsède.",
+  "start": 13.72,
+  "end": 15.68
+ },
+ {
+  "line": 8,
+  "text": "Comment on fabrique ces tickets ?",
+  "start": 15.9,
+  "end": 17.08
+ },
+ {
+  "line": 9,
+  "text": "La loterie doit savoir combien de gagnants elle imprime.",
+  "start": 17.3,
+  "end": 19.5
+ },
+ {
+  "line": 10,
+  "text": "Donc c'est un programme qui décide. Et un programme, ça se lit.",
+  "start": 19.72,
+  "end": 22.621
+ },
+ {
+  "line": 11,
+  "text": "Le soir, une petite voix : ce ticket a une faille.",
+  "start": 22.841,
+  "end": 25.061
+ },
+ {
+  "line": 12,
+  "text": "Le jeu, c'est huit grilles de morpion, et tes numéros, cachés sous la couche à gratter.",
+  "start": 25.281,
+  "end": 28.801
+ },
+ {
+  "line": 13,
+  "text": "Trois numéros alignés : gagné.",
+  "start": 29.021,
+  "end": 30.401
+ },
+ {
+  "line": 14,
+  "text": "Mohan ne gratte rien. Il compte.",
+  "start": 30.621,
+  "end": 32.161
+ },
+ {
+  "line": 15,
+  "text": "Combien de fois chaque nombre apparaît.",
+  "start": 32.381,
+  "end": 33.861
+ },
+ {
+  "line": 16,
+  "text": "Et là, il repère les solitaires.",
+  "start": 34.081,
+  "end": 35.541
+ },
+ {
+  "line": 17,
+  "text": "En fait, un nombre qui n'apparaît qu'une fois est presque toujours caché dessous : c'est un de tes numéros.",
+  "start": 35.761,
+  "end": 40.022
+ },
+ {
+  "line": 18,
+  "text": "Trois solitaires alignés ? Gagnant, neuf fois sur dix.",
+  "start": 40.242,
+  "end": 42.802
+ },
+ {
+  "line": 19,
+  "text": "Comme un cadeau : pas besoin de l'ouvrir, sa forme le trahit.",
+  "start": 43.022,
+  "end": 45.582
+ },
+ {
+  "line": 20,
+  "text": "Pour le prouver, il trie vingt tickets sans les gratter, et envoie les deux piles à la loterie.",
+  "start": 45.802,
+  "end": 49.242
+ },
+ {
+  "line": 21,
+  "text": "Résultat : dix-neuf sur vingt.",
+  "start": 49.462,
+  "end": 50.842
+ },
+ {
+  "line": 22,
+  "text": "Bonne nouvelle pour la loterie : il est honnête.",
+  "start": 51.062,
+  "end": 52.962
+ },
+ {
+  "line": 23,
+  "text": "Mauvaise nouvelle : il a raison.",
+  "start": 53.182,
+  "end": 54.562
+ },
+ {
+  "line": 24,
+  "text": "En quelques jours, le jeu est retiré. Une première.",
+  "start": 54.782,
+  "end": 57.182
+ },
+ {
+  "line": 25,
+  "text": "Alors pourquoi ne pas devenir riche ?",
+  "start": 57.402,
+  "end": 58.922
+ },
+ {
+  "line": 26,
+  "text": "Il fait le calcul : quatre millions de tickets, huit gros lots.",
+  "start": 59.142,
+  "end": 61.722
+ },
+ {
+  "line": 27,
+  "text": "Son vrai travail paie mieux.",
+  "start": 61.942,
+  "end": 63.003
+ },
+ {
+  "line": 28,
+  "text": "Le seul ticket qu'il a vraiment encaissé ? Le premier.",
+  "start": 63.223,
+  "end": 65.463
+ },
+ {
+  "line": 29,
+  "text": "Trois dollars. De quoi s'offrir des chips et un café.",
+  "start": 65.683,
+  "end": 68.043
+ }
+]

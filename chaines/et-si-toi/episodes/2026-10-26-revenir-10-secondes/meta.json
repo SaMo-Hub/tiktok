@@ -1,0 +1,30 @@
+{
+  "titre": "Et si tu pouvais revenir 10 secondes en arrière ?",
+  "legende": "⏪ Revenir 10 secondes en arrière, autant de fois que tu veux… jusqu'au matin où ça ne marche plus. Tu t'en servirais pour quoi en premier ?",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#voyagedansletemps",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural, +5 %",
+  "duree_s": 63.9,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae1d0e096dccc28f67876b4",
+    "prevue": "2026-11-02T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-10-26-revenir-10-secondes",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793183966/tiktok/et-si-toi/2026-10-26-revenir-10-secondes.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-02T06:31:58.336Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7703457733403512096"
+  },
+  "texte_tiktok": "⏪ Revenir 10 secondes en arrière, autant de fois que tu veux… jusqu'au matin où ça ne marche plus. Tu t'en servirais pour quoi en premier ?\n\n#etsitoi #etsi #superpouvoir #voyagedansletemps #stickman #animation #pourtoi",
+  "pret_a_publier": true
+}

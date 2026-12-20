@@ -1,0 +1,189 @@
+{
+ "titre": "Dans ce monde, à treize ans, ta voix prend une couleur. (partie 1)",
+ "serie": "Dans ce monde…",
+ "partie": 1,
+ "affichage": {
+  "treize ans": "13 ans",
+  "vingt euros": "20 €",
+  "six heures": "6 h"
+ },
+ "lignes": [
+  [
+   "lucas",
+   "Dans ce monde, à treize ans, ta voix prend une couleur."
+  ],
+  [
+   "lucas",
+   "Le jour de ton anniversaire, tu ouvres la bouche. Et pouf. Ta couleur sort. Pour toujours.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Bleue si tu es gentil. Rouge si tu es méchant.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le boulanger dit bonjour. Pouf, bleu ciel. Il fait crédit à tout le monde."
+  ],
+  [
+   "lucas",
+   "Le principal dit bonjour. Pouf, rouge brique. Deux heures de colle.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Les menteurs sucent des pastilles bleues avant de parler. Ça ne marche pas. Ils parlent rouge, avec une haleine fraîche.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Papi est bleu marine. Sauf au Monopoly.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Et les bébés pleurent en blanc. Personne ne sait pourquoi.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Moi, c'est Lucas. Mardi, j'ai eu treize ans."
+  ],
+  [
+   "lucas",
+   "Ma petite sœur, Clémence, m'a réveillé à six heures. Elle tenait déjà ma manche. Elle fait toujours ça quand je parle.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Devant le collège, toute la classe attendait. Hugo avait parié vingt euros sur rouge.",
+   0.2
+  ],
+  [
+   "lucas",
+   "J'ai ouvert la bouche.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Pouf.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Gris.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Ni gentil. Ni méchant. Rien.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Hugo a ramassé ses vingt euros. Il a ri. Pouf, rouge vif.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Le docteur a dit qu'un gris, ça peut encore changer. Une seule fois. Après, c'est pour la vie.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Au collège, on m'a appelé la serpillière.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le lendemain, Hugo m'a offert un seau. Toute la classe a ri. Pouf, pouf, pouf. Rouge, rouge, rouge.",
+   0.3
+  ],
+  [
+   "lucas",
+   "À la cantine, les bleus se servent en premier. Les rouges se servent tout seuls. Les gris mangent ce qui reste.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Quand je répondais en classe, le prof plissait les yeux. Comme devant une vieille télé.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Alors j'ai arrêté de parler.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Sauf le soir. Je lisais des histoires à Clémence. Tout bas. En gris.",
+   0.3
+  ],
+  [
+   "clemence",
+   "Ta voix n'est pas grise. Elle attend.",
+   0.5
+  ],
+  [
+   "lucas",
+   "C'était la seule qui me posait encore des questions. Juste pour m'entendre répondre.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Elle dessinait tous les soirs le même garçon. Il parlait avec des nuages violets.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Je croyais qu'elle n'avait plus de feutre gris.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Jeudi, Hugo l'a attendue à la sortie de l'école."
+  ],
+  [
+   "lucas",
+   "Il lui a pris son dessin. Le garçon aux nuages violets.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Et il l'a déchiré. Devant tout le monde.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Clémence n'a pas pleuré. Elle m'a regardé.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Et là, j'ai senti un truc monter. Chaud. Énorme.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Un gris qui se met en colère, ça ne change qu'une fois.",
+   0.3
+  ],
+  [
+   "lucas",
+   "En rouge. Pour la vie.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Hugo souriait. Il n'attendait que ça.",
+   0.5
+  ],
+  [
+   "lucas",
+   "J'ai ouvert la bouche."
+  ]
+ ],
+ "carton_final": "Ta voix, elle serait de quelle couleur ?",
+ "suite": "Partie 2 : Clémence lui prend la main, la voix sort violette (jamais vu). La ville veut du violet (le principal tient la main du boulanger : marron). Lucas parle violet partout, Clémence s'éteint (dessins sans couleur, bâillements, elle ne chantonne plus). Retournement à 80-90 % : la machine de l'hôpital lit sa couleur cachée, son bleu s'efface ; le violet, c'était son bleu à elle, mélangé à son gris. Fin ouverte (pas de fin sage) + carton « Tu lui aurais lâché la main ? »"
+}

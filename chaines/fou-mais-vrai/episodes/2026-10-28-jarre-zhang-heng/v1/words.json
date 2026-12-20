@@ -1,0 +1,1184 @@
+[
+ {
+  "text": "Une",
+  "start": 0.24,
+  "end": 0.36,
+  "line": 0
+ },
+ {
+  "text": "jarre",
+  "start": 0.38,
+  "end": 0.58,
+  "line": 0
+ },
+ {
+  "text": "en",
+  "start": 0.6,
+  "end": 0.64,
+  "line": 0
+ },
+ {
+  "text": "bronze,",
+  "start": 0.66,
+  "end": 1.04,
+  "line": 0
+ },
+ {
+  "text": "huit",
+  "start": 1.36,
+  "end": 1.48,
+  "line": 0
+ },
+ {
+  "text": "dragons…",
+  "start": 1.5,
+  "end": 1.901,
+  "line": 0
+ },
+ {
+  "text": "et",
+  "start": 2.121,
+  "end": 2.181,
+  "line": 0
+ },
+ {
+  "text": "une",
+  "start": 2.221,
+  "end": 2.321,
+  "line": 0
+ },
+ {
+  "text": "bille",
+  "start": 2.361,
+  "end": 2.541,
+  "line": 0
+ },
+ {
+  "text": "qui",
+  "start": 2.561,
+  "end": 2.641,
+  "line": 0
+ },
+ {
+  "text": "tombe.",
+  "start": 2.721,
+  "end": 3.021,
+  "line": 0
+ },
+ {
+  "text": "Nous",
+  "start": 3.421,
+  "end": 3.561,
+  "line": 1
+ },
+ {
+  "text": "sommes",
+  "start": 3.601,
+  "end": 3.821,
+  "line": 1
+ },
+ {
+  "text": "en",
+  "start": 3.881,
+  "end": 3.961,
+  "line": 1
+ },
+ {
+  "text": "Chine,",
+  "start": 4.041,
+  "end": 4.322,
+  "line": 1
+ },
+ {
+  "text": "en",
+  "start": 4.562,
+  "end": 4.622,
+  "line": 1
+ },
+ {
+  "text": "l’an",
+  "start": 4.662,
+  "end": 4.762,
+  "line": 1
+ },
+ {
+  "text": "132.",
+  "start": 4.802,
+  "end": 5.322,
+  "line": 1
+ },
+ {
+  "text": "L’astronome",
+  "start": 5.672,
+  "end": 6.232,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 6.252,
+  "end": 6.312,
+  "line": 1
+ },
+ {
+  "text": "l’empereur,",
+  "start": 6.332,
+  "end": 6.812,
+  "line": 1
+ },
+ {
+  "text": "Zhang Heng,",
+  "start": 7.113,
+  "end": 7.653,
+  "line": 1
+ },
+ {
+  "text": "présente",
+  "start": 7.993,
+  "end": 8.393,
+  "line": 1
+ },
+ {
+  "text": "son",
+  "start": 8.433,
+  "end": 8.553,
+  "line": 1
+ },
+ {
+  "text": "invention",
+  "start": 8.593,
+  "end": 8.953,
+  "line": 1
+ },
+ {
+  "text": "à",
+  "start": 9.013,
+  "end": 9.033,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 9.073,
+  "end": 9.133,
+  "line": 1
+ },
+ {
+  "text": "cour.",
+  "start": 9.213,
+  "end": 9.453,
+  "line": 1
+ },
+ {
+  "text": "Une",
+  "start": 9.853,
+  "end": 9.973,
+  "line": 2
+ },
+ {
+  "text": "jarre",
+  "start": 9.993,
+  "end": 10.173,
+  "line": 2
+ },
+ {
+  "text": "géante,",
+  "start": 10.213,
+  "end": 10.633,
+  "line": 2
+ },
+ {
+  "text": "entourée",
+  "start": 10.913,
+  "end": 11.273,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 11.293,
+  "end": 11.353,
+  "line": 2
+ },
+ {
+  "text": "huit",
+  "start": 11.373,
+  "end": 11.513,
+  "line": 2
+ },
+ {
+  "text": "dragons.",
+  "start": 11.533,
+  "end": 11.873,
+  "line": 2
+ },
+ {
+  "text": "Chacun",
+  "start": 12.223,
+  "end": 12.523,
+  "line": 2
+ },
+ {
+  "text": "tient",
+  "start": 12.563,
+  "end": 12.763,
+  "line": 2
+ },
+ {
+  "text": "une",
+  "start": 12.763,
+  "end": 12.863,
+  "line": 2
+ },
+ {
+  "text": "bille",
+  "start": 12.883,
+  "end": 13.063,
+  "line": 2
+ },
+ {
+  "text": "dans",
+  "start": 13.083,
+  "end": 13.203,
+  "line": 2
+ },
+ {
+  "text": "sa",
+  "start": 13.243,
+  "end": 13.323,
+  "line": 2
+ },
+ {
+  "text": "gueule…",
+  "start": 13.383,
+  "end": 13.663,
+  "line": 2
+ },
+ {
+  "text": "au-dessus",
+  "start": 13.843,
+  "end": 14.203,
+  "line": 2
+ },
+ {
+  "text": "d’un",
+  "start": 14.223,
+  "end": 14.343,
+  "line": 2
+ },
+ {
+  "text": "crapaud,",
+  "start": 14.363,
+  "end": 14.803,
+  "line": 2
+ },
+ {
+  "text": "la",
+  "start": 15.123,
+  "end": 15.203,
+  "line": 2
+ },
+ {
+  "text": "bouche",
+  "start": 15.263,
+  "end": 15.484,
+  "line": 2
+ },
+ {
+  "text": "grande",
+  "start": 15.504,
+  "end": 15.724,
+  "line": 2
+ },
+ {
+  "text": "ouverte.",
+  "start": 15.744,
+  "end": 16.184,
+  "line": 2
+ },
+ {
+  "text": "Son",
+  "start": 16.584,
+  "end": 16.724,
+  "line": 3
+ },
+ {
+  "text": "idée :",
+  "start": 16.784,
+  "end": 17.044,
+  "line": 3
+ },
+ {
+  "text": "si",
+  "start": 17.324,
+  "end": 17.404,
+  "line": 3
+ },
+ {
+  "text": "la",
+  "start": 17.484,
+  "end": 17.544,
+  "line": 3
+ },
+ {
+  "text": "terre",
+  "start": 17.604,
+  "end": 17.784,
+  "line": 3
+ },
+ {
+  "text": "tremble,",
+  "start": 17.804,
+  "end": 18.125,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 18.405,
+  "end": 18.485,
+  "line": 3
+ },
+ {
+  "text": "dragon",
+  "start": 18.505,
+  "end": 18.785,
+  "line": 3
+ },
+ {
+  "text": "lâche",
+  "start": 18.825,
+  "end": 19.005,
+  "line": 3
+ },
+ {
+  "text": "sa",
+  "start": 19.045,
+  "end": 19.125,
+  "line": 3
+ },
+ {
+  "text": "bille.",
+  "start": 19.185,
+  "end": 19.445,
+  "line": 3
+ },
+ {
+  "text": "Et",
+  "start": 19.795,
+  "end": 19.855,
+  "line": 3
+ },
+ {
+  "text": "le",
+  "start": 19.895,
+  "end": 19.955,
+  "line": 3
+ },
+ {
+  "text": "crapaud",
+  "start": 20.015,
+  "end": 20.355,
+  "line": 3
+ },
+ {
+  "text": "qui",
+  "start": 20.395,
+  "end": 20.475,
+  "line": 3
+ },
+ {
+  "text": "l’attrape",
+  "start": 20.515,
+  "end": 20.896,
+  "line": 3
+ },
+ {
+  "text": "montre",
+  "start": 20.956,
+  "end": 21.196,
+  "line": 3
+ },
+ {
+  "text": "d’où",
+  "start": 21.256,
+  "end": 21.376,
+  "line": 3
+ },
+ {
+  "text": "vient",
+  "start": 21.396,
+  "end": 21.556,
+  "line": 3
+ },
+ {
+  "text": "le",
+  "start": 21.576,
+  "end": 21.616,
+  "line": 3
+ },
+ {
+  "text": "séisme.",
+  "start": 21.696,
+  "end": 22.176,
+  "line": 3
+ },
+ {
+  "text": "Quelques",
+  "start": 22.576,
+  "end": 22.916,
+  "line": 4
+ },
+ {
+  "text": "années",
+  "start": 22.977,
+  "end": 23.177,
+  "line": 4
+ },
+ {
+  "text": "plus",
+  "start": 23.197,
+  "end": 23.357,
+  "line": 4
+ },
+ {
+  "text": "tard…",
+  "start": 23.397,
+  "end": 23.657,
+  "line": 4
+ },
+ {
+  "text": "clac !",
+  "start": 23.897,
+  "end": 24.217,
+  "line": 4
+ },
+ {
+  "text": "Une",
+  "start": 24.567,
+  "end": 24.707,
+  "line": 4
+ },
+ {
+  "text": "bille",
+  "start": 24.727,
+  "end": 24.907,
+  "line": 4
+ },
+ {
+  "text": "tombe,",
+  "start": 24.947,
+  "end": 25.247,
+  "line": 4
+ },
+ {
+  "text": "du",
+  "start": 25.447,
+  "end": 25.527,
+  "line": 4
+ },
+ {
+  "text": "côté",
+  "start": 25.587,
+  "end": 25.828,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 25.888,
+  "end": 25.948,
+  "line": 4
+ },
+ {
+  "text": "l’ouest.",
+  "start": 25.988,
+  "end": 26.348,
+  "line": 4
+ },
+ {
+  "text": "Sauf",
+  "start": 26.748,
+  "end": 26.908,
+  "line": 5
+ },
+ {
+  "text": "qu’au",
+  "start": 26.968,
+  "end": 27.088,
+  "line": 5
+ },
+ {
+  "text": "palais,",
+  "start": 27.128,
+  "end": 27.448,
+  "line": 5
+ },
+ {
+  "text": "personne",
+  "start": 27.748,
+  "end": 28.129,
+  "line": 5
+ },
+ {
+  "text": "n’a",
+  "start": 28.149,
+  "end": 28.209,
+  "line": 5
+ },
+ {
+  "text": "rien",
+  "start": 28.269,
+  "end": 28.429,
+  "line": 5
+ },
+ {
+  "text": "senti.",
+  "start": 28.489,
+  "end": 28.769,
+  "line": 5
+ },
+ {
+  "text": "Pas",
+  "start": 29.119,
+  "end": 29.239,
+  "line": 5
+ },
+ {
+  "text": "une",
+  "start": 29.259,
+  "end": 29.379,
+  "line": 5
+ },
+ {
+  "text": "secousse.",
+  "start": 29.419,
+  "end": 29.959,
+  "line": 5
+ },
+ {
+  "text": "Pas",
+  "start": 30.309,
+  "end": 30.429,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 30.449,
+  "end": 30.509,
+  "line": 5
+ },
+ {
+  "text": "vase",
+  "start": 30.529,
+  "end": 30.729,
+  "line": 5
+ },
+ {
+  "text": "renversé.",
+  "start": 30.769,
+  "end": 31.189,
+  "line": 5
+ },
+ {
+  "text": "Les",
+  "start": 31.589,
+  "end": 31.689,
+  "line": 6
+ },
+ {
+  "text": "rivaux",
+  "start": 31.729,
+  "end": 31.969,
+  "line": 6
+ },
+ {
+  "text": "de",
+  "start": 31.989,
+  "end": 32.049,
+  "line": 6
+ },
+ {
+  "text": "Zhang Heng",
+  "start": 32.089,
+  "end": 32.53,
+  "line": 6
+ },
+ {
+  "text": "jubilent :",
+  "start": 32.61,
+  "end": 33.01,
+  "line": 6
+ },
+ {
+  "text": "sa",
+  "start": 33.23,
+  "end": 33.31,
+  "line": 6
+ },
+ {
+  "text": "machine",
+  "start": 33.37,
+  "end": 33.71,
+  "line": 6
+ },
+ {
+  "text": "est",
+  "start": 33.75,
+  "end": 33.81,
+  "line": 6
+ },
+ {
+  "text": "détraquée !",
+  "start": 33.81,
+  "end": 34.29,
+  "line": 6
+ },
+ {
+  "text": "Quelques",
+  "start": 34.69,
+  "end": 35.011,
+  "line": 7
+ },
+ {
+  "text": "jours",
+  "start": 35.051,
+  "end": 35.251,
+  "line": 7
+ },
+ {
+  "text": "plus",
+  "start": 35.271,
+  "end": 35.431,
+  "line": 7
+ },
+ {
+  "text": "tard,",
+  "start": 35.451,
+  "end": 35.751,
+  "line": 7
+ },
+ {
+  "text": "un",
+  "start": 36.031,
+  "end": 36.111,
+  "line": 7
+ },
+ {
+  "text": "messager",
+  "start": 36.131,
+  "end": 36.591,
+  "line": 7
+ },
+ {
+  "text": "arrive",
+  "start": 36.611,
+  "end": 36.851,
+  "line": 7
+ },
+ {
+  "text": "au",
+  "start": 36.891,
+  "end": 36.931,
+  "line": 7
+ },
+ {
+  "text": "galop.",
+  "start": 36.951,
+  "end": 37.211,
+  "line": 7
+ },
+ {
+  "text": "Un",
+  "start": 37.611,
+  "end": 37.691,
+  "line": 8
+ },
+ {
+  "text": "séisme",
+  "start": 37.771,
+  "end": 38.131,
+  "line": 8
+ },
+ {
+  "text": "vient",
+  "start": 38.151,
+  "end": 38.311,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 38.331,
+  "end": 38.371,
+  "line": 8
+ },
+ {
+  "text": "frapper",
+  "start": 38.431,
+  "end": 38.731,
+  "line": 8
+ },
+ {
+  "text": "Longxi…",
+  "start": 38.751,
+  "end": 39.051,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 39.371,
+  "end": 39.391,
+  "line": 8
+ },
+ {
+  "text": "l’ouest,",
+  "start": 39.451,
+  "end": 39.791,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 40.091,
+  "end": 40.111,
+  "line": 8
+ },
+ {
+  "text": "des",
+  "start": 40.171,
+  "end": 40.291,
+  "line": 8
+ },
+ {
+  "text": "centaines",
+  "start": 40.311,
+  "end": 40.671,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 40.692,
+  "end": 40.732,
+  "line": 8
+ },
+ {
+  "text": "kilomètres !",
+  "start": 40.792,
+  "end": 41.352,
+  "line": 8
+ },
+ {
+  "text": "La",
+  "start": 41.752,
+  "end": 41.832,
+  "line": 9
+ },
+ {
+  "text": "jarre",
+  "start": 41.892,
+  "end": 42.072,
+  "line": 9
+ },
+ {
+  "text": "l’avait",
+  "start": 42.072,
+  "end": 42.332,
+  "line": 9
+ },
+ {
+  "text": "senti",
+  "start": 42.352,
+  "end": 42.612,
+  "line": 9
+ },
+ {
+  "text": "avant",
+  "start": 42.692,
+  "end": 42.872,
+  "line": 9
+ },
+ {
+  "text": "tout",
+  "start": 42.932,
+  "end": 43.052,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 43.072,
+  "end": 43.133,
+  "line": 9
+ },
+ {
+  "text": "monde !",
+  "start": 43.153,
+  "end": 43.413,
+  "line": 9
+ },
+ {
+  "text": "Le",
+  "start": 43.813,
+  "end": 43.893,
+  "line": 10
+ },
+ {
+  "text": "secret ?",
+  "start": 43.953,
+  "end": 44.313,
+  "line": 10
+ },
+ {
+  "text": "On",
+  "start": 44.663,
+  "end": 44.723,
+  "line": 10
+ },
+ {
+  "text": "pense",
+  "start": 44.783,
+  "end": 45.004,
+  "line": 10
+ },
+ {
+  "text": "qu’un",
+  "start": 45.024,
+  "end": 45.184,
+  "line": 10
+ },
+ {
+  "text": "pendule",
+  "start": 45.204,
+  "end": 45.524,
+  "line": 10
+ },
+ {
+  "text": "pendait",
+  "start": 45.564,
+  "end": 45.844,
+  "line": 10
+ },
+ {
+  "text": "à",
+  "start": 45.864,
+  "end": 45.884,
+  "line": 10
+ },
+ {
+  "text": "l’intérieur.",
+  "start": 45.904,
+  "end": 46.504,
+  "line": 10
+ },
+ {
+  "text": "La",
+  "start": 46.854,
+  "end": 46.914,
+  "line": 10
+ },
+ {
+  "text": "moindre",
+  "start": 46.974,
+  "end": 47.214,
+  "line": 10
+ },
+ {
+  "text": "vibration",
+  "start": 47.254,
+  "end": 47.715,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 47.755,
+  "end": 47.815,
+  "line": 10
+ },
+ {
+  "text": "faisait",
+  "start": 47.875,
+  "end": 48.155,
+  "line": 10
+ },
+ {
+  "text": "pencher…",
+  "start": 48.175,
+  "end": 48.575,
+  "line": 10
+ },
+ {
+  "text": "et",
+  "start": 48.875,
+  "end": 48.935,
+  "line": 10
+ },
+ {
+  "text": "ouvrait",
+  "start": 48.975,
+  "end": 49.235,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 49.255,
+  "end": 49.315,
+  "line": 10
+ },
+ {
+  "text": "bonne",
+  "start": 49.355,
+  "end": 49.535,
+  "line": 10
+ },
+ {
+  "text": "gueule",
+  "start": 49.575,
+  "end": 49.775,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 49.795,
+  "end": 49.855,
+  "line": 10
+ },
+ {
+  "text": "dragon.",
+  "start": 49.895,
+  "end": 50.195,
+  "line": 10
+ },
+ {
+  "text": "La",
+  "start": 50.595,
+  "end": 50.675,
+  "line": 11
+ },
+ {
+  "text": "jarre",
+  "start": 50.735,
+  "end": 50.935,
+  "line": 11
+ },
+ {
+  "text": "originale",
+  "start": 50.955,
+  "end": 51.395,
+  "line": 11
+ },
+ {
+  "text": "a",
+  "start": 51.415,
+  "end": 51.435,
+  "line": 11
+ },
+ {
+  "text": "disparu.",
+  "start": 51.475,
+  "end": 51.915,
+  "line": 11
+ },
+ {
+  "text": "Personne",
+  "start": 52.265,
+  "end": 52.665,
+  "line": 11
+ },
+ {
+  "text": "ne",
+  "start": 52.685,
+  "end": 52.726,
+  "line": 11
+ },
+ {
+  "text": "sait",
+  "start": 52.806,
+  "end": 52.946,
+  "line": 11
+ },
+ {
+  "text": "exactement",
+  "start": 52.966,
+  "end": 53.486,
+  "line": 11
+ },
+ {
+  "text": "comment",
+  "start": 53.526,
+  "end": 53.766,
+  "line": 11
+ },
+ {
+  "text": "elle",
+  "start": 53.766,
+  "end": 53.866,
+  "line": 11
+ },
+ {
+  "text": "marchait.",
+  "start": 53.886,
+  "end": 54.266,
+  "line": 11
+ },
+ {
+  "text": "Mais",
+  "start": 54.666,
+  "end": 54.806,
+  "line": 12
+ },
+ {
+  "text": "c’est",
+  "start": 54.826,
+  "end": 54.946,
+  "line": 12
+ },
+ {
+  "text": "l’ancêtre",
+  "start": 54.946,
+  "end": 55.407,
+  "line": 12
+ },
+ {
+  "text": "de",
+  "start": 55.447,
+  "end": 55.487,
+  "line": 12
+ },
+ {
+  "text": "nos",
+  "start": 55.547,
+  "end": 55.647,
+  "line": 12
+ },
+ {
+  "text": "sismographes.",
+  "start": 55.687,
+  "end": 56.427,
+  "line": 12
+ },
+ {
+  "text": "Il",
+  "start": 56.777,
+  "end": 56.857,
+  "line": 12
+ },
+ {
+  "text": "y",
+  "start": 56.897,
+  "end": 56.937,
+  "line": 12
+ },
+ {
+  "text": "a",
+  "start": 56.977,
+  "end": 56.997,
+  "line": 12
+ },
+ {
+  "text": "près",
+  "start": 57.097,
+  "end": 57.237,
+  "line": 12
+ },
+ {
+  "text": "de",
+  "start": 57.277,
+  "end": 57.317,
+  "line": 12
+ },
+ {
+  "text": "deux",
+  "start": 57.397,
+  "end": 57.517,
+  "line": 12
+ },
+ {
+  "text": "mille",
+  "start": 57.537,
+  "end": 57.717,
+  "line": 12
+ },
+ {
+  "text": "ans.",
+  "start": 57.717,
+  "end": 57.817,
+  "line": 12
+ },
+ {
+  "text": "Alors",
+  "start": 58.217,
+  "end": 58.457,
+  "line": 13
+ },
+ {
+  "text": "la",
+  "start": 58.477,
+  "end": 58.537,
+  "line": 13
+ },
+ {
+  "text": "prochaine",
+  "start": 58.577,
+  "end": 58.957,
+  "line": 13
+ },
+ {
+  "text": "fois",
+  "start": 58.997,
+  "end": 59.177,
+  "line": 13
+ },
+ {
+  "text": "que",
+  "start": 59.197,
+  "end": 59.297,
+  "line": 13
+ },
+ {
+  "text": "tout",
+  "start": 59.377,
+  "end": 59.517,
+  "line": 13
+ },
+ {
+  "text": "le",
+  "start": 59.517,
+  "end": 59.577,
+  "line": 13
+ },
+ {
+  "text": "monde",
+  "start": 59.617,
+  "end": 59.797,
+  "line": 13
+ },
+ {
+  "text": "se",
+  "start": 59.837,
+  "end": 59.917,
+  "line": 13
+ },
+ {
+  "text": "moque",
+  "start": 59.977,
+  "end": 60.157,
+  "line": 13
+ },
+ {
+  "text": "d’une",
+  "start": 60.197,
+  "end": 60.317,
+  "line": 13
+ },
+ {
+  "text": "drôle",
+  "start": 60.337,
+  "end": 60.578,
+  "line": 13
+ },
+ {
+  "text": "d’invention…",
+  "start": 60.578,
+  "end": 61.078,
+  "line": 13
+ },
+ {
+  "text": "souviens-toi :",
+  "start": 61.358,
+  "end": 61.838,
+  "line": 13
+ }
+]

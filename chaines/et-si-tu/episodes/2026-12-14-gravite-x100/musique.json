@@ -1,0 +1,18 @@
+{
+ "duree_s": 564.18,
+ "tonalite": "ré mineur",
+ "tempo": 84,
+ "graine": 7,
+ "sous_voix_lu": 22,
+ "remontee_db": 2,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 564.18,
+   "ambiance": "calme",
+   "melodie": false
+  }
+ ],
+ "evenements": [],
+ "bruitages": []
+}

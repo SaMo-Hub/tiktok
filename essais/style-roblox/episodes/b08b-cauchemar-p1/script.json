@@ -1,0 +1,178 @@
+{
+ "titre": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière. (partie 1)",
+ "serie": "Dans ce monde…",
+ "partie": 1,
+ "affichage": {
+  "vingt ans": "20 ans",
+  "trois heures": "3 h",
+  "un pour cent": "1 %",
+  "dix centimètres": "10 cm"
+ },
+ "carton_final": "Tu lui aurais raconté quelle histoire, toi ?",
+ "suite": "b08c-cauchemar-p2",
+ "lignes": [
+  [
+   "lucas",
+   "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière."
+  ],
+  [
+   "lucas",
+   "Une veilleuse allumée, et ils restent derrière la porte. Ils grattent un peu. Et ils repartent.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Clic. Tu es tranquille.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Le principal dort avec un lampadaire dans sa chambre. Un vrai. Celui de la rue.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Papi dort avec la télé allumée depuis vingt ans. Il dit que c'est pour les cauchemars. Mamie dit que c'est pour le foot.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le boulanger se lève à trois heures. Les cauchemars n'ont jamais eu le temps.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Et Hugo dort avec une lampe frontale. Il ne l'enlève jamais. Même sur la photo de classe.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Moi, c'est Lucas. Ma petite sœur, Clémence, a une veilleuse en forme de lapin.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Tous les soirs, elle me demande une histoire. Et tous les soirs, je m'endors avant la fin.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Elle me pince. Et elle dit toujours la même chose.",
+   0.2
+  ],
+  [
+   "clemence",
+   "Et après ?",
+   0.5
+  ],
+  [
+   "lucas",
+   "Je n'ai jamais su. Je n'ai jamais fini une histoire de ma vie.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Et puis un soir d'orage, grande panne. Toute la ville dans le noir.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le boulanger, lui, dormait déjà. Tranquille.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le lampadaire du principal s'est éteint. La télé de Papi aussi. Il a hurlé. C'était la mi-temps.",
+   0.3
+  ],
+  [
+   "lucas",
+   "La frontale de Hugo a tenu quatre minutes.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Clic. Clic. Le lapin ne s'allumait plus.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Mon téléphone, un pour cent. Il s'est éteint sur la lampe torche.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Et sous la porte, quelque chose de noir s'est glissé.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Un cauchemar. Grand comme l'armoire. Avec des dents partout. Même sur la langue.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Il sentait le placard et la vieille chaussette.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Clémence n'a pas crié. Elle m'a juste tendu un livre.",
+   0.3
+  ],
+  [
+   "clemence",
+   "Lucas. Raconte.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Il faisait noir. Je ne pouvais pas lire.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le cauchemar s'est penché sur son lit. Ses dents à dix centimètres de sa joue.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Alors j'ai inventé.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Il était une fois un chevalier qui avait peur des poules.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Il avait une épée, un cheval, et un poulailler sous sa fenêtre.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Le cauchemar s'est arrêté. Il a tourné la tête vers moi.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Et il s'est assis.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Il écoutait.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Le problème, c'est que moi, je m'endors toujours avant la fin.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Et cette nuit, si je m'endormais…"
+  ]
+ ]
+}

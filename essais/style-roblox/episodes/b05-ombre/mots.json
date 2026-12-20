@@ -1,0 +1,1629 @@
+{
+"duree": 67.09,
+"mots": [
+{
+"mot": "Dans",
+"debut": 0.25,
+"fin": 0.316,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "ce",
+"debut": 0.316,
+"fin": 0.429,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "monde",
+"debut": 0.429,
+"fin": 0.713,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "ton",
+"debut": 0.903,
+"fin": 0.988,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 0.988,
+"fin": 1.225,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "montre",
+"debut": 1.225,
+"fin": 1.48,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "qui",
+"debut": 1.48,
+"fin": 1.566,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "tu",
+"debut": 1.566,
+"fin": 1.67,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "es",
+"debut": 1.67,
+"fin": 1.689,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "vraiment",
+"debut": 1.689,
+"fin": 2.03,
+"ligne": 0,
+"qui": "jade"
+},
+{
+"mot": "Pas",
+"debut": 2.444,
+"fin": 2.484,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "ce",
+"debut": 2.484,
+"fin": 2.551,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "que",
+"debut": 2.551,
+"fin": 2.626,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "tu",
+"debut": 2.626,
+"fin": 2.73,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "dis",
+"debut": 2.73,
+"fin": 2.958,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "Ce",
+"debut": 3.235,
+"fin": 3.386,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "que",
+"debut": 3.386,
+"fin": 3.472,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "tu",
+"debut": 3.472,
+"fin": 3.614,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "es",
+"debut": 3.614,
+"fin": 3.765,
+"ligne": 1,
+"qui": "jade"
+},
+{
+"mot": "Le",
+"debut": 4.372,
+"fin": 4.436,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "boulanger",
+"debut": 4.436,
+"fin": 4.881,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "tout",
+"debut": 5.08,
+"fin": 5.155,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "couvert",
+"debut": 5.155,
+"fin": 5.383,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 5.383,
+"fin": 5.458,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "farine",
+"debut": 5.459,
+"fin": 5.809,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "a",
+"debut": 6.065,
+"fin": 6.093,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "une",
+"debut": 6.093,
+"fin": 6.207,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 6.207,
+"fin": 6.368,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 6.368,
+"fin": 6.434,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "danseuse",
+"debut": 6.434,
+"fin": 6.737,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "étoile",
+"debut": 6.737,
+"fin": 7.154,
+"ligne": 2,
+"qui": "jade"
+},
+{
+"mot": "Le",
+"debut": 7.633,
+"fin": 7.686,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "principal",
+"debut": 7.686,
+"fin": 8.055,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "du",
+"debut": 8.055,
+"fin": 8.131,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "collège",
+"debut": 8.131,
+"fin": 8.528,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "si",
+"debut": 8.718,
+"fin": 8.841,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "sévère",
+"debut": 8.841,
+"fin": 9.248,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "a",
+"debut": 9.504,
+"fin": 9.532,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "une",
+"debut": 9.532,
+"fin": 9.636,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 9.636,
+"fin": 9.807,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "d'enfant",
+"debut": 9.807,
+"fin": 10.053,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "qui",
+"debut": 10.053,
+"fin": 10.167,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "boude",
+"debut": 10.167,
+"fin": 10.498,
+"ligne": 3,
+"qui": "jade"
+},
+{
+"mot": "L'ombre",
+"debut": 10.988,
+"fin": 11.207,
+"ligne": 4,
+"qui": "jade"
+},
+{
+"mot": "du",
+"debut": 11.207,
+"fin": 11.282,
+"ligne": 4,
+"qui": "jade"
+},
+{
+"mot": "maire",
+"debut": 11.282,
+"fin": 11.434,
+"ligne": 4,
+"qui": "jade"
+},
+{
+"mot": "vote",
+"debut": 11.434,
+"fin": 11.699,
+"ligne": 4,
+"qui": "jade"
+},
+{
+"mot": "pour",
+"debut": 11.699,
+"fin": 11.822,
+"ligne": 4,
+"qui": "jade"
+},
+{
+"mot": "l'autre",
+"debut": 11.822,
+"fin": 12.03,
+"ligne": 4,
+"qui": "jade"
+},
+{
+"mot": "candidat",
+"debut": 12.03,
+"fin": 12.438,
+"ligne": 4,
+"qui": "jade"
+},
+{
+"mot": "Papi",
+"debut": 13.034,
+"fin": 13.289,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "a",
+"debut": 13.289,
+"fin": 13.336,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "une",
+"debut": 13.336,
+"fin": 13.431,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 13.431,
+"fin": 13.602,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 13.602,
+"fin": 13.687,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "chevalier",
+"debut": 13.687,
+"fin": 14.16,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "Il",
+"debut": 14.431,
+"fin": 14.602,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "dit",
+"debut": 14.602,
+"fin": 14.687,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "que",
+"debut": 14.687,
+"fin": 14.782,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "c'est",
+"debut": 14.782,
+"fin": 14.877,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "la",
+"debut": 14.877,
+"fin": 14.943,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "lumière",
+"debut": 14.943,
+"fin": 15.359,
+"ligne": 5,
+"qui": "jade"
+},
+{
+"mot": "Moi",
+"debut": 15.956,
+"fin": 16.172,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "c'est",
+"debut": 16.457,
+"fin": 16.58,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "Jade",
+"debut": 16.58,
+"fin": 16.921,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "Mon",
+"debut": 17.164,
+"fin": 17.297,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 17.297,
+"fin": 17.666,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "Une",
+"debut": 17.931,
+"fin": 18.092,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "fille",
+"debut": 18.092,
+"fin": 18.385,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "les",
+"debut": 18.622,
+"fin": 18.669,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "bras",
+"debut": 18.669,
+"fin": 18.802,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "croisés",
+"debut": 18.802,
+"fin": 19.2,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "Pfff",
+"debut": 19.446,
+"fin": 20.1,
+"ligne": 6,
+"qui": "jade"
+},
+{
+"mot": "Et",
+"debut": 20.641,
+"fin": 20.67,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "ma",
+"debut": 20.67,
+"fin": 20.755,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "petite",
+"debut": 20.755,
+"fin": 20.982,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "sœur",
+"debut": 20.982,
+"fin": 21.285,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "Clémence",
+"debut": 21.446,
+"fin": 21.91,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "cachait",
+"debut": 22.071,
+"fin": 22.28,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "la",
+"debut": 22.28,
+"fin": 22.365,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "sienne",
+"debut": 22.365,
+"fin": 22.753,
+"ligne": 7,
+"qui": "jade"
+},
+{
+"mot": "Elle",
+"debut": 23.349,
+"fin": 23.426,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "marchait",
+"debut": 23.426,
+"fin": 23.634,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "toujours",
+"debut": 23.634,
+"fin": 23.871,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "collée",
+"debut": 23.871,
+"fin": 24.06,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "aux",
+"debut": 24.061,
+"fin": 24.098,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "murs",
+"debut": 24.098,
+"fin": 24.382,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "du",
+"debut": 24.61,
+"fin": 24.667,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "côté",
+"debut": 24.667,
+"fin": 24.846,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 24.847,
+"fin": 24.932,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "l'ombre",
+"debut": 24.932,
+"fin": 25.292,
+"ligne": 8,
+"qui": "jade"
+},
+{
+"mot": "Elle",
+"debut": 25.663,
+"fin": 25.745,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "sortait",
+"debut": 25.745,
+"fin": 26.01,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "avec",
+"debut": 26.01,
+"fin": 26.19,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "un",
+"debut": 26.19,
+"fin": 26.228,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "parapluie",
+"debut": 26.228,
+"fin": 26.72,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "Même",
+"debut": 26.97,
+"fin": 27.235,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "quand",
+"debut": 27.235,
+"fin": 27.33,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "il",
+"debut": 27.33,
+"fin": 27.453,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "ne",
+"debut": 27.453,
+"fin": 27.519,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "pleuvait",
+"debut": 27.519,
+"fin": 27.727,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "pas",
+"debut": 27.727,
+"fin": 27.945,
+"ligne": 9,
+"qui": "jade"
+},
+{
+"mot": "Le",
+"debut": 28.464,
+"fin": 28.535,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "soir",
+"debut": 28.535,
+"fin": 28.848,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "elle",
+"debut": 29.075,
+"fin": 29.113,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "me",
+"debut": 29.113,
+"fin": 29.179,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "regardait",
+"debut": 29.179,
+"fin": 29.482,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "faire",
+"debut": 29.482,
+"fin": 29.615,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "mes",
+"debut": 29.615,
+"fin": 29.681,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "devoirs",
+"debut": 29.681,
+"fin": 30.079,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "Elle",
+"debut": 30.347,
+"fin": 30.489,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "tenait",
+"debut": 30.489,
+"fin": 30.678,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "son",
+"debut": 30.678,
+"fin": 30.782,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "stylo",
+"debut": 30.782,
+"fin": 31.048,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "comme",
+"debut": 31.048,
+"fin": 31.19,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "moi",
+"debut": 31.19,
+"fin": 31.417,
+"ligne": 10,
+"qui": "jade"
+},
+{
+"mot": "Moi",
+"debut": 32.001,
+"fin": 32.202,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "je",
+"debut": 32.449,
+"fin": 32.505,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "n'avais",
+"debut": 32.505,
+"fin": 32.666,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "pas",
+"debut": 32.666,
+"fin": 32.761,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "le",
+"debut": 32.761,
+"fin": 32.846,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "temps",
+"debut": 32.846,
+"fin": 32.96,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "pour",
+"debut": 32.96,
+"fin": 33.121,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "elle",
+"debut": 33.121,
+"fin": 33.358,
+"ligne": 11,
+"qui": "jade"
+},
+{
+"mot": "Je",
+"debut": 33.748,
+"fin": 33.822,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "claquais",
+"debut": 33.822,
+"fin": 34.05,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "les",
+"debut": 34.05,
+"fin": 34.125,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "portes",
+"debut": 34.125,
+"fin": 34.552,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "Je",
+"debut": 34.807,
+"fin": 34.959,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "lui",
+"debut": 34.959,
+"fin": 35.044,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "disais",
+"debut": 35.044,
+"fin": 35.262,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 35.271,
+"fin": 35.347,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "me",
+"debut": 35.347,
+"fin": 35.404,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "laisser",
+"debut": 35.404,
+"fin": 35.584,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "tranquille",
+"debut": 35.584,
+"fin": 36.067,
+"ligne": 12,
+"qui": "jade"
+},
+{
+"mot": "Et",
+"debut": 36.548,
+"fin": 36.589,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "mon",
+"debut": 36.589,
+"fin": 36.683,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 36.683,
+"fin": 36.939,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "croisait",
+"debut": 36.939,
+"fin": 37.176,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "les",
+"debut": 37.176,
+"fin": 37.242,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "bras",
+"debut": 37.242,
+"fin": 37.412,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "un",
+"debut": 37.412,
+"fin": 37.45,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "peu",
+"debut": 37.45,
+"fin": 37.536,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "plus",
+"debut": 37.536,
+"fin": 37.649,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "fort",
+"debut": 37.649,
+"fin": 37.99,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "Pfff",
+"debut": 38.234,
+"fin": 38.887,
+"ligne": 13,
+"qui": "jade"
+},
+{
+"mot": "Un",
+"debut": 39.627,
+"fin": 39.674,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "dimanche",
+"debut": 39.674,
+"fin": 40.081,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "au",
+"debut": 40.223,
+"fin": 40.252,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "parc",
+"debut": 40.252,
+"fin": 40.555,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "un",
+"debut": 40.782,
+"fin": 40.83,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "coup",
+"debut": 40.83,
+"fin": 40.934,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 40.934,
+"fin": 41.009,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "vent",
+"debut": 41.009,
+"fin": 41.18,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "a",
+"debut": 41.18,
+"fin": 41.237,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "emporté",
+"debut": 41.237,
+"fin": 41.53,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "son",
+"debut": 41.53,
+"fin": 41.634,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "parapluie",
+"debut": 41.634,
+"fin": 42.108,
+"ligne": 14,
+"qui": "jade"
+},
+{
+"mot": "En",
+"debut": 42.598,
+"fin": 42.647,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "plein",
+"debut": 42.647,
+"fin": 42.799,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "soleil",
+"debut": 42.799,
+"fin": 43.177,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "tout",
+"debut": 43.405,
+"fin": 43.48,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "le",
+"debut": 43.48,
+"fin": 43.537,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "monde",
+"debut": 43.537,
+"fin": 43.689,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "a",
+"debut": 43.689,
+"fin": 43.727,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "vu",
+"debut": 43.727,
+"fin": 43.831,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "son",
+"debut": 43.831,
+"fin": 43.954,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 43.954,
+"fin": 44.295,
+"ligne": 15,
+"qui": "jade"
+},
+{
+"mot": "Pas",
+"debut": 44.862,
+"fin": 44.909,
+"ligne": 16,
+"qui": "jade"
+},
+{
+"mot": "une",
+"debut": 44.909,
+"fin": 44.995,
+"ligne": 16,
+"qui": "jade"
+},
+{
+"mot": "princesse",
+"debut": 44.995,
+"fin": 45.553,
+"ligne": 16,
+"qui": "jade"
+},
+{
+"mot": "Pas",
+"debut": 45.803,
+"fin": 45.917,
+"ligne": 16,
+"qui": "jade"
+},
+{
+"mot": "une",
+"debut": 45.917,
+"fin": 46.002,
+"ligne": 16,
+"qui": "jade"
+},
+{
+"mot": "danseuse",
+"debut": 46.002,
+"fin": 46.504,
+"ligne": 16,
+"qui": "jade"
+},
+{
+"mot": "C'était",
+"debut": 47.414,
+"fin": 47.615,
+"ligne": 17,
+"qui": "jade"
+},
+{
+"mot": "moi",
+"debut": 47.615,
+"fin": 47.87,
+"ligne": 17,
+"qui": "jade"
+},
+{
+"mot": "Mes",
+"debut": 48.563,
+"fin": 48.643,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "cheveux",
+"debut": 48.643,
+"fin": 49.022,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "Mon",
+"debut": 49.287,
+"fin": 49.457,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "sac",
+"debut": 49.457,
+"fin": 49.845,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "Ma",
+"debut": 50.104,
+"fin": 50.256,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "façon",
+"debut": 50.256,
+"fin": 50.492,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 50.492,
+"fin": 50.568,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "marcher",
+"debut": 50.568,
+"fin": 50.947,
+"ligne": 18,
+"qui": "jade"
+},
+{
+"mot": "Pardon",
+"debut": 51.54,
+"fin": 51.897,
+"ligne": 19,
+"qui": "clemence"
+},
+{
+"mot": "Je",
+"debut": 52.662,
+"fin": 52.84,
+"ligne": 19,
+"qui": "clemence"
+},
+{
+"mot": "voulais",
+"debut": 52.852,
+"fin": 53.108,
+"ligne": 19,
+"qui": "clemence"
+},
+{
+"mot": "juste",
+"debut": 53.119,
+"fin": 53.454,
+"ligne": 19,
+"qui": "clemence"
+},
+{
+"mot": "te",
+"debut": 53.465,
+"fin": 53.588,
+"ligne": 19,
+"qui": "clemence"
+},
+{
+"mot": "ressembler",
+"debut": 53.599,
+"fin": 54.191,
+"ligne": 19,
+"qui": "clemence"
+},
+{
+"mot": "Ton",
+"debut": 54.989,
+"fin": 55.058,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 55.058,
+"fin": 55.352,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "c'est",
+"debut": 55.598,
+"fin": 55.683,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "ce",
+"debut": 55.683,
+"fin": 55.73,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "que",
+"debut": 55.73,
+"fin": 55.797,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "tu",
+"debut": 55.797,
+"fin": 55.901,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "veux",
+"debut": 55.901,
+"fin": 55.977,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "devenir",
+"debut": 55.977,
+"fin": 56.422,
+"ligne": 20,
+"qui": "jade"
+},
+{
+"mot": "Et",
+"debut": 56.911,
+"fin": 56.94,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "ma",
+"debut": 56.94,
+"fin": 57.044,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "sœur",
+"debut": 57.044,
+"fin": 57.243,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "voulait",
+"debut": 57.243,
+"fin": 57.385,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "devenir",
+"debut": 57.385,
+"fin": 57.632,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "une",
+"debut": 57.632,
+"fin": 57.717,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "fille",
+"debut": 57.717,
+"fin": 57.916,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "qui",
+"debut": 57.916,
+"fin": 58.01,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "claque",
+"debut": 58.01,
+"fin": 58.209,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "les",
+"debut": 58.209,
+"fin": 58.275,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "portes",
+"debut": 58.275,
+"fin": 58.673,
+"ligne": 21,
+"qui": "jade"
+},
+{
+"mot": "Ce",
+"debut": 59.4,
+"fin": 59.495,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "soir-là",
+"debut": 59.495,
+"fin": 59.864,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "j'ai",
+"debut": 60.073,
+"fin": 60.129,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "décroisé",
+"debut": 60.129,
+"fin": 60.451,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "les",
+"debut": 60.451,
+"fin": 60.527,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "bras",
+"debut": 60.527,
+"fin": 60.783,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "Il",
+"debut": 61.042,
+"fin": 61.193,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "fallait",
+"debut": 61.193,
+"fin": 61.363,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "que",
+"debut": 61.363,
+"fin": 61.449,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "je",
+"debut": 61.449,
+"fin": 61.524,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "devienne",
+"debut": 61.524,
+"fin": 61.79,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "quelqu'un",
+"debut": 61.79,
+"fin": 62.045,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "de",
+"debut": 62.045,
+"fin": 62.121,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "bien",
+"debut": 62.121,
+"fin": 62.386,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "Vite",
+"debut": 62.651,
+"fin": 63.087,
+"ligne": 22,
+"qui": "jade"
+},
+{
+"mot": "Mon",
+"debut": 63.834,
+"fin": 63.924,
+"ligne": 23,
+"qui": "jade"
+},
+{
+"mot": "ombre",
+"debut": 63.924,
+"fin": 64.189,
+"ligne": 23,
+"qui": "jade"
+},
+{
+"mot": "elle",
+"debut": 64.435,
+"fin": 64.624,
+"ligne": 23,
+"qui": "jade"
+},
+{
+"mot": "a",
+"debut": 64.918,
+"fin": 64.937,
+"ligne": 23,
+"qui": "jade"
+},
+{
+"mot": "mis",
+"debut": 64.937,
+"fin": 65.031,
+"ligne": 23,
+"qui": "jade"
+},
+{
+"mot": "trois",
+"debut": 65.031,
+"fin": 65.174,
+"ligne": 23,
+"qui": "jade"
+},
+{
+"mot": "semaines",
+"debut": 65.174,
+"fin": 65.552,
+"ligne": 23,
+"qui": "jade"
+},
+{
+"mot": "Pfff",
+"debut": 65.805,
+"fin": 66.449,
+"ligne": 23,
+"qui": "jade"
+}
+]
+}

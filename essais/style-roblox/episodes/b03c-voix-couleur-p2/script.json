@@ -1,0 +1,191 @@
+{
+ "titre": "Dans ce monde, à treize ans, ta voix prend une couleur. (partie 2)",
+ "serie": "Dans ce monde…",
+ "partie": 2,
+ "affichage": {
+  "treize ans": "13 ans",
+  "vingt euros": "20 €",
+  "six heures": "6 h"
+ },
+ "lignes": [
+  [
+   "lucas",
+   "Dans ce monde, à treize ans, ta voix prend une couleur."
+  ],
+  [
+   "lucas",
+   "La mienne est sortie grise. Et devant Hugo, j'allais la rendre rouge. Pour la vie.",
+   0.2
+  ],
+  [
+   "lucas",
+   "J'ai ouvert la bouche. Et Clémence m'a pris la main.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Pouf.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Violet.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Hugo a voulu rire. Pouf, rose pâle.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Le violet, ça n'existait pas. Le soir même, j'étais aux infos.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le présentateur m'a demandé de dire bonjour. Ma main gauche sortait du cadre. Clémence était sous la table.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Toute la ville voulait du violet."
+  ],
+  [
+   "lucas",
+   "Le principal a tenu la main du boulanger. Pouf. Marron.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Les menteurs ont essayé à deux. Pouf, rouge. Mais en stéréo.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Papi a pris la main de Mamie pendant le Monopoly. Rouge. Elle l'a lâchée.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Les jumelles de la boulangerie ont essayé. Pouf. Beige. Elles en ont pleuré.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Hugo a essayé avec toute sa bande. Pouf, pouf, pouf. Rouge, rouge, rouge.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Moi, il me suffisait de Clémence.",
+   0.5
+  ],
+  [
+   "lucas",
+   "À la cantine, on me servait en premier. Le prof m'interrogeait juste pour la couleur.",
+   0.2
+  ],
+  [
+   "lucas",
+   "Hugo mangeait tout seul. Plus personne ne voulait de son rouge.",
+   0.4
+  ],
+  [
+   "lucas",
+   "On me demandait des autographes. Je signais de la main droite. La gauche était prise.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Une marque de feutres m'a proposé un contrat. Violets, évidemment.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Alors j'ai parlé. Tout le temps. Partout. Clémence accrochée à ma main.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Elle ne lâchait jamais. Même quand elle bâillait.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le soir, elle ne chantonnait plus en se brossant les dents.",
+   0.3
+  ],
+  [
+   "lucas",
+   "En classe, elle s'endormait. La maîtresse a écrit dans son cahier : Clémence est toute pâle.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Ses dessins n'avaient plus de couleur. Que des traits. Je croyais qu'elle grandissait.",
+   0.5
+  ],
+  [
+   "lucas",
+   "Un soir, elle m'a demandé une histoire. Sans me tenir la main. En gris.",
+   0.3
+  ],
+  [
+   "lucas",
+   "J'ai dit : demain. En violet, c'est plus joli.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Le lendemain, elle ne m'a pas réveillé à six heures.",
+   0.6
+  ],
+  [
+   "lucas",
+   "À l'hôpital, le docteur a sorti la machine. Celle qui lit les couleurs cachées.",
+   0.3
+  ],
+  [
+   "lucas",
+   "Le docteur a soupiré. Un gris, ça change une fois. Un bleu, ça s'use.",
+   0.4
+  ],
+  [
+   "lucas",
+   "Sa voix à elle était bleue. Bleu clair. Il n'en restait presque plus.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Le violet, ce n'était pas moi.",
+   0.4
+  ],
+  [
+   "lucas",
+   "C'était son bleu. Mélangé à mon gris.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Chaque mot que je disais, c'est elle qui le payait.",
+   0.6
+  ],
+  [
+   "lucas",
+   "Elle a ouvert les yeux. Elle m'a tendu la main.",
+   0.3
+  ],
+  [
+   "clemence",
+   "Prends. Ça ne fait pas mal.",
+   0.8
+  ],
+  [
+   "lucas",
+   "Demain, je passe à la télé."
+  ]
+ ],
+ "carton_final": "Tu lui aurais lâché la main ?",
+ "suite": null
+}

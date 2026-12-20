@@ -1,0 +1,1556 @@
+[
+ {
+  "text": "Ce",
+  "start": 0.26,
+  "end": 0.34,
+  "line": 0
+ },
+ {
+  "text": "bouclier",
+  "start": 0.4,
+  "end": 0.74,
+  "line": 0
+ },
+ {
+  "text": "arrête",
+  "start": 0.76,
+  "end": 1.02,
+  "line": 0
+ },
+ {
+  "text": "tout,",
+  "start": 1.06,
+  "end": 1.24,
+  "line": 0
+ },
+ {
+  "text": "et",
+  "start": 1.36,
+  "end": 1.42,
+  "line": 0
+ },
+ {
+  "text": "cette",
+  "start": 1.48,
+  "end": 1.66,
+  "line": 0
+ },
+ {
+  "text": "lance",
+  "start": 1.68,
+  "end": 1.9,
+  "line": 0
+ },
+ {
+  "text": "perce",
+  "start": 1.92,
+  "end": 2.18,
+  "line": 0
+ },
+ {
+  "text": "tout.",
+  "start": 2.22,
+  "end": 2.38,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.6,
+  "end": 2.68,
+  "line": 1
+ },
+ {
+  "text": "cette",
+  "start": 2.74,
+  "end": 2.9,
+  "line": 1
+ },
+ {
+  "text": "dispute",
+  "start": 2.92,
+  "end": 3.28,
+  "line": 1
+ },
+ {
+  "text": "a",
+  "start": 3.32,
+  "end": 3.36,
+  "line": 1
+ },
+ {
+  "text": "donné",
+  "start": 3.4,
+  "end": 3.58,
+  "line": 1
+ },
+ {
+  "text": "un",
+  "start": 3.66,
+  "end": 3.74,
+  "line": 1
+ },
+ {
+  "text": "mot",
+  "start": 3.76,
+  "end": 3.86,
+  "line": 1
+ },
+ {
+  "text": "que",
+  "start": 3.88,
+  "end": 3.98,
+  "line": 1
+ },
+ {
+  "text": "plus",
+  "start": 4.04,
+  "end": 4.24,
+  "line": 1
+ },
+ {
+  "text": "d'un",
+  "start": 4.3,
+  "end": 4.42,
+  "line": 1
+ },
+ {
+  "text": "milliard",
+  "start": 4.44,
+  "end": 4.76,
+  "line": 1
+ },
+ {
+  "text": "de",
+  "start": 4.8,
+  "end": 4.86,
+  "line": 1
+ },
+ {
+  "text": "gens",
+  "start": 4.92,
+  "end": 5.08,
+  "line": 1
+ },
+ {
+  "text": "utilisent",
+  "start": 5.12,
+  "end": 5.5,
+  "line": 1
+ },
+ {
+  "text": "encore.",
+  "start": 5.5,
+  "end": 5.9,
+  "line": 1
+ },
+ {
+  "text": "Chine,",
+  "start": 6.12,
+  "end": 6.38,
+  "line": 2
+ },
+ {
+  "text": "il",
+  "start": 6.5,
+  "end": 6.58,
+  "line": 2
+ },
+ {
+  "text": "y",
+  "start": 6.62,
+  "end": 6.64,
+  "line": 2
+ },
+ {
+  "text": "a",
+  "start": 6.68,
+  "end": 6.7,
+  "line": 2
+ },
+ {
+  "text": "plus",
+  "start": 6.76,
+  "end": 6.9,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 6.92,
+  "end": 6.981,
+  "line": 2
+ },
+ {
+  "text": "deux",
+  "start": 7.041,
+  "end": 7.161,
+  "line": 2
+ },
+ {
+  "text": "mille",
+  "start": 7.161,
+  "end": 7.341,
+  "line": 2
+ },
+ {
+  "text": "ans,",
+  "start": 7.361,
+  "end": 7.461,
+  "line": 2
+ },
+ {
+  "text": "sur",
+  "start": 7.581,
+  "end": 7.701,
+  "line": 2
+ },
+ {
+  "text": "un",
+  "start": 7.721,
+  "end": 7.781,
+  "line": 2
+ },
+ {
+  "text": "marché",
+  "start": 7.801,
+  "end": 8.081,
+  "line": 2
+ },
+ {
+  "text": "du",
+  "start": 8.141,
+  "end": 8.201,
+  "line": 2
+ },
+ {
+  "text": "royaume",
+  "start": 8.281,
+  "end": 8.581,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 8.601,
+  "end": 8.661,
+  "line": 2
+ },
+ {
+  "text": "Chu.",
+  "start": 8.741,
+  "end": 8.921,
+  "line": 2
+ },
+ {
+  "text": "Un",
+  "start": 9.141,
+  "end": 9.221,
+  "line": 3
+ },
+ {
+  "text": "marchand",
+  "start": 9.241,
+  "end": 9.581,
+  "line": 3
+ },
+ {
+  "text": "déballe",
+  "start": 9.601,
+  "end": 9.881,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 9.901,
+  "end": 9.961,
+  "line": 3
+ },
+ {
+  "text": "bouclier.",
+  "start": 9.981,
+  "end": 10.381,
+  "line": 3
+ },
+ {
+  "text": "« Rien",
+  "start": 10.601,
+  "end": 10.802,
+  "line": 4
+ },
+ {
+  "text": "au",
+  "start": 10.842,
+  "end": 10.902,
+  "line": 4
+ },
+ {
+  "text": "monde",
+  "start": 10.922,
+  "end": 11.102,
+  "line": 4
+ },
+ {
+  "text": "ne",
+  "start": 11.102,
+  "end": 11.182,
+  "line": 4
+ },
+ {
+  "text": "peut",
+  "start": 11.242,
+  "end": 11.382,
+  "line": 4
+ },
+ {
+  "text": "le",
+  "start": 11.402,
+  "end": 11.442,
+  "line": 4
+ },
+ {
+  "text": "percer ! »",
+  "start": 11.482,
+  "end": 11.842,
+  "line": 4
+ },
+ {
+  "text": "La",
+  "start": 12.062,
+  "end": 12.142,
+  "line": 5
+ },
+ {
+  "text": "foule",
+  "start": 12.222,
+  "end": 12.402,
+  "line": 5
+ },
+ {
+  "text": "approche,",
+  "start": 12.422,
+  "end": 12.842,
+  "line": 5
+ },
+ {
+  "text": "donc",
+  "start": 12.962,
+  "end": 13.142,
+  "line": 5
+ },
+ {
+  "text": "il",
+  "start": 13.202,
+  "end": 13.282,
+  "line": 5
+ },
+ {
+  "text": "sort",
+  "start": 13.342,
+  "end": 13.502,
+  "line": 5
+ },
+ {
+  "text": "une",
+  "start": 13.522,
+  "end": 13.602,
+  "line": 5
+ },
+ {
+  "text": "lance.",
+  "start": 13.622,
+  "end": 13.982,
+  "line": 5
+ },
+ {
+  "text": "« Et",
+  "start": 14.202,
+  "end": 14.262,
+  "line": 6
+ },
+ {
+  "text": "ma",
+  "start": 14.282,
+  "end": 14.342,
+  "line": 6
+ },
+ {
+  "text": "lance,",
+  "start": 14.402,
+  "end": 14.763,
+  "line": 6
+ },
+ {
+  "text": "elle,",
+  "start": 14.883,
+  "end": 15.043,
+  "line": 6
+ },
+ {
+  "text": "perce",
+  "start": 15.163,
+  "end": 15.383,
+  "line": 6
+ },
+ {
+  "text": "absolument",
+  "start": 15.423,
+  "end": 15.883,
+  "line": 6
+ },
+ {
+  "text": "tout ! »",
+  "start": 15.923,
+  "end": 16.083,
+  "line": 6
+ },
+ {
+  "text": "Deux",
+  "start": 16.303,
+  "end": 16.443,
+  "line": 7
+ },
+ {
+  "text": "produits",
+  "start": 16.463,
+  "end": 16.763,
+  "line": 7
+ },
+ {
+  "text": "parfaits,",
+  "start": 16.783,
+  "end": 17.183,
+  "line": 7
+ },
+ {
+  "text": "sur",
+  "start": 17.303,
+  "end": 17.423,
+  "line": 7
+ },
+ {
+  "text": "le",
+  "start": 17.443,
+  "end": 17.503,
+  "line": 7
+ },
+ {
+  "text": "même",
+  "start": 17.543,
+  "end": 17.683,
+  "line": 7
+ },
+ {
+  "text": "étal.",
+  "start": 17.743,
+  "end": 18.023,
+  "line": 7
+ },
+ {
+  "text": "Mais",
+  "start": 18.243,
+  "end": 18.363,
+  "line": 8
+ },
+ {
+  "text": "dans",
+  "start": 18.383,
+  "end": 18.483,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 18.503,
+  "end": 18.543,
+  "line": 8
+ },
+ {
+  "text": "foule,",
+  "start": 18.623,
+  "end": 18.883,
+  "line": 8
+ },
+ {
+  "text": "un",
+  "start": 19.003,
+  "end": 19.083,
+  "line": 8
+ },
+ {
+  "text": "passant",
+  "start": 19.103,
+  "end": 19.403,
+  "line": 8
+ },
+ {
+  "text": "lève",
+  "start": 19.423,
+  "end": 19.563,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 19.583,
+  "end": 19.643,
+  "line": 8
+ },
+ {
+  "text": "main.",
+  "start": 19.683,
+  "end": 19.823,
+  "line": 8
+ },
+ {
+  "text": "« Et",
+  "start": 20.043,
+  "end": 20.123,
+  "line": 9
+ },
+ {
+  "text": "si",
+  "start": 20.183,
+  "end": 20.263,
+  "line": 9
+ },
+ {
+  "text": "on",
+  "start": 20.323,
+  "end": 20.383,
+  "line": 9
+ },
+ {
+  "text": "frappe",
+  "start": 20.423,
+  "end": 20.683,
+  "line": 9
+ },
+ {
+  "text": "ton",
+  "start": 20.723,
+  "end": 20.823,
+  "line": 9
+ },
+ {
+  "text": "bouclier",
+  "start": 20.843,
+  "end": 21.203,
+  "line": 9
+ },
+ {
+  "text": "avec",
+  "start": 21.243,
+  "end": 21.383,
+  "line": 9
+ },
+ {
+  "text": "ta",
+  "start": 21.443,
+  "end": 21.503,
+  "line": 9
+ },
+ {
+  "text": "lance ? »",
+  "start": 21.563,
+  "end": 21.923,
+  "line": 9
+ },
+ {
+  "text": "Silence.",
+  "start": 22.143,
+  "end": 22.683,
+  "line": 10
+ },
+ {
+  "text": "Si",
+  "start": 22.903,
+  "end": 22.983,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 23.043,
+  "end": 23.083,
+  "line": 11
+ },
+ {
+  "text": "lance",
+  "start": 23.143,
+  "end": 23.363,
+  "line": 11
+ },
+ {
+  "text": "passe,",
+  "start": 23.383,
+  "end": 23.723,
+  "line": 11
+ },
+ {
+  "text": "le",
+  "start": 23.843,
+  "end": 23.923,
+  "line": 11
+ },
+ {
+  "text": "bouclier",
+  "start": 23.983,
+  "end": 24.343,
+  "line": 11
+ },
+ {
+  "text": "a",
+  "start": 24.383,
+  "end": 24.403,
+  "line": 11
+ },
+ {
+  "text": "menti.",
+  "start": 24.463,
+  "end": 24.723,
+  "line": 11
+ },
+ {
+  "text": "Si",
+  "start": 24.943,
+  "end": 25.003,
+  "line": 12
+ },
+ {
+  "text": "elle",
+  "start": 25.083,
+  "end": 25.203,
+  "line": 12
+ },
+ {
+  "text": "casse,",
+  "start": 25.243,
+  "end": 25.603,
+  "line": 12
+ },
+ {
+  "text": "c'est",
+  "start": 25.723,
+  "end": 25.843,
+  "line": 12
+ },
+ {
+  "text": "la",
+  "start": 25.863,
+  "end": 25.903,
+  "line": 12
+ },
+ {
+  "text": "lance",
+  "start": 25.943,
+  "end": 26.143,
+  "line": 12
+ },
+ {
+  "text": "qui",
+  "start": 26.163,
+  "end": 26.243,
+  "line": 12
+ },
+ {
+  "text": "a",
+  "start": 26.303,
+  "end": 26.343,
+  "line": 12
+ },
+ {
+  "text": "menti.",
+  "start": 26.383,
+  "end": 26.643,
+  "line": 12
+ },
+ {
+  "text": "Le",
+  "start": 26.863,
+  "end": 26.943,
+  "line": 13
+ },
+ {
+  "text": "marchand",
+  "start": 26.963,
+  "end": 27.283,
+  "line": 13
+ },
+ {
+  "text": "ne",
+  "start": 27.303,
+  "end": 27.383,
+  "line": 13
+ },
+ {
+  "text": "trouve",
+  "start": 27.423,
+  "end": 27.623,
+  "line": 13
+ },
+ {
+  "text": "rien",
+  "start": 27.663,
+  "end": 27.843,
+  "line": 13
+ },
+ {
+  "text": "à",
+  "start": 27.883,
+  "end": 27.903,
+  "line": 13
+ },
+ {
+  "text": "répondre.",
+  "start": 27.963,
+  "end": 28.363,
+  "line": 13
+ },
+ {
+  "text": "Bonne",
+  "start": 28.583,
+  "end": 28.803,
+  "line": 14
+ },
+ {
+  "text": "nouvelle :",
+  "start": 28.823,
+  "end": 29.163,
+  "line": 14
+ },
+ {
+  "text": "l'un",
+  "start": 29.283,
+  "end": 29.444,
+  "line": 14
+ },
+ {
+  "text": "des",
+  "start": 29.464,
+  "end": 29.584,
+  "line": 14
+ },
+ {
+  "text": "deux",
+  "start": 29.604,
+  "end": 29.744,
+  "line": 14
+ },
+ {
+  "text": "était",
+  "start": 29.764,
+  "end": 29.964,
+  "line": 14
+ },
+ {
+  "text": "peut-être",
+  "start": 29.964,
+  "end": 30.304,
+  "line": 14
+ },
+ {
+  "text": "parfait.",
+  "start": 30.364,
+  "end": 30.724,
+  "line": 14
+ },
+ {
+  "text": "Mauvaise",
+  "start": 30.944,
+  "end": 31.264,
+  "line": 15
+ },
+ {
+  "text": "nouvelle :",
+  "start": 31.304,
+  "end": 31.644,
+  "line": 15
+ },
+ {
+  "text": "l'autre,",
+  "start": 31.764,
+  "end": 32.044,
+  "line": 15
+ },
+ {
+  "text": "forcément",
+  "start": 32.164,
+  "end": 32.624,
+  "line": 15
+ },
+ {
+  "text": "pas.",
+  "start": 32.664,
+  "end": 32.824,
+  "line": 15
+ },
+ {
+  "text": "En",
+  "start": 33.044,
+  "end": 33.124,
+  "line": 16
+ },
+ {
+  "text": "fait,",
+  "start": 33.184,
+  "end": 33.405,
+  "line": 16
+ },
+ {
+  "text": "ce",
+  "start": 33.525,
+  "end": 33.605,
+  "line": 16
+ },
+ {
+  "text": "marchand",
+  "start": 33.645,
+  "end": 33.945,
+  "line": 16
+ },
+ {
+  "text": "n'a",
+  "start": 33.945,
+  "end": 34.025,
+  "line": 16
+ },
+ {
+  "text": "sans",
+  "start": 34.125,
+  "end": 34.265,
+  "line": 16
+ },
+ {
+  "text": "doute",
+  "start": 34.265,
+  "end": 34.425,
+  "line": 16
+ },
+ {
+  "text": "jamais",
+  "start": 34.445,
+  "end": 34.665,
+  "line": 16
+ },
+ {
+  "text": "existé.",
+  "start": 34.665,
+  "end": 35.045,
+  "line": 16
+ },
+ {
+  "text": "C'est",
+  "start": 35.265,
+  "end": 35.405,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 35.405,
+  "end": 35.465,
+  "line": 17
+ },
+ {
+  "text": "philosophe",
+  "start": 35.525,
+  "end": 35.965,
+  "line": 17
+ },
+ {
+  "text": "Han Fei",
+  "start": 35.985,
+  "end": 36.225,
+  "line": 17
+ },
+ {
+  "text": "qui",
+  "start": 36.325,
+  "end": 36.405,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 36.465,
+  "end": 36.505,
+  "line": 17
+ },
+ {
+  "text": "raconte,",
+  "start": 36.565,
+  "end": 37.005,
+  "line": 17
+ },
+ {
+  "text": "pour",
+  "start": 37.125,
+  "end": 37.245,
+  "line": 17
+ },
+ {
+  "text": "se",
+  "start": 37.285,
+  "end": 37.365,
+  "line": 17
+ },
+ {
+  "text": "moquer",
+  "start": 37.405,
+  "end": 37.685,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 37.705,
+  "end": 37.745,
+  "line": 17
+ },
+ {
+  "text": "ses",
+  "start": 37.825,
+  "end": 37.925,
+  "line": 17
+ },
+ {
+  "text": "rivaux.",
+  "start": 37.965,
+  "end": 38.246,
+  "line": 17
+ },
+ {
+  "text": "Ils",
+  "start": 38.466,
+  "end": 38.566,
+  "line": 18
+ },
+ {
+  "text": "disaient",
+  "start": 38.586,
+  "end": 38.866,
+  "line": 18
+ },
+ {
+  "text": "qu'un",
+  "start": 38.886,
+  "end": 39.026,
+  "line": 18
+ },
+ {
+  "text": "ancien",
+  "start": 39.066,
+  "end": 39.306,
+  "line": 18
+ },
+ {
+  "text": "empereur",
+  "start": 39.366,
+  "end": 39.666,
+  "line": 18
+ },
+ {
+  "text": "était",
+  "start": 39.726,
+  "end": 39.906,
+  "line": 18
+ },
+ {
+  "text": "parfait…",
+  "start": 39.926,
+  "end": 40.306,
+  "line": 18
+ },
+ {
+  "text": "mais",
+  "start": 40.646,
+  "end": 40.766,
+  "line": 18
+ },
+ {
+  "text": "félicitaient",
+  "start": 40.786,
+  "end": 41.326,
+  "line": 18
+ },
+ {
+  "text": "un",
+  "start": 41.326,
+  "end": 41.406,
+  "line": 18
+ },
+ {
+  "text": "autre",
+  "start": 41.446,
+  "end": 41.626,
+  "line": 18
+ },
+ {
+  "text": "sage",
+  "start": 41.726,
+  "end": 41.926,
+  "line": 18
+ },
+ {
+  "text": "d'avoir",
+  "start": 41.946,
+  "end": 42.186,
+  "line": 18
+ },
+ {
+  "text": "réparé",
+  "start": 42.226,
+  "end": 42.526,
+  "line": 18
+ },
+ {
+  "text": "ses",
+  "start": 42.606,
+  "end": 42.726,
+  "line": 18
+ },
+ {
+  "text": "erreurs.",
+  "start": 42.786,
+  "end": 43.146,
+  "line": 18
+ },
+ {
+  "text": "C'est",
+  "start": 43.366,
+  "end": 43.526,
+  "line": 19
+ },
+ {
+  "text": "comme",
+  "start": 43.526,
+  "end": 43.686,
+  "line": 19
+ },
+ {
+  "text": "vendre",
+  "start": 43.726,
+  "end": 43.906,
+  "line": 19
+ },
+ {
+  "text": "un",
+  "start": 43.926,
+  "end": 43.986,
+  "line": 19
+ },
+ {
+  "text": "téléphone",
+  "start": 44.006,
+  "end": 44.426,
+  "line": 19
+ },
+ {
+  "text": "incassable…",
+  "start": 44.446,
+  "end": 44.986,
+  "line": 19
+ },
+ {
+  "text": "avec",
+  "start": 45.186,
+  "end": 45.366,
+  "line": 19
+ },
+ {
+  "text": "sa",
+  "start": 45.406,
+  "end": 45.486,
+  "line": 19
+ },
+ {
+  "text": "coque",
+  "start": 45.566,
+  "end": 45.746,
+  "line": 19
+ },
+ {
+  "text": "de",
+  "start": 45.766,
+  "end": 45.806,
+  "line": 19
+ },
+ {
+  "text": "protection.",
+  "start": 45.846,
+  "end": 46.346,
+  "line": 19
+ },
+ {
+  "text": "L'histoire",
+  "start": 46.566,
+  "end": 46.986,
+  "line": 20
+ },
+ {
+  "text": "a",
+  "start": 47.026,
+  "end": 47.046,
+  "line": 20
+ },
+ {
+  "text": "tellement",
+  "start": 47.086,
+  "end": 47.386,
+  "line": 20
+ },
+ {
+  "text": "plu",
+  "start": 47.427,
+  "end": 47.527,
+  "line": 20
+ },
+ {
+  "text": "que",
+  "start": 47.587,
+  "end": 47.667,
+  "line": 20
+ },
+ {
+  "text": "la",
+  "start": 47.707,
+  "end": 47.747,
+  "line": 20
+ },
+ {
+  "text": "Chine",
+  "start": 47.827,
+  "end": 48.007,
+  "line": 20
+ },
+ {
+  "text": "en",
+  "start": 48.027,
+  "end": 48.107,
+  "line": 20
+ },
+ {
+  "text": "a",
+  "start": 48.127,
+  "end": 48.147,
+  "line": 20
+ },
+ {
+  "text": "fait",
+  "start": 48.227,
+  "end": 48.367,
+  "line": 20
+ },
+ {
+  "text": "un",
+  "start": 48.407,
+  "end": 48.487,
+  "line": 20
+ },
+ {
+  "text": "mot.",
+  "start": 48.507,
+  "end": 48.667,
+  "line": 20
+ },
+ {
+  "text": "Lance",
+  "start": 48.887,
+  "end": 49.127,
+  "line": 21
+ },
+ {
+  "text": "se",
+  "start": 49.147,
+  "end": 49.227,
+  "line": 21
+ },
+ {
+  "text": "dit",
+  "start": 49.287,
+  "end": 49.447,
+  "line": 21
+ },
+ {
+  "text": "« máo ».",
+  "start": 49.647,
+  "end": 49.847,
+  "line": 21
+ },
+ {
+  "text": "Bouclier",
+  "start": 50.027,
+  "end": 50.407,
+  "line": 21
+ },
+ {
+  "text": "se",
+  "start": 50.467,
+  "end": 50.527,
+  "line": 21
+ },
+ {
+  "text": "dit",
+  "start": 50.587,
+  "end": 50.767,
+  "line": 21
+ },
+ {
+  "text": "« dùn ».",
+  "start": 50.987,
+  "end": 51.247,
+  "line": 21
+ },
+ {
+  "text": "Collés",
+  "start": 51.467,
+  "end": 51.707,
+  "line": 22
+ },
+ {
+  "text": "ensemble,",
+  "start": 51.767,
+  "end": 52.167,
+  "line": 22
+ },
+ {
+  "text": "« máodùn »",
+  "start": 52.287,
+  "end": 52.787,
+  "line": 22
+ },
+ {
+  "text": "veut",
+  "start": 53.027,
+  "end": 53.187,
+  "line": 22
+ },
+ {
+  "text": "dire :",
+  "start": 53.207,
+  "end": 53.427,
+  "line": 22
+ },
+ {
+  "text": "contradiction.",
+  "start": 53.547,
+  "end": 54.187,
+  "line": 22
+ },
+ {
+  "text": "Le",
+  "start": 54.407,
+  "end": 54.487,
+  "line": 23
+ },
+ {
+  "text": "japonais",
+  "start": 54.527,
+  "end": 54.947,
+  "line": 23
+ },
+ {
+  "text": "et",
+  "start": 54.967,
+  "end": 55.027,
+  "line": 23
+ },
+ {
+  "text": "le",
+  "start": 55.027,
+  "end": 55.087,
+  "line": 23
+ },
+ {
+  "text": "coréen",
+  "start": 55.147,
+  "end": 55.467,
+  "line": 23
+ },
+ {
+  "text": "l'ont",
+  "start": 55.487,
+  "end": 55.627,
+  "line": 23
+ },
+ {
+  "text": "adopté",
+  "start": 55.687,
+  "end": 55.968,
+  "line": 23
+ },
+ {
+  "text": "aussi.",
+  "start": 56.048,
+  "end": 56.268,
+  "line": 23
+ },
+ {
+  "text": "Même",
+  "start": 56.488,
+  "end": 56.668,
+  "line": 24
+ },
+ {
+  "text": "Mao Zedong",
+  "start": 56.708,
+  "end": 57.468,
+  "line": 24
+ },
+ {
+  "text": "a",
+  "start": 57.548,
+  "end": 57.568,
+  "line": 24
+ },
+ {
+  "text": "écrit",
+  "start": 57.608,
+  "end": 57.848,
+  "line": 24
+ },
+ {
+  "text": "un",
+  "start": 57.888,
+  "end": 57.968,
+  "line": 24
+ },
+ {
+  "text": "essai",
+  "start": 58.008,
+  "end": 58.208,
+  "line": 24
+ },
+ {
+  "text": "intitulé",
+  "start": 58.288,
+  "end": 58.708,
+  "line": 24
+ },
+ {
+  "text": "« De",
+  "start": 58.908,
+  "end": 58.988,
+  "line": 24
+ },
+ {
+  "text": "la",
+  "start": 59.028,
+  "end": 59.088,
+  "line": 24
+ },
+ {
+  "text": "contradiction ».",
+  "start": 59.128,
+  "end": 59.788,
+  "line": 24
+ },
+ {
+  "text": "Mot",
+  "start": 60.008,
+  "end": 60.148,
+  "line": 25
+ },
+ {
+  "text": "à",
+  "start": 60.188,
+  "end": 60.208,
+  "line": 25
+ },
+ {
+  "text": "mot :",
+  "start": 60.268,
+  "end": 60.448,
+  "line": 25
+ },
+ {
+  "text": "« De",
+  "start": 60.568,
+  "end": 60.628,
+  "line": 25
+ },
+ {
+  "text": "la",
+  "start": 60.668,
+  "end": 60.728,
+  "line": 25
+ },
+ {
+  "text": "lance",
+  "start": 60.788,
+  "end": 60.988,
+  "line": 25
+ },
+ {
+  "text": "et",
+  "start": 61.048,
+  "end": 61.088,
+  "line": 25
+ },
+ {
+  "text": "du",
+  "start": 61.108,
+  "end": 61.168,
+  "line": 25
+ },
+ {
+  "text": "bouclier ».",
+  "start": 61.228,
+  "end": 61.608,
+  "line": 25
+ },
+ {
+  "text": "Pour",
+  "start": 61.828,
+  "end": 61.948,
+  "line": 26
+ },
+ {
+  "text": "Han Fei,",
+  "start": 61.968,
+  "end": 62.268,
+  "line": 26
+ },
+ {
+  "text": "la",
+  "start": 62.388,
+  "end": 62.448,
+  "line": 26
+ },
+ {
+  "text": "lance",
+  "start": 62.488,
+  "end": 62.688,
+  "line": 26
+ },
+ {
+  "text": "qui",
+  "start": 62.708,
+  "end": 62.788,
+  "line": 26
+ },
+ {
+  "text": "perce",
+  "start": 62.848,
+  "end": 63.088,
+  "line": 26
+ },
+ {
+  "text": "tout",
+  "start": 63.128,
+  "end": 63.288,
+  "line": 26
+ },
+ {
+  "text": "et",
+  "start": 63.348,
+  "end": 63.428,
+  "line": 26
+ },
+ {
+  "text": "le",
+  "start": 63.448,
+  "end": 63.488,
+  "line": 26
+ },
+ {
+  "text": "bouclier",
+  "start": 63.528,
+  "end": 63.888,
+  "line": 26
+ },
+ {
+  "text": "que",
+  "start": 63.908,
+  "end": 64.008,
+  "line": 26
+ },
+ {
+  "text": "rien",
+  "start": 64.048,
+  "end": 64.208,
+  "line": 26
+ },
+ {
+  "text": "ne",
+  "start": 64.228,
+  "end": 64.288,
+  "line": 26
+ },
+ {
+  "text": "perce",
+  "start": 64.348,
+  "end": 64.609,
+  "line": 26
+ },
+ {
+  "text": "ne",
+  "start": 64.649,
+  "end": 64.729,
+  "line": 26
+ },
+ {
+  "text": "peuvent",
+  "start": 64.769,
+  "end": 64.989,
+  "line": 26
+ },
+ {
+  "text": "pas",
+  "start": 64.989,
+  "end": 65.129,
+  "line": 26
+ },
+ {
+  "text": "exister",
+  "start": 65.169,
+  "end": 65.529,
+  "line": 26
+ },
+ {
+  "text": "dans",
+  "start": 65.549,
+  "end": 65.669,
+  "line": 26
+ },
+ {
+  "text": "le",
+  "start": 65.669,
+  "end": 65.729,
+  "line": 26
+ },
+ {
+  "text": "même",
+  "start": 65.769,
+  "end": 65.929,
+  "line": 26
+ },
+ {
+  "text": "monde.",
+  "start": 65.949,
+  "end": 66.209,
+  "line": 26
+ },
+ {
+  "text": "Seulement",
+  "start": 66.429,
+  "end": 66.729,
+  "line": 27
+ },
+ {
+  "text": "dans",
+  "start": 66.749,
+  "end": 66.849,
+  "line": 27
+ },
+ {
+  "text": "le",
+  "start": 66.869,
+  "end": 66.909,
+  "line": 27
+ },
+ {
+  "text": "même",
+  "start": 66.969,
+  "end": 67.149,
+  "line": 27
+ },
+ {
+  "text": "mot.",
+  "start": 67.189,
+  "end": 67.349,
+  "line": 27
+ }
+]

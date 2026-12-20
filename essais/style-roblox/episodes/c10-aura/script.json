@@ -1,0 +1,146 @@
+{
+ "titre": "Dans mon monde, avoir trop d'aura est interdit.",
+ "serie": "Dans mon monde…",
+ "note": "Nouveau format de Dans mon monde (01/12/2026) : famille « chiffre au-dessus de la tête », héros aux cheveux roses (Noa) et sa petite sœur Zoé. Seul le principe vient du modèle thewhatiflab01 (aura interdite) ; tous les gags, les personnages et la chute sont à nous.",
+ "affichage": {
+  "cent": "100",
+  "quatre-vingt-dix-huit": "98",
+  "cent un": "101",
+  "quatre-vingt-dix-neuf": "99",
+  "mille": "1 000",
+  "un million": "1 000 000"
+ },
+ "lignes": [
+  [
+   "heros",
+   "Dans mon monde, avoir trop d'aura est interdit."
+  ],
+  [
+   "heros",
+   "Chacun a sa jauge au-dessus de la tête. Au-dessus de cent, la brigade anti-aura débarque.",
+   0.4
+  ],
+  [
+   "heros",
+   "Monsieur Paul a fait un clin d'œil à la boulangère. Quatre-vingt-dix-huit. Bip.",
+   0.3
+  ],
+  [
+   "heros",
+   "Ils lui ont mis un bob. Pour un mois.",
+   0.4
+  ],
+  [
+   "heros",
+   "Ma voisine a réussi son créneau du premier coup, devant tout le monde. Cent un.",
+   0.3
+  ],
+  [
+   "heros",
+   "Amende : danser seule au mariage de sa cousine.",
+   0.5
+  ],
+  [
+   "heros",
+   "Alors tout le monde fait exprès d'être nul. On se prend les portes automatiques. On répond « vous aussi » au serveur qui dit bon appétit.",
+   0.5
+  ],
+  [
+   "heros",
+   "Moi, j'ai un problème.",
+   0.3
+  ],
+  [
+   "heros",
+   "Je suis né avec trop d'aura.",
+   0.5
+  ],
+  [
+   "heros",
+   "Quand j'entre quelque part, un petit vent me suit. Mes cheveux volent tout seuls.",
+   0.3
+  ],
+  [
+   "heros",
+   "Même quand je trébuche, on dirait que c'est fait exprès.",
+   0.3
+  ],
+  [
+   "heros",
+   "Ma jauge ne descend jamais sous quatre-vingt-dix-neuf.",
+   0.5
+  ],
+  [
+   "heros",
+   "Alors ma famille me protège. Maman me tricote des pulls avec mon prénom dessus. Papa raconte ses blagues devant mes potes.",
+   0.5
+  ],
+  [
+   "heros",
+   "Seule ma petite sœur, Zoé, n'a pas peur.",
+   0.3
+  ],
+  [
+   "zoe",
+   "T'es le plus stylé du monde.",
+   0.4
+  ],
+  [
+   "heros",
+   "Ne le dis jamais trop fort.",
+   0.6
+  ],
+  [
+   "heros",
+   "Un soir, toute la ville s'est éteinte d'un coup."
+  ],
+  [
+   "heros",
+   "Plus de lumière. Plus de chauffage. Plus rien.",
+   0.3
+  ],
+  [
+   "heros",
+   "La centrale de la ville marche à l'aura. Et toute la ville était à zéro.",
+   0.4
+  ],
+  [
+   "heros",
+   "Zoé a peur du noir.",
+   0.6
+  ],
+  [
+   "heros",
+   "Alors j'ai fait la chose la plus interdite du monde.",
+   0.4
+  ],
+  [
+   "heros",
+   "Je lui ai fait un clin d'œil.",
+   0.5
+  ],
+  [
+   "heros",
+   "Cent. Mille. Un million.",
+   0.4
+  ],
+  [
+   "heros",
+   "Toutes les lumières se sont rallumées.",
+   0.6
+  ],
+  [
+   "heros",
+   "Le lendemain, la loi a changé."
+  ],
+  [
+   "heros",
+   "Maintenant, c'est interdit d'avoir moins de cent.",
+   0.4
+  ],
+  [
+   "heros",
+   "Papa a été arrêté le premier."
+  ]
+ ]
+}

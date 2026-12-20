@@ -1,0 +1,36 @@
+{
+  "titre": "Et si tu voyais combien de temps il reste à vivre à chacun ?",
+  "legende": "Tu vois combien de temps il reste à vivre à chacun… sauf à toi ⏳ Tu le dirais à tes proches, ou tu garderais le secret ?\n\nMusique : « Floating Cities » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#destin",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Denise (le rendez-vous)",
+  "duree_s": 63.5,
+  "couverture": {
+    "image_s": 14.6,
+    "texte": "Tu vois le temps qu'il leur reste…"
+  },
+  "etiquette_ia": false,
+  "musique": "Floating Cities — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "texte_tiktok": "Tu vois combien de temps il reste à vivre à chacun… sauf à toi ⏳ Tu le dirais à tes proches, ou tu garderais le secret ?\n\n#etsitoi #etsi #superpouvoir #destin #stickman #animation #pourtoi\n\nMusique : « Floating Cities » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae46614d518fcaf80abbf3c",
+    "prevue": "2026-11-01T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-10-30-compteur-de-vie",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793353224/tiktok/et-si-toi/2026-10-30-compteur-de-vie.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-01T18:06:54.781Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7703265684758777120"
+  },
+  "pret_a_publier": true
+}

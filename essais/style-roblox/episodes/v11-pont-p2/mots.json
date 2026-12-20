@@ -1,0 +1,2161 @@
+{
+"duree": 76.672,
+"mots": [
+{
+"mot": "Dans",
+"debut": 0.473,
+"fin": 0.577,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "cette",
+"debut": 0.595,
+"fin": 0.735,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "ville",
+"debut": 0.752,
+"fin": 0.961,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "il",
+"debut": 1.136,
+"fin": 1.206,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "neige",
+"debut": 1.258,
+"fin": 1.433,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "d'un",
+"debut": 1.45,
+"fin": 1.555,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "côté",
+"debut": 1.573,
+"fin": 1.748,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "de",
+"debut": 1.782,
+"fin": 1.817,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 1.835,
+"fin": 1.869,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "rivière",
+"debut": 1.921,
+"fin": 2.254,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "c'est",
+"debut": 2.533,
+"fin": 2.637,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "l'été",
+"debut": 2.637,
+"fin": 2.795,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "de",
+"debut": 2.847,
+"fin": 2.881,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "l'autre",
+"debut": 2.899,
+"fin": 3.161,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "Et",
+"debut": 3.406,
+"fin": 3.458,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "le",
+"debut": 3.493,
+"fin": 3.545,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 3.597,
+"fin": 3.772,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "on",
+"debut": 3.981,
+"fin": 4.034,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "ne",
+"debut": 4.068,
+"fin": 4.104,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "le",
+"debut": 4.139,
+"fin": 4.174,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "traverse",
+"debut": 4.208,
+"fin": 4.522,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "qu'une",
+"debut": 4.541,
+"fin": 4.697,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "fois",
+"debut": 4.732,
+"fin": 4.872,
+"ligne": 0,
+"qui": "narr"
+},
+{
+"mot": "Je",
+"debut": 5.523,
+"fin": 5.594,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "suis",
+"debut": 5.663,
+"fin": 5.786,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "née",
+"debut": 5.822,
+"fin": 5.927,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "de",
+"debut": 5.944,
+"fin": 5.996,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "l'autre",
+"debut": 6.032,
+"fin": 6.242,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "côté",
+"debut": 6.295,
+"fin": 6.505,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "Léo",
+"debut": 6.593,
+"fin": 6.786,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "Dans",
+"debut": 7.084,
+"fin": 7.207,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "la",
+"debut": 7.224,
+"fin": 7.277,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "neige",
+"debut": 7.348,
+"fin": 7.593,
+"ligne": 1,
+"qui": "mere"
+},
+{
+"mot": "À",
+"debut": 8.354,
+"fin": 8.372,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "douze",
+"debut": 8.442,
+"fin": 8.617,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "ans",
+"debut": 8.634,
+"fin": 8.722,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "à",
+"debut": 8.791,
+"fin": 8.809,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 8.844,
+"fin": 8.897,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "rivière",
+"debut": 8.931,
+"fin": 9.159,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "étroite",
+"debut": 9.194,
+"fin": 9.473,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "elle",
+"debut": 9.491,
+"fin": 9.578,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 9.596,
+"fin": 9.63,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "rencontré",
+"debut": 9.666,
+"fin": 9.963,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "un",
+"debut": 10.05,
+"fin": 10.103,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "garçon",
+"debut": 10.138,
+"fin": 10.383,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "de",
+"debut": 10.436,
+"fin": 10.488,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "l'été",
+"debut": 10.505,
+"fin": 10.715,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "Il",
+"debut": 10.96,
+"fin": 11.012,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "lui",
+"debut": 11.047,
+"fin": 11.135,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "lançait",
+"debut": 11.17,
+"fin": 11.415,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "des",
+"debut": 11.415,
+"fin": 11.502,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "cerises",
+"debut": 11.519,
+"fin": 11.851,
+"ligne": 2,
+"qui": "narr"
+},
+{
+"mot": "Le",
+"debut": 12.407,
+"fin": 12.46,
+"ligne": 3,
+"qui": "narr"
+},
+{
+"mot": "garçon",
+"debut": 12.495,
+"fin": 12.76,
+"ligne": 3,
+"qui": "narr"
+},
+{
+"mot": "aux",
+"debut": 12.794,
+"fin": 12.865,
+"ligne": 3,
+"qui": "narr"
+},
+{
+"mot": "cerises",
+"debut": 12.9,
+"fin": 13.234,
+"ligne": 3,
+"qui": "narr"
+},
+{
+"mot": "c'était",
+"debut": 13.34,
+"fin": 13.569,
+"ligne": 3,
+"qui": "narr"
+},
+{
+"mot": "papa",
+"debut": 13.586,
+"fin": 13.78,
+"ligne": 3,
+"qui": "narr"
+},
+{
+"mot": "À",
+"debut": 14.558,
+"fin": 14.575,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "dix-huit",
+"debut": 14.646,
+"fin": 14.925,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "ans",
+"debut": 14.977,
+"fin": 15.064,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "elle",
+"debut": 15.064,
+"fin": 15.152,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 15.169,
+"fin": 15.204,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "traversé",
+"debut": 15.239,
+"fin": 15.605,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "Sa",
+"debut": 15.832,
+"fin": 15.902,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "mère",
+"debut": 15.989,
+"fin": 16.181,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 16.234,
+"fin": 16.286,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "retenait",
+"debut": 16.338,
+"fin": 16.6,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "par",
+"debut": 16.617,
+"fin": 16.705,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "l'écharpe",
+"debut": 16.722,
+"fin": 17.088,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "L'écharpe",
+"debut": 17.42,
+"fin": 17.7,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "s'est",
+"debut": 17.7,
+"fin": 17.856,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "déchirée",
+"debut": 17.856,
+"fin": 18.206,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "Au",
+"debut": 18.433,
+"fin": 18.485,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "soleil",
+"debut": 18.52,
+"fin": 18.781,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "le",
+"debut": 18.903,
+"fin": 18.956,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "bout",
+"debut": 19.026,
+"fin": 19.147,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 19.2,
+"fin": 19.218,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "brûlé",
+"debut": 19.27,
+"fin": 19.48,
+"ligne": 4,
+"qui": "narr"
+},
+{
+"mot": "Depuis",
+"debut": 20.219,
+"fin": 20.499,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "sa",
+"debut": 20.726,
+"fin": 20.778,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "mère",
+"debut": 20.83,
+"fin": 20.97,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "accroche",
+"debut": 21.039,
+"fin": 21.302,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "sa",
+"debut": 21.337,
+"fin": 21.372,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "moitié",
+"debut": 21.424,
+"fin": 21.616,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "au",
+"debut": 21.668,
+"fin": 21.721,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 21.739,
+"fin": 21.895,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "Et",
+"debut": 22.21,
+"fin": 22.262,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "maman",
+"debut": 22.297,
+"fin": 22.506,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "porte",
+"debut": 22.559,
+"fin": 22.751,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 22.786,
+"fin": 22.821,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "sienne",
+"debut": 22.891,
+"fin": 23.135,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "Même",
+"debut": 23.467,
+"fin": 23.625,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "à",
+"debut": 23.677,
+"fin": 23.694,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "quarante",
+"debut": 23.729,
+"fin": 23.973,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "degrés",
+"debut": 23.991,
+"fin": 24.253,
+"ligne": 5,
+"qui": "narr"
+},
+{
+"mot": "Je",
+"debut": 24.91,
+"fin": 24.981,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "n'ai",
+"debut": 25.016,
+"fin": 25.12,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "jamais",
+"debut": 25.137,
+"fin": 25.364,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "regretté",
+"debut": 25.4,
+"fin": 25.696,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "ton",
+"debut": 25.749,
+"fin": 25.836,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "père",
+"debut": 25.871,
+"fin": 26.116,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "Mais",
+"debut": 26.709,
+"fin": 26.831,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "je",
+"debut": 26.866,
+"fin": 26.918,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "n'ai",
+"debut": 26.954,
+"fin": 27.058,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "jamais",
+"debut": 27.093,
+"fin": 27.302,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "revu",
+"debut": 27.337,
+"fin": 27.477,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "ma",
+"debut": 27.547,
+"fin": 27.6,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "mère",
+"debut": 27.669,
+"fin": 27.879,
+"ligne": 6,
+"qui": "mere"
+},
+{
+"mot": "Je",
+"debut": 28.726,
+"fin": 28.796,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "suis",
+"debut": 28.848,
+"fin": 28.953,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "rentré",
+"debut": 28.988,
+"fin": 29.179,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "avec",
+"debut": 29.249,
+"fin": 29.388,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "elle",
+"debut": 29.458,
+"fin": 29.58,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "Je",
+"debut": 30.015,
+"fin": 30.05,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "n'ai",
+"debut": 30.067,
+"fin": 30.155,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "pas",
+"debut": 30.172,
+"fin": 30.277,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "dormi",
+"debut": 30.294,
+"fin": 30.485,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "J'ai",
+"debut": 30.956,
+"fin": 31.025,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "regardé",
+"debut": 31.06,
+"fin": 31.286,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "le",
+"debut": 31.322,
+"fin": 31.374,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 31.409,
+"fin": 31.531,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "toute",
+"debut": 31.565,
+"fin": 31.687,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 31.722,
+"fin": 31.774,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "nuit",
+"debut": 31.809,
+"fin": 31.932,
+"ligne": 7,
+"qui": "narr"
+},
+{
+"mot": "Et",
+"debut": 32.51,
+"fin": 32.563,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "j'ai",
+"debut": 32.581,
+"fin": 32.685,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "compris",
+"debut": 32.721,
+"fin": 33.017,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "On",
+"debut": 33.228,
+"fin": 33.28,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "ne",
+"debut": 33.297,
+"fin": 33.35,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "traverse",
+"debut": 33.403,
+"fin": 33.717,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "le",
+"debut": 33.734,
+"fin": 33.787,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 33.822,
+"fin": 33.944,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "qu'une",
+"debut": 33.962,
+"fin": 34.137,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "fois",
+"debut": 34.171,
+"fin": 34.363,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "Mais",
+"debut": 34.643,
+"fin": 34.73,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "personne",
+"debut": 34.783,
+"fin": 35.115,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "n'a",
+"debut": 35.133,
+"fin": 35.185,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "jamais",
+"debut": 35.237,
+"fin": 35.464,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "dit",
+"debut": 35.483,
+"fin": 35.587,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "qu'il",
+"debut": 35.604,
+"fin": 35.71,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "n'y",
+"debut": 35.727,
+"fin": 35.779,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "avait",
+"debut": 35.797,
+"fin": 35.937,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "qu'un",
+"debut": 35.954,
+"fin": 36.094,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "seul",
+"debut": 36.111,
+"fin": 36.234,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 36.286,
+"fin": 36.391,
+"ligne": 8,
+"qui": "narr"
+},
+{
+"mot": "Le",
+"debut": 37.094,
+"fin": 37.164,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "lendemain",
+"debut": 37.199,
+"fin": 37.478,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "avec",
+"debut": 37.566,
+"fin": 37.74,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "Lou",
+"debut": 37.809,
+"fin": 37.914,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "on",
+"debut": 38.071,
+"fin": 38.141,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "en",
+"debut": 38.159,
+"fin": 38.228,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 38.246,
+"fin": 38.28,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "construit",
+"debut": 38.333,
+"fin": 38.664,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "un",
+"debut": 38.734,
+"fin": 38.804,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "Des",
+"debut": 39.1,
+"fin": 39.187,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "planches",
+"debut": 39.222,
+"fin": 39.553,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "de",
+"debut": 39.571,
+"fin": 39.606,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 39.641,
+"fin": 39.676,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "ficelle",
+"debut": 39.728,
+"fin": 40.077,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 40.164,
+"fin": 40.234,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "porte",
+"debut": 40.287,
+"fin": 40.46,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "du",
+"debut": 40.495,
+"fin": 40.548,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "garage",
+"debut": 40.583,
+"fin": 40.897,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "Chacun",
+"debut": 41.176,
+"fin": 41.455,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "de",
+"debut": 41.473,
+"fin": 41.525,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "son",
+"debut": 41.577,
+"fin": 41.664,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "côté",
+"debut": 41.699,
+"fin": 41.891,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "On",
+"debut": 42.187,
+"fin": 42.257,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "s'est",
+"debut": 42.274,
+"fin": 42.38,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "rejoints",
+"debut": 42.397,
+"fin": 42.676,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "au",
+"debut": 42.728,
+"fin": 42.78,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "milieu",
+"debut": 42.815,
+"fin": 43.007,
+"ligne": 9,
+"qui": "narr"
+},
+{
+"mot": "Il",
+"debut": 43.566,
+"fin": 43.619,
+"ligne": 10,
+"qui": "lou"
+},
+{
+"mot": "est",
+"debut": 43.655,
+"fin": 43.742,
+"ligne": 10,
+"qui": "lou"
+},
+{
+"mot": "un",
+"debut": 43.795,
+"fin": 43.866,
+"ligne": 10,
+"qui": "lou"
+},
+{
+"mot": "peu",
+"debut": 43.902,
+"fin": 43.989,
+"ligne": 10,
+"qui": "lou"
+},
+{
+"mot": "moche",
+"debut": 44.042,
+"fin": 44.361,
+"ligne": 10,
+"qui": "lou"
+},
+{
+"mot": "ton",
+"debut": 44.502,
+"fin": 44.625,
+"ligne": 10,
+"qui": "lou"
+},
+{
+"mot": "pont",
+"debut": 44.714,
+"fin": 44.872,
+"ligne": 10,
+"qui": "lou"
+},
+{
+"mot": "J'ai",
+"debut": 45.423,
+"fin": 45.51,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "traversé",
+"debut": 45.545,
+"fin": 45.914,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "Et",
+"debut": 46.142,
+"fin": 46.177,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "je",
+"debut": 46.212,
+"fin": 46.264,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "suis",
+"debut": 46.335,
+"fin": 46.44,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "revenu",
+"debut": 46.457,
+"fin": 46.686,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "Ça",
+"debut": 46.897,
+"fin": 46.966,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "marchait",
+"debut": 47.037,
+"fin": 47.3,
+"ligne": 11,
+"qui": "narr"
+},
+{
+"mot": "Deux",
+"debut": 47.974,
+"fin": 48.096,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "jours",
+"debut": 48.113,
+"fin": 48.253,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "plus",
+"debut": 48.27,
+"fin": 48.393,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "tard",
+"debut": 48.41,
+"fin": 48.601,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "toute",
+"debut": 48.827,
+"fin": 48.966,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 49.001,
+"fin": 49.053,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "ville",
+"debut": 49.089,
+"fin": 49.228,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "construisait",
+"debut": 49.246,
+"fin": 49.611,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "des",
+"debut": 49.628,
+"fin": 49.698,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "ponts",
+"debut": 49.715,
+"fin": 49.872,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "Le",
+"debut": 50.22,
+"fin": 50.273,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "boulanger",
+"debut": 50.307,
+"fin": 50.673,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "un",
+"debut": 50.952,
+"fin": 51.021,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 51.056,
+"fin": 51.178,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "en",
+"debut": 51.195,
+"fin": 51.23,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "baguettes",
+"debut": 51.265,
+"fin": 51.613,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "Le",
+"debut": 51.857,
+"fin": 51.926,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "maire",
+"debut": 51.979,
+"fin": 52.205,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "un",
+"debut": 52.38,
+"fin": 52.432,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 52.466,
+"fin": 52.588,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "payant",
+"debut": 52.606,
+"fin": 52.814,
+"ligne": 12,
+"qui": "narr"
+},
+{
+"mot": "Pour",
+"debut": 53.447,
+"fin": 53.552,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "maman",
+"debut": 53.604,
+"fin": 53.832,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "j'en",
+"debut": 53.972,
+"fin": 54.112,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "ai",
+"debut": 54.13,
+"fin": 54.183,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "fait",
+"debut": 54.2,
+"fin": 54.323,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "un",
+"debut": 54.34,
+"fin": 54.41,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "en",
+"debut": 54.428,
+"fin": 54.48,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "carton",
+"debut": 54.515,
+"fin": 54.777,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "Elle",
+"debut": 54.988,
+"fin": 55.093,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "l'a",
+"debut": 55.11,
+"fin": 55.163,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "regardé",
+"debut": 55.18,
+"fin": 55.425,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "pendant",
+"debut": 55.496,
+"fin": 55.688,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "une",
+"debut": 55.741,
+"fin": 55.845,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "heure",
+"debut": 55.845,
+"fin": 56.004,
+"ligne": 13,
+"qui": "narr"
+},
+{
+"mot": "Puis",
+"debut": 56.658,
+"fin": 56.781,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "elle",
+"debut": 56.781,
+"fin": 56.885,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 56.902,
+"fin": 56.921,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "traversé",
+"debut": 56.955,
+"fin": 57.305,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "De",
+"debut": 57.602,
+"fin": 57.636,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "l'autre",
+"debut": 57.671,
+"fin": 57.882,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "côté",
+"debut": 57.934,
+"fin": 58.143,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "une",
+"debut": 58.353,
+"fin": 58.458,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "vieille",
+"debut": 58.475,
+"fin": 58.65,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "dame",
+"debut": 58.668,
+"fin": 58.825,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "l'attendait",
+"debut": 58.842,
+"fin": 59.227,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "Avec",
+"debut": 59.541,
+"fin": 59.681,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 59.733,
+"fin": 59.768,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "moitié",
+"debut": 59.821,
+"fin": 60.013,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "d'une",
+"debut": 60.065,
+"fin": 60.188,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "écharpe",
+"debut": 60.222,
+"fin": 60.449,
+"ligne": 14,
+"qui": "narr"
+},
+{
+"mot": "Elles",
+"debut": 61.11,
+"fin": 61.232,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "ont",
+"debut": 61.25,
+"fin": 61.338,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "noué",
+"debut": 61.355,
+"fin": 61.512,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "les",
+"debut": 61.565,
+"fin": 61.652,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "deux",
+"debut": 61.722,
+"fin": 61.845,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "moitiés",
+"debut": 61.862,
+"fin": 62.194,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "Ça",
+"debut": 62.473,
+"fin": 62.561,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 62.578,
+"fin": 62.596,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "fait",
+"debut": 62.631,
+"fin": 62.753,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "une",
+"debut": 62.753,
+"fin": 62.84,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "écharpe",
+"debut": 62.876,
+"fin": 63.19,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "un",
+"debut": 63.243,
+"fin": 63.295,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "peu",
+"debut": 63.312,
+"fin": 63.4,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "courte",
+"debut": 63.452,
+"fin": 63.75,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "Elles",
+"debut": 63.906,
+"fin": 64.029,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "s'en",
+"debut": 64.046,
+"fin": 64.152,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "fichaient",
+"debut": 64.204,
+"fin": 64.501,
+"ligne": 15,
+"qui": "narr"
+},
+{
+"mot": "Lou",
+"debut": 65.257,
+"fin": 65.362,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "est",
+"debut": 65.432,
+"fin": 65.484,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "partie",
+"debut": 65.501,
+"fin": 65.711,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "dans",
+"debut": 65.711,
+"fin": 65.799,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 65.799,
+"fin": 65.851,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "montagne",
+"debut": 65.868,
+"fin": 66.218,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "Mais",
+"debut": 66.48,
+"fin": 66.567,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "maintenant",
+"debut": 66.584,
+"fin": 66.934,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "des",
+"debut": 67.213,
+"fin": 67.317,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "ponts",
+"debut": 67.353,
+"fin": 67.545,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "il",
+"debut": 67.754,
+"fin": 67.807,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "y",
+"debut": 67.841,
+"fin": 67.859,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "en",
+"debut": 67.876,
+"fin": 67.963,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 67.981,
+"fin": 67.999,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "partout",
+"debut": 68.068,
+"fin": 68.365,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "La",
+"debut": 68.68,
+"fin": 68.732,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "ville",
+"debut": 68.784,
+"fin": 68.941,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "en",
+"debut": 68.959,
+"fin": 69.028,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "a",
+"debut": 69.046,
+"fin": 69.063,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "mille",
+"debut": 69.168,
+"fin": 69.326,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "deux",
+"debut": 69.343,
+"fin": 69.447,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "cents",
+"debut": 69.482,
+"fin": 69.622,
+"ligne": 16,
+"qui": "narr"
+},
+{
+"mot": "Elle",
+"debut": 70.156,
+"fin": 70.243,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "garde",
+"debut": 70.277,
+"fin": 70.417,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "toujours",
+"debut": 70.435,
+"fin": 70.643,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "mes",
+"debut": 70.661,
+"fin": 70.748,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "fleurs",
+"debut": 70.765,
+"fin": 70.94,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "dans",
+"debut": 70.94,
+"fin": 71.027,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 71.044,
+"fin": 71.079,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "neige",
+"debut": 71.131,
+"fin": 71.34,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "Elle",
+"debut": 71.602,
+"fin": 71.706,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "dit",
+"debut": 71.741,
+"fin": 71.828,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "que",
+"debut": 71.828,
+"fin": 71.898,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "c'est",
+"debut": 71.916,
+"fin": 72.02,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 72.02,
+"fin": 72.072,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "plus",
+"debut": 72.089,
+"fin": 72.211,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "grande",
+"debut": 72.211,
+"fin": 72.438,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "collection",
+"debut": 72.456,
+"fin": 72.786,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "de",
+"debut": 72.821,
+"fin": 72.856,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "l'hiver",
+"debut": 72.856,
+"fin": 73.117,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "Il",
+"debut": 73.414,
+"fin": 73.483,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "en",
+"debut": 73.536,
+"fin": 73.588,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "manque",
+"debut": 73.64,
+"fin": 73.849,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "une",
+"debut": 74.006,
+"fin": 74.145,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "Je",
+"debut": 74.336,
+"fin": 74.389,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "la",
+"debut": 74.424,
+"fin": 74.476,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "lui",
+"debut": 74.511,
+"fin": 74.598,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "apporte",
+"debut": 74.633,
+"fin": 74.859,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "demain",
+"debut": 74.911,
+"fin": 75.103,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "Par",
+"debut": 75.329,
+"fin": 75.435,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "mon",
+"debut": 75.469,
+"fin": 75.574,
+"ligne": 17,
+"qui": "narr"
+},
+{
+"mot": "pont",
+"debut": 75.626,
+"fin": 75.765,
+"ligne": 17,
+"qui": "narr"
+}
+]
+}

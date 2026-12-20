@@ -1,0 +1,2018 @@
+[
+ {
+  "text": "Bob",
+  "start": 0.26,
+  "end": 0.44,
+  "line": 0
+ },
+ {
+  "text": "tend",
+  "start": 0.5,
+  "end": 0.66,
+  "line": 0
+ },
+ {
+  "text": "deux",
+  "start": 0.68,
+  "end": 0.8,
+  "line": 0
+ },
+ {
+  "text": "tickets",
+  "start": 0.82,
+  "end": 1.12,
+  "line": 0
+ },
+ {
+  "text": "de",
+  "start": 1.12,
+  "end": 1.16,
+  "line": 0
+ },
+ {
+  "text": "loto",
+  "start": 1.2,
+  "end": 1.42,
+  "line": 0
+ },
+ {
+  "text": "à",
+  "start": 1.52,
+  "end": 1.54,
+  "line": 0
+ },
+ {
+  "text": "la",
+  "start": 1.58,
+  "end": 1.64,
+  "line": 0
+ },
+ {
+  "text": "caisse.",
+  "start": 1.7,
+  "end": 2.12,
+  "line": 0
+ },
+ {
+  "text": "Verdict",
+  "start": 2.47,
+  "end": 2.85,
+  "line": 0
+ },
+ {
+  "text": "de",
+  "start": 2.89,
+  "end": 2.93,
+  "line": 0
+ },
+ {
+  "text": "la",
+  "start": 2.97,
+  "end": 3.01,
+  "line": 0
+ },
+ {
+  "text": "caissière :",
+  "start": 3.07,
+  "end": 3.55,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 3.75,
+  "end": 3.85,
+  "line": 0
+ },
+ {
+  "text": "ticket",
+  "start": 3.87,
+  "end": 4.15,
+  "line": 0
+ },
+ {
+  "text": "gratuit…",
+  "start": 4.17,
+  "end": 4.61,
+  "line": 0
+ },
+ {
+  "text": "et",
+  "start": 4.851,
+  "end": 4.931,
+  "line": 0
+ },
+ {
+  "text": "c'est",
+  "start": 4.991,
+  "end": 5.131,
+  "line": 0
+ },
+ {
+  "text": "tout.",
+  "start": 5.151,
+  "end": 5.331,
+  "line": 0
+ },
+ {
+  "text": "Sauf",
+  "start": 5.731,
+  "end": 5.911,
+  "line": 1
+ },
+ {
+  "text": "que",
+  "start": 5.991,
+  "end": 6.071,
+  "line": 1
+ },
+ {
+  "text": "l'autre",
+  "start": 6.091,
+  "end": 6.351,
+  "line": 1
+ },
+ {
+  "text": "ticket",
+  "start": 6.391,
+  "end": 6.691,
+  "line": 1
+ },
+ {
+  "text": "valait",
+  "start": 6.711,
+  "end": 6.931,
+  "line": 1
+ },
+ {
+  "text": "250 000 dollars.",
+  "start": 6.951,
+  "end": 8.231,
+  "line": 1
+ },
+ {
+  "text": "Et",
+  "start": 8.581,
+  "end": 8.661,
+  "line": 1
+ },
+ {
+  "text": "elle",
+  "start": 8.681,
+  "end": 8.801,
+  "line": 1
+ },
+ {
+  "text": "l'a",
+  "start": 8.821,
+  "end": 8.881,
+  "line": 1
+ },
+ {
+  "text": "gardé",
+  "start": 8.941,
+  "end": 9.201,
+  "line": 1
+ },
+ {
+  "text": "pour",
+  "start": 9.281,
+  "end": 9.421,
+  "line": 1
+ },
+ {
+  "text": "elle.",
+  "start": 9.481,
+  "end": 9.681,
+  "line": 1
+ },
+ {
+  "text": "On",
+  "start": 10.081,
+  "end": 10.181,
+  "line": 2
+ },
+ {
+  "text": "est",
+  "start": 10.221,
+  "end": 10.321,
+  "line": 2
+ },
+ {
+  "text": "en",
+  "start": 10.341,
+  "end": 10.401,
+  "line": 2
+ },
+ {
+  "text": "juillet",
+  "start": 10.441,
+  "end": 10.721,
+  "line": 2
+ },
+ {
+  "text": "2001,",
+  "start": 10.741,
+  "end": 11.101,
+  "line": 2
+ },
+ {
+  "text": "à",
+  "start": 11.401,
+  "end": 11.421,
+  "line": 2
+ },
+ {
+  "text": "Coboconk,",
+  "start": 11.501,
+  "end": 12.041,
+  "line": 2
+ },
+ {
+  "text": "un",
+  "start": 12.361,
+  "end": 12.441,
+  "line": 2
+ },
+ {
+  "text": "petit",
+  "start": 12.461,
+  "end": 12.721,
+  "line": 2
+ },
+ {
+  "text": "village",
+  "start": 12.721,
+  "end": 13.022,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 13.062,
+  "end": 13.102,
+  "line": 2
+ },
+ {
+  "text": "l'Ontario,",
+  "start": 13.142,
+  "end": 13.562,
+  "line": 2
+ },
+ {
+  "text": "au",
+  "start": 13.882,
+  "end": 13.962,
+  "line": 2
+ },
+ {
+  "text": "Canada.",
+  "start": 14.002,
+  "end": 14.322,
+  "line": 2
+ },
+ {
+  "text": "Bob",
+  "start": 14.722,
+  "end": 14.902,
+  "line": 3
+ },
+ {
+  "text": "joue",
+  "start": 14.962,
+  "end": 15.122,
+  "line": 3
+ },
+ {
+  "text": "toujours",
+  "start": 15.162,
+  "end": 15.462,
+  "line": 3
+ },
+ {
+  "text": "les",
+  "start": 15.462,
+  "end": 15.562,
+  "line": 3
+ },
+ {
+  "text": "mêmes",
+  "start": 15.582,
+  "end": 15.762,
+  "line": 3
+ },
+ {
+  "text": "numéros,",
+  "start": 15.782,
+  "end": 16.202,
+  "line": 3
+ },
+ {
+  "text": "et",
+  "start": 16.502,
+  "end": 16.582,
+  "line": 3
+ },
+ {
+  "text": "comme",
+  "start": 16.602,
+  "end": 16.782,
+  "line": 3
+ },
+ {
+  "text": "beaucoup",
+  "start": 16.822,
+  "end": 17.102,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 17.122,
+  "end": 17.182,
+  "line": 3
+ },
+ {
+  "text": "gens,",
+  "start": 17.262,
+  "end": 17.482,
+  "line": 3
+ },
+ {
+  "text": "il",
+  "start": 17.822,
+  "end": 17.902,
+  "line": 3
+ },
+ {
+  "text": "laisse",
+  "start": 17.962,
+  "end": 18.162,
+  "line": 3
+ },
+ {
+  "text": "le",
+  "start": 18.222,
+  "end": 18.262,
+  "line": 3
+ },
+ {
+  "text": "magasin",
+  "start": 18.302,
+  "end": 18.702,
+  "line": 3
+ },
+ {
+  "text": "vérifier",
+  "start": 18.742,
+  "end": 19.162,
+  "line": 3
+ },
+ {
+  "text": "ses",
+  "start": 19.202,
+  "end": 19.302,
+  "line": 3
+ },
+ {
+  "text": "tickets.",
+  "start": 19.342,
+  "end": 19.702,
+  "line": 3
+ },
+ {
+  "text": "Plus",
+  "start": 20.102,
+  "end": 20.282,
+  "line": 4
+ },
+ {
+  "text": "tard,",
+  "start": 20.302,
+  "end": 20.602,
+  "line": 4
+ },
+ {
+  "text": "il",
+  "start": 20.922,
+  "end": 21.002,
+  "line": 4
+ },
+ {
+  "text": "apprend",
+  "start": 21.042,
+  "end": 21.302,
+  "line": 4
+ },
+ {
+  "text": "que",
+  "start": 21.322,
+  "end": 21.402,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 21.442,
+  "end": 21.482,
+  "line": 4
+ },
+ {
+  "text": "caissière",
+  "start": 21.542,
+  "end": 21.883,
+  "line": 4
+ },
+ {
+  "text": "a",
+  "start": 21.903,
+  "end": 21.943,
+  "line": 4
+ },
+ {
+  "text": "touché",
+  "start": 21.983,
+  "end": 22.263,
+  "line": 4
+ },
+ {
+  "text": "un",
+  "start": 22.323,
+  "end": 22.403,
+  "line": 4
+ },
+ {
+  "text": "gros",
+  "start": 22.423,
+  "end": 22.603,
+  "line": 4
+ },
+ {
+  "text": "lot",
+  "start": 22.623,
+  "end": 22.743,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 22.763,
+  "end": 22.823,
+  "line": 4
+ },
+ {
+  "text": "250 000 dollars…",
+  "start": 22.903,
+  "end": 24.183,
+  "line": 4
+ },
+ {
+  "text": "et",
+  "start": 24.343,
+  "end": 24.403,
+  "line": 4
+ },
+ {
+  "text": "il",
+  "start": 24.443,
+  "end": 24.503,
+  "line": 4
+ },
+ {
+  "text": "comprend.",
+  "start": 24.563,
+  "end": 24.943,
+  "line": 4
+ },
+ {
+  "text": "Pendant",
+  "start": 25.343,
+  "end": 25.623,
+  "line": 5
+ },
+ {
+  "text": "trois",
+  "start": 25.643,
+  "end": 25.863,
+  "line": 5
+ },
+ {
+  "text": "ans",
+  "start": 25.923,
+  "end": 26.023,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 26.043,
+  "end": 26.103,
+  "line": 5
+ },
+ {
+  "text": "demi,",
+  "start": 26.123,
+  "end": 26.323,
+  "line": 5
+ },
+ {
+  "text": "il",
+  "start": 26.623,
+  "end": 26.703,
+  "line": 5
+ },
+ {
+  "text": "se",
+  "start": 26.783,
+  "end": 26.843,
+  "line": 5
+ },
+ {
+  "text": "bat",
+  "start": 26.903,
+  "end": 27.023,
+  "line": 5
+ },
+ {
+  "text": "contre",
+  "start": 27.063,
+  "end": 27.283,
+  "line": 5
+ },
+ {
+  "text": "la",
+  "start": 27.323,
+  "end": 27.383,
+  "line": 5
+ },
+ {
+  "text": "loterie",
+  "start": 27.423,
+  "end": 27.703,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 27.723,
+  "end": 27.763,
+  "line": 5
+ },
+ {
+  "text": "l'Ontario,",
+  "start": 27.803,
+  "end": 28.223,
+  "line": 5
+ },
+ {
+  "text": "la",
+  "start": 28.523,
+  "end": 28.603,
+  "line": 5
+ },
+ {
+  "text": "police,",
+  "start": 28.663,
+  "end": 29.103,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 29.363,
+  "end": 29.443,
+  "line": 5
+ },
+ {
+  "text": "jusqu'au",
+  "start": 29.463,
+  "end": 29.763,
+  "line": 5
+ },
+ {
+  "text": "tribunal.",
+  "start": 29.803,
+  "end": 30.243,
+  "line": 5
+ },
+ {
+  "text": "En",
+  "start": 30.643,
+  "end": 30.723,
+  "line": 6
+ },
+ {
+  "text": "2005,",
+  "start": 30.763,
+  "end": 31.343,
+  "line": 6
+ },
+ {
+  "text": "la",
+  "start": 31.643,
+  "end": 31.703,
+  "line": 6
+ },
+ {
+  "text": "loterie",
+  "start": 31.763,
+  "end": 32.063,
+  "line": 6
+ },
+ {
+  "text": "accepte",
+  "start": 32.103,
+  "end": 32.423,
+  "line": 6
+ },
+ {
+  "text": "enfin",
+  "start": 32.483,
+  "end": 32.743,
+  "line": 6
+ },
+ {
+  "text": "de",
+  "start": 32.783,
+  "end": 32.843,
+  "line": 6
+ },
+ {
+  "text": "lui",
+  "start": 32.883,
+  "end": 32.983,
+  "line": 6
+ },
+ {
+  "text": "verser",
+  "start": 33.043,
+  "end": 33.343,
+  "line": 6
+ },
+ {
+  "text": "200 000 dollars…",
+  "start": 33.383,
+  "end": 34.263,
+  "line": 6
+ },
+ {
+  "text": "à",
+  "start": 34.443,
+  "end": 34.463,
+  "line": 6
+ },
+ {
+  "text": "condition",
+  "start": 34.543,
+  "end": 34.983,
+  "line": 6
+ },
+ {
+  "text": "qu'il",
+  "start": 35.043,
+  "end": 35.203,
+  "line": 6
+ },
+ {
+  "text": "garde",
+  "start": 35.263,
+  "end": 35.503,
+  "line": 6
+ },
+ {
+  "text": "le",
+  "start": 35.543,
+  "end": 35.583,
+  "line": 6
+ },
+ {
+  "text": "secret.",
+  "start": 35.643,
+  "end": 36.003,
+  "line": 6
+ },
+ {
+  "text": "Ce",
+  "start": 36.403,
+  "end": 36.483,
+  "line": 7
+ },
+ {
+  "text": "secret",
+  "start": 36.563,
+  "end": 36.883,
+  "line": 7
+ },
+ {
+  "text": "intrigue",
+  "start": 36.923,
+  "end": 37.223,
+  "line": 7
+ },
+ {
+  "text": "des",
+  "start": 37.243,
+  "end": 37.343,
+  "line": 7
+ },
+ {
+  "text": "journalistes",
+  "start": 37.343,
+  "end": 37.923,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 37.963,
+  "end": 38.003,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 38.043,
+  "end": 38.123,
+  "line": 7
+ },
+ {
+  "text": "télé",
+  "start": 38.183,
+  "end": 38.363,
+  "line": 7
+ },
+ {
+  "text": "canadienne :",
+  "start": 38.423,
+  "end": 38.963,
+  "line": 7
+ },
+ {
+  "text": "et",
+  "start": 39.163,
+  "end": 39.243,
+  "line": 7
+ },
+ {
+  "text": "si",
+  "start": 39.323,
+  "end": 39.403,
+  "line": 7
+ },
+ {
+  "text": "Bob",
+  "start": 39.483,
+  "end": 39.623,
+  "line": 7
+ },
+ {
+  "text": "n'était",
+  "start": 39.683,
+  "end": 39.943,
+  "line": 7
+ },
+ {
+  "text": "pas",
+  "start": 39.963,
+  "end": 40.063,
+  "line": 7
+ },
+ {
+  "text": "le",
+  "start": 40.083,
+  "end": 40.143,
+  "line": 7
+ },
+ {
+  "text": "seul ?",
+  "start": 40.223,
+  "end": 40.424,
+  "line": 7
+ },
+ {
+  "text": "Ils",
+  "start": 40.824,
+  "end": 40.984,
+  "line": 8
+ },
+ {
+  "text": "obtiennent",
+  "start": 41.024,
+  "end": 41.384,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 41.384,
+  "end": 41.484,
+  "line": 8
+ },
+ {
+  "text": "chiffres :",
+  "start": 41.524,
+  "end": 41.884,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 42.064,
+  "end": 42.124,
+  "line": 8
+ },
+ {
+  "text": "1999",
+  "start": 42.184,
+  "end": 43.264,
+  "line": 8
+ },
+ {
+  "text": "à",
+  "start": 43.324,
+  "end": 43.344,
+  "line": 8
+ },
+ {
+  "text": "2006,",
+  "start": 43.404,
+  "end": 43.964,
+  "line": 8
+ },
+ {
+  "text": "l'Ontario",
+  "start": 44.264,
+  "end": 44.684,
+  "line": 8
+ },
+ {
+  "text": "a",
+  "start": 44.784,
+  "end": 44.804,
+  "line": 8
+ },
+ {
+  "text": "payé",
+  "start": 44.884,
+  "end": 45.084,
+  "line": 8
+ },
+ {
+  "text": "5 700",
+  "start": 45.184,
+  "end": 45.904,
+  "line": 8
+ },
+ {
+  "text": "gros",
+  "start": 45.944,
+  "end": 46.144,
+  "line": 8
+ },
+ {
+  "text": "lots,",
+  "start": 46.164,
+  "end": 46.364,
+  "line": 8
+ },
+ {
+  "text": "de",
+  "start": 46.644,
+  "end": 46.704,
+  "line": 8
+ },
+ {
+  "text": "50 000 dollars",
+  "start": 46.824,
+  "end": 47.684,
+  "line": 8
+ },
+ {
+  "text": "ou",
+  "start": 47.704,
+  "end": 47.744,
+  "line": 8
+ },
+ {
+  "text": "plus.",
+  "start": 47.784,
+  "end": 48.084,
+  "line": 8
+ },
+ {
+  "text": "Et",
+  "start": 48.484,
+  "end": 48.544,
+  "line": 9
+ },
+ {
+  "text": "environ",
+  "start": 48.604,
+  "end": 48.905,
+  "line": 9
+ },
+ {
+  "text": "200",
+  "start": 48.965,
+  "end": 49.285,
+  "line": 9
+ },
+ {
+  "text": "sont",
+  "start": 49.305,
+  "end": 49.445,
+  "line": 9
+ },
+ {
+  "text": "tombés",
+  "start": 49.485,
+  "end": 49.745,
+  "line": 9
+ },
+ {
+  "text": "sur",
+  "start": 49.785,
+  "end": 49.905,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 49.945,
+  "end": 50.045,
+  "line": 9
+ },
+ {
+  "text": "gens",
+  "start": 50.065,
+  "end": 50.245,
+  "line": 9
+ },
+ {
+  "text": "qui",
+  "start": 50.265,
+  "end": 50.365,
+  "line": 9
+ },
+ {
+  "text": "vendent",
+  "start": 50.405,
+  "end": 50.605,
+  "line": 9
+ },
+ {
+  "text": "des",
+  "start": 50.605,
+  "end": 50.705,
+  "line": 9
+ },
+ {
+  "text": "tickets :",
+  "start": 50.705,
+  "end": 51.065,
+  "line": 9
+ },
+ {
+  "text": "caissiers,",
+  "start": 51.365,
+  "end": 51.765,
+  "line": 9
+ },
+ {
+  "text": "gérants,",
+  "start": 52.105,
+  "end": 52.445,
+  "line": 9
+ },
+ {
+  "text": "patrons",
+  "start": 52.785,
+  "end": 53.105,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 53.105,
+  "end": 53.165,
+  "line": 9
+ },
+ {
+  "text": "magasin.",
+  "start": 53.205,
+  "end": 53.605,
+  "line": 9
+ },
+ {
+  "text": "Alors",
+  "start": 54.005,
+  "end": 54.245,
+  "line": 10
+ },
+ {
+  "text": "ils",
+  "start": 54.265,
+  "end": 54.365,
+  "line": 10
+ },
+ {
+  "text": "vont",
+  "start": 54.385,
+  "end": 54.505,
+  "line": 10
+ },
+ {
+  "text": "voir",
+  "start": 54.525,
+  "end": 54.685,
+  "line": 10
+ },
+ {
+  "text": "un",
+  "start": 54.725,
+  "end": 54.805,
+  "line": 10
+ },
+ {
+  "text": "statisticien",
+  "start": 54.825,
+  "end": 55.445,
+  "line": 10
+ },
+ {
+  "text": "de",
+  "start": 55.465,
+  "end": 55.525,
+  "line": 10
+ },
+ {
+  "text": "Toronto,",
+  "start": 55.585,
+  "end": 56.005,
+  "line": 10
+ },
+ {
+  "text": "Jeffrey",
+  "start": 56.305,
+  "end": 56.585,
+  "line": 10
+ },
+ {
+  "text": "Rosenthal.",
+  "start": 56.625,
+  "end": 57.185,
+  "line": 10
+ },
+ {
+  "text": "Sa",
+  "start": 57.585,
+  "end": 57.665,
+  "line": 11
+ },
+ {
+  "text": "question :",
+  "start": 57.745,
+  "end": 58.125,
+  "line": 11
+ },
+ {
+  "text": "combien",
+  "start": 58.385,
+  "end": 58.665,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 58.705,
+  "end": 58.765,
+  "line": 11
+ },
+ {
+  "text": "gros",
+  "start": 58.805,
+  "end": 58.985,
+  "line": 11
+ },
+ {
+  "text": "lots",
+  "start": 59.005,
+  "end": 59.125,
+  "line": 11
+ },
+ {
+  "text": "auraient-ils",
+  "start": 59.125,
+  "end": 59.505,
+  "line": 11
+ },
+ {
+  "text": "dû",
+  "start": 59.525,
+  "end": 59.585,
+  "line": 11
+ },
+ {
+  "text": "gagner,",
+  "start": 59.645,
+  "end": 59.945,
+  "line": 11
+ },
+ {
+  "text": "avec",
+  "start": 60.285,
+  "end": 60.485,
+  "line": 11
+ },
+ {
+  "text": "juste",
+  "start": 60.525,
+  "end": 60.785,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 60.845,
+  "end": 60.885,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 60.925,
+  "end": 60.985,
+  "line": 11
+ },
+ {
+  "text": "chance ?",
+  "start": 61.085,
+  "end": 61.465,
+  "line": 11
+ },
+ {
+  "text": "Il",
+  "start": 61.865,
+  "end": 61.945,
+  "line": 12
+ },
+ {
+  "text": "compte",
+  "start": 62.005,
+  "end": 62.205,
+  "line": 12
+ },
+ {
+  "text": "les",
+  "start": 62.245,
+  "end": 62.325,
+  "line": 12
+ },
+ {
+  "text": "vendeurs,",
+  "start": 62.345,
+  "end": 62.785,
+  "line": 12
+ },
+ {
+  "text": "ce",
+  "start": 63.105,
+  "end": 63.185,
+  "line": 12
+ },
+ {
+  "text": "qu'ils",
+  "start": 63.245,
+  "end": 63.425,
+  "line": 12
+ },
+ {
+  "text": "dépensent",
+  "start": 63.465,
+  "end": 63.845,
+  "line": 12
+ },
+ {
+  "text": "en",
+  "start": 63.865,
+  "end": 63.925,
+  "line": 12
+ },
+ {
+  "text": "tickets…",
+  "start": 63.965,
+  "end": 64.345,
+  "line": 12
+ },
+ {
+  "text": "et",
+  "start": 64.605,
+  "end": 64.685,
+  "line": 12
+ },
+ {
+  "text": "il",
+  "start": 64.725,
+  "end": 64.785,
+  "line": 12
+ },
+ {
+  "text": "trouve",
+  "start": 64.845,
+  "end": 65.065,
+  "line": 12
+ },
+ {
+  "text": "environ",
+  "start": 65.105,
+  "end": 65.365,
+  "line": 12
+ },
+ {
+  "text": "57.",
+  "start": 65.445,
+  "end": 66.005,
+  "line": 12
+ },
+ {
+  "text": "57",
+  "start": 66.405,
+  "end": 66.925,
+  "line": 13
+ },
+ {
+  "text": "attendus.",
+  "start": 66.985,
+  "end": 67.385,
+  "line": 13
+ },
+ {
+  "text": "200",
+  "start": 67.735,
+  "end": 68.075,
+  "line": 13
+ },
+ {
+  "text": "gagnés.",
+  "start": 68.075,
+  "end": 68.415,
+  "line": 13
+ },
+ {
+  "text": "La",
+  "start": 68.815,
+  "end": 68.895,
+  "line": 14
+ },
+ {
+  "text": "probabilité",
+  "start": 68.955,
+  "end": 69.515,
+  "line": 14
+ },
+ {
+  "text": "que",
+  "start": 69.595,
+  "end": 69.675,
+  "line": 14
+ },
+ {
+  "text": "ce",
+  "start": 69.735,
+  "end": 69.815,
+  "line": 14
+ },
+ {
+  "text": "soit",
+  "start": 69.875,
+  "end": 70.055,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 70.055,
+  "end": 70.095,
+  "line": 14
+ },
+ {
+  "text": "la",
+  "start": 70.135,
+  "end": 70.195,
+  "line": 14
+ },
+ {
+  "text": "chance ?",
+  "start": 70.275,
+  "end": 70.675,
+  "line": 14
+ },
+ {
+  "text": "Moins",
+  "start": 71.025,
+  "end": 71.225,
+  "line": 14
+ },
+ {
+  "text": "d'une",
+  "start": 71.225,
+  "end": 71.385,
+  "line": 14
+ },
+ {
+  "text": "sur",
+  "start": 71.425,
+  "end": 71.545,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 71.585,
+  "end": 71.645,
+  "line": 14
+ },
+ {
+  "text": "nombre",
+  "start": 71.685,
+  "end": 71.905,
+  "line": 14
+ },
+ {
+  "text": "à",
+  "start": 71.945,
+  "end": 71.965,
+  "line": 14
+ },
+ {
+  "text": "48",
+  "start": 72.025,
+  "end": 72.445,
+  "line": 14
+ },
+ {
+  "text": "zéros.",
+  "start": 72.465,
+  "end": 72.765,
+  "line": 14
+ },
+ {
+  "text": "Et",
+  "start": 73.165,
+  "end": 73.245,
+  "line": 15
+ },
+ {
+  "text": "même",
+  "start": 73.285,
+  "end": 73.445,
+  "line": 15
+ },
+ {
+  "text": "avec",
+  "start": 73.485,
+  "end": 73.666,
+  "line": 15
+ },
+ {
+  "text": "les",
+  "start": 73.706,
+  "end": 73.806,
+  "line": 15
+ },
+ {
+  "text": "chiffres",
+  "start": 73.846,
+  "end": 74.146,
+  "line": 15
+ },
+ {
+  "text": "de",
+  "start": 74.166,
+  "end": 74.206,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 74.246,
+  "end": 74.286,
+  "line": 15
+ },
+ {
+  "text": "loterie",
+  "start": 74.326,
+  "end": 74.626,
+  "line": 15
+ },
+ {
+  "text": "elle-même :",
+  "start": 74.646,
+  "end": 75.006,
+  "line": 15
+ },
+ {
+  "text": "moins",
+  "start": 75.226,
+  "end": 75.406,
+  "line": 15
+ },
+ {
+  "text": "d'une",
+  "start": 75.406,
+  "end": 75.566,
+  "line": 15
+ },
+ {
+  "text": "chance",
+  "start": 75.586,
+  "end": 75.846,
+  "line": 15
+ },
+ {
+  "text": "sur",
+  "start": 75.886,
+  "end": 76.006,
+  "line": 15
+ },
+ {
+  "text": "sept",
+  "start": 76.046,
+  "end": 76.206,
+  "line": 15
+ },
+ {
+  "text": "milliards.",
+  "start": 76.266,
+  "end": 76.766,
+  "line": 15
+ },
+ {
+  "text": "Autrement",
+  "start": 77.166,
+  "end": 77.566,
+  "line": 16
+ },
+ {
+  "text": "dit,",
+  "start": 77.586,
+  "end": 77.746,
+  "line": 16
+ },
+ {
+  "text": "ce",
+  "start": 78.046,
+  "end": 78.106,
+  "line": 16
+ },
+ {
+  "text": "n'était",
+  "start": 78.146,
+  "end": 78.426,
+  "line": 16
+ },
+ {
+  "text": "pas",
+  "start": 78.446,
+  "end": 78.566,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 78.586,
+  "end": 78.626,
+  "line": 16
+ },
+ {
+  "text": "la",
+  "start": 78.666,
+  "end": 78.726,
+  "line": 16
+ },
+ {
+  "text": "chance :",
+  "start": 78.826,
+  "end": 79.206,
+  "line": 16
+ },
+ {
+  "text": "des",
+  "start": 79.466,
+  "end": 79.586,
+  "line": 16
+ },
+ {
+  "text": "vendeurs",
+  "start": 79.606,
+  "end": 79.906,
+  "line": 16
+ },
+ {
+  "text": "gardaient",
+  "start": 79.926,
+  "end": 80.246,
+  "line": 16
+ },
+ {
+  "text": "les",
+  "start": 80.246,
+  "end": 80.326,
+  "line": 16
+ },
+ {
+  "text": "tickets",
+  "start": 80.346,
+  "end": 80.646,
+  "line": 16
+ },
+ {
+  "text": "gagnants",
+  "start": 80.666,
+  "end": 80.966,
+  "line": 16
+ },
+ {
+  "text": "de",
+  "start": 80.966,
+  "end": 81.026,
+  "line": 16
+ },
+ {
+  "text": "leurs",
+  "start": 81.046,
+  "end": 81.186,
+  "line": 16
+ },
+ {
+  "text": "clients.",
+  "start": 81.206,
+  "end": 81.546,
+  "line": 16
+ },
+ {
+  "text": "L'émission",
+  "start": 81.946,
+  "end": 82.366,
+  "line": 17
+ },
+ {
+  "text": "passe",
+  "start": 82.426,
+  "end": 82.647,
+  "line": 17
+ },
+ {
+  "text": "en",
+  "start": 82.687,
+  "end": 82.747,
+  "line": 17
+ },
+ {
+  "text": "octobre",
+  "start": 82.787,
+  "end": 83.147,
+  "line": 17
+ },
+ {
+  "text": "2006,",
+  "start": 83.207,
+  "end": 83.787,
+  "line": 17
+ },
+ {
+  "text": "et",
+  "start": 84.087,
+  "end": 84.147,
+  "line": 17
+ },
+ {
+  "text": "c'est",
+  "start": 84.187,
+  "end": 84.327,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 84.347,
+  "end": 84.387,
+  "line": 17
+ },
+ {
+  "text": "scandale :",
+  "start": 84.447,
+  "end": 84.907,
+  "line": 17
+ },
+ {
+  "text": "l'ombudsman",
+  "start": 85.107,
+  "end": 85.667,
+  "line": 17
+ },
+ {
+  "text": "enquête,",
+  "start": 85.727,
+  "end": 86.147,
+  "line": 17
+ },
+ {
+  "text": "et",
+  "start": 86.427,
+  "end": 86.487,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 86.507,
+  "end": 86.567,
+  "line": 17
+ },
+ {
+  "text": "patron",
+  "start": 86.627,
+  "end": 86.927,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 86.947,
+  "end": 87.007,
+  "line": 17
+ },
+ {
+  "text": "la",
+  "start": 87.047,
+  "end": 87.087,
+  "line": 17
+ },
+ {
+  "text": "loterie",
+  "start": 87.127,
+  "end": 87.427,
+  "line": 17
+ },
+ {
+  "text": "est",
+  "start": 87.467,
+  "end": 87.547,
+  "line": 17
+ },
+ {
+  "text": "renvoyé.",
+  "start": 87.547,
+  "end": 87.907,
+  "line": 17
+ },
+ {
+  "text": "Depuis,",
+  "start": 88.307,
+  "end": 88.707,
+  "line": 18
+ },
+ {
+  "text": "en",
+  "start": 89.027,
+  "end": 89.107,
+  "line": 18
+ },
+ {
+  "text": "Ontario,",
+  "start": 89.187,
+  "end": 89.547,
+  "line": 18
+ },
+ {
+  "text": "l'écran",
+  "start": 89.847,
+  "end": 90.167,
+  "line": 18
+ },
+ {
+  "text": "est",
+  "start": 90.207,
+  "end": 90.287,
+  "line": 18
+ },
+ {
+  "text": "tourné",
+  "start": 90.307,
+  "end": 90.527,
+  "line": 18
+ },
+ {
+  "text": "vers",
+  "start": 90.607,
+  "end": 90.747,
+  "line": 18
+ },
+ {
+  "text": "le",
+  "start": 90.767,
+  "end": 90.827,
+  "line": 18
+ },
+ {
+  "text": "client,",
+  "start": 90.867,
+  "end": 91.207,
+  "line": 18
+ },
+ {
+  "text": "la",
+  "start": 91.507,
+  "end": 91.587,
+  "line": 18
+ },
+ {
+  "text": "machine",
+  "start": 91.627,
+  "end": 91.967,
+  "line": 18
+ },
+ {
+  "text": "sonne",
+  "start": 92.007,
+  "end": 92.208,
+  "line": 18
+ },
+ {
+  "text": "quand",
+  "start": 92.248,
+  "end": 92.408,
+  "line": 18
+ },
+ {
+  "text": "on",
+  "start": 92.468,
+  "end": 92.528,
+  "line": 18
+ },
+ {
+  "text": "gagne,",
+  "start": 92.568,
+  "end": 92.908,
+  "line": 18
+ },
+ {
+  "text": "et",
+  "start": 93.228,
+  "end": 93.288,
+  "line": 18
+ },
+ {
+  "text": "on",
+  "start": 93.328,
+  "end": 93.388,
+  "line": 18
+ },
+ {
+  "text": "signe",
+  "start": 93.468,
+  "end": 93.668,
+  "line": 18
+ },
+ {
+  "text": "son",
+  "start": 93.708,
+  "end": 93.808,
+  "line": 18
+ },
+ {
+  "text": "ticket",
+  "start": 93.868,
+  "end": 94.148,
+  "line": 18
+ },
+ {
+  "text": "avant",
+  "start": 94.168,
+  "end": 94.348,
+  "line": 18
+ },
+ {
+  "text": "de",
+  "start": 94.368,
+  "end": 94.408,
+  "line": 18
+ },
+ {
+  "text": "le",
+  "start": 94.448,
+  "end": 94.528,
+  "line": 18
+ },
+ {
+  "text": "tendre.",
+  "start": 94.588,
+  "end": 94.908,
+  "line": 18
+ },
+ {
+  "text": "Bob,",
+  "start": 95.308,
+  "end": 95.528,
+  "line": 19
+ },
+ {
+  "text": "lui,",
+  "start": 95.848,
+  "end": 95.968,
+  "line": 19
+ },
+ {
+  "text": "reçoit",
+  "start": 96.268,
+  "end": 96.608,
+  "line": 19
+ },
+ {
+  "text": "enfin",
+  "start": 96.628,
+  "end": 96.888,
+  "line": 19
+ },
+ {
+  "text": "le",
+  "start": 96.928,
+  "end": 96.988,
+  "line": 19
+ },
+ {
+  "text": "reste",
+  "start": 97.048,
+  "end": 97.308,
+  "line": 19
+ },
+ {
+  "text": "de",
+  "start": 97.348,
+  "end": 97.408,
+  "line": 19
+ },
+ {
+  "text": "son",
+  "start": 97.488,
+  "end": 97.628,
+  "line": 19
+ },
+ {
+  "text": "argent",
+  "start": 97.668,
+  "end": 97.948,
+  "line": 19
+ },
+ {
+  "text": "et",
+  "start": 97.968,
+  "end": 98.028,
+  "line": 19
+ },
+ {
+  "text": "une",
+  "start": 98.048,
+  "end": 98.128,
+  "line": 19
+ },
+ {
+  "text": "lettre",
+  "start": 98.148,
+  "end": 98.388,
+  "line": 19
+ },
+ {
+  "text": "d'excuses…",
+  "start": 98.408,
+  "end": 99.028,
+  "line": 19
+ },
+ {
+  "text": "quelques",
+  "start": 99.248,
+  "end": 99.548,
+  "line": 19
+ },
+ {
+  "text": "jours",
+  "start": 99.588,
+  "end": 99.768,
+  "line": 19
+ },
+ {
+  "text": "avant",
+  "start": 99.788,
+  "end": 99.948,
+  "line": 19
+ },
+ {
+  "text": "de",
+  "start": 99.988,
+  "end": 100.048,
+  "line": 19
+ },
+ {
+  "text": "mourir,",
+  "start": 100.088,
+  "end": 100.428,
+  "line": 19
+ },
+ {
+  "text": "en",
+  "start": 100.648,
+  "end": 100.708,
+  "line": 19
+ },
+ {
+  "text": "2007.",
+  "start": 100.748,
+  "end": 101.308,
+  "line": 19
+ },
+ {
+  "text": "Alors",
+  "start": 101.708,
+  "end": 101.948,
+  "line": 20
+ },
+ {
+  "text": "la",
+  "start": 101.968,
+  "end": 102.028,
+  "line": 20
+ },
+ {
+  "text": "prochaine",
+  "start": 102.068,
+  "end": 102.428,
+  "line": 20
+ },
+ {
+  "text": "fois",
+  "start": 102.468,
+  "end": 102.648,
+  "line": 20
+ },
+ {
+  "text": "que",
+  "start": 102.668,
+  "end": 102.748,
+  "line": 20
+ },
+ {
+  "text": "tu",
+  "start": 102.808,
+  "end": 102.888,
+  "line": 20
+ },
+ {
+  "text": "fais",
+  "start": 102.968,
+  "end": 103.108,
+  "line": 20
+ },
+ {
+  "text": "vérifier",
+  "start": 103.128,
+  "end": 103.528,
+  "line": 20
+ },
+ {
+  "text": "un",
+  "start": 103.568,
+  "end": 103.628,
+  "line": 20
+ },
+ {
+  "text": "ticket,",
+  "start": 103.668,
+  "end": 104.008,
+  "line": 20
+ },
+ {
+  "text": "regarde",
+  "start": 104.308,
+  "end": 104.648,
+  "line": 20
+ },
+ {
+  "text": "l'écran",
+  "start": 104.668,
+  "end": 104.928,
+  "line": 20
+ },
+ {
+  "text": "toi-même…",
+  "start": 104.988,
+  "end": 105.388,
+  "line": 20
+ },
+ {
+  "text": "parce",
+  "start": 105.668,
+  "end": 105.908,
+  "line": 20
+ },
+ {
+  "text": "qu'un",
+  "start": 105.908,
+  "end": 106.068,
+  "line": 20
+ },
+ {
+  "text": "jour,",
+  "start": 106.108,
+  "end": 106.368,
+  "line": 20
+ },
+ {
+  "text": "au",
+  "start": 106.688,
+  "end": 106.748,
+  "line": 20
+ },
+ {
+  "text": "Canada,",
+  "start": 106.788,
+  "end": 107.128,
+  "line": 20
+ }
+]

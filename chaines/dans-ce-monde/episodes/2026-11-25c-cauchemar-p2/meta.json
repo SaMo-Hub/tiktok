@@ -1,0 +1,27 @@
+{
+  "titre": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière. (partie 2)",
+  "texte_tiktok": "Partie 2 : 47 histoires, toute la nuit, avec un cauchemar assis au pied du lit 🌙 Au matin, la lumière est revenue dans toute la ville… sauf dans le lapin de ma sœur 🐰\n\nTu le laisses revenir ce soir ? A ou B 👇\n\n#roblox #robloxstory #danscemonde #histoire #partie2",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 63.2
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/src/t3/CauchemarP2.tsx (Three.js, style cubique fait maison, module Cauchemar.tsx), voix episodes/b08c-cauchemar-p2, 25/11/2026",
+  "publication": {
+    "buffer_post": "6b063606a8becebb774d0ec2",
+    "prevue": "2026-11-25T18:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-ce-monde/2026-11-25c-cauchemar-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795569153/tiktok/dans-ce-monde/2026-11-25c-cauchemar-p2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-25T17:10:58.594Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7712156440936418599"
+  },
+  "statut": "publiée"
+}

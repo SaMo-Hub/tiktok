@@ -1,0 +1,29 @@
+{
+  "titre": "Et si chaque gros mot te coûtait un euro ?",
+  "texte_tiktok": "Et si chaque gros mot te coûtait un euro ? Les bouchons, le petit orteil, le meuble en kit… et devine qui encaisse tout 🤬💶 Tu serais à combien à la fin de la journée, toi ?\n\n#etsitoi #etsi #superpouvoir #grosmots #stickman #animation #pourtoi",
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (répliques : fr-FR-RemyMultilingualNeural, fr-FR-DeniseNeural)",
+  "duree_s": 66.7,
+  "couverture": {
+    "image_s": 0.4,
+    "texte": "1 GROS MOT = 1 €"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6aedb8dac57409593f9c9f45",
+    "prevue": "2026-11-07T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-11-06-gros-mot-un-euro",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793964248/tiktok/et-si-toi/2026-11-06-gros-mot-un-euro.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-07T18:03:56.487Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7705491541179075873"
+  },
+  "pret_a_publier": true
+}

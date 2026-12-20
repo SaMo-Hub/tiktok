@@ -1,0 +1,39 @@
+{
+  "titre": "La rue de Londres engloutie par une vague de bière",
+  "legende": "Londres, 17 octobre 1814 : une cuve de la brasserie Meux éclate et une vague de bière de près de cinq mètres déferle sur le quartier pauvre de St Giles. Huit morts. Le jury parle d'accident, « un acte de Dieu »… alors qu'un employé avait signalé le cerceau qui glissait une heure plus tôt 🍺 Et toi, tu aurais accusé qui ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#londres",
+    "#biere",
+    "#anecdote",
+    "#faitsdivers"
+  ],
+  "duree_s": 64.1,
+  "couverture": {
+    "image_s": 1.0,
+    "texte": "8 MORTS PAR UNE VAGUE DE BIÈRE"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Wikipédia (en) « London Beer Flood » ; Historic UK, « The London Beer Flood of 1814 ». Le volume varie selon les sources (580 000 à 1,47 million de litres) ; le 9e mort « ivre » est absent des journaux de l'époque (Martyn Cornell). Le verdict exact : « casually, accidentally and by misfortune ». Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « la chronologie à l'horloge »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6af9bef8e5a113497af0fc73",
+    "prevue": "2026-11-15T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-14-vague-biere",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794752244/tiktok/fou-mais-vrai/2026-11-14-vague-biere.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-15T18:04:22.108Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7708459879458999584"
+  }
+}

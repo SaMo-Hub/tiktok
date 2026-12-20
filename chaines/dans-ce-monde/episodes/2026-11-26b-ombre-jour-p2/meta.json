@@ -1,0 +1,27 @@
+{
+  "titre": "Dans ce monde, un jour par an, ton ombre vit ta vie à ta place. (partie 2)",
+  "texte_tiktok": "Partie 2 🖤 L'ombre de ma petite sœur m'a laissé une chance : retrouver la vraie avant minuit et quart. Deux Clémence. Pareilles. Une seule pouvait rester…\n\nEt ton ombre, elle ferait quoi à ta place ? 👇\n\n#roblox #robloxstory #danscemonde #histoire #partie2",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 55.0
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/src/t3/OmbreP2.tsx (Three.js, style cubique fait maison), voix episodes/b09b-ombre-jour-p2, 26/11/2026",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6b07e287d96a331f4a6e416f",
+    "prevue": "2026-11-26T12:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-ce-monde/2026-11-26b-ombre-jour-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795678852/tiktok/dans-ce-monde/2026-11-26b-ombre-jour-p2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-26T11:03:38.111Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7712433720011033889"
+  }
+}

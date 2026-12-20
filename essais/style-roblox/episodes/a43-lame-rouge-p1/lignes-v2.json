@@ -1,0 +1,205 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, à quinze ans, ton sabre prend la couleur de ton âme.",
+  "debut": 0.25,
+  "fin": 3.042
+ },
+ {
+  "ligne": 1,
+  "qui": "yuna",
+  "texte": "J'avais huit ans quand une lame rouge a tué mes parents.",
+  "debut": 3.522,
+  "fin": 5.872
+ },
+ {
+  "ligne": 2,
+  "qui": "yuna",
+  "texte": "Cette nuit, j'ai eu quinze ans… Et ma lame est devenue rouge.",
+  "debut": 6.202,
+  "fin": 9.253
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Bleu : tu gardes les remparts.",
+  "debut": 9.833,
+  "fin": 11.282
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Or : tu sers le roi.",
+  "debut": 11.662,
+  "fin": 12.857
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Rouge : la couleur des assassins. On t'enferme. Et personne ne te revoit.",
+  "debut": 13.237,
+  "fin": 16.666
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Et chaque fois qu'on arrête un rouge, c'est le directeur de l'école qui vient le chercher. Lui-même.",
+  "debut": 17.096,
+  "fin": 20.821
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "La cérémonie, c'était le lendemain matin. Devant toute l'école.",
+  "debut": 21.301,
+  "fin": 24.025
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Yuna a couru à la forge. Chez son grand-père. Le forgeron aveugle.",
+  "debut": 24.105,
+  "fin": 27.765
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Il ne voit rien. Mais il reconnaît chaque lame de la ville au son.",
+  "debut": 27.845,
+  "fin": 30.597
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Il a fait chanter la sienne. Une seule fois. Et il est devenu tout pâle.",
+  "debut": 30.677,
+  "fin": 33.799
+ },
+ {
+  "ligne": 11,
+  "qui": "grandpere",
+  "texte": "Ce chant… je l'ai déjà entendu. La nuit où tes parents sont morts.",
+  "debut": 34.179,
+  "fin": 38.544
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Il n'a rien dit d'autre. Il a passé la nuit à recouvrir la lame d'or.",
+  "debut": 39.024,
+  "fin": 41.804
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Un aveugle qui peint à l'or. Il y en avait sur la lame. Sur l'enclume. Et sur ses sourcils.",
+  "debut": 41.884,
+  "fin": 46.122
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Le matin, dans la cour de l'école, les lames s'allumaient une à une. Bleu. Bleu. Or.",
+  "debut": 46.602,
+  "fin": 50.92
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Darius. Le fils du directeur. Lame d'or, évidemment.",
+  "debut": 51.0,
+  "fin": 54.108
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Puis Yuna a tiré la sienne. Or.",
+  "debut": 54.188,
+  "fin": 56.174
+ },
+ {
+  "ligne": 17,
+  "qui": "darius",
+  "texte": "De l'or ? Chez la fille du forgeron ? Prouve-le.",
+  "debut": 56.554,
+  "fin": 58.744
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Il a attaqué. Devant tout le monde.",
+  "debut": 58.824,
+  "fin": 60.596
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Premier coup : elle a bloqué. Sept ans de marteau, ça fait des bras.",
+  "debut": 60.676,
+  "fin": 63.239
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Deuxième coup : un éclat d'or est tombé de sa lame.",
+  "debut": 63.319,
+  "fin": 65.904
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Troisième coup : la lame de Darius s'est brisée en deux.",
+  "debut": 65.984,
+  "fin": 68.106
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Et toute la peinture est tombée avec.",
+  "debut": 68.186,
+  "fin": 69.666
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Rouge. Devant toute l'école.",
+  "debut": 70.046,
+  "fin": 71.531
+ },
+ {
+  "ligne": 24,
+  "qui": "darius",
+  "texte": "Une rouge ! C'est une assassin !",
+  "debut": 71.911,
+  "fin": 73.307
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Le directeur est descendu de l'estrade. Lui-même. Comme à chaque fois.",
+  "debut": 73.587,
+  "fin": 76.649
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Et la lame de Yuna s'est mise à trembler. Elle ne tirait pas vers Darius. Elle tirait vers lui.",
+  "debut": 76.729,
+  "fin": 81.101
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Il s'est arrêté à trois pas. Il ne regardait pas Yuna. Il regardait sa lame.",
+  "debut": 81.181,
+  "fin": 85.029
+ },
+ {
+  "ligne": 28,
+  "qui": "directeur",
+  "texte": "Je connais cette lame.",
+  "debut": 85.609,
+  "fin": 86.715
+ }
+]

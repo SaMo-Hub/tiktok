@@ -1,0 +1,58 @@
+{
+  "titre": "Le sac · épisode 5 — Le contrôle",
+  "serie": "le-sac",
+  "episode": 5,
+  "composition": "SacE05",
+  "vote_recu": {
+    "episode_precedent": "2026-11-16-1-sac-e04",
+    "gagnant": "REFUSER",
+    "regle": "0 vote compté le 22/11/2026 (0 DONNER, 0 REFUSER), sous le minimum de 20 → si_egalite"
+  },
+  "duree_s": 70.3,
+  "couverture": {
+    "composition": "SacE05Couverture",
+    "texte": "ÉPISODE 5 · LE CONTRÔLE",
+    "image_s": 70.1
+  },
+  "vote": {
+    "options": [
+      "CACHER",
+      "OUVRIR"
+    ],
+    "synonymes": {
+      "CACHER": [
+        "cache",
+        "caches",
+        "cachez",
+        "planquer",
+        "planque"
+      ],
+      "OUVRIR": [
+        "ouvre",
+        "ouvres",
+        "ouvrez",
+        "avouer",
+        "avoue"
+      ]
+    },
+    "si_egalite": "CACHER",
+    "minimum": 20
+  },
+  "texte_tiktok": "Vous avez choisi REFUSER. Tu gardes le sac… et la capitaine part s'asseoir en face de lui. Pour lui parler.\nNouveau ? Commence par l'épisode 1 (épinglé).\nLe contrôle est à une porte. Le sac ? CACHER ou OUVRIR : commente un mot, la majorité écrit l'épisode 6.\n\n#atoidechoisir #lesac #histoireinteractive #storytime",
+  "commentaire_sources": "Sources : la garde à vue dure 24 heures, prolongeable une fois de 24 heures (48 heures) si l'infraction est punie d'au moins un an de prison, et jusqu'à 96 heures pour le trafic de stupéfiants (Code de procédure pénale, art. 63 et 706-88) — service-public.gouv.fr (fiche F14837 « Garde à vue »), justice.fr (fiche « La garde à vue »). « Quatre jours » : calcul (96 h ÷ 24). « Un sac à 15 € » : rappel de la fiction (épisode 1). Histoire fictive.",
+  "etiquette_ia": false,
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6b02758502479690922486fb",
+    "prevue": "2026-11-22T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/a-toi-de-choisir/2026-11-18-1-sac-e05",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795323267/tiktok/a-toi-de-choisir/2026-11-18-1-sac-e05.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-22T09:02:48.684Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7710918135469133089"
+  },
+  "pret_a_publier": true
+}

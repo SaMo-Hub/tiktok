@@ -1,0 +1,264 @@
+{
+  "slug": "2026-11-06-gros-mot-un-euro",
+  "title": "Et si chaque gros mot te coûtait un euro ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s00",
+      "shot": "ouverture",
+      "text": "",
+      "pause": 0.32
+    },
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Un gros mot, un euro.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "ouverture",
+      "text": "Et tu es dans les bouchons.",
+      "pause": 0.4
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : chaque gros mot te coûte un euro, prélevé direct sur ton compte.",
+      "pause": 0.2
+    },
+    {
+      "id": "s02b",
+      "shot": "regle",
+      "text": "Mais versé à qui ? Mystère.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Gros mot numéro un : les bouchons.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "bouchons",
+      "text": "Un scooter t'arrache le rétro.",
+      "pause": 0.05
+    },
+    {
+      "id": "s03x",
+      "shot": "bouchons",
+      "text": "",
+      "pause": 0.5
+    },
+    {
+      "id": "s03b",
+      "shot": "bouchons",
+      "text": "Un euro.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03c",
+      "shot": "bouchons",
+      "text": "Un camion te bloque la sortie.",
+      "pause": 0.05
+    },
+    {
+      "id": "s03y",
+      "shot": "bouchons",
+      "text": "",
+      "pause": 1.0
+    },
+    {
+      "id": "s03d",
+      "shot": "bouchons",
+      "text": "Trois euros.",
+      "pause": 0.25
+    },
+    {
+      "id": "s03e",
+      "shot": "bouchons",
+      "text": "À neuf heures, tu as déjà perdu quarante-sept euros.",
+      "pause": 0.4
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Gros mot numéro deux : Léo.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "leo",
+      "text": "Ton pote Léo, lui, jure à chaque phrase.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04l",
+      "shot": "leo",
+      "text": "« Salut ! »",
+      "pause": 0.02,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s04x",
+      "shot": "leo",
+      "text": "",
+      "pause": 0.45
+    },
+    {
+      "id": "s04m",
+      "shot": "leo",
+      "text": "« Ça va ? »",
+      "pause": 0.02,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%"
+      }
+    },
+    {
+      "id": "s04y",
+      "shot": "leo",
+      "text": "",
+      "pause": 0.45
+    },
+    {
+      "id": "s04b",
+      "shot": "leo",
+      "text": "Deux euros.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "cafe",
+      "text": "À dix heures, il ne peut plus se payer un café.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05b",
+      "shot": "cafe",
+      "text": "À midi, son compte est vide.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05c",
+      "shot": "orteil",
+      "text": "Il se cogne le petit orteil.",
+      "pause": 0.05
+    },
+    {
+      "id": "s05x",
+      "shot": "orteil",
+      "text": "",
+      "pause": 0.5
+    },
+    {
+      "id": "s05d",
+      "shot": "orteil",
+      "text": "À découvert.",
+      "pause": 0.4
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Gros mot numéro trois : le meuble en kit.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06",
+      "shot": "meuble",
+      "text": "Le soir, tu montes une armoire. Il manque une vis.",
+      "pause": 0.05
+    },
+    {
+      "id": "s06x",
+      "shot": "meuble",
+      "text": "",
+      "pause": 1.35
+    },
+    {
+      "id": "s06b",
+      "shot": "meuble",
+      "text": "Cent douze euros.",
+      "pause": 0.4
+    },
+    {
+      "id": "s07",
+      "shot": "appli",
+      "text": "Mais qui encaisse tout cet argent ?",
+      "pause": 0.2
+    },
+    {
+      "id": "s07b",
+      "shot": "appli",
+      "text": "Tu ouvres ton appli. Destinataire : le bocal.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08",
+      "shot": "bocal",
+      "text": "Le bocal de ta grand-mère.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08b",
+      "shot": "souvenir",
+      "text": "Petit, chez Mamie, chaque gros mot, c'était un euro dans le bocal.",
+      "pause": 0.2
+    },
+    {
+      "id": "s08c",
+      "shot": "souvenir",
+      "text": "Elle n'a jamais arrêté de compter.",
+      "pause": 0.2
+    },
+    {
+      "id": "s08d",
+      "shot": "souvenir",
+      "text": "Et Léo passait tous ses mercredis chez elle.",
+      "pause": 0.4
+    },
+    {
+      "id": "s09",
+      "shot": "photo",
+      "text": "Le lendemain, dans les bouchons, Mamie t'envoie une photo.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09b",
+      "shot": "jetski",
+      "text": "Sur son nouveau jet-ski.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09m",
+      "shot": "jetski",
+      "text": "« Merci mon chéri ! »",
+      "pause": 0.15,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "-4%",
+        "pitch": "-10Hz"
+      }
+    },
+    {
+      "id": "s10x",
+      "shot": "fin",
+      "text": "",
+      "pause": 0.5
+    },
+    {
+      "id": "s10",
+      "shot": "fin",
+      "text": "Un euro. Pour Mamie.",
+      "pause": 0.7
+    }
+  ]
+}

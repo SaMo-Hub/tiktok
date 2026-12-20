@@ -1,0 +1,1339 @@
+[
+  {
+    "fichier": "synthwave-night-prowler.mp3",
+    "titre": "Night Prowler",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/night-prowler",
+    "url_fichier": "https://opengameart.org/sites/default/files/S31-Night%20Prowler.ogg",
+    "duree_s": 153,
+    "bpm_estime": null,
+    "ambiances": [
+      "synthwave",
+      "nuit",
+      "suspense",
+      "electro"
+    ],
+    "energie": 3,
+    "usage": "Roulage nocturne sur autoroute, montée de tension régulière sous la voix.",
+    "chaines_conseillees": [
+      "karma-au-volant"
+    ],
+    "lufs": -9.9
+  },
+  {
+    "fichier": "suspense-night-of-the-streets.mp3",
+    "titre": "Night of the Streets",
+    "auteur": "User8329",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/night-of-the-streets-horrorsuspense",
+    "url_fichier": "https://opengameart.org/sites/default/files/Night%20of%20the%20Streets.mp3",
+    "duree_s": 164,
+    "bpm_estime": null,
+    "ambiances": [
+      "suspense",
+      "tension",
+      "sombre"
+    ],
+    "energie": 3,
+    "usage": "Moment où l'incivilité s'installe et que la menace monte ; suspense sombre piano et cordes.",
+    "chaines_conseillees": [
+      "karma-au-volant"
+    ],
+    "lufs": -19.8
+  },
+  {
+    "fichier": "nuit-cyberpunk-moonlight-sonata.mp3",
+    "titre": "Cyberpunk Moonlight Sonata",
+    "auteur": "withthelove",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/cyberpunk-moonlight-sonata",
+    "url_fichier": "https://opengameart.org/sites/default/files/Cyberpunk%20Moonlight%20Sonata%20v2.mp3",
+    "duree_s": 117,
+    "bpm_estime": null,
+    "ambiances": [
+      "nuit",
+      "suspense",
+      "electro",
+      "emotion"
+    ],
+    "energie": 2,
+    "usage": "Ouverture calme et nocturne, ambiance de route la nuit avant que ça dégénère.",
+    "chaines_conseillees": [
+      "karma-au-volant"
+    ],
+    "lufs": -13.4
+  },
+  {
+    "fichier": "sneaky-covert-operations.mp3",
+    "titre": "Covert Operations",
+    "auteur": "Gobusto",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/covert-operations",
+    "url_fichier": "https://opengameart.org/sites/default/files/covert_operations.mp3",
+    "duree_s": 100,
+    "bpm_estime": null,
+    "ambiances": [
+      "comique",
+      "sneaky",
+      "curiosite",
+      "malaise"
+    ],
+    "energie": 2,
+    "usage": "Pizzicato furtif : tension comique, le fautif croit s'en tirer, ou malaise discret.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "on-en-connait-tous-un",
+      "fou-mais-vrai"
+    ],
+    "lufs": -19.3
+  },
+  {
+    "fichier": "tension-the-rush.mp3",
+    "titre": "The Rush",
+    "auteur": "tebruno99",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/the-rush",
+    "url_fichier": "https://opengameart.org/sites/default/files/The%20Rush.mp3",
+    "duree_s": 140,
+    "bpm_estime": null,
+    "ambiances": [
+      "tension",
+      "suspense",
+      "rebondissement",
+      "entrainant"
+    ],
+    "energie": 4,
+    "usage": "Course-poursuite, accélération, compte à rebours avant la chute.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -16.0
+  },
+  {
+    "fichier": "victoire-winning-the-race.mp3",
+    "titre": "Winning the Race",
+    "auteur": "Tozan",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/winning-the-race",
+    "url_fichier": "https://opengameart.org/sites/default/files/S31-Winning%20the%20Race.ogg",
+    "duree_s": 139,
+    "bpm_estime": null,
+    "ambiances": [
+      "victoire",
+      "synthwave",
+      "entrainant",
+      "electro"
+    ],
+    "energie": 4,
+    "usage": "Retour de karma : le fautif est puni, ambiance de revanche électro triomphante.",
+    "chaines_conseillees": [
+      "karma-au-volant"
+    ],
+    "lufs": -6.9
+  },
+  {
+    "fichier": "victoire-it-takes-a-hero.mp3",
+    "titre": "It Takes A Hero",
+    "auteur": "Mjorlaja",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/it-takes-a-hero",
+    "url_fichier": "https://opengameart.org/sites/default/files/it_takes_a_hero.mp3",
+    "duree_s": 154,
+    "bpm_estime": null,
+    "ambiances": [
+      "victoire",
+      "entrainant",
+      "optimiste"
+    ],
+    "energie": 4,
+    "usage": "Chute triomphante ou final heureux ; chiptune héroïque et optimiste.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "ca-se-construit"
+    ],
+    "lufs": -13.5
+  },
+  {
+    "fichier": "chill-lofi-inspired.mp3",
+    "titre": "Chill lofi inspired",
+    "auteur": "isaiah658",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/chill-lofi-inspired",
+    "url_fichier": "https://opengameart.org/sites/default/files/ChillLofiR.mp3",
+    "duree_s": 123,
+    "bpm_estime": null,
+    "ambiances": [
+      "chill",
+      "lofi",
+      "nuit"
+    ],
+    "energie": 2,
+    "usage": "Fond calme sur toute une histoire posée, nuit tranquille ou conclusion détendue.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "ca-se-construit"
+    ],
+    "lufs": -16.5
+  },
+  {
+    "fichier": "chill-night-club.mp3",
+    "titre": "Night Club Chill (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/night_club_chill_100bpm.ogg",
+    "duree_s": 302,
+    "bpm_estime": 100,
+    "ambiances": [
+      "chill",
+      "nuit",
+      "electro",
+      "soiree"
+    ],
+    "energie": 2,
+    "usage": "Ambiance de nuit chill électro, longue ; trajet nocturne ou soirée discrète.",
+    "chaines_conseillees": [
+      "karma-au-volant"
+    ],
+    "lufs": -7.6
+  },
+  {
+    "fichier": "chantier-new-factory.mp3",
+    "titre": "New Factory (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/new_factory_129bpm.ogg",
+    "duree_s": 130,
+    "bpm_estime": 129,
+    "ambiances": [
+      "chantier",
+      "industriel",
+      "entrainant",
+      "electro"
+    ],
+    "energie": 4,
+    "usage": "Séquences de fabrication rythmées, machines, usine ou chantier.",
+    "chaines_conseillees": [
+      "ca-se-construit"
+    ],
+    "lufs": -6.5
+  },
+  {
+    "fichier": "pop-childrens-march.mp3",
+    "titre": "Children's March Theme",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/childrens-march-theme",
+    "url_fichier": "https://opengameart.org/sites/default/files/Children%27s%20March%20Theme.mp3",
+    "duree_s": 64,
+    "bpm_estime": null,
+    "ambiances": [
+      "pop",
+      "comique",
+      "optimiste",
+      "cartoon"
+    ],
+    "energie": 3,
+    "usage": "Ton léger et malicieux, anecdote cartoon ou quotidien amusant.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "fou-mais-vrai"
+    ],
+    "lufs": -18.3
+  },
+  {
+    "fichier": "funky-raspberry-jam.mp3",
+    "titre": "Raspberry Jam",
+    "auteur": "Jan125",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/raspberry-jam",
+    "url_fichier": "https://opengameart.org/sites/default/files/raspberry_jam.ogg",
+    "duree_s": 175,
+    "bpm_estime": null,
+    "ambiances": [
+      "funky",
+      "quirky",
+      "entrainant",
+      "comique"
+    ],
+    "energie": 4,
+    "usage": "Anecdote rythmée et funky, rebondissement ou séquence de montage.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -13.3
+  },
+  {
+    "fichier": "quirky-talking-cute.mp3",
+    "titre": "Talking Cute (Chiptune)",
+    "auteur": "josepharaoh99",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/talking-cute-chiptune",
+    "url_fichier": "https://opengameart.org/sites/default/files/TalkingCuteChiptune.mp3",
+    "duree_s": 152,
+    "bpm_estime": null,
+    "ambiances": [
+      "quirky",
+      "comique",
+      "jazz",
+      "pop"
+    ],
+    "energie": 3,
+    "usage": "Dialogue ou commentaire cocasse, ton complice et espiègle.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "fou-mais-vrai"
+    ],
+    "lufs": -14.6
+  },
+  {
+    "fichier": "pop-two-left-socks.mp3",
+    "titre": "Two Left Socks",
+    "auteur": "Umplix",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/two-left-socks",
+    "url_fichier": "https://opengameart.org/sites/default/files/two_left_socks.ogg",
+    "duree_s": 200,
+    "bpm_estime": null,
+    "ambiances": [
+      "pop",
+      "bossa",
+      "comique",
+      "chill"
+    ],
+    "energie": 2,
+    "usage": "Fond pétillant de bossa nova, scène du quotidien ou colocation, ton léger.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "fou-mais-vrai"
+    ],
+    "lufs": -15.4
+  },
+  {
+    "fichier": "pop-happy-synths.mp3",
+    "titre": "Happy synths loop",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/happy-synths-loop-with-slight-christmas-feeling",
+    "url_fichier": "https://opengameart.org/sites/default/files/Christmas%20synths.mp3",
+    "duree_s": 84,
+    "bpm_estime": null,
+    "ambiances": [
+      "pop",
+      "optimiste",
+      "entrainant"
+    ],
+    "energie": 3,
+    "usage": "Pop synthé pétillante ; début de soirée, préparatifs, bonne humeur.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "ca-se-construit"
+    ],
+    "lufs": -9.8
+  },
+  {
+    "fichier": "soiree-9th-circle.mp3",
+    "titre": "The 9th Circle",
+    "auteur": "CleytonKauffman",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/the-9th-circle",
+    "url_fichier": "https://opengameart.org/sites/default/files/The%209th%20Circle%20V2.mp3",
+    "duree_s": 171,
+    "bpm_estime": null,
+    "ambiances": [
+      "soiree",
+      "dansant",
+      "electro",
+      "entrainant"
+    ],
+    "energie": 4,
+    "usage": "Soirée dansante discrète en fond, club ou after.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un"
+    ],
+    "lufs": -15.7
+  },
+  {
+    "fichier": "soiree-the-charm.mp3",
+    "titre": "The Charm 68",
+    "auteur": "Flixberry Entertainment",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/the-charm-68",
+    "url_fichier": "https://opengameart.org/sites/default/files/the%20charm%2068.mp3",
+    "duree_s": 393,
+    "bpm_estime": null,
+    "ambiances": [
+      "soiree",
+      "groove",
+      "dansant",
+      "mystere"
+    ],
+    "energie": 3,
+    "usage": "Groove électro en fond, longue soirée ou date qui s'installe.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un"
+    ],
+    "lufs": -26.0
+  },
+  {
+    "fichier": "ukulele-etirwer.mp3",
+    "titre": "Etirwer",
+    "auteur": "Bonsaiheldin",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/etirwer",
+    "url_fichier": "https://opengameart.org/sites/default/files/Etirwer%20%28Looped%29.ogg",
+    "duree_s": 130,
+    "bpm_estime": null,
+    "ambiances": [
+      "ukulele",
+      "guitare",
+      "chill",
+      "pop",
+      "optimiste"
+    ],
+    "energie": 2,
+    "usage": "Guitare acoustique légère (proche ukulélé), confidences et moments complices.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un"
+    ],
+    "lufs": -19.8
+  },
+  {
+    "fichier": "optimiste-apple-cider.mp3",
+    "titre": "Apple Cider",
+    "auteur": "SeventhSeeker",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/apple-cider",
+    "url_fichier": "https://opengameart.org/sites/default/files/apple_cider.mp3",
+    "duree_s": 200,
+    "bpm_estime": null,
+    "ambiances": [
+      "optimiste",
+      "pop",
+      "curiosite",
+      "entrainant"
+    ],
+    "energie": 3,
+    "usage": "Fond joyeux et lumineux, curiosité, anecdote positive.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -15.1
+  },
+  {
+    "fichier": "comique-shop-theme.mp3",
+    "titre": "Shop Theme",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/shop-theme",
+    "url_fichier": "https://opengameart.org/sites/default/files/Buy%20Something%20Full%21.mp3",
+    "duree_s": 176,
+    "bpm_estime": null,
+    "ambiances": [
+      "comique",
+      "jazz",
+      "quirky",
+      "curiosite"
+    ],
+    "energie": 2,
+    "usage": "Jazz bossa léger, explications ludiques et ton curieux.",
+    "chaines_conseillees": [
+      "fou-mais-vrai"
+    ],
+    "lufs": -15.6
+  },
+  {
+    "fichier": "ambient-dream.mp3",
+    "titre": "Dream (Ambience)",
+    "auteur": "KumoKairo",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/dream-ambience",
+    "url_fichier": "https://opengameart.org/sites/default/files/Dream%20%28Ambience%29.mp3",
+    "duree_s": 124,
+    "bpm_estime": null,
+    "ambiances": [
+      "ambient",
+      "mystere",
+      "reve",
+      "emerveillement"
+    ],
+    "energie": 1,
+    "usage": "Ouverture éthérée, scénario hypothétique qui commence.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -23.8
+  },
+  {
+    "fichier": "ambient-dream-2.mp3",
+    "titre": "Dream 2 (Ambience)",
+    "auteur": "fluffrabbit",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/dream-2-ambience",
+    "url_fichier": "https://opengameart.org/sites/default/files/Dream%202%20%28Ambience%29.mp3",
+    "duree_s": 129,
+    "bpm_estime": null,
+    "ambiances": [
+      "ambient",
+      "mystere",
+      "reve",
+      "tension"
+    ],
+    "energie": 1,
+    "usage": "Fond cinématique très discret sous une voix explicative.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -21.7
+  },
+  {
+    "fichier": "emerveillement-out-there.mp3",
+    "titre": "Space Music: Out There",
+    "auteur": "kripken",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/space-music-out-there",
+    "url_fichier": "https://opengameart.org/sites/default/files/OutThere.ogg",
+    "duree_s": 242,
+    "bpm_estime": null,
+    "ambiances": [
+      "emerveillement",
+      "ambient",
+      "espace",
+      "mystere"
+    ],
+    "energie": 2,
+    "usage": "Révélation ou vertige d'échelle, pouvoir qui s'ouvre sur l'immensité.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -27.0
+  },
+  {
+    "fichier": "ambient-observing-the-star.mp3",
+    "titre": "Observing the Star (Another space background track)",
+    "auteur": "StumpyStrust",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/another-space-background-track",
+    "url_fichier": "https://opengameart.org/sites/default/files/ObservingTheStar.ogg",
+    "duree_s": 134,
+    "bpm_estime": null,
+    "ambiances": [
+      "ambient",
+      "emerveillement",
+      "calme",
+      "espace"
+    ],
+    "energie": 1,
+    "usage": "Fond très calme et astral pour parties descriptives.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -22.7
+  },
+  {
+    "fichier": "mystere-mysterious.mp3",
+    "titre": "Mysterious",
+    "auteur": "SurrealEmber",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/mysterious",
+    "url_fichier": "https://opengameart.org/sites/default/files/Mysterious_preview.mp3",
+    "duree_s": 87,
+    "bpm_estime": null,
+    "ambiances": [
+      "mystere",
+      "tension",
+      "cinematique"
+    ],
+    "energie": 2,
+    "usage": "Mystère léger : question sans réponse, indice, début d'enquête.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "fou-mais-vrai"
+    ],
+    "lufs": -26.3
+  },
+  {
+    "fichier": "tension-searching.mp3",
+    "titre": "Searching",
+    "auteur": "qubodup",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/searching",
+    "url_fichier": "https://opengameart.org/sites/default/files/Searching.ogg",
+    "duree_s": 105,
+    "bpm_estime": null,
+    "ambiances": [
+      "tension",
+      "mystere",
+      "sombre",
+      "ambient"
+    ],
+    "energie": 2,
+    "usage": "Tension douce, drone sombre : danger qui plane.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -15.2
+  },
+  {
+    "fichier": "epique-new-sunrise.mp3",
+    "titre": "New Sunrise",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/new-sunrise",
+    "url_fichier": "https://opengameart.org/sites/default/files/new_sunrise_V2_preview.mp3",
+    "duree_s": 137,
+    "bpm_estime": null,
+    "ambiances": [
+      "epique",
+      "emerveillement",
+      "victoire",
+      "orchestral"
+    ],
+    "energie": 4,
+    "usage": "Final grandiose : résultat final, conclusion émouvante, épique léger.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "ca-se-construit"
+    ],
+    "lufs": -15.7
+  },
+  {
+    "fichier": "epique-endgame.mp3",
+    "titre": "Epic Endgame Cinematic",
+    "auteur": "Perfect Morty",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/epic-endgame-cinematic",
+    "url_fichier": "https://opengameart.org/sites/default/files/ChoirChordsBassMaster.mp3",
+    "duree_s": 91,
+    "bpm_estime": null,
+    "ambiances": [
+      "epique",
+      "cinematique",
+      "tension",
+      "choeur"
+    ],
+    "energie": 4,
+    "usage": "Montée dramatique avec chœurs, scène de pouvoir ou climax.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -13.3
+  },
+  {
+    "fichier": "emotion-contemplation.mp3",
+    "titre": "Contemplation",
+    "auteur": "Pro Sensory",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/contemplation-0",
+    "url_fichier": "https://opengameart.org/sites/default/files/Contemplation.mp3",
+    "duree_s": 120,
+    "bpm_estime": null,
+    "ambiances": [
+      "emotion",
+      "calme",
+      "ambient",
+      "melancolie"
+    ],
+    "energie": 1,
+    "usage": "Moment réflexif, conclusion douce, question posée au spectateur.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -27.2
+  },
+  {
+    "fichier": "emerveillement-field-of-dreams.mp3",
+    "titre": "The Field Of Dreams",
+    "auteur": "Anonyme (non vérifié sur OpenGameArt)",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/the-field-of-dreams",
+    "url_fichier": "https://opengameart.org/sites/default/files/the_field_of_dreams.mp3",
+    "duree_s": 85,
+    "bpm_estime": null,
+    "ambiances": [
+      "emerveillement",
+      "cinematique",
+      "curiosite",
+      "optimiste"
+    ],
+    "energie": 3,
+    "usage": "Cinématique lumineuse : découverte, résultat final qui impressionne.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -23.8
+  },
+  {
+    "fichier": "lofi-a-cup-of-tea.mp3",
+    "titre": "A cup of tea (lofi Compilation)",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/lofi-compilation",
+    "url_fichier": "https://opengameart.org/sites/default/files/A%20cup%20of%20tea.mp3",
+    "duree_s": 169,
+    "bpm_estime": null,
+    "ambiances": [
+      "lofi",
+      "chill",
+      "entrainant"
+    ],
+    "energie": 2,
+    "usage": "Lo-fi qui avance doucement, étapes de fabrication posées.",
+    "chaines_conseillees": [
+      "ca-se-construit"
+    ],
+    "lufs": -14.6
+  },
+  {
+    "fichier": "tension-pressure.mp3",
+    "titre": "Pressure",
+    "auteur": "qubodup",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/pressure",
+    "url_fichier": "https://opengameart.org/sites/default/files/Pressure.ogg",
+    "duree_s": 180,
+    "bpm_estime": null,
+    "ambiances": [
+      "tension",
+      "sombre",
+      "suspense",
+      "ambient"
+    ],
+    "energie": 3,
+    "usage": "Drone sombre qui monte, danger imminent.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "et-si-toi"
+    ],
+    "lufs": -12.6
+  },
+  {
+    "fichier": "mystere-i-swear-i-saw-it.mp3",
+    "titre": "I Swear I Saw It",
+    "auteur": "Zasisem",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/i-swear-i-saw-it-background-track",
+    "url_fichier": "https://opengameart.org/sites/default/files/IswearIsawit.ogg",
+    "duree_s": 207,
+    "bpm_estime": null,
+    "ambiances": [
+      "mystere",
+      "sombre",
+      "ambient",
+      "tension"
+    ],
+    "energie": 2,
+    "usage": "Enquête, phénomène inexpliqué, fond mystérieux long.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -14.9
+  },
+  {
+    "fichier": "espace-spacelife-14.mp3",
+    "titre": "Spacelife No. 14",
+    "auteur": "Delirius",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/spacelife-14",
+    "url_fichier": "https://opengameart.org/sites/default/files/spacelifeNo14.ogg",
+    "duree_s": 110,
+    "bpm_estime": null,
+    "ambiances": [
+      "ambient",
+      "espace",
+      "mystere",
+      "emerveillement"
+    ],
+    "energie": 1,
+    "usage": "Transmission spatiale, ambiance science-fiction discrète.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -19.7
+  },
+  {
+    "fichier": "suspense-insistent.mp3",
+    "titre": "Insistent",
+    "auteur": "qubodup",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/insistent-background-loop",
+    "url_fichier": "https://opengameart.org/sites/default/files/Insistent.ogg",
+    "duree_s": 129,
+    "bpm_estime": null,
+    "ambiances": [
+      "suspense",
+      "tension",
+      "sombre"
+    ],
+    "energie": 3,
+    "usage": "Pulsation insistante, panique qui monte.",
+    "chaines_conseillees": [
+      "karma-au-volant"
+    ],
+    "lufs": -20.0
+  },
+  {
+    "fichier": "emotion-love-song.mp3",
+    "titre": "Love Song (instrumental)",
+    "auteur": "iftx1722",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/love-song-instrumental",
+    "url_fichier": "https://opengameart.org/sites/default/files/love_song_preview.mp3",
+    "duree_s": 212,
+    "bpm_estime": null,
+    "ambiances": [
+      "emotion",
+      "romantique",
+      "pop"
+    ],
+    "energie": 2,
+    "usage": "Scène romantique ou touchante, rencontre, date qui se passe bien.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un"
+    ],
+    "lufs": -14.2
+  },
+  {
+    "fichier": "emerveillement-mythica.mp3",
+    "titre": "Mythica",
+    "auteur": "ElfElix",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/mythica",
+    "url_fichier": "https://opengameart.org/sites/default/files/mythica.mp3",
+    "duree_s": 312,
+    "bpm_estime": null,
+    "ambiances": [
+      "emerveillement",
+      "cinematique",
+      "electro",
+      "mystere"
+    ],
+    "energie": 3,
+    "usage": "Découverte, révélation, fond électro fantastique.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "ca-se-construit"
+    ],
+    "lufs": -13.3
+  },
+  {
+    "fichier": "entrainant-hyper-ultra-racing.mp3",
+    "titre": "Hyper Ultra-Racing",
+    "auteur": "auteur non indiqué sur la page",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/hyper-ultra-racing",
+    "url_fichier": "https://opengameart.org/sites/default/files/AugustUltraAmbience.mp3",
+    "duree_s": 80,
+    "bpm_estime": null,
+    "ambiances": [
+      "entrainant",
+      "tension",
+      "electro",
+      "nuit"
+    ],
+    "energie": 4,
+    "usage": "Course, vitesse, séquence nerveuse et rythmée.",
+    "chaines_conseillees": [
+      "ca-se-construit"
+    ],
+    "lufs": -10.1
+  },
+  {
+    "fichier": "electro-currents.mp3",
+    "titre": "Currents (T & T Free Cyberpunk Pack)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack",
+    "url_fichier": "https://opengameart.org/sites/default/files/Currents.ogg",
+    "duree_s": 275,
+    "bpm_estime": null,
+    "ambiances": [
+      "electro",
+      "nuit",
+      "chill",
+      "mystere"
+    ],
+    "energie": 2,
+    "usage": "Électro nocturne qui avance, trajet de nuit ou explication technique.",
+    "chaines_conseillees": [
+      "ca-se-construit"
+    ],
+    "lufs": -6.5
+  },
+  {
+    "fichier": "tension-experiment-g.mp3",
+    "titre": "Experiment G (T & T Free Cyberpunk Pack)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack",
+    "url_fichier": "https://opengameart.org/sites/default/files/Experiment%20G.ogg",
+    "duree_s": 113,
+    "bpm_estime": null,
+    "ambiances": [
+      "tension",
+      "electro",
+      "mystere",
+      "suspense"
+    ],
+    "energie": 3,
+    "usage": "Tension électronique, expérience qui tourne mal.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -8.6
+  },
+  {
+    "fichier": "mystere-simulation-unknown.mp3",
+    "titre": "Simulation Unknown (T & T Free Cyberpunk Pack)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack",
+    "url_fichier": "https://opengameart.org/sites/default/files/Simulation%20Unknown.ogg",
+    "duree_s": 156,
+    "bpm_estime": null,
+    "ambiances": [
+      "mystere",
+      "electro",
+      "ambient",
+      "nuit"
+    ],
+    "energie": 2,
+    "usage": "Fond mystérieux et technologique, théorie étrange.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -6.2
+  },
+  {
+    "fichier": "entrainant-ai-fight.mp3",
+    "titre": "AI Fight (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/ai_fight_120bpm.ogg",
+    "duree_s": 268,
+    "bpm_estime": 120,
+    "ambiances": [
+      "entrainant",
+      "tension",
+      "electro",
+      "rebondissement"
+    ],
+    "energie": 4,
+    "usage": "Affrontement, escalade, rebondissement rapide.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "fou-mais-vrai"
+    ],
+    "lufs": -7.3
+  },
+  {
+    "fichier": "entrainant-jumping-cyborg.mp3",
+    "titre": "Jumping Cyborg (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/jumping_cyborg_110bpm.ogg",
+    "duree_s": 264,
+    "bpm_estime": 110,
+    "ambiances": [
+      "entrainant",
+      "chantier",
+      "electro",
+      "optimiste"
+    ],
+    "energie": 4,
+    "usage": "Montage rythmé, enchaînement d'étapes ou de faits.",
+    "chaines_conseillees": [
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -9.6
+  },
+  {
+    "fichier": "mystere-strange-experiments.mp3",
+    "titre": "Strange Experiments (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/strange_experiments_80bpm.ogg",
+    "duree_s": 246,
+    "bpm_estime": 80,
+    "ambiances": [
+      "mystere",
+      "tension",
+      "electro",
+      "sombre"
+    ],
+    "energie": 2,
+    "usage": "Lent et étrange, tension douce pour faits troublants.",
+    "chaines_conseillees": [
+      "et-si-toi"
+    ],
+    "lufs": -8.0
+  },
+  {
+    "fichier": "malaise-the-casino.mp3",
+    "titre": "The Casino (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/the_casino_120bpm.ogg",
+    "duree_s": 219,
+    "bpm_estime": 120,
+    "ambiances": [
+      "malaise",
+      "soiree",
+      "electro",
+      "comique",
+      "nuit"
+    ],
+    "energie": 3,
+    "usage": "Ambiance louche, soirée qui dérape, arnaque.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "on-en-connait-tous-un"
+    ],
+    "lufs": -8.2
+  },
+  {
+    "fichier": "suspense-system-overload.mp3",
+    "titre": "System Overload (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/system_overload_154bpm.ogg",
+    "duree_s": 203,
+    "bpm_estime": 154,
+    "ambiances": [
+      "suspense",
+      "tension",
+      "entrainant",
+      "electro"
+    ],
+    "energie": 5,
+    "usage": "Climax frénétique, urgence maximale.",
+    "chaines_conseillees": [
+      "karma-au-volant"
+    ],
+    "lufs": -6.3
+  },
+  {
+    "fichier": "entrainant-electric-stream.mp3",
+    "titre": "Electric Stream (T & T Free Cyberpunk Pack 2)",
+    "auteur": "Bobjt",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/t-t-free-cyberpunk-pack-2",
+    "url_fichier": "https://opengameart.org/sites/default/files/electric_stream_180bpm.ogg",
+    "duree_s": 80,
+    "bpm_estime": 180,
+    "ambiances": [
+      "entrainant",
+      "electro",
+      "tension"
+    ],
+    "energie": 5,
+    "usage": "Montage très rapide, énergie maximale.",
+    "chaines_conseillees": [
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -7.8
+  },
+  {
+    "fichier": "lofi-bartender.mp3",
+    "titre": "Bartender (lofi Compilation)",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/lofi-compilation",
+    "url_fichier": "https://opengameart.org/sites/default/files/Bartender.mp3",
+    "duree_s": 247,
+    "bpm_estime": null,
+    "ambiances": [
+      "lofi",
+      "chill",
+      "soiree",
+      "nuit"
+    ],
+    "energie": 2,
+    "usage": "Lo-fi de bar, soirée posée, nuit tranquille.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "on-en-connait-tous-un"
+    ],
+    "lufs": -19.9
+  },
+  {
+    "fichier": "lofi-cat-caffe.mp3",
+    "titre": "Cat caffe (lofi Compilation)",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/lofi-compilation",
+    "url_fichier": "https://opengameart.org/sites/default/files/Cat%20caffe.mp3",
+    "duree_s": 133,
+    "bpm_estime": null,
+    "ambiances": [
+      "lofi",
+      "chill",
+      "optimiste"
+    ],
+    "energie": 2,
+    "usage": "Lo-fi café, conversation légère, étapes calmes.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "ca-se-construit"
+    ],
+    "lufs": -20.3
+  },
+  {
+    "fichier": "lofi-florist.mp3",
+    "titre": "Florist (lofi Compilation)",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/lofi-compilation",
+    "url_fichier": "https://opengameart.org/sites/default/files/Florist.mp3",
+    "duree_s": 113,
+    "bpm_estime": null,
+    "ambiances": [
+      "lofi",
+      "chill",
+      "emotion",
+      "optimiste"
+    ],
+    "energie": 1,
+    "usage": "Lo-fi doux, moment tendre ou résultat apaisant.",
+    "chaines_conseillees": [
+      "on-en-connait-tous-un",
+      "ca-se-construit"
+    ],
+    "lufs": -16.8
+  },
+  {
+    "fichier": "lofi-cue.mp3",
+    "titre": "Cue (lofi Compilation)",
+    "auteur": "Snabisch",
+    "licence": "CC0 1.0 (domaine public)",
+    "attribution": null,
+    "page_source": "https://opengameart.org/content/lofi-compilation",
+    "url_fichier": "https://opengameart.org/sites/default/files/Cue.mp3",
+    "duree_s": 147,
+    "bpm_estime": null,
+    "ambiances": [
+      "lofi",
+      "chill",
+      "curiosite"
+    ],
+    "energie": 2,
+    "usage": "Lo-fi sobre pour explications posées.",
+    "chaines_conseillees": [
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -16.3
+  },
+  {
+    "fichier": "comique-sneaky-snitch.mp3",
+    "titre": "Sneaky Snitch",
+    "auteur": "Kevin MacLeod (incompetech.com)",
+    "licence": "CC BY 4.0",
+    "attribution": "Musique : « Sneaky Snitch » Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "page_source": "https://incompetech.com/music/royalty-free/index.html?isrc=&q=Sneaky%20Snitch",
+    "url_fichier": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+    "duree_s": 137,
+    "bpm_estime": null,
+    "ambiances": [
+      "comique",
+      "sneaky",
+      "curiosite",
+      "malaise"
+    ],
+    "energie": 2,
+    "usage": "Pizzicato espiègle : tension comique, enquête légère.",
+    "chaines_conseillees": [
+      "karma-au-volant",
+      "fou-mais-vrai",
+      "on-en-connait-tous-un",
+      "et-si-toi"
+    ],
+    "lufs": -17.5
+  },
+  {
+    "fichier": "mystere-comfortable-mystery-4.mp3",
+    "titre": "Comfortable Mystery 4",
+    "auteur": "Kevin MacLeod (incompetech.com)",
+    "licence": "CC BY 4.0",
+    "attribution": "Musique : « Comfortable Mystery 4 » Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "page_source": "https://incompetech.com/music/royalty-free/index.html?isrc=&q=Comfortable%20Mystery%204",
+    "url_fichier": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery%204.mp3",
+    "duree_s": 76,
+    "bpm_estime": null,
+    "ambiances": [
+      "mystere",
+      "chill",
+      "curiosite"
+    ],
+    "energie": 2,
+    "usage": "Mystère léger et confortable, curiosité.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "fou-mais-vrai"
+    ],
+    "lufs": -15.3
+  },
+  {
+    "fichier": "ambient-floating-cities.mp3",
+    "titre": "Floating Cities",
+    "auteur": "Kevin MacLeod (incompetech.com)",
+    "licence": "CC BY 4.0",
+    "attribution": "Musique : « Floating Cities » Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "page_source": "https://incompetech.com/music/royalty-free/index.html?isrc=&q=Floating%20Cities",
+    "url_fichier": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3",
+    "duree_s": 184,
+    "bpm_estime": null,
+    "ambiances": [
+      "ambient",
+      "emerveillement",
+      "mystere"
+    ],
+    "energie": 1,
+    "usage": "Ambient cinématique très discret.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "ca-se-construit"
+    ],
+    "lufs": -19.8
+  },
+  {
+    "fichier": "suspense-investigations.mp3",
+    "titre": "Investigations",
+    "auteur": "Kevin MacLeod (incompetech.com)",
+    "licence": "CC BY 4.0",
+    "attribution": "Musique : « Investigations » Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "page_source": "https://incompetech.com/music/royalty-free/index.html?isrc=&q=Investigations",
+    "url_fichier": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+    "duree_s": 94,
+    "bpm_estime": null,
+    "ambiances": [
+      "suspense",
+      "mystere",
+      "tension"
+    ],
+    "energie": 3,
+    "usage": "Enquête, tension douce.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "karma-au-volant",
+      "fou-mais-vrai"
+    ],
+    "lufs": -18.7
+  },
+  {
+    "fichier": "suspense-hidden-agenda.mp3",
+    "titre": "Hidden Agenda",
+    "auteur": "Kevin MacLeod (incompetech.com)",
+    "licence": "CC BY 4.0",
+    "attribution": "Musique : « Hidden Agenda » Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "page_source": "https://incompetech.com/music/royalty-free/index.html?isrc=&q=Hidden%20Agenda",
+    "url_fichier": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Agenda.mp3",
+    "duree_s": 135,
+    "bpm_estime": null,
+    "ambiances": [
+      "suspense",
+      "mystere",
+      "tension",
+      "sombre"
+    ],
+    "energie": 2,
+    "usage": "Suspense feutré, secret qui se dévoile.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "karma-au-volant"
+    ],
+    "lufs": -21.7
+  },
+  {
+    "fichier": "mystere-deliberate-thought.mp3",
+    "titre": "Deliberate Thought",
+    "auteur": "Kevin MacLeod (incompetech.com)",
+    "licence": "CC BY 4.0",
+    "attribution": "Musique : « Deliberate Thought » Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "page_source": "https://incompetech.com/music/royalty-free/index.html?isrc=&q=Deliberate%20Thought",
+    "url_fichier": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deliberate%20Thought.mp3",
+    "duree_s": 177,
+    "bpm_estime": null,
+    "ambiances": [
+      "mystere",
+      "chill",
+      "emotion",
+      "curiosite"
+    ],
+    "energie": 2,
+    "usage": "Fond réfléchi et posé.",
+    "chaines_conseillees": [
+      "et-si-toi",
+      "fou-mais-vrai",
+      "ca-se-construit"
+    ],
+    "lufs": -17.7
+  }
+]

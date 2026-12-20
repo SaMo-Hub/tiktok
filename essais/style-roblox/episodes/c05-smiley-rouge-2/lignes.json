@@ -1,0 +1,205 @@
+[
+ {
+  "ligne": 0,
+  "qui": "heros",
+  "texte": "Dans mon monde, le tueur au smiley rouge court toujours.",
+  "debut": 0.25,
+  "fin": 2.192
+ },
+ {
+  "ligne": 1,
+  "qui": "heros",
+  "texte": "Et depuis son dernier message, je savais que cette enquête était devenue personnelle.",
+  "debut": 2.372,
+  "fin": 5.078
+ },
+ {
+  "ligne": 2,
+  "qui": "heros",
+  "texte": "On venait d'arrêter un suspect, mais je n'étais pas convaincu que c'était le vrai tueur.",
+  "debut": 5.358,
+  "fin": 7.899
+ },
+ {
+  "ligne": 3,
+  "qui": "heros",
+  "texte": "Le lendemain matin, la cheffe l'a fait entrer dans la salle d'interrogatoire.",
+  "debut": 8.279,
+  "fin": 10.792
+ },
+ {
+  "ligne": 4,
+  "qui": "heros",
+  "texte": "L'interrogateur qui ne sourit jamais l'a questionné pendant des heures, mais l'homme refusait de dire un mot.",
+  "debut": 10.972,
+  "fin": 14.209
+ },
+ {
+  "ligne": 5,
+  "qui": "heros",
+  "texte": "Alors j'ai essayé autre chose.",
+  "debut": 14.489,
+  "fin": 15.557
+ },
+ {
+  "ligne": 6,
+  "qui": "heros",
+  "texte": "Je suis entré, j'ai posé une photo sur la table, et je lui ai dit :",
+  "debut": 15.737,
+  "fin": 18.133
+ },
+ {
+  "ligne": 7,
+  "qui": "heros",
+  "texte": "le tueur sait que tu l'as trahi. Il nous a déjà envoyé ton nom.",
+  "debut": 18.313,
+  "fin": 20.648
+ },
+ {
+  "ligne": 8,
+  "qui": "heros",
+  "texte": "Le suspect s'est mis à transpirer.",
+  "debut": 21.028,
+  "fin": 22.198
+ },
+ {
+  "ligne": 9,
+  "qui": "heros",
+  "texte": "La cheffe ne comprenait rien, mais j'ai continué.",
+  "debut": 22.428,
+  "fin": 24.145
+ },
+ {
+  "ligne": 10,
+  "qui": "heros",
+  "texte": "Je lui ai dit qu'on avait trouvé un message secret du tueur, et qu'il parlait de quelqu'un dans nos propres bureaux.",
+  "debut": 24.325,
+  "fin": 27.535
+ },
+ {
+  "ligne": 11,
+  "qui": "heros",
+  "texte": "Le suspect a tout de suite regardé vers la vitre sans tain.",
+  "debut": 27.815,
+  "fin": 29.702
+ },
+ {
+  "ligne": 12,
+  "qui": "heros",
+  "texte": "J'ai souri.",
+  "debut": 29.982,
+  "fin": 30.43
+ },
+ {
+  "ligne": 13,
+  "qui": "heros",
+  "texte": "Il venait de nous avouer qu'il savait que quelqu'un nous observait.",
+  "debut": 30.61,
+  "fin": 32.447
+ },
+ {
+  "ligne": 14,
+  "qui": "heros",
+  "texte": "Mais avant qu'on puisse continuer, les lumières se sont éteintes d'un coup.",
+  "debut": 32.827,
+  "fin": 35.074
+ },
+ {
+  "ligne": 15,
+  "qui": "heros",
+  "texte": "Quand elles se sont rallumées, le suspect avait disparu.",
+  "debut": 35.554,
+  "fin": 37.446
+ },
+ {
+  "ligne": 16,
+  "qui": "heros",
+  "texte": "Et un nouveau smiley rouge était dessiné sur le mur.",
+  "debut": 37.676,
+  "fin": 39.422
+ },
+ {
+  "ligne": 17,
+  "qui": "heros",
+  "texte": "La rousse a vérifié les caméras : quelqu'un avait coupé à distance toute la sécurité du bâtiment.",
+  "debut": 39.802,
+  "fin": 42.935
+ },
+ {
+  "ligne": 18,
+  "qui": "heros",
+  "texte": "Puis elle a trouvé quelque chose d'encore plus bizarre.",
+  "debut": 43.165,
+  "fin": 44.653
+ },
+ {
+  "ligne": 19,
+  "qui": "heros",
+  "texte": "Le système avait été ouvert avec le code personnel d'un employé.",
+  "debut": 44.833,
+  "fin": 47.085
+ },
+ {
+  "ligne": 20,
+  "qui": "heros",
+  "texte": "La cheffe a aussitôt fait fermer le bâtiment. Personne ne sortait.",
+  "debut": 47.365,
+  "fin": 49.807
+ },
+ {
+  "ligne": 21,
+  "qui": "heros",
+  "texte": "En regardant les images, j'ai remarqué un tout petit détail.",
+  "debut": 50.187,
+  "fin": 52.275
+ },
+ {
+  "ligne": 22,
+  "qui": "heros",
+  "texte": "Juste avant la coupure, quelqu'un avait posé une petite enveloppe noire devant mon bureau.",
+  "debut": 52.455,
+  "fin": 55.19
+ },
+ {
+  "ligne": 23,
+  "qui": "heros",
+  "texte": "Dedans, il y avait une vieille photo de moi.",
+  "debut": 55.47,
+  "fin": 56.951
+ },
+ {
+  "ligne": 24,
+  "qui": "heros",
+  "texte": "Au dos, le tueur avait écrit :",
+  "debut": 57.181,
+  "fin": 58.435
+ },
+ {
+  "ligne": 25,
+  "qui": "tueur",
+  "texte": "Tu te rapproches, petit génie.",
+  "debut": 58.615,
+  "fin": 60.734
+ },
+ {
+  "ligne": 26,
+  "qui": "heros",
+  "texte": "J'ai retourné la photo, et j'ai vu quelqu'un debout derrière moi.",
+  "debut": 61.114,
+  "fin": 63.207
+ },
+ {
+  "ligne": 27,
+  "qui": "heros",
+  "texte": "Quelqu'un que je connaissais très bien.",
+  "debut": 63.487,
+  "fin": 64.549
+ },
+ {
+  "ligne": 28,
+  "qui": "heros",
+  "texte": "Et c'est là que j'ai compris : le tueur travaillait peut-être avec nous depuis le début.",
+  "debut": 65.029,
+  "fin": 67.506
+ }
+]

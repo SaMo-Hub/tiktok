@@ -1,0 +1,1394 @@
+[
+ {
+  "text": "Ils",
+  "start": 0.1,
+  "end": 0.22,
+  "line": 0
+ },
+ {
+  "text": "faisaient",
+  "start": 0.24,
+  "end": 0.54,
+  "line": 0
+ },
+ {
+  "text": "la",
+  "start": 0.54,
+  "end": 0.6,
+  "line": 0
+ },
+ {
+  "text": "queue",
+  "start": 0.7,
+  "end": 0.88,
+  "line": 0
+ },
+ {
+  "text": "pour",
+  "start": 0.92,
+  "end": 1.02,
+  "line": 0
+ },
+ {
+  "text": "regarder",
+  "start": 1.06,
+  "end": 1.44,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 1.48,
+  "end": 1.54,
+  "line": 0
+ },
+ {
+  "text": "mur",
+  "start": 1.58,
+  "end": 1.76,
+  "line": 0
+ },
+ {
+  "text": "vide.",
+  "start": 1.86,
+  "end": 2.12,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.34,
+  "end": 2.42,
+  "line": 1
+ },
+ {
+  "text": "ce",
+  "start": 2.48,
+  "end": 2.58,
+  "line": 1
+ },
+ {
+  "text": "mur",
+  "start": 2.66,
+  "end": 2.84,
+  "line": 1
+ },
+ {
+  "text": "vide",
+  "start": 2.94,
+  "end": 3.2,
+  "line": 1
+ },
+ {
+  "text": "a",
+  "start": 3.3,
+  "end": 3.32,
+  "line": 1
+ },
+ {
+  "text": "rendu",
+  "start": 3.42,
+  "end": 3.66,
+  "line": 1
+ },
+ {
+  "text": "la",
+  "start": 3.74,
+  "end": 3.8,
+  "line": 1
+ },
+ {
+  "text": "Joconde",
+  "start": 3.88,
+  "end": 4.28,
+  "line": 1
+ },
+ {
+  "text": "célèbre",
+  "start": 4.32,
+  "end": 4.74,
+  "line": 1
+ },
+ {
+  "text": "dans",
+  "start": 4.8,
+  "end": 4.92,
+  "line": 1
+ },
+ {
+  "text": "le",
+  "start": 4.92,
+  "end": 4.98,
+  "line": 1
+ },
+ {
+  "text": "monde",
+  "start": 5.04,
+  "end": 5.24,
+  "line": 1
+ },
+ {
+  "text": "entier.",
+  "start": 5.3,
+  "end": 5.66,
+  "line": 1
+ },
+ {
+  "text": "Le",
+  "start": 5.88,
+  "end": 5.94,
+  "line": 2
+ },
+ {
+  "text": "21",
+  "start": 5.98,
+  "end": 6.32,
+  "line": 2
+ },
+ {
+  "text": "août",
+  "start": 6.36,
+  "end": 6.5,
+  "line": 2
+ },
+ {
+  "text": "1911,",
+  "start": 6.7,
+  "end": 7.641,
+  "line": 2
+ },
+ {
+  "text": "jour",
+  "start": 7.761,
+  "end": 7.921,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 7.981,
+  "end": 8.021,
+  "line": 2
+ },
+ {
+  "text": "fermeture,",
+  "start": 8.061,
+  "end": 8.641,
+  "line": 2
+ },
+ {
+  "text": "le",
+  "start": 8.761,
+  "end": 8.841,
+  "line": 2
+ },
+ {
+  "text": "Louvre",
+  "start": 8.901,
+  "end": 9.161,
+  "line": 2
+ },
+ {
+  "text": "est",
+  "start": 9.201,
+  "end": 9.261,
+  "line": 2
+ },
+ {
+  "text": "vide.",
+  "start": 9.281,
+  "end": 9.541,
+  "line": 2
+ },
+ {
+  "text": "Un",
+  "start": 9.761,
+  "end": 9.841,
+  "line": 3
+ },
+ {
+  "text": "vitrier",
+  "start": 9.861,
+  "end": 10.301,
+  "line": 3
+ },
+ {
+  "text": "italien,",
+  "start": 10.401,
+  "end": 10.821,
+  "line": 3
+ },
+ {
+  "text": "Vincenzo",
+  "start": 10.941,
+  "end": 11.402,
+  "line": 3
+ },
+ {
+  "text": "Peruggia,",
+  "start": 11.502,
+  "end": 11.982,
+  "line": 3
+ },
+ {
+  "text": "entre",
+  "start": 12.102,
+  "end": 12.322,
+  "line": 3
+ },
+ {
+  "text": "en",
+  "start": 12.382,
+  "end": 12.422,
+  "line": 3
+ },
+ {
+  "text": "blouse",
+  "start": 12.462,
+  "end": 12.742,
+  "line": 3
+ },
+ {
+  "text": "blanche.",
+  "start": 12.762,
+  "end": 13.142,
+  "line": 3
+ },
+ {
+  "text": "Il",
+  "start": 13.362,
+  "end": 13.462,
+  "line": 4
+ },
+ {
+  "text": "décroche",
+  "start": 13.542,
+  "end": 13.922,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 13.982,
+  "end": 14.022,
+  "line": 4
+ },
+ {
+  "text": "Joconde",
+  "start": 14.082,
+  "end": 14.482,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 14.522,
+  "end": 14.582,
+  "line": 4
+ },
+ {
+  "text": "ses",
+  "start": 14.682,
+  "end": 14.822,
+  "line": 4
+ },
+ {
+  "text": "quatre",
+  "start": 14.862,
+  "end": 15.142,
+  "line": 4
+ },
+ {
+  "text": "crochets.",
+  "start": 15.202,
+  "end": 15.622,
+  "line": 4
+ },
+ {
+  "text": "Dans",
+  "start": 15.842,
+  "end": 15.982,
+  "line": 5
+ },
+ {
+  "text": "un",
+  "start": 16.022,
+  "end": 16.102,
+  "line": 5
+ },
+ {
+  "text": "escalier,",
+  "start": 16.142,
+  "end": 16.582,
+  "line": 5
+ },
+ {
+  "text": "il",
+  "start": 16.702,
+  "end": 16.782,
+  "line": 5
+ },
+ {
+  "text": "retire",
+  "start": 16.862,
+  "end": 17.102,
+  "line": 5
+ },
+ {
+  "text": "le",
+  "start": 17.142,
+  "end": 17.202,
+  "line": 5
+ },
+ {
+  "text": "cadre,",
+  "start": 17.242,
+  "end": 17.582,
+  "line": 5
+ },
+ {
+  "text": "l'enveloppe",
+  "start": 17.702,
+  "end": 18.122,
+  "line": 5
+ },
+ {
+  "text": "dans",
+  "start": 18.142,
+  "end": 18.262,
+  "line": 5
+ },
+ {
+  "text": "sa",
+  "start": 18.282,
+  "end": 18.362,
+  "line": 5
+ },
+ {
+  "text": "blouse,",
+  "start": 18.442,
+  "end": 18.822,
+  "line": 5
+ },
+ {
+  "text": "et",
+  "start": 18.942,
+  "end": 19.022,
+  "line": 5
+ },
+ {
+  "text": "ressort.",
+  "start": 19.062,
+  "end": 19.522,
+  "line": 5
+ },
+ {
+  "text": "À",
+  "start": 19.742,
+  "end": 19.762,
+  "line": 6
+ },
+ {
+  "text": "l'époque,",
+  "start": 19.842,
+  "end": 20.282,
+  "line": 6
+ },
+ {
+  "text": "c'est",
+  "start": 20.402,
+  "end": 20.562,
+  "line": 6
+ },
+ {
+  "text": "un",
+  "start": 20.602,
+  "end": 20.682,
+  "line": 6
+ },
+ {
+  "text": "beau",
+  "start": 20.722,
+  "end": 20.822,
+  "line": 6
+ },
+ {
+  "text": "portrait,",
+  "start": 20.862,
+  "end": 21.282,
+  "line": 6
+ },
+ {
+  "text": "connu",
+  "start": 21.402,
+  "end": 21.602,
+  "line": 6
+ },
+ {
+  "text": "des",
+  "start": 21.682,
+  "end": 21.802,
+  "line": 6
+ },
+ {
+  "text": "amateurs,",
+  "start": 21.842,
+  "end": 22.382,
+  "line": 6
+ },
+ {
+  "text": "pas",
+  "start": 22.502,
+  "end": 22.642,
+  "line": 6
+ },
+ {
+  "text": "du",
+  "start": 22.662,
+  "end": 22.742,
+  "line": 6
+ },
+ {
+  "text": "grand",
+  "start": 22.782,
+  "end": 22.962,
+  "line": 6
+ },
+ {
+  "text": "public.",
+  "start": 22.982,
+  "end": 23.322,
+  "line": 6
+ },
+ {
+  "text": "Mais",
+  "start": 23.542,
+  "end": 23.683,
+  "line": 7
+ },
+ {
+  "text": "le",
+  "start": 23.723,
+  "end": 23.783,
+  "line": 7
+ },
+ {
+  "text": "vol",
+  "start": 23.883,
+  "end": 24.083,
+  "line": 7
+ },
+ {
+  "text": "fait",
+  "start": 24.223,
+  "end": 24.383,
+  "line": 7
+ },
+ {
+  "text": "la",
+  "start": 24.383,
+  "end": 24.463,
+  "line": 7
+ },
+ {
+  "text": "une",
+  "start": 24.643,
+  "end": 24.803,
+  "line": 7
+ },
+ {
+  "text": "de",
+  "start": 24.863,
+  "end": 24.923,
+  "line": 7
+ },
+ {
+  "text": "tous",
+  "start": 25.063,
+  "end": 25.223,
+  "line": 7
+ },
+ {
+  "text": "les",
+  "start": 25.243,
+  "end": 25.323,
+  "line": 7
+ },
+ {
+  "text": "journaux.",
+  "start": 25.343,
+  "end": 25.723,
+  "line": 7
+ },
+ {
+  "text": "Le",
+  "start": 25.943,
+  "end": 26.023,
+  "line": 8
+ },
+ {
+  "text": "Louvre",
+  "start": 26.103,
+  "end": 26.483,
+  "line": 8
+ },
+ {
+  "text": "rouvre,",
+  "start": 26.603,
+  "end": 26.983,
+  "line": 8
+ },
+ {
+  "text": "et",
+  "start": 27.103,
+  "end": 27.183,
+  "line": 8
+ },
+ {
+  "text": "la",
+  "start": 27.203,
+  "end": 27.283,
+  "line": 8
+ },
+ {
+  "text": "foule",
+  "start": 27.363,
+  "end": 27.623,
+  "line": 8
+ },
+ {
+  "text": "se",
+  "start": 27.683,
+  "end": 27.763,
+  "line": 8
+ },
+ {
+  "text": "presse",
+  "start": 27.843,
+  "end": 28.144,
+  "line": 8
+ },
+ {
+  "text": "devant",
+  "start": 28.184,
+  "end": 28.444,
+  "line": 8
+ },
+ {
+  "text": "les",
+  "start": 28.464,
+  "end": 28.564,
+  "line": 8
+ },
+ {
+  "text": "quatre",
+  "start": 28.604,
+  "end": 28.864,
+  "line": 8
+ },
+ {
+  "text": "crochets.",
+  "start": 28.924,
+  "end": 29.324,
+  "line": 8
+ },
+ {
+  "text": "Même",
+  "start": 29.544,
+  "end": 29.764,
+  "line": 9
+ },
+ {
+  "text": "Franz",
+  "start": 29.804,
+  "end": 30.024,
+  "line": 9
+ },
+ {
+  "text": "Kafka",
+  "start": 30.164,
+  "end": 30.464,
+  "line": 9
+ },
+ {
+  "text": "vient",
+  "start": 30.564,
+  "end": 30.724,
+  "line": 9
+ },
+ {
+  "text": "regarder",
+  "start": 30.744,
+  "end": 31.104,
+  "line": 9
+ },
+ {
+  "text": "le",
+  "start": 31.124,
+  "end": 31.184,
+  "line": 9
+ },
+ {
+  "text": "vide.",
+  "start": 31.244,
+  "end": 31.484,
+  "line": 9
+ },
+ {
+  "text": "Pendant",
+  "start": 31.704,
+  "end": 31.984,
+  "line": 10
+ },
+ {
+  "text": "ce",
+  "start": 32.024,
+  "end": 32.084,
+  "line": 10
+ },
+ {
+  "text": "temps,",
+  "start": 32.164,
+  "end": 32.384,
+  "line": 10
+ },
+ {
+  "text": "la",
+  "start": 32.504,
+  "end": 32.564,
+  "line": 10
+ },
+ {
+  "text": "Joconde",
+  "start": 32.664,
+  "end": 33.064,
+  "line": 10
+ },
+ {
+  "text": "dort",
+  "start": 33.124,
+  "end": 33.324,
+  "line": 10
+ },
+ {
+  "text": "dans",
+  "start": 33.364,
+  "end": 33.504,
+  "line": 10
+ },
+ {
+  "text": "une",
+  "start": 33.544,
+  "end": 33.664,
+  "line": 10
+ },
+ {
+  "text": "malle,",
+  "start": 33.664,
+  "end": 33.924,
+  "line": 10
+ },
+ {
+  "text": "chez",
+  "start": 34.044,
+  "end": 34.184,
+  "line": 10
+ },
+ {
+  "text": "Peruggia.",
+  "start": 34.204,
+  "end": 34.664,
+  "line": 10
+ },
+ {
+  "text": "La",
+  "start": 34.884,
+  "end": 34.964,
+  "line": 11
+ },
+ {
+  "text": "police",
+  "start": 35.024,
+  "end": 35.324,
+  "line": 11
+ },
+ {
+  "text": "vient",
+  "start": 35.344,
+  "end": 35.504,
+  "line": 11
+ },
+ {
+  "text": "l'interroger",
+  "start": 35.504,
+  "end": 35.984,
+  "line": 11
+ },
+ {
+  "text": "chez",
+  "start": 36.024,
+  "end": 36.164,
+  "line": 11
+ },
+ {
+  "text": "lui,",
+  "start": 36.184,
+  "end": 36.284,
+  "line": 11
+ },
+ {
+  "text": "et",
+  "start": 36.404,
+  "end": 36.464,
+  "line": 11
+ },
+ {
+  "text": "repart",
+  "start": 36.544,
+  "end": 36.884,
+  "line": 11
+ },
+ {
+  "text": "les",
+  "start": 36.884,
+  "end": 36.984,
+  "line": 11
+ },
+ {
+  "text": "mains",
+  "start": 37.004,
+  "end": 37.164,
+  "line": 11
+ },
+ {
+  "text": "vides.",
+  "start": 37.204,
+  "end": 37.524,
+  "line": 11
+ },
+ {
+  "text": "En",
+  "start": 37.744,
+  "end": 37.824,
+  "line": 12
+ },
+ {
+  "text": "fait,",
+  "start": 37.884,
+  "end": 38.124,
+  "line": 12
+ },
+ {
+  "text": "le",
+  "start": 38.244,
+  "end": 38.324,
+  "line": 12
+ },
+ {
+  "text": "tableau",
+  "start": 38.384,
+  "end": 38.704,
+  "line": 12
+ },
+ {
+  "text": "n'a",
+  "start": 38.744,
+  "end": 38.824,
+  "line": 12
+ },
+ {
+  "text": "jamais",
+  "start": 38.924,
+  "end": 39.244,
+  "line": 12
+ },
+ {
+  "text": "été",
+  "start": 39.284,
+  "end": 39.424,
+  "line": 12
+ },
+ {
+  "text": "autant",
+  "start": 39.564,
+  "end": 39.824,
+  "line": 12
+ },
+ {
+  "text": "regardé",
+  "start": 39.844,
+  "end": 40.164,
+  "line": 12
+ },
+ {
+  "text": "que",
+  "start": 40.224,
+  "end": 40.324,
+  "line": 12
+ },
+ {
+  "text": "depuis",
+  "start": 40.384,
+  "end": 40.664,
+  "line": 12
+ },
+ {
+  "text": "qu'il",
+  "start": 40.684,
+  "end": 40.824,
+  "line": 12
+ },
+ {
+  "text": "a",
+  "start": 40.864,
+  "end": 40.884,
+  "line": 12
+ },
+ {
+  "text": "disparu.",
+  "start": 40.924,
+  "end": 41.345,
+  "line": 12
+ },
+ {
+  "text": "C'est",
+  "start": 41.565,
+  "end": 41.705,
+  "line": 13
+ },
+ {
+  "text": "comme",
+  "start": 41.705,
+  "end": 41.865,
+  "line": 13
+ },
+ {
+  "text": "un",
+  "start": 41.885,
+  "end": 41.965,
+  "line": 13
+ },
+ {
+  "text": "téléphone",
+  "start": 41.985,
+  "end": 42.385,
+  "line": 13
+ },
+ {
+  "text": "perdu :",
+  "start": 42.425,
+  "end": 42.685,
+  "line": 13
+ },
+ {
+  "text": "tant",
+  "start": 42.805,
+  "end": 42.965,
+  "line": 13
+ },
+ {
+  "text": "qu'il",
+  "start": 42.985,
+  "end": 43.125,
+  "line": 13
+ },
+ {
+  "text": "était",
+  "start": 43.145,
+  "end": 43.325,
+  "line": 13
+ },
+ {
+  "text": "là,",
+  "start": 43.345,
+  "end": 43.425,
+  "line": 13
+ },
+ {
+  "text": "tu",
+  "start": 43.545,
+  "end": 43.625,
+  "line": 13
+ },
+ {
+  "text": "n'y",
+  "start": 43.665,
+  "end": 43.765,
+  "line": 13
+ },
+ {
+  "text": "pensais",
+  "start": 43.785,
+  "end": 44.085,
+  "line": 13
+ },
+ {
+  "text": "pas.",
+  "start": 44.105,
+  "end": 44.265,
+  "line": 13
+ },
+ {
+  "text": "Deux",
+  "start": 44.485,
+  "end": 44.685,
+  "line": 14
+ },
+ {
+  "text": "ans",
+  "start": 44.746,
+  "end": 44.866,
+  "line": 14
+ },
+ {
+  "text": "plus",
+  "start": 44.866,
+  "end": 45.026,
+  "line": 14
+ },
+ {
+  "text": "tard,",
+  "start": 45.066,
+  "end": 45.366,
+  "line": 14
+ },
+ {
+  "text": "Peruggia",
+  "start": 45.486,
+  "end": 45.966,
+  "line": 14
+ },
+ {
+  "text": "propose",
+  "start": 46.046,
+  "end": 46.446,
+  "line": 14
+ },
+ {
+  "text": "la",
+  "start": 46.486,
+  "end": 46.546,
+  "line": 14
+ },
+ {
+  "text": "Joconde",
+  "start": 46.626,
+  "end": 47.086,
+  "line": 14
+ },
+ {
+  "text": "à",
+  "start": 47.186,
+  "end": 47.206,
+  "line": 14
+ },
+ {
+  "text": "un",
+  "start": 47.266,
+  "end": 47.346,
+  "line": 14
+ },
+ {
+  "text": "marchand",
+  "start": 47.386,
+  "end": 47.726,
+  "line": 14
+ },
+ {
+  "text": "de",
+  "start": 47.746,
+  "end": 47.806,
+  "line": 14
+ },
+ {
+  "text": "Florence.",
+  "start": 47.846,
+  "end": 48.406,
+  "line": 14
+ },
+ {
+  "text": "Le",
+  "start": 48.626,
+  "end": 48.706,
+  "line": 15
+ },
+ {
+  "text": "directeur",
+  "start": 48.766,
+  "end": 49.227,
+  "line": 15
+ },
+ {
+  "text": "des",
+  "start": 49.287,
+  "end": 49.407,
+  "line": 15
+ },
+ {
+  "text": "Offices",
+  "start": 49.467,
+  "end": 49.787,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 49.807,
+  "end": 49.887,
+  "line": 15
+ },
+ {
+  "text": "reconnaît,",
+  "start": 49.947,
+  "end": 50.427,
+  "line": 15
+ },
+ {
+  "text": "et",
+  "start": 50.547,
+  "end": 50.607,
+  "line": 15
+ },
+ {
+  "text": "appelle",
+  "start": 50.707,
+  "end": 51.027,
+  "line": 15
+ },
+ {
+  "text": "la",
+  "start": 51.087,
+  "end": 51.147,
+  "line": 15
+ },
+ {
+  "text": "police.",
+  "start": 51.207,
+  "end": 51.687,
+  "line": 15
+ },
+ {
+  "text": "Peruggia",
+  "start": 51.907,
+  "end": 52.367,
+  "line": 16
+ },
+ {
+  "text": "jure",
+  "start": 52.487,
+  "end": 52.707,
+  "line": 16
+ },
+ {
+  "text": "qu'il",
+  "start": 52.747,
+  "end": 52.867,
+  "line": 16
+ },
+ {
+  "text": "voulait",
+  "start": 52.907,
+  "end": 53.127,
+  "line": 16
+ },
+ {
+  "text": "rendre",
+  "start": 53.167,
+  "end": 53.367,
+  "line": 16
+ },
+ {
+  "text": "à",
+  "start": 53.407,
+  "end": 53.427,
+  "line": 16
+ },
+ {
+  "text": "l'Italie",
+  "start": 53.447,
+  "end": 53.848,
+  "line": 16
+ },
+ {
+  "text": "un",
+  "start": 53.948,
+  "end": 54.028,
+  "line": 16
+ },
+ {
+  "text": "tableau",
+  "start": 54.088,
+  "end": 54.388,
+  "line": 16
+ },
+ {
+  "text": "volé",
+  "start": 54.448,
+  "end": 54.668,
+  "line": 16
+ },
+ {
+  "text": "par",
+  "start": 54.748,
+  "end": 54.848,
+  "line": 16
+ },
+ {
+  "text": "Napoléon.",
+  "start": 54.908,
+  "end": 55.328,
+  "line": 16
+ },
+ {
+  "text": "Problème :",
+  "start": 55.548,
+  "end": 56.028,
+  "line": 17
+ },
+ {
+  "text": "c'est",
+  "start": 56.148,
+  "end": 56.308,
+  "line": 17
+ },
+ {
+  "text": "Léonard",
+  "start": 56.328,
+  "end": 56.748,
+  "line": 17
+ },
+ {
+  "text": "de",
+  "start": 56.788,
+  "end": 56.848,
+  "line": 17
+ },
+ {
+  "text": "Vinci",
+  "start": 56.908,
+  "end": 57.248,
+  "line": 17
+ },
+ {
+  "text": "lui-même",
+  "start": 57.328,
+  "end": 57.708,
+  "line": 17
+ },
+ {
+  "text": "qui",
+  "start": 57.748,
+  "end": 57.848,
+  "line": 17
+ },
+ {
+  "text": "l'avait",
+  "start": 57.868,
+  "end": 58.129,
+  "line": 17
+ },
+ {
+  "text": "emporté",
+  "start": 58.169,
+  "end": 58.509,
+  "line": 17
+ },
+ {
+  "text": "en",
+  "start": 58.569,
+  "end": 58.629,
+  "line": 17
+ },
+ {
+  "text": "France.",
+  "start": 58.669,
+  "end": 59.089,
+  "line": 17
+ },
+ {
+  "text": "Bonne",
+  "start": 59.309,
+  "end": 59.509,
+  "line": 18
+ },
+ {
+  "text": "nouvelle :",
+  "start": 59.529,
+  "end": 59.989,
+  "line": 18
+ },
+ {
+  "text": "la",
+  "start": 60.109,
+  "end": 60.189,
+  "line": 18
+ },
+ {
+  "text": "Joconde",
+  "start": 60.289,
+  "end": 60.729,
+  "line": 18
+ },
+ {
+  "text": "revient",
+  "start": 60.769,
+  "end": 61.129,
+  "line": 18
+ },
+ {
+  "text": "au",
+  "start": 61.189,
+  "end": 61.249,
+  "line": 18
+ },
+ {
+  "text": "Louvre.",
+  "start": 61.289,
+  "end": 61.649,
+  "line": 18
+ },
+ {
+  "text": "Mauvaise",
+  "start": 61.869,
+  "end": 62.25,
+  "line": 19
+ },
+ {
+  "text": "nouvelle,",
+  "start": 62.29,
+  "end": 62.65,
+  "line": 19
+ },
+ {
+  "text": "pour",
+  "start": 62.77,
+  "end": 62.91,
+  "line": 19
+ },
+ {
+  "text": "les",
+  "start": 62.95,
+  "end": 63.03,
+  "line": 19
+ },
+ {
+  "text": "gardiens :",
+  "start": 63.05,
+  "end": 63.47,
+  "line": 19
+ },
+ {
+  "text": "la",
+  "start": 63.59,
+  "end": 63.65,
+  "line": 19
+ },
+ {
+  "text": "foule",
+  "start": 63.71,
+  "end": 63.91,
+  "line": 19
+ },
+ {
+  "text": "aussi.",
+  "start": 63.95,
+  "end": 64.15,
+  "line": 19
+ },
+ {
+  "text": "Un",
+  "start": 64.37,
+  "end": 64.45,
+  "line": 20
+ },
+ {
+  "text": "siècle",
+  "start": 64.53,
+  "end": 64.83,
+  "line": 20
+ },
+ {
+  "text": "plus",
+  "start": 64.87,
+  "end": 65.01,
+  "line": 20
+ },
+ {
+  "text": "tard,",
+  "start": 65.03,
+  "end": 65.31,
+  "line": 20
+ },
+ {
+  "text": "la",
+  "start": 65.43,
+  "end": 65.49,
+  "line": 20
+ },
+ {
+  "text": "file",
+  "start": 65.59,
+  "end": 65.79,
+  "line": 20
+ },
+ {
+  "text": "d'attente",
+  "start": 65.81,
+  "end": 66.171,
+  "line": 20
+ },
+ {
+  "text": "est",
+  "start": 66.191,
+  "end": 66.271,
+  "line": 20
+ },
+ {
+  "text": "toujours",
+  "start": 66.291,
+  "end": 66.591,
+  "line": 20
+ },
+ {
+  "text": "là.",
+  "start": 66.611,
+  "end": 66.691,
+  "line": 20
+ },
+ {
+  "text": "Elle",
+  "start": 66.911,
+  "end": 67.051,
+  "line": 21
+ },
+ {
+  "text": "a",
+  "start": 67.091,
+  "end": 67.111,
+  "line": 21
+ },
+ {
+  "text": "commencé",
+  "start": 67.171,
+  "end": 67.591,
+  "line": 21
+ },
+ {
+  "text": "devant",
+  "start": 67.691,
+  "end": 67.931,
+  "line": 21
+ },
+ {
+  "text": "un",
+  "start": 67.971,
+  "end": 68.031,
+  "line": 21
+ },
+ {
+  "text": "mur",
+  "start": 68.071,
+  "end": 68.231,
+  "line": 21
+ },
+ {
+  "text": "vide.",
+  "start": 68.331,
+  "end": 68.591,
+  "line": 21
+ }
+]

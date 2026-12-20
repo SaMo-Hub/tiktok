@@ -1,0 +1,338 @@
+[
+ {
+  "ligne": 0,
+  "qui": "heros",
+  "texte": "Dans mon monde, tout le monde a un secret.",
+  "debut": 0.25,
+  "fin": 1.661
+ },
+ {
+  "ligne": 1,
+  "qui": "heros",
+  "texte": "Mais cette fois, j'étais prêt à découvrir qui était vraiment le tueur au smiley rouge.",
+  "debut": 1.841,
+  "fin": 4.518
+ },
+ {
+  "ligne": 2,
+  "qui": "heros",
+  "texte": "Sur la photo, derrière moi, c'était le grand costaud. Celui qui mange tout le temps.",
+  "debut": 4.898,
+  "fin": 8.13
+ },
+ {
+  "ligne": 3,
+  "qui": "heros",
+  "texte": "Il travaillait en secret pour le tueur.",
+  "debut": 8.36,
+  "fin": 9.587
+ },
+ {
+  "ligne": 4,
+  "qui": "heros",
+  "texte": "On l'a enfermé, et la cheffe voulait l'interroger tout de suite.",
+  "debut": 9.967,
+  "fin": 12.106
+ },
+ {
+  "ligne": 5,
+  "qui": "heros",
+  "texte": "Mais je l'ai arrêtée. J'avais un meilleur plan.",
+  "debut": 12.286,
+  "fin": 13.991
+ },
+ {
+  "ligne": 6,
+  "qui": "heros",
+  "texte": "Je voulais que le tueur croie qu'on avait découvert qui il était.",
+  "debut": 14.271,
+  "fin": 16.086
+ },
+ {
+  "ligne": 7,
+  "qui": "heros",
+  "texte": "Alors j'ai annoncé à toute l'équipe qu'on avait trouvé un dossier secret avec son nom, et qu'on l'ouvrirait à minuit.",
+  "debut": 16.266,
+  "fin": 19.527
+ },
+ {
+  "ligne": 8,
+  "qui": "heros",
+  "texte": "Je savais qu'il ne pourrait pas résister.",
+  "debut": 19.757,
+  "fin": 20.958
+ },
+ {
+  "ligne": 9,
+  "qui": "heros",
+  "texte": "Cette nuit-là, tout le monde est resté au bureau.",
+  "debut": 21.338,
+  "fin": 22.907
+ },
+ {
+  "ligne": 10,
+  "qui": "heros",
+  "texte": "L'interrogateur gardait l'entrée, la rousse surveillait les caméras, et la cheffe attendait dans mon bureau.",
+  "debut": 23.087,
+  "fin": 26.53
+ },
+ {
+  "ligne": 11,
+  "qui": "heros",
+  "texte": "À minuit pile, tous les ordinateurs se sont allumés en même temps.",
+  "debut": 26.91,
+  "fin": 29.186
+ },
+ {
+  "ligne": 12,
+  "qui": "heros",
+  "texte": "Un smiley rouge est apparu sur les écrans. Puis un message.",
+  "debut": 29.416,
+  "fin": 32.005
+ },
+ {
+  "ligne": 13,
+  "qui": "tueur",
+  "texte": "Tu crois que tu peux m'attraper, petit génie ?",
+  "debut": 32.285,
+  "fin": 35.061
+ },
+ {
+  "ligne": 14,
+  "qui": "heros",
+  "texte": "J'ai souri, et j'ai répondu : je ne crois pas. Je sais.",
+  "debut": 35.441,
+  "fin": 37.87
+ },
+ {
+  "ligne": 15,
+  "qui": "heros",
+  "texte": "D'un coup, les lumières se sont éteintes.",
+  "debut": 38.35,
+  "fin": 39.83
+ },
+ {
+  "ligne": 16,
+  "qui": "heros",
+  "texte": "Quand elles se sont rallumées, le costaud avait disparu de sa cellule fermée à clé.",
+  "debut": 40.31,
+  "fin": 43.022
+ },
+ {
+  "ligne": 17,
+  "qui": "heros",
+  "texte": "La cheffe a fait fouiller tout le bâtiment.",
+  "debut": 43.252,
+  "fin": 44.481
+ },
+ {
+  "ligne": 18,
+  "qui": "heros",
+  "texte": "Mais moi, j'avais remarqué un détail.",
+  "debut": 44.761,
+  "fin": 46.146
+ },
+ {
+  "ligne": 19,
+  "qui": "heros",
+  "texte": "Le message était apparu sur tous les ordinateurs, sauf un.",
+  "debut": 46.326,
+  "fin": 48.549
+ },
+ {
+  "ligne": 20,
+  "qui": "heros",
+  "texte": "Celui du directeur.",
+  "debut": 48.779,
+  "fin": 49.627
+ },
+ {
+  "ligne": 21,
+  "qui": "heros",
+  "texte": "Je suis entré doucement dans son bureau. Il était debout, à côté de sa table.",
+  "debut": 50.107,
+  "fin": 53.025
+ },
+ {
+  "ligne": 22,
+  "qui": "directeur",
+  "texte": "Tu as trouvé quelque chose ?",
+  "debut": 53.205,
+  "fin": 54.479
+ },
+ {
+  "ligne": 23,
+  "qui": "heros",
+  "texte": "J'ai souri. En fait, j'ai tout trouvé.",
+  "debut": 54.759,
+  "fin": 56.58
+ },
+ {
+  "ligne": 24,
+  "qui": "heros",
+  "texte": "Le tueur se servait du code d'un employé pour contrôler le bâtiment.",
+  "debut": 56.96,
+  "fin": 59.214
+ },
+ {
+  "ligne": 25,
+  "qui": "heros",
+  "texte": "Mais une seule personne avait accès à tous les services, à toutes les caméras et à toutes les enquêtes secrètes.",
+  "debut": 59.394,
+  "fin": 62.846
+ },
+ {
+  "ligne": 26,
+  "qui": "heros",
+  "texte": "Le directeur.",
+  "debut": 63.126,
+  "fin": 63.765
+ },
+ {
+  "ligne": 27,
+  "qui": "heros",
+  "texte": "Il a éclaté de rire.",
+  "debut": 64.245,
+  "fin": 65.009
+ },
+ {
+  "ligne": 28,
+  "qui": "heros",
+  "texte": "Puis il a sorti de son tiroir un petit masque noir, avec le smiley rouge dessus.",
+  "debut": 65.189,
+  "fin": 67.92
+ },
+ {
+  "ligne": 29,
+  "qui": "heros",
+  "texte": "Il a tout avoué.",
+  "debut": 68.3,
+  "fin": 68.883
+ },
+ {
+  "ligne": 30,
+  "qui": "heros",
+  "texte": "C'était lui qui sabotait chaque enquête de l'intérieur, et qui se servait du costaud pour nous mener en bateau.",
+  "debut": 69.063,
+  "fin": 72.301
+ },
+ {
+  "ligne": 31,
+  "qui": "heros",
+  "texte": "Mais il avait fait une erreur. Il croyait que j'enquêtais sur lui.",
+  "debut": 72.581,
+  "fin": 74.869
+ },
+ {
+  "ligne": 32,
+  "qui": "heros",
+  "texte": "En réalité, je le surveillais depuis le début.",
+  "debut": 75.049,
+  "fin": 76.78
+ },
+ {
+  "ligne": 33,
+  "qui": "heros",
+  "texte": "La cheffe, l'interrogateur et la rousse sont entrés.",
+  "debut": 77.16,
+  "fin": 79.197
+ },
+ {
+  "ligne": 34,
+  "qui": "heros",
+  "texte": "Il a voulu s'enfuir, mais l'interrogateur a bloqué la porte, et la cheffe lui a passé les menottes.",
+  "debut": 79.377,
+  "fin": 82.706
+ },
+ {
+  "ligne": 35,
+  "qui": "heros",
+  "texte": "Quelques minutes plus tard, on a ramené le costaud.",
+  "debut": 82.986,
+  "fin": 84.742
+ },
+ {
+  "ligne": 36,
+  "qui": "heros",
+  "texte": "Je lui ai demandé : tu croyais vraiment pouvoir me tromper ?",
+  "debut": 84.922,
+  "fin": 86.96
+ },
+ {
+  "ligne": 37,
+  "qui": "heros",
+  "texte": "Il a baissé la tête.",
+  "debut": 87.14,
+  "fin": 87.874
+ },
+ {
+  "ligne": 38,
+  "qui": "heros",
+  "texte": "Mais au moment où on pensait que c'était fini, la rousse est arrivée en courant.",
+  "debut": 88.354,
+  "fin": 90.643
+ },
+ {
+  "ligne": 39,
+  "qui": "heros",
+  "texte": "Le message de minuit ne venait pas du bureau du directeur.",
+  "debut": 90.823,
+  "fin": 92.737
+ },
+ {
+  "ligne": 40,
+  "qui": "heros",
+  "texte": "Il venait d'un endroit inconnu, envoyé quelques secondes avant son arrestation.",
+  "debut": 92.917,
+  "fin": 95.586
+ },
+ {
+  "ligne": 41,
+  "qui": "heros",
+  "texte": "Sur l'écran, un dernier message est apparu.",
+  "debut": 95.966,
+  "fin": 97.694
+ },
+ {
+  "ligne": 42,
+  "qui": "tueur",
+  "texte": "Bien joué, petit génie. Mais tu as attrapé le mauvais.",
+  "debut": 97.974,
+  "fin": 102.641
+ },
+ {
+  "ligne": 43,
+  "qui": "heros",
+  "texte": "Mon sourire a disparu.",
+  "debut": 103.221,
+  "fin": 104.104
+ },
+ {
+  "ligne": 44,
+  "qui": "heros",
+  "texte": "Je me suis tourné vers le directeur. Il s'est mis à rire, et il a murmuré :",
+  "debut": 104.384,
+  "fin": 107.375
+ },
+ {
+  "ligne": 45,
+  "qui": "directeur",
+  "texte": "Maintenant, tu comprends.",
+  "debut": 107.555,
+  "fin": 108.943
+ },
+ {
+  "ligne": 46,
+  "qui": "heros",
+  "texte": "Ce n'était pas lui, le cerveau. Juste un pion de plus dans son jeu.",
+  "debut": 109.423,
+  "fin": 112.018
+ },
+ {
+  "ligne": 47,
+  "qui": "heros",
+  "texte": "Et le vrai tueur au smiley rouge est toujours dehors.",
+  "debut": 112.398,
+  "fin": 114.039
+ }
+]

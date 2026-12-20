@@ -1,0 +1,28 @@
+{
+  "titre": "La guerre déclenchée pour un seau en bois",
+  "legende": "15 novembre 1325, Zappolino : Modène écrase Bologne, poursuit les fuyards jusqu'à leurs murs… et repart avec le seau d'un puits. On dit que la guerre a éclaté pour ce seau : c'est faux, la légende vient d'un poème comique de 1622. Mais le seau, lui, est toujours à Modène. Toi, tu le rendrais ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#italie",
+    "#moyenage",
+    "#anecdote",
+    "#bataille"
+  ],
+  "duree_s": null,
+  "couverture": {
+    "image_s": 0.6,
+    "texte": "LE BUTIN DE GUERRE : UN SEAU EN BOIS"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "voix": "max",
+  "sources": "sources.md",
+  "statut": "en pause",
+  "pret_a_publier": false,
+  "blocage": "Production mise en pause par Sacha le 30/11/2026 : rendu interrompu à 880/2007 images (script, voix, musique et plan faits ; reste le rendu, la QA et le mixage).",
+  "publication": null
+}

@@ -1,0 +1,286 @@
+{
+ "duree_s": 68.53,
+ "tonalite": "mi mineur",
+ "tempo": 116,
+ "graine": 83,
+ "sous_voix_lu": 12,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 5.78,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 5.78,
+   "fin_s": 16.44,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 16.44,
+   "fin_s": 25.98,
+   "ambiance": "tension",
+   "cale": false
+  },
+  {
+   "debut_s": 25.98,
+   "fin_s": 33.71,
+   "ambiance": "comique",
+   "cale": false,
+   "instrument": "sifflet"
+  },
+  {
+   "debut_s": 33.71,
+   "fin_s": 37.65,
+   "ambiance": "revelation",
+   "cale": false
+  },
+  {
+   "debut_s": 37.65,
+   "fin_s": 50.11,
+   "ambiance": "tension",
+   "cale": false,
+   "melodie": false
+  },
+  {
+   "debut_s": 50.11,
+   "fin_s": 52.07,
+   "ambiance": "calme",
+   "cale": false
+  },
+  {
+   "debut_s": 52.07,
+   "fin_s": 54.81,
+   "ambiance": "enquete",
+   "cale": false
+  },
+  {
+   "debut_s": 54.81,
+   "fin_s": 61.51,
+   "ambiance": "final",
+   "cale": false
+  },
+  {
+   "debut_s": 61.51,
+   "fin_s": 68.53,
+   "ambiance": "tension",
+   "cale": false
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 2.02,
+   "type": "stab"
+  },
+  {
+   "t_s": 11.86,
+   "type": "stab",
+   "force": 1.0
+  },
+  {
+   "t_s": 32.71,
+   "type": "montee",
+   "duree_s": 1.0,
+   "accent": true
+  },
+  {
+   "t_s": 37.6,
+   "type": "stop",
+   "reprise_s": 38.05
+  },
+  {
+   "t_s": 40.81,
+   "type": "stab"
+  },
+  {
+   "t_s": 53.39,
+   "type": "stab",
+   "force": 1.0
+  },
+  {
+   "t_s": 64.79,
+   "type": "stab",
+   "force": 1.0
+  },
+  {
+   "t_s": 67.49000000000001,
+   "type": "stop",
+   "reprise_s": 68.53
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.15,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 5.18,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 5.680000000000001,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 6.08,
+   "type": "foule",
+   "variante": "murmure",
+   "gain_db": -12
+  },
+  {
+   "t_s": 11.86,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 14.42,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 15.06,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 16.540000000000003,
+   "type": "ding",
+   "hz": 880
+  },
+  {
+   "t_s": 20.16,
+   "type": "papier",
+   "variante": "froisse"
+  },
+  {
+   "t_s": 21.83,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 25.29,
+   "type": "boing",
+   "gain_db": -8
+  },
+  {
+   "t_s": 28.55,
+   "type": "pop"
+  },
+  {
+   "t_s": 30.87,
+   "type": "gratte",
+   "gain_db": -10
+  },
+  {
+   "t_s": 32.71,
+   "type": "papier",
+   "variante": "froisse"
+  },
+  {
+   "t_s": 35.61,
+   "type": "foule",
+   "variante": "acclamation",
+   "gain_db": -8
+  },
+  {
+   "t_s": 36.21,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 37.55,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 40.81,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 41.71,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 44.71,
+   "type": "boing",
+   "gain_db": -8
+  },
+  {
+   "t_s": 45.19,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 46.61,
+   "type": "tictac",
+   "gain_db": -4
+  },
+  {
+   "t_s": 49.47,
+   "type": "grincement",
+   "gain_db": -10
+  },
+  {
+   "t_s": 50.21,
+   "type": "ding",
+   "hz": 1320
+  },
+  {
+   "t_s": 51.97,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 53.39,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 56.09,
+   "type": "ding",
+   "hz": 1760
+  },
+  {
+   "t_s": 57.230000000000004,
+   "type": "clic"
+  },
+  {
+   "t_s": 57.89,
+   "type": "foule",
+   "variante": "acclamation",
+   "gain_db": -10
+  },
+  {
+   "t_s": 60.35,
+   "type": "pop"
+  },
+  {
+   "t_s": 60.83,
+   "type": "foule",
+   "variante": "rires",
+   "gain_db": -10
+  },
+  {
+   "t_s": 64.27,
+   "type": "grincement",
+   "gain_db": -8
+  },
+  {
+   "t_s": 64.79,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 67.59,
+   "type": "impact",
+   "gain_db": -6
+  }
+ ]
+}

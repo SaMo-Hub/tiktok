@@ -1,0 +1,1430 @@
+[
+ {
+  "text": "Un",
+  "start": 0.08,
+  "end": 0.18,
+  "line": 0
+ },
+ {
+  "text": "cordonnier",
+  "start": 0.24,
+  "end": 0.72,
+  "line": 0
+ },
+ {
+  "text": "a",
+  "start": 0.74,
+  "end": 0.76,
+  "line": 0
+ },
+ {
+  "text": "pris",
+  "start": 0.82,
+  "end": 0.96,
+  "line": 0
+ },
+ {
+  "text": "une",
+  "start": 0.98,
+  "end": 1.08,
+  "line": 0
+ },
+ {
+  "text": "mairie",
+  "start": 1.1,
+  "end": 1.4,
+  "line": 0
+ },
+ {
+  "text": "avec",
+  "start": 1.46,
+  "end": 1.62,
+  "line": 0
+ },
+ {
+  "text": "un",
+  "start": 1.66,
+  "end": 1.72,
+  "line": 0
+ },
+ {
+  "text": "costume",
+  "start": 1.76,
+  "end": 2.08,
+  "line": 0
+ },
+ {
+  "text": "d'occasion.",
+  "start": 2.1,
+  "end": 2.521,
+  "line": 0
+ },
+ {
+  "text": "Et",
+  "start": 2.741,
+  "end": 2.821,
+  "line": 1
+ },
+ {
+  "text": "personne",
+  "start": 2.901,
+  "end": 3.381,
+  "line": 1
+ },
+ {
+  "text": "n'a",
+  "start": 3.401,
+  "end": 3.481,
+  "line": 1
+ },
+ {
+  "text": "osé",
+  "start": 3.561,
+  "end": 3.781,
+  "line": 1
+ },
+ {
+  "text": "lui",
+  "start": 3.861,
+  "end": 3.981,
+  "line": 1
+ },
+ {
+  "text": "demander",
+  "start": 4.021,
+  "end": 4.421,
+  "line": 1
+ },
+ {
+  "text": "qui",
+  "start": 4.441,
+  "end": 4.561,
+  "line": 1
+ },
+ {
+  "text": "il",
+  "start": 4.621,
+  "end": 4.701,
+  "line": 1
+ },
+ {
+  "text": "était.",
+  "start": 4.741,
+  "end": 5.041,
+  "line": 1
+ },
+ {
+  "text": "Berlin,",
+  "start": 5.261,
+  "end": 5.641,
+  "line": 2
+ },
+ {
+  "text": "1906 :",
+  "start": 5.761,
+  "end": 6.541,
+  "line": 2
+ },
+ {
+  "text": "Wilhelm",
+  "start": 6.661,
+  "end": 6.961,
+  "line": 2
+ },
+ {
+  "text": "Voigt",
+  "start": 7.021,
+  "end": 7.361,
+  "line": 2
+ },
+ {
+  "text": "sort",
+  "start": 7.501,
+  "end": 7.661,
+  "line": 2
+ },
+ {
+  "text": "de",
+  "start": 7.681,
+  "end": 7.741,
+  "line": 2
+ },
+ {
+  "text": "prison,",
+  "start": 7.781,
+  "end": 8.081,
+  "line": 2
+ },
+ {
+  "text": "où",
+  "start": 8.201,
+  "end": 8.261,
+  "line": 2
+ },
+ {
+  "text": "il",
+  "start": 8.301,
+  "end": 8.381,
+  "line": 2
+ },
+ {
+  "text": "a",
+  "start": 8.401,
+  "end": 8.441,
+  "line": 2
+ },
+ {
+  "text": "passé",
+  "start": 8.501,
+  "end": 8.741,
+  "line": 2
+ },
+ {
+  "text": "vingt-cinq",
+  "start": 8.841,
+  "end": 9.261,
+  "line": 2
+ },
+ {
+  "text": "ans.",
+  "start": 9.322,
+  "end": 9.442,
+  "line": 2
+ },
+ {
+  "text": "La",
+  "start": 9.662,
+  "end": 9.722,
+  "line": 3
+ },
+ {
+  "text": "police",
+  "start": 9.802,
+  "end": 10.162,
+  "line": 3
+ },
+ {
+  "text": "l'expulse",
+  "start": 10.182,
+  "end": 10.662,
+  "line": 3
+ },
+ {
+  "text": "de",
+  "start": 10.682,
+  "end": 10.742,
+  "line": 3
+ },
+ {
+  "text": "la",
+  "start": 10.782,
+  "end": 10.842,
+  "line": 3
+ },
+ {
+  "text": "ville :",
+  "start": 10.902,
+  "end": 11.142,
+  "line": 3
+ },
+ {
+  "text": "un",
+  "start": 11.262,
+  "end": 11.382,
+  "line": 3
+ },
+ {
+  "text": "ancien",
+  "start": 11.442,
+  "end": 11.782,
+  "line": 3
+ },
+ {
+  "text": "détenu,",
+  "start": 11.822,
+  "end": 12.102,
+  "line": 3
+ },
+ {
+  "text": "ça",
+  "start": 12.222,
+  "end": 12.302,
+  "line": 3
+ },
+ {
+  "text": "dérange.",
+  "start": 12.362,
+  "end": 12.783,
+  "line": 3
+ },
+ {
+  "text": "Alors",
+  "start": 13.003,
+  "end": 13.243,
+  "line": 4
+ },
+ {
+  "text": "il",
+  "start": 13.283,
+  "end": 13.343,
+  "line": 4
+ },
+ {
+  "text": "achète",
+  "start": 13.383,
+  "end": 13.683,
+  "line": 4
+ },
+ {
+  "text": "chez",
+  "start": 13.703,
+  "end": 13.803,
+  "line": 4
+ },
+ {
+  "text": "des",
+  "start": 13.823,
+  "end": 13.903,
+  "line": 4
+ },
+ {
+  "text": "brocanteurs",
+  "start": 13.903,
+  "end": 14.443,
+  "line": 4
+ },
+ {
+  "text": "les",
+  "start": 14.463,
+  "end": 14.543,
+  "line": 4
+ },
+ {
+  "text": "morceaux",
+  "start": 14.563,
+  "end": 14.903,
+  "line": 4
+ },
+ {
+  "text": "d'un",
+  "start": 14.903,
+  "end": 15.043,
+  "line": 4
+ },
+ {
+  "text": "uniforme",
+  "start": 15.083,
+  "end": 15.463,
+  "line": 4
+ },
+ {
+  "text": "de",
+  "start": 15.483,
+  "end": 15.543,
+  "line": 4
+ },
+ {
+  "text": "capitaine.",
+  "start": 15.583,
+  "end": 16.023,
+  "line": 4
+ },
+ {
+  "text": "Le",
+  "start": 16.243,
+  "end": 16.303,
+  "line": 5
+ },
+ {
+  "text": "16",
+  "start": 16.383,
+  "end": 16.564,
+  "line": 5
+ },
+ {
+  "text": "octobre,",
+  "start": 16.604,
+  "end": 16.984,
+  "line": 5
+ },
+ {
+  "text": "il",
+  "start": 17.104,
+  "end": 17.184,
+  "line": 5
+ },
+ {
+  "text": "arrête",
+  "start": 17.224,
+  "end": 17.504,
+  "line": 5
+ },
+ {
+  "text": "des",
+  "start": 17.544,
+  "end": 17.644,
+  "line": 5
+ },
+ {
+  "text": "soldats",
+  "start": 17.684,
+  "end": 18.044,
+  "line": 5
+ },
+ {
+  "text": "en",
+  "start": 18.064,
+  "end": 18.124,
+  "line": 5
+ },
+ {
+  "text": "pleine",
+  "start": 18.164,
+  "end": 18.424,
+  "line": 5
+ },
+ {
+  "text": "relève",
+  "start": 18.484,
+  "end": 18.724,
+  "line": 5
+ },
+ {
+  "text": "de",
+  "start": 18.744,
+  "end": 18.804,
+  "line": 5
+ },
+ {
+  "text": "la",
+  "start": 18.824,
+  "end": 18.884,
+  "line": 5
+ },
+ {
+  "text": "garde.",
+  "start": 18.944,
+  "end": 19.244,
+  "line": 5
+ },
+ {
+  "text": "Premier",
+  "start": 19.464,
+  "end": 19.804,
+  "line": 6
+ },
+ {
+  "text": "ordre :",
+  "start": 19.944,
+  "end": 20.285,
+  "line": 6
+ },
+ {
+  "text": "« Suivez-moi. »",
+  "start": 20.405,
+  "end": 20.925,
+  "line": 6
+ },
+ {
+  "text": "Et",
+  "start": 21.145,
+  "end": 21.225,
+  "line": 7
+ },
+ {
+  "text": "ils",
+  "start": 21.285,
+  "end": 21.385,
+  "line": 7
+ },
+ {
+  "text": "le",
+  "start": 21.405,
+  "end": 21.465,
+  "line": 7
+ },
+ {
+  "text": "suivent.",
+  "start": 21.565,
+  "end": 21.925,
+  "line": 7
+ },
+ {
+  "text": "Il",
+  "start": 22.145,
+  "end": 22.245,
+  "line": 8
+ },
+ {
+  "text": "en",
+  "start": 22.305,
+  "end": 22.385,
+  "line": 8
+ },
+ {
+  "text": "ramasse",
+  "start": 22.465,
+  "end": 22.825,
+  "line": 8
+ },
+ {
+  "text": "d'autres,",
+  "start": 22.865,
+  "end": 23.265,
+  "line": 8
+ },
+ {
+  "text": "et",
+  "start": 23.385,
+  "end": 23.485,
+  "line": 8
+ },
+ {
+  "text": "file",
+  "start": 23.585,
+  "end": 23.825,
+  "line": 8
+ },
+ {
+  "text": "en",
+  "start": 23.865,
+  "end": 23.925,
+  "line": 8
+ },
+ {
+  "text": "train",
+  "start": 23.985,
+  "end": 24.245,
+  "line": 8
+ },
+ {
+  "text": "jusqu'à",
+  "start": 24.325,
+  "end": 24.665,
+  "line": 8
+ },
+ {
+  "text": "Köpenick.",
+  "start": 24.825,
+  "end": 25.345,
+  "line": 8
+ },
+ {
+  "text": "Deuxième",
+  "start": 25.565,
+  "end": 25.965,
+  "line": 9
+ },
+ {
+  "text": "ordre :",
+  "start": 26.025,
+  "end": 26.245,
+  "line": 9
+ },
+ {
+  "text": "bloquez",
+  "start": 26.365,
+  "end": 26.745,
+  "line": 9
+ },
+ {
+  "text": "les",
+  "start": 26.765,
+  "end": 26.866,
+  "line": 9
+ },
+ {
+  "text": "sorties",
+  "start": 26.906,
+  "end": 27.206,
+  "line": 9
+ },
+ {
+  "text": "de",
+  "start": 27.226,
+  "end": 27.266,
+  "line": 9
+ },
+ {
+  "text": "la",
+  "start": 27.286,
+  "end": 27.326,
+  "line": 9
+ },
+ {
+  "text": "mairie.",
+  "start": 27.366,
+  "end": 27.646,
+  "line": 9
+ },
+ {
+  "text": "Troisième",
+  "start": 27.866,
+  "end": 28.266,
+  "line": 10
+ },
+ {
+  "text": "ordre :",
+  "start": 28.326,
+  "end": 28.546,
+  "line": 10
+ },
+ {
+  "text": "arrêtez",
+  "start": 28.666,
+  "end": 29.006,
+  "line": 10
+ },
+ {
+  "text": "le",
+  "start": 29.026,
+  "end": 29.066,
+  "line": 10
+ },
+ {
+  "text": "maire.",
+  "start": 29.106,
+  "end": 29.366,
+  "line": 10
+ },
+ {
+  "text": "Le",
+  "start": 29.586,
+  "end": 29.666,
+  "line": 11
+ },
+ {
+  "text": "chef",
+  "start": 29.746,
+  "end": 29.926,
+  "line": 11
+ },
+ {
+  "text": "de",
+  "start": 29.986,
+  "end": 30.047,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 30.087,
+  "end": 30.147,
+  "line": 11
+ },
+ {
+  "text": "police",
+  "start": 30.207,
+  "end": 30.507,
+  "line": 11
+ },
+ {
+  "text": "demande",
+  "start": 30.547,
+  "end": 30.807,
+  "line": 11
+ },
+ {
+  "text": "juste",
+  "start": 30.847,
+  "end": 31.087,
+  "line": 11
+ },
+ {
+  "text": "la",
+  "start": 31.107,
+  "end": 31.167,
+  "line": 11
+ },
+ {
+  "text": "permission",
+  "start": 31.207,
+  "end": 31.607,
+  "line": 11
+ },
+ {
+  "text": "d'aller",
+  "start": 31.647,
+  "end": 31.847,
+  "line": 11
+ },
+ {
+  "text": "prendre",
+  "start": 31.847,
+  "end": 32.087,
+  "line": 11
+ },
+ {
+  "text": "son",
+  "start": 32.167,
+  "end": 32.267,
+  "line": 11
+ },
+ {
+  "text": "bain.",
+  "start": 32.307,
+  "end": 32.447,
+  "line": 11
+ },
+ {
+  "text": "Quatrième",
+  "start": 32.667,
+  "end": 33.067,
+  "line": 12
+ },
+ {
+  "text": "ordre :",
+  "start": 33.127,
+  "end": 33.327,
+  "line": 12
+ },
+ {
+  "text": "ouvrez",
+  "start": 33.447,
+  "end": 33.667,
+  "line": 12
+ },
+ {
+  "text": "la",
+  "start": 33.707,
+  "end": 33.747,
+  "line": 12
+ },
+ {
+  "text": "caisse.",
+  "start": 33.807,
+  "end": 34.148,
+  "line": 12
+ },
+ {
+  "text": "Il",
+  "start": 34.368,
+  "end": 34.448,
+  "line": 13
+ },
+ {
+  "text": "repart",
+  "start": 34.508,
+  "end": 34.828,
+  "line": 13
+ },
+ {
+  "text": "avec",
+  "start": 34.868,
+  "end": 35.028,
+  "line": 13
+ },
+ {
+  "text": "plus",
+  "start": 35.068,
+  "end": 35.228,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 35.248,
+  "end": 35.308,
+  "line": 13
+ },
+ {
+  "text": "trois",
+  "start": 35.368,
+  "end": 35.608,
+  "line": 13
+ },
+ {
+  "text": "mille",
+  "start": 35.628,
+  "end": 35.768,
+  "line": 13
+ },
+ {
+  "text": "marks,",
+  "start": 35.808,
+  "end": 36.168,
+  "line": 13
+ },
+ {
+  "text": "et",
+  "start": 36.288,
+  "end": 36.368,
+  "line": 13
+ },
+ {
+  "text": "signe",
+  "start": 36.468,
+  "end": 36.728,
+  "line": 13
+ },
+ {
+  "text": "le",
+  "start": 36.768,
+  "end": 36.828,
+  "line": 13
+ },
+ {
+  "text": "reçu",
+  "start": 36.888,
+  "end": 37.168,
+  "line": 13
+ },
+ {
+  "text": "du",
+  "start": 37.268,
+  "end": 37.348,
+  "line": 13
+ },
+ {
+  "text": "nom",
+  "start": 37.428,
+  "end": 37.548,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 37.588,
+  "end": 37.649,
+  "line": 13
+ },
+ {
+  "text": "son",
+  "start": 37.729,
+  "end": 37.869,
+  "line": 13
+ },
+ {
+  "text": "ancien",
+  "start": 37.949,
+  "end": 38.229,
+  "line": 13
+ },
+ {
+  "text": "directeur",
+  "start": 38.269,
+  "end": 38.709,
+  "line": 13
+ },
+ {
+  "text": "de",
+  "start": 38.749,
+  "end": 38.809,
+  "line": 13
+ },
+ {
+  "text": "prison.",
+  "start": 38.849,
+  "end": 39.189,
+  "line": 13
+ },
+ {
+  "text": "En",
+  "start": 39.409,
+  "end": 39.489,
+  "line": 14
+ },
+ {
+  "text": "fait,",
+  "start": 39.549,
+  "end": 39.769,
+  "line": 14
+ },
+ {
+  "text": "personne",
+  "start": 39.889,
+  "end": 40.329,
+  "line": 14
+ },
+ {
+  "text": "n'a",
+  "start": 40.349,
+  "end": 40.429,
+  "line": 14
+ },
+ {
+  "text": "regardé",
+  "start": 40.489,
+  "end": 40.789,
+  "line": 14
+ },
+ {
+  "text": "l'homme :",
+  "start": 40.829,
+  "end": 41.089,
+  "line": 14
+ },
+ {
+  "text": "tout",
+  "start": 41.209,
+  "end": 41.349,
+  "line": 14
+ },
+ {
+  "text": "le",
+  "start": 41.349,
+  "end": 41.429,
+  "line": 14
+ },
+ {
+  "text": "monde",
+  "start": 41.449,
+  "end": 41.709,
+  "line": 14
+ },
+ {
+  "text": "a",
+  "start": 41.809,
+  "end": 41.849,
+  "line": 14
+ },
+ {
+  "text": "obéi",
+  "start": 41.949,
+  "end": 42.229,
+  "line": 14
+ },
+ {
+  "text": "à",
+  "start": 42.309,
+  "end": 42.329,
+  "line": 14
+ },
+ {
+  "text": "l'uniforme.",
+  "start": 42.369,
+  "end": 42.929,
+  "line": 14
+ },
+ {
+  "text": "C'est",
+  "start": 43.149,
+  "end": 43.309,
+  "line": 15
+ },
+ {
+  "text": "comme",
+  "start": 43.349,
+  "end": 43.529,
+  "line": 15
+ },
+ {
+  "text": "un",
+  "start": 43.549,
+  "end": 43.629,
+  "line": 15
+ },
+ {
+  "text": "gilet",
+  "start": 43.689,
+  "end": 43.969,
+  "line": 15
+ },
+ {
+  "text": "fluo",
+  "start": 43.989,
+  "end": 44.269,
+  "line": 15
+ },
+ {
+  "text": "et",
+  "start": 44.389,
+  "end": 44.449,
+  "line": 15
+ },
+ {
+  "text": "un",
+  "start": 44.489,
+  "end": 44.569,
+  "line": 15
+ },
+ {
+  "text": "casque :",
+  "start": 44.629,
+  "end": 44.99,
+  "line": 15
+ },
+ {
+  "text": "on",
+  "start": 45.11,
+  "end": 45.17,
+  "line": 15
+ },
+ {
+  "text": "te",
+  "start": 45.19,
+  "end": 45.29,
+  "line": 15
+ },
+ {
+  "text": "laisse",
+  "start": 45.33,
+  "end": 45.53,
+  "line": 15
+ },
+ {
+  "text": "entrer",
+  "start": 45.63,
+  "end": 45.91,
+  "line": 15
+ },
+ {
+  "text": "partout.",
+  "start": 45.95,
+  "end": 46.29,
+  "line": 15
+ },
+ {
+  "text": "Le",
+  "start": 46.51,
+  "end": 46.59,
+  "line": 16
+ },
+ {
+  "text": "maire",
+  "start": 46.65,
+  "end": 46.89,
+  "line": 16
+ },
+ {
+  "text": "part",
+  "start": 46.99,
+  "end": 47.19,
+  "line": 16
+ },
+ {
+  "text": "sous",
+  "start": 47.25,
+  "end": 47.43,
+  "line": 16
+ },
+ {
+  "text": "escorte,",
+  "start": 47.47,
+  "end": 47.97,
+  "line": 16
+ },
+ {
+  "text": "et",
+  "start": 48.09,
+  "end": 48.17,
+  "line": 16
+ },
+ {
+  "text": "Voigt",
+  "start": 48.21,
+  "end": 48.531,
+  "line": 16
+ },
+ {
+  "text": "abandonne",
+  "start": 48.591,
+  "end": 48.991,
+  "line": 16
+ },
+ {
+  "text": "son",
+  "start": 49.051,
+  "end": 49.171,
+  "line": 16
+ },
+ {
+  "text": "uniforme",
+  "start": 49.231,
+  "end": 49.671,
+  "line": 16
+ },
+ {
+  "text": "dans",
+  "start": 49.691,
+  "end": 49.831,
+  "line": 16
+ },
+ {
+  "text": "un",
+  "start": 49.871,
+  "end": 49.931,
+  "line": 16
+ },
+ {
+  "text": "champ.",
+  "start": 50.011,
+  "end": 50.211,
+  "line": 16
+ },
+ {
+  "text": "Dix",
+  "start": 50.431,
+  "end": 50.571,
+  "line": 17
+ },
+ {
+  "text": "jours",
+  "start": 50.591,
+  "end": 50.771,
+  "line": 17
+ },
+ {
+  "text": "plus",
+  "start": 50.791,
+  "end": 50.951,
+  "line": 17
+ },
+ {
+  "text": "tard,",
+  "start": 50.971,
+  "end": 51.271,
+  "line": 17
+ },
+ {
+  "text": "un",
+  "start": 51.391,
+  "end": 51.491,
+  "line": 17
+ },
+ {
+  "text": "ancien",
+  "start": 51.551,
+  "end": 51.851,
+  "line": 17
+ },
+ {
+  "text": "codétenu",
+  "start": 51.911,
+  "end": 52.292,
+  "line": 17
+ },
+ {
+  "text": "le",
+  "start": 52.392,
+  "end": 52.452,
+  "line": 17
+ },
+ {
+  "text": "dénonce",
+  "start": 52.492,
+  "end": 52.912,
+  "line": 17
+ },
+ {
+  "text": "pour",
+  "start": 52.932,
+  "end": 53.052,
+  "line": 17
+ },
+ {
+  "text": "la",
+  "start": 53.092,
+  "end": 53.152,
+  "line": 17
+ },
+ {
+  "text": "récompense.",
+  "start": 53.192,
+  "end": 53.812,
+  "line": 17
+ },
+ {
+  "text": "Il",
+  "start": 54.032,
+  "end": 54.112,
+  "line": 18
+ },
+ {
+  "text": "jure",
+  "start": 54.212,
+  "end": 54.432,
+  "line": 18
+ },
+ {
+  "text": "qu'il",
+  "start": 54.472,
+  "end": 54.612,
+  "line": 18
+ },
+ {
+  "text": "voulait",
+  "start": 54.632,
+  "end": 54.892,
+  "line": 18
+ },
+ {
+  "text": "seulement",
+  "start": 54.952,
+  "end": 55.252,
+  "line": 18
+ },
+ {
+  "text": "un",
+  "start": 55.272,
+  "end": 55.352,
+  "line": 18
+ },
+ {
+  "text": "passeport.",
+  "start": 55.372,
+  "end": 55.912,
+  "line": 18
+ },
+ {
+  "text": "Bonne",
+  "start": 56.132,
+  "end": 56.332,
+  "line": 19
+ },
+ {
+  "text": "nouvelle :",
+  "start": 56.372,
+  "end": 56.772,
+  "line": 19
+ },
+ {
+  "text": "il",
+  "start": 56.892,
+  "end": 56.972,
+  "line": 19
+ },
+ {
+  "text": "a",
+  "start": 57.032,
+  "end": 57.052,
+  "line": 19
+ },
+ {
+  "text": "pris",
+  "start": 57.132,
+  "end": 57.312,
+  "line": 19
+ },
+ {
+  "text": "la",
+  "start": 57.332,
+  "end": 57.392,
+  "line": 19
+ },
+ {
+  "text": "mairie.",
+  "start": 57.432,
+  "end": 57.732,
+  "line": 19
+ },
+ {
+  "text": "Mauvaise",
+  "start": 57.952,
+  "end": 58.372,
+  "line": 20
+ },
+ {
+  "text": "nouvelle :",
+  "start": 58.392,
+  "end": 58.752,
+  "line": 20
+ },
+ {
+  "text": "les",
+  "start": 58.872,
+  "end": 58.992,
+  "line": 20
+ },
+ {
+  "text": "passeports",
+  "start": 59.032,
+  "end": 59.513,
+  "line": 20
+ },
+ {
+  "text": "ne",
+  "start": 59.553,
+  "end": 59.613,
+  "line": 20
+ },
+ {
+  "text": "se",
+  "start": 59.673,
+  "end": 59.733,
+  "line": 20
+ },
+ {
+  "text": "faisaient",
+  "start": 59.793,
+  "end": 60.093,
+  "line": 20
+ },
+ {
+  "text": "pas",
+  "start": 60.113,
+  "end": 60.233,
+  "line": 20
+ },
+ {
+  "text": "à",
+  "start": 60.253,
+  "end": 60.273,
+  "line": 20
+ },
+ {
+  "text": "la",
+  "start": 60.293,
+  "end": 60.353,
+  "line": 20
+ },
+ {
+  "text": "mairie.",
+  "start": 60.413,
+  "end": 60.713,
+  "line": 20
+ },
+ {
+  "text": "Condamné",
+  "start": 60.933,
+  "end": 61.313,
+  "line": 21
+ },
+ {
+  "text": "à",
+  "start": 61.393,
+  "end": 61.413,
+  "line": 21
+ },
+ {
+  "text": "quatre",
+  "start": 61.493,
+  "end": 61.733,
+  "line": 21
+ },
+ {
+  "text": "ans,",
+  "start": 61.813,
+  "end": 61.913,
+  "line": 21
+ },
+ {
+  "text": "il",
+  "start": 62.033,
+  "end": 62.113,
+  "line": 21
+ },
+ {
+  "text": "est",
+  "start": 62.153,
+  "end": 62.233,
+  "line": 21
+ },
+ {
+  "text": "gracié",
+  "start": 62.253,
+  "end": 62.613,
+  "line": 21
+ },
+ {
+  "text": "par",
+  "start": 62.673,
+  "end": 62.793,
+  "line": 21
+ },
+ {
+  "text": "l'empereur.",
+  "start": 62.813,
+  "end": 63.293,
+  "line": 21
+ },
+ {
+  "text": "Aujourd'hui,",
+  "start": 63.513,
+  "end": 64.053,
+  "line": 22
+ },
+ {
+  "text": "devant",
+  "start": 64.173,
+  "end": 64.453,
+  "line": 22
+ },
+ {
+  "text": "la",
+  "start": 64.473,
+  "end": 64.533,
+  "line": 22
+ },
+ {
+  "text": "mairie",
+  "start": 64.613,
+  "end": 64.893,
+  "line": 22
+ },
+ {
+  "text": "de",
+  "start": 64.933,
+  "end": 64.993,
+  "line": 22
+ },
+ {
+  "text": "Köpenick,",
+  "start": 65.073,
+  "end": 65.553,
+  "line": 22
+ },
+ {
+  "text": "le",
+  "start": 65.673,
+  "end": 65.753,
+  "line": 22
+ },
+ {
+  "text": "cordonnier",
+  "start": 65.833,
+  "end": 66.373,
+  "line": 22
+ },
+ {
+  "text": "a",
+  "start": 66.474,
+  "end": 66.494,
+  "line": 22
+ },
+ {
+  "text": "sa",
+  "start": 66.574,
+  "end": 66.654,
+  "line": 22
+ },
+ {
+  "text": "statue.",
+  "start": 66.714,
+  "end": 67.114,
+  "line": 22
+ },
+ {
+  "text": "Le",
+  "start": 67.334,
+  "end": 67.414,
+  "line": 23
+ },
+ {
+  "text": "maire,",
+  "start": 67.514,
+  "end": 67.834,
+  "line": 23
+ },
+ {
+  "text": "lui,",
+  "start": 67.954,
+  "end": 68.094,
+  "line": 23
+ },
+ {
+  "text": "n'en",
+  "start": 68.214,
+  "end": 68.374,
+  "line": 23
+ },
+ {
+  "text": "a",
+  "start": 68.414,
+  "end": 68.434,
+  "line": 23
+ },
+ {
+  "text": "pas.",
+  "start": 68.534,
+  "end": 68.674,
+  "line": 23
+ }
+]

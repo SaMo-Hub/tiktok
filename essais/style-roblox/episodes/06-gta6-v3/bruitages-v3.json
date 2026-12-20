@@ -1,0 +1,169 @@
+{
+ "duree_s": 81.55,
+ "tonalite": "ré mineur",
+ "tempo": 120,
+ "graine": 1106,
+ "sous_voix_lu": 30,
+ "remontee_db": 0,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 81.55,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 18.69,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 19.6,
+   "type": "klaxon"
+  },
+  {
+   "t_s": 20.62,
+   "type": "clic",
+   "gain_db": 4
+  },
+  {
+   "t_s": 23.6,
+   "type": "pop"
+  },
+  {
+   "t_s": 25.18,
+   "type": "impact"
+  },
+  {
+   "t_s": 25.74,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 28.0,
+   "type": "pop"
+  },
+  {
+   "t_s": 28.7,
+   "type": "papier",
+   "variante": "feuille"
+  },
+  {
+   "t_s": 30.39,
+   "type": "impact"
+  },
+  {
+   "t_s": 30.95,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 34.45,
+   "type": "impact",
+   "gain_db": 5
+  },
+  {
+   "t_s": 39.42,
+   "type": "impact"
+  },
+  {
+   "t_s": 39.98,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 42.3,
+   "type": "clic"
+  },
+  {
+   "t_s": 42.62,
+   "type": "clic"
+  },
+  {
+   "t_s": 42.94,
+   "type": "clic"
+  },
+  {
+   "t_s": 44.96,
+   "type": "impact"
+  },
+  {
+   "t_s": 45.52,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 49.9,
+   "type": "foule",
+   "variante": "rires",
+   "gain_db": -3
+  },
+  {
+   "t_s": 50.42,
+   "type": "impact"
+  },
+  {
+   "t_s": 50.98,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 53.85,
+   "type": "tictac"
+  },
+  {
+   "t_s": 55.8,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 57.56,
+   "type": "impact"
+  },
+  {
+   "t_s": 58.05,
+   "type": "ding"
+  },
+  {
+   "t_s": 61.4,
+   "type": "pop"
+  },
+  {
+   "t_s": 62.0,
+   "type": "pop"
+  },
+  {
+   "t_s": 62.35,
+   "type": "pop"
+  },
+  {
+   "t_s": 63.15,
+   "type": "pop"
+  },
+  {
+   "t_s": 67.25,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 68.14,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 68.72,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 69.39,
+   "type": "whoosh",
+   "sens": "droite"
+  },
+  {
+   "t_s": 70.45,
+   "type": "grincement"
+  }
+ ]
+}

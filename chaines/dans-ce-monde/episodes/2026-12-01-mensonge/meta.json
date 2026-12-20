@@ -1,0 +1,28 @@
+{
+  "titre": "Dans ce monde, chaque mensonge te fait perdre un centimètre.",
+  "texte_tiktok": "Dans ce monde, chaque mensonge te fait perdre un centimètre 📏 Le maire mesure 40 cm… et ma petite sœur a commencé à rapetisser sans raison. Toi, tu mesurerais combien aujourd'hui ?\n\n#roblox #robloxstory #danscemonde #histoire #mensonge",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 5.5
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/src/t3/Mensonge.tsx (Three.js, qualité soignée : Habillage.tsx), voix episodes/b10-mensonge, 01/12/2026",
+  "valide_par_sacha": "2026-12-01",
+  "publication": {
+    "buffer_post": "6b0eacf9db751e14bf52053c",
+    "prevue": "2026-12-01T18:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-ce-monde/2026-12-01-mensonge",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1796123894/tiktok/dans-ce-monde/2026-12-01-mensonge.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-01T17:04:37.196Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7714382211004370215"
+  },
+  "statut": "publiée"
+}

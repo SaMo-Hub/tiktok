@@ -1,0 +1,198 @@
+[
+ {
+  "i": 0,
+  "texte": "Tu portes le bus du collège.",
+  "chapitre": "Accroche (in medias res) [ÉCRAN : 100× PLUS FORT]",
+  "debut": 0.0,
+  "fin": 1.44
+ },
+ {
+  "i": 1,
+  "texte": "Sur une épaule. Avec trente-huit élèves dedans.",
+  "chapitre": "Accroche (in medias res) [ÉCRAN : 100× PLUS FORT]",
+  "debut": 1.6,
+  "fin": 3.59
+ },
+ {
+  "i": 2,
+  "texte": "Devant le portail, Enzo. Le plus costaud du collège. Il t'appelle la crevette depuis le CP.",
+  "chapitre": "Accroche (in medias res) [ÉCRAN : 100× PLUS FORT]",
+  "debut": 3.75,
+  "fin": 7.91
+ },
+ {
+  "i": 3,
+  "texte": "Il regarde le bus. Il regarde tes bras. C'est… un bus en plastique ?",
+  "chapitre": "Accroche (in medias res) [ÉCRAN : 100× PLUS FORT]",
+  "debut": 8.07,
+  "fin": 11.59
+ },
+ {
+  "i": 4,
+  "texte": "Non. C'est la faute de Papy.",
+  "chapitre": "Accroche (in medias res) [ÉCRAN : 100× PLUS FORT]",
+  "debut": 11.75,
+  "fin": 13.19
+ },
+ {
+  "i": 5,
+  "texte": "Dans ta chambre, il y a une molette sur le mur. De un à cent.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 13.35,
+  "fin": 16.23
+ },
+ {
+  "i": 6,
+  "texte": "Papy René a toujours froid. Il a cru que c'était le thermostat.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 16.39,
+  "fin": 19.064
+ },
+ {
+  "i": 7,
+  "texte": "C'était le poids de la pièce.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 19.224,
+  "fin": 20.424
+ },
+ {
+  "i": 8,
+  "texte": "Et quand tout pèse cent fois plus lourd depuis que tu es bébé, tes muscles deviennent cent fois plus forts.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 20.584,
+  "fin": 24.597
+ },
+ {
+  "i": 9,
+  "texte": "Chaque hiver, il remontait de quelques crans.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 24.757,
+  "fin": 26.677
+ },
+ {
+  "i": 10,
+  "texte": "À trois ans, ton doudou pesait le poids d'un cartable. À douze ans, ton oreiller pesait plus lourd que ton père.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 26.837,
+  "fin": 31.557
+ },
+ {
+  "i": 11,
+  "texte": "Pour tes quinze ans : cent.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 31.717,
+  "fin": 32.997
+ },
+ {
+  "i": 12,
+  "texte": "Toi, tu n'as rien remarqué. Le chat, si. Il a mis trois jours à regonfler.",
+  "chapitre": "La molette [compteur de la molette qui monte : 1 → 10 → 30 → 70 → 100]",
+  "debut": 33.157,
+  "fin": 37.157
+ },
+ {
+  "i": 13,
+  "texte": "Le problème, c'est dehors. Dehors, tout est cent fois trop léger.",
+  "chapitre": "Dehors [ÉCRAN : DEHORS = 100 FOIS TROP LÉGER]",
+  "debut": 37.317,
+  "fin": 40.837
+ },
+ {
+  "i": 14,
+  "texte": "Tu serres la main du directeur. Plâtre jusqu'à Noël.",
+  "chapitre": "Dehors [ÉCRAN : DEHORS = 100 FOIS TROP LÉGER]",
+  "debut": 40.997,
+  "fin": 43.637
+ },
+ {
+  "i": 15,
+  "texte": "Alors tu fais tout du bout des doigts. Et quelqu'un qui fait tout du bout des doigts, ça ressemble à une crevette.",
+  "chapitre": "Dehors [ÉCRAN : DEHORS = 100 FOIS TROP LÉGER]",
+  "debut": 43.797,
+  "fin": 48.276
+ },
+ {
+  "i": 16,
+  "texte": "Jusqu'au jour où ta petite sœur te tend un pot de cornichons. Ouvre-le normalement. Pour une fois.",
+  "chapitre": "Lina",
+  "debut": 48.436,
+  "fin": 52.425
+ },
+ {
+  "i": 17,
+  "texte": "Le couvercle est en orbite. Certains soirs, on le voit passer.",
+  "chapitre": "Lina",
+  "debut": 52.585,
+  "fin": 55.536
+ },
+ {
+  "i": 18,
+  "texte": "Lina devient ta manageuse. Vingt pour cent. De tout.",
+  "chapitre": "Lina",
+  "debut": 55.696,
+  "fin": 58.576
+ },
+ {
+  "i": 19,
+  "texte": "Lundi, tu descends le piano de madame Pichon. Par le balcon. Avec madame Pichon.",
+  "chapitre": "La Crevette [carte de visite : LA CREVETTE — DÉMÉNAGEMENTS, BOCAUX, URGENCES]",
+  "debut": 58.736,
+  "fin": 63.296
+ },
+ {
+  "i": 20,
+  "texte": "Mercredi, tu ouvres un coffre-fort comme une boîte de thon.",
+  "chapitre": "La Crevette [carte de visite : LA CREVETTE — DÉMÉNAGEMENTS, BOCAUX, URGENCES]",
+  "debut": 63.456,
+  "fin": 65.856
+ },
+ {
+  "i": 21,
+  "texte": "Jeudi, à la fête foraine, tu tapes du bout des doigts. La cloche s'en va. Avec le stand.",
+  "chapitre": "La Crevette [carte de visite : LA CREVETTE — DÉMÉNAGEMENTS, BOCAUX, URGENCES]",
+  "debut": 66.016,
+  "fin": 70.679
+ },
+ {
+  "i": 22,
+  "texte": "Vendredi, tu retournes le vieux pont du maire. Le dessous était plus propre.",
+  "chapitre": "La Crevette [carte de visite : LA CREVETTE — DÉMÉNAGEMENTS, BOCAUX, URGENCES]",
+  "debut": 70.839,
+  "fin": 74.359
+ },
+ {
+  "i": 23,
+  "texte": "Et Enzo veut ton secret. Il entre dans ta chambre. Il fait un pas.",
+  "chapitre": "Enzo (chute)",
+  "debut": 74.519,
+  "fin": 78.599
+ },
+ {
+  "i": 24,
+  "texte": "Un seul.",
+  "chapitre": "Enzo (chute)",
+  "debut": 78.759,
+  "fin": 79.239
+ },
+ {
+  "i": 25,
+  "texte": "Enzo découvre ta moquette. Avec toute sa figure.",
+  "chapitre": "Enzo (chute)",
+  "debut": 79.399,
+  "fin": 81.949
+ },
+ {
+  "i": 26,
+  "texte": "Lina passe la tête. Ça, c'était l'essai gratuit. L'abonnement, c'est trente euros par mois.",
+  "chapitre": "Enzo (chute)",
+  "debut": 82.109,
+  "fin": 86.909
+ },
+ {
+  "i": 27,
+  "texte": "Et toi, tu la mettrais sur combien, la molette de ta chambre ?",
+  "chapitre": "Enzo (chute)",
+  "debut": 87.069,
+  "fin": 89.949
+ }
+]

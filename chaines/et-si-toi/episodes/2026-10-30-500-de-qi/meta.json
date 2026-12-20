@@ -1,0 +1,29 @@
+{
+  "titre": "Et si tu avais 500 de QI ?",
+  "texte_tiktok": "Et si tu avais 500 de QI ? Contrôle de maths fini en 4 secondes… mais plus personne ne te comprend, et l'ennui te ronge 🧠 Tu échangerais ton QI contre un vrai fou rire ?\n\n#etsitoi #etsi #superpouvoir #qi #stickman #animation #pourtoi",
+  "voix": "voix commune Max (Qwen3-TTS) ; répliques : fr-FR-DeniseNeural (la prof), fr-FR-RemyMultilingualNeural (Léo), fr-FR-EloiseNeural (la petite sœur)",
+  "duree_s": 66.3,
+  "couverture": {
+    "image_s": 2.3,
+    "texte": "500 DE QI, 0 AMI"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode)",
+    "attribution": null
+  },
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6af9d13ee5a113497af7651e",
+    "prevue": "2026-11-15T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-10-30-500-de-qi",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794756924/tiktok/et-si-toi/2026-10-30-500-de-qi.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-15T18:03:08.640Z",
+    "lien": "https://tiktok.com/@etsitoivideo/video/7708459719303728417"
+  },
+  "pret_a_publier": true
+}

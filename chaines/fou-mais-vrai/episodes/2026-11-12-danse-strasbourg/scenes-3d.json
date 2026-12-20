@@ -1,0 +1,181 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "musiciens",
+  "line": 0,
+  "word": "musiciens"
+ },
+ {
+  "id": "malades",
+  "line": 1
+ },
+ {
+  "id": "arreter",
+  "line": 1,
+  "word": "s'arr"
+ },
+ {
+  "id": "juillet",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "troffea",
+  "line": 2,
+  "word": "frau"
+ },
+ {
+  "id": "seule",
+  "line": 2,
+  "word": "seule"
+ },
+ {
+  "id": "mari",
+  "line": 3
+ },
+ {
+  "id": "jours",
+  "line": 3,
+  "word": "elle",
+  "transition": "whip"
+ },
+ {
+  "id": "trente",
+  "line": 4,
+  "transition": "fade"
+ },
+ {
+  "id": "avec",
+  "line": 4,
+  "word": "danser"
+ },
+ {
+  "id": "conseil",
+  "line": 5,
+  "transition": "fade"
+ },
+ {
+  "id": "medecins",
+  "line": 5,
+  "word": "appelle"
+ },
+ {
+  "id": "diagnostic",
+  "line": 6
+ },
+ {
+  "id": "chaud",
+  "line": 6,
+  "word": "trop",
+  "transition": "whip"
+ },
+ {
+  "id": "remede",
+  "line": 7,
+  "transition": "fade"
+ },
+ {
+  "id": "nuit",
+  "line": 7,
+  "word": "jour",
+  "transition": "fade"
+ },
+ {
+  "id": "salles",
+  "line": 8,
+  "transition": "fade"
+ },
+ {
+  "id": "estrade",
+  "line": 8,
+  "word": "monte",
+  "transition": "fade"
+ },
+ {
+  "id": "paie",
+  "line": 8,
+  "word": "et"
+ },
+ {
+  "id": "costauds",
+  "line": 9
+ },
+ {
+  "id": "ecroulent",
+  "line": 9,
+  "word": "tenir"
+ },
+ {
+  "id": "enfait",
+  "line": 10,
+  "transition": "fade"
+ },
+ {
+  "id": "fourire",
+  "line": 11,
+  "transition": "whip"
+ },
+ {
+  "id": "chronique",
+  "line": 12,
+  "transition": "fade"
+ },
+ {
+  "id": "demitour",
+  "line": 13,
+  "transition": "fade"
+ },
+ {
+  "id": "interdites",
+  "line": 13,
+  "word": "musique",
+  "transition": "fade"
+ },
+ {
+  "id": "bonne",
+  "line": 14,
+  "transition": "fade"
+ },
+ {
+  "id": "mauvaise",
+  "line": 15
+ },
+ {
+  "id": "cordes",
+  "line": 15,
+  "word": "seulement"
+ },
+ {
+  "id": "saverne",
+  "line": 16,
+  "transition": "fade"
+ },
+ {
+  "id": "croix",
+  "line": 17
+ },
+ {
+  "id": "souliers",
+  "line": 17,
+  "word": "et"
+ },
+ {
+  "id": "fin",
+  "line": 18,
+  "transition": "fade"
+ },
+ {
+  "id": "paracelse",
+  "line": 19,
+  "transition": "fade"
+ },
+ {
+  "id": "enerver",
+  "line": 19,
+  "word": "écrira",
+  "transition": "fade"
+ }
+]

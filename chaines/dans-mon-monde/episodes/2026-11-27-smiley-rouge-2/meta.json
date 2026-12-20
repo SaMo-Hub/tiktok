@@ -1,0 +1,28 @@
+{
+  "titre": "Dans mon monde, le tueur au smiley rouge travaille peut-être avec nous (partie 2)",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 59.6
+  },
+  "musique": {
+    "fichier": "TEMPOREX « Numbers » (essais/style-roblox/musique-gta/, même musique que les autres vidéos Roblox), posée par outils/musique_coupee.py",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/episodes/c05-smiley-rouge-2",
+  "texte_tiktok": "Dans mon monde, le tueur au smiley rouge a peut-être un complice parmi nous 🔴 Partie 2. Qui est derrière moi sur la photo ? 👀 #roblox #robloxstory #dansmonmonde #enquete #thriller",
+  "statut": "publiée",
+  "blocage": "attente de la validation de Sacha",
+  "publication": {
+    "buffer_post": "6b0950d91fd46e62e7305e59",
+    "prevue": "2026-11-27T17:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-mon-monde/2026-11-27-smiley-rouge-2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795772628/tiktok/dans-mon-monde/2026-11-27-smiley-rouge-2.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-27T16:32:49.282Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7712889700180118817"
+  }
+}

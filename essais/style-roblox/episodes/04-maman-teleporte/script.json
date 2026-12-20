@@ -1,0 +1,111 @@
+{
+ "titre": "Dans cette ville, si ta mère crie ton prénom, tu te téléportes à côté d'elle",
+ "affichage": {
+  "quarante": "40",
+  "vingt": "20"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, si ta mère crie ton prénom, tu te téléportes à côté d'elle."
+  ],
+  [
+   "narr",
+   "Où que tu sois."
+  ],
+  [
+   "narr",
+   "Aux toilettes ? Téléporté."
+  ],
+  [
+   "narr",
+   "En plein match ? Téléporté."
+  ],
+  [
+   "narr",
+   "Le petit Kylian a été téléporté quarante fois samedi. Pour mettre la table."
+  ],
+  [
+   "narr",
+   "Le record, c'est madame Martin. Elle a téléporté son fils depuis le Japon. Pour un gratin."
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Et ma mère a une technique."
+  ],
+  [
+   "narr",
+   "Elle commence tout doucement."
+  ],
+  [
+   "mere",
+   "Léo…"
+  ],
+  [
+   "narr",
+   "Rien. Puis :"
+  ],
+  [
+   "mere",
+   "LÉO !"
+  ],
+  [
+   "narr",
+   "Pouf.",
+   0.3
+  ],
+  [
+   "narr",
+   "Mercredi, j'avais mon premier rendez-vous. Avec Inès."
+  ],
+  [
+   "narr",
+   "J'avais mis mon plus beau tee-shirt. J'avais même coupé mon téléphone."
+  ],
+  [
+   "narr",
+   "J'avais dit à ma mère que j'allais à la bibliothèque."
+  ],
+  [
+   "narr",
+   "Inès est arrivée. Elle a souri. Elle s'est penchée vers moi…"
+  ],
+  [
+   "mere",
+   "LÉÉÉO !"
+  ],
+  [
+   "narr",
+   "Pouf. J'étais dans ma chambre. Face à ma mère. Et à la poubelle."
+  ],
+  [
+   "mere",
+   "Descends la poubelle."
+  ],
+  [
+   "narr",
+   "En chaussettes. Devant tout le quartier."
+  ],
+  [
+   "narr",
+   "J'ai couru vingt minutes pour revenir."
+  ],
+  [
+   "narr",
+   "Inès n'était plus là. Sur sa chaise, il restait juste son milkshake."
+  ],
+  [
+   "narr",
+   "Sa mère à elle aussi avait crié.",
+   0.4
+  ],
+  [
+   "narr",
+   "Dans cette ville, aucun rendez-vous ne dépasse l'heure du dîner."
+  ],
+  [
+   "narr",
+   "Ta mère, elle t'aurait téléporté combien de fois aujourd'hui ?"
+  ]
+ ]
+}

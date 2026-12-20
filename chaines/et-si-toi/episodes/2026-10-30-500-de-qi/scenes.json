@@ -1,0 +1,199 @@
+{
+  "slug": "2026-10-30-500-de-qi",
+  "title": "Et si tu avais 500 de QI ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Ton contrôle de maths ? Fini en quatre secondes.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02",
+      "shot": "courbe",
+      "text": "Les génies ont cent quarante de Q.I.",
+      "pause": 0.15
+    },
+    {
+      "id": "s02b",
+      "shot": "courbe",
+      "text": "Toi, cinq cents.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "promesse",
+      "text": "Tu comprends tout. Sauf pourquoi plus personne ne veut te parler.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "rubik",
+      "text": "Un Rubik's Cube ? Une seconde. Les yeux fermés.",
+      "pause": 0.4
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Équation numéro un : toi plus l'école.",
+      "pause": 0.45
+    },
+    {
+      "id": "s05",
+      "shot": "prof",
+      "text": "Ta prof est persuadée que tu as triché.",
+      "pause": 0.15
+    },
+    {
+      "id": "r1",
+      "shot": "prof",
+      "text": "Tu as copié sur qui ?",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+4%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s06",
+      "shot": "methode",
+      "text": "Tu lui expliques ta méthode. Elle ne comprend pas un seul mot.",
+      "pause": 0.15
+    },
+    {
+      "id": "s06b",
+      "shot": "methode",
+      "text": "Elle te met zéro.",
+      "pause": 0.4
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Équation numéro deux : toi plus tes potes.",
+      "pause": 0.45
+    },
+    {
+      "id": "s07",
+      "shot": "blague",
+      "text": "Léo te raconte une blague. Tu connais la chute avant la fin.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "trounoir",
+      "text": "Toi, tu leur parles de trous noirs. Ils hochent la tête… poliment.",
+      "pause": 0.15
+    },
+    {
+      "id": "r2",
+      "shot": "trounoir",
+      "text": "Euh… on va manger ?",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-RemyMultilingualNeural",
+        "rate": "+4%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s09",
+      "shot": "groupe",
+      "text": "Un par un, ils arrêtent de t'appeler. Même Léo.",
+      "pause": 0.45
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Équation numéro trois : toi plus l'ennui.",
+      "pause": 0.45
+    },
+    {
+      "id": "s10",
+      "shot": "film",
+      "text": "Un film ? Tu devines la fin au générique du début.",
+      "pause": 0.2
+    },
+    {
+      "id": "s11",
+      "shot": "jeu",
+      "text": "Un jeu vidéo ? Fini en une soirée.",
+      "pause": 0.25
+    },
+    {
+      "id": "s12",
+      "shot": "ennui",
+      "text": "Plus rien ne te surprend. Plus rien ne te fait rire.",
+      "pause": 0.15
+    },
+    {
+      "id": "s12b",
+      "shot": "ennui",
+      "text": "Ton cerveau tourne à fond… dans le vide.",
+      "pause": 0.4
+    },
+    {
+      "id": "s13",
+      "shot": "soeur",
+      "text": "Un soir, ta petite sœur de cinq ans débarque.",
+      "pause": 0.15
+    },
+    {
+      "id": "r3",
+      "shot": "soeur",
+      "text": "Pourquoi la vache, elle met des chaussettes ?",
+      "pause": 0.2,
+      "voice": {
+        "name": "fr-FR-EloiseNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s14",
+      "shot": "calcul",
+      "text": "Tu calcules. Mille réponses possibles.",
+      "pause": 0.2
+    },
+    {
+      "id": "r4",
+      "shot": "banane",
+      "text": "Parce que banane !",
+      "pause": 0.25,
+      "voice": {
+        "name": "fr-FR-EloiseNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "s15",
+      "shot": "plante",
+      "text": "Aucune logique. Ton cerveau plante.",
+      "pause": 0.3
+    },
+    {
+      "id": "s16",
+      "shot": "rire",
+      "text": "Et pour la première fois depuis des mois… tu éclates de rire.",
+      "pause": 0.2
+    },
+    {
+      "id": "s17",
+      "shot": "rire",
+      "text": "Cinq cents de Q.I. Battu par une blague de cinq ans.",
+      "pause": 0.35
+    },
+    {
+      "id": "s18",
+      "shot": "fin",
+      "text": "Et demain matin, il y a contrôle de maths.",
+      "pause": 0.3
+    }
+  ]
+}

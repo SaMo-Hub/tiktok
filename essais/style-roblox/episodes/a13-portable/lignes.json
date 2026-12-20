@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, tout le monde a un portable depuis le CP. Sauf moi.",
+  "debut": 0.25,
+  "fin": 2.979
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "À la maternité, on donne le code du wifi avant le prénom.",
+  "debut": 3.359,
+  "fin": 5.47
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "À la cantine, on commande sa purée sur une appli.",
+  "debut": 5.95,
+  "fin": 7.708
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le maire fait ses discours en story. Vingt secondes, pas plus.",
+  "debut": 8.188,
+  "fin": 10.844
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Papi a un téléphone pliable. Il l'a plié en quatre. Il ne sait pas le déplier.",
+  "debut": 11.324,
+  "fin": 14.678
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Même le chien a une montre connectée. Elle compte ses siestes.",
+  "debut": 15.258,
+  "fin": 17.675
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Douze ans. Zéro portable.",
+  "debut": 18.255,
+  "fin": 20.755
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Maman a dit : au collège. J'y suis depuis deux ans.",
+  "debut": 21.135,
+  "fin": 23.337
+ },
+ {
+  "ligne": 8,
+  "qui": "mere",
+  "texte": "Quand tu seras grand.",
+  "debut": 23.617,
+  "fin": 24.562
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Alors papi m'a donné son vieux téléphone. De mille neuf cent quatre-vingt-dix-neuf.",
+  "debut": 25.142,
+  "fin": 28.014
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Bip bip. Un Nokia. Une antenne. Un seul jeu : le serpent.",
+  "debut": 28.494,
+  "fin": 31.914
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Au collège, on m'appelait le dinosaure.",
+  "debut": 32.494,
+  "fin": 33.873
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Personne ne pouvait m'ajouter. Il n'y avait rien à ajouter.",
+  "debut": 34.353,
+  "fin": 36.516
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Pour écrire « salut », il faut appuyer onze fois.",
+  "debut": 36.996,
+  "fin": 39.065
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Et puis mardi, grande panne. Plus de réseau. Dans toute la ville.",
+  "debut": 39.745,
+  "fin": 42.746
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Plus d'appli. Plus de wifi. Plus de purée.",
+  "debut": 43.226,
+  "fin": 45.474
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Le maire a fait un discours en vrai. Personne ne l'a reconnu.",
+  "debut": 45.954,
+  "fin": 48.22
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Il a dû montrer sa carte d'identité.",
+  "debut": 48.8,
+  "fin": 50.093
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Un seul téléphone marchait encore. Le mien.",
+  "debut": 50.673,
+  "fin": 52.574
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Bip bip. Il capte même dans la cave.",
+  "debut": 53.054,
+  "fin": 54.799
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Toute la ville a fait la queue devant ma chambre. Pour appeler sa mère.",
+  "debut": 55.379,
+  "fin": 57.684
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "J'ai fait payer cinquante centimes la minute.",
+  "debut": 58.164,
+  "fin": 59.536
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Bip bip. Le serpent a battu son record.",
+  "debut": 60.016,
+  "fin": 61.855
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Maintenant, tout le monde veut un Nokia.",
+  "debut": 62.435,
+  "fin": 63.764
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Sauf moi. Je me suis payé un smartphone.",
+  "debut": 64.244,
+  "fin": 66.02
+ }
+]

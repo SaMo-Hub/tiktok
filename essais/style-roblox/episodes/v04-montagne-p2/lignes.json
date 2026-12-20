@@ -1,0 +1,163 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "On a ouvert la bouche en même temps.",
+  "debut": 0.25,
+  "fin": 1.4
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Le maire a dit : « Une infinité… » Moi : « Un seul… » Pile au même moment.",
+  "debut": 1.78,
+  "fin": 5.408
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "La boîte a clignoté. Et une phrase est apparue.",
+  "debut": 5.788,
+  "fin": 7.886
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "« Ce vœu a déjà été fait. »",
+  "debut": 8.266,
+  "fin": 9.352
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Pas le sien. Le mien.",
+  "debut": 9.832,
+  "fin": 10.749
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le maire a secoué la boîte. Il a crié « une infinité ! » trois fois. Trois fois, elle a répondu : « Déjà fait. »",
+  "debut": 11.129,
+  "fin": 15.987
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Sur la première ligne, celle qui était grattée, les lettres sont revenues. Une par une.",
+  "debut": 16.367,
+  "fin": 19.489
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "« Que chacun reçoive un seul cadeau. Celui dont il a vraiment besoin. »",
+  "debut": 19.869,
+  "fin": 22.69
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Mon vœu. Mot pour mot. Cent ans avant moi.",
+  "debut": 23.07,
+  "fin": 25.166
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le maire est devenu tout blanc. Il a touché la petite étoile.",
+  "debut": 25.546,
+  "fin": 27.699
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Il a dit : « C'est ma grand-mère. Estelle. Elle signait toujours avec une étoile. »",
+  "debut": 28.079,
+  "fin": 31.317
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Papi a enlevé son bonnet. Il a dit : « J'avais huit ans. Une vieille dame m'a montré ce passage. Elle m'a dit qu'un jour, quelqu'un referait le bon vœu. »",
+  "debut": 31.697,
+  "fin": 37.5
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Les gagnants d'après avaient effacé son vœu. Pour demander plus. Toujours plus.",
+  "debut": 37.88,
+  "fin": 41.087
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Alors la boîte s'est ouverte. Et la montagne s'est envolée.",
+  "debut": 41.467,
+  "fin": 43.616
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Des milliers de paquets au-dessus des toits. Comme des oiseaux. Un seul par maison.",
+  "debut": 43.996,
+  "fin": 47.037
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Les quarante-sept planchas de maman sont parties avec.",
+  "debut": 47.417,
+  "fin": 49.076
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Maman a reçu une journée. Une journée entière, sans rien à faire. Elle a pleuré. Puis elle a dormi.",
+  "debut": 49.456,
+  "fin": 54.114
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Et la rue de la boulangerie est réapparue. Avec le boulanger dedans. Il n'avait pas remarqué.",
+  "debut": 54.494,
+  "fin": 58.264
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Les douze pelleteuses du maire ont eu un cadeau, elles aussi. Un garage. Fermé à clé.",
+  "debut": 58.644,
+  "fin": 61.703
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Le maire a reçu une vieille lettre, avec une étoile. Il l'a lue tout seul, sur un banc. Il n'a jamais dit ce qu'il y avait dedans.",
+  "debut": 62.083,
+  "fin": 66.821
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Moi, j'ai reçu un tout petit paquet.",
+  "debut": 67.301,
+  "fin": 68.694
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Dedans, il y avait un caillou.",
+  "debut": 69.074,
+  "fin": 70.0
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Kevin a un frère.",
+  "debut": 70.48,
+  "fin": 71.156
+ }
+]

@@ -1,0 +1,38 @@
+{
+  "titre": "Pourquoi celui qui dégaine en second gagne",
+  "legende": "Pourquoi, dans les westerns, celui qui dégaine en premier meurt ? 🤠 Niels Bohr, prix Nobel de physique, avait une théorie… et des pistolets jouets. En 2010, une étude de l'université de Birmingham l'a testée : le geste qui réagit est 10 % plus rapide, mais il part trop tard. Et toi, tu tires en premier ou tu attends l'autre ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#science",
+    "#western",
+    "#cerveau",
+    "#reflexes",
+    "#histoirevraie"
+  ],
+  "duree_s": 63.4,
+  "couverture": {
+    "image_s": 2.1,
+    "texte": "LE PREMIER QUI TIRE PERD ?"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : Welchman et al., « The quick and the dead: when reaction beats intention », Proceedings of the Royal Society B, 2010 (geste réactif ~10 % plus rapide, 21 ms, mais ~200 ms pour réagir) ; communiqué de l'université de Birmingham (3 février 2010) ; récit de George Gamow sur les duels aux pistolets jouets de Niels Bohr. Personnages, cinéma et rue de western : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6aeb18bae68789015973e189",
+    "prevue": "2026-11-05T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-04-duel-bohr",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793792179/tiktok/fou-mais-vrai/2026-11-04-duel-bohr.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-05T06:32:06.077Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7704571053325946145"
+  }
+}

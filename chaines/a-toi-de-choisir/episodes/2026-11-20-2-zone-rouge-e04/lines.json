@@ -1,0 +1,146 @@
+[
+ {
+  "text": "Clic. Une clé tourne. Et toi, tu es caché dans son placard.",
+  "start": 0.06,
+  "end": 3.952,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Celui que tu viens de vider. Avec Biscotte sur les genoux.",
+  "start": 4.253,
+  "end": 6.891,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Le voisin entre. Il accroche ses clés. Il enlève ses baskets.",
+  "start": 7.178,
+  "end": 10.636,
+  "bloc": "la routine"
+ },
+ {
+  "text": "Il refait exactement sa routine de vivant.",
+  "start": 10.913,
+  "end": 13.073,
+  "bloc": "la routine"
+ },
+ {
+  "text": "Il ouvre le frigo. Il boit le lait à la bouteille.",
+  "start": 13.354,
+  "end": 15.603,
+  "bloc": "la routine"
+ },
+ {
+  "text": "Et là, Biscotte se faufile hors du placard.",
+  "start": 15.888,
+  "end": 18.143,
+  "bloc": "Biscotte"
+ },
+ {
+  "text": "Il trottine vers lui. Le voisin se penche…",
+  "start": 18.408,
+  "end": 20.597,
+  "bloc": "Biscotte"
+ },
+ {
+  "text": "Et lui gratte la tête. Par habitude.",
+  "start": 20.925,
+  "end": 23.181,
+  "bloc": "Biscotte"
+ },
+ {
+  "text": "Toi, impossible d'appeler. Il entendrait tout.",
+  "start": 23.471,
+  "end": 26.115,
+  "bloc": "1 · le 114"
+ },
+ {
+  "text": "Mais en France, en danger, quand on ne peut pas parler, on écrit au 114. Par SMS.",
+  "start": 26.448,
+  "end": 31.665,
+  "bloc": "1 · le 114"
+ },
+ {
+  "text": "C'est gratuit, jour et nuit. Au départ, c'est le numéro des personnes sourdes et malentendantes.",
+  "start": 32.055,
+  "end": 37.048,
+  "bloc": "1 · le 114"
+ },
+ {
+  "text": "Tu tapes : zombie, troisième étage, placard.",
+  "start": 37.268,
+  "end": 40.717,
+  "bloc": "le SMS"
+ },
+ {
+  "text": "Réponse : restez caché. Aucun bruit.",
+  "start": 41.058,
+  "end": 43.853,
+  "bloc": "le SMS"
+ },
+ {
+  "text": "Le voisin revient. Il s'assoit par terre.",
+  "start": 44.164,
+  "end": 46.299,
+  "bloc": "les étirements"
+ },
+ {
+  "text": "Dos contre ton placard. Il fait ses étirements.",
+  "start": 46.619,
+  "end": 49.024,
+  "bloc": "les étirements"
+ },
+ {
+  "text": "Tu entends son souffle, à dix centimètres.",
+  "start": 49.265,
+  "end": 51.692,
+  "bloc": "les étirements"
+ },
+ {
+  "text": "Ton écran s'allume. Tu le caches sous ta main.",
+  "start": 51.935,
+  "end": 54.226,
+  "bloc": "Morel"
+ },
+ {
+  "text": "Madame Morel : j'ai chaud. Tu es où ? Je descends.",
+  "start": 54.531,
+  "end": 57.883,
+  "bloc": "Morel"
+ },
+ {
+  "text": "J'ai chaud. Comme l'avait dit la radio.",
+  "start": 58.179,
+  "end": 59.887,
+  "bloc": "Morel"
+ },
+ {
+  "text": "En haut, la porte du quatrième s'ouvre. Le voisin lève le nez.",
+  "start": 60.263,
+  "end": 63.652,
+  "bloc": "Morel"
+ },
+ {
+  "text": "Elle descend. Droit sur lui.",
+  "start": 63.953,
+  "end": 65.466,
+  "bloc": "vote"
+ },
+ {
+  "text": "Prévenir, c'est lui répondre. Mais ton écran brille, dans le noir, à dix centimètres de lui.",
+  "start": 65.787,
+  "end": 70.882,
+  "bloc": "vote"
+ },
+ {
+  "text": "Silence, c'est la laisser descendre. Il ira vers elle… et toi, tu files.",
+  "start": 71.324,
+  "end": 75.591,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode cinq.",
+  "start": 75.911,
+  "end": 79.357,
+  "bloc": "vote"
+ }
+]

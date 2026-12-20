@@ -1,0 +1,36 @@
+{
+  "titre": "Et si tes réflexes étaient 10 fois plus rapides ?",
+  "legende": "Tu rattrapes tout au vol… mais une conversation de 5 minutes en dure 50 pour toi ⚡🐌 Tu le prendrais, ce pouvoir ?\n\nMusique : « Investigations » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "hashtags": [
+    "#etsitoi",
+    "#etsi",
+    "#superpouvoir",
+    "#reflexes",
+    "#stickman",
+    "#animation",
+    "#pourtoi"
+  ],
+  "voix": "edge-tts fr-FR-HenriNeural +5 % (narration), Denise à -45 % (collègue au ralenti)",
+  "duree_s": 73.9,
+  "couverture": {
+    "image_s": 7.9,
+    "texte": "Réflexes ×10"
+  },
+  "etiquette_ia": false,
+  "musique": "Investigations — Kevin MacLeod (incompetech.com), CC BY 4.0 : crédit obligatoire dans la légende",
+  "texte_tiktok": "Tu rattrapes tout au vol… mais une conversation de 5 minutes en dure 50 pour toi ⚡🐌 Tu le prendrais, ce pouvoir ?\n\n#etsitoi #etsi #superpouvoir #reflexes #stickman #animation #pourtoi\n\nMusique : « Investigations » Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "statut": "publiée",
+  "publication": {
+    "buffer_post": "6ae21e582a4b4a8228c02109",
+    "prevue": "2026-10-31T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/et-si-toi/2026-10-28-reflexes-10-fois-plus-rapides",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1793203797/tiktok/et-si-toi/2026-10-28-reflexes-10-fois-plus-rapides.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-10-31T09:03:44.001Z",
+    "lien": "https://www.tiktok.com/@etsitoivideo/video/7702754619016957216?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  "pret_a_publier": true
+}

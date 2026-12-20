@@ -1,0 +1,23 @@
+{
+  "titre": "Le cadeau vide — partie 3 : Minuit",
+  "serie": "Le cadeau vide",
+  "source": "essais/style-roblox/out/t4/cv3/cadeau-vide-p3-v4.mp4",
+  "pret_a_publier": true,
+  "note": "Avancé le 20/12/2026 à la demande de Sacha : programmé dans Buffer le mar. 22/12 à 14 h (mode rappel), via la Régie. Le nom du dossier garde l'ancienne date.",
+  "publier_avant": "2026-12-25",
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 0.5
+  },
+  "texte_tiktok": "Qui pose vraiment les cadeaux de Noël… Partie 3 (fin) 🎁\nJoyeux Noël 🎄 Quel cadeau tu aurais mis dans la boîte ? 👇\n#anime #animation #roblox #noel #pouvoirs #histoire #fyp #pourtoi",
+  "statut": "programmée",
+  "publication": {
+    "buffer_post": "6b272d13425e7504c47145b6",
+    "prevue": "2026-12-22T14:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-24-cadeau-vide-p3",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797729551/tiktok/anime-cube/2026-12-24-cadeau-vide-p3.mp4"
+    },
+    "statut": "programmée"
+  }
+}

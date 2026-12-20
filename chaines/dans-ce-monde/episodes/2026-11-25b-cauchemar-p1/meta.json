@@ -1,0 +1,27 @@
+{
+  "titre": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière. (partie 1)",
+  "texte_tiktok": "Dans ce monde, les cauchemars n'entrent que dans les chambres sans lumière… Et cette nuit-là, toute la ville est tombée en panne 😨 Un cauchemar grand comme l'armoire s'est glissé sous la porte. Ma petite sœur n'a pas crié. Elle m'a tendu un livre.\n\nTu lui aurais raconté quelle histoire, toi ? 👇\n\n#roblox #robloxstory #danscemonde #histoire #partie1",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "couverture": {
+    "image_s": 61.6
+  },
+  "musique": {
+    "fichier": "TEMPOREX - Numbers (musique de l'épisode GTA, morceau tiers fourni par Sacha)",
+    "attribution": null
+  },
+  "source": "essais/style-roblox/src/t3/CauchemarP1.tsx (Three.js, style cubique fait maison, module Cauchemar.tsx), voix episodes/b08b-cauchemar-p1, 25/11/2026",
+  "publication": {
+    "buffer_post": "6b0635fca8becebb774d096f",
+    "prevue": "2026-11-25T12:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/dans-ce-monde/2026-11-25b-cauchemar-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1795569144/tiktok/dans-ce-monde/2026-11-25b-cauchemar-p1.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-25T11:03:41.117Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7712062693133307175"
+  },
+  "statut": "publiée"
+}

@@ -1,0 +1,605 @@
+<title>Directions pixel art</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Pixelify+Sans:wght@400;600&family=Press+Start+2P&family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
+<style>
+/* Layout : barre de lecture commune, puis 4 cartes « écran 9:16 + fiche », puis tableau des axes à mixer.
+   Thème sombre unique, choisi pour que les palettes pixel ressortent comme sur un écran. */
+:root {
+  --bg: #131218;
+  --surface: #1c1a23;
+  --line: #2e2b38;
+  --fg: #eeeaf3;
+  --muted: #a59fb2;
+  --accent: #ffcd75;
+  --good: #8fd99a;
+  --warn: #f2a07b;
+  --f-display: "Pixelify Sans", ui-monospace, monospace;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--f-body); }
+.wrap {
+  max-width: 1240px; margin: 0 auto; display: grid; gap: 28px;
+  padding-block: 32px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+header { display: grid; gap: 10px; max-width: 70ch; }
+h1 { font: 600 34px/1.1 var(--f-display); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h2 { font: 600 22px/1.2 var(--f-display); margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.lede { color: var(--muted); }
+.lede b { color: var(--fg); font-weight: 500; }
+
+.controls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px;
+  padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+button {
+  font: 500 14px var(--f-body); color: var(--bg); background: var(--accent);
+  border: 0; border-radius: 4px; padding: 0 16px; min-height: 40px; min-width: 96px; cursor: pointer;
+}
+button:active { transform: scale(.97); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.scrub { display: flex; align-items: center; gap: 10px; flex: 1 1 260px; min-width: 0; }
+.scrub label, .toggle { font: 13px var(--f-mono); color: var(--muted); }
+.scrub input { flex: 1; min-width: 0; accent-color: var(--accent); }
+#clock { font: 500 13px var(--f-mono); font-variant-numeric: tabular-nums; min-width: 5ch; text-align: right; }
+.toggle { display: flex; align-items: center; gap: 8px; cursor: pointer; min-height: 40px; }
+.toggle input { width: 18px; height: 18px; accent-color: var(--accent); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px; display: grid; gap: 14px; align-content: start; min-width: 0; }
+.card.reco { border-color: color-mix(in oklab, var(--accent) 55%, var(--line)); }
+.screen { position: relative; width: 270px; height: 480px; margin: 0 auto; background: #000; overflow: hidden; }
+.screen canvas { display: block; width: 270px; height: 480px; image-rendering: pixelated; }
+.ui > * { position: absolute; -webkit-font-smoothing: none; font-smooth: never; }
+.scan::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(to bottom, transparent 0 1px, rgba(0,0,0,.22) 1px 2px); }
+.safe { position: absolute; inset: 0; pointer-events: none; }
+.safe i { position: absolute; background: repeating-linear-gradient(135deg, rgba(255,90,90,.42) 0 4px, rgba(255,90,90,.12) 4px 8px); }
+.safe i:nth-child(1) { left: 0; right: 0; top: 0; height: 8%; }
+.safe i:nth-child(2) { left: 0; right: 0; bottom: 0; height: 15%; }
+.safe i:nth-child(3) { right: 0; width: 10%; top: 40%; bottom: 15%; }
+.safe span { position: absolute; left: 6px; bottom: 6px; font: 10px var(--f-mono); color: #fff; background: rgba(0,0,0,.55); padding: 1px 4px; }
+
+.head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.letter { font: 600 14px var(--f-mono); color: var(--muted); }
+.badge { font: 500 12px var(--f-mono); color: var(--bg); background: var(--accent); padding: 1px 6px; border-radius: 3px; white-space: nowrap; }
+.pitch { color: var(--fg); }
+.swatches { display: flex; flex-wrap: wrap; gap: 3px; }
+.swatches i { width: 16px; height: 16px; display: block; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; font-size: 14px; }
+dt { color: var(--muted); font: 13px var(--f-mono); padding-top: 1px; }
+dd { margin: 0; min-width: 0; }
+.pc { display: grid; gap: 6px; font-size: 14px; }
+.pc p { padding-left: 20px; position: relative; }
+.pc p::before { position: absolute; left: 0; top: 0; font: 600 14px var(--f-mono); }
+.pc .plus::before { content: "+"; color: var(--good); }
+.pc .minus::before { content: "−"; color: var(--warn); }
+
+section { display: grid; gap: 14px; }
+.reco-note { max-width: 70ch; }
+.reco-note b { color: var(--accent); font-weight: 600; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+thead th { font: 600 13px var(--f-mono); color: var(--muted); background: var(--surface); }
+tbody th { font: 500 13px var(--f-mono); color: var(--muted); white-space: nowrap; }
+tbody tr:last-child > * { border-bottom: 0; }
+.answer { color: var(--muted); max-width: 70ch; }
+.answer q { color: var(--fg); quotes: "« " " »"; }
+@media (prefers-reduced-motion: reduce) { button:active { transform: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Directions pixel art</h1>
+    <p class="lede">Quatre pistes pour la chaîne de fun facts, jouées sur le même fait et le même minutage. Toutes sont dessinées en <b>135 × 240 pixels</b> : le rendu final les agrandit ×8 en 1080 × 1920, sans flou.</p>
+  </header>
+
+  <div class="controls" role="group" aria-label="Lecture des quatre aperçus">
+    <button id="play" type="button" aria-pressed="true">Pause</button>
+    <div class="scrub">
+      <label for="scrub">Moment</label>
+      <input id="scrub" type="range" min="0" max="7" step="0.05" value="0">
+      <span id="clock">0,0 s</span>
+    </div>
+    <label class="toggle" for="zones"><input id="zones" type="checkbox"> Zones de l'interface TikTok</label>
+  </div>
+
+  <div class="grid">
+    <article class="card" data-dir="gb">
+      <div class="screen"><canvas width="135" height="240" aria-label="Aperçu animé de la direction Cartouche"></canvas><div class="ui"></div></div>
+      <div class="head"><h2>Cartouche</h2><span class="letter">A</span></div>
+      <p class="pitch">Quatre verts de Game Boy et une boîte de texte en bas. La nostalgie est immédiate et l'image reste lisible même en tout petit.</p>
+      <div class="swatches" data-pal="#0f380f #306230 #8bac0f #9bbc0f"></div>
+      <dl>
+        <dt>Palette</dt><dd>4 tons (Game Boy DMG)</dd>
+        <dt>Police</dt><dd>Silkscreen, capitales</dd>
+        <dt>Sous-titres</dt><dd>Boîte de texte, les mots s'ajoutent</dd>
+        <dt>Habillage</dt><dd>Étiquette « Fait n° 42 »</dd>
+      </dl>
+      <div class="pc">
+        <p class="plus">Identité reconnaissable au premier coup d'œil, sprites très rapides à produire.</p>
+        <p class="minus">Pas de couleur pour illustrer : ici, le sang bleu ne se voit pas.</p>
+      </div>
+    </article>
+
+    <article class="card reco" data-dir="rpg">
+      <div class="screen"><canvas width="135" height="240" aria-label="Aperçu animé de la direction Encyclo-RPG"></canvas><div class="ui"></div></div>
+      <div class="head"><h2>Encyclo-RPG</h2><span class="badge">Recommandée · B</span></div>
+      <p class="pitch">Un fond marin 16 bits et une boîte de dialogue de RPG qui s'écrit lettre par lettre. Chaque fait se « débloque » comme un objet de collection.</p>
+      <div class="swatches" data-pal="#1a1c2c #5d275d #b13e53 #ef7d57 #ffcd75 #a7f070 #38b764 #257179 #29366f #3b5dc9 #41a6f6 #73eff7 #f4f4f4 #94b0c2 #566c86 #333c57"></div>
+      <dl>
+        <dt>Palette</dt><dd>Sweetie 16 (16 couleurs)</dd>
+        <dt>Police</dt><dd>Pixelify Sans, casse normale</dd>
+        <dt>Sous-titres</dt><dd>Dialogue en machine à écrire, mots clés en jaune</dd>
+        <dt>Habillage</dt><dd>Onglet « Fait n° 42 », bannière « Fait débloqué ! »</dd>
+      </dl>
+      <div class="pc">
+        <p class="plus">La boîte de dialogue rend la lecture naturelle, et la collection numérotée donne un fil rouge à la série.</p>
+        <p class="minus">La machine à écrire doit devancer légèrement la voix, sinon le texte traîne.</p>
+      </div>
+    </article>
+
+    <article class="card" data-dir="arcade">
+      <div class="screen scan"><canvas width="135" height="240" aria-label="Aperçu animé de la direction Arcade"></canvas><div class="ui"></div></div>
+      <div class="head"><h2>Arcade</h2><span class="letter">C</span></div>
+      <p class="pitch">Sol néon, soleil rayé et affichage de borne d'arcade. Le score monte à chaque information.</p>
+      <div class="swatches" data-pal="#000000 #1d2b53 #7e2553 #008751 #ab5236 #5f574f #c2c3c7 #fff1e8 #ff004d #ffa300 #ffec27 #00e436 #29adff #83769c #ff77a8 #ffccaa"></div>
+      <dl>
+        <dt>Palette</dt><dd>PICO-8 (16 couleurs)</dd>
+        <dt>Police</dt><dd>Press Start 2P, capitales</dd>
+        <dt>Sous-titres</dt><dd>Centrés, mot prononcé en jaune</dd>
+        <dt>Habillage</dt><dd>Numéro du fait, score, « LEVEL UP ! »</dd>
+      </dl>
+      <div class="pc">
+        <p class="plus">Très énergique, contraste maximal sur fond noir.</p>
+        <p class="minus">Fatigant sur 60 s. Police large : 12 caractères par ligne au plus.</p>
+      </div>
+    </article>
+
+    <article class="card" data-dir="cozy">
+      <div class="screen"><canvas width="135" height="240" aria-label="Aperçu animé de la direction Aquarium"></canvas><div class="ui"></div></div>
+      <div class="head"><h2>Aquarium</h2><span class="letter">D</span></div>
+      <p class="pitch">64 couleurs douces, des reflets de lumière qui ondulent et des contours colorés plutôt que noirs. Le côté « cozy » des jeux indé.</p>
+      <div class="swatches" data-pal="#45293f #753c54 #cf657f #f68181 #fdcbb0 #fbb954 #e6904e #1ebc73 #91db69 #8fd3ff #4d9be6 #4d65b4 #484a77 #323353 #9babb2 #ffffff"></div>
+      <dl>
+        <dt>Palette</dt><dd>Resurrect 64 (extrait)</dd>
+        <dt>Police</dt><dd>VT323, casse normale, grand corps</dd>
+        <dt>Sous-titres</dt><dd>Contour prune, mot prononcé en orange</dd>
+        <dt>Habillage</dt><dd>Discret, petit « fait n° 42 »</dd>
+      </dl>
+      <div class="pc">
+        <p class="plus">Le plus beau en plein écran, calme et haut de gamme.</p>
+        <p class="minus">Le plus coûteux : chaque décor demande du détail (PixelLab ou dessin).</p>
+      </div>
+    </article>
+  </div>
+
+  <section>
+    <h2>Ma recommandation</h2>
+    <p class="reco-note"><b>B, Encyclo-RPG.</b> Pour expliquer un fait, la boîte de dialogue est un format que tout le monde sait lire. « Fait débloqué » transforme la chaîne en collection numérotée, ce qui donne une raison de s'abonner. Enfin, 16 couleurs suffisent pour montrer ce que dit le fait (ici, le sang bleu) sans rendre chaque décor long à produire. L'affichage de score de C peut s'y greffer pour donner plus d'énergie.</p>
+  </section>
+
+  <section>
+    <h2>Les axes à mixer</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Axe</th><th scope="col">A · Cartouche</th><th scope="col">B · Encyclo-RPG</th><th scope="col">C · Arcade</th><th scope="col">D · Aquarium</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Palette</th><td>4 verts</td><td>16 couleurs, chaudes et froides</td><td>16 couleurs, néon sur noir</td><td>64 couleurs pastel</td></tr>
+          <tr><th scope="row">Police</th><td>Silkscreen</td><td>Pixelify Sans</td><td>Press Start 2P</td><td>VT323</td></tr>
+          <tr><th scope="row">Sous-titres</th><td>Boîte en bas, mots ajoutés</td><td>Dialogue machine à écrire</td><td>Centrés, mot actif en jaune</td><td>Centrés, grand corps, contour</td></tr>
+          <tr><th scope="row">Habillage</th><td>Étiquette du fait</td><td>Onglet + « Fait débloqué ! »</td><td>Score + « LEVEL UP ! »</td><td>Presque rien</td></tr>
+          <tr><th scope="row">Contours</th><td>Vert le plus sombre</td><td>Bleu nuit</td><td>Blanc (effet néon)</td><td>Colorés, selon la teinte</td></tr>
+          <tr><th scope="row">Musique</th><td>Chiptune 4 voies</td><td>Thème d'exploration 16 bits</td><td>Synthwave chiptune</td><td>Lo-fi doux</td></tr>
+          <tr><th scope="row">Effort par décor</th><td>Faible</td><td>Moyen</td><td>Faible</td><td>Élevé</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="answer">Pour me répondre, une lettre suffit, ou un mélange, par exemple <q>B, avec la palette de D</q> ou <q>C, mais avec la boîte de dialogue de B</q>.</p>
+  </section>
+</div>
+
+<script>
+(() => {
+  const W = 135, H = 240, LOOP = 7, FPS = 12;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Couleurs : "#rrggbb" vers entier ABGR pour écrire directement dans l'ImageData.
+  const C = h => { const n = parseInt(h.slice(1), 16); return ((255 << 24) | ((n & 255) << 16) | (n & 0xff00) | ((n >> 16) & 255)) >>> 0; };
+  const pal = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, C(v)]));
+
+  class Buf {
+    constructor(ctx) { this.ctx = ctx; this.img = ctx.createImageData(W, H); this.d = new Uint32Array(this.img.data.buffer); }
+    fill(c) { this.d.fill(c); }
+    px(x, y, c) { x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= W || y >= H) return; this.d[y * W + x] = c; }
+    rect(x, y, w, h, c) { for (let j = y; j < y + h; j++) for (let i = x; i < x + w; i++) this.px(i, j, c); }
+    box(x, y, w, h, fill, border, inner) {
+      this.rect(x + 1, y + 1, w - 2, h - 2, fill);
+      for (let i = x + 1; i < x + w - 1; i++) { this.px(i, y, border); this.px(i, y + h - 1, border); }
+      for (let j = y + 1; j < y + h - 1; j++) { this.px(x, j, border); this.px(x + w - 1, j, border); }
+      if (inner != null) {
+        for (let i = x + 2; i < x + w - 2; i++) { this.px(i, y + 2, inner); this.px(i, y + h - 3, inner); }
+        for (let j = y + 2; j < y + h - 2; j++) { this.px(x + 2, j, inner); this.px(x + w - 3, j, inner); }
+      }
+    }
+    sprite(s, x, y, p) { for (let j = 0; j < s.h; j++) for (let i = 0; i < s.w; i++) { const v = s.g[j * s.w + i]; if (v) this.px(x + i, y + j, p[v]); } }
+    flush() { this.ctx.putImageData(this.img, 0, 0); }
+  }
+
+  // Sprites procéduraux. Index : 1 contour, 2 corps, 3 ombre, 4 reflet, 5 blanc de l'œil, 6 pupille, 7 remplissage, 8 reflet secondaire.
+  function mk(w, h, fn) {
+    const g = new Uint8Array(w * h);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) g[y * w + x] = fn(x, y) || 0;
+    const o = new Uint8Array(g);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      if (g[y * w + x]) continue;
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+        const X = x + dx, Y = y + dy;
+        if (X >= 0 && Y >= 0 && X < w && Y < h && g[Y * w + X] > 1) { o[y * w + x] = 1; break; }
+      }
+    }
+    return { w, h, g: o };
+  }
+
+  const octoCache = new Map();
+  function octo(step) {
+    const k = step % 16, blink = step % 40 >= 38 ? 1 : 0, key = k + "|" + blink;
+    if (octoCache.has(key)) return octoCache.get(key);
+    const ph = k * Math.PI * 2 / 16, cx = 20, cy = 13, rx = 12.5, ry = 11;
+    const s = mk(40, 40, (x, y) => {
+      const dx = (x - cx) / rx, dy = (y - cy) / ry, inH = dx * dx + dy * dy <= 1;
+      let inT = false, tSh = false;
+      if (y >= 20) for (let i = 0; i < 6; i++) {
+        const bx = 9 + i * 4.4, len = 34 + (i % 2) * 3;
+        if (y > len) continue;
+        const off = Math.sin(ph + y * 0.45 + i * 1.7) * (1 + (y - 20) / 14 * 2.2);
+        const wd = y < 26 ? 1.6 : y < 31 ? 1.1 : 0.6;
+        if (Math.abs(x - (bx + off)) <= wd) { inT = true; tSh = tSh || x > bx + off + 0.3; }
+      }
+      if (!inH && !inT) return 0;
+      if (inH) {
+        for (const ex of [15, 25]) {
+          const ey = 14;
+          if (Math.abs(x - ex) <= 1 && y >= ey - 1 && y <= ey + 2) {
+            if (blink) return y === ey + 1 ? 6 : 2;
+            return x === ex && (y === ey || y === ey + 1) ? 6 : 5;
+          }
+        }
+        if ((y === 19 && x >= 19 && x <= 21) || (y === 18 && (x === 18 || x === 22))) return 3;
+        if ((x - 14) ** 2 + (y - 6) ** 2 <= 3 || (x - 11) ** 2 + (y - 9) ** 2 <= 1) return 4;
+        if (dx * 0.55 + dy * 0.83 > 0.5) return 3;
+        return 2;
+      }
+      return tSh ? 3 : 2;
+    });
+    octoCache.set(key, s);
+    return s;
+  }
+
+  const HEART = mk(13, 12, (x, y) => {
+    const X = x - 1, Y = y - 1, nx = (X - 5) / 4.4, ny = (4.2 - Y) / 4.4 + 0.3;
+    const v = (nx * nx + ny * ny - 1) ** 3 - nx * nx * ny ** 3;
+    if (v > 0) return 0;
+    return X >= 2 && X <= 3 && Y >= 1 && Y <= 2 ? 8 : 7;
+  });
+  const DROP = mk(9, 12, (x, y) => {
+    const X = x - 1, Y = y - 1;
+    const inC = (X - 3) ** 2 + (Y - 6.5) ** 2 <= 10.5, inT = Y < 6.5 && Math.abs(X - 3) <= Y * 0.55;
+    if (!inC && !inT) return 0;
+    return X === 2 && (Y === 6 || Y === 7) ? 8 : 7;
+  });
+
+  // Décor commun.
+  function seaweed(b, ts, xs, c, sh, tip) {
+    xs.forEach((x0, i) => {
+      const h = 30 + (i * 7) % 14;
+      for (let j = 0; j < h; j++) {
+        const y = 185 - j, off = Math.round(Math.sin(ts * 2 + j * 0.25 + i) * j / 14);
+        b.px(x0 + off, y, j > h - 4 && tip != null ? tip : c);
+        b.px(x0 + off + 1, y, sh);
+        if (j % 6 === 3) b.px(x0 + off - 1, y, c);
+      }
+    });
+  }
+  const RING = [[-1,-2],[0,-2],[1,-2],[-2,-1],[2,-1],[-2,0],[2,0],[-2,1],[2,1],[-1,2],[0,2],[1,2]];
+  function bubbles(b, ts, c, hl, n = 6) {
+    for (let i = 0; i < n; i++) {
+      const x = (i * 41 + 7) % 118 + 4, sp = 14 + i * 3;
+      const y = 180 - ((ts * sp + i * 57) % 170);
+      if (i % 2) { for (const [dx, dy] of RING) b.px(x + dx, y + dy, c); if (hl != null) b.px(x - 1, y - 1, hl); }
+      else { for (const [dx, dy] of [[0,-1],[-1,0],[1,0],[0,1]]) b.px(x + dx, y + dy, c); }
+    }
+  }
+  const dith = (x, y) => (x + y) % 2 === 0;
+
+  // Sous-titres : chunks de 1 à 3 mots, minutage par mot (secondes).
+  const CHUNKS = [
+    { t0: 0.2, words: [["Savais-tu", 0.2], ["que…", 0.85]] },
+    { t0: 1.6, words: [["le", 1.6], ["poulpe", 1.8], ["a", 2.3]] },
+    { t0: 2.6, words: [["trois", 2.6], ["cœurs !", 3.0]] },
+    { t0: 4.4, words: [["et", 4.4], ["son", 4.6], ["sang", 4.85]] },
+    { t0: 5.5, words: [["est", 5.5], ["bleu.", 5.8]] },
+  ];
+  const KEY = new Set(["poulpe", "trois", "cœurs !", "bleu."]);
+  function chunkAt(t) { let c = null; for (const ch of CHUNKS) if (t >= ch.t0) c = ch; return c; }
+  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  function wordsHTML(t, mode) {
+    const ch = chunkAt(t); if (!ch) return "";
+    let cur = -1; ch.words.forEach(([, wt], i) => { if (t >= wt) cur = i; });
+    return ch.words.map(([w, wt], i) => {
+      if (mode === "progressive" && t < wt) return "";
+      return `<span class="${i === cur ? "on" : ""}">${esc(w)}</span>`;
+    }).join(" ");
+  }
+  function typed(t, cps) {
+    const ch = chunkAt(t); if (!ch) return { html: "", done: false };
+    const full = ch.words.map(w => w[0]).join(" ");
+    const n = Math.max(0, Math.floor((t - ch.t0) * cps));
+    const shown = full.slice(0, n);
+    const html = shown.split(" ").map(w => KEY.has(w) || [...KEY].some(k => k.startsWith(w) && w.length > 2 && shown.endsWith(w)) ? `<span class="on">${esc(w)}</span>` : esc(w)).join(" ");
+    return { html, done: n >= full.length };
+  }
+
+  // Éléments d'interface en texte réel, positionnés en pixels logiques (×2 à l'écran).
+  function el(root, css, cls) {
+    const e = document.createElement("div");
+    if (cls) e.className = cls;
+    Object.assign(e.style, css);
+    root.appendChild(e);
+    return e;
+  }
+  const HEART_T = [2.7, 3.05, 3.4];
+  const L = v => v * 2 + "px";
+
+  const DIRS = {
+    gb: (() => {
+      const G = ["#0f380f", "#306230", "#8bac0f", "#9bbc0f"].map(C);
+      const o = { 1: G[0], 2: G[1], 3: G[0], 4: G[2], 5: G[3], 6: G[0] };
+      const h = { 1: G[0], 7: G[1], 8: G[2] };
+      const d = { 1: G[0], 7: G[1], 8: G[2] };
+      let tag, cap, more;
+      return {
+        octo: o, heart: h, heartBlue: h, drop: d,
+        init(root) {
+          const font = { fontFamily: "Silkscreen, monospace", color: "#0f380f", textTransform: "uppercase", fontSize: "16px", lineHeight: "22px" };
+          tag = el(root, { ...font, left: L(9), top: L(22.5) }); tag.textContent = "Fait n° 42";
+          cap = el(root, { ...font, left: L(10), top: L(155), width: L(104) });
+          more = el(root, { ...font, left: L(110), top: L(185), fontSize: "12px", lineHeight: "12px" }); more.textContent = "▼";
+        },
+        bg(b, ts) {
+          b.fill(G[3]);
+          for (let k = 0; k < 4; k++) for (let x = 0; x < W; x++) {
+            if (((x >> 2) + k) % 3 === 0) continue;
+            b.px(x, 46 + k * 30 + Math.round(Math.sin(x * 0.12 + ts * 1.6 + k) * 2), G[2]);
+          }
+          for (let y = 186; y < H; y++) for (let x = 0; x < W; x++) {
+            if (y < 190) { if (dith(x, y)) b.px(x, y, G[2]); }
+            else b.px(x, y, (x * 7 + y * 13) % 23 === 0 ? G[1] : G[2]);
+          }
+          seaweed(b, ts, [12, 22, 116], G[1], G[0]);
+          bubbles(b, ts, G[1], null);
+        },
+        over(b) { b.box(5, 21, 58, 13, G[3], G[0]); b.box(5, 150, 116, 46, G[3], G[0], G[1]); },
+        ui(t, step) { cap.innerHTML = wordsHTML(t, "progressive"); more.style.visibility = chunkAt(t) && step % 8 < 4 ? "visible" : "hidden"; },
+      };
+    })(),
+
+    rpg: (() => {
+      const S = Object.fromEntries(["dark #1a1c2c","plum #5d275d","red #b13e53","orange #ef7d57","yellow #ffcd75","lime #a7f070","green #38b764","teal #257179","navy #29366f","blue #3b5dc9","sky #41a6f6","cyan #73eff7","white #f4f4f4","silver #94b0c2","slate #566c86","ink #333c57"].map(s => { const [k, v] = s.split(" "); return [k, C(v)]; }));
+      const bands = [[0, S.sky], [48, S.blue], [100, S.navy], [150, S.ink]];
+      let tab, cap, more, banner;
+      return {
+        octo: { 1: S.dark, 2: S.red, 3: S.plum, 4: S.orange, 5: S.white, 6: S.dark },
+        heart: { 1: S.dark, 7: S.red, 8: S.orange },
+        heartBlue: { 1: S.dark, 7: S.sky, 8: S.cyan },
+        drop: { 1: S.dark, 7: S.sky, 8: S.cyan },
+        init(root) {
+          const f = { fontFamily: "'Pixelify Sans', monospace", color: "#f4f4f4" };
+          tab = el(root, { ...f, left: L(10), top: L(141), fontSize: "14px", lineHeight: "18px" }); tab.textContent = "Fait n° 42";
+          cap = el(root, { ...f, left: L(11), top: L(154.5), width: L(104), fontSize: "17px", lineHeight: "21px" }, "cap-rpg");
+          more = el(root, { ...f, left: L(110), top: L(187), fontSize: "12px", lineHeight: "12px", color: "#ffcd75" }); more.textContent = "▼";
+          banner = el(root, { ...f, left: L(20), top: L(41.5), width: L(95), textAlign: "center", fontSize: "16px", lineHeight: "22px", color: "#ffcd75", fontWeight: "600" }); banner.textContent = "Fait débloqué !";
+          const st = document.createElement("style"); st.textContent = ".cap-rpg .on{color:#ffcd75}"; root.appendChild(st);
+        },
+        bg(b, ts) {
+          for (let y = 0; y < 186; y++) {
+            let bi = 0; for (let i = 0; i < bands.length; i++) if (y >= bands[i][0]) bi = i;
+            for (let x = 0; x < W; x++) {
+              let c = bands[bi][1];
+              if (bi > 0 && y < bands[bi][0] + 4 && dith(x, y)) c = bands[bi - 1][1];
+              if (y < 130 && dith(x, y) && ((x + y * 0.5 + ts * 6) % 28 + 28) % 28 < 2) c = S.cyan;
+              b.d[y * W + x] = c;
+            }
+          }
+          for (let y = 186; y < H; y++) for (let x = 0; x < W; x++) {
+            let c = S.yellow;
+            if (y < 189 && dith(x, y)) c = S.orange;
+            else if ((x * 11 + y * 7) % 37 === 0) c = S.orange;
+            else if ((x * 5 + y * 17) % 71 === 0) c = S.red;
+            b.d[y * W + x] = c;
+          }
+          seaweed(b, ts, [10, 19, 114, 124], S.green, S.teal, S.lime);
+          bubbles(b, ts, S.cyan, S.white);
+        },
+        over(b, t) {
+          b.box(5, 148, 115, 48, S.dark, S.white, S.slate);
+          b.box(8, 140, 44, 10, S.red, S.white);
+          if (t >= 5.9) b.box(18, 40, 99, 14, S.dark, S.yellow, S.plum);
+        },
+        ui(t, step) {
+          const r = typed(t, 30); cap.innerHTML = r.html;
+          more.style.visibility = r.done && step % 8 < 4 ? "visible" : "hidden";
+          banner.style.visibility = t >= 5.9 ? "visible" : "hidden";
+        },
+      };
+    })(),
+
+    arcade: (() => {
+      const P = Object.fromEntries(["black #000000","navy #1d2b53","wine #7e2553","grey #5f574f","light #c2c3c7","white #fff1e8","red #ff004d","orange #ffa300","yellow #ffec27","blue #29adff","pink #ff77a8","peach #ffccaa"].map(s => { const [k, v] = s.split(" "); return [k, C(v)]; }));
+      let hud, score, cap, lvl;
+      return {
+        octo: { 1: P.white, 2: P.pink, 3: P.wine, 4: P.peach, 5: P.white, 6: P.black },
+        heart: { 1: P.white, 7: P.red, 8: P.peach },
+        heartBlue: { 1: P.white, 7: P.blue, 8: P.white },
+        drop: { 1: P.white, 7: P.blue, 8: P.white },
+        init(root) {
+          const f = { fontFamily: "'Press Start 2P', monospace", fontSize: "16px", lineHeight: "24px", color: "#fff1e8" };
+          hud = el(root, { ...f, left: L(6), top: L(21) }); hud.textContent = "FAIT 042";
+          score = el(root, { ...f, left: L(6), top: L(31), width: L(115), textAlign: "right", color: "#ffec27" });
+          cap = el(root, { ...f, left: L(6), top: L(156), width: L(115), textAlign: "center", textTransform: "uppercase", textShadow: "0 2px 0 #7e2553" }, "cap-arc");
+          lvl = el(root, { ...f, left: L(6), top: L(58), width: L(115), textAlign: "center", color: "#ffec27", textShadow: "0 2px 0 #ff004d" }); lvl.textContent = "LEVEL UP!";
+          const st = document.createElement("style"); st.textContent = ".cap-arc .on{color:#ffec27}"; root.appendChild(st);
+        },
+        bg(b, ts, step) {
+          b.fill(P.black);
+          for (let i = 0; i < 40; i++) {
+            if ((step + i) % 9 === 0) continue;
+            b.px((i * 53 + 11) % W, (i * 97 + 5) % 140, i % 5 === 0 ? P.white : P.grey);
+          }
+          for (let y = 120; y <= 150; y++) for (let x = 37; x <= 97; x++) {
+            if ((x - 67) ** 2 + (y - 150) ** 2 > 900) continue;
+            const gap = y > 132 && (y % 5) < Math.floor((y - 128) / 6);
+            if (!gap) b.px(x, y, y < 136 ? P.orange : P.red);
+          }
+          for (let x = 0; x < W; x++) b.px(x, 150, P.pink);
+          const fr = (ts * 1.5) % 1;
+          for (let n = 1; n < 14; n++) {
+            const y = Math.round(150 + 80 / (n - fr + 0.2));
+            if (y > 150 && y < H) for (let x = 0; x < W; x++) b.px(x, y, y > 185 ? P.pink : P.wine);
+          }
+          for (let i = -9; i <= 9; i++) for (let y = 151; y < H; y++) {
+            const yy = y - 150;
+            b.px(67 + i * 24 * yy / 90, y, y > 200 ? P.pink : P.wine);
+          }
+        },
+        over() {},
+        ui(t, step) {
+          const n = HEART_T.filter(h => t >= h).length;
+          score.textContent = String(n * 100 + (t >= 5.8 ? 500 : 0)).padStart(6, "0");
+          cap.innerHTML = wordsHTML(t, "full");
+          lvl.style.visibility = t >= 5.8 && step % 6 < 4 ? "visible" : "hidden";
+        },
+      };
+    })(),
+
+    cozy: (() => {
+      const R = Object.fromEntries(["plum #45293f","wine #753c54","rose #cf657f","pink #f68181","skin #fdcbb0","sun #fbb954","sand2 #e6904e","clay #cd683d","green #1ebc73","moss #239063","leaf #91db69","sky #8fd3ff","blue #4d9be6","deep #4d65b4","abyss #484a77","night #323353","stone #9babb2","stone2 #7f708a","white #ffffff","red #e83b3b","coral #fca790","brick #6e2727"].map(s => { const [k, v] = s.split(" "); return [k, C(v)]; }));
+      const bands = [[0, R.sky], [22, R.blue], [82, R.deep], [148, R.abyss]];
+      const lighter = new Map([[R.blue, R.sky], [R.deep, R.blue], [R.abyss, R.deep], [R.sky, R.white]]);
+      let tag, cap;
+      return {
+        octo: { 1: R.wine, 2: R.pink, 3: R.rose, 4: R.skin, 5: R.white, 6: R.plum },
+        heart: { 1: R.brick, 7: R.red, 8: R.coral },
+        heartBlue: { 1: R.night, 7: R.blue, 8: R.sky },
+        drop: { 1: R.night, 7: R.blue, 8: R.sky },
+        init(root) {
+          tag = el(root, { fontFamily: "VT323, monospace", fontSize: "24px", lineHeight: "24px", color: "rgba(255,255,255,.85)", left: L(7), top: L(21) }); tag.textContent = "fait n° 42";
+          const o = "#45293f", s = 2;
+          const sh = [[s,0],[-s,0],[0,s],[0,-s],[s,s],[-s,s],[s,-s],[-s,-s]].map(([x, y]) => `${x}px ${y}px 0 ${o}`).join(",");
+          cap = el(root, { fontFamily: "VT323, monospace", fontSize: "38px", lineHeight: "34px", color: "#ffffff", left: L(6), top: L(152), width: L(115), textAlign: "center", textShadow: sh }, "cap-cozy");
+          const st = document.createElement("style"); st.textContent = ".cap-cozy .on{color:#fbb954}"; root.appendChild(st);
+        },
+        bg(b, ts) {
+          for (let y = 0; y < 186; y++) {
+            let bi = 0; for (let i = 0; i < bands.length; i++) if (y >= bands[i][0]) bi = i;
+            for (let x = 0; x < W; x++) {
+              let c = bands[bi][1];
+              if (bi > 0 && y < bands[bi][0] + 6 && dith(x, y) && (y - bands[bi][0] < 3 || (x % 4 === 0))) c = bands[bi - 1][1];
+              const ca = Math.sin(x * 0.35 + ts * 1.3) + Math.sin(y * 0.42 - ts) + Math.sin((x - y) * 0.21 + ts * 0.7);
+              if (ca > 2.25) c = lighter.get(c) ?? c;
+              for (const x0 of [18, 58, 98]) if (y < 160 && dith(x, y) && Math.abs(x - (x0 + y * 0.35 + Math.sin(ts) * 3)) < 3 && y % 3 !== 0) c = lighter.get(bands[bi][1]) ?? c;
+              const ex = (x - 67) / 80, ey = (y - 110) / 140;
+              if (ex * ex + ey * ey > 0.62 && dith(x, y)) c = R.night;
+              b.d[y * W + x] = c;
+            }
+          }
+          for (let y = 186; y < H; y++) for (let x = 0; x < W; x++) {
+            let c = R.sun;
+            if (y < 190 && dith(x, y)) c = R.sand2;
+            else if ((x * 13 + y * 7) % 29 === 0) c = R.sand2;
+            else if ((x * 3 + y * 19) % 61 === 0) c = R.clay;
+            const ca = Math.sin(x * 0.5 + ts * 1.1) + Math.sin(y * 0.6 - ts * 0.8);
+            if (ca > 1.75 && c === R.sun) c = R.skin;
+            b.d[y * W + x] = c;
+          }
+          for (let y = 168; y < 192; y++) for (let x = 92; x < 128; x++) {
+            const dx = (x - 110) / 18, dy = (y - 191) / 22;
+            const d = dx * dx + dy * dy;
+            if (d <= 1) b.px(x, y, d > 0.82 ? R.plum : (dx + dy * 0.6 > 0.1 ? R.stone2 : R.stone));
+          }
+          seaweed(b, ts, [8, 17, 26], R.green, R.moss, R.leaf);
+          bubbles(b, ts, R.white, null, 5);
+        },
+        over() {},
+        ui(t) { cap.innerHTML = wordsHTML(t, "progressive"); },
+      };
+    })(),
+  };
+
+  // Mise en place des cartes.
+  const cards = [...document.querySelectorAll("[data-dir]")].map(card => {
+    const dir = DIRS[card.dataset.dir];
+    const canvas = card.querySelector("canvas");
+    const ui = card.querySelector(".ui");
+    const screen = card.querySelector(".screen");
+    const safe = document.createElement("div"); safe.className = "safe"; safe.hidden = true;
+    safe.innerHTML = "<i></i><i><span>interface TikTok</span></i><i></i>";
+    screen.appendChild(safe);
+    dir.init(ui);
+    const sw = card.querySelector(".swatches");
+    sw.innerHTML = sw.dataset.pal.split(" ").map(c => `<i style="background:${c}" title="${c}"></i>`).join("");
+    return { dir, buf: new Buf(canvas.getContext("2d")), safe };
+  });
+
+  function render(t) {
+    const step = Math.floor(t * FPS), ts = step / FPS;
+    const oy = 100 + (Math.floor(t * 3) % 2);
+    for (const { dir, buf } of cards) {
+      dir.bg(buf, ts, step);
+      buf.sprite(octo(step), 47, oy, dir.octo);
+      HEART_T.forEach((ht, i) => {
+        if (t < ht) return;
+        buf.sprite(HEART, 48 + i * 13, oy - 15 + (t - ht < 0.12 ? -3 : 0), t >= 5.8 ? dir.heartBlue : dir.heart);
+      });
+      if (t >= 4.85) buf.sprite(DROP, 92, oy + 10 + (step % 6 < 3 ? 0 : 1), dir.drop);
+      dir.over(buf, t, step);
+      buf.flush();
+      dir.ui(t, step);
+    }
+  }
+
+  const playBtn = document.getElementById("play");
+  const scrub = document.getElementById("scrub");
+  const clock = document.getElementById("clock");
+  const zones = document.getElementById("zones");
+  let t = reduce ? 3.9 : 0, playing = !reduce, last = performance.now(), lastStep = -1;
+
+  function setPlaying(p) { playing = p; playBtn.textContent = p ? "Pause" : "Lecture"; playBtn.setAttribute("aria-pressed", String(p)); }
+  setPlaying(playing);
+  playBtn.addEventListener("click", () => setPlaying(!playing));
+  scrub.addEventListener("input", () => { t = +scrub.value; setPlaying(false); lastStep = -1; });
+  zones.addEventListener("change", () => cards.forEach(c => { c.safe.hidden = !zones.checked; }));
+
+  function frame(now) {
+    const dt = Math.min(0.1, (now - last) / 1000); last = now;
+    if (playing) { t = (t + dt) % LOOP; scrub.value = t.toFixed(2); }
+    const step = Math.floor(t * FPS);
+    if (step !== lastStep) { lastStep = step; render(t); clock.textContent = t.toFixed(1).replace(".", ",") + " s"; }
+    requestAnimationFrame(frame);
+  }
+  render(t);
+  requestAnimationFrame(frame);
+})();
+</script>

@@ -1,0 +1,75 @@
+// « Le pont d'une seule fois » partie 1 (v08-pont-p1, chaîne ville-absurde, 19/12/2026) : Léo (côté été) et Lou (côté hiver) se parlent
+// à travers l'étroit d'une rivière qui sépare l'hiver de l'été ; un seul pont, une seule traversée dans une vie ; l'écharpe brûlée de maman.
+// Plan de fabrication : episodes/v08-pont-p1/plan-fabrication.md. Une seule horloge : la voix (lignes.json / mots.json / bouche.json).
+// Sans musique : voix + bruitages (episodes/v08-pont-p1/feuille.py → musique.json → outils/musique/compose.py → bruitages.mp3).
+// Gabarit : MurEauP3.tsx (couche vivante `Ac`, IK des paumes, sous-titres, relecture, carton). Entrée de rendu : src/index-pont.tsx.
+import React, {useMemo} from "react";
+import {AbsoluteFill, Audio, Sequence, getInputProps, interpolate, spring, staticFile, useCurrentFrame} from "remotion";
+import {ThreeCanvas} from "@remotion/three";
+import * as THREE from "three";
+import {Angles4, Perso4, Perso4Props, Tenue4, repereMain4, usePret4} from "./Perso4";
+import {PersoVif4, Vif, propsVif} from "./PersoVif4";
+import {Humeur, Partie, VIF, bruit, coudre, ressortT, sautille} from "./Anim4";
+import {pose} from "./Poses4";
+import {Cam4, V, V3, Vue4, cibleVue} from "./Decor4";
+import {Eclairage4, Eclairage4Props} from "./Eclairage4";
+import {ECL_PONT, LieuPont, PONT, PropsPont, TABLE_LEO, yPont} from "./LieuPont";
+import {BOULANGER_ETE, LEO_ETE, LOU, MAIRE_SKI, MAMAN_ETE, MAMAN_NUIT, figurantEte, figurantHiverPont, leoPull, mamanEte, maireSki} from "./TroupePont";
+import {AiguillesFleur, BatonSki, BouleNeigeFond, EcharpeEnMain, EcharpePendue, Fleur, FleurLaine, GerbeEau, PinceSucre, PullPlie, SacRando, Vapeur} from "./AccessoiresPont";
+import {matUni} from "./Mat4";
+import {CartonFin, DUREE_CARTON_FIN} from "./CartonFin";
+import {Eclaboussure} from "../../../../bibliotheque/three/effets/Eclaboussure";
+import mots from "../../episodes/v08-pont-p1/mots.json";
+import bouches from "../../episodes/v08-pont-p1/bouche.json";
+import lignesVoix from "../../episodes/v08-pont-p1/lignes.json";
+
+const SLUG = "v08-pont-p1";
+// ---------------------------------------------------------------- horloge : la voix
+const LG = lignesVoix as {debut: number; fin: number; qui: string}[];
+type Mot = {mot: string; debut: number; fin: number; ligne: number; fp?: boolean};
+const MT = (mots as {mots: Mot[]}).mots.map((m) => ({...m}));
+/** `fp` = dernier mot d'une phrase (. ? ! … :) d'après le texte de la ligne : un groupe de sous-titre ne le dépasse jamais. */
+(() => {
+	(lignesVoix as unknown as {texte: string}[]).forEach((l, i) => {
+		const mw = MT.filter((m) => m.ligne === i); let k = -1;
+		for (const t of l.texte.split(/\s+/)) {
+			if (/[\p{L}\p{N}]/u.test(t)) {k++; if (mw[k] && /[.?!…:]["»”]*$/.test(t)) mw[k].fp = true;}
+			else if (k >= 0 && /[.?!…:]/.test(t) && mw[k]) mw[k].fp = true;
+		}
+	});
+})();
+const L = (i: number, k = 0) => LG[i].debut + k * (LG[i].fin - LG[i].debut);
+const M = (i: number, m: string, k = 0, n = 0) => {const w = MT.filter((q) => q.ligne === i && q.mot === m)[n]; if (!w) throw new Error(`mot absent : ${i} ${m}`); return w.debut + k * (w.fin - w.debut);};
+const NL = LG.length - 1;                                 // dernière ligne : la réplique de maman
+const T_FIGE = L(NL, 1);                                  // image figée au dernier mot
+const T_NOIR = T_FIGE + 0.45;                             // puis coupe sèche
+const FIN = T_NOIR + 0.2;                                 // ≤ 0,2 s de noir avant le carton
+export const DUREE_PONT_P1 = Math.round((FIN + DUREE_CARTON_FIN / 30) * 30) / 30;
+export {FIN as FIN_PONT_P1, T_FIGE as T_FIGE_PONT};
+const rad = THREE.MathUtils.degToRad;
+const cl = THREE.MathUtils.clamp;
+const k01 = (t: number, a: number, b: number) => cl((t - a) / (b - a), 0, 1);
+const lis = (k: number) => k * k * (3 - 2 * k);
+const mx = (a: number, b: number, s: number) => a + (b - a) * s;
+const sin = Math.sin, cos = Math.cos;
+// ---------------------------------------------------------------- voix : énergie lissée par locuteur
+const B = bouches as unknown as Record<string, string>;
+const brut = (s: string, i: number) => (i >= 0 && i < s.length ? (s.charCodeAt(i) - 48) / 9 : 0);
+const en = (qui: string, t: number) => {
+	const s = B[qui]; if (!s) return 0;
+	const i = Math.round(t * 30), m = (j: number) => Math.max(brut(s, j - 2), brut(s, j - 1), brut(s, j), brut(s, j + 1), brut(s, j + 2));
+	return (m(i - 1) + 2 * m(i) + m(i + 1)) / 4;
+};
+
+// ---------------------------------------------------------------- caméra
+type Vue = {de: V3; vers: V3; a?: V3; aVers?: V3; fov?: number; flou?: number; penche?: number};
+const invLis = (u: number) => 0.5 - Math.sin(Math.asin(1 - 2 * cl(u, 0, 1)) / 3);
+const vif = (k: number) => invLis(1 - Math.pow(1 - cl(k, 0, 1), 1.7));
+const lineaire = (k: number) => invLis(k);
+/** Gros plan : caméra à `d` du point visé, côté `az` (degrés, 0 = +z ; az = lacet du personnage → de face), qui s'approche de `pas`. */
+const gros = (c: V3, az: number, d = 9, o: {fov?: number; flou?: number; dy?: number; pas?: number; vy?: number; tourne?: number; penche?: number} = {}): Vue => {
+	const s = Math.sin(rad(az)), co = Math.cos(rad(az)), dy = o.dy ?? 0.2, pas = o.pas ?? 0.9, vers: V3 = [c[0], c[1] + (o.vy ?? 0), c[2]];
+	const az2 = az + (o.tourne ?? 0), s2 = Math.sin(rad(az2)), c2 = Math.cos(rad(az2));
+	return {de: [c[0] + s * d, c[1] + dy, c[2] + co * d], vers, a: [c[0] + s2 * (d - pas), c[1] + dy, c[2] + c2 * (d - pas)], fov: o.fov ?? 32, flou: o.flou ?? 4, penche: o.penche};
+};
+

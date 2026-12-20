@@ -1,0 +1,222 @@
+{
+ "duree_s": 72.633,
+ "tonalite": "ré mineur",
+ "tempo": 108,
+ "graine": 31,
+ "sous_voix_lu": 13,
+ "remontee_db": 3,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 8.677,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 8.677,
+   "fin_s": 19.309,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 19.309,
+   "fin_s": 38.326,
+   "ambiance": "enquete",
+   "niveau_db": -2,
+   "melodie": false
+  },
+  {
+   "debut_s": 38.326,
+   "fin_s": 50.782,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 50.782,
+   "fin_s": 57.862,
+   "ambiance": "tension",
+   "niveau_db": 1
+  },
+  {
+   "debut_s": 57.862,
+   "fin_s": 72.633,
+   "ambiance": "revelation"
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 13.31,
+   "type": "stab"
+  },
+  {
+   "t_s": 18.909,
+   "type": "stop",
+   "reprise_s": 19.309
+  },
+  {
+   "t_s": 19.309,
+   "type": "stab"
+  },
+  {
+   "t_s": 44.005,
+   "type": "stab",
+   "accord": "V7"
+  },
+  {
+   "t_s": 50.782,
+   "type": "montee",
+   "duree_s": 1.0
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.3,
+   "type": "grincement"
+  },
+  {
+   "t_s": 3.291,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 3.804,
+   "type": "boing",
+   "gain_db": -4
+  },
+  {
+   "t_s": 5.08,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 6.015,
+   "type": "pop"
+  },
+  {
+   "t_s": 7.904,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 8.677,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 13.31,
+   "type": "pop",
+   "hauteur": 0.8
+  },
+  {
+   "t_s": 13.876,
+   "type": "clic"
+  },
+  {
+   "t_s": 15.424,
+   "type": "ding",
+   "hz": 880
+  },
+  {
+   "t_s": 16.469,
+   "type": "tictac",
+   "duree_s": 1.2
+  },
+  {
+   "t_s": 17.317,
+   "type": "pop",
+   "hauteur": 1.2
+  },
+  {
+   "t_s": 19.309,
+   "type": "papier"
+  },
+  {
+   "t_s": 24.115,
+   "type": "pop"
+  },
+  {
+   "t_s": 26.845,
+   "type": "papier"
+  },
+  {
+   "t_s": 30.133,
+   "type": "pop"
+  },
+  {
+   "t_s": 33.185,
+   "type": "tampon"
+  },
+  {
+   "t_s": 33.877,
+   "type": "kaching"
+  },
+  {
+   "t_s": 36.923,
+   "type": "trombone",
+   "gain_db": -6
+  },
+  {
+   "t_s": 38.326,
+   "type": "bip",
+   "n": 3,
+   "hz": 420
+  },
+  {
+   "t_s": 41.357,
+   "type": "pop",
+   "hauteur": 1.2
+  },
+  {
+   "t_s": 43.168,
+   "type": "ding",
+   "hz": 660
+  },
+  {
+   "t_s": 44.005,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 44.692,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 49.611,
+   "type": "clic"
+  },
+  {
+   "t_s": 50.782,
+   "type": "bip",
+   "n": 2,
+   "hz": 1300
+  },
+  {
+   "t_s": 51.645,
+   "type": "gratte"
+  },
+  {
+   "t_s": 52.903,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 55.072,
+   "type": "moteur",
+   "variante": "passe",
+   "duree_s": 2.2
+  },
+  {
+   "t_s": 56.395,
+   "type": "tictac",
+   "duree_s": 1.5
+  },
+  {
+   "t_s": 57.862,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 59.192,
+   "type": "pop"
+  },
+  {
+   "t_s": 62.146,
+   "type": "pop"
+  }
+ ]
+}

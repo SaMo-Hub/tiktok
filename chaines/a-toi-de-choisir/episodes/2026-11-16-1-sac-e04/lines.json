@@ -1,0 +1,146 @@
+[
+ {
+  "text": "« Votre sac clignote. »",
+  "start": 0.05,
+  "end": 1.649,
+  "bloc": "accroche"
+ },
+ {
+  "text": "La dame en face de toi fixe ton sac. Train pour Bruxelles, voiture six.",
+  "start": 1.75,
+  "end": 5.617,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Tu as gardé les deux millions. Et la balise avec.",
+  "start": 5.957,
+  "end": 8.608,
+  "bloc": "accroche"
+ },
+ {
+  "text": "Tu t'enfermes dans les toilettes. Tu déchires la doublure.",
+  "start": 8.874,
+  "end": 11.814,
+  "bloc": "les toilettes"
+ },
+ {
+  "text": "Une petite boîte noire, une lumière rouge. Tu tires. Les fils cèdent.",
+  "start": 12.094,
+  "end": 16.127,
+  "bloc": "les toilettes"
+ },
+ {
+  "text": "La fenêtre ne s'ouvre pas. Alors, poubelle.",
+  "start": 16.398,
+  "end": 18.891,
+  "bloc": "les toilettes"
+ },
+ {
+  "text": "Ton téléphone vibre. C'est lui.",
+  "start": 19.151,
+  "end": 20.663,
+  "bloc": "le message"
+ },
+ {
+  "text": "« Tu l'as trouvée ? Bravo. »",
+  "start": 20.936,
+  "end": 22.335,
+  "bloc": "le message"
+ },
+ {
+  "text": "« Trop tard. »",
+  "start": 22.416,
+  "end": 23.212,
+  "bloc": "le message"
+ },
+ {
+  "text": "Et ce train va passer la frontière.",
+  "start": 23.314,
+  "end": 24.752,
+  "bloc": "3 · le contrôle"
+ },
+ {
+  "text": "Dans un train international, près de la frontière, la police peut contrôler ton identité. Même sans soupçon.",
+  "start": 25.053,
+  "end": 30.459,
+  "bloc": "3 · le contrôle"
+ },
+ {
+  "text": "Et la douane peut fouiller tes bagages. À toute heure.",
+  "start": 30.753,
+  "end": 33.401,
+  "bloc": "3 · le contrôle"
+ },
+ {
+  "text": "Ton justificatif pour deux millions ? Une annonce à 15 €. Effacée.",
+  "start": 33.662,
+  "end": 37.761,
+  "bloc": "3 · le contrôle"
+ },
+ {
+  "text": "Tu reviens à ta place. La dame est toujours là.",
+  "start": 37.991,
+  "end": 40.189,
+  "bloc": "la carte"
+ },
+ {
+  "text": "Elle pose une carte sur la tablette. Police judiciaire.",
+  "start": 40.496,
+  "end": 43.321,
+  "bloc": "la carte"
+ },
+ {
+  "text": "Capitaine Ferrand. Celle de la carte glissée sous ta porte.",
+  "start": 43.561,
+  "end": 46.677,
+  "bloc": "la carte"
+ },
+ {
+  "text": "« Vous ne m'avez pas appelée. Alors je suis montée. »",
+  "start": 46.897,
+  "end": 49.47,
+  "bloc": "la carte"
+ },
+ {
+  "text": "Sauf que ce train, tu ne l'as dit à personne.",
+  "start": 49.671,
+  "end": 51.706,
+  "bloc": "la carte"
+ },
+ {
+  "text": "Elle se penche. « Il est dans ce train. Voiture deux. »",
+  "start": 52.007,
+  "end": 55.458,
+  "bloc": "voiture deux"
+ },
+ {
+  "text": "Au bout du couloir, une capuche. Et un sourire.",
+  "start": 55.599,
+  "end": 58.571,
+  "bloc": "voiture deux"
+ },
+ {
+  "text": "« Donnez-moi le sac. Je m'occupe de lui. »",
+  "start": 58.823,
+  "end": 60.86,
+  "bloc": "vote"
+ },
+ {
+  "text": "Donner, c'est confier deux millions à une femme qui en sait trop.",
+  "start": 61.063,
+  "end": 63.904,
+  "bloc": "vote"
+ },
+ {
+  "text": "Refuser, c'est garder le sac… avec lui, quatre voitures plus loin.",
+  "start": 64.243,
+  "end": 68.042,
+  "bloc": "vote"
+ },
+ {
+  "text": "Écris ton choix en commentaire. La majorité écrit l'épisode cinq.",
+  "start": 68.381,
+  "end": 72.097,
+  "bloc": "vote"
+ }
+]

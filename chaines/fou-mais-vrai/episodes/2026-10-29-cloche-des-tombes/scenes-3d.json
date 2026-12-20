@@ -1,0 +1,307 @@
+[
+ {
+  "id": "ouverture",
+  "line": 0,
+  "transition": "cut",
+  "action": "1822 : Gutsmuth assis dans son cercueil ouvert au bord de la fosse, pouce levé ; badauds horrifiés"
+ },
+ {
+  "id": "pelle",
+  "line": 0,
+  "word": "enterrer",
+  "transition": "cut",
+  "action": "vue en coupe du sol : il est sous terre, le fossoyeur rebouche"
+ },
+ {
+  "id": "expres",
+  "line": 0,
+  "word": "exprès",
+  "transition": "cut",
+  "action": "gros plan sous terre : clin d'œil, carton EXPRÈS !"
+ },
+ {
+  "id": "repas",
+  "line": 1,
+  "transition": "cut",
+  "action": "grue le long du tube : un bol descend au bout d'une ficelle"
+ },
+ {
+  "id": "soupe",
+  "line": 1,
+  "word": "soupe",
+  "transition": "cut",
+  "action": "le bol arrive sous son nez"
+ },
+ {
+  "id": "saucisses",
+  "line": 1,
+  "word": "saucisses",
+  "transition": "cut",
+  "action": "il croque une saucisse"
+ },
+ {
+  "id": "biere",
+  "line": 1,
+  "word": "bière",
+  "transition": "cut",
+  "action": "il trinque avec une chope"
+ },
+ {
+  "id": "heures",
+  "line": 2,
+  "transition": "cut",
+  "action": "en surface, orbite : les badauds attendent et s'endorment"
+ },
+ {
+  "id": "invention",
+  "line": 2,
+  "word": "cercueil",
+  "transition": "cut",
+  "action": "la coupe en entier, il triomphe : CERCUEIL DE SÉCURITÉ"
+ },
+ {
+  "id": "peur",
+  "line": 3,
+  "transition": "fade",
+  "action": "nuit : la grue descend sur le cimetière brumeux, le gardien et sa lanterne"
+ },
+ {
+  "id": "vivant",
+  "line": 3,
+  "word": "enterré",
+  "transition": "cut",
+  "action": "sous terre, quelqu'un se réveille et pousse le couvercle"
+ },
+ {
+  "id": "recits",
+  "line": 4,
+  "transition": "fade",
+  "action": "les journaux sur le bureau, à la bougie"
+ },
+ {
+  "id": "poe",
+  "line": 4,
+  "word": "Edgar",
+  "transition": "cut",
+  "action": "Edgar Poe écrit"
+ },
+ {
+  "id": "livre",
+  "line": 4,
+  "word": "L'Enterrement",
+  "transition": "cut",
+  "action": "macro : le livre"
+ },
+ {
+  "id": "inventeurs",
+  "line": 5,
+  "transition": "fade",
+  "action": "trois inventeurs penchés sur les plans"
+ },
+ {
+  "id": "taberger",
+  "line": 6,
+  "transition": "cut",
+  "action": "Taberger tient une ficelle"
+ },
+ {
+  "id": "ficelles",
+  "line": 6,
+  "word": "attache",
+  "transition": "cut",
+  "action": "coupe : les ficelles apparaissent sur les mains, les pieds, la tête"
+ },
+ {
+  "id": "cloche",
+  "line": 6,
+  "word": "reliées",
+  "transition": "cut",
+  "action": "la grue remonte le long du tube jusqu'à la cloche"
+ },
+ {
+  "id": "tombe",
+  "line": 6,
+  "word": "sur",
+  "transition": "cut",
+  "action": "la cloche sur la tombe, contre-plongée sous la lune"
+ },
+ {
+  "id": "bouge",
+  "line": 7,
+  "transition": "cut",
+  "action": "macro : la main bouge"
+ },
+ {
+  "id": "ding",
+  "line": 7,
+  "word": "ding",
+  "transition": "cut",
+  "action": "la cloche sonne, DING !"
+ },
+ {
+  "id": "gardien",
+  "line": 7,
+  "word": "gardien",
+  "transition": "cut",
+  "action": "le gardien accourt"
+ },
+ {
+  "id": "toit",
+  "line": 8,
+  "transition": "cut",
+  "action": "orbite autour du petit toit"
+ },
+ {
+  "id": "oiseau",
+  "line": 8,
+  "word": "oiseau",
+  "transition": "cut",
+  "action": "un oiseau se pose, la cloche ne bouge pas"
+ },
+ {
+  "id": "vester",
+  "line": 9,
+  "transition": "fade",
+  "action": "Franz Vester et son brevet"
+ },
+ {
+  "id": "tube",
+  "line": 9,
+  "word": "tube",
+  "transition": "cut",
+  "action": "coupe : la grue monte le long du tube et de son échelle"
+ },
+ {
+  "id": "echelle",
+  "line": 9,
+  "word": "échelle",
+  "transition": "cut",
+  "action": "le défunt remonte l'échelle"
+ },
+ {
+  "id": "paris",
+  "line": 10,
+  "transition": "fade",
+  "action": "Paris 1897 : le comte présente son cercueil"
+ },
+ {
+  "id": "medecins",
+  "line": 10,
+  "word": "devant",
+  "transition": "cut",
+  "action": "contrechamp : les médecins sceptiques"
+ },
+ {
+  "id": "boule",
+  "line": 11,
+  "transition": "cut",
+  "action": "macro : la boule de verre sur la poitrine"
+ },
+ {
+  "id": "bougeboule",
+  "line": 11,
+  "word": "bouge",
+  "transition": "cut",
+  "action": "la poitrine bouge, la boule oscille"
+ },
+ {
+  "id": "air",
+  "line": 11,
+  "word": "tube",
+  "transition": "cut",
+  "action": "en surface, la boîte s'ouvre"
+ },
+ {
+  "id": "drapeau",
+  "line": 11,
+  "word": "drapeau",
+  "transition": "cut",
+  "action": "le drapeau jaillit"
+ },
+ {
+  "id": "sonne",
+  "line": 11,
+  "word": "cloche",
+  "transition": "cut",
+  "action": "la cloche sonne, les médecins sursautent"
+ },
+ {
+  "id": "combien",
+  "line": 12,
+  "transition": "fade",
+  "action": "nuit : des cloches sur des centaines de tombes, la grue monte"
+ },
+ {
+  "id": "aucun",
+  "line": 13,
+  "transition": "cut",
+  "action": "le gardien endormi, toiles d'araignée : AUCUN"
+ },
+ {
+  "id": "gong",
+  "line": 14,
+  "transition": "cut",
+  "action": "le gardien et la cloche, carton « SAUVÉ PAR LE GONG »"
+ },
+ {
+  "id": "pas",
+  "line": 14,
+  "word": "Elle",
+  "transition": "cut",
+  "action": "non du doigt"
+ },
+ {
+  "id": "boxe",
+  "line": 15,
+  "transition": "whip",
+  "action": "1893 : le ring, la foule"
+ },
+ {
+  "id": "journal",
+  "line": 15,
+  "word": "journal",
+  "transition": "cut",
+  "action": "le journal sur la table du chronométreur"
+ },
+ {
+  "id": "ko",
+  "line": 15,
+  "word": "boxeur",
+  "transition": "cut",
+  "action": "le boxeur titube dans les cordes, l'arbitre compte"
+ },
+ {
+  "id": "dingboxe",
+  "line": 15,
+  "word": "sauvé",
+  "transition": "cut",
+  "action": "le chronométreur frappe la cloche"
+ },
+ {
+  "id": "sauve",
+  "line": 15,
+  "word": "fin",
+  "transition": "cut",
+  "action": "sauvé, il file dans son coin ; le rival fulmine"
+ },
+ {
+  "id": "six",
+  "line": 15,
+  "word": "demi-douzaine",
+  "transition": "cut",
+  "action": "clin d'œil, × 6"
+ },
+ {
+  "id": "cercueils",
+  "line": 16,
+  "transition": "fade",
+  "action": "nuit : le gardien et la cloche, clin d'œil"
+ },
+ {
+  "id": "fin",
+  "line": 16,
+  "word": "raconte",
+  "transition": "fade",
+  "action": "retour au cadrage de l'accroche (boucle)"
+ }
+]

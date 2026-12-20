@@ -1,0 +1,254 @@
+[
+ {
+  "ligne": 0,
+  "qui": "lucas",
+  "texte": "Dans ce monde, à treize ans, ta voix prend une couleur.",
+  "debut": 0.25,
+  "fin": 2.157
+ },
+ {
+  "ligne": 1,
+  "qui": "lucas",
+  "texte": "Le jour de ton anniversaire, tu ouvres la bouche. Et pouf. Ta couleur sort. Pour toujours.",
+  "debut": 2.237,
+  "fin": 6.488
+ },
+ {
+  "ligne": 2,
+  "qui": "lucas",
+  "texte": "Bleue si tu es gentil. Rouge si tu es méchant.",
+  "debut": 6.768,
+  "fin": 8.985
+ },
+ {
+  "ligne": 3,
+  "qui": "lucas",
+  "texte": "Le boulanger dit bonjour. Pouf, bleu ciel. Il fait crédit à tout le monde.",
+  "debut": 9.365,
+  "fin": 12.812
+ },
+ {
+  "ligne": 4,
+  "qui": "lucas",
+  "texte": "Le principal dit bonjour. Pouf, rouge brique. Deux heures de colle.",
+  "debut": 12.892,
+  "fin": 16.212
+ },
+ {
+  "ligne": 5,
+  "qui": "lucas",
+  "texte": "Les menteurs sucent des pastilles bleues avant de parler. Ça ne marche pas. Ils parlent rouge, avec une haleine fraîche.",
+  "debut": 16.492,
+  "fin": 20.908
+ },
+ {
+  "ligne": 6,
+  "qui": "lucas",
+  "texte": "Papi est bleu marine. Sauf au Monopoly.",
+  "debut": 21.188,
+  "fin": 23.143
+ },
+ {
+  "ligne": 7,
+  "qui": "lucas",
+  "texte": "Et les bébés pleurent en blanc. Personne ne sait pourquoi.",
+  "debut": 23.723,
+  "fin": 25.633
+ },
+ {
+  "ligne": 8,
+  "qui": "lucas",
+  "texte": "Moi, c'est Lucas. Mardi, j'ai eu treize ans.",
+  "debut": 26.213,
+  "fin": 28.488
+ },
+ {
+  "ligne": 9,
+  "qui": "lucas",
+  "texte": "Ma petite sœur, Clémence, m'a réveillé à six heures. Elle tenait déjà ma manche. Elle fait toujours ça quand je parle.",
+  "debut": 28.568,
+  "fin": 33.303
+ },
+ {
+  "ligne": 10,
+  "qui": "lucas",
+  "texte": "Devant le collège, toute la classe attendait. Hugo avait parié vingt euros sur rouge.",
+  "debut": 33.583,
+  "fin": 36.836
+ },
+ {
+  "ligne": 11,
+  "qui": "lucas",
+  "texte": "J'ai ouvert la bouche.",
+  "debut": 37.116,
+  "fin": 37.863
+ },
+ {
+  "ligne": 12,
+  "qui": "lucas",
+  "texte": "Pouf.",
+  "debut": 38.343,
+  "fin": 38.721
+ },
+ {
+  "ligne": 13,
+  "qui": "lucas",
+  "texte": "Gris.",
+  "debut": 39.401,
+  "fin": 39.745
+ },
+ {
+  "ligne": 14,
+  "qui": "lucas",
+  "texte": "Ni gentil. Ni méchant. Rien.",
+  "debut": 40.425,
+  "fin": 42.38
+ },
+ {
+  "ligne": 15,
+  "qui": "lucas",
+  "texte": "Hugo a ramassé ses vingt euros. Il a ri. Pouf, rouge vif.",
+  "debut": 42.76,
+  "fin": 45.962
+ },
+ {
+  "ligne": 16,
+  "qui": "lucas",
+  "texte": "Le docteur a dit qu'un gris, ça peut encore changer. Une seule fois. Après, c'est pour la vie.",
+  "debut": 46.242,
+  "fin": 50.008
+ },
+ {
+  "ligne": 17,
+  "qui": "lucas",
+  "texte": "Au collège, on m'a appelé la serpillière.",
+  "debut": 50.388,
+  "fin": 51.838
+ },
+ {
+  "ligne": 18,
+  "qui": "lucas",
+  "texte": "Le lendemain, Hugo m'a offert un seau. Toute la classe a ri. Pouf, pouf, pouf. Rouge, rouge, rouge.",
+  "debut": 52.218,
+  "fin": 57.491
+ },
+ {
+  "ligne": 19,
+  "qui": "lucas",
+  "texte": "À la cantine, les bleus se servent en premier. Les rouges se servent tout seuls. Les gris mangent ce qui reste.",
+  "debut": 57.871,
+  "fin": 62.177
+ },
+ {
+  "ligne": 20,
+  "qui": "lucas",
+  "texte": "Quand je répondais en classe, le prof plissait les yeux. Comme devant une vieille télé.",
+  "debut": 62.457,
+  "fin": 65.493
+ },
+ {
+  "ligne": 21,
+  "qui": "lucas",
+  "texte": "Alors j'ai arrêté de parler.",
+  "debut": 65.873,
+  "fin": 66.758
+ },
+ {
+  "ligne": 22,
+  "qui": "lucas",
+  "texte": "Sauf le soir. Je lisais des histoires à Clémence. Tout bas. En gris.",
+  "debut": 67.438,
+  "fin": 71.046
+ },
+ {
+  "ligne": 23,
+  "qui": "clemence",
+  "texte": "Ta voix n'est pas grise. Elle attend.",
+  "debut": 71.426,
+  "fin": 73.673
+ },
+ {
+  "ligne": 24,
+  "qui": "lucas",
+  "texte": "C'était la seule qui me posait encore des questions. Juste pour m'entendre répondre.",
+  "debut": 74.253,
+  "fin": 77.13
+ },
+ {
+  "ligne": 25,
+  "qui": "lucas",
+  "texte": "Elle dessinait tous les soirs le même garçon. Il parlait avec des nuages violets.",
+  "debut": 77.51,
+  "fin": 80.297
+ },
+ {
+  "ligne": 26,
+  "qui": "lucas",
+  "texte": "Je croyais qu'elle n'avait plus de feutre gris.",
+  "debut": 80.577,
+  "fin": 81.877
+ },
+ {
+  "ligne": 27,
+  "qui": "lucas",
+  "texte": "Jeudi, Hugo l'a attendue à la sortie de l'école.",
+  "debut": 82.557,
+  "fin": 84.479
+ },
+ {
+  "ligne": 28,
+  "qui": "lucas",
+  "texte": "Il lui a pris son dessin. Le garçon aux nuages violets.",
+  "debut": 84.559,
+  "fin": 86.721
+ },
+ {
+  "ligne": 29,
+  "qui": "lucas",
+  "texte": "Et il l'a déchiré. Devant tout le monde.",
+  "debut": 87.101,
+  "fin": 88.738
+ },
+ {
+  "ligne": 30,
+  "qui": "lucas",
+  "texte": "Clémence n'a pas pleuré. Elle m'a regardé.",
+  "debut": 89.418,
+  "fin": 91.258
+ },
+ {
+  "ligne": 31,
+  "qui": "lucas",
+  "texte": "Et là, j'ai senti un truc monter. Chaud. Énorme.",
+  "debut": 91.938,
+  "fin": 94.517
+ },
+ {
+  "ligne": 32,
+  "qui": "lucas",
+  "texte": "Un gris qui se met en colère, ça ne change qu'une fois.",
+  "debut": 94.997,
+  "fin": 96.881
+ },
+ {
+  "ligne": 33,
+  "qui": "lucas",
+  "texte": "En rouge. Pour la vie.",
+  "debut": 97.261,
+  "fin": 98.374
+ },
+ {
+  "ligne": 34,
+  "qui": "lucas",
+  "texte": "Hugo souriait. Il n'attendait que ça.",
+  "debut": 98.954,
+  "fin": 100.769
+ },
+ {
+  "ligne": 35,
+  "qui": "lucas",
+  "texte": "J'ai ouvert la bouche.",
+  "debut": 101.349,
+  "fin": 102.096
+ }
+]

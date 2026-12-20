@@ -1,0 +1,134 @@
+{
+ "titre": "Le mur d'eau — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha"
+ },
+ "affichage": {
+  "mille cinq cent vingt-six": "1526",
+  "seize heures": "16 h",
+  "Douze ans": "12 ans"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, une moitié vit sous l'eau. L'autre, dans le sable.",
+   0.2
+  ],
+  [
+   "narr",
+   "Entre les deux, un mur d'eau. Plus haut que les nuages. Et une seule règle : ne jamais le toucher.",
+   0.3
+  ],
+  [
+   "narr",
+   "Sinon, l'océan entier s'écroule sur nous. C'est ce que dit papi.",
+   0.3
+  ],
+  [
+   "narr",
+   "Côté sable, il ne pleut jamais. On se lave avec du sable. On est propres, mais on gratte.",
+   0.3
+  ],
+  [
+   "narr",
+   "Côté eau, ils respirent l'eau. Pour eux, l'air, c'est la noyade. Ils ont peur du vent.",
+   0.3
+  ],
+  [
+   "narr",
+   "Leurs pompiers n'ont jamais vu de feu. Ils s'entraînent sur des homards.",
+   0.4
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Côté sable. Douze ans. Et le jour de la rentrée, je l'ai vue.",
+   0.3
+  ],
+  [
+   "narr",
+   "De l'autre côté du mur. Une fille. Les cheveux qui flottaient comme des algues. Elle me regardait.",
+   0.4
+  ],
+  [
+   "narr",
+   "À travers le mur, on ne s'entend pas. Alors j'ai écrit dans le sable : « Salut. »",
+   0.3
+  ],
+  [
+   "narr",
+   "Elle a soufflé des bulles. Les bulles ont fait des lettres. Nina.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le lendemain, elle est revenue. Et le jour d'après. Tous les jours, à seize heures.",
+   0.3
+  ],
+  [
+   "narr",
+   "Elle m'a demandé ce qu'était le soleil. J'ai dessiné un rond. Elle a ri. Des bulles partout.",
+   0.4
+  ],
+  [
+   "narr",
+   "Un jour, elle a écrit : « Tu as la main chaude ? » Je ne savais pas. Personne ne m'avait jamais tenu la main.",
+   0.5
+  ],
+  [
+   "narr",
+   "Sur le mur, juste à notre place, il y a un cœur gravé. Deux initiales. Et une date : mille cinq cent vingt-six. Personne ne sait qui c'est.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mais quelqu'un nous avait vus. Le maire.",
+   0.3
+  ],
+  [
+   "narr",
+   "Le lendemain, il y avait des barrières. Et un gardien.",
+   0.3
+  ],
+  [
+   "narr",
+   "De l'autre côté, la mère de Nina l'a tirée par le bras. Elle n'avait pas l'air fâchée. Elle avait l'air terrifiée.",
+   0.4
+  ],
+  [
+   "narr",
+   "Nina a eu le temps d'écrire deux mots. « Ce soir. Minuit. »",
+   0.4
+  ],
+  [
+   "narr",
+   "À minuit, je suis passé sous les barrières. Elle était là.",
+   0.4
+  ],
+  [
+   "narr",
+   "On a levé nos mains. Chacun de son côté. À un centimètre du mur.",
+   0.4
+  ],
+  [
+   "narr",
+   "Papi dit que l'océan va s'écrouler. Le maire dit qu'on ira en prison. Sa mère, elle, avait peur d'autre chose.",
+   0.5
+  ],
+  [
+   "narr",
+   "Nina a écrit avec ses bulles. « Un… »",
+   1.0
+  ],
+  [
+   "narr",
+   "« Deux… »",
+   1.1
+  ],
+  [
+   "narr",
+   "« Trois. »"
+  ]
+ ],
+ "vitesse_commune": 1.15
+}

@@ -1,0 +1,215 @@
+{
+ "duree_s": 75.33333333333333,
+ "tonalite": "sol mineur",
+ "tempo": 104,
+ "graine": 47,
+ "sous_voix_lu": 13,
+ "remontee_db": 3,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 8.874,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 8.874,
+   "fin_s": 23.314,
+   "ambiance": "enquete"
+  },
+  {
+   "debut_s": 23.314,
+   "fin_s": 37.991,
+   "ambiance": "enquete",
+   "niveau_db": -2,
+   "melodie": false
+  },
+  {
+   "debut_s": 37.991,
+   "fin_s": 52.007,
+   "ambiance": "tension"
+  },
+  {
+   "debut_s": 52.007,
+   "fin_s": 58.823,
+   "ambiance": "tension",
+   "niveau_db": 1
+  },
+  {
+   "debut_s": 58.823,
+   "fin_s": 75.33333333333333,
+   "ambiance": "revelation"
+  }
+ ],
+ "evenements": [
+  {
+   "t_s": 8.005,
+   "type": "stab"
+  },
+  {
+   "t_s": 22.166,
+   "type": "stop",
+   "reprise_s": 22.416
+  },
+  {
+   "t_s": 22.416,
+   "type": "stab",
+   "accord": "V7"
+  },
+  {
+   "t_s": 44.205,
+   "type": "stab"
+  },
+  {
+   "t_s": 54.676,
+   "type": "stab",
+   "accord": "V7"
+  },
+  {
+   "t_s": 58.823,
+   "type": "montee",
+   "duree_s": 1.0
+  }
+ ],
+ "bruitages": [
+  {
+   "t_s": 0.2,
+   "type": "bip",
+   "n": 2,
+   "hz": 1300
+  },
+  {
+   "t_s": 3.853,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 8.005,
+   "type": "pop",
+   "hauteur": 0.8
+  },
+  {
+   "t_s": 8.874,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 10.120000000000001,
+   "type": "clic"
+  },
+  {
+   "t_s": 10.726,
+   "type": "gratte"
+  },
+  {
+   "t_s": 14.723,
+   "type": "gratte"
+  },
+  {
+   "t_s": 15.826,
+   "type": "pop",
+   "hauteur": 1.2
+  },
+  {
+   "t_s": 17.505,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 18.689,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 19.151,
+   "type": "bip",
+   "n": 2,
+   "hz": 880
+  },
+  {
+   "t_s": 20.936,
+   "type": "ding",
+   "hz": 880
+  },
+  {
+   "t_s": 21.85,
+   "type": "ding",
+   "hz": 880
+  },
+  {
+   "t_s": 22.416,
+   "type": "ding",
+   "hz": 660
+  },
+  {
+   "t_s": 23.314,
+   "type": "moteur",
+   "variante": "passe",
+   "duree_s": 1.6
+  },
+  {
+   "t_s": 25.053,
+   "type": "papier"
+  },
+  {
+   "t_s": 30.753,
+   "type": "papier"
+  },
+  {
+   "t_s": 33.662,
+   "type": "papier"
+  },
+  {
+   "t_s": 37.359,
+   "type": "tampon"
+  },
+  {
+   "t_s": 37.991,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 41.097,
+   "type": "gratte"
+  },
+  {
+   "t_s": 42.359,
+   "type": "pop"
+  },
+  {
+   "t_s": 44.887,
+   "type": "pop",
+   "hauteur": 1.2
+  },
+  {
+   "t_s": 46.897,
+   "type": "whoosh",
+   "sens": "gauche"
+  },
+  {
+   "t_s": 51.283,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 54.676,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 55.599,
+   "type": "whoosh"
+  },
+  {
+   "t_s": 58.088,
+   "type": "trombone",
+   "gain_db": -8
+  },
+  {
+   "t_s": 61.063,
+   "type": "pop"
+  },
+  {
+   "t_s": 64.243,
+   "type": "pop",
+   "hauteur": 1.2
+  }
+ ]
+}

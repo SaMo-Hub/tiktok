@@ -1,0 +1,184 @@
+{
+  "slug": "2026-11-12-doubler-de-taille",
+  "title": "Et si tu doublais de taille toutes les heures ?",
+  "voice": {
+    "engine": "edge-tts",
+    "name": "fr-FR-HenriNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "shot": "ouverture",
+      "text": "Tu mesures sept mille kilomètres.",
+      "pause": 0.15
+    },
+    {
+      "id": "s01b",
+      "shot": "chambre",
+      "text": "Et hier matin, tu faisais un mètre soixante-quinze.",
+      "pause": 0.3
+    },
+    {
+      "id": "s02",
+      "shot": "regle",
+      "text": "Nouvelle règle : toutes les heures, ta taille double.",
+      "pause": 0.3
+    },
+    {
+      "id": "s03",
+      "shot": "plafond",
+      "text": "Huit heures : trois mètres cinquante. Ta tête cogne le plafond.",
+      "pause": 0.2
+    },
+    {
+      "id": "s03b",
+      "shot": "porte",
+      "text": "Pour sortir, tu passes la porte à quatre pattes.",
+      "pause": 0.3
+    },
+    {
+      "id": "s04",
+      "shot": "basket",
+      "text": "Neuf heures : sept mètres. Au début, c'est génial.",
+      "pause": 0.15
+    },
+    {
+      "id": "s04b",
+      "shot": "basket",
+      "text": "Tu marques au basket sans sauter.",
+      "pause": 0.2
+    },
+    {
+      "id": "s04c",
+      "shot": "bouchons",
+      "text": "Les embouteillages, tu les enjambes.",
+      "pause": 0.35
+    },
+    {
+      "id": "c1",
+      "shot": "carte1",
+      "text": "Mesure numéro un : midi.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05",
+      "shot": "immeuble",
+      "text": "Cinquante-six mètres. Plus haut qu'un immeuble de dix-huit étages.",
+      "pause": 0.25
+    },
+    {
+      "id": "s05b",
+      "shot": "balance",
+      "text": "Mais ton poids, lui, est multiplié par huit à chaque heure.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05c",
+      "shot": "balance",
+      "text": "Deux mille trois cents tonnes.",
+      "pause": 0.15
+    },
+    {
+      "id": "s05f",
+      "shot": "balance",
+      "text": "Ton pèse-personne n'a pas survécu.",
+      "pause": 0.3
+    },
+    {
+      "id": "s05d",
+      "shot": "alarmes",
+      "text": "À chaque pas, toutes les alarmes de voitures hurlent.",
+      "pause": 0.2
+    },
+    {
+      "id": "s05e",
+      "shot": "pizzas",
+      "text": "Et ton déjeuner, c'est un camion entier de pizzas.",
+      "pause": 0.35
+    },
+    {
+      "id": "c2",
+      "shot": "carte2",
+      "text": "Mesure numéro deux : seize heures.",
+      "pause": 0.3
+    },
+    {
+      "id": "s06",
+      "shot": "tour",
+      "text": "Neuf cents mètres. Tu dépasses la plus haute tour du monde.",
+      "pause": 0.25
+    },
+    {
+      "id": "s06b",
+      "shot": "sms",
+      "text": "Ton patron t'écrit : « Tu viens au bureau ? »",
+      "pause": 0.15
+    },
+    {
+      "id": "s06c",
+      "shot": "cheville",
+      "text": "Le bureau t'arrive à la cheville.",
+      "pause": 0.2
+    },
+    {
+      "id": "s06d",
+      "shot": "cheville",
+      "text": "Tu réponds : « Je suis juste à côté. »",
+      "pause": 0.35
+    },
+    {
+      "id": "s07",
+      "shot": "avions",
+      "text": "Vingt heures : quatorze kilomètres. Les avions passent sous ton menton.",
+      "pause": 0.35
+    },
+    {
+      "id": "c3",
+      "shot": "carte3",
+      "text": "Mesure numéro trois : une heure du matin.",
+      "pause": 0.3
+    },
+    {
+      "id": "s08",
+      "shot": "station",
+      "text": "Quatre cent soixante kilomètres. La Station spatiale te passe devant les yeux.",
+      "pause": 0.15
+    },
+    {
+      "id": "s08c",
+      "shot": "station",
+      "text": "Un astronaute te fait coucou.",
+      "pause": 0.35
+    },
+    {
+      "id": "s08b",
+      "shot": "seul",
+      "text": "Tu ne peux plus rentrer chez toi. Ni nulle part.",
+      "pause": 0.35
+    },
+    {
+      "id": "s09",
+      "shot": "fin",
+      "text": "Cinq heures du matin. Tu fais plus de la moitié de la Terre.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09b",
+      "shot": "fin",
+      "text": "Et là, ton téléphone vibre. C'est ta mère.",
+      "pause": 0.2
+    },
+    {
+      "id": "s09c",
+      "shot": "fin",
+      "text": "Mange un peu, tu es tout maigre.",
+      "pause": 0.6,
+      "voice": {
+        "name": "fr-FR-DeniseNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    }
+  ]
+}

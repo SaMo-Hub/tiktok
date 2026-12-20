@@ -1,0 +1,147 @@
+[
+ {
+  "id": "accroche",
+  "line": 0
+ },
+ {
+  "id": "pire",
+  "line": 0,
+  "word": "pire"
+ },
+ {
+  "id": "jumeaux",
+  "line": 1,
+  "transition": "whip"
+ },
+ {
+  "id": "hotesse",
+  "line": 2,
+  "transition": "fade"
+ },
+ {
+  "id": "olympic",
+  "line": 2,
+  "word": "l'Olympic"
+ },
+ {
+  "id": "croiseur",
+  "line": 3
+ },
+ {
+  "id": "choc",
+  "line": 3,
+  "word": "l'éperonne"
+ },
+ {
+  "id": "trou",
+  "line": 4
+ },
+ {
+  "id": "aucun",
+  "line": 4,
+  "word": "et"
+ },
+ {
+  "id": "embarque",
+  "line": 5,
+  "transition": "fade"
+ },
+ {
+  "id": "titanic",
+  "line": 5,
+  "word": "jumeau"
+ },
+ {
+  "id": "iceberg",
+  "line": 6,
+  "transition": "fade"
+ },
+ {
+  "id": "canot16",
+  "line": 6,
+  "word": "on"
+ },
+ {
+  "id": "bebe",
+  "line": 7
+ },
+ {
+  "id": "arrache",
+  "line": 8,
+  "transition": "fade"
+ },
+ {
+  "id": "brosse",
+  "line": 9,
+  "transition": "whip"
+ },
+ {
+  "id": "salle",
+  "line": 10,
+  "transition": "fade"
+ },
+ {
+  "id": "britannic",
+  "line": 10,
+  "word": "troisième"
+ },
+ {
+  "id": "renforce",
+  "line": 10,
+  "word": "renforcé",
+  "transition": "whip"
+ },
+ {
+  "id": "mine",
+  "line": 11,
+  "transition": "fade"
+ },
+ {
+  "id": "hublots",
+  "line": 12,
+  "transition": "whip"
+ },
+ {
+  "id": "porte",
+  "line": 13,
+  "transition": "whip"
+ },
+ {
+  "id": "coule",
+  "line": 14,
+  "transition": "whip"
+ },
+ {
+  "id": "bonne",
+  "line": 15
+ },
+ {
+  "id": "mauvaise",
+  "line": 15,
+  "word": "Mauvaise"
+ },
+ {
+  "id": "aspire",
+  "line": 16
+ },
+ {
+  "id": "quille",
+  "line": 16,
+  "word": "et"
+ },
+ {
+  "id": "medecin",
+  "line": 17,
+  "transition": "fade"
+ },
+ {
+  "id": "sauve",
+  "line": 18,
+  "transition": "fade"
+ },
+ {
+  "id": "fin",
+  "line": 18,
+  "word": "avant"
+ }
+]

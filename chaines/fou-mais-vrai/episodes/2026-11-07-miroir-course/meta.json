@@ -1,0 +1,39 @@
+{
+  "titre": "Le miroir qui a truqué une course de chevaux",
+  "legende": "Un simple miroir de poche plus rapide que les chevaux 🪞🐎 En 1891, à Brooklyn, l'hippodrome de Gravesend coupe les fils des bookmakers. Riposte : drapeaux, parapluies, pigeons voyageurs, arbres loués 100 $ par jour, et même un haut-de-forme à ampoule. Puis à Cincinnati, John Payne trouve bien plus simple. Quelle combine tu aurais choisie ?",
+  "hashtags": [
+    "#foumaisvrai",
+    "#histoire",
+    "#courseshippiques",
+    "#chevaux",
+    "#anecdote",
+    "#lesaviezvous"
+  ],
+  "duree_s": 73.5,
+  "couverture": {
+    "image_s": 3.6,
+    "texte": "LE GAGNANT AVANT LES AUTRES"
+  },
+  "etiquette_ia": false,
+  "musique": {
+    "fichier": "musique.mp3 (composée pour l'épisode, pipeline/musique)",
+    "attribution": null
+  },
+  "commentaire_sources": "Sources : « The Great Racetrack Caper », American Heritage, vol. 19 n° 5, août 1968 (Gravesend, 1891 : fils coupés, pigeons truqués par les Pinkerton, arbres loués 100 $ par jour, haut-de-forme à lampe) ; William Poundstone, Fortune's Formula (2005), prologue « The Wire Service » (le miroir de John Payne, Mont Tennes en 1907) ; Crime Magazine, « The History of the Race Wire Service ». Personnages et décors : illustrations.",
+  "style": "v2 : rendu encré, caméra en glissés, marionnette toon2, musique composée ; carton de promesse dès l'image 0 ; gabarit « la guerre des ruses »",
+  "voix": "max",
+  "statut": "publiée",
+  "pret_a_publier": true,
+  "publication": {
+    "buffer_post": "6aeec0c7af7e526d4303839a",
+    "prevue": "2026-11-08T19:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/fou-mais-vrai/2026-11-07-miroir-course",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1794031812/tiktok/fou-mais-vrai/2026-11-07-miroir-course.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-11-08T18:03:53.077Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7705862602634595616"
+  }
+}

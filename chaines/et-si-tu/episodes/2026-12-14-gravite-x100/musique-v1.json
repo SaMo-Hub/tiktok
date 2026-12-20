@@ -1,0 +1,28 @@
+{
+  "duree_s": 560.63,
+  "tonalite": "ré mineur",
+  "tempo": 108,
+  "graine": 21,
+  "sous_voix_lu": 17,
+  "remontee_db": 3,
+  "sections": [
+    {"debut_s": 0, "fin_s": 39.64, "ambiance": "comique"},
+    {"debut_s": 39.64, "fin_s": 118.61, "ambiance": "enquete"},
+    {"debut_s": 118.61, "fin_s": 167.15, "ambiance": "comique", "instrument": "sifflet"},
+    {"debut_s": 167.15, "fin_s": 212.17, "ambiance": "enquete"},
+    {"debut_s": 212.17, "fin_s": 286.43, "ambiance": "comique"},
+    {"debut_s": 286.43, "fin_s": 326.26, "ambiance": "comique", "instrument": "fifre"},
+    {"debut_s": 326.26, "fin_s": 364.13, "ambiance": "tension"},
+    {"debut_s": 364.13, "fin_s": 421.42, "ambiance": "calme"},
+    {"debut_s": 421.42, "fin_s": 488.05, "ambiance": "tension"},
+    {"debut_s": 488.05, "fin_s": 514.31, "ambiance": "revelation"},
+    {"debut_s": 514.31, "fin_s": 527.8, "ambiance": "calme"},
+    {"debut_s": 527.8, "fin_s": 556.56, "ambiance": "comique"},
+    {"debut_s": 556.56, "fin_s": 560.63, "ambiance": "final"}
+  ],
+  "evenements": [
+    {"t_s": 488.05, "type": "montee", "duree_s": 1.6, "accent": true},
+    {"t_s": 527.8, "type": "stab"}
+  ],
+  "bruitages": []
+}

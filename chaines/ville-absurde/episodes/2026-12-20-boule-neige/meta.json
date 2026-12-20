@@ -1,0 +1,48 @@
+{
+  "titre": "La boule à neige",
+  "source": "essais/style-roblox/out/t4/boule/boule-v3-brut.mp4",
+  "pret_a_publier": true,
+  "publier_avant": "2026-12-24",
+  "etiquette_ia": false,
+  "texte_tiktok": "Dans cette ville, on vit dans une boule à neige… et le Père Noël n'est jamais venu ❄️🎄 Envoie ça à quelqu'un qui y croit encore 👇\n#noel #histoire #animation #roblox",
+  "couverture": {
+    "image_s": 48.3,
+    "texte_a_ajouter_dans_l_appli": "LE PÈRE NOËL N'EST JAMAIS VENU"
+  },
+  "note": "v3c (19/12/2026) : épisode unique, 99,2 s, voix de Sacha + bruitages, rires avec la voix de Sacha, passage du Père Noël par la fissure refait (1,5 s de silence ajoutées après « Même les toutes petites »), pas de carton « À suivre », -14,2 LUFS. À valider par Sacha avant publication. Créneau du soir 20/12 à 17 h = brouillon-rappel. | 20/12/2026 : passée au créneau du matin (10 h, automatique) à la demande de Sacha ; musique du catalogue mixée bas, original sans musique : render-sans-musique.mp4.",
+  "rappel": false,
+  "publication_annulee": {
+    "motif": "19/12 19 h 01 : post Buffer déclenché en avance (notification seule, jamais publié sur TikTok : 7 vidéos sur le profil le 20/12 à 0 h)",
+    "ancien": {
+      "buffer_post": "6b268f37f5ecdd771cc9afe5",
+      "prevue": "2026-12-20T17:00:00+01:00",
+      "media": {
+        "public_id": "tiktok/ville-absurde/2026-12-20-boule-neige",
+        "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797689137/tiktok/ville-absurde/2026-12-20-boule-neige.mp4",
+        "supprime": true
+      },
+      "statut": "publiée",
+      "notification": "2026-12-20T16:00:00+01:00",
+      "publiee_le": "2026-12-19T18:01:29.249Z",
+      "lien": null
+    }
+  },
+  "musique": {
+    "fichier": "ambient-observing-the-star.mp3",
+    "attribution": null,
+    "niveau": "-34 LUFS sous une voix à -14"
+  },
+  "publication": {
+    "buffer_post": "6b270ffbba690c34a106ad1a",
+    "prevue": "2026-12-20T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-20-boule-neige",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797722102/tiktok/ville-absurde/2026-12-20-boule-neige.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-20T09:02:38.531Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721308582515412263"
+  },
+  "statut": "publiée"
+}

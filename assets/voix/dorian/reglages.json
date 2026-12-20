@@ -1,0 +1,5 @@
+{
+ "source": "ElevenLabs Voice Design (« Voice 9.3 », jeune homme français nonchalant, confiant, insolent), créée par Sacha le 20/12/2026 (original-elevenlabs.mp3, texte d'aperçu transcrit par mlx-whisper)",
+ "note": "Dorian (Costard blanc), narrateur et répliques ; référence = 12,4 premières secondes, clonée telle quelle par outils/voix",
+ "precision": "float32"
+}
