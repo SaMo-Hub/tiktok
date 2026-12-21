@@ -1,0 +1,23 @@
+{
+  "skill_name": "copier-style",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "regarde les vidéos de cityofmoussa sur tiktok, je veux qu'on reprenne exactement leur style de persos et de décors pour une nouvelle chaîne. commence par les persos",
+      "expected_output": "Essai essais/style-moussa/ créé ; corpus de 5-10 vidéos récentes (refs.py) ; STYLE.md rempli de mesures avec ses 5 traits ; choix.json ; références de visages alignées ; œil de base construit en SVG à calques et comparé (planche comparer.py + journal) avant tout assemblage ; aucun décor ni vidéo lancés avant la validation des personnages.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "le visage de Romy c'est pas de la même qualité que chez toromation, les yeux sont pas pareils. corrige",
+      "expected_output": "Retour à la brique œil (pas de retouche globale) : relevé chiffré sur les références alignées de essais/style-toro, comparaison comparer.py avant/après avec chiffres du journal, correction de la forme avant la couleur, vérification que l'étude n'a pas bougé, planche unique montrée avec chemin absolu.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "je veux le même rythme et la même caméra que The Black Orb sur nos épisodes anime cube, fais une séquence de test",
+      "expected_output": "Mesures de la référence (refs.py, camera.py, analyse_videos.py ou analyses déjà faites dans docs/veille/), séquence témoin de 5-10 s refaite plan pour plan, vidéo cote_a_cote.py normale et ralentie, contrôles sauts.py et controle_images.py, relecture à 4 images/s avant de montrer.",
+      "files": []
+    }
+  ]
+}
