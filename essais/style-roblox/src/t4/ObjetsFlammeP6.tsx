@@ -184,7 +184,7 @@ export const RubanOmbre: React.FC<{pied: V3; cible: V3; u: number; t: number; ep
 // ---------------------------------------------------------------- filets de lumière aspirés par la gueule
 export type Filet = {src: V3; t0: number; c?: string};
 /** Chaque filet : une lueur qui quitte sa source, se tord et file vers la gueule `cible` en `dur` s, avec une traîne. */
-export const Filets: React.FC<{liste: Filet[]; cible: V3; t: number; dur?: number; s?: number}> = ({liste, cible, t, dur = 0.7, s = 1}) => <>
+export const Filets: React.FC<{liste: Filet[]; cible: V3; t: number; dur?: number; s?: number; entree?: number}> = ({liste, cible, t, dur = 0.7, s = 1, entree = 0}) => <>
 	{liste.map((f, i) => {
 		const u = (t - f.t0) / dur;
 		if (u < 0 || u > 1.25) return null;
@@ -193,7 +193,7 @@ export const Filets: React.FC<{liste: Filet[]; cible: V3; t: number; dur?: numbe
 			const a = 1 - e, b = e;
 			return [a * a * f.src[0] + 2 * a * b * m[0] + b * b * cible[0], a * a * f.src[1] + 2 * a * b * m[1] + b * b * cible[1], a * a * f.src[2] + 2 * a * b * m[2] + b * b * cible[2]];
 		};
-		const o = cl(1.25 - u, 0, 1);
+		const o = cl(1.25 - u, 0, 1) * (entree > 0 ? lis(cl((t - f.t0) / entree, 0, 1)) : 1);   // `entree` : fondu d'apparition en s (v4 : plus de halo qui surgit d'un coup près de la caméra)
 		return <React.Fragment key={i}>
 			{Array.from({length: 7}, (_, j) => {const k = cl(u - j * 0.045, 0, 1); return <Halo key={j} p={pos(k)} c={f.c ?? "#ffc070"} s={(1 - j * 0.11) * 2.6 * s} o={o * (1 - j * 0.12)} />;})}
 		</React.Fragment>;
@@ -333,3 +333,53 @@ export const Grimoire: React.FC<{p: V3; ouvert: number; t: number; s?: number; r
 
 // ---------------------------------------------------------------- compteur 1 000 → 10 000
 export const formatCompteur = (n: number) => Math.round(n).toLocaleString("fr-FR").replace(/ | /g, " ");
+
+// ---------------------------------------------------------------- le noir qui engloutit une lanterne (a27 v4, plan 3b)
+const MAT_MASSE = new THREE.MeshBasicMaterial({color: "#030208"});
+const MAT_MASSE_L = new THREE.MeshBasicMaterial({color: new THREE.Color(1.6, 0.5, 3.2), transparent: true, opacity: 0.45, depthWrite: false, side: THREE.BackSide, blending: THREE.AdditiveBlending, toneMapped: false});
+const MAT_TENT = new THREE.MeshBasicMaterial({color: "#030208"});
+const MAT_TENT_L = new THREE.MeshBasicMaterial({color: new THREE.Color(1.5, 0.45, 3.0), transparent: true, opacity: 0.55, depthWrite: false, side: THREE.BackSide, blending: THREE.AdditiveBlending, toneMapped: false});
+/** Tube qui s'effile de l'origine (rayon `r`) vers la tête (40 % de `r`). */
+const tubeNoir = (pts: THREE.Vector3[], r: number, seg = 26) => {
+	const cur = new THREE.CatmullRomCurve3(pts), g = new THREE.TubeGeometry(cur, seg, r, 6, false), p = g.getAttribute("position");
+	for (let i = 0; i <= seg; i++) {const c = cur.getPointAt(i / seg), k = 1 - 0.6 * Math.pow(i / seg, 0.8); for (let j = 0; j <= 6; j++) {const q = i * 7 + j; p.setXYZ(q, c.x + (p.getX(q) - c.x) * k, c.y + (p.getY(q) - c.y) * k, c.z + (p.getZ(q) - c.z) * k);}}
+	return g;
+};
+/** Le noir de l'ombre arrive sur la lanterne `c` (centre de sa cage), l'enveloppe et l'étouffe : vrilles à liseré violet qui s'enroulent, masse noire qui gonfle,
+ *  nappe noire qui s'étend au sol (`sol` = pied du poteau). `u` 0…1 = avancement (vrilles 0→0,55, masse 0,3→0,9, nappe 0→0,7). */
+export const NoirAvale: React.FC<{c: V3; sol: V3; u: number; t: number; r?: number; nappe?: boolean; dec?: V3}> = ({c, sol, u, t, r = 0, nappe = true, dec = [0, 0, 0]}) => {
+	const N = 7;
+	const vrilles = useMemo(() => Array.from({length: N}, (_, i) => {
+		const a = (i / N) * Math.PI * 2 + 0.6, far = 3.6 + 3.4 * hash(i, 1);
+		return {o: new THREE.Vector3(c[0] + dec[0] + Math.cos(a) * far * 1.1, c[1] + dec[1] + 2 + 7 * hash(i, 2) - 3, c[2] + dec[2] - 3 - Math.abs(Math.sin(a)) * far), a, w: 0.12 + 0.08 * hash(i, 3), g: i};
+	}), [c[0], c[1], c[2]]);
+	const geos = useMemo(() => vrilles.map((v, i) => {
+		const h = lis(k01(u, 0.0 + 0.02 * i, 0.4 + 0.02 * i)) * (1 - lis(k01(r, 0.15 + 0.04 * i, 0.75 + 0.04 * i)));
+		if (h < 0.02) return null;
+		const pts: THREE.Vector3[] = [], K = 14;
+		for (let k = 0; k <= K; k++) {
+			const s = (k / K) * h;     // 0 = origine, 1 = enroulée sur la cage
+			const q = new THREE.Vector3().lerpVectors(v.o, new THREE.Vector3(c[0], c[1], c[2]), s * s * (3 - 2 * s) * 0.6 + s * 0.4);
+			const spir = Math.pow(s, 3) * 3.4 * Math.PI, rr = (1 - s) * 0.1 + 0.62 * Math.pow(s, 3) * (0.6 + 0.4 * Math.sin(i));
+			q.x += Math.cos(spir + v.a) * rr + Math.sin(s * 9 + t * 7 + i) * 0.28 * (1 - s); q.z += Math.sin(spir + v.a) * rr; q.y += Math.sin(spir * 0.5 + i) * rr * 0.5 + 1.4 * Math.sin(s * 3 + t * 4 + i) * (1 - s);
+			pts.push(q);
+		}
+		return {a: tubeNoir(pts, v.w + 0.2 * lis(h)), b: tubeNoir(pts, (v.w + 0.2 * lis(h)) * 1.3)};
+	}), [Math.floor(t * 30), u.toFixed(3), r.toFixed(3), vrilles]);
+	React.useEffect(() => () => {geos.forEach((g) => {g?.a.dispose(); g?.b.dispose();});}, [geos]);
+	const m = lis(k01(u, 0.2, 0.7)) * (1 - lis(k01(r, 0.0, 0.7))), nap = lis(k01(u, 0.0, 0.7)) * (1 - lis(k01(r, 0.1, 0.9)));
+	const boules = useMemo(() => Array.from({length: 9}, (_, i) => ({d: [Math.cos(i * 2.4) * 0.4, Math.sin(i * 1.7) * 0.5, Math.sin(i * 2.4) * 0.4] as V3, r: 0.36 + 0.2 * hash(i, 5)})), []);
+	return <>
+		{geos.map((g, i) => g ? <React.Fragment key={i}><mesh geometry={g.a} material={MAT_TENT} renderOrder={4} /><mesh geometry={g.b} material={MAT_TENT_L} renderOrder={3} /></React.Fragment> : null)}
+		{m > 0.01 && <group position={c}>
+			{boules.map((b, i) => {const wob = 1 + 0.1 * Math.sin(t * 8 + i * 1.9), r = b.r * m * wob; return <group key={i} position={[b.d[0] * (1 - m * 0.4), b.d[1] * (1 - m * 0.4) + 0.05, b.d[2] * (1 - m * 0.4)]}>
+				<mesh material={MAT_MASSE} scale={r} renderOrder={5}><sphereGeometry args={[1, 14, 10]} /></mesh>
+				<mesh material={MAT_MASSE_L} scale={r * 1.08} renderOrder={3}><sphereGeometry args={[1, 14, 10]} /></mesh>
+			</group>;})}
+		</group>}
+		{nappe && nap > 0.01 && <group position={[sol[0], 0.09, sol[2]]} rotation={[-Math.PI / 2, 0, 0]}>
+			<mesh renderOrder={2}><circleGeometry args={[0.4 + 3.4 * nap, 36]} /><meshBasicMaterial color="#020106" transparent opacity={0.9} depthWrite={false} /></mesh>
+			<mesh position={[0, 0, 0.01]} renderOrder={3}><ringGeometry args={[(0.4 + 3.4 * nap) * 0.97, (0.4 + 3.4 * nap) * 1.07, 36]} /><meshBasicMaterial color={new THREE.Color(1.4, 0.42, 2.8)} transparent opacity={0.6} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} /></mesh>
+		</group>}
+	</>;
+};

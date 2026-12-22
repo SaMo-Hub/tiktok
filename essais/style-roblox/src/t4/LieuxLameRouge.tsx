@@ -703,10 +703,45 @@ const texOmbreLame = (a: number) => {
 	for (let k = 0; k <= 5; k++) g.fillRect(0, Math.min(634, k * 128) - 4, 256, 8);
 	tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; cacheOmbre.set(q, tx); return tx;
 };
+/** v6 (21/12/2026, a43 p1) : papier éclairé en blanc chaud/orange par derrière, ombre noire nette de l'adulte, lame à cœur clair et halo rouge épais ;
+ *  `a` = 0…1 (basse → levée), le geste « abat » se commande en rebaissant `a`. */
+const cacheOmbre6 = new Map<number, THREE.Texture>();
+const texOmbreLame6 = (a: number) => {
+	const q = Math.round(cl(a) * 16) / 16; let tx = cacheOmbre6.get(q); if (tx) return tx;
+	const c = document.createElement("canvas"); c.width = 256; c.height = 640; const g = c.getContext("2d")!;
+	const d = g.createRadialGradient(170, 240, 10, 150, 320, 430); d.addColorStop(0, "#fff6e0"); d.addColorStop(0.3, "#ffd08a"); d.addColorStop(0.7, "#e8742a"); d.addColorStop(1, "#7a2a12");
+	g.fillStyle = d; g.fillRect(0, 0, 256, 640);
+	const th = THREE.MathUtils.lerp(-0.25, -1.35, q), hx = 168, hy = THREE.MathUtils.lerp(340, 180, q), L = 230;
+	g.save(); g.filter = "blur(2px)"; g.fillStyle = "rgba(8,0,2,0.97)";
+	g.beginPath(); g.ellipse(112, 190, 34, 40, 0, 0, 7); g.fill();
+	g.beginPath(); g.moveTo(40, 640); g.lineTo(52, 300); g.quadraticCurveTo(112, 236, 172, 300); g.lineTo(196, 640); g.closePath(); g.fill();
+	g.lineWidth = 26; g.lineCap = "round"; g.strokeStyle = "rgba(8,0,2,0.97)";
+	g.beginPath(); g.moveTo(160, 310); g.lineTo(hx, hy); g.stroke();
+	g.beginPath(); g.arc(hx, hy, 17, 0, 7); g.fill();
+	g.restore();
+	const lame = () => {g.beginPath(); g.moveTo(hx, hy); g.quadraticCurveTo(hx + Math.cos(th) * L * 0.55, hy + Math.sin(th) * L * 0.55 - 6, hx + Math.cos(th) * L, hy + Math.sin(th) * L); g.stroke();};
+	g.save(); g.lineCap = "round"; g.shadowColor = "#ff1a2a"; g.shadowBlur = 40; g.strokeStyle = "rgba(255,30,50,0.85)"; g.lineWidth = 34; lame();
+	g.shadowBlur = 14; g.strokeStyle = "#ff3040"; g.lineWidth = 18; lame();
+	g.shadowBlur = 0; g.strokeStyle = "#fff4ec"; g.lineWidth = 6; lame(); g.restore();
+	g.fillStyle = "rgba(40,10,6,0.55)";
+	for (let i = 0; i <= 2; i++) g.fillRect(Math.min(250, i * 128) - 3, 0, 6, 640);
+	for (let k = 0; k <= 5; k++) g.fillRect(0, Math.min(637, k * 128) - 3, 256, 6);
+	tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; cacheOmbre6.set(q, tx); return tx;
+};
+let TEX_SHOJI_CHAUD: THREE.Texture | null = null;
+const shojiChaud = () => {
+	if (TEX_SHOJI_CHAUD) return TEX_SHOJI_CHAUD;
+	const c = document.createElement("canvas"); c.width = 256; c.height = 640; const g = c.getContext("2d")!;
+	const d = g.createRadialGradient(0, 240, 10, 60, 300, 420); d.addColorStop(0, "#fff6e0"); d.addColorStop(0.45, "#ffc880"); d.addColorStop(1, "#8a3a18");
+	g.fillStyle = d; g.fillRect(0, 0, 256, 640); g.fillStyle = "rgba(40,10,6,0.55)";
+	for (let i = 0; i <= 2; i++) g.fillRect(Math.min(250, i * 128) - 3, 0, 6, 640);
+	for (let k = 0; k <= 5; k++) g.fillRect(0, Math.min(637, k * 128) - 3, 256, 6);
+	TEX_SHOJI_CHAUD = new THREE.CanvasTexture(c); TEX_SHOJI_CHAUD.colorSpace = THREE.SRGBColorSpace; return TEX_SHOJI_CHAUD;
+};
 /** Couloir de la maison des parents, la nuit ; derrière la porte de papier, une lame rouge levée projette son ombre sur le papier
  *  et la lumière rouge passe par l'entrebâillement jusque sur le mur d'en face. `rouge` 0…1 = force du rouge (au-delà de 0,7 il
  *  envahit le couloir), `lame` 0…1 = la lame se lève, `ouvert` 0…1 = entrebâillement (le panneau de gauche glisse). */
-export const MaisonLR: React.FC<{t: number; rouge?: number; lame?: number; ouvert?: number}> = ({t, rouge = 0.7, lame = 1, ouvert = 0.35}) => {
+export const MaisonLR: React.FC<{t: number; rouge?: number; lame?: number; ouvert?: number; chaud?: boolean}> = ({t, rouge = 0.7, lame = 1, ouvert = 0.35, chaud = false}) => {
 	const lots = useMemo(() => {
 		const mur = matJeu("lr-m-mur", enduit("lr-m-mur", "#c8bea8"), 3, {rug: 0.95});
 		const bois = matJeu("lr-m-bois", bois2("lr-m-bois", "#3a2618", 3), [0.8, 3], {rug: 0.8});
@@ -731,9 +766,10 @@ export const MaisonLR: React.FC<{t: number; rouge?: number; lame?: number; ouver
 	const k = cl(rouge), gap = 0.45 + 0.9 * cl(ouvert) + 0.5 * cl((k - 0.7) / 0.3);
 	const pul = 1 + 0.06 * Math.sin(t * 7) + 0.04 * Math.sin(t * 13);
 	const papierOmbre = useMemo(() => new THREE.MeshBasicMaterial({toneMapped: false}), []);
-	papierOmbre.map = texOmbreLame(lame); papierOmbre.color.setScalar(0.25 + 1.05 * k * pul); papierOmbre.needsUpdate = true;
-	const papier = useMemo(() => new THREE.MeshBasicMaterial({toneMapped: false, map: shojiRouge()}), []);
-	papier.color.setScalar(0.2 + 0.9 * k * pul);
+	papierOmbre.map = chaud ? texOmbreLame6(lame) : texOmbreLame(lame); papierOmbre.color.setScalar(chaud ? 0.3 + 0.95 * k * pul : 0.25 + 1.05 * k * pul); papierOmbre.needsUpdate = true;
+	const papier = useMemo(() => new THREE.MeshBasicMaterial({toneMapped: false}), []);
+	papier.map = chaud ? shojiChaud() : shojiRouge(); papier.needsUpdate = true;
+	papier.color.setScalar(chaud ? 0.3 + 0.9 * k * pul : 0.2 + 0.9 * k * pul);
 	return (
 		<group>
 			{lots.map(({m, g}, i) => <mesh key={i} geometry={g} material={m} castShadow receiveShadow />)}

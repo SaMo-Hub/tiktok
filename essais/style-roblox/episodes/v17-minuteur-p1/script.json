@@ -1,0 +1,149 @@
+{
+ "titre": "Le minuteur — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "lila": {
+   "voix": "nina",
+   "niveau_db": 0,
+   "par_ligne": true
+  }
+ },
+ "affichage": {},
+ "vitesse_commune": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, chaque fois que ma petite sœur me faisait un câlin, son minuteur baissait.",
+   0.6
+  ],
+  [
+   "narr",
+   "Ici, tout le monde a un minuteur au poignet. Il affiche exactement le temps qu'il te reste.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et quand ton cœur s'emballe, il va plus vite.",
+   0.35
+  ],
+  [
+   "narr",
+   "Les gens qui font des montagnes russes perdent quelques minutes. Les couples à leur premier rendez-vous perdent des heures.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et il y a une chose que personne ne fait jamais. Tu peux donner ton temps à quelqu'un. Mais seulement tout. D'un seul coup.",
+   0.35
+  ],
+  [
+   "narr",
+   "Mon grand-père disait : le temps, c'est la seule chose qui grandit quand on la partage.",
+   0.35
+  ],
+  [
+   "narr",
+   "Moi, c'est Hugo. J'ai treize ans. Mon minuteur affichait soixante-huit ans.",
+   0.35
+  ],
+  [
+   "narr",
+   "Ma petite sœur, Lila, a sept ans. Son minuteur affichait trois jours.",
+   0.5
+  ],
+  [
+   "narr",
+   "Maman pleurait dans la cuisine quand elle croyait qu'on dormait.",
+   0.35
+  ],
+  [
+   "narr",
+   "Le médecin a dit qu'il n'y avait rien à faire. Les minuteurs ne se trompent jamais.",
+   0.35
+  ],
+  [
+   "narr",
+   "Lila ne comprenait pas ce que voulaient dire les chiffres. Elle croyait que son minuteur était plus petit parce qu'elle était plus petite.",
+   0.35
+  ],
+  [
+   "narr",
+   "Mais j'ai remarqué un truc.",
+   0.5
+  ],
+  [
+   "narr",
+   "Tous les samedis, je faisais des pancakes en forme d'animaux à Lila. Elle riait tellement qu'elle n'arrivait plus à respirer.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et son minuteur baissait. Vite.",
+   0.45
+  ],
+  [
+   "narr",
+   "Quand je la portais sur mon dos, il baissait.",
+   0.35
+  ],
+  [
+   "narr",
+   "Quand elle me faisait un câlin le soir et me disait que j'étais son meilleur ami du monde entier, il baissait.",
+   0.35
+  ],
+  [
+   "narr",
+   "Seulement quand elle était avec moi.",
+   0.35,
+   {
+    "vitesse": 0.95
+   }
+  ],
+  [
+   "narr",
+   "J'étais en train de la tuer.",
+   0.9,
+   {
+    "vitesse": 0.8,
+    "silence": {
+     "apres": "J'étais",
+     "duree": 0.42
+    }
+   }
+  ],
+  [
+   "narr",
+   "Alors j'ai arrêté. Plus de pancakes. Plus de tours sur mon dos. J'ai fermé ma porte à clé.",
+   0.35
+  ],
+  [
+   "narr",
+   "Elle frappait tous les soirs.",
+   0.35
+  ],
+  [
+   "lila",
+   "Hugo, t'es fâché contre moi ?",
+   0.7,
+   {
+    "emotion": "triste"
+   }
+  ],
+  [
+   "narr",
+   "J'étais assis par terre, dos à la porte, en train de pleurer. Et je n'ai pas répondu.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le lendemain matin, je suis allé voir son minuteur pendant qu'elle dormait. Il avait baissé encore plus vite.",
+   0.35
+  ],
+  [
+   "narr",
+   "Son oreiller était trempé. Elle avait pleuré toute la nuit. Pour moi.",
+   0.9
+  ]
+ ]
+}

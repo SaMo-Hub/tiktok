@@ -19,6 +19,8 @@ BEAT = 60.0 / BPM
 E = BEAT / 2                      # croche
 BAR = 4 * BEAT
 LG = json.load(open(os.path.join(ICI, "lignes.json")))
+_MOTS = json.load(open(os.path.join(ICI, "mots.json")))["mots"]
+T_GRIS0 = [m for m in _MOTS if m["ligne"] == 0 and m["mot"].lower() == "dans"][1]["debut"]   # v4 : « Dans la première, cette nuit-là » (début de la séquence grise)
 T_CUT = LG[30]["debut"] - 0.13    # coupure nette avant « Elle devait mourir cette nuit »
 T_CARTON = LG[30]["fin"]          # fin de la voix
 T_FIN = T_CARTON + 2.7
@@ -51,7 +53,8 @@ def q(t):
 # C menace (lignes 0-2) · D première vie (3) · K montée (4) · E combat (5-16) · Z silence net · N nappe grave (17-21) · F Lina (22-26) · G Aurel (27-30)
 T_SIL0 = LG[16]["fin"] + 0.05
 T_SIL1 = T_SIL0 + 0.8
-SECTIONS = [(0.0, "C"), (q(LG[3]["debut"] - 0.2), "D"), (q(LG[4]["debut"] - 0.2), "K"), (q(LG[5]["debut"] - 0.15), "E"), (T_SIL0, "Z"), (T_SIL1, "N"),
+# v4 : P = passé gris de l'intro (lignes 0d-0f : arpège seul, sec, très filtré, sans nappe ni batterie), puis la menace reprend sur 1a-2c
+SECTIONS = [(0.0, "C"), (q(T_GRIS0 - 0.2), "P"), (q(LG[1]["debut"] - 0.2), "C"), (q(LG[3]["debut"] - 0.2), "D"), (q(LG[4]["debut"] - 0.2), "K"), (q(LG[5]["debut"] - 0.15), "E"), (T_SIL0, "Z"), (T_SIL1, "N"),
             (q(LG[22]["debut"] - 0.3), "F"), (q(LG[27]["debut"] - 0.3), "G")]
 DEB = {n: t for t, n in SECTIONS}
 DEB["H"] = T_CUT
@@ -180,6 +183,8 @@ def render(seg_start, seg_len, plan, seed):
             vel, cut, bright, wet = 0.8, 2600.0, 0.15, 0.32
         elif s == "D":
             vel, cut, dur, wet = 0.7, 1900.0, 0.5, 0.05
+        elif s == "P":
+            vel, cut, dur, wet = 0.55, 1500.0, 0.5, 0.05
         elif s == "E":
             vel, cut = 0.85 * inten(t), 5500.0
         elif s == "F":

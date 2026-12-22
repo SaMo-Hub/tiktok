@@ -10,7 +10,7 @@ def M(i, m, k=0, n=0):
     return round(w["debut"] + k * (w["fin"] - w["debut"]), 3)
 FIN = round(LG[-1]["fin"] + 0.35, 3)
 b = lambda t, typ, **o: {"t_s": round(t, 3), "type": typ, **o}
-T_CL = M(0, "cachots") - 0.12; T_OP = M(5, "Zéphine") - 0.1
+T_CL = M(0, "cachot") + 0.02; T_OP = M(5, "Zéphine") - 0.1   # v5 : la grille claque sur le mot « cachot » (Finale.tsx)
 T_FB = M(10, "gong") - 0.38; T_FBH = T_FB + 0.45
 T_W1 = M(11, "mur"); T_W2 = M(11, "deuxième"); T_W3 = M(11, "toute") - 0.05
 T_FONTE0 = M(12, "fondu") - 0.2; T_ETEINT = M(12, "éteinte")
@@ -19,15 +19,18 @@ T_LEVEE0 = M(18, "laissée") - 0.35
 T_AVALE = M(21, "avalé") + 0.1
 T_ENTRE = M(21, "Mon"); T_DIVE = T_ENTRE - 1.22; T_CLAC = T_ENTRE + 44 * 0.022 * 0.6 + 0.04; T_CHUTE = T_CLAC + 0.06   # v4 (FinaleSim.ts)
 T_J2 = M(23, "ai"); T_HIT = M(24, "même") + 0.05; T_MUR = T_HIT + 0.34
-T_DASH0 = 54.03; T_L1 = 54.33; T_L2 = M(24, "d'ombre") + 0.08   # v4 (FinaleSim.ts)
+T_DASH0 = T_J2 + 0.819; T_L1 = T_J2 + 1.119; T_L2 = M(24, "d'ombre") + 0.08   # v4 (FinaleSim.ts), v5 : relatifs à T_J2 (54,03 et 54,33 s avant l'intro)
 T_TOURNE0 = M(27, "retournée") - 0.3; T_SOURIT = M(27, "souri") - 0.4
-TC_SPARK = [M(1, "s'allumait") - 0.15, M(1, "même") - 0.05, M(1, "plus") - 0.05]
+TC_SPARK = [M(1, "s'allumait") + 0.02]   # v5 : une seule étincelle
 B = [
-    # ligne 0 : l'escalier du cachot, la porte claque
-    b(0.0, "ombre", duree_s=3.4, gain_db=-14), b(0.2, "raclement", duree_s=1.2, gain_db=-16),
-    b(T_CL - 0.04, "bois", gain_db=0), b(T_CL, "impact", gain_db=-1), b(T_CL + 0.12, "chute", gain_db=-9), b(T_CL + 0.2, "ding", hz=392, gain_db=-14),
+    # ligne 0 (v5) : la règle du monde (grondement grave sourd), la torche qui s'embrase, le souffle de l'orbe, la grille qui claque sur « cachot »
+    b(0.0, "ombre", duree_s=3.0, gain_db=-8), b(0.05, "ombre", duree_s=2.2, gain_db=-12),
+    b(1.05, "forge", gain_db=-13), b(1.2, "whoosh", gain_db=-16), b(1.9, "ombre", duree_s=1.2, gain_db=-7),
+    b(M(0, "La") - 0.05, "whoosh", gain_db=-15), b(M(0, "La"), "ombre", duree_s=1.3, gain_db=-7),
+    *[b(M(0, "orbe") - 0.2 + i * 0.1, "ding", hz=hz, gain_db=-24) for i, hz in enumerate((1568, 1760, 1319, 1976, 1480, 1175))],
+    b(T_CL - 0.42, "porte_grince", gain_db=-9), b(T_CL - 0.04, "bois", gain_db=0), b(T_CL, "impact", gain_db=-1), b(T_CL + 0.02, "raclement", duree_s=0.5, gain_db=-12), b(T_CL + 0.12, "chute", gain_db=-9), b(T_CL + 0.2, "ding", hz=392, gain_db=-14),
     # ligne 1 : trois étincelles qui meurent
-    *[b(t, "pop", gain_db=-11) for t in TC_SPARK], *[b(t + 0.02, "ding", hz=hz, gain_db=-12) for t, hz in zip(TC_SPARK, (3136, 2637, 2093))],
+    *[b(t, "pop", gain_db=-14) for t in TC_SPARK], *[b(t + 0.02, "ding", hz=hz, gain_db=-17) for t, hz in zip(TC_SPARK, (3136,))],
     b(L(1) + 1.3, "ombre", duree_s=1.8, gain_db=-14),
     # ligne 2 : l'arène au-dessus, la poussière tombe au rythme de la foule
     b(L(2) - 0.05, "foule", variante="acclamation", duree_s=2.2, gain_db=-15),
@@ -40,7 +43,7 @@ B = [
     b(T_OP - 0.03, "porte_grince", gain_db=-3), b(T_OP + 0.38, "impact", gain_db=-8), b(T_OP + 0.35, "foudre", duree_s=0.5, gain_db=-9),
     b(M(5, "volé") - 0.02, "clic", gain_db=-3), b(M(5, "volé") + 0.04, "clic", gain_db=-5), b(M(5, "volé") + 0.08, "ding", hz=2093, gain_db=-8),
     # ligne 6 : cours
-    b(16.95, "whoosh", gain_db=-5), b(16.95, "raclement", duree_s=0.95, gain_db=-8),
+    b(L(6) + 0.801, "whoosh", gain_db=-5), b(L(6) + 0.801, "raclement", duree_s=0.95, gain_db=-8),
     # ligne 7 : la chaise, le murmure des gradins
     b(L(7) - 0.1, "foule", variante="murmure", duree_s=2.2, gain_db=-12), b(M(7, "sourire") - 0.1, "ding", hz=1568, gain_db=-13),
     # ligne 8 : la porte de l'arène, l'acclamation

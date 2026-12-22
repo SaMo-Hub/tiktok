@@ -1,26 +1,24 @@
 # Liste des vidéos — Ville absurde
 
+**Priorités du 21/12/2026 (Sacha)** : 1. saison 2 du mur d'eau (`08d`, `08e`), 2. la fille qui arrête la pluie (`18`), 3. le minuteur (`19`). Séries sans vue supprimées le 21/12 : lunettes de papi, train de 1936, la mer s'en va, Doomsday, le pire cadeau.
+
 États : `[ ]` pas fait, `[~]` en cours, `[x]` fait. Scripts écrits dans `scripts/`. Gabarits à alterner : tendre / comique / merveille / court.
 
 ## Versions françaises des règles Instagram (16/12/2026, ordre de publication proposé)
 
 - [x] Dans cette ville, une moitié sous l'eau, l'autre dans le désert — merveille, le mur est une vague arrêtée (`scripts/08-vague.md` ; partie 1 rendue le 17/12 : `2026-12-17-mur-eau-p1`, suite : `idees/serie-mur-eau.md`)
-- [~] Dans cette ville, moins d'1 m 50 en décembre = lutin — série en 2 parties écrite le 17/12 (`scripts/10-lutins-p1.md`, `10b-lutins-p2.md` ; remplace le court `09-lutins.md`), à publier le 20 et le 21/12 au matin
+- [~] Dans cette ville, moins d'1 m 50 en décembre = lutin — série en 2 parties écrite le 17/12 (`scripts/10-lutins-p1.md`, `10b-lutins-p2.md` ), à publier le 20 et le 21/12 au matin
 - [x] Dans cette ville, on vit dans une boule à neige, et le Père Noël n'est jamais venu — épisode unique (`scripts/11-boule-neige.md`), `2026-12-20-boule-neige`, programmé le 20/12 à 17 h
-- [ ] Dans cette ville, tous les cent ans, la mer s'en va pendant une journée — merveille, la colline est une baleine (`scripts/11-mer-p1.md`, partie 1 seulement, en réserve)
 - [ ] Dans cette ville, une montagne de cadeaux, un seul exauce un vœu — avant le 24/12, la montagne grossit à cause des vœux (`scripts/07-montagne-cadeaux.md`)
 
 ## Écrits (16/12/2026)
 
-- [ ] Dans cette ville, à Noël, le pire cadeau devient le cadeau — court de 20 s, partage, avant le 24/12 (`scripts/03-pire-cadeau.md`)
 
 ## Séries dans le moule du « Mur d'eau » (19/12/2026, les 5 aimées par Sacha, écrites une par une)
 
 - [ ] Dans cette ville, une moitié vit le jour, l'autre la nuit — « La minute grise », 2 parties écrites le 19/12 (`scripts/13-minute-grise-p1.md`, `13b-minute-grise-p2.md`), **validée par Sacha le 19/12**
 - [ ] Dans cette ville, il neige toujours d'un côté de la rivière et il fait toujours été de l'autre — « Le pont d'une seule fois », 2 parties écrites le 19/12 (`scripts/14-pont-une-fois-p1.md`, `14b`), **validée le 19/12**
 - [ ] Dans cette ville, ceux d'en haut vivent sur les nuages et ceux d'en bas n'ont jamais vu le ciel — « La corde de lettres », 2 parties écrites le 19/12 (`scripts/15-corde-lettres-p1.md`, `15b`), **validée le 19/12**
-- [ ] Dans cette ville, les vivants et les fantômes partagent les mêmes maisons sans jamais se voir — « Les lunettes de papi », 2 parties écrites le 19/12 (`scripts/16-lunettes-fantomes-p1.md`, `16b`), **validée le 19/12**
-- [ ] Dans cette ville, un train passe une fois par an, et il vient du passé — « Le train de 1936 », 2 parties écrites le 19/12 (`scripts/17-train-1936-p1.md`, `17b`), **validée le 19/12**
 
 ## À écrire (refait le 20/12/2026 avec Sacha)
 
@@ -32,4 +30,4 @@ Le style voulu : une règle qui touche à la vie, à la mort, à l'amour ou au t
 - [ ] Dans cette ville, une fois par an, on peut appeler un mort pendant une minute depuis la cabine de la place — file de 4 km ; papi n'entend jamais que du silence
 - [ ] Dans cette ville, tes cheveux prennent la couleur de la personne que tu aimes le plus — un matin, ceux de Léo virent au roux, et il n'y a qu'une rousse dans sa classe (attention : proche des « cheveux emmêlés » de pepito2k27, garder une histoire à nous)
 - [ ] Dans cette ville, le jour de tes 12 ans, tu reçois une lettre de toi-même à 80 ans — celle de Léo ne contient qu'une phrase
-- [ ] Dans cette ville, tu n'as droit qu'à un seul « je t'aime » par an — Léo a gaspillé le sien le 1er janvier ; papi garde le sien depuis 1971
+- [ ] Dans cette ville, tu n'as droit qu'à un seul « je t'aime » par an — Léo a gaspillé le sien le 1er janvier ; papi garde le sien depuis 1971 — script écrit le 22/12 (`scripts/22-je-t-aime.md`, épisode unique, style Anime Cube, sortie le 31/12), à valider

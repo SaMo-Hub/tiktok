@@ -583,13 +583,14 @@ const FOUDRE = {teintes: ["#ffffff", "#e2b8ff", "#9440ff"], seuils: [0.3, 0.6] a
 /** Foudre : `eclair` = tubes brisés à cœur blanc et bord violet, ramifiés, qui frappent du ciel en 2 images, se redessinent
  *  toutes les 2-3 images, puis se rongent (impact : anneau, étincelles, flash) ; `sphere` = boule à alvéoles rose-blanc à bords
  *  violets, arcs qui la parcourent. */
-export const Foudre5: React.FC<{p: V3; age: number; dur?: number; forme?: "eclair" | "sphere"; h?: number; r?: number; seed?: number; lumiere?: number}> = ({p, age, dur = 2.6, forme = "eclair", h = 16, r = 2.2, seed = 6, lumiere = 220}) => {
+export const Foudre5: React.FC<{p: V3; age: number; dur?: number; forme?: "eclair" | "sphere"; h?: number; r?: number; seed?: number; lumiere?: number; /** départ de l'éclair relatif à `p` (défaut : le ciel) */ de?: V3}> = ({p, age, dur = 2.6, forme = "eclair", h: h0 = 16, r = 2.2, seed = 6, lumiere = 220, de}) => {
+	const h = de ? de[1] : h0;
 	const V = vie(age, dur, {nais: forme === "eclair" ? 0.07 : 0.16, fin: 0.6, flash: 1.4});
 	const m = useMemo(() => matFX({...FOUDRE, coord: "fresnel", bruit: {force: 0.25, echelle: [1, 3]}, defile: [0, -3], versBord: 0.2}), []);
 	const mS = useMemo(() => matFX({teintes: ["#fff4fb", "#ff8ad8", "#7a24e8"], seuils: [0.42, 0.8], coord: "alveoles", densite: 5.5, emissif: [2.4, 1.9, 1.5], bruit: {force: 0.1}, lisere: {c: "#ffd8ff", l: 0.06}, versBord: 0}), []);
 	const SPH = useMemo(() => new THREE.IcosahedronGeometry(1, 5), []);
 	const pas = Math.floor(age * 30 / 2.5);
-	const segs = useMemo(() => forme === "eclair" ? eclairChemin(new THREE.Vector3(1.5, h, -1), new THREE.Vector3(0, 0, 0), seed * 100 + pas) : [], [forme, h, seed, pas]);
+	const segs = useMemo(() => forme === "eclair" ? eclairChemin(de ? new THREE.Vector3(...de) : new THREE.Vector3(1.5, h, -1), new THREE.Vector3(0, 0, 0), seed * 100 + pas) : [], [forme, h, seed, pas, de?.join()]);
 	const arcs = useMemo(() => forme === "sphere" ? [0, 1, 2].flatMap((j) => {
 		const rr = alea(seed * 50 + pas * 3 + j), ax = new THREE.Vector3(rr() - 0.5, rr() - 0.5, rr() - 0.5).normalize(), u = new THREE.Vector3(0, 1, 0).cross(ax).normalize(), w = ax.clone().cross(u);
 		const pts: THREE.Vector3[] = [];

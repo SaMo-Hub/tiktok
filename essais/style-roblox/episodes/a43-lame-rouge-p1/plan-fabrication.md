@@ -179,3 +179,48 @@ Renvoie : chemins, durée, nombre de plans, écarts au plan et doutes. Pas de co
 **Contraintes** : d'autres sessions rendent en même temps (Doomsday, Le Système) : `--concurrency=1`, jamais de `npm install`,
 aucun fichier d'une autre série modifié (ajouts additifs seulement dans les fichiers communs). Supprime les rendus intermédiaires et
 vide `$TMPDIR/remotion-webpack-bundle-*` après chaque rendu ; sous 8 Go libres, arrête-toi et préviens-moi.
+
+---
+
+# v5 (21/12/2026) — nouvelle intro (lignes 0 à 5), retour de Sacha
+
+Retour : « même l'intro de la vidéo sur Yuna, je trouve que l'intro est pas ultra claire » (la lame devient rouge à 6 s, on apprend
+à 13 s que rouge = assassin). Règle : moule de Miko à la lettre (règle → code expliqué → héroïne → retournement vers 15 s).
+`script.json` : lignes 1 à 5 remplacées (29 lignes, numérotation inchangée ; v4 sauvegardée dans `v4/`). Narrateur seul, 3ᵉ personne.
+
+| ligne | texte |
+| --- | --- |
+| 0 | Dans ce monde, à quinze ans, ton sabre prend la couleur de ton âme. (inchangée) |
+| 1 | Bleu : tu gardes les remparts. |
+| 2 | Or : tu sers le roi. |
+| 3 | Rouge : tu es un assassin. On t'enferme, et personne ne te revoit. |
+| 4 | Yuna, elle, a vu une lame rouge tuer ses parents. Elle avait huit ans. |
+| 5 | Cette nuit, elle a eu quinze ans… et sa lame est devenue rouge. |
+| 6 → 28 | inchangées (« Et chaque fois qu'on arrête un rouge… ») |
+
+## Plans de l'intro (remplacent 0a à 5c ; 6a et la suite gardent leur mise en scène, recalées sur la nouvelle voix)
+- **0a** `t 0` — image choc : la lame rouge seule, **grande, en diagonale à travers l'image** (cadrage de l'ancien 0b), dans la nuit
+  bleue de la chambre ; déjà rouge à moitié à l'image 0, s'allume jusqu'à la pointe (0,5 → 1 en 0,6 s), lumière qui pulse le long du
+  fil. Elle occupe la moitié haute / le centre, **jamais sous les sous-titres**. Caméra déjà en mouvement. Texte : « LA LAME ROUGE »
+  en haut (remplace « MA LAME EST ROUGE », 1ʳᵉ personne).
+- **0b** « prend la couleur de ton âme » — trois sabres dressés côte à côte dans le noir, qui s'allument l'un après l'autre : bleu,
+  or, rouge (annonce le code). ~1,2 s.
+- **1a** « Bleu : » / **1b** « tu gardes les remparts » — ancien 3a / 3b (gardes des remparts, lames bleues). Texte « BLEU · LES REMPARTS ».
+- **2a** « Or : » / **2b** « tu sers le roi » — ancien 4a / 4b (chevaliers d'or devant le trône). Texte « OR · LE ROI ».
+- **3a** « Rouge : tu es un assassin. » — ancien 5a (l'élève à la lame rouge, les autres reculent). Texte « ROUGE · ASSASSIN ».
+- **3b** « On t'enferme, » — ancien 5b (deux gardes l'entraînent).
+- **3c** « et personne ne te revoit. » — **une cellule** : on filme à travers les barreaux de la grille (barreaux au premier plan),
+  l'élève derrière, dans le noir ; la grille claque et se ferme ; sa lame rouge posée au sol s'éteint. Lisible en 0,5 s : barreaux +
+  prisonnier.
+- **4a** « Yuna, elle, » — souvenir désaturé (ancien 1a) : Yuna enfant cachée derrière l'encadrement, mains sur la bouche.
+  Texte « IL Y A 7 ANS ».
+- **4b** « a vu une lame rouge » — ancien 1b : l'ombre d'une lame rouge qui se lève derrière la cloison de papier.
+- **4c** « tuer ses parents. » — ancien 1c : la lumière rouge envahit, flash, l'enfant ferme les yeux.
+- **4d** « Elle avait huit ans. » — gros plan de l'enfant, yeux fermés puis qui s'ouvrent, larme ; lumière rouge qui retombe.
+- **5a** « Cette nuit, elle a eu quinze ans… » — retour chambre, nuit bleue : Yuna (`YUNA_NUIT`) assise au bord du lit, le sabre
+  **encore éteint** (acier) en travers des genoux, gros plan 3/4, elle le regarde, inspire.
+- **5b** « et sa lame est devenue rouge. » — **BLOQUANT corrigé** : plus de couverture ni de plaque devant elle. Caméra reculée et
+  décalée : la lame **de profil au premier plan** (bas du cadre, au-dessus des sous-titres ou à côté d'eux), qui rougit de la garde
+  à la pointe (`allume` 0 → 1 sur « rouge ») ; **le visage dégagé au-dessus**, lisible (débouchage `face`/`forcePerso`), expression
+  neutre → choque/peur. Tenir ~1,5 s.
+- Puis **6a** (inchangé) : retour dans la cour, les gardes emmènent l'élève, etc.

@@ -1,0 +1,347 @@
+{
+ "_note": "Références des visages (J1), chaîne Historically. Vidéos dans ref/brut/<video>.mp4 (1080x1920, 60 i/s), images pleine résolution dans ref/j1/brut/<video>-<t>.png. yeux = centres des deux yeux (gauche puis droite de l'écran), relevés à ±10 px : à affiner. Vidéo de référence désignée par Sacha le 21/12/2026 : 4JTpX2wPYu4 (« Why RISK a DUEL? »). Yeux affinés le 22/12/2026 (brique J1) : centre de l'ovale ajusté par moments sur le masque noir (±2 px) ; œil coupé par une paupière (blase) = centre de l'ovale entier estimé ; œil « > » ou blanc à pupille = milieu de la forme ou de l'anneau. Références alignées : ref/j1/alignees/<expr>.png (yeux en 362,480 et 662,480 sur 1024).",
+ "ecartees": {
+  "pleurs": {
+   "video": "4JTpX2wPYu4",
+   "t": 53.5,
+   "perso": "homme aux cheveux longs, main sur le visage",
+   "zone": [
+    324,
+    270,
+    540,
+    700
+   ],
+   "raison": "main et moustache cachent les yeux et la bouche, tête penchée : illisible"
+  },
+  "heureux_ferme": {
+   "video": "d2M7KDDePCM",
+   "t": 0.5,
+   "perso": "fille au nœud rouge, face",
+   "zone": [
+    375,
+    210,
+    450,
+    450
+   ],
+   "raison": "un seul œil visible (l'autre sous la frange), image floue et tête penchée"
+  }
+ },
+ "_note_visages": "Clé « visages » : Andrew Jackson (4JTpX2wPYu4), cas particulier, pas la base (refusé par Sacha le 22/12/2026). La base est « visages_chaine ».",
+ "visages_jackson_cas_particulier": {
+  "inquiet": {
+   "video": "4JTpX2wPYu4",
+   "t": 26.2,
+   "perso": "Andrew Jackson, 3/4",
+   "yeux": [
+    [
+     545,
+     823
+    ],
+    [
+     824,
+     793
+    ]
+   ]
+  },
+  "calme": {
+   "video": "4JTpX2wPYu4",
+   "t": 27.2,
+   "perso": "Andrew Jackson, 3/4",
+   "yeux": [
+    [
+     545,
+     843
+    ],
+    [
+     813,
+     815
+    ]
+   ]
+  },
+  "colere": {
+   "video": "4JTpX2wPYu4",
+   "t": 29.4,
+   "perso": "Andrew Jackson, 3/4",
+   "yeux": [
+    [
+     425,
+     818
+    ],
+    [
+     667,
+     840
+    ]
+   ]
+  },
+  "blase": {
+   "video": "4JTpX2wPYu4",
+   "t": 39.5,
+   "perso": "Andrew Jackson, face",
+   "yeux": [
+    [
+     394,
+     524
+    ],
+    [
+     683,
+     524
+    ]
+   ]
+  },
+  "sourire_coin": {
+   "video": "sZYePl9PEGg",
+   "t": 45.5,
+   "perso": "faux Dmitri, 3/4",
+   "yeux": [
+    [
+     391,
+     982
+    ],
+    [
+     731,
+     958
+    ]
+   ]
+  },
+  "grand_sourire": {
+   "video": "d2M7KDDePCM",
+   "t": 28.5,
+   "perso": "homme blond en costume bleu, 3/4",
+   "yeux": [
+    [
+     341,
+     649
+    ],
+    [
+     797,
+     644
+    ]
+   ]
+  },
+  "surprise_cri": {
+   "video": "kSHMhrcBgvc",
+   "t": 14.5,
+   "perso": "pape à mitre, face",
+   "yeux": [
+    [
+     396,
+     1044
+    ],
+    [
+     842,
+     976
+    ]
+   ]
+  },
+  "colere_cri": {
+   "video": "gnhlnzT18s8",
+   "t": 24.5,
+   "perso": "Francisco, barbe noire, face",
+   "yeux": [
+    [
+     526,
+     588
+    ],
+    [
+     696,
+     561
+    ]
+   ]
+  }
+ },
+ "visages_chaine": {
+  "_note": "Visage type de la chaîne (J1, 22/12/2026). Image pleine résolution ref/visages-chaine/<video>-<t>-plein.png ; yeux = centres (gauche puis droite de l'écran) en px de cette image : centroïde de l'œil sombre (masque < 95), œil vide = anneau rempli, œil mi-clos = partie visible, arc = milieu du trait ; ±3 px. Alignées : ref/j1/alignees-chaine/<expr>.png (aligner.py, cible 362,480,662,480, taille 1024).",
+  "neutre": {
+   "n_releve": 6,
+   "video": "2IoM5KZNTvQ",
+   "t": 56,
+   "perso": "bonnet violet, face",
+   "yeux": [
+    [
+     460,
+     518
+    ],
+    [
+     604,
+     511
+    ]
+   ]
+  },
+  "neutre_b": {
+   "n_releve": 57,
+   "video": "uuXVRRPaGfc",
+   "t": 5,
+   "perso": "homme rond, face (remplace n° 35 rLt4FaJOmqA 16 s : casque et barbe, yeux illisibles)",
+   "yeux": [
+    [
+     1371,
+     407
+    ],
+    [
+     1495,
+     443
+    ]
+   ]
+  },
+  "blase": {
+   "n_releve": 14,
+   "video": "IQSpWEA1BL4",
+   "t": 69.5,
+   "perso": "princesse, face",
+   "yeux": [
+    [
+     436,
+     765
+    ],
+    [
+     742,
+     762
+    ]
+   ]
+  },
+  "blase_b": {
+   "n_releve": 55,
+   "video": "fXuWQg7uJKg",
+   "t": 763.5,
+   "perso": "chapeau noir, face",
+   "yeux": [
+    [
+     1228,
+     441
+    ],
+    [
+     1423,
+     454
+    ]
+   ]
+  },
+  "heureux": {
+   "n_releve": 39,
+   "video": "vEt2gMQmBJo",
+   "t": 29.5,
+   "perso": "chevalier, yeux fermés",
+   "yeux": [
+    [
+     489,
+     961
+    ],
+    [
+     786,
+     999
+    ]
+   ]
+  },
+  "joie": {
+   "n_releve": 24,
+   "video": "d2M7KDDePCM",
+   "t": 28,
+   "perso": "blond, 3/4 (remplace n° 12 G-4NtKNZYtw 10 s : tête coupée par le cadre, un seul œil)",
+   "yeux": [
+    [
+     341,
+     649
+    ],
+    [
+     797,
+     644
+    ]
+   ]
+  },
+  "triste": {
+   "n_releve": 27,
+   "video": "mNUK-eiBXiU",
+   "t": 36,
+   "perso": "homme en larmes, face",
+   "yeux": [
+    [
+     606,
+     258
+    ],
+    [
+     910,
+     252
+    ]
+   ]
+  },
+  "peur": {
+   "n_releve": 33,
+   "video": "rLt4FaJOmqA",
+   "t": 7,
+   "perso": "homme à capuche, cri",
+   "yeux": [
+    [
+     668,
+     705
+    ],
+    [
+     1003,
+     706
+    ]
+   ]
+  },
+  "pleurs": {
+   "n_releve": 48,
+   "video": "0YzfXACnnuc",
+   "t": 437.5,
+   "perso": "brune, cri en pleurs ; yeux corrigés en v13 (l'œil droit relevé en v8-v12 était un morceau de larme)",
+   "yeux": [
+    [
+     399,
+     542
+    ],
+    [
+     597,
+     530
+    ]
+   ]
+  },
+  "inquiet": {
+   "n_releve": 54,
+   "video": "fXuWQg7uJKg",
+   "t": 134,
+   "perso": "villageois, face (remplace n° 4 2IoM5KZNTvQ 15 s : 3/4 fort, second œil au bord du cadre)",
+   "yeux": [
+    [
+     1058,
+     453
+    ],
+    [
+     1286,
+     444
+    ]
+   ]
+  },
+  "colere": {
+   "n_releve": 17,
+   "video": "IRCDYQvxs_g",
+   "t": 9,
+   "perso": "soldat casquette, cri",
+   "yeux": [
+    [
+     343,
+     506
+    ],
+    [
+     540,
+     503
+    ]
+   ]
+  },
+  "agace": {
+   "n_releve": 2,
+   "video": "2-x3eXRnxZw",
+   "t": 71,
+   "perso": "brun, moustache",
+   "yeux": [
+    [
+     268,
+     584
+    ],
+    [
+     495,
+     588
+    ]
+   ]
+  }
+ }
+}

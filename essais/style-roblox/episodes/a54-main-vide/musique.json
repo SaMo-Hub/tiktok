@@ -1,0 +1,864 @@
+{
+ "duree_s": 141.0,
+ "tonalite": "ré mineur",
+ "tempo": 92,
+ "graine": 54,
+ "sous_voix_lu": 21.5,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 141.0,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.1,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -22
+  },
+  {
+   "t_s": 1.22,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 1.35,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 1.75,
+   "type": "pouf",
+   "gain_db": -14
+  },
+  {
+   "t_s": 2.2,
+   "type": "extinction",
+   "gain_db": -14
+  },
+  {
+   "t_s": 2.3,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 3.3,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -16
+  },
+  {
+   "t_s": 5.0,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -22
+  },
+  {
+   "t_s": 5.3,
+   "type": "extinction",
+   "gain_db": -18
+  },
+  {
+   "t_s": 7.0,
+   "type": "pouf",
+   "gain_db": -22
+  },
+  {
+   "t_s": 7.8,
+   "type": "forge",
+   "gain_db": -18
+  },
+  {
+   "t_s": 8.4,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -20
+  },
+  {
+   "t_s": 9.0,
+   "type": "foudre",
+   "gain_db": -22
+  },
+  {
+   "t_s": 9.65,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 1.8,
+   "gain_db": -14
+  },
+  {
+   "t_s": 10.85,
+   "type": "forge",
+   "gain_db": -9
+  },
+  {
+   "t_s": 10.93,
+   "type": "eau",
+   "duree_s": 0.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 11.08,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 11.3,
+   "type": "impact",
+   "gain_db": -11
+  },
+  {
+   "t_s": 11.55,
+   "type": "foudre",
+   "gain_db": -7
+  },
+  {
+   "t_s": 11.63,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 12.35,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 1.1,
+   "gain_db": -10
+  },
+  {
+   "t_s": 12.45,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 18.3,
+   "type": "forge",
+   "gain_db": -20
+  },
+  {
+   "t_s": 18.9,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -21
+  },
+  {
+   "t_s": 19.5,
+   "type": "foudre",
+   "gain_db": -23
+  },
+  {
+   "t_s": 19.8,
+   "type": "whoosh",
+   "gain_db": -16
+  },
+  {
+   "t_s": 20.2,
+   "type": "forge",
+   "gain_db": -20
+  },
+  {
+   "t_s": 20.5,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -22
+  },
+  {
+   "t_s": 22.22,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 22.46,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 22.88,
+   "type": "chute",
+   "gain_db": -9
+  },
+  {
+   "t_s": 22.9,
+   "type": "pouf",
+   "gain_db": -10
+  },
+  {
+   "t_s": 23.14,
+   "type": "pouf",
+   "gain_db": -18
+  },
+  {
+   "t_s": 24.6,
+   "type": "whoosh",
+   "gain_db": -20
+  },
+  {
+   "t_s": 30.0,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 30.25,
+   "type": "impact",
+   "gain_db": -11
+  },
+  {
+   "t_s": 31.0,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -22
+  },
+  {
+   "t_s": 33.45,
+   "type": "forge",
+   "gain_db": -15
+  },
+  {
+   "t_s": 34.02,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -16
+  },
+  {
+   "t_s": 34.47,
+   "type": "foudre",
+   "gain_db": -16
+  },
+  {
+   "t_s": 35.3,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -22
+  },
+  {
+   "t_s": 38.2,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -21
+  },
+  {
+   "t_s": 40.1,
+   "type": "whoosh",
+   "gain_db": -20
+  },
+  {
+   "t_s": 40.95,
+   "type": "prise",
+   "gain_db": -14
+  },
+  {
+   "t_s": 46.2,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -23
+  },
+  {
+   "t_s": 48.95,
+   "type": "bois",
+   "gain_db": -11
+  },
+  {
+   "t_s": 49.0,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 49.95,
+   "type": "bois",
+   "gain_db": -9
+  },
+  {
+   "t_s": 50.3,
+   "type": "chute",
+   "gain_db": -13
+  },
+  {
+   "t_s": 51.35,
+   "type": "whoosh",
+   "gain_db": -15
+  },
+  {
+   "t_s": 52.6,
+   "type": "whoosh",
+   "gain_db": -18
+  },
+  {
+   "t_s": 53.0,
+   "type": "bois",
+   "gain_db": -16
+  },
+  {
+   "t_s": 53.8,
+   "type": "bois",
+   "gain_db": -17
+  },
+  {
+   "t_s": 54.4,
+   "type": "ombre",
+   "duree_s": 2.2,
+   "gain_db": -25
+  },
+  {
+   "t_s": 54.45,
+   "type": "whoosh",
+   "gain_db": -18
+  },
+  {
+   "t_s": 55.55,
+   "type": "bois",
+   "gain_db": -11
+  },
+  {
+   "t_s": 55.95,
+   "type": "pouf",
+   "gain_db": -8
+  },
+  {
+   "t_s": 55.95,
+   "type": "chute",
+   "gain_db": -17
+  },
+  {
+   "t_s": 56.1,
+   "type": "whoosh",
+   "gain_db": -20
+  },
+  {
+   "t_s": 57.45,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 58.45,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 58.9,
+   "type": "bois",
+   "gain_db": -14
+  },
+  {
+   "t_s": 59.5,
+   "type": "whoosh",
+   "gain_db": -24
+  },
+  {
+   "t_s": 60.3,
+   "type": "whoosh",
+   "gain_db": -23
+  },
+  {
+   "t_s": 62.4,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 63.3,
+   "type": "impact",
+   "gain_db": -12
+  },
+  {
+   "t_s": 63.34,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -20
+  },
+  {
+   "t_s": 65.6,
+   "type": "porte_grince",
+   "gain_db": -20
+  },
+  {
+   "t_s": 68.3,
+   "type": "gratte",
+   "gain_db": -17
+  },
+  {
+   "t_s": 69.95,
+   "type": "gratte",
+   "gain_db": -13
+  },
+  {
+   "t_s": 70.7,
+   "type": "gratte",
+   "gain_db": -15
+  },
+  {
+   "t_s": 71.35,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -20
+  },
+  {
+   "t_s": 72.8,
+   "type": "ombre",
+   "duree_s": 1.8,
+   "gain_db": -17
+  },
+  {
+   "t_s": 74.85,
+   "type": "fichier",
+   "fichier": "episodes/a54-main-vide/sons/toux.wav",
+   "gain_db": -8
+  },
+  {
+   "t_s": 75.35,
+   "type": "fichier",
+   "fichier": "episodes/a54-main-vide/sons/toux.wav",
+   "gain_db": -10
+  },
+  {
+   "t_s": 75.6,
+   "type": "extinction",
+   "gain_db": -23
+  },
+  {
+   "t_s": 76.35,
+   "type": "foule",
+   "variante": "acclamation",
+   "duree_s": 2.0,
+   "gain_db": -10
+  },
+  {
+   "t_s": 79.0,
+   "type": "roche",
+   "duree_s": 0.6,
+   "gain_db": -14
+  },
+  {
+   "t_s": 79.05,
+   "type": "forge",
+   "gain_db": -16
+  },
+  {
+   "t_s": 79.9,
+   "type": "roche",
+   "duree_s": 0.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 79.95,
+   "type": "forge",
+   "gain_db": -14
+  },
+  {
+   "t_s": 80.7,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 81.3,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.9,
+   "gain_db": -17
+  },
+  {
+   "t_s": 83.74,
+   "type": "fichier",
+   "fichier": "episodes/a54-main-vide/sons/rire-homme.wav",
+   "duree_s": 1.2,
+   "gain_db": -4
+  },
+  {
+   "t_s": 84.02,
+   "type": "fichier",
+   "fichier": "episodes/a54-main-vide/sons/rire-foule-a.wav",
+   "duree_s": 1.6,
+   "gain_db": 1
+  },
+  {
+   "t_s": 84.15,
+   "type": "fichier",
+   "fichier": "episodes/a54-main-vide/sons/rire-foule-b.wav",
+   "duree_s": 1.6,
+   "gain_db": -2
+  },
+  {
+   "t_s": 85.05,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 85.95,
+   "type": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t_s": 86.3,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 86.4,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 87.16,
+   "type": "chute",
+   "gain_db": -7
+  },
+  {
+   "t_s": 87.17,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 87.2,
+   "type": "pouf",
+   "gain_db": -8
+  },
+  {
+   "t_s": 89.7,
+   "type": "pouf",
+   "gain_db": -22
+  },
+  {
+   "t_s": 90.2,
+   "type": "raclement",
+   "duree_s": 0.4,
+   "gain_db": -18
+  },
+  {
+   "t_s": 90.85,
+   "type": "prise",
+   "gain_db": -11
+  },
+  {
+   "t_s": 91.4,
+   "type": "raclement",
+   "duree_s": 0.3,
+   "gain_db": -20
+  },
+  {
+   "t_s": 92.75,
+   "type": "forge",
+   "gain_db": -9
+  },
+  {
+   "t_s": 93.05,
+   "type": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t_s": 93.07,
+   "type": "forge",
+   "gain_db": -6
+  },
+  {
+   "t_s": 93.5,
+   "type": "pouf",
+   "gain_db": -13
+  },
+  {
+   "t_s": 93.85,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 94.36,
+   "type": "verre",
+   "gain_db": -8
+  },
+  {
+   "t_s": 94.38,
+   "type": "roche",
+   "duree_s": 0.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 94.86,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 95.45,
+   "type": "chute",
+   "gain_db": -13
+  },
+  {
+   "t_s": 95.56,
+   "type": "foudre",
+   "gain_db": -2
+  },
+  {
+   "t_s": 95.58,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 96.1,
+   "type": "chute",
+   "gain_db": -9
+  },
+  {
+   "t_s": 96.18,
+   "type": "pouf",
+   "gain_db": -11
+  },
+  {
+   "t_s": 96.66,
+   "type": "raclement",
+   "duree_s": 0.3,
+   "gain_db": -18
+  },
+  {
+   "t_s": 97.28,
+   "type": "whoosh",
+   "gain_db": -3
+  },
+  {
+   "t_s": 97.4,
+   "type": "raclement",
+   "duree_s": 0.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 97.45,
+   "type": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "t_s": 97.95,
+   "type": "ombre",
+   "duree_s": 0.8,
+   "gain_db": -12
+  },
+  {
+   "t_s": 99.29,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 99.29,
+   "type": "forge",
+   "gain_db": -3
+  },
+  {
+   "t_s": 99.3,
+   "type": "ombre",
+   "duree_s": 3.8,
+   "gain_db": -12
+  },
+  {
+   "t_s": 100.3,
+   "type": "forge",
+   "gain_db": -11
+  },
+  {
+   "t_s": 101.34,
+   "type": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t_s": 101.42,
+   "type": "forge",
+   "gain_db": -8
+  },
+  {
+   "t_s": 102.3,
+   "type": "forge",
+   "gain_db": -9
+  },
+  {
+   "t_s": 104.98,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 105.3,
+   "type": "impact",
+   "gain_db": 0
+  },
+  {
+   "t_s": 105.32,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 105.62,
+   "type": "extinction",
+   "gain_db": -10
+  },
+  {
+   "t_s": 105.7,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -12
+  },
+  {
+   "t_s": 106.1,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -14
+  },
+  {
+   "t_s": 106.55,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -14
+  },
+  {
+   "t_s": 107.0,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -15
+  },
+  {
+   "t_s": 107.6,
+   "type": "chute",
+   "gain_db": -11
+  },
+  {
+   "t_s": 107.65,
+   "type": "pouf",
+   "gain_db": -13
+  },
+  {
+   "t_s": 108.1,
+   "type": "whoosh",
+   "gain_db": -18
+  },
+  {
+   "t_s": 109.0,
+   "type": "ding",
+   "hz": 3136,
+   "gain_db": -20
+  },
+  {
+   "t_s": 111.1,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.6,
+   "gain_db": -22
+  },
+  {
+   "t_s": 112.75,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -20
+  },
+  {
+   "t_s": 113.6,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -22
+  },
+  {
+   "t_s": 115.9,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -20
+  },
+  {
+   "t_s": 117.5,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 118.0,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 119.05,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 120.55,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -13
+  },
+  {
+   "t_s": 120.9,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -16
+  },
+  {
+   "t_s": 121.3,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -16
+  },
+  {
+   "t_s": 121.7,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -17
+  },
+  {
+   "t_s": 121.8,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 3.6,
+   "gain_db": -17
+  },
+  {
+   "t_s": 122.95,
+   "type": "forge",
+   "gain_db": -20
+  },
+  {
+   "t_s": 123.0,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -17
+  },
+  {
+   "t_s": 124.25,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -13
+  },
+  {
+   "t_s": 125.3,
+   "type": "pouf",
+   "gain_db": -21
+  },
+  {
+   "t_s": 125.55,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -11
+  },
+  {
+   "t_s": 125.75,
+   "type": "gratte",
+   "gain_db": -14
+  },
+  {
+   "t_s": 126.3,
+   "type": "gratte",
+   "gain_db": -16
+  },
+  {
+   "t_s": 126.8,
+   "type": "gratte",
+   "gain_db": -17
+  },
+  {
+   "t_s": 127.4,
+   "type": "extinction",
+   "gain_db": -24
+  },
+  {
+   "t_s": 134.6,
+   "type": "prise",
+   "gain_db": -14
+  },
+  {
+   "t_s": 135.2,
+   "type": "raclement",
+   "duree_s": 0.5,
+   "gain_db": -24
+  }
+ ]
+}

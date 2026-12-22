@@ -1,0 +1,156 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "La pire ennemie de ma copine m'a proposé un million… pour la larguer devant tout le monde.",
+  "debut": 0.25,
+  "fin": 3.808
+ },
+ {
+  "ligne": 1,
+  "qui": "ines",
+  "texte": "Demain soir, à sa fête. Au micro. Devant tout le monde.",
+  "debut": 4.188,
+  "fin": 7.982
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Inès déteste Romy depuis le collège. Romy lui a piqué sa place de déléguée, sa meilleure amie… et moi.",
+  "debut": 8.412,
+  "fin": 13.669
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Romy, c'est ma copine depuis deux ans.",
+  "debut": 14.049,
+  "fin": 15.682
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "J'ai regardé la mallette. J'ai regardé Inès. Et j'ai dit : deal.",
+  "debut": 16.062,
+  "fin": 19.209
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le lendemain, je n'ai rien dit à Romy. Rien du tout.",
+  "debut": 19.739,
+  "fin": 22.2
+ },
+ {
+  "ligne": 6,
+  "qui": "romy",
+  "texte": "T'es bizarre ce soir, toi.",
+  "debut": 22.58,
+  "fin": 23.82
+ },
+ {
+  "ligne": 7,
+  "qui": "dorian",
+  "texte": "Moi ? Je suis toujours bizarre.",
+  "debut": 24.1,
+  "fin": 25.756
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Sa fête. Cent invités. Un gâteau à trois étages, avec nos deux têtes dessus. Inès au premier rang… déjà en train de filmer.",
+  "debut": 26.186,
+  "fin": 33.023
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "J'ai pris le micro.",
+  "debut": 33.403,
+  "fin": 34.185
+ },
+ {
+  "ligne": 10,
+  "qui": "dorian",
+  "texte": "Romy… c'est fini. Je te quitte.",
+  "debut": 34.765,
+  "fin": 36.509
+ },
+ {
+  "ligne": 11,
+  "qui": "romy",
+  "texte": "Quoi ?… Mais… pourquoi ?",
+  "debut": 37.189,
+  "fin": 38.7
+ },
+ {
+  "ligne": 12,
+  "qui": "dorian",
+  "texte": "T'as rien fait. C'est juste que… je mérite mieux.",
+  "debut": 39.18,
+  "fin": 42.049
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Elle a pleuré. Pas un peu : le mascara jusqu'au menton. Elle est partie en courant… et elle a emporté le gâteau avec elle.",
+  "debut": 42.629,
+  "fin": 48.727
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Inès applaudissait. Toute seule.",
+  "debut": 49.107,
+  "fin": 50.77
+ },
+ {
+  "ligne": 15,
+  "qui": "ines",
+  "texte": "Un homme de parole.",
+  "debut": 51.15,
+  "fin": 52.15
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "J'ai pris la mallette. Et je suis parti sans me retourner.",
+  "debut": 52.58,
+  "fin": 55.236
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Dehors, la limousine de mon père m'attendait.",
+  "debut": 55.616,
+  "fin": 57.696
+ },
+ {
+  "ligne": 18,
+  "qui": "romy",
+  "texte": "Cinq cent mille chacun ?",
+  "debut": 58.376,
+  "fin": 59.28
+ },
+ {
+  "ligne": 19,
+  "qui": "dorian",
+  "texte": "C'était le deal.",
+  "debut": 59.66,
+  "fin": 60.387
+ },
+ {
+  "ligne": 20,
+  "qui": "romy",
+  "texte": "Et le « je mérite mieux »… t'étais obligé ?",
+  "debut": 60.867,
+  "fin": 62.848
+ },
+ {
+  "ligne": 21,
+  "qui": "dorian",
+  "texte": "Ça, c'était cadeau.",
+  "debut": 63.228,
+  "fin": 64.599
+ }
+]

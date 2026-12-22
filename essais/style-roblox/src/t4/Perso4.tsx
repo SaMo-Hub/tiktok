@@ -2,7 +2,7 @@
 // visage manga fin peint sur la tête, cheveux en mèches striées brillantes, accessoires en relief.
 // Membres pliables au coude et au genou (Membres4.ts : un seul bloc replié en onglet, coin extérieur arrondi ; à pli nul,
 // bloc d'origine). Unités : 1 = 1 stud, personnage ≈ 5,3 de haut.
-import React, {useEffect, useMemo, useState} from "react";
+import React, {useEffect, useLayoutEffect, useMemo, useRef, useState} from "react";
 import {continueRender, delayRender, staticFile} from "remotion";
 import {useThree} from "@react-three/fiber";
 import * as THREE from "three";
@@ -12,6 +12,8 @@ import {aiguilletteGeo, brocheGeo, capeAcademieGeo, capeGeo, fermoirGeo, capuche
 import {Habit, MODELES_JUPE, facesTorse, jambe as texJambe, manche as texManche, texJupe} from "./Tenues4";
 import {Expr, FormeOeil, IMAGES_VISAGE, Motif, PisteExpr, StyleYeux, VISAGES_A_CHARGER, visage} from "./Visage4";
 import {alea, grain, nuance, toile} from "./Tex4";
+import {Contour4, OptsContour} from "./Contour4";
+import {Efface, appliquerEfface} from "../../../../bibliotheque/three/effets/Effacement";
 import {charniere, matricePli, membrePlie, piecePliee, pliBout, pliTaille, torsePlie, ZONE_JAMBE} from "./Membres4";
 
 const rad = THREE.MathUtils.degToRad;
@@ -43,6 +45,50 @@ const profilTete = () => {
 	const p = g.getAttribute("position"), uv = g.getAttribute("uv");
 	for (let i = 0; i < p.count; i++) uv.setY(i, (p.getY(i) + H) / (2 * H));
 	g.computeVertexNormals();
+	return g;
+};
+// ---- (21/12/2026, a52 « Le Roi Démon », demande de Sacha : « rends la tête un peu plus carrée ») tête plus carrée, ADDITIF : sans
+// `teteCarree`, la géométrie d'origine (`GEO.tete`) est utilisée telle quelle. `k` 0…1 : la section horizontale passe du cercle à un
+// carré arrondi (superellipse d'exposant 2 + 5 k), face avant et côtés presque plats (avant à 0,6 × (1 − 0,03 k)), arêtes verticales
+// marquées, coins arrondis ; les congés du dessus et du dessous passent de 0,3 à 0,3 − 0,1 k (dessus plus plat, encore bombé). Les UV du
+// visage ne changent pas. Les cheveux sont déformés de la même façon (rien ne rentre ni ne flotte) ; les accessoires de tête passent
+// par `carrerGeo` (même déformation, dans le repère de la tête) ou `rayonTeteCarree`.
+/** Facteur radial (× rayon du cercle) de la tête carrée à l'azimut `th` (rad, 0 = devant). */
+export const facteurCarre = (th: number, k: number) => {
+	if (!k) return 1;
+	const n = 2 + 5 * k, f = 1 - 0.03 * k;
+	return f / Math.pow(Math.pow(Math.abs(Math.cos(th)), n) + Math.pow(Math.abs(Math.sin(th)), n), 1 / n);
+};
+/** Rayon de la surface de la tête (partie droite, |y| ≤ 0,3) à l'azimut `th`. */
+export const rayonTeteCarree = (th: number, k: number) => 0.6 * facteurCarre(th, k);
+/** Rayon du profil vertical de la tête (congé `C`) à la hauteur y (repère du centre de la tête, |y| ≤ 0,6). */
+const rayonProfil = (y: number, C: number) => {const a = Math.abs(y), h = 0.6 - C; return a <= h ? 0.6 : h + Math.sqrt(Math.max(0, C * C - (a - h) ** 2));};
+/** Rapport des rayons du profil carré (congé 0,3 − 0,1 k) et d'origine (0,3) à la hauteur y ; s'éteint au-dessus et au-dessous de la tête. */
+const rapportProfil = (y: number, k: number) => {
+	const ya = Math.min(0.599, Math.abs(y)), r = rayonProfil(ya, 0.3 - 0.1 * k) / rayonProfil(ya, 0.3);
+	return Math.abs(y) <= 0.6 ? r : 1 + (r - 1) * Math.max(0, 1 - (Math.abs(y) - 0.6) / 0.3);
+};
+/** Copie d'une géométrie déformée comme la tête carrée (repère du centre de la tête) : x, z multipliés par le facteur de leur azimut et
+ *  par le rapport des profils à leur hauteur. */
+export const carrerGeo = (g: THREE.BufferGeometry, k: number, normales = true) => {
+	const c = g.clone(), p = c.getAttribute("position");
+	for (let i = 0; i < p.count; i++) {const x = p.getX(i), z = p.getZ(i), f = facteurCarre(Math.atan2(x, z), k) * rapportProfil(p.getY(i), k); p.setXYZ(i, x * f, p.getY(i), z * f);}
+	p.needsUpdate = true; if (normales) c.computeVertexNormals(); c.computeBoundingSphere(); c.computeBoundingBox();
+	return c;
+};
+const TETES_CARREES = new Map<number, THREE.BufferGeometry>();
+/** Tête carrée (lathe plus fin : 160 côtés, pour des arêtes nettes), en cache par `k`. */
+export const geoTeteCarree = (k: number) => {
+	let g = TETES_CARREES.get(k);
+	if (!g) {
+		const R = 0.6, H = 0.6, C = 0.3, pts: THREE.Vector2[] = [new THREE.Vector2(0.001, -H)];
+		for (let i = 0; i <= 10; i++) {const a = -Math.PI / 2 + (i / 10) * (Math.PI / 2); pts.push(new THREE.Vector2(R - C + Math.cos(a) * C, -H + C + Math.sin(a) * C));}
+		for (let i = 0; i <= 10; i++) {const a = (i / 10) * (Math.PI / 2); pts.push(new THREE.Vector2(R - C + Math.cos(a) * C, H - C + Math.sin(a) * C));}
+		pts.push(new THREE.Vector2(0.001, H));
+		const l = new THREE.LatheGeometry(pts, 160, Math.PI, Math.PI * 2), uv = l.getAttribute("uv"), pp = l.getAttribute("position");
+		for (let i = 0; i < pp.count; i++) uv.setY(i, (pp.getY(i) + H) / (2 * H));
+		g = carrerGeo(l, k); TETES_CARREES.set(k, g);
+	}
 	return g;
 };
 const VET = {col: colGeo(), colAcademie: colAcademieGeo(), echarpe: echarpeGeo(), etole: etoleGeo(), epauliere: epauliereGeo(1), cape: capeGeo(), capeAca: capeAcademieGeo(), capuche: capucheGeo(), sacoches: sacochesGeo(), pelerine: [pelerineGeo(-1), pelerineGeo(1)], aiguillette: aiguilletteGeo(-1), broche: brocheGeo(), fermoir: fermoirGeo(), jupe: jupeGeo(), epauliereD: epauliereGeo(-1)};
@@ -198,6 +244,9 @@ export type Tenue4 = {
 	 *  d'effacement, `long` = longueur (en studs) à partir du bout des doigts (0,5 = les doigts, 1,1 = jusqu'au coude), `cotes` = bras
 	 *  concernés (1 = gauche du perso, -1 = droit ; défaut les deux). Absent = rendu d'origine. */
 	fantome?: {k: number; long?: number; cotes?: (1 | -1)[]; net?: boolean;
+		/** (22/12/2026, v16 « La fille qui arrête la pluie ») temps en s : la partie effacée devient de l'EAU animée (bleu transparent,
+		 *  caustiques qui bougent, liseré clair de Fresnel) au lieu du fantôme bleuté ; absent = fantôme d'origine (rendu inchangé). */
+		eau?: number;
 		/** a25 (La foudre) : 0…1 = TOUT le corps (torse, bras, jambes, jupe) devient translucide et bleuté, la tête reste nette (la mère « presque plus que son visage »). */ corps?: number};
 	/** « Les lutins » (v03, 17/12/2026) : chaussure ou objet posé sous le pied droit / gauche (repère du bas de la jambe, semelle à
 	 *  y 0, pointe vers +z), qui suit hanche, genou et cheville. Absent = rendu d'origine. */
@@ -206,6 +255,10 @@ export type Tenue4 = {
 	 *  poignet, longs doigts), en plus de l'objet tenu ; `visageNu` = tête unie de la couleur `peau`, sans visage peint (créature :
 	 *  yeux posés en `extraTete`). Absents = rendu d'origine. */
 	extraMainD?: React.ReactNode; extraMainG?: React.ReactNode; visageNu?: boolean;
+	/** (22/12/2026, « La main vide » a54) pièce qui épouse le bras droit / gauche (bandage, manche nue) : fonction appelée avec la
+	 *  géométrie du bras de l'image (droite ou pliée au coude, `membrePlie`), rendue dans le repère du maillage du bras (même position,
+	 *  suit l'épaule, la torsion et le coude). Absents = rendu d'origine. */
+	extraBrasD?: (geo: THREE.BufferGeometry) => React.ReactNode; extraBrasG?: (geo: THREE.BufferGeometry) => React.ReactNode;
 	/** « La finale » (a26 v4, 18/12/2026) : col montant abaissé (0 = d'origine, 1 = moitié de sa hauteur, base fixe) pour dégager la bouche
 	 *  dans un gros plan qui parle. Absent = rendu d'origine. */
 	colBas?: number;
@@ -215,6 +268,16 @@ export type Tenue4 = {
 	extraTeteSil?: React.ReactNode;
 	/** a27 v3 : cheveux de silhouette reculés (la coque du visage de l'ombre géante les traverse). */
 	cheveuxReculs?: number;
+	/** (21/12/2026, a52) tête plus carrée, 0…1 (`facteurCarre`) : cheveux déformés pareil ; absent = tête d'origine (rendu inchangé). */
+	teteCarree?: number;
+	/** (21/12/2026, a52, « réduis un peu la taille des corps ») corps (torse, bras, jambes et tout ce qui s'y accroche) mis à l'échelle
+	 *  `corpsK` sous une tête de taille inchangée (pieds au sol, cou à 4 × corpsK) ; `squelette4` / `repereMain4` suivent. Absent = 1. */
+	corpsK?: number;
+	/** (21/12/2026, essai Moussa City) contour noir « dessin animé » autour de tout le personnage et de ce qu'il tient (`Contour4.tsx`) :
+	 *  épaisseur en pixels (4 conseillé), ou {px, c}. Absent = rendu d'origine. */
+	contour?: number | OptsContour;
+	/** (22/12/2026, « Le jour et la nuit ») fondu de tout le corps du bas vers le haut (`sens` "part") ou du haut vers le bas ("vient"), `k` 0…1, `y0`/`h` = pieds et hauteur en monde (voir `Effacement` de la bibliothèque) ; absent = rendu inchangé. */
+	efface?: Efface;
 };
 // ---- matière « fantôme » des bras (additive : n'existe que si la prop `fantome` est donnée)
 const FIN_BRAS = new WeakMap<THREE.BufferGeometry, THREE.Vector3>();
@@ -222,7 +285,9 @@ const finBras = (g: THREE.BufferGeometry) => {
 	let v = FIN_BRAS.get(g);
 	if (!v) {
 		const pos = g.getAttribute("position"), ep = new THREE.Vector3(0, 0.9, 0), d: [number, number][] = [];
-		for (let i = 0; i < pos.count; i++) d.push([new THREE.Vector3(pos.getX(i), pos.getY(i), pos.getZ(i)).distanceTo(ep), i]);
+		// (22/12/2026) plis indexés de Membres4 (`parCoin`) : un point par coin de triangle, comme l'ancien maillage sans index
+		const ix = g.userData.parCoin && g.index ? g.index : null, nc = ix ? ix.count : pos.count;
+		for (let j = 0; j < nc; j++) {const i = ix ? ix.getX(j) : j; d.push([new THREE.Vector3(pos.getX(i), pos.getY(i), pos.getZ(i)).distanceTo(ep), i]);}
 		d.sort((a, b) => b[0] - a[0]);
 		const n = Math.max(4, Math.floor(d.length * 0.06)); v = new THREE.Vector3();
 		for (let j = 0; j < n; j++) v.add(new THREE.Vector3(pos.getX(d[j][1]), pos.getY(d[j][1]), pos.getZ(d[j][1])));
@@ -231,7 +296,8 @@ const finBras = (g: THREE.BufferGeometry) => {
 	return v;
 };
 const MATS_FANTOME = new Map<string, THREE.Material>();
-const matFantome = (base: THREE.Material | THREE.Material[], g: THREE.BufferGeometry, f: {k: number; long?: number; net?: boolean}, cote: number): THREE.Material | THREE.Material[] => {
+const matFantome = (base: THREE.Material | THREE.Material[], g: THREE.BufferGeometry, f: {k: number; long?: number; net?: boolean; eau?: number}, cote: number): THREE.Material | THREE.Material[] => {
+	if (f.eau !== undefined) return matEauBras(base, g, f, cote);
 	const un = (m: THREE.Material, i: number) => {
 		const cle = `${m.uuid}|${cote}|${i}`;
 		let c = MATS_FANTOME.get(cle) as THREE.Material & {userData: {u?: {fin: {value: THREE.Vector3}; lg: {value: THREE.Vector3}}}};
@@ -255,6 +321,51 @@ const matFantome = (base: THREE.Material | THREE.Material[], g: THREE.BufferGeom
 			MATS_FANTOME.set(cle, c);
 		}
 		c.userData.u!.fin.value.copy(finBras(g)); c.userData.u!.lg.value.set(f.long ?? 0.5, f.k, f.net ? 0.94 : 0.55);
+		return c;
+	};
+	return Array.isArray(base) ? base.map(un) : un(base, 0);
+};
+// (22/12/2026, v16) variante « eau » du fantôme : clones à part (clé propre à k et long arrondis : deux personnages à des états d'eau
+// différents dans la même image gardent chacun le leur), shader à part ("eau4") : rien ne change pour `fantome` sans `eau`.
+const MATS_EAU = new Map<string, THREE.Material>();
+const matEauBras = (base: THREE.Material | THREE.Material[], _g: THREE.BufferGeometry, f: {k: number; long?: number; net?: boolean; eau?: number}, cote: number): THREE.Material | THREE.Material[] => {
+	// distance au bout des doigts lue dans les UV du bras (v = 0 au bout de la main, 1 à l'épaule ; bras de 2 studs) : juste quelle
+	// que soit la pliure du coude (la distance géométrique de `finBras` se trompe quand l'avant-bras remonte vers l'épaule)
+	const kq = Math.round(f.k * 20) / 20, lq = Math.round((f.long ?? 0.5) * 20) / 20;
+	const un = (m: THREE.Material, i: number) => {
+		const mode = i === 3 ? 1 : i === 2 ? 2 : 0;   // 3 = bout (doigts) : toujours d'eau ; 2 = dessus de l'épaule : seulement bras entier
+		const cle = `${m.uuid}|${cote}|${i}|${kq}|${lq}`;
+		let c = MATS_EAU.get(cle) as THREE.Material & {userData: {u?: {lg: {value: THREE.Vector3}; t: {value: number}}}};
+		if (!c) {
+			c = m.clone() as typeof c; c.transparent = true;
+			c.userData.u = {lg: {value: new THREE.Vector3(lq, kq, mode)}, t: {value: 0}};
+			const u = c.userData.u;
+			c.onBeforeCompile = (sh) => {
+				sh.uniforms.uLg = u.lg; sh.uniforms.uTe = u.t;
+				sh.vertexShader = "varying vec3 vFPos; varying vec2 vFUv;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvFPos = position; vFUv = uv;");
+				sh.fragmentShader = "uniform vec3 uLg; uniform float uTe; varying vec3 vFPos; varying vec2 vFUv;\n" + sh.fragmentShader.replace("#include <dithering_fragment>", `
+					float al = vFUv.y * 2.0;
+					float zone = uLg.z > 1.5 ? step(1.95, uLg.x) : uLg.z > 0.5 ? step(0.05, uLg.x) : 1.0 - smoothstep(uLg.x - 0.14, uLg.x + 0.02, al);
+					float fF = zone * uLg.y;
+					float eF = uLg.z < 0.5 ? smoothstep(uLg.x - 0.2, uLg.x - 0.06, al) * (1.0 - smoothstep(uLg.x - 0.06, uLg.x + 0.04, al)) * uLg.y : 0.0;
+					vec3 q = vFPos * 6.5;
+					float w1 = sin(q.x * 1.3 + uTe * 2.3 + 1.7 * sin(q.y * 1.1 - uTe * 1.4));
+					float w2 = sin(q.y * 1.2 - uTe * 1.9 + 1.5 * sin(q.z * 1.6 + uTe * 1.2));
+					float w3 = sin(q.z * 1.5 + uTe * 1.6 + 1.6 * sin(q.x * 1.4 - uTe * 1.0));
+					float ca = pow(clamp(1.0 - abs(w1 + w2 + w3) / 3.0, 0.0, 1.0), 9.0);
+					float bordU = uLg.z < 0.5 ? smoothstep(0.8, 0.98, abs(vFUv.x * 2.0 - 1.0)) : 0.0;
+					float fr = max(pow(clamp(1.0 - abs(normalize(normal).z), 0.0, 1.0), 2.0), bordU);
+					vec3 eau = mix(vec3(0.12, 0.4, 0.78), vec3(0.36, 0.72, 0.98), 0.5 + 0.5 * w2);
+					eau += vec3(0.82, 0.96, 1.0) * (ca * 0.85 + fr * 0.6);
+					gl_FragColor.rgb = mix(gl_FragColor.rgb, eau, fF);
+					gl_FragColor.rgb += vec3(0.75, 0.94, 1.0) * eF * 0.7;
+					gl_FragColor.a *= mix(1.0, clamp(0.2 + 0.55 * fr + 0.5 * ca, 0.0, 0.92), fF);
+					#include <dithering_fragment>`);
+			};
+			c.customProgramCacheKey = () => "eau4b";
+			MATS_EAU.set(cle, c);
+		}
+		c.userData.u!.lg.value.set(lq, kq, mode); c.userData.u!.t.value = f.eau ?? 0;
 		return c;
 	};
 	return Array.isArray(base) ? base.map(un) : un(base, 0);
@@ -297,7 +408,7 @@ export const MAIN_Y = -1.72;
 export type Perso4Props = Tenue4 & {
 	nom: string; pos: THREE.Vector3 | [number, number, number]; lacet: number; t: number;
 	/** Expression, ou suite d'expressions [[début s, expr], …] (visages-images : transition en 3 images ; `VisageAnime.ts`). */
-	expr?: Expr | PisteExpr; regard?: [number, number]; ouverts?: boolean; parle?: number; lueur?: boolean;
+	expr?: Expr | PisteExpr; regard?: [number, number]; ouverts?: boolean; bouchePlate?: boolean; parle?: number; lueur?: boolean;
 	a?: Angles4; ampl?: number; incline?: [number, number]; roulis?: number;
 	/** Silhouette noire mate (ombre vivante) : yeux blancs lumineux. */
 	silhouette?: boolean;
@@ -334,7 +445,7 @@ export const repereMain4 = (p: Perso4Props, cote: 1 | -1): THREE.Matrix4 => {
 	const {a, buste, balance} = posture4(p), ang = (cote < 0 ? a.brasD : a.brasG) ?? [0, 0], coude = ang[2] ?? 0, torsion = ang[3] ?? 0;
 	const pos = Array.isArray(p.pos) ? new THREE.Vector3(...p.pos) : p.pos.clone();
 	const M = (x: number, y: number, z: number, e?: THREE.Euler) => {const m = new THREE.Matrix4(); if (e) m.makeRotationFromEuler(e); m.setPosition(x, y, z); return m;};
-	const m = new THREE.Matrix4().compose(pos, new THREE.Quaternion().setFromEuler(new THREE.Euler(rad(p.incline?.[0] ?? 0), rad(p.lacet), rad(p.incline?.[1] ?? 0), "YXZ")), new THREE.Vector3().setScalar(p.taille ?? 1));
+	const m = new THREE.Matrix4().compose(pos, new THREE.Quaternion().setFromEuler(new THREE.Euler(rad(p.incline?.[0] ?? 0), rad(p.lacet), rad(p.incline?.[1] ?? 0), "YXZ")), new THREE.Vector3().setScalar((p.taille ?? 1) * (p.corpsK ?? 1)));
 	m.multiply(M(0, 0, 0, new THREE.Euler(0, 0, rad(p.roulis ?? 0))));
 	if (a.racine) {m.multiply(M(0, 2 + a.racine[0], 0, new THREE.Euler(rad(a.racine[1]), 0, rad(a.racine[2])))); m.multiply(M(0, -2, 0));}
 	m.multiply(M(0, 2, 0, new THREE.Euler(rad(buste[0]), rad(buste[1]), 0)));
@@ -355,12 +466,14 @@ export const squelette4 = (p: Perso4Props) => {
 	const {a, buste, cou, leveTete} = posture4(p);
 	const pos = Array.isArray(p.pos) ? new THREE.Vector3(...p.pos) : p.pos.clone();
 	const M = (x: number, y: number, z: number, e?: THREE.Euler) => {const m = new THREE.Matrix4(); if (e) m.makeRotationFromEuler(e); m.setPosition(x, y, z); return m;};
-	const r = new THREE.Matrix4().compose(pos, new THREE.Quaternion().setFromEuler(new THREE.Euler(rad(p.incline?.[0] ?? 0), rad(p.lacet), rad(p.incline?.[1] ?? 0), "YXZ")), new THREE.Vector3().setScalar(p.taille ?? 1));
+	const r = new THREE.Matrix4().compose(pos, new THREE.Quaternion().setFromEuler(new THREE.Euler(rad(p.incline?.[0] ?? 0), rad(p.lacet), rad(p.incline?.[1] ?? 0), "YXZ")), new THREE.Vector3().setScalar((p.taille ?? 1) * (p.corpsK ?? 1)));
 	r.multiply(M(0, 0, 0, new THREE.Euler(0, 0, rad(p.roulis ?? 0))));
 	if (a.racine) {r.multiply(M(0, 2 + a.racine[0], 0, new THREE.Euler(rad(a.racine[1]), 0, rad(a.racine[2])))); r.multiply(M(0, -2, 0));}
 	const torse = r.clone().multiply(M(0, 2, 0, new THREE.Euler(rad(buste[0]), rad(buste[1]), 0)));
 	const pT = pliTaille(a.taille), haut = pT ? torse.clone().multiply(matricePli(pT)) : torse.clone();
-	const tete = haut.clone().multiply(M(0, 2 + leveTete, 0, new THREE.Euler(rad(cou[0]), rad(cou[1]), rad(cou[2])))).multiply(M(0, 0.6, 0));
+	const tete = haut.clone().multiply(M(0, 2 + leveTete, 0, new THREE.Euler(rad(cou[0]), rad(cou[1]), rad(cou[2]))));
+	if (p.corpsK) tete.multiply(new THREE.Matrix4().makeScale(1 / p.corpsK, 1 / p.corpsK, 1 / p.corpsK));
+	tete.multiply(M(0, 0.6, 0));
 	const P = (m: THREE.Matrix4, x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z).applyMatrix4(m);
 	const bras = ([1, -1] as const).map((cote) => {
 		const ang = (cote < 0 ? a.brasD : a.brasG) ?? [0, 0], epaule = haut.clone().multiply(M((1.5 - (a.epaules?.[0] ?? 0)) * cote, 1.9 + (a.epaules?.[1] ?? 0), a.epaules?.[2] ?? 0));
@@ -384,17 +497,33 @@ export const squelette4 = (p: Perso4Props) => {
 const UD_PERSO4 = {perso4: true};
 /** Espion de contrôle (outils de mesure seulement, 20/12/2026) : quand `ESPION4.f` est posé, `Perso4` lui remet ses props et ne dessine rien. Jamais posé dans un rendu. */
 export const ESPION4: {f: null | ((p: Perso4Props) => void)} = {f: null};
+// (21/12/2026) Ces trois pièces étaient définies dans le corps de `Perso4` : un nouveau type de composant à chaque image, donc tout leur contenu démonté puis remonté à chaque image.
+const RacinePli: React.FC<{r?: [number, number, number]; children: React.ReactNode}> = ({r, children}) => r && (r[0] || r[1] || r[2]) ? <group position={[0, 2 + r[0], 0]} rotation={[rad(r[1]), 0, rad(r[2])]}><group position={[0, -2, 0]}>{children}</group></group> : <>{children}</>;
+/** Partie basse d'un membre plié (avant-bras, tibia) : tourne autour de la charnière ; à pli nul, simple groupe. */
+const BasPli: React.FC<{deg: number; signe: 1 | -1; dy: number; children: React.ReactNode}> = ({deg, signe, dy, children}) => {
+	if (!deg) return <>{children}</>;
+	const c = charniere(deg, signe), P: [number, number, number] = [c.centre[0], c.centre[1] + dy, c.centre[2]];
+	return <group position={P} rotation={[c.rotX, 0, 0]}><group position={[-P[0], -P[1], -P[2]]}>{children}</group></group>;
+};
+/** Haut du torse plié à la taille. (21/12/2026) Défini ICI, hors de `Perso4` : défini dans le corps du rendu il changeait de type à chaque image, et tout ce qu'il contient
+ *  (bras, tête, cheveux, accessoires) était démonté puis remonté à chaque image (géométries recréées, mémoire qui montait de ~100 Mo par image). */
+const HautPli: React.FC<{Mh: THREE.Matrix4 | null; children: React.ReactNode}> = ({Mh, children}) => Mh ? <group matrixAutoUpdate={false} matrix={Mh}>{children}</group> : <>{children}</>;
 export const Perso4: React.FC<Perso4Props> = (p) => {
 	if (ESPION4.f) {ESPION4.f(p); return null;}
+	if (p.contour) return <Contour4 {...(typeof p.contour === "number" ? {px: p.contour} : p.contour)}><Perso4 {...p} contour={undefined} /></Contour4>;
 	const {g, t, e, a, cou, buste, balance, souffle, leveTete} = posture4(p);
 	// taille : matrice du haut du torse (tête, bras, pièces du buste au-dessus de la zone)
 	const pT = pliTaille(a.taille), Mh = pT ? matricePli(pT) : null;
-	const Haut = ({children}: {children: React.ReactNode}) => Mh ? <group matrixAutoUpdate={false} matrix={Mh}>{children}</group> : <>{children}</>;
 	const r = a.racine;
-	const Racine = ({children}: {children: React.ReactNode}) => r && (r[0] || r[1] || r[2]) ? <group position={[0, 2 + r[0], 0]} rotation={[rad(r[1]), 0, rad(r[2])]}><group position={[0, -2, 0]}>{children}</group></group> : <>{children}</>;
 	const ferme = !p.ouverts && cligne(t, g);
 	const S = p.silhouette ? NOIR : p.nu ? GRIS : null;
 	const fCorps = !S && p.fantome?.corps ? p.fantome.corps : 0;
+	const refEf = useRef<THREE.Group>(null);
+	useLayoutEffect(() => {
+		// (22/12/2026) la hauteur du fondu s'arrête au centre de la tête : tout ce qui est au-dessus (haut du crâne, cheveux, bonnets) part en même temps qu'elle, jamais après
+		const e = p.efface;
+		appliquerEfface(refEf.current, e ? {...e, h: Math.max(0.5, Math.min(e.h, new THREE.Vector3().setFromMatrixPosition(squelette4({...p, efface: undefined}).tete).y - e.y0))} : null);
+	});
 	const h = p.habit;
 	const m = useMemo(() => {
 		const f = facesTorse(h), k = Object.values(h).join("-");
@@ -403,7 +532,7 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 		const mManche = tm("manche", texManche(h, p.peau)), mJambe = tm("jambe", texJambe(h));
 		const bout = h.type === "armure" ? mat4(nuance(h.c1, 0.8), 0.5, 0.3) : peau;
 		void 0;
-		const semelle = mat4("#1c120c", 0.9);
+		const semelle = mat4(h.type === "mesure" && h.semelle ? h.semelle : "#1c120c", 0.9);
 		return {
 			peau,
 			torse: [tm("cote", f.cote), tm("cote", f.cote), dessus, dessus, tm("devant", f.devant), tm("dos", f.dos)],
@@ -411,10 +540,11 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 			jambe: [mJambe, mJambe, dessus, h.type === "robe" || h.type === "mage" ? dessus : semelle, mJambe, mJambe],
 		};
 	}, [h, p.peau]);
-	const v = visage({peau: p.peau, expr: p.expr ?? "neutre", t, graine: g, ouverts: p.ouverts, iris: p.iris, ferme, parle: e, regard: p.regard, joues: p.joues, lueur: p.lueur, barbe: p.barbe, sourcil: p.cheveux, styleYeux: p.styleYeux, motif: p.motif, formeOeil: p.formeOeil, image: p.visageImage, yeuxY: p.visageYeuxY, boucheY: p.visageBoucheY});
+	const v = visage({peau: p.peau, expr: p.expr ?? "neutre", t, graine: g, ouverts: p.ouverts, iris: p.iris, ferme, plat: p.bouchePlate, parle: e, regard: p.regard, joues: p.joues, lueur: p.lueur, barbe: p.barbe, sourcil: p.cheveux, styleYeux: p.styleYeux, motif: p.motif, formeOeil: p.formeOeil, image: p.visageImage, yeuxY: p.visageYeuxY, boucheY: p.visageBoucheY});
 	const mTete = useMemo(() => new THREE.MeshStandardMaterial({roughness: 0.55}), []);
 	mTete.map = v.map; mTete.emissiveMap = v.emissif; mTete.emissive.set("#ffffff"); mTete.emissiveIntensity = p.lueur ? 3.2 : 1.5; mTete.needsUpdate = true;
-	const geoCheveux = useMemo(() => coiffure(p.coiffure, p.cheveux, p.cheveux2), [p.coiffure, p.cheveux, p.cheveux2]);
+	const geoCheveux = useMemo(() => {const c = coiffure(p.coiffure, p.cheveux, p.cheveux2); return c && p.teteCarree ? carrerGeo(c, p.teteCarree, false) : c;}, [p.coiffure, p.cheveux, p.cheveux2, p.teteCarree]);
+	const geoTete = p.teteCarree ? geoTeteCarree(p.teteCarree) : GEO.tete;
 
 	const REL = h.type === "tunique" ? {ceinture: "#4a2f1c", boucle: "#b08a4a", poignet: nuance(h.chemise ?? "#e9dcc0", 0.78), botte: "#5a3c24"}
 		: h.type === "uniforme" ? {ceinture: h.accent, boucle: nuance(h.c1, 0.8), poignet: h.accent, botte: "#5a3c24"}
@@ -428,13 +558,7 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 			: h.perso === "academie" ? {ceinture: null, boucle: null, poignet: "#e1dfe0", botte: "#3a2618"}
 			: {ceinture: "#18181f", boucle: "#f0c44a", poignet: "#fffdf4", botte: "#e0b23a"})
 		: {ceinture: h.accent, boucle: null, poignet: h.c1, botte: nuance(h.c1, 0.7)};
-	// Partie basse d'un membre plié (avant-bras, tibia) : tourne autour de la charnière ; à pli nul, simple groupe.
-	const Bas: React.FC<{deg: number; signe: 1 | -1; dy: number; children: React.ReactNode}> = ({deg, signe, dy, children}) => {
-		if (!deg) return <>{children}</>;
-		const c = charniere(deg, signe), P: [number, number, number] = [c.centre[0], c.centre[1] + dy, c.centre[2]];
-		return <group position={P} rotation={[c.rotX, 0, 0]}><group position={[-P[0], -P[1], -P[2]]}>{children}</group></group>;
-	};
-	const Bras: React.FC<{cote: 1 | -1; ang: AnglesBras; objet?: React.ReactNode}> = ({cote, ang, objet}) => {
+	const Bras = ({cote, ang, objet}: {cote: 1 | -1; ang: AnglesBras; objet?: React.ReactNode}) => {
 		const coude = ang[2] ?? 0, torsion = ang[3] ?? 0, bout: [number, number] = [ang[4] ?? 0, -cote * (ang[5] ?? 0)], pb = pliBout(bout[0], bout[1]);
 		return (
 		<group position={[(1.5 - (a.epaules?.[0] ?? 0)) * cote, 1.9 + (a.epaules?.[1] ?? 0), a.epaules?.[2] ?? 0]} rotation={[rad(-ang[0] + balance * cote), 0, rad((ang[1] + 1.5) * cote)]}>
@@ -442,13 +566,15 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 				{(() => {
 					const geoB = coude || pb ? membrePlie(coude, 1, undefined, pb ? bout : undefined) : GEO.bras;
 					const fa = p.fantome && !S && p.fantome.k > 0 && (p.fantome.cotes ?? [-1, 1]).includes(cote) ? p.fantome : null;
-					return <mesh geometry={geoB} material={fCorps ? matCorps(m.bras, fCorps) : fa ? matFantome(m.bras, geoB, fa, cote) : S ?? m.bras} position={[0, -0.9, 0]} castShadow={!fa && !fCorps} receiveShadow />;
+					const mb = <mesh geometry={geoB} material={fCorps ? matCorps(m.bras, fCorps) : fa ? matFantome(m.bras, geoB, fa, cote) : S ?? m.bras} position={[0, -0.9, 0]} castShadow={!fa && !fCorps} receiveShadow />;
+					const exB = !p.nu && !S ? (cote < 0 ? p.extraBrasD : p.extraBrasG) : undefined;
+					return exB ? <>{mb}<group position={[0, -0.9, 0]}>{exB(geoB)}</group></> : mb;
 				})()}
-				<Bas deg={coude} signe={1} dy={-0.9}>
+				<BasPli deg={coude} signe={1} dy={-0.9}>
 					{h.type !== "armure" && !p.nu && REL.poignet && !(p.fantome && p.fantome.k > 0.05 && (p.fantome.long ?? 0.5) > 0.3 && (p.fantome.cotes ?? [-1, 1]).includes(cote)) && <mesh geometry={GEO.bloc} material={S ?? mat4(REL.poignet, 0.8)} position={[0, -1.4, 0]} scale={[1.06, 0.15, 1.06]} castShadow />}
 					{objet && (pb ? <group matrixAutoUpdate={false} matrix={matricePli(pb, -0.9)}><group position={[0, MAIN_Y, 0]}>{objet}</group></group> : <group position={[0, MAIN_Y, 0]}>{objet}</group>)}
 					{!p.nu && !p.silhouette && (cote < 0 ? p.extraMainD : p.extraMainG) ? (pb ? <group matrixAutoUpdate={false} matrix={matricePli(pb, -0.9)}><group position={[0, MAIN_Y, 0]}>{cote < 0 ? p.extraMainD : p.extraMainG}</group></group> : <group position={[0, MAIN_Y, 0]}>{cote < 0 ? p.extraMainD : p.extraMainG}</group>) : null}
-				</Bas>
+				</BasPli>
 			</group>
 			{/* épaulière (épaule gauche du perso) : modélisée dans le repère du buste, ramenée sur le pivot du bras pour suivre ses mouvements */}
 			{p.epauliereLames && !p.nu && (<group position={[-1.5 * cote, -1.9, 0]}>
@@ -459,16 +585,16 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 		</group>
 		);
 	};
-	const Jambe: React.FC<{cote: 1 | -1; ang: AnglesJambe}> = ({cote, ang}) => {
+	const Jambe = ({cote, ang}: {cote: 1 | -1; ang: AnglesJambe}) => {
 		const [hanche, genou = 0, cheville = 0, ecart = 0] = Array.isArray(ang) ? ang : [ang];
 		return (
 		<group position={[0.5 * cote, 2, 0]} rotation={[rad(hanche), 0, rad(ecart * cote)]}>
 			<mesh geometry={genou || cheville ? membrePlie(genou, -1, ZONE_JAMBE, cheville ? [cheville, 0] : undefined) : GEO.jambe} material={fCorps ? matCorps(m.jambe, fCorps) : S ?? m.jambe} position={[0, -1, 0]} castShadow={!fCorps} receiveShadow />
 			{(hanche || ecart || buste[0]) && !p.jupe ? <mesh geometry={GEO.hanche} material={fCorps ? matCorps(m.jambe, fCorps) : S ?? m.jambe} receiveShadow /> : null}
-			<Bas deg={genou} signe={-1} dy={-1}>
+			<BasPli deg={genou} signe={-1} dy={-1}>
 				{REL.botte && !p.nu && <mesh geometry={GEO.bloc} material={S ?? mat4(REL.botte, 0.75)} position={[0, -1.33, 0]} scale={[1.07, 0.16, 1.07]} castShadow />}
 				{!p.nu && !p.silhouette && (cote < 0 ? p.extraPiedD : p.extraPiedG) ? <group position={[0, -2, 0]}>{cote < 0 ? p.extraPiedD : p.extraPiedG}</group> : null}
-			</Bas>
+			</BasPli>
 		</group>
 		);
 	};
@@ -477,15 +603,15 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 	const accD = (c: string, rug: number, cote: THREE.Side) => S ?? matCote(c, rug, cote);
 	const pos = Array.isArray(p.pos) ? new THREE.Vector3(...p.pos) : p.pos;
 	const tete = (
-					<group position={[0, 2 + leveTete, 0]} rotation={[rad(cou[0]), rad(cou[1]), rad(cou[2])]}>
+					<group position={[0, 2 + leveTete, 0]} rotation={[rad(cou[0]), rad(cou[1]), rad(cou[2])]} {...(p.corpsK ? {scale: 1 / p.corpsK} : {})}>
 						<group position={[0, 0.6, 0]}>
 							{p.silhouette ? (<>
-								<mesh geometry={GEO.tete} material={NOIR} castShadow />
+								<mesh geometry={geoTete} material={NOIR} castShadow />
 								{geoCheveux && <mesh geometry={geoCheveux} material={NOIR} castShadow {...(p.cheveuxReculs ? {scale: [0.96, 0.98, p.cheveuxReculs] as [number, number, number], position: [0, 0, -(1 - p.cheveuxReculs) * 0.67] as [number, number, number]} : {})} />}
 								{p.extraTeteSil}
 								{!p.silhouetteSansYeux && [-0.24, 0.24].map((x) => <mesh key={x} position={[x, 0.02, 0.6]} scale={[0.1, ferme ? 0.015 : 0.14, 1]}><circleGeometry args={[1, 20]} /><meshBasicMaterial color={[4, 4, 4]} toneMapped={false} /></mesh>)}
 							</>) : (<>
-								<mesh geometry={GEO.tete} material={p.visageNu ? mat4(p.peau, 0.95) : mTete} castShadow receiveShadow />
+								<mesh geometry={geoTete} material={p.visageNu ? mat4(p.peau, 0.95) : mTete} castShadow receiveShadow />
 								{geoCheveux && !p.casque && !p.nu && <mesh geometry={geoCheveux} material={p.flotte ? matFlotte(coiffureDouce(p.coiffure) ? matCheveuxDoux(p.cheveux) : matCheveux(p.cheveux), p.flotte, t) : coiffureDouce(p.coiffure) ? matCheveuxDoux(p.cheveux) : matCheveux(p.cheveux)} scale={[0.99, 1.0, 0.99]} position={[0, 0.03, 0]} castShadow receiveShadow />}
 								{p.extraTete && !p.nu && p.extraTete}
 							</>)}
@@ -519,11 +645,11 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 	// (19/12/2026, « La minute grise ») `userData.perso4` : repère les matières de personnage pour les patchs globaux de lumière (aucun effet sur le rendu)
 	if (p.teteSeule) return <group position={pos} rotation={[0, rad(p.lacet), 0]} userData={UD_PERSO4}><group position={[0, -2.6, 0]}>{tete}</group></group>;
 	return (
-		<group position={pos} rotation={[rad(p.incline?.[0] ?? 0), rad(p.lacet), rad(p.incline?.[1] ?? 0)]} rotation-order="YXZ" scale={p.taille ?? 1} userData={UD_PERSO4}>
+		<group position={pos} rotation={[rad(p.incline?.[0] ?? 0), rad(p.lacet), rad(p.incline?.[1] ?? 0)]} rotation-order="YXZ" scale={(p.taille ?? 1) * (p.corpsK ?? 1)} userData={UD_PERSO4} ref={refEf}>
 			<group rotation={[0, 0, rad(p.roulis ?? 0)]}>
-				<Racine>
-				<Jambe cote={-1} ang={a.jambeD ?? 0} />
-				<Jambe cote={1} ang={a.jambeG ?? 0} />
+				<RacinePli r={r}>
+				{Jambe({cote: -1, ang: a.jambeD ?? 0})}
+				{Jambe({cote: 1, ang: a.jambeG ?? 0})}
 				{p.extraBassin && !p.nu && !p.silhouette && p.extraBassin}
 				{p.jupe && !p.nu && <mesh geometry={VET.jupe} material={((mj) => fCorps ? matCorps(mj, fCorps) : mj)(S ?? (p.jupeModele || p.jupeFlotte ? matJupeVille(p.jupe, p.jupeModele, p.jupeFlotte ?? 0, t) : matJupe(p.jupe, p.jupeTablier)))} castShadow={!fCorps} receiveShadow
 					{...(p.jupeLong ? {scale: [1, p.jupeLong, 1] as [number, number, number], position: [0, 2.24 * (1 - p.jupeLong), 0] as [number, number, number]} : {})} />}
@@ -550,9 +676,9 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 						<mesh geometry={piecePliee("cape", VET.cape, a.taille!)} material={accD(p.capeDoublure ?? nuance(p.capeCourte, 0.6), 0.85, THREE.FrontSide)} />
 					</group>)}
 					{/* haut du torse : bras, tête et pièces du buste suivent le pli de la taille */}
-					<Haut>
-					<Bras cote={-1} ang={a.brasD ?? [0, 0]} objet={p.objetD} />
-					<Bras cote={1} ang={a.brasG ?? [0, 0]} objet={p.objetG} />
+					<HautPli Mh={Mh}>
+					{Bras({cote: -1, ang: a.brasD ?? [0, 0], objet: p.objetD})}
+					{Bras({cote: 1, ang: a.brasG ?? [0, 0], objet: p.objetG})}
 					{!p.nu && REL.ceinture && h.type === "robe" && <mesh geometry={GEO.bloc} material={S ?? mat4(REL.ceinture, 0.6)} position={[0, 1.1, 0]} scale={[2.07, 0.2, 1.07]} castShadow />}
 					{!pT && p.cape && <mesh geometry={GEO.bloc} material={acc(p.cape, 0.85)} position={[0, 0.35, -0.62]} rotation={[rad(-7), 0, 0]} scale={[2.3, 3.4, 0.1]} castShadow receiveShadow />}
 					{p.col && (<group {...(p.colBas ? {position: [0, 1.94 * 0.55 * p.colBas, 0] as [number, number, number], scale: [1, 1 - 0.55 * p.colBas, 1] as [number, number, number]} : {})}>
@@ -602,9 +728,9 @@ export const Perso4: React.FC<Perso4Props> = (p) => {
 					</group>)}
 					{p.extraBuste && !p.nu && !p.silhouette && p.extraBuste}
 					{tete}
-					</Haut>
+					</HautPli>
 				</group>
-				</Racine>
+				</RacinePli>
 			</group>
 		</group>
 	);

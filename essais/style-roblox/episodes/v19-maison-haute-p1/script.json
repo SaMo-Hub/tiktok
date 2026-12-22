@@ -1,0 +1,176 @@
+{
+ "titre": "La maison la plus haute — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "robot": {
+   "voix": "ombre",
+   "niveau_db": 0,
+   "par_ligne": true,
+   "effet": "haut_parleur"
+  }
+ },
+ "affichage": {
+  "deux-centième": "200ᵉ",
+  "dizaine": "dizaine"
+ },
+ "vitesse_commune": 1.15,
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, plus tu es riche, plus ta maison est haute.",
+   0.5
+  ],
+  [
+   "narr",
+   "Les pauvres vivent tout en bas, dans de toutes petites maisons en bois.",
+   0.35
+  ],
+  [
+   "narr",
+   "Ceux qui ont un peu plus d'argent habitent sur des petites tours, d'une dizaine d'étages.",
+   0.35
+  ],
+  [
+   "narr",
+   "Puis il y a les familles riches.",
+   0.25
+  ],
+  [
+   "narr",
+   "Leurs maisons sont à des centaines d'étages au-dessus du sol, avec des piscines géantes, des toboggans et des ascenseurs privés.",
+   0.4
+  ],
+  [
+   "narr",
+   "Mais les milliardaires ?",
+   0.3
+  ],
+  [
+   "narr",
+   "Leurs maisons sont tellement hautes qu'elles touchent l'espace.",
+   0.3
+  ],
+  [
+   "narr",
+   "Certains ont même une piscine qui flotte à côté de la Lune.",
+   0.5
+  ],
+  [
+   "narr",
+   "Et moi ? Ben, ma maison, c'est ça.",
+   0.3
+  ],
+  [
+   "narr",
+   "Une petite caisse en bois, juste à côté de la décharge.",
+   0.45
+  ],
+  [
+   "narr",
+   "Tous les matins, je regarde les enfants riches prendre leur ascenseur privé pour aller à l'école, pendant que moi, je grimpe une échelle cassée juste pour atteindre le trottoir.",
+   0.45
+  ],
+  [
+   "narr",
+   "Mon meilleur pote, Sami, habite au deux-centième étage.",
+   0.3
+  ],
+  [
+   "narr",
+   "Il a son propre toboggan, une piscine géante, et même un dinosaure de compagnie !",
+   0.4
+  ],
+  [
+   "narr",
+   "La semaine dernière, il m'a invité chez lui. Mais le vigile a regardé mes habits et il m'a mis dehors.",
+   0.35
+  ],
+  [
+   "narr",
+   "Apparemment, les gens d'en bas n'ont pas le droit de monter au-dessus des nuages.",
+   0.6
+  ],
+  [
+   "narr",
+   "Mais un matin, tout a changé.",
+   0.4
+  ],
+  [
+   "narr",
+   "Je me suis réveillé en plein tremblement de terre. Le sol tremblait. Les gens criaient.",
+   0.3
+  ],
+  [
+   "narr",
+   "Et puis… boum !",
+   0.3,
+   {
+    "silence": {
+     "apres": "puis…",
+     "duree": 0.5
+    }
+   }
+  ],
+  [
+   "narr",
+   "Un gigantesque manoir en or est tombé du ciel, pile sur le terrain vague à côté de chez moi.",
+   0.4
+  ],
+  [
+   "narr",
+   "Des murs en or, des fenêtres en diamant, et une piscine plus grande que tout mon quartier.",
+   0.4
+  ],
+  [
+   "narr",
+   "Des milliers de gens se sont rassemblés autour. Mais personne n'osait entrer.",
+   0.5
+  ],
+  [
+   "narr",
+   "Puis j'ai remarqué un truc bizarre.",
+   0.3
+  ],
+  [
+   "narr",
+   "Une petite clé en or, posée juste devant ma porte.",
+   0.4
+  ],
+  [
+   "narr",
+   "Je l'ai ramassée. Et d'un coup, les grandes portes du manoir se sont ouvertes.",
+   0.4
+  ],
+  [
+   "narr",
+   "Un écran géant s'est allumé, et une voix de robot a dit :",
+   0.3
+  ],
+  [
+   "robot",
+   "Nouveau propriétaire identifié.",
+   0.5
+  ],
+  [
+   "narr",
+   "Mon visage est apparu sur tous les écrans de la ville. Même les milliardaires dans l'espace pouvaient me voir.",
+   0.4
+  ],
+  [
+   "narr",
+   "Puis la voix a dit un truc qui a glacé tout le monde.",
+   0.5
+  ],
+  [
+   "robot",
+   "Attention. L'ancien propriétaire n'est pas tombé. On l'a poussé.",
+   0.6
+  ],
+  [
+   "narr",
+   "Et d'un coup, tous les manoirs au-dessus des nuages se sont mis à bouger… droit vers moi.",
+   0.3
+  ]
+ ]
+}

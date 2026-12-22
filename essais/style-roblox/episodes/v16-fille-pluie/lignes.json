@@ -1,0 +1,254 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, comme dans toutes les villes du monde, il y a une fille capable d'arrêter la pluie.",
+  "debut": 0.25,
+  "fin": 3.666
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Mais elles ont toutes disparu. Toutes, sauf une. Et tu es amoureux d'elle.",
+  "debut": 4.196,
+  "fin": 7.699
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Il y a trois mois, tu as fugué jusqu'ici avec douze euros et un sac plein de vêtements mouillés.",
+  "debut": 8.379,
+  "fin": 12.413
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Dans une laverie, une fille qui s'appelle Sora t'a proposé de les sécher. Gratuitement.",
+  "debut": 12.843,
+  "fin": 16.71
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Sur le toit, elle a étendu tes habits à côté d'un petit portail rouge.",
+  "debut": 17.14,
+  "fin": 20.467
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Dans la flaque en dessous, on voyait un ciel bleu. Mais quand tu levais la tête, il pleuvait à verse.",
+  "debut": 20.847,
+  "fin": 24.825
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Alors Sora a joint les mains… et un rayon de soleil est tombé pile sur ton caleçon.",
+  "debut": 25.305,
+  "fin": 29.075
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Son petit frère, Nao, n'avait qu'une question.",
+  "debut": 29.655,
+  "fin": 32.009
+ },
+ {
+  "ligne": 8,
+  "qui": "nao",
+  "texte": "Sora, on a deux mois de loyer en retard, et toi tu fais ça gratuitement ?",
+  "debut": 32.289,
+  "fin": 35.22
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le soir même, en échange d'une place sur leur canapé, tu leur as fait un site internet.",
+  "debut": 35.75,
+  "fin": 39.485
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "« Pour cinq euros, on fait le soleil où vous voulez. »",
+  "debut": 39.815,
+  "fin": 41.641
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Dans le train du retour, après votre premier client, Sora s'endort sur ton épaule, sa main dans la tienne.",
+  "debut": 42.221,
+  "fin": 46.693
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Ses doigts sont gelés. Mais tu restes onze arrêts de plus, juste pour ne pas la lâcher.",
+  "debut": 47.073,
+  "fin": 50.791
+ },
+ {
+  "ligne": 13,
+  "qui": "sora",
+  "texte": "Tu sais qu'on a raté notre arrêt, hein ?",
+  "debut": 51.321,
+  "fin": 52.97
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Tu dors depuis combien de temps ?",
+  "debut": 53.35,
+  "fin": 54.449
+ },
+ {
+  "ligne": 15,
+  "qui": "sora",
+  "texte": "Je ne me suis jamais endormie.",
+  "debut": 54.879,
+  "fin": 56.081
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Tout l'été, vous prenez le chemin le plus long. Vous dégagez le ciel pour des mariages, des kermesses, et le jour de lessive d'une mamie.",
+  "debut": 56.761,
+  "fin": 62.031
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Puis un soir, dans le train, tu prends la main de Sora. Et tes doigts passent à travers.",
+  "debut": 62.711,
+  "fin": 65.958
+ },
+ {
+  "ligne": 18,
+  "qui": "sora",
+  "texte": "Chaque fois que je prie, un peu plus de moi se change en eau. Je ne sais pas quoi faire, Malo.",
+  "debut": 66.538,
+  "fin": 70.912
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Avant l'arrêt suivant, tu as supprimé le site. Et tu lui as fait promettre de ne plus jamais prier.",
+  "debut": 71.492,
+  "fin": 75.516
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Mais sans les prières de Sora, il pleut deux semaines sans s'arrêter. Le fleuve déborde.",
+  "debut": 76.046,
+  "fin": 80.24
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Par la fenêtre, vous regardez un papa descendre sa petite fille dans un bateau de secours.",
+  "debut": 80.67,
+  "fin": 84.11
+ },
+ {
+  "ligne": 22,
+  "qui": "sora",
+  "texte": "Malo, tu sais ce qui s'est passé, le jour où chacune de ces filles a disparu ?",
+  "debut": 84.64,
+  "fin": 88.157
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Quoi ?",
+  "debut": 88.537,
+  "fin": 88.851
+ },
+ {
+  "ligne": 24,
+  "qui": "sora",
+  "texte": "Leur ville a retrouvé le soleil. La pluie ne s'arrêtera pas tant que je ne disparaîtrai pas moi aussi.",
+  "debut": 89.231,
+  "fin": 94.154
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Je ne te laisserai pas faire.",
+  "debut": 94.684,
+  "fin": 95.644
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Tu t'assois à côté d'elle, tu tiens ce qui reste de sa main pour qu'elle ne puisse pas prier, et tu essaies de rester éveillé.",
+  "debut": 96.074,
+  "fin": 100.627
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Le lendemain matin, tu te réveilles au son des applaudissements. Le soleil remplit la pièce. Et ta main vide dégouline d'eau.",
+  "debut": 101.707,
+  "fin": 106.774
+ },
+ {
+  "ligne": 28,
+  "qui": "nao",
+  "texte": "Malo ! Je l'ai trouvée !",
+  "debut": 107.354,
+  "fin": 108.472
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Il est à genoux à côté de la même flaque, sous le petit portail rouge.",
+  "debut": 108.902,
+  "fin": 111.487
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Là où devrait être ton reflet, il y a Sora. Seule, dans un champ d'herbe.",
+  "debut": 111.867,
+  "fin": 115.268
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Tu plonges la tête la première dans deux centimètres d'eau. Et quand tu remontes respirer, tu es à des kilomètres au-dessus des nuages.",
+  "debut": 115.798,
+  "fin": 121.133
+ },
+ {
+  "ligne": 32,
+  "qui": "sora",
+  "texte": "Pourquoi tu es là ?",
+  "debut": 121.913,
+  "fin": 122.685
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Je viens te ramener.",
+  "debut": 123.115,
+  "fin": 123.948
+ },
+ {
+  "ligne": 34,
+  "qui": "sora",
+  "texte": "Malo, si je reviens, il ne s'arrêtera plus jamais de pleuvoir.",
+  "debut": 124.428,
+  "fin": 127.315
+ },
+ {
+  "ligne": 35,
+  "qui": "narr",
+  "texte": "Je te veux plus que n'importe quel ciel bleu.",
+  "debut": 127.895,
+  "fin": 129.649
+ }
+]

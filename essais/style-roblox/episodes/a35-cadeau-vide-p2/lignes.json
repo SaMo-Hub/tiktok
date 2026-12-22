@@ -2,169 +2,169 @@
  {
   "ligne": 0,
   "qui": "narr",
-  "texte": "Dans ce monde, personne n'a jamais eu de ruban blanc. Sauf moi… et l'homme qui volait tous les pouvoirs.",
+  "texte": "Dans ce monde, à quinze ans, un cadeau de Noël te donne ton pouvoir. Le mien était vide. Ruban blanc. Personne n'en avait jamais eu… sauf l'homme qui volait tous les pouvoirs.",
   "debut": 0.25,
-  "fin": 5.107
+  "fin": 8.376
  },
  {
   "ligne": 1,
   "qui": "suie",
   "texte": "Il y a cent ans, j'ai ouvert la même boîte. Sous le même sapin.",
-  "debut": 5.687,
-  "fin": 10.253
+  "debut": 8.956,
+  "fin": 13.523
  },
  {
   "ligne": 2,
   "qui": "suie",
   "texte": "Ils ont ri, eux aussi.",
-  "debut": 10.333,
-  "fin": 11.691
+  "debut": 13.603,
+  "fin": 14.961
  },
  {
   "ligne": 3,
   "qui": "suie",
   "texte": "Alors j'ai cherché celui qui pose les cadeaux. Je l'ai trouvé, sous l'horloge.",
-  "debut": 11.771,
-  "fin": 15.839
+  "debut": 15.041,
+  "fin": 19.108
  },
  {
   "ligne": 4,
   "qui": "suie",
   "texte": "Il m'a dit que ma boîte n'était pas vide. Je ne l'ai pas cru. Alors j'ai pris.",
-  "debut": 15.919,
-  "fin": 20.197
+  "debut": 19.188,
+  "fin": 23.467
  },
  {
   "ligne": 5,
   "qui": "narr",
   "texte": "Il a ouvert son manteau. Dedans, des centaines de petites lumières. Et elles s'éteignaient, une à une.",
-  "debut": 20.677,
-  "fin": 24.995
+  "debut": 23.947,
+  "fin": 28.264
  },
  {
   "ligne": 6,
   "qui": "suie",
   "texte": "Elles ne restent jamais. Il m'en faut toujours plus.",
-  "debut": 25.075,
-  "fin": 27.681
+  "debut": 28.344,
+  "fin": 30.95
  },
  {
   "ligne": 7,
   "qui": "suie",
   "texte": "Viens avec moi. Ce soir, on prend toute la ville.",
-  "debut": 27.761,
-  "fin": 30.494
+  "debut": 31.03,
+  "fin": 33.764
  },
  {
   "ligne": 8,
   "qui": "narr",
   "texte": "Pendant une seconde… j'ai repensé aux rires.",
-  "debut": 30.574,
-  "fin": 32.414
+  "debut": 33.844,
+  "fin": 35.684
  },
  {
   "ligne": 9,
   "qui": "narr",
   "texte": "Puis Pia a crié. Un bonhomme de suie avait enfermé son étoile dans un bocal.",
-  "debut": 32.894,
-  "fin": 36.862
+  "debut": 36.164,
+  "fin": 40.131
  },
  {
   "ligne": 10,
   "qui": "suie",
   "texte": "À minuit, tout ce que j'ai pris sera à moi. Pour toujours.",
-  "debut": 36.942,
-  "fin": 41.154
+  "debut": 40.211,
+  "fin": 44.423
  },
  {
   "ligne": 11,
   "qui": "narr",
   "texte": "L'horloge de l'église disait onze heures.",
-  "debut": 41.234,
-  "fin": 43.017
+  "debut": 44.503,
+  "fin": 46.287
  },
  {
   "ligne": 12,
   "qui": "narr",
   "texte": "J'ai arraché le bocal. Et j'ai couru.",
-  "debut": 43.397,
-  "fin": 44.883
+  "debut": 46.667,
+  "fin": 48.152
  },
  {
   "ligne": 13,
   "qui": "narr",
   "texte": "Les bonshommes de suie couraient derrière moi. Eux, ils ne fondent pas.",
-  "debut": 44.963,
-  "fin": 47.63
+  "debut": 48.232,
+  "fin": 50.899
  },
  {
   "ligne": 14,
   "qui": "gaspard",
   "texte": "Attends-moi ! J'ai plus de pouvoir, moi non plus !",
-  "debut": 47.71,
-  "fin": 50.042
+  "debut": 50.979,
+  "fin": 53.311
  },
  {
   "ligne": 15,
   "qui": "narr",
   "texte": "Bienvenue au club.",
-  "debut": 50.122,
-  "fin": 50.878
+  "debut": 53.391,
+  "fin": 54.148
  },
  {
   "ligne": 16,
   "qui": "narr",
   "texte": "Il avait dit : sous l'horloge. Le seul endroit où il ne voulait jamais revenir.",
-  "debut": 51.358,
-  "fin": 54.794
+  "debut": 54.628,
+  "fin": 58.064
  },
  {
   "ligne": 17,
   "qui": "narr",
   "texte": "Sous le cadran, il y avait une porte. Je ne l'avais jamais vue. Elle s'est ouverte toute seule.",
-  "debut": 54.874,
-  "fin": 58.632
+  "debut": 58.144,
+  "fin": 61.902
  },
  {
   "ligne": 18,
   "qui": "narr",
   "texte": "Dedans : des milliers de boîtes. Toutes vides. Avec des rubans de toutes les couleurs.",
-  "debut": 58.712,
-  "fin": 62.148
+  "debut": 61.982,
+  "fin": 65.418
  },
  {
   "ligne": 19,
   "qui": "narr",
   "texte": "Et sur l'établi, une lettre. Avec mon nom.",
-  "debut": 62.228,
-  "fin": 64.427
+  "debut": 65.498,
+  "fin": 67.696
  },
  {
   "ligne": 20,
   "qui": "narr",
   "texte": "« Sam. Celui qui posait les cadeaux est parti cette année. Il n'y a plus personne. »",
-  "debut": 64.807,
-  "fin": 68.307
+  "debut": 68.076,
+  "fin": 71.576
  },
  {
   "ligne": 21,
   "qui": "narr",
   "texte": "« Ta boîte n'est pas vide. C'est toi qui les remplis. »",
-  "debut": 68.387,
-  "fin": 70.329
+  "debut": 71.656,
+  "fin": 73.599
  },
  {
   "ligne": 22,
   "qui": "narr",
   "texte": "Minuit moins dix. Sous la porte, la suie a commencé à passer.",
-  "debut": 70.909,
-  "fin": 73.636
+  "debut": 74.179,
+  "fin": 76.905
  },
  {
   "ligne": 23,
   "qui": "suie",
   "texte": "Tu as trouvé sa lettre, toi aussi ?",
-  "debut": 74.016,
-  "fin": 75.546
+  "debut": 77.285,
+  "fin": 78.816
  }
 ]

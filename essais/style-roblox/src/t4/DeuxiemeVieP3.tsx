@@ -23,7 +23,7 @@ import {CielRouge, DV2, ECL_DV2} from "./LieuxDV2";
 import {BeteCendres, BeteProps, FOULEE_BETE, reperesBete} from "./BeteDV3";
 import {Beffroi, CharretteRenversee, ChocMur, DV3, DV3_PUITS_O, ECL_DV3, Grenouille, PUITS, Puits, PuitsDedans, assiseSeau, mainManivelle} from "./LieuxDV3";
 import {EpeeFermier} from "./ObjetsDV2";
-import {Bouffees, FlammePoingDV, ImpactFeuDV, PointeEpeeDV, VillageEnFeu, VILLAGE_FEU, ECL_VILLAGE_FEU} from "./FXDeuxiemeVie";
+import {Bouffees, FlammePoingDV, Sprites, Spr, ImpactFeuDV, PointeEpeeDV, VillageEnFeu, VILLAGE_FEU, ECL_VILLAGE_FEU} from "./FXDeuxiemeVie";
 import {Plan as _P, choc, gros, k01, lis, mx, vif} from "./FlammeBlanche";
 import {CartonFin, DUREE_CARTON_FIN} from "./CartonFin";
 import mots from "../../episodes/a30-nuit-des-cendres/mots.json";
@@ -64,7 +64,10 @@ const Pj: React.FC<Pj> = ({tn, qui, t, p, lacet = 0, ampl = 0.35, humeur = "calm
 const BR: Angles4 = {brasD: [8, 8, 20, 0, 0], brasG: [8, 8, 20, 0, 0]};
 const FIG = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => figurant(7300 + i * 17, {maison: "village", genre: i % 3 === 2 ? "fille" : "garcon"}));
 const ENFANT: Tenue4 = {...figurant(7390, {maison: "village", genre: "fille"}), taille: 0.7};
-const KC: Tenue4 = {...KAEL, extraTete: <Charbon forme="couronne" />};      // Kael et sa petite couronne au charbon (fil de la série)
+const KC: Tenue4 = {...KAEL, extraTete: <Charbon forme="couronne" />};
+const LC: Tenue4 = {...LINA, extraTete: <Charbon forme="couronne" az={0.7} y={-0.35} />};   // v4 : Lina porte la même couronne au charbon (0f)
+/** Bâton de charbon tenu par Lina (v4, 0f). */
+const BatonCharbon: React.FC<{r?: [number, number, number]}> = ({r = [0, 0, 0]}) => <group position={[0, -0.1, 0.25]} rotation={r}><mesh><cylinderGeometry args={[0.12, 0.14, 0.7, 6]} /><meshStandardMaterial color="#1a171a" roughness={1} /></mesh></group>;      // Kael et sa petite couronne au charbon (fil de la série)
 const VAREN_M: Tenue4 = {...VAREN, habit: {type: "mesure", modele: "mineur", c1: "#6a6a70"}};
 const ASSIS = (t: number, o: Angles4 = {}): Angles4 => poser({...pose("assis", t, {sol: false}), ...o});
 const COURIR = (t: number, o: Angles4 = {}): Angles4 => poser({...pose("courir", t), ...o});
@@ -73,6 +76,8 @@ const EP = (angle = 25, o: {roule?: number; tourne?: number; long?: number} = {}
 // ---------------------------------------------------------------- lumières
 type Ecl = Partial<Eclairage4Props>;
 const FLASH = (base: Partial<Eclairage4Props>): Partial<Eclairage4Props> => ({...base, etal: {...base.etal, sat: -0.62, ombres: ["#40362a", 0.06], lumieres: ["#e6d6b4", 0.1], vignette: 0.85, contraste: 0.12} as Eclairage4Props["etal"]});
+/** v4 : gris intégral (saturation 0, flammes et ciel compris) pour la première vie de l'intro (0d-0f). */
+const GRIS = (base: Partial<Eclairage4Props>): Partial<Eclairage4Props> => ({...base, etal: {...base.etal, sat: -1, ombres: ["#2c2c30", 0.05], lumieres: ["#e8e8ea", 0.08], vignette: 0.85, contraste: 0.14, pastel: 0} as Eclairage4Props["etal"]});
 const E_CH = ECL_DV.chambre, E_ROUGE: Ecl = ECL_DV2.placeNuitRouge;
 const E_V = (o: Ecl = {}): Ecl => ({...ECL_DV3.rue, ...o});
 const E_AUBE: Ecl = ECL_DV3.cendresMatin;
@@ -100,6 +105,7 @@ const MineurTravail: React.FC<{t: number; tn: Tenue4; p: V3; lacet: number; ph: 
 };
 
 // ---------------------------------------------------------------- repères
+const T_GRIS = M(0, "Dans", 0, 1) - 0.05;   // v4 : début de la séquence grise (« Dans la première, cette nuit-là »)
 const KP: V3 = [0, 0, 14];               // Kael dans la rue du village en feu
 const mainPos = (tn: Tenue4, nom: string, p: V3, lacet: number, a: Angles4, t: number, cote: 1 | -1, humeur: Vif["humeur"] = "tendu", v = 0.3): V3 => {
 	const m = repereMain4(propsVif({nom, ...tn, pos: p, lacet, t, ampl: 0.35, a, humeur, vif: v, parties: VIF.corps}), cote), q = new THREE.Vector3(0, -0.4, 0.3).applyMatrix4(m);
@@ -122,6 +128,19 @@ const rep = (b: BP, t = T0) => reperesBete({...b, t});
 const B_ACCROCHE: BP = {p: C0.p, lacet: 50, tete: [25, 62], gueule: 1, fumee: 0.4, cendres: 1, lisere: 0.75};
 const B_COUP: BP = {p: C0.p, lacet: 0, tete: [0, 35], gueule: 0.6, fumee: 0.2, cendres: 0.6, lumiere: 6};
 const B_PATTE = (h: number): BP => ({...B_RUE, patte: {lequel: "avG", leve: h}, tete: [-40 * h, 22 * h], lumiere: 0});
+/** v4 0e : la Bête de trois quarts, tête baissée vers la rue, cône de feu sur les toits (fe = 0…1). */
+const B_0E = (fe: number): BP => ({p: C0.p, lacet: 28, tete: [-6, -42 * fe - 5], gueule: 0.25 + 0.75 * fe, feu: fe, braises: 1, lumiere: 0, lueurEcaille: 0, lisere: 0.8, fumee: 0.3, cendres: 0.6});
+/** v4 0e : cône de feu épais de la gueule vers les toits du premier plan + flammes qui montent sur 3 toits. */
+const TOITS_0E: V3[] = [[8.5, 12.4, 24.5], [10.5, 12.2, 19.5], [6.8, 12.6, 29]];
+const FEU_0E = (t: number, fe: number, T: number): Spr[] => {
+	const m = rep(B_0E(1)).museau, out: Spr[] = [], c = lis(k01(t, T + 0.15, T + 0.45));
+	for (let j = 0; j < 24; j++) {
+		const u = (j + 0.5) / 24, q: V3 = [m[0] + (TOITS_0E[0][0] - m[0]) * u, m[1] + (TOITS_0E[0][1] - m[1]) * u, m[2] + (TOITS_0E[0][2] - m[2]) * u], w = 3 + u * 7;
+		out.push({p: q, w, h: w * 0.7, dir: [TOITS_0E[0][0] - m[0], TOITS_0E[0][1] - m[1], TOITS_0E[0][2] - m[2]], g: j * 0.41, a: fe * (0.5 + 0.5 * u), q: 0.5});
+	}
+	TOITS_0E.forEach((r, i) => {for (let j = 0; j < 5; j++) out.push({p: [r[0] + S3(j * 2.1 + i) * 1.6, r[1] + j * 1.5 * c, r[2] + S3(j * 1.3 + i * 3) * 1.4], w: 3.2 - j * 0.3, h: 5 + j * 0.8, dir: [0, 1, 0], g: j * 0.53 + i, a: c});});
+	return out;
+};
 const rR = rep(B_RUE), rG = rep(B_RUGIT), rM = rep(B_MORTE), rO = rep(B_OEIL), rC = rep(B_COUP), rP = rep(B_PATTE(1));
 /** Kael pendu à la patte avant levée (14b-14c) : mains sur l'avant-bras, corps devant la patte. */
 const KPATTE = (q: ReturnType<typeof reperesBete>): V3 => [q.patteAvant[0] + q.patteDehors[0] * 0.8, q.patteAvant[1] - 6.3, q.patteAvant[2] + q.patteDehors[2] * 0.8];
@@ -150,6 +169,8 @@ const SeauSol: React.FC<{p: V3}> = ({p}) => <group position={p}><mesh position={
 /** Kael serre Lina près du puits (dans les bras : bras enroulés). */
 const SERRE = {brasD: [70, 30, 60, 0, 0], brasG: [70, -30, 60, 0, 0], taille: [8, 0, 0]} as Angles4;
 const A1C: Angles4 = {brasD: [68, 16, 42, 0, 0], brasG: [8, 8, 20], cou: [20, 0, 0]};
+const A4: Angles4 = {brasD: [14, 26, 30, 0, 0], brasG: [10, 10, 24], cou: [-3, 0, 0]};
+const MAIN4: V3 = mainPos(KC, "Ka", KAELPOS, 12, poser(A4), 7, -1);
 const MAIN1C: V3 = mainPos(KC, "Ka", KAELPOS, 28, poser(A1C), 7, -1);
 const V14C: V3 = vers(vers(KPATTE(rP), [0, 4.0, 0], 1), [-0.94, 0, -0.34], 1.3);
 /** Direction de la lame au coup (16b, 16d) : dans l'écaille, un peu vers le bas. */
@@ -159,46 +180,35 @@ const PLANS_RAW: PlanDV[] = [
 	// ======================================== ouverture : la Bête (ligne 0)
 	{n: "0a", t: 0, lieu: VF, vue: {de: [-2.4, 5.2, 47.5], vers: [9.6, 28.4, 7.7], a: [-1.5, 5.6, 44.8], aVers: [9.8, 29.0, 7.7], fov: 50, flou: 0}, sujet: null, ecl: E_V({force: 1.15}), chocs: [0.12],
 		jeu: ({t}) => <>{Ciel(t)}{Bt(t, {...B_ACCROCHE, tete: [25, 46 + 16 * lis(k01(t, 0.0, 0.7))], gueule: 1 - 0.15 * lis(k01(t, 0.7, 1.5))})}</>},
-	{n: "0b", t: M(0, "la") - 0.05, lieu: VF, vue: {de: [4.8, 6, 32], vers: [0.5, 14, 4], a: [4.8, 7, 30], aVers: [0.5, 14.5, 3], fov: 50, flou: 0}, sujet: null, ecl: E_V({force: 1.1}),
-		jeu: ({t}) => <>{Ciel(t)}{Bt(t, {...B_RUE, braises: lis(k01(t, M(0, "la"), M(0, "la") + 1.5)), cendres: 0.8, lumiere: 60, lisere: 0.6})}</>},
-	{n: "0c", t: M(0, "Cette") - 0.05, lieu: VF, vue: {de: [2.2, 2.2, 32], vers: [0, 17, -50], a: [2.0, 2.6, 30], aVers: [0, 19, -50], fov: 56, flou: 0}, sujet: null, ecl: E_V({force: 1.1}),
-		jeu: ({t}) => <>{Ciel(t)}{Bt(t, {p: [0, 0, -60], lacet: 0, tete: [0, 28 * lis(k01(t, M(0, "Cette"), M(0, "avance")))], gueule: 0.3, fumee: 0.6, cendres: 0.6})}</>},
-	{n: "0d", t: M(0, "À") - 0.05, lieu: VF, vue: gros([KR[0], 4.7, KR[2]], 18, 9.8, {flou: 5, pas: 1.0, fov: 32, dy: 0.0, tourne: -6}), sujet: [KR[0], 4.7, KR[2]], rayon: 2.6, ecl: E_V({forcePerso: 1.8}),
-		jeu: ({t}) => <><Pj nom="Ka" tn={KC} t={t} p={KAELPOS} lacet={18} expr={[[0, "malheureux"], [M(0, "moi") - 0.1, "determine"]]} a={poser({...BR, cou: [2, 0, 0]})} humeur="tendu" vif={0.5} parties={VIF.corps} objetD={EP(80)} />{Ciel(t, 0.6)}</>},
+	// v4 : 0c Kael présenté (plan poitrine, couleur) — « Moi, j'en suis à ma deuxième vie. »
+	{n: "0c", t: M(0, "Moi") - 0.05, lieu: VF, vue: gros([KR[0], 3.7, KR[2]], 28, 11.5, {flou: 5, pas: 0.9, fov: 36, dy: 0.2, tourne: -8}), sujet: [KR[0], 4.6, KR[2]], rayon: 2.8, ecl: E_V({forcePerso: 1.9, face: {c: "#ffc4a0", i: 3.2, az: 0, el: 10}}),
+		jeu: ({t}) => <><Pj nom="Ka" tn={KC} t={t} p={KAELPOS} lacet={28} expr={[[0, "determine"]]} ouverts a={poser({...BR, cou: [4, 0, 0]})} regard={[0, 0]} humeur="calme" vif={0.6} parties={VIF.corps} objetD={EP(82)} />{Ciel(t, 0.6)}</>},
+	// v4 : 0d-0f PREMIÈRE VIE en gris (le souvenir) — la Bête au-dessus du village, le feu sur les toits, puis Lina
+	{n: "0d", t: T_GRIS, lieu: VF, vue: {de: [-2.4, 5.2, 47.5], vers: [9.6, 28.4, 7.7], a: [-1.5, 5.6, 44.8], aVers: [9.8, 29.0, 7.7], fov: 50, flou: 0}, sujet: null, ecl: GRIS(E_V({force: 1.15})),
+		jeu: ({t}) => <>{Ciel(t)}{Bt(t, {...B_ACCROCHE, tete: [25, 40 + 22 * lis(k01(t, T_GRIS, T_GRIS + 1.7))], gueule: 0.2, lumiere: 0, lueurEcaille: 0})}</>},
+	{n: "0e", t: M(0, "la", 0, 1) - 0.05, lieu: VF, vue: {de: [4.6, 8.6, 26], vers: [-5.6, 12, 8], a: [4.6, 9, 24], aVers: [-5.6, 12.5, 6], fov: 48, flou: 0}, sujet: null, ecl: GRIS(E_V({force: 1.15})), chocs: [M(0, "brûlé") - 0.05],
+		jeu: ({t}) => <>{Ciel(t)}{Bt(t, {...B_RUE, lacet: 14, cendres: 1, braises: 1, lueurEcaille: 0})}</>},
+	{n: "0f", t: M(0, "ma", 0, 1) - 0.05, lieu: VF, vue: gros([KR[0] - 2, 3.45, KR[2]], 12, 8.0, {flou: 5, pas: 0.7, fov: 36, tourne: 0, dy: 0.0}), sujet: [KR[0] - 2, 3.45, KR[2]], rayon: 2.6, ecl: GRIS(E_V({forcePerso: 1.8})),
+		jeu: ({t}) => {const T = M(0, "ma", 0, 1) - 0.05 + 0.6, k = lis(k01(t, T - 0.25, T)), r = lis(k01(t, T, T + 0.1));
+			return <><Pj nom="Li" tn={LC} t={t} p={[KR[0] - 2, 0, KR[2]]} lacet={12} expr={[[0, "tendre"], [T, "fermes"], [T + 0.11, "tendre"]]} a={poser({brasD: [8, 8, 20], brasG: [8, 8, 20], cou: [-2, 0, 8]})} regard={[0, 0]} humeur="joyeux" vif={0.7} parties={VIF.corps} />{Ciel(t, 0.6)}</>;}},
 	// ======================================== le futur a bougé (lignes 1-2)
-	{n: "1a", t: L(1) - 0.04, lieu: VF, vue: gros([KR[0], 3.7, KR[2]], 28, 11.5, {flou: 5, pas: 0.9, fov: 36, dy: 0.2, tourne: -8}), sujet: [KR[0], 4.6, KR[2]], rayon: 2.8, ecl: E_V({forcePerso: 1.8}),
-		jeu: ({t}) => <><Pj nom="Ka" tn={KC} t={t} p={KAELPOS} lacet={28} expr={[[0, "determine"], [M(1, "Varen") - 0.3, "malheureux"]]} a={poser({brasD: [34, 22, 36, 0, 0], brasG: [8, 8, 20], cou: [14, 0, 0]})} humeur="tendu" vif={0.4} parties={VIF.corps} objetD={EP(82)} />{Ciel(t, 0.6)}</>},
-	{n: "1b", t: M(1, "Varen") - 0.1, lieu: MI, vue: {de: [-0.4, 4.8, 5.0], vers: [0.9, 4.0, -4], a: [0.0, 4.8, 3.8], aVers: [0.9, 4.0, -4], fov: 38, flou: 2}, sujet: [0.9, 4.6, -4], rayon: 3, ecl: FLASH({...ECL_MINE, forcePerso: 1.9}), lp: () => ({mineurs: false}),
-		jeu: ({t}) => <MineurTravail t={t} tn={VAREN_M} p={[0.9, 0, -4]} lacet={15} ph={0} expr="colere" />},
-	{n: "1c", t: M(1, "L'épée") - 0.1, lieu: VF, vue: {de: vers(MAIN1C, [0.55, 0.25, 0.8], 4.6), vers: vers(MAIN1C, [0, 0.9, 0], 1), a: vers(MAIN1C, [0.55, 0.25, 0.8], 4.0), aVers: vers(MAIN1C, [0, 1.0, 0], 1), fov: 40, flou: 2}, sujet: MAIN1C, rayon: 3, ecl: E_V({force: 1.1, forcePerso: 1.8}),
-		jeu: ({t}) => <><Pj nom="Ka" tn={KC} t={t} p={KAELPOS} lacet={28} expr="malheureux" a={poser(A1C)} humeur="tendu" vif={0.25} parties={VIF.souffle} objetD={EP(12, {roule: 35 * S3(t * 1.6), tourne: -20})} /><pointLight position={[MAIN1C[0] + 1.4, MAIN1C[1] + 0.4 + 2.6 * ((t * 0.7) % 1), MAIN1C[2] + 1.2]} color="#ff7a30" intensity={7} distance={6} decay={1.5} />{Ciel(t, 0.6)}</>},
-	{n: "1d", t: M(1, "Et") - 0.1, lieu: VF, vue: {...VILLAGE_FEU.vues.moyen, a: [27, 21, 27], aVers: [0, 4, -6], penche: 9, flou: 0}, sujet: null, ecl: E_V({force: 1.1}),
-		jeu: ({t}) => <><Pj nom="Ka" tn={KC} t={t} p={[1.5, 0, 12]} lacet={180} expr="malheureux" a={poser({...BR})} humeur="tendu" vif={0.3} parties={VIF.souffle} objetD={EP(82)} />{Ciel(t, 0.8)}</>},
-	{n: "2a", t: L(2) - 0.04, lieu: VF, vue: {de: [21, 12, 56], vers: [17, 23.5, 37], a: [20.5, 12.4, 54.5], aVers: [17, 23.8, 37], fov: 46, flou: 0}, sujet: null, ecl: E_V({force: 1.1}), chocs: [L(2) + 0.3, L(2) + 1.0],
-		jeu: ({t}) => <>{Ciel(t)}<Beffroi t={t} balance={0.45 * S3(t * 2.4)} /></>},
-	{n: "2b", t: M(2, "les") - 0.1, lieu: VF, vue: {de: [0.4, 2.8, 21.5], vers: [0.3, 5.8, 35], a: [0.5, 2.9, 22.5], aVers: [0.3, 5.8, 35], fov: 50, flou: 0}, sujet: [0.2, 4.8, 34.5], rayon: 6, ecl: KL({force: 1.1, forcePerso: 2.0}),
-		jeu: ({t}) => {const k = lis(k01(t, M(2, "les") - 0.1, M(2, "les") + 0.6)), H = {...BR, cou: [-30, 0, 0]} as Angles4;
-			return <>{Ciel(t, 0.7)}<pointLight position={[0, 7, 30]} color="#ffb070" intensity={12} distance={14} decay={1.2} />
-				<Pj nom="Fa" tn={FIG[0]} t={t} p={[-3.4, 0, 35.5 - k]} lacet={150} expr="peur" a={poser({...H, brasD: [30, 14, 40, 0, 0]})} regard={[0, 0.8]} humeur="nerveux" vif={0.5} parties={VIF.corps} />
-				<Pj nom="Fb" tn={FIG[1]} t={t} p={[3.6, 0, 36 - k]} lacet={210} expr="surpris" a={poser(H)} regard={[0, 0.8]} humeur="nerveux" vif={0.5} parties={VIF.corps} />
-				<Pj nom="Fm" tn={FIG[4]} t={t} p={[-0.4, 0, 34.2]} lacet={170} expr="peur" a={poser({...H, brasG: [40, 20, 60, 0, 0]})} regard={[0, 0.8]} humeur="nerveux" vif={0.6} parties={VIF.corps} />
-				<Pj nom="Fe" tn={ENFANT} t={t} p={[0.9, 0, 33.4]} lacet={195} expr="peur" a={poser(H)} regard={[0, 0.8]} humeur="nerveux" vif={0.6} parties={VIF.corps} />
-				<Pj nom="Fg" tn={FIG[2]} t={t} p={[1.8, 0, 38.5]} lacet={185} expr="surpris" a={poser(H)} regard={[0, 0.8]} humeur="nerveux" vif={0.5} parties={VIF.corps} /></>;}},
+	{n: "1a", t: L(1) - 0.04, lieu: VF, vue: {de: [0, 26, 34], vers: [0, 15, -50], a: [0, 25, 36], aVers: [0, 14, -50], fov: 46, flou: 0}, sujet: null, ecl: E_V({force: 0.4, forcePerso: 1}), lp: () => ({k: 0.55}),
+		jeu: ({t}) => <>{Ciel(t)}{Ciel(t)}<mesh position={[0, 0, -43]} scale={[60, 19, 5]}><sphereGeometry args={[1, 24, 12]} /><meshBasicMaterial color="#0e080a" /></mesh>
+			{Bt(t, {p: [0, 0, -48], lacet: 0, tete: [0, 4], gueule: 0.25 + 0.1 * S3(t * 3), fumee: 0, cendres: 0, braises: 0.05, lisere: 0.05, lumiere: 0, lueurEcaille: 0})}</>},
+	{n: "1b", t: M(1, "À") - 0.1, lieu: VF, vue: gros([KR[0], 4.7, KR[2]], 18, 9.8, {flou: 5, pas: 1.0, fov: 32, dy: 0.0, tourne: -6}), sujet: [KR[0], 4.7, KR[2]], rayon: 2.6, ecl: E_V({forcePerso: 1.8}),
+		jeu: ({t}) => {const u = t - (M(1, "À") - 0.1), g = lis(k01(t, M(1, "moi") - 0.2, M(1, "moi") + 0.15)), av = lis(k01(u, 0, 0.9)), d = Math.PI / 180 * 18;
+			return <><Pj nom="Ka" tn={KC} t={t} p={[KAELPOS[0] + Math.sin(d) * 0.6 * av, 0, KAELPOS[2] + Math.cos(d) * 0.6 * av]} lacet={18} expr={[[0, "triste"], [M(1, "moi") - 0.2, "determine"]]} ouverts a={poser({...BR, cou: [2 + 5 * g, 0, 0]})} regard={[0, -0.1]} humeur="tendu" vif={0.5} parties={VIF.corps} objetD={EP(80)} />{Ciel(t, 0.6)}</>;}},
+	// v4 : 2a la cloche entière en contre-plongée, qui sonne (chocs sur « cloches » et « sonné »)
+	{n: "2a", t: L(2) - 0.04, lieu: VF, vue: {de: [19, 21, 48], vers: [17, 24.4, 37], a: [20, 19, 50], aVers: [17, 24.0, 37], fov: 40, flou: 0}, sujet: null, ecl: E_V({force: 1.1}), chocs: [M(2, "cloches"), M(2, "sonné")],
+		jeu: ({t}) => <>{Ciel(t)}<Beffroi t={t} balance={0.55 * S3(t * 2.6)} lumiere={30} /></>},
 	{n: "2c", t: M(2, "Le") - 0.1, lieu: VF, vue: {de: [0, 3.0, 42], vers: [0, 20, -50], a: [0, 3.4, 40], aVers: [0, 24, -52], fov: 60, flou: 0}, sujet: null, ecl: E_V({force: 1.1}),
 		jeu: ({t}) => <>{Ciel(t)}{Bt(t, {p: [0, 0, -64], lacet: 0, tete: [0, 20], gueule: 0.2, fumee: 0.6, cendres: 0.6, oeil: [lis(k01(t, M(2, "Le"), M(2, "nord"))), lis(k01(t, M(2, "Le"), M(2, "nord")))]})}</>},
-	// ======================================== première vie (lignes 3-4) : gris désaturé
-	{n: "3a", t: L(3) - 0.04, lieu: MI, vue: {de: [0.6, 4.4, 12.5], vers: [-0.4, 3.6, -22], a: [0.2, 4.4, 9.5], aVers: [-0.4, 3.6, -22], fov: 52, flou: 0}, sujet: null, ecl: FLASH({...ECL_MINE, forcePerso: 1.9}), lp: () => ({mineurs: false}),
+	// ======================================== première vie (ligne 3) : gris désaturé
+	{n: "3a", t: L(3) - 0.04, lieu: MI, vue: {de: [0.6, 4.4, 12.5], vers: [-0.4, 3.6, -22], a: [0.2, 4.4, 9.5], aVers: [-0.4, 3.6, -22], fov: 52, flou: 0}, sujet: null, ecl: GRIS({...ECL_MINE, forcePerso: 1.9}), lp: () => ({mineurs: false}),
 		jeu: ({t}) => <><MineurTravail t={t} tn={KAEL} p={[-0.5, 0, -2]} lacet={270} ph={0} expr="malheureux" />
 			{[-2, -9, -16, -23].map((z, i) => <pointLight key={i} position={[0, 6.4, z]} color="#ffb060" intensity={60} distance={14} decay={1.5} />)}</>},
-	{n: "3b", t: M(3, "Au") - 0.1, lieu: VF, vue: {...VILLAGE_FEU.vues.rue, a: [2.4, 3.4, 20], aVers: [-1, 7.5, -8], flou: 0}, sujet: null, ecl: E_AUBE, lp: () => ({k: 0.1, lumieres: 0}),
-		jeu: ({t}) => <Pj nom="Ka" tn={KAEL} t={t} p={[0, 0, 2]} lacet={180} expr="vide" a={poser({...BR, cou: [4, 0, 0]})} humeur="triste" vif={0.2} parties={VIF.souffle} />},
-	{n: "3c", t: M(3, "Et") - 0.1, lieu: CH, vue: {de: [1.4, 4.4, -0.2], vers: [5.2, 1.6, -1.5], a: [1.6, 4.3, -0.4], aVers: [5.2, 1.6, -1.5], fov: 46, flou: 1}, sujet: null, ecl: FLASH({...E_CH, force: 1.35}),
-		jeu: ({t}) => <><mesh position={[5.5, 1.84, -2.3]} scale={[0.5, 0.3, 0.46]} rotation={[0, 0.4, 0]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#c8c4bc" roughness={1} flatShading /></mesh>
-			<mesh position={[5.2, 1.78, -0.2]} rotation={[-Math.PI / 2, 0, 0.05]}><planeGeometry args={[1.6, 2.6]} /><meshStandardMaterial color="#d8d4cc" roughness={1} transparent opacity={0.55} /></mesh>
-			<pointLight position={[3.0, 4.2, -0.6]} color="#e8e4dc" intensity={8} distance={9} decay={1.5} />
-			<Poussiere5 p={[5.2, 4.4, -1.2]} age={(t * 0.6) % 2.6} n={16} rayon={1.5} taille={0.06} dur={2.6} c="#d0ccc4" seed={5} /></>},
-	{n: "4a", t: L(4) - 0.04, lieu: VF, vue: {de: [KR[0] + 1.2, 0.7, KR[2] + 6.4], vers: [KR[0], 1.0, KR[2]], a: [KR[0] + 1.4, 4.9, KR[2] + 5.4], aVers: [KR[0], 4.7, KR[2]], fov: 42, flou: 2}, sujet: [KR[0], 3.0, KR[2]], rayon: 4.2, ecl: E_V({forcePerso: 1.8}),
-		jeu: ({t}) => <><Pj nom="Ka" tn={KC} t={t} p={KAELPOS} lacet={12} expr="determine" a={poser({brasD: [30, 20, 40, 0, 0], brasG: [10, 10, 24], cou: [-3, 0, 0]})} humeur="tendu" vif={0.3} parties={VIF.souffle} objetD={EP(80)} />{Ciel(t)}{Bt(t, {...B_RUE, lacet: 12})}</>},
+	{n: "4a", t: L(4) - 0.04, lieu: VF, vue: {de: [MAIN4[0] - 1.0 + 0.2 * 4.2, MAIN4[1] + 0.3, MAIN4[2] + 4.2], vers: [MAIN4[0] - 1.0, MAIN4[1] - 0.2, MAIN4[2]], a: [KR[0] + 1.0, 4.8, KR[2] + 7.4], aVers: [KR[0] - 0.2, 4.6, KR[2]], fov: 44, flou: 2}, sujet: [KR[0], 3.0, KR[2]], rayon: 4.2, ecl: E_V({forcePerso: 1.8}),
+		jeu: ({t}) => <><Pj nom="Ka" tn={KC} t={t} p={KAELPOS} lacet={12} expr="determine" ouverts a={poser(A4)} regard={[0, 0]} humeur="tendu" vif={0.3} parties={VIF.souffle} objetD={EP(80)} />{Ciel(t)}{Bt(t, {...B_RUE, lacet: 12})}</>},
 	// ======================================== la Bête entre au village (lignes 5-6)
 	{n: "5a", t: L(5) - 0.04, lieu: VF, vue: {de: [2.2, 1.3, 44], vers: [0, 19, -50], a: [2.0, 1.5, 43], aVers: [0, 19, -48], fov: 54, flou: 0}, sujet: [-0.8, 4.6, 24], rayon: 3, ecl: E_V({force: 1.1, forcePerso: 1.3}),
 		jeu: ({t}) => {const c = 0.25 + 0.5 * (t - L(5));
@@ -455,12 +465,14 @@ const Voiles: React.FC<{t: number}> = ({t}) => {
 // ---------------------------------------------------------------- repères écrits (clarté)
 type Rep = {t0: number; t1: number; txt: string; c?: string; coin?: boolean; fs?: number};
 const REPS: Rep[] = [
-	{t0: 0.0, t1: M(0, "la") - 0.1, txt: "LA BÊTE DES CENDRES", c: "#ff7a4a", fs: 120},
-	{t0: M(0, "la") - 0.02, t1: M(0, "la") + 1.5, txt: "TOUS LES 100 ANS", c: "#ffd8a0"},
-	{t0: M(1, "Et") - 0.0, t1: L(2) - 0.12, txt: "LE FUTUR A CHANGÉ", c: "#ffd93b", fs: 120},
-	{t0: L(2), t1: M(2, "les") - 0.08, txt: "MINUIT", c: "#ffd8a0"},
-	{t0: L(3), t1: M(3, "Et") - 0.12, txt: "PREMIÈRE VIE", coin: true, c: "#e8d9a8"},
-	{t0: M(3, "Et") - 0.1, t1: L(3, 1) + 0.1, txt: "PREMIÈRE VIE", coin: true, c: "#e8d9a8"},
+	{t0: 0.0, t1: M(0, "on") - 0.1, txt: "LA BÊTE DES CENDRES", c: "#ff7a4a", fs: 120},
+	{t0: M(0, "on") - 0.02, t1: M(0, "Moi") - 0.1, txt: "TOUS LES 100 ANS", c: "#ffd8a0"},
+	{t0: M(0, "Moi") - 0.02, t1: T_GRIS - 0.05, txt: "2ᵉ VIE", c: "#fff2c8", fs: 180},
+	{t0: T_GRIS, t1: L(1) - 0.04, txt: "PREMIÈRE VIE", coin: true, c: "#e8d9a8"},
+	{t0: M(0, "ma", 0, 1) - 0.03, t1: L(1) - 0.1, txt: "LINA", c: "#fff2c8", fs: 180},
+	{t0: M(1, "la") - 0.05, t1: M(1, "avance") + 0.35, txt: "EN AVANCE", c: "#ffd8a0"},
+	{t0: L(2), t1: M(2, "cloches"), txt: "MINUIT", c: "#ffd8a0"},
+	{t0: L(3), t1: L(4) - 0.04, txt: "PREMIÈRE VIE", coin: true, c: "#e8d9a8"},
 	{t0: M(11, "coûté") - 0.1, t1: LG[11].fin + 0.1, txt: "100 SOLDATS", c: "#ff7a4a"},
 	{t0: M(11, "Dans") - 0.1, t1: LG[11].fin + 0.2, txt: "PREMIÈRE VIE", coin: true, c: "#e8d9a8"},
 	{t0: L(12), t1: M(12, "Une") - 0.05, txt: "POINT FAIBLE", c: "#ffd93b", fs: 150},
@@ -468,9 +480,8 @@ const REPS: Rep[] = [
 	{t0: L(14), t1: L(14) + 0.9, txt: "2", fs: 300},
 	{t0: M(15, "Troisième"), t1: M(15, "Troisième") + 0.9, txt: "3", fs: 300},
 ];
-const Reperes: React.FC<{t: number}> = ({t}) => {
-	const r = REPS.find((q) => t >= q.t0 && t < q.t1);
-	if (!r) return null;
+const Reperes: React.FC<{t: number}> = ({t}) => <>{REPS.filter((q) => t >= q.t0 && t < q.t1).map((r, i) => <Repere key={i} t={t} r={r} />)}</>;
+const Repere: React.FC<{t: number; r: Rep}> = ({t, r}) => {
 	const u = Math.min(1, (t - r.t0) / 0.15), sc = 1 + 0.1 * (1 - u), fs = r.fs ?? 150;
 	const trait = {fontFamily: "Outfit", fontWeight: 900, color: r.c ?? "#ffffff", WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", lineHeight: 1} as const;
 	if (r.coin) return <AbsoluteFill style={{alignItems: "flex-end", paddingTop: 70, paddingRight: 40}}><div style={{...trait, fontSize: 64, transform: `scale(${sc})`, transformOrigin: "top right"}}>{r.txt}</div></AbsoluteFill>;

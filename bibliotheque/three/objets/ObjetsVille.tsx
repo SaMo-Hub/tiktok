@@ -105,3 +105,29 @@ export const ValveNacree: React.FC<{lettre?: string; halo?: number; echelle?: nu
 		{halo > 0 && <mesh position={[0, 0.3, 0.1]} renderOrder={20}><circleGeometry args={[0.45 + 0.35 * halo, 24]} /><meshBasicMaterial color="#fff4d8" transparent opacity={0.5 * halo} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} /></mesh>}
 	</group>;
 };
+
+const cachePanneau = new Map<string, THREE.CanvasTexture>();
+/** @brique objets — panneau de bois sur un poteau planté, texte peint (1 à 3 lignes, lettres crème sur fond de couleur, liseré, rivets) ; pied du poteau à l'origine, planche de `w` × `h` (2,6 × 1,5) à `haut` (3,3), face lisible vers +z puis tournée de `ry` (degrés) ; `lignes` = textes, `fond` / `encre` = couleurs, `incline` = penché de quelques degrés */
+export const PanneauTexte: React.FC<{lignes: string[]; fond?: string; encre?: string; w?: number; h?: number; haut?: number; ry?: number; incline?: number}> = ({lignes, fond = "#f2d24a", encre = "#2a1a10", w = 2.6, h = 1.5, haut = 3.3, ry = 0, incline = 0}) => {
+	const cle = `${lignes.join("|")}|${fond}|${encre}`;
+	const tex = useMemo(() => {
+		let t = cachePanneau.get(cle);
+		if (!t) {
+			const W = 768, H = Math.round(768 * h / w), c = document.createElement("canvas"); c.width = W; c.height = H; const g = c.getContext("2d")!;
+			g.fillStyle = fond; g.fillRect(0, 0, W, H); g.strokeStyle = encre; g.lineWidth = 16; g.strokeRect(22, 22, W - 44, H - 44);
+			const n = lignes.length, tail = Math.min(H / (n + 0.6) * 0.8, 170);
+			g.fillStyle = encre; g.textAlign = "center"; g.textBaseline = "middle"; g.font = `900 ${Math.round(tail)}px Outfit, "Arial Black", sans-serif`;
+			lignes.forEach((l, i) => g.fillText(l, W / 2, H * (i + 0.5) / n, W - 110));
+			t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; cachePanneau.set(cle, t);
+		}
+		return t;
+	}, [cle, fond, encre, h, w, lignes]);
+	const bois = useMemo(() => std("#6a4428", 0.9), []);
+	return <group rotation={[0, rad(ry), rad(incline)]}>
+		<mesh material={bois} position={[0, haut / 2, -0.08]} castShadow><boxGeometry args={[0.24, haut, 0.24]} /></mesh>
+		<mesh position={[0, haut, 0.06]} castShadow><boxGeometry args={[w, h, 0.1]} />
+			{[0, 1, 2, 3, 5].map((i) => <meshStandardMaterial key={i} attach={`material-${i}`} color={fond} roughness={0.6} />)}
+			<meshStandardMaterial attach="material-4" map={tex} roughness={0.55} metalness={0.05} /></mesh>
+		{[-1, 1].map((s) => <mesh key={s} material={std("#c8c8d0", 0.3, 0.8)} position={[s * (w / 2 - 0.16), haut + h / 2 - 0.16, 0.13]}><sphereGeometry args={[0.055, 8, 6]} /></mesh>)}
+	</group>;
+};

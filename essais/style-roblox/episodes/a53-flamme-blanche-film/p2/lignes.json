@@ -1,0 +1,233 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Personne ne s'était jamais battu avec la lumière.",
+  "debut": 0.25,
+  "fin": 2.099
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Mon orbe est devenue sombre, et on m'a jeté de l'académie.",
+  "debut": 2.179,
+  "fin": 4.605
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le lendemain, tous les gardes de la ville cherchaient celui qui avait éteint les flammes.",
+  "debut": 4.685,
+  "fin": 8.146
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Ils me cherchaient, moi.",
+  "debut": 8.226,
+  "fin": 9.014
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Ma mère toussait de plus en plus. Et le guérisseur ne m'a même pas ouvert sa porte.",
+  "debut": 9.344,
+  "fin": 12.634
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Alors, sur la porte de la ville, j'ai lu l'affiche du tournoi d'hiver.",
+  "debut": 12.714,
+  "fin": 15.612
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Si tu bats un élève de l'académie… tu prends sa place. Et avec elle, le guérisseur pour ma mère.",
+  "debut": 15.692,
+  "fin": 20.422
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Il me fallait un pouvoir de combat. Je n'avais que la lumière.",
+  "debut": 20.502,
+  "fin": 22.944
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Alors chaque nuit, hors des murs, j'ai essayé de la serrer.",
+  "debut": 23.024,
+  "fin": 25.377
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "La première nuit, elle m'a brûlé la main.",
+  "debut": 25.457,
+  "fin": 27.099
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "La troisième, elle est devenue dure. Une lame.",
+  "debut": 27.179,
+  "fin": 29.588
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "La cinquième, je sautais de lanterne en lanterne, plus vite qu'un éclair.",
+  "debut": 29.668,
+  "fin": 32.729
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Mais plus ma lumière brillait… plus mon ombre grandissait.",
+  "debut": 32.809,
+  "fin": 35.475
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Une nuit, un mur s'est écroulé sur moi. Mon ombre l'a retenu. Toute seule.",
+  "debut": 35.555,
+  "fin": 39.282
+ },
+ {
+  "ligne": 14,
+  "qui": "orbe",
+  "texte": "Laisse-moi sortir une nuit… et ta mère respirera.",
+  "debut": 39.362,
+  "fin": 42.694
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "J'ai dit non.",
+  "debut": 42.974,
+  "fin": 43.46
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Le jour des inscriptions, toute l'académie était dans l'arène.",
+  "debut": 43.89,
+  "fin": 46.259
+ },
+ {
+  "ligne": 17,
+  "qui": "come",
+  "texte": "Le paysan veut se battre ? Avec quoi ?",
+  "debut": 46.339,
+  "fin": 48.124
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "J'ai allumé une étincelle.",
+  "debut": 48.204,
+  "fin": 49.282
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Toute l'arène a éclaté de rire.",
+  "debut": 49.512,
+  "fin": 50.964
+ },
+ {
+  "ligne": 20,
+  "qui": "come",
+  "texte": "Parfait. Il nous éclairera pendant qu'on le frappe.",
+  "debut": 51.044,
+  "fin": 53.082
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Puis la directrice est descendue. Elle a regardé l'ombre de chaque candidat.",
+  "debut": 53.162,
+  "fin": 56.368
+ },
+ {
+  "ligne": 22,
+  "qui": "directrice",
+  "texte": "Celui qui a éteint la ville est ici.",
+  "debut": 56.448,
+  "fin": 58.276
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Alors, sous mes pieds, mon ombre est allée se cacher sous celle de Côme.",
+  "debut": 58.606,
+  "fin": 61.504
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "La directrice est passée devant nous… sans rien voir.",
+  "debut": 61.584,
+  "fin": 63.712
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Cette nuit-là, ma mère n'arrivait plus à respirer.",
+  "debut": 64.142,
+  "fin": 66.036
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Alors j'ai dit oui.",
+  "debut": 66.116,
+  "fin": 66.79
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Mon ombre est sortie par la fenêtre, a glissé sur les toits, et s'est couchée sur elle.",
+  "debut": 67.42,
+  "fin": 70.912
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Ma mère a dormi toute la nuit. Sans tousser.",
+  "debut": 70.992,
+  "fin": 73.119
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Au matin, elle a allumé sa bougie pour me faire un oiseau sur le mur.",
+  "debut": 73.499,
+  "fin": 76.402
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Elle souriait.",
+  "debut": 76.482,
+  "fin": 76.975
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Mais sur le mur… il n'y avait plus d'ombre. Ni l'oiseau, ni ses mains, ni elle.",
+  "debut": 77.505,
+  "fin": 80.802
+ },
+ {
+  "ligne": 32,
+  "qui": "orbe",
+  "texte": "Tu ne m'as pas demandé le prix.",
+  "debut": 81.282,
+  "fin": 82.5
+ }
+]

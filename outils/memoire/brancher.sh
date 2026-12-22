@@ -41,3 +41,16 @@ for dossier in "$DEPOT"/memoire/*/; do
   ln -s "${dossier%/}" "$cible"
   echo "branché : $nom -> $cible"
 done
+
+# Skills du dépôt à voir depuis toutes les sessions (racine, chaînes, essais) :
+# un lien ~/.claude/skills/<nom> -> .claude/skills/<nom> du dépôt.
+SKILLS="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills"
+mkdir -p "$SKILLS"
+for nom in copier-style analyse-chaines; do
+  if [ -e "$SKILLS/$nom" ] || [ -L "$SKILLS/$nom" ]; then
+    echo "skill déjà présent : $nom"
+  else
+    ln -s "$DEPOT/.claude/skills/$nom" "$SKILLS/$nom"
+    echo "skill branché : $nom"
+  fi
+done

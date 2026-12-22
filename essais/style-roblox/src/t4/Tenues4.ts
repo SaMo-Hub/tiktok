@@ -14,7 +14,7 @@ export type Habit =
 	| {type: "signature"; perso: "milo" | "come" | "rival" | "mage" | "paysan" | "academie"; c1: string; maison?: Maison}
 	/** Tenue sur mesure (16/12/2026, « Le mur d'eau ») : peinte par un modèle enregistré dans `MODELES_TENUE` par un autre fichier ;
 	 *  `poignet` / `botte` = couleurs des pièces en relief au poignet et à la cheville (absentes = aucune). */
-	| {type: "mesure"; modele: string; c1: string; poignet?: string; botte?: string; /** (17/12/2026) couleur des gants : la main est peinte de cette teinte au lieu de la peau */ gant?: string};
+	| {type: "mesure"; modele: string; c1: string; poignet?: string; botte?: string; /** (22/12/2026) couleur du dessous du pied (défaut brun très sombre) */ semelle?: string; /** (17/12/2026) couleur des gants : la main est peinte de cette teinte au lieu de la peau */ gant?: string};
 /** Modèles de tenue sur mesure : torse (512 × 512 logiques, `dos`), côté (256 × 512), manche (256 × 512, la main est peinte
  *  ensuite sous y 396), jambe (256 × 512). Enregistrés à l'import du fichier qui les définit (ex. `TenuesVille.ts`). */
 export type ModeleTenue = {torse: (g: G, dos: boolean) => void; cote: (g: G) => void; manche: (g: G, peau: string) => void; jambe: (g: G) => void};

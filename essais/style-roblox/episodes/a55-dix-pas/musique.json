@@ -1,0 +1,1368 @@
+{
+ "duree_s": 135.0,
+ "tonalite": "ré mineur",
+ "tempo": 92,
+ "graine": 55,
+ "sous_voix_lu": 21.5,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 135.0,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.05,
+   "type": "vent",
+   "duree_s": 2.9,
+   "fondu_s": 0.6,
+   "gain_db": -6
+  },
+  {
+   "t_s": 2.6,
+   "type": "whoosh",
+   "duree_s": 0.8,
+   "gain_db": -12
+  },
+  {
+   "t_s": 3.119,
+   "type": "impact",
+   "gain_db": -16
+  },
+  {
+   "t_s": 3.889,
+   "type": "impact",
+   "gain_db": -15
+  },
+  {
+   "t_s": 4.5,
+   "type": "vent",
+   "duree_s": 1.2,
+   "fondu_s": 0.3,
+   "gain_db": -5
+  },
+  {
+   "t_s": 5.3,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -3
+  },
+  {
+   "t_s": 5.771,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": 0
+  },
+  {
+   "t_s": 6.311,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": 0
+  },
+  {
+   "t_s": 6.947,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": 1
+  },
+  {
+   "t_s": 7.147,
+   "type": "extinction",
+   "gain_db": -10
+  },
+  {
+   "t_s": 7.3,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.9,
+   "gain_db": -13
+  },
+  {
+   "t_s": 7.9,
+   "type": "vent",
+   "duree_s": 1.4,
+   "fondu_s": 0.4,
+   "gain_db": -4
+  },
+  {
+   "t_s": 8.2,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -20
+  },
+  {
+   "t_s": 9.208,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.0,
+   "gain_db": -20
+  },
+  {
+   "t_s": 11.15,
+   "type": "porte_grince",
+   "duree_s": 0.8,
+   "gain_db": -12
+  },
+  {
+   "t_s": 11.15,
+   "type": "raclement",
+   "duree_s": 0.85,
+   "gain_db": -12
+  },
+  {
+   "t_s": 12.063,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 12.073,
+   "type": "volet",
+   "gain_db": -6
+  },
+  {
+   "t_s": 12.55,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 14.037,
+   "type": "volet",
+   "gain_db": -9,
+   "pan": -0.3
+  },
+  {
+   "t_s": 14.207,
+   "type": "volet",
+   "gain_db": -10,
+   "pan": 0.3
+  },
+  {
+   "t_s": 14.457,
+   "type": "volet",
+   "gain_db": -13
+  },
+  {
+   "t_s": 14.55,
+   "type": "oiseaux",
+   "variante": "chant",
+   "duree_s": 1.1,
+   "gain_db": -12
+  },
+  {
+   "t_s": 15.85,
+   "type": "rue",
+   "duree_s": 2.6,
+   "gain_db": -6
+  },
+  {
+   "t_s": 15.95,
+   "type": "envol",
+   "duree_s": 0.85,
+   "gain_db": -9
+  },
+  {
+   "t_s": 16.82,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.8,
+   "gain_db": -21
+  },
+  {
+   "t_s": 17.35,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 18.22,
+   "type": "rebond",
+   "gain_db": -6
+  },
+  {
+   "t_s": 18.725,
+   "type": "forge",
+   "gain_db": -13
+  },
+  {
+   "t_s": 18.82,
+   "type": "rebond",
+   "gain_db": -10
+  },
+  {
+   "t_s": 19.175,
+   "type": "feu",
+   "duree_s": 2.0,
+   "gain_db": -4
+  },
+  {
+   "t_s": 20.85,
+   "type": "feu",
+   "duree_s": 2.8,
+   "gain_db": -7
+  },
+  {
+   "t_s": 20.85,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.8,
+   "gain_db": -17
+  },
+  {
+   "t_s": 23.62,
+   "type": "vent",
+   "duree_s": 5.4,
+   "fondu_s": 0.8,
+   "gain_db": -7
+  },
+  {
+   "t_s": 24.0,
+   "type": "oiseaux",
+   "variante": "chant",
+   "duree_s": 2.0,
+   "gain_db": -14
+  },
+  {
+   "t_s": 24.044,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -5
+  },
+  {
+   "t_s": 24.644,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -5
+  },
+  {
+   "t_s": 25.244,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -5
+  },
+  {
+   "t_s": 25.844,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -5
+  },
+  {
+   "t_s": 26.9,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -6
+  },
+  {
+   "t_s": 27.85,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -4
+  },
+  {
+   "t_s": 28.25,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -1
+  },
+  {
+   "t_s": 28.34,
+   "type": "extinction",
+   "gain_db": -9
+  },
+  {
+   "t_s": 28.55,
+   "type": "porte_grince",
+   "duree_s": 0.5,
+   "gain_db": -15
+  },
+  {
+   "t_s": 29.08,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 30.9,
+   "type": "prise",
+   "gain_db": -22
+  },
+  {
+   "t_s": 31.15,
+   "type": "pouf",
+   "gain_db": -26
+  },
+  {
+   "t_s": 32.25,
+   "type": "whoosh",
+   "gain_db": -18
+  },
+  {
+   "t_s": 32.92,
+   "type": "rebond",
+   "gain_db": 1
+  },
+  {
+   "t_s": 33.75,
+   "type": "rebond",
+   "hauteur": 1.05,
+   "gain_db": -2
+  },
+  {
+   "t_s": 34.35,
+   "type": "rebond",
+   "hauteur": 1.1,
+   "gain_db": -5
+  },
+  {
+   "t_s": 34.75,
+   "type": "rebond",
+   "hauteur": 1.18,
+   "gain_db": -10
+  },
+  {
+   "t_s": 35.18,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -6
+  },
+  {
+   "t_s": 35.45,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -5
+  },
+  {
+   "t_s": 35.72,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -4
+  },
+  {
+   "t_s": 35.99,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -3
+  },
+  {
+   "t_s": 36.12,
+   "type": "prise",
+   "gain_db": -14
+  },
+  {
+   "t_s": 36.26,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -2
+  },
+  {
+   "t_s": 36.3,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.3,
+   "gain_db": -18
+  },
+  {
+   "t_s": 38.493,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -17
+  },
+  {
+   "t_s": 41.0,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -20
+  },
+  {
+   "t_s": 44.667,
+   "type": "vent",
+   "duree_s": 1.4,
+   "fondu_s": 0.4,
+   "gain_db": -9
+  },
+  {
+   "t_s": 45.9,
+   "type": "vent",
+   "duree_s": 1.8,
+   "fondu_s": 0.5,
+   "gain_db": -5
+  },
+  {
+   "t_s": 47.75,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -10
+  },
+  {
+   "t_s": 47.9,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -12
+  },
+  {
+   "t_s": 48.05,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -10
+  },
+  {
+   "t_s": 48.2,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -12
+  },
+  {
+   "t_s": 48.35,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -10
+  },
+  {
+   "t_s": 48.5,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -12
+  },
+  {
+   "t_s": 48.65,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -10
+  },
+  {
+   "t_s": 48.8,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -12
+  },
+  {
+   "t_s": 48.95,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -10
+  },
+  {
+   "t_s": 49.1,
+   "type": "gratte",
+   "duree_s": 0.13,
+   "gain_db": -12
+  },
+  {
+   "t_s": 50.4,
+   "type": "oiseaux",
+   "variante": "envol",
+   "duree_s": 2.4,
+   "gain_db": -3
+  },
+  {
+   "t_s": 50.5,
+   "type": "vent",
+   "duree_s": 4.6,
+   "fondu_s": 0.6,
+   "gain_db": -8
+  },
+  {
+   "t_s": 52.75,
+   "type": "extinction",
+   "gain_db": -14
+  },
+  {
+   "t_s": 53.85,
+   "type": "oiseaux",
+   "variante": "envol",
+   "duree_s": 1.6,
+   "gain_db": -4
+  },
+  {
+   "t_s": 54.1,
+   "type": "prise",
+   "gain_db": -18
+  },
+  {
+   "t_s": 55.18,
+   "type": "grillons",
+   "duree_s": 6.6,
+   "gain_db": 0
+  },
+  {
+   "t_s": 55.3,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 55.63,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 55.96,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 56.29,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 56.62,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 56.95,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 57.28,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 57.61,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 57.94,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 58.19,
+   "type": "vent",
+   "duree_s": 3.6,
+   "fondu_s": 0.7,
+   "gain_db": -7
+  },
+  {
+   "t_s": 61.848,
+   "type": "porte_grince",
+   "duree_s": 1.1,
+   "gain_db": -5
+  },
+  {
+   "t_s": 62.3,
+   "type": "vent",
+   "duree_s": 2.6,
+   "fondu_s": 0.25,
+   "gain_db": 2
+  },
+  {
+   "t_s": 62.35,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -16
+  },
+  {
+   "t_s": 63.95,
+   "type": "prise",
+   "gain_db": -17
+  },
+  {
+   "t_s": 64.2,
+   "type": "rebond",
+   "hauteur": 0.8,
+   "gain_db": -14
+  },
+  {
+   "t_s": 64.9,
+   "type": "grillons",
+   "duree_s": 8.4,
+   "gain_db": -1
+  },
+  {
+   "t_s": 64.9,
+   "type": "vent",
+   "duree_s": 8.4,
+   "fondu_s": 0.6,
+   "gain_db": -8
+  },
+  {
+   "t_s": 65.15,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -5
+  },
+  {
+   "t_s": 65.65,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -5
+  },
+  {
+   "t_s": 66.3,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -5
+  },
+  {
+   "t_s": 66.844,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -4
+  },
+  {
+   "t_s": 67.384,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -4
+  },
+  {
+   "t_s": 67.923,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -4
+  },
+  {
+   "t_s": 68.6,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -1
+  },
+  {
+   "t_s": 69.25,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -6
+  },
+  {
+   "t_s": 69.5,
+   "type": "clic",
+   "gain_db": -22
+  },
+  {
+   "t_s": 69.8,
+   "type": "clic",
+   "gain_db": -22
+  },
+  {
+   "t_s": 69.95,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -8
+  },
+  {
+   "t_s": 70.1,
+   "type": "clic",
+   "gain_db": -22
+  },
+  {
+   "t_s": 70.4,
+   "type": "clic",
+   "gain_db": -22
+  },
+  {
+   "t_s": 70.7,
+   "type": "clic",
+   "gain_db": -22
+  },
+  {
+   "t_s": 71.0,
+   "type": "clic",
+   "gain_db": -22
+  },
+  {
+   "t_s": 71.1,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -8
+  },
+  {
+   "t_s": 71.886,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -1
+  },
+  {
+   "t_s": 72.412,
+   "type": "pas",
+   "variante": "dalle",
+   "gain_db": -1
+  },
+  {
+   "t_s": 73.384,
+   "type": "vent",
+   "duree_s": 3.850000000000006,
+   "fondu_s": 0.45,
+   "gain_db": 5
+  },
+  {
+   "t_s": 77.234,
+   "type": "vent",
+   "duree_s": 10.0,
+   "fondu_s": 1.0,
+   "gain_db": -7
+  },
+  {
+   "t_s": 77.284,
+   "type": "grillons",
+   "duree_s": 11.3,
+   "gain_db": -2
+  },
+  {
+   "t_s": 78.0,
+   "type": "papier",
+   "variante": "froisse",
+   "gain_db": -24
+  },
+  {
+   "t_s": 80.095,
+   "type": "raclement",
+   "duree_s": 0.5,
+   "gain_db": -18
+  },
+  {
+   "t_s": 81.513,
+   "type": "extinction",
+   "gain_db": -13
+  },
+  {
+   "t_s": 84.0,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -8
+  },
+  {
+   "t_s": 84.55,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -8
+  },
+  {
+   "t_s": 84.957,
+   "type": "porte_grince",
+   "duree_s": 0.9,
+   "gain_db": -15
+  },
+  {
+   "t_s": 85.1,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -8
+  },
+  {
+   "t_s": 85.65,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -8
+  },
+  {
+   "t_s": 88.45,
+   "type": "grillons",
+   "duree_s": 1.5,
+   "gain_db": -5
+  },
+  {
+   "t_s": 89.72,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -2
+  },
+  {
+   "t_s": 89.86,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -2
+  },
+  {
+   "t_s": 90.0,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -2
+  },
+  {
+   "t_s": 90.12,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 90.42,
+   "type": "prise",
+   "gain_db": -6
+  },
+  {
+   "t_s": 90.75,
+   "type": "whoosh",
+   "gain_db": -15
+  },
+  {
+   "t_s": 91.25,
+   "type": "grillons",
+   "duree_s": 8.0,
+   "gain_db": -4
+  },
+  {
+   "t_s": 91.3,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 3.6,
+   "gain_db": -15
+  },
+  {
+   "t_s": 91.3,
+   "type": "feu",
+   "duree_s": 7.2,
+   "gain_db": -9
+  },
+  {
+   "t_s": 95.6,
+   "type": "gratte",
+   "duree_s": 1.0,
+   "gain_db": -13
+  },
+  {
+   "t_s": 97.45,
+   "type": "whoosh",
+   "gain_db": -13
+  },
+  {
+   "t_s": 97.5,
+   "type": "envol",
+   "duree_s": 1.1,
+   "gain_db": -10
+  },
+  {
+   "t_s": 98.62,
+   "type": "extinction",
+   "gain_db": -14
+  },
+  {
+   "t_s": 99.43,
+   "type": "pouf",
+   "gain_db": -20
+  },
+  {
+   "t_s": 99.45,
+   "type": "envol",
+   "duree_s": 1.4,
+   "gain_db": -14
+  },
+  {
+   "t_s": 101.0,
+   "type": "rebond",
+   "gain_db": -9
+  },
+  {
+   "t_s": 101.32,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 101.75,
+   "type": "forge",
+   "gain_db": -15
+  },
+  {
+   "t_s": 101.8,
+   "type": "feu",
+   "duree_s": 1.7,
+   "gain_db": -2
+  },
+  {
+   "t_s": 103.45,
+   "type": "grillons",
+   "duree_s": 1.9,
+   "gain_db": -5
+  },
+  {
+   "t_s": 104.0,
+   "type": "raclement",
+   "duree_s": 0.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 104.05,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -5
+  },
+  {
+   "t_s": 104.21,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -5
+  },
+  {
+   "t_s": 104.37,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -5
+  },
+  {
+   "t_s": 104.53,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -5
+  },
+  {
+   "t_s": 104.6,
+   "type": "porte_grince",
+   "duree_s": 0.9,
+   "gain_db": -6
+  },
+  {
+   "t_s": 104.69,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -5
+  },
+  {
+   "t_s": 105.5,
+   "type": "vent",
+   "duree_s": 5.6,
+   "fondu_s": 0.3,
+   "gain_db": -4
+  },
+  {
+   "t_s": 105.52,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 105.55,
+   "type": "halete",
+   "n": 12,
+   "pas_s": 0.42,
+   "gain_db": -1
+  },
+  {
+   "t_s": 105.6,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 105.72,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 105.92,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 106.12,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 106.2,
+   "type": "porte_grince",
+   "duree_s": 0.5,
+   "gain_db": -7
+  },
+  {
+   "t_s": 106.32,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 106.52,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 106.72,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 106.92,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 107.12,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 107.3,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.4,
+   "gain_db": -10
+  },
+  {
+   "t_s": 107.32,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 107.52,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 107.72,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 107.9,
+   "type": "porte_grince",
+   "duree_s": 0.6,
+   "gain_db": -7
+  },
+  {
+   "t_s": 107.92,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 108.12,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 108.32,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 108.5,
+   "type": "whoosh",
+   "gain_db": -13
+  },
+  {
+   "t_s": 108.52,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 108.72,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 108.92,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 109.12,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 109.32,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 109.52,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 109.7,
+   "type": "porte_grince",
+   "duree_s": 0.3,
+   "gain_db": -8
+  },
+  {
+   "t_s": 109.72,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 109.92,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 109.95,
+   "type": "eclatement",
+   "gain_db": 1
+  },
+  {
+   "t_s": 110.12,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 110.32,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -1
+  },
+  {
+   "t_s": 110.52,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -3
+  },
+  {
+   "t_s": 110.73,
+   "type": "impact",
+   "gain_db": -2
+  },
+  {
+   "t_s": 110.74,
+   "type": "bois",
+   "gain_db": -12
+  },
+  {
+   "t_s": 111.03,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 111.3,
+   "type": "raclement",
+   "duree_s": 1.2,
+   "gain_db": -7
+  },
+  {
+   "t_s": 111.4,
+   "type": "halete",
+   "n": 8,
+   "pas_s": 0.4,
+   "gain_db": -3
+  },
+  {
+   "t_s": 112.0,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.11,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.22,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.33,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.44,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.45,
+   "type": "raclement",
+   "duree_s": 2.0,
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.55,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.6,
+   "type": "impact",
+   "gain_db": -13
+  },
+  {
+   "t_s": 112.66,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.77,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 112.88,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -6
+  },
+  {
+   "t_s": 113.2,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 2.6,
+   "gain_db": -8
+  },
+  {
+   "t_s": 113.3,
+   "type": "porte_grince",
+   "duree_s": 1.3,
+   "gain_db": -6
+  },
+  {
+   "t_s": 115.92,
+   "type": "whoosh",
+   "duree_s": 1.2,
+   "gain_db": -3
+  },
+  {
+   "t_s": 115.95,
+   "type": "extinction",
+   "gain_db": -4
+  },
+  {
+   "t_s": 116.15,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 116.75,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 3.4,
+   "gain_db": -20
+  },
+  {
+   "t_s": 116.95,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 117.45,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -8
+  },
+  {
+   "t_s": 117.95,
+   "type": "pas",
+   "variante": "paves",
+   "gain_db": -9
+  },
+  {
+   "t_s": 118.55,
+   "type": "prise",
+   "gain_db": -20
+  },
+  {
+   "t_s": 119.0,
+   "type": "bois",
+   "gain_db": -17
+  },
+  {
+   "t_s": 119.02,
+   "type": "extinction",
+   "gain_db": -18
+  },
+  {
+   "t_s": 120.45,
+   "type": "oiseaux",
+   "variante": "chant",
+   "duree_s": 8.0,
+   "gain_db": -4
+  },
+  {
+   "t_s": 120.45,
+   "type": "vent",
+   "duree_s": 8.0,
+   "fondu_s": 1.0,
+   "gain_db": -9
+  },
+  {
+   "t_s": 128.64,
+   "type": "vent",
+   "duree_s": 6.36,
+   "fondu_s": 0.8,
+   "gain_db": -7
+  },
+  {
+   "t_s": 128.65,
+   "type": "oiseaux",
+   "variante": "chant",
+   "duree_s": 3.6,
+   "gain_db": -11
+  },
+  {
+   "t_s": 129.0,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -10
+  },
+  {
+   "t_s": 129.42,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -10
+  },
+  {
+   "t_s": 129.84,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -10
+  },
+  {
+   "t_s": 130.26,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -10
+  },
+  {
+   "t_s": 130.68,
+   "type": "pas",
+   "variante": "herbe",
+   "gain_db": -10
+  },
+  {
+   "t_s": 131.95,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 132.0,
+   "type": "envol",
+   "duree_s": 3.0,
+   "gain_db": -4
+  },
+  {
+   "t_s": 134.4,
+   "type": "whoosh",
+   "duree_s": 0.9,
+   "gain_db": -9
+  }
+ ]
+}

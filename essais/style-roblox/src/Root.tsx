@@ -24,6 +24,7 @@ import {TestTete} from "./t4/TestTete";
 import {DUREE_EXPR_VIDEO, ExpressionsVideo, N_EXPR, TestExpressions, TestExpressionsPlat, TestYeuxFermes} from "./t4/TestExpressions";
 import {N_TEST_RIG, N_TEST_RIG_GROS, TestRig, TestRigGros} from "./t4/TestRig";
 import {FicheTroupe, N_FICHE_TROUPE} from "./t4/FicheTroupe";
+import {FicheMiniaFlamme} from "./t4/FicheMiniaFlamme";
 import {FicheVille, N_FICHE_VILLE} from "./t4/FicheVille";
 import {FicheDeuxiemeVie, N_FICHE_DV} from "./t4/FicheDeuxiemeVie";
 import {N_TEST_DV, TestDeuxiemeVie} from "./t4/TestDeuxiemeVie";
@@ -139,6 +140,7 @@ export const Root: React.FC = () => (
     <Composition id="TestRig" component={TestRig} width={1920} height={1080} fps={30} durationInFrames={N_TEST_RIG} />
     <Composition id="TestRigGros" component={TestRigGros} width={1920} height={1080} fps={30} durationInFrames={N_TEST_RIG_GROS} />
     <Composition id="TestCoupes" component={TestCoupes} width={1080} height={1080} fps={30} durationInFrames={N_TEST_COUPES} />
+    <Composition id="FicheMiniaFlamme" component={FicheMiniaFlamme} width={1920} height={1080} fps={30} durationInFrames={1} />
     <Composition id="FicheTroupe" component={FicheTroupe} width={1080} height={1080} fps={30} durationInFrames={N_FICHE_TROUPE} />
     <Composition id="FicheVille" component={FicheVille} width={1080} height={1080} fps={30} durationInFrames={N_FICHE_VILLE} />
     <Composition id="TestDeuxiemeVie" component={TestDeuxiemeVie} width={1080} height={1920} fps={30} durationInFrames={N_TEST_DV} />

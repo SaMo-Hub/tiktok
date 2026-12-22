@@ -1,0 +1,23 @@
+{
+ "morceau": "chaines/anime-cube/musique/montagem-sethron-super-slowed.mp3",
+ "reperes": {
+  "depart": 13.058,
+  "coupures": [
+   60.041,
+   103.045,
+   125.499
+  ],
+  "calme": null,
+  "climax": 125.499
+ },
+ "sous_voix_lu": 12.0,
+ "remontee_db": 8.0,
+ "pieces": [
+  {
+   "t": 0.0,
+   "de": 0.0,
+   "a": 141.0,
+   "role": "tel quel"
+  }
+ ]
+}

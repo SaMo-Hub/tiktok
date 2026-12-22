@@ -1,0 +1,36 @@
+{
+  "titre": "Le mur d'eau — partie 4",
+  "serie": "Le mur d'eau",
+  "source": "essais/style-roblox/out/t4/mureau/mur-eau-p4-v4.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "texte_tiktok": "Partie 4 🌊🏜️ La date sous le cœur… c'est dans 4 jours. Il se passe quoi le 24 à minuit, d'après toi ? 👇 #histoire #animation #roblox #partie4",
+  "couverture": {
+    "image_s": 60.45
+  },
+  "note": "v1, non validée. Sans musique (voix + bruitages). Texte de couverture à ajouter dans l'appli : DANS 4 JOURS… Couverture = insert 24.12 (ligne 15). | v4 du 22/12 (lot B de relecture-v3 appliqué), non validée par Sacha.",
+  "rappel": true,
+  "duree_s": 85.6,
+  "version": "v7",
+  "publication": {
+    "buffer_post": "6b2a30c6511db909a9fa7dcc",
+    "prevue": "2026-12-22T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-23-mur-eau-p4",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797927108/tiktok/ville-absurde/2026-12-23-mur-eau-p4.mp4"
+    },
+    "statut": "publiée",
+    "notification": "2026-12-22T16:00:00+01:00",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b2a30c62930f1dc76d31b32",
+        "prevue": "2026-12-25T17:00:00+01:00",
+        "statut": "programmée"
+      }
+    },
+    "publiee_le": "2026-12-22T15:01:34.953Z",
+    "lien": null
+  },
+  "statut": "publiée"
+}

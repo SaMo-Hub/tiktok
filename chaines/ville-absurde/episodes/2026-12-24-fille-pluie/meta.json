@@ -1,0 +1,13 @@
+{
+  "titre": "La fille qui arrête la pluie",
+  "source": "essais/style-roblox/out/t4/fillePluie/fille-pluie-v3.mp4",
+  "pret_a_publier": false,
+  "etiquette_ia": false,
+  "rappel": true,
+  "texte_tiktok": "Dans cette ville, une seule fille peut encore arrêter la pluie… et tu es amoureux d'elle 🌧️ Tu la ramènerais, toi ? 👇 #histoire #animation #roblox #amour",
+  "couverture": {
+    "image_s": 1.5
+  },
+  "note": "v3 (22/12/2026, collisions corrigées après le retour de Sacha « gros problèmes de collision » : v2 refaite en deux passes de relecture dédiée), épisode unique, adaptation fidèle de « The Rain Never Stops » (legend_rbxx). Texte de couverture à ajouter dans l'appli : ELLE PEUT ARRÊTER LA PLUIE. Sans musique (voix + bruitages, limiteur à -1,7 dB), aucun rire, coupe sèche sur « bleu ». couverture.jpg = image 45 (1,5 s, 1a) sans sous-titres (prop sansSousTitres). Assemblage : lotA-v4.mp4 (images 0-1879) + lotB-v5.mp4 (1880-3891), base de temps 1/90000 vérifiée, voix + bruitages mixés par ffmpeg. Fabrication : essais/style-roblox/episodes/v16-fille-pluie/, src/t4/FillePluie.tsx (+ FillePluieA/B). À valider par Sacha.",
+  "duree_s": 129.7
+}

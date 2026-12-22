@@ -1,6 +1,7 @@
 // Visages « manga fin » du style t4 (15/12/2026) : peints directement sur la texture de la tête (cylindre bombé).
 // Traits fins, yeux en amande à paupière épaisse, nez en deux points, bouche courte. Nos propres dessins.
 import * as THREE from "three";
+import {passeCourante, recente} from "./Passe4";
 import {G, alea, melange, nuance, toile} from "./Tex4";
 import {OEIL_TRACES} from "./OeilSacha";
 import {CALQUES_A_CHARGER, ExprAnim, PisteExpr, composerVisage, etatVisage, exprA, oeilDeTete} from "./VisageAnime";
@@ -12,7 +13,9 @@ export type VisageOpts = {yeuxY?: number; boucheY?: number; peau: string; expr: 
 	/** Temps (s) et graine du personnage : clignement doux, transitions d'expression, bouche qui tremble (visages-images). */
 	t?: number; graine?: number; ouverts?: boolean; iris?: string; ferme?: boolean; parle?: number; regard?: [number, number]; joues?: boolean; lueur?: boolean; barbe?: string; sourcil?: string; styleYeux?: StyleYeux; motif?: Motif; formeOeil?: FormeOeil;
 	/** Visage dessiné à plat dans Figma (public/visages/<nom>.png, tête vue de face) : projeté tel quel sur la tête. */
-	image?: string};
+	image?: string;
+	/** Bouche qui parle « à plat » (a52 v2, 22/12/2026) : 3 ouvertures (fermée, entrouverte, ouverte), hauteur ouverte ≈ 1/3 de la largeur. */
+	plat?: boolean};
 /** Styles d'yeux à l'essai (15/12/2026), d'après les références de Sacha. Motifs et dessins originaux. */
 export type StyleYeux = "vivant" | "cristal" | "motif" | "galaxie" | "manhwa" | "bijou";
 export type Motif = "lune" | "flamme" | "etoile";
@@ -56,6 +59,7 @@ const REGLAGES: Record<Expr, Reglage> = {
 	tendre: {oeil: O(0.85), sourcilInt: 0.04, sourcilExt: 0.0, sourcilY: 0.2, bouche: "sourire"},
 	emu: {oeil: O(0.85), sourcilInt: 0.05, sourcilExt: 0.0, sourcilY: 0.2, bouche: "sourire"},
 	// 19/12/2026 : visages peints en code, équivalents simples des expressions ajoutées aux visages animés
+	ravi: {oeil: O(1), sourcilInt: 0.03, sourcilExt: 0.0, sourcilY: 0.21, bouche: "sourire", joues: true},
 	clin: {oeil: O(0.8), sourcilInt: 0.0, sourcilExt: 0.02, sourcilY: 0.19, bouche: "chat", joues: true},
 	soupir: {oeil: O(0.55, 1, -0.02), sourcilInt: 0.04, sourcilExt: -0.02, sourcilY: 0.18, bouche: "trait"},
 };
@@ -277,11 +281,11 @@ const sourcil = (g: G, cote: 1 | -1, r: Reglage, teinte: string) => {
 	g.restore();
 };
 
-const bouche = (g: G, forme: Reglage["bouche"], parle: number) => {
+const bouche = (g: G, forme: Reglage["bouche"], parle: number, plat = false) => {
 	const y = FORME === "feroce" ? -0.38 : -0.455;
 	g.strokeStyle = TRAIT; g.lineCap = "round"; g.lineWidth = 3.6;
 	if (parle > 0.05) {                                       // bouche qui parle : ovale sombre, dents si grande
-		const h = 0.022 + 0.06 * parle, w = 0.055 + 0.03 * parle;
+		const h = plat ? 0.02 + 0.03 * parle : 0.022 + 0.06 * parle, w = plat ? 0.07 + 0.05 * parle : 0.055 + 0.03 * parle;
 		g.fillStyle = "#3b1418"; g.beginPath(); g.ellipse(X(0), Y(y), w * PX, h * PY, 0, 0, 7); g.fill(); g.stroke();
 		if (parle > 0.5) {g.fillStyle = "#e86a6a"; g.beginPath(); g.ellipse(X(0), Y(y - h * 0.45), w * 0.6 * PX, h * 0.4 * PY, 0, 0, 7); g.fill();}
 		return;
@@ -498,12 +502,15 @@ const visageAnime = (o: VisageOpts, img: HTMLImageElement): THREE.Texture | null
 	const s = etatVisage(oa);
 	const cle = `${o.image}-${o.peau}-${o.yeuxY ?? 0}-${o.boucheY ?? 0}-${s.cle}`;
 	let tx = ANIM.get(cle);
-	if (tx) {ANIM.delete(cle); ANIM.set(cle, tx); return tx;}
+	if (tx) {ANIM.delete(cle); ANIM.set(cle, tx); tx.userData.passe = passeCourante(); return tx;}
 	const c = document.createElement("canvas"); c.width = 2048; c.height = 1024;
 	projeterVisage(c.getContext("2d")!, o, img, composerVisage(oa, s));
 	tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
 	ANIM.set(cle, tx);
-	if (ANIM.size > ANIM_MAX) {const k = ANIM.keys().next().value!; ANIM.get(k)!.dispose(); ANIM.delete(k);}
+	tx.userData.passe = passeCourante();
+	// (22/12/2026) jamais une texture lue pendant cette passe ou la précédente : encore affichée, three.js la rechargerait et elle
+	// ne serait plus jamais libérée (voir Passe4.ts) ; une foule de plus de 48 visages garde donc ses textures le temps de l'image
+	for (const [k, x] of ANIM) {if (ANIM.size <= ANIM_MAX || recente(x.userData.passe)) break; x.dispose(); ANIM.delete(k);}
 	return tx;
 };
 /** Contrôle : `brut` = visage-image d'origine (dessin Figma tel quel, yeux non recomposés), pour comparer au rendu animé. */
@@ -514,11 +521,11 @@ export const visage = (o: VisageOpts): {map: THREE.Texture; emissif: THREE.Textu
 	const r = REGLAGES[o.expr as Expr];
 	const yeux: Oeil = o.ferme && r.oeil.forme === "ouvert" ? O(1, 1, 0, "arcBas") : r.oeil;
 	const regard = o.regard ?? [0, 0], iris = o.iris ?? "#5b6f9c";
-	const parle = Math.round((o.parle ?? 0) * 4) / 4;
+	const parle = o.plat ? Math.round((o.parle ?? 0) * 2) / 2 : Math.round((o.parle ?? 0) * 4) / 4;
 	const style = o.styleYeux ?? "vivant", motif = o.motif ?? "lune";
 	const liner = style === "cristal" ? "#8f88c8" : style === "bijou" ? "#2a1030" : TRAIT;
 	const forme = o.formeOeil ?? "amande";
-	const cle = `v25-${forme}-${style}-${motif}-${o.sourcil ?? ""}-${o.peau}-${o.expr}-${iris}-${o.ferme ? 1 : 0}-${parle}-${regard.join("_")}-${o.joues ? 1 : 0}-${o.lueur ? 1 : 0}-${o.barbe ?? ""}`;
+	const cle = `v25-${forme}-${style}-${motif}-${o.sourcil ?? ""}-${o.peau}-${o.expr}-${iris}-${o.ferme ? 1 : 0}-${parle}-${regard.join("_")}-${o.joues ? 1 : 0}-${o.lueur ? 1 : 0}-${o.barbe ?? ""}${o.plat ? "-plat" : ""}`;
 	const poil = melange(o.sourcil ?? "#2a1a14", "#120a0e", 0.45);
 	const map = toile(cle, LARG * 2, HAUT * 2, (g) => {
 		g.scale(2, 2); ST = style; MOTIF = motif; LINER = liner; FORME = forme;
@@ -547,7 +554,7 @@ export const visage = (o: VisageOpts): {map: THREE.Texture; emissif: THREE.Textu
 		g.strokeStyle = TRAIT; g.lineWidth = 3.4; g.lineCap = "round";
 		if (forme === "grande") {g.fillStyle = "rgba(255,255,255,0.75)"; g.beginPath(); g.moveTo(X(-0.012), Y(-0.33)); g.quadraticCurveTo(X(0.02), Y(-0.3), X(0.012), Y(-0.36)); g.quadraticCurveTo(X(-0.006), Y(-0.37), X(-0.012), Y(-0.33)); g.fill(); g.lineWidth = 2.6; g.stroke();}
 		else if (forme !== "feroce") for (const c of [-1, 1]) {g.beginPath(); g.moveTo(X(0.014 * c), Y(-0.365)); g.lineTo(X(0.044 * c), Y(-0.356)); g.stroke();}
-		bouche(g, r.bouche, parle);
+		bouche(g, r.bouche, parle, o.plat);
 		g.strokeStyle = forme === "feroce" ? "rgba(0,0,0,0)" : "rgba(200,90,90,0.45)"; g.lineWidth = 3; g.beginPath(); g.moveTo(X(-0.03), Y(-0.492)); g.quadraticCurveTo(X(0), Y(-0.505), X(0.03), Y(-0.492)); g.stroke();
 	});
 	// carte émissive : les reflets des yeux brillent toujours un peu (regard vivant) ; l'iris entier si `lueur`

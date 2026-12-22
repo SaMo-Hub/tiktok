@@ -20,7 +20,14 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-20T19:02:47.223Z",
-    "lien": "https://tiktok.com/@foumaisvrai1/video/7721463253376847143"
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7721463253376847143",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-23T10:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/anime-cube/12-23 10h00 - 2026-12-20-doomsday-p1.mp4"
+      }
+    }
   },
   "statut": "publiée"
 }

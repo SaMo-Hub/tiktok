@@ -1,0 +1,212 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Le soir de la finale, j'étais au fond d'un cachot. Seul avec mon ombre.",
+  "debut": 0.25,
+  "fin": 3.654
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Pas une bougie. Pas une fenêtre. Ma lumière ne s'allumait même plus.",
+  "debut": 3.734,
+  "fin": 7.006
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Au-dessus, j'entendais l'arène. Le soleil se couchait.",
+  "debut": 7.086,
+  "fin": 9.561
+ },
+ {
+  "ligne": 3,
+  "qui": "orbe",
+  "texte": "Dans le noir complet, c'est moi le plus fort. Laisse-moi ouvrir.",
+  "debut": 9.641,
+  "fin": 13.522
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Puis une petite lueur violette est passée sous la porte.",
+  "debut": 13.602,
+  "fin": 15.499
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Zéphine. Elle avait volé la clé.",
+  "debut": 15.579,
+  "fin": 16.934
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "« Cours. Ta mère est dans les tribunes », elle m'a dit.",
+  "debut": 17.014,
+  "fin": 19.045
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Ils l'avaient portée sur une chaise. On ne voyait plus que son sourire.",
+  "debut": 19.125,
+  "fin": 21.898
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Je suis entré dans l'arène au moment où la directrice levait la main de Côme.",
+  "debut": 21.978,
+  "fin": 24.715
+ },
+ {
+  "ligne": 9,
+  "qui": "come",
+  "texte": "Le paysan veut perdre devant sa mère ?",
+  "debut": 24.795,
+  "fin": 26.386
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Il n'a pas attendu le gong.",
+  "debut": 26.466,
+  "fin": 27.515
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Un mur de feu. Puis un deuxième. Puis toute l'arène en flammes.",
+  "debut": 27.595,
+  "fin": 30.337
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Ma lame a fondu. Ma lumière a tremblé. Puis elle s'est éteinte.",
+  "debut": 30.417,
+  "fin": 34.06
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Côme a levé les bras. Un dragon de feu est monté au-dessus des tours.",
+  "debut": 34.14,
+  "fin": 37.088
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Il brillait si fort que toute l'arène est devenue blanche.",
+  "debut": 37.168,
+  "fin": 39.385
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Et derrière moi… mon ombre faisait la taille de l'arène.",
+  "debut": 39.465,
+  "fin": 41.745
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Plus la lumière est forte, plus l'ombre est grande. Et c'est le feu de Côme qui rendait la mienne géante.",
+  "debut": 41.825,
+  "fin": 45.801
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "J'ai regardé ma mère. Elle a hoché la tête.",
+  "debut": 45.881,
+  "fin": 47.948
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Alors, pour la première fois… je l'ai laissée sortir.",
+  "debut": 48.028,
+  "fin": 50.079
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Six yeux se sont ouverts au-dessus des gradins.",
+  "debut": 50.159,
+  "fin": 51.947
+ },
+ {
+  "ligne": 20,
+  "qui": "directrice",
+  "texte": "L'ombre… Elle est revenue.",
+  "debut": 52.027,
+  "fin": 53.658
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Le dragon de Côme a plongé. Mon ombre l'a avalé. D'une bouchée.",
+  "debut": 53.738,
+  "fin": 57.666
+ },
+ {
+  "ligne": 22,
+  "qui": "come",
+  "texte": "C'est impossible… Tu n'as aucun pouvoir !",
+  "debut": 57.746,
+  "fin": 59.577
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "J'en ai deux.",
+  "debut": 59.657,
+  "fin": 60.271
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Un coup de lumière. Un coup d'ombre. En même temps.",
+  "debut": 60.351,
+  "fin": 62.621
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Côme a traversé le mur de l'arène.",
+  "debut": 62.701,
+  "fin": 64.08
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Ma mère s'est levée de sa chaise. Elle avait de nouveau des mains. Et une ombre.",
+  "debut": 64.16,
+  "fin": 67.122
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "L'ombre avait tenu parole. Ma mère s'est levée. Elle avait de nouveau des mains. Et une ombre.",
+  "debut": 67.202,
+  "fin": 71.628
+ },
+ {
+  "ligne": 28,
+  "qui": "orbe",
+  "texte": "Merci, Milo. Maintenant, c'est mon tour.",
+  "debut": 71.708,
+  "fin": 74.102
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Et toutes les lumières de la ville se sont éteintes.",
+  "debut": 74.182,
+  "fin": 75.996
+ }
+]

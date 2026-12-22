@@ -16,7 +16,14 @@
       "public_id": "tiktok/anime-cube/2026-12-23-systeme-p1",
       "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797783352/tiktok/anime-cube/2026-12-23-systeme-p1.mp4"
     },
-    "statut": "programmée"
+    "statut": "programmée",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-24T20:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/anime-cube/12-24 20h00 - 2026-12-23-systeme-p1.mp4"
+      }
+    }
   },
   "note": "v5 du 20/12/2026 : sans flou, voix ElevenLabs de Bao"
 }

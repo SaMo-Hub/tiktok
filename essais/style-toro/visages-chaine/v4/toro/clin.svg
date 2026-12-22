@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>toro — clin</title>
+  <defs>
+    <clipPath id="clip-g"><path d="M 186.0 437.0 C 196.0 417.5 222.0 410.9 252.0 418.6 C 300.0 426.5 370.0 421.7 404.0 427.9 C 416.0 432.2 424.0 443.0 428.0 458.3 C 420.0 482.0 405.0 489.0 380.0 491.0 C 340.0 493.0 300.0 492.0 280.0 490.0 C 245.0 485.0 205.0 470.0 186.0 446.0 Z"/></clipPath>
+    <clipPath id="clip-d"><path d="M 838.9 463.8 C 829.9 453.1 805.9 433.1 776.6 424.7 C 728.7 421.4 658.7 417.7 623.3 429.4 C 610.6 434.9 602.1 439.7 597.6 444.3 C 604.0 512.0 619.0 519.0 644.0 521.0 C 684.0 523.0 724.0 522.0 744.0 520.0 C 779.0 515.0 819.0 500.0 838.0 476.0 Z"/></clipPath>
+    <linearGradient id="toro-iris" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="495"><stop offset="0" stop-color="#2e4258"/><stop offset="1" stop-color="#5a7896"/></linearGradient>
+    <filter id="flou" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <mask id="masque-entaille" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect x="0" y="0" width="1024" height="1024" fill="#fff"/><use href="#entaille-forme" xlink:href="#entaille-forme" fill="#000"/></mask>
+  </defs>
+  <g id="reference" inkscape:groupmode="layer" inkscape:label="reference" style="display:none">
+    <image xlink:href="../../ref/visages/toro-clin-01.png" href="../../ref/visages/toro-clin-01.png" x="0" y="0" width="1024" height="1024" opacity="0.5"/>
+  </g>
+  <g id="peau" inkscape:groupmode="layer" inkscape:label="peau" style="display:none">
+    <path d="M 512.0 -40 C 802.4 -40 952 40 952 330 L 952 610 C 952 800 828.8 905 512.0 905 C 195.20000000000002 905 72 800 72 610 L 72 330 C 72 40 221.60000000000002 -40 512.0 -40 Z" fill="#f3cf98"/>
+  </g>
+  <g id="ombres_joues" inkscape:groupmode="layer" inkscape:label="ombres_joues">
+    
+  </g>
+  <g id="agrandi_g_1" transform="translate(0 -4.100000000000003) translate(305 220) scale(1.06 1.06) translate(-305 -220)">
+  <g id="sourcil_g" inkscape:groupmode="layer" inkscape:label="sourcil_g">
+    <path d="M 272.2 315.3 C 301.3 299.1 354.2 285.5 394.4 281.3 C 416.8 279.0 436.7 278.9 446.4 284.9 C 450.6 290.5 450.8 300.5 446.7 305.0 C 428.2 300.9 400.9 299.7 373.8 300.6 C 337.9 303.3 302.3 309.1 272.2 315.3 Z" fill="#0b0909"/>
+  </g>
+  </g>
+  <g id="agrandi_d_2" transform="translate(0 -4.100000000000003) translate(719 220) scale(1.06 1.06) translate(-719 -220)">
+  <g id="sourcil_d" inkscape:groupmode="layer" inkscape:label="sourcil_d">
+    <g id="sourcil_d_trace" inkscape:groupmode="layer" inkscape:label="sourcil_d_trace" mask="url(#masque-entaille)">
+      <path d="M 770.5 333.1 C 737.4 314.9 678.0 301.3 633.0 299.9 C 608.0 300.2 585.8 303.0 575.4 310.6 C 571.0 316.7 571.5 326.7 576.3 330.4 C 596.7 323.4 627.0 318.9 657.1 317.4 C 697.1 318.7 736.8 324.9 770.5 333.1 Z" fill="#0b0909"/>
+    </g>
+    <g id="entaille_sourcil" inkscape:groupmode="layer" inkscape:label="entaille_sourcil" style="display:none">
+      <path id="entaille-forme" d="M 717.7 289.5 L 708.7 288.6 L 685.7 344.9 L 694.7 345.6 Z" fill="#000"/>
+    </g>
+  </g>
+  </g>
+  <g id="agrandi_g_3" transform="translate(0 0) translate(301 440) scale(1.1 1.1) translate(-301 -440)">
+  <g id="oeil_g" inkscape:groupmode="layer" inkscape:label="oeil_g">
+    <g id="oeil_g_blanc" inkscape:groupmode="layer" inkscape:label="oeil_g_blanc">
+      <path d="M 186.0 447.0 C 196.0 427.5 222.0 420.9 252.0 428.6 C 300.0 436.5 370.0 431.7 404.0 437.9 C 416.0 442.2 424.0 453.0 428.0 468.3 C 420.0 482.0 405.0 489.0 380.0 491.0 C 340.0 493.0 300.0 492.0 280.0 490.0 C 245.0 485.0 205.0 470.0 186.0 446.0 Z" fill="#ffffff"/>
+    </g>
+    <g id="oeil_g_iris" inkscape:groupmode="layer" inkscape:label="oeil_g_iris" clip-path="url(#clip-g)">
+      <path d="M 250.0 372.0 L 410.0 372.0 L 409.0 430.0 C 405.0 455.0 397.0 474.0 387.0 491.0 L 285.0 493.0 C 271.0 478.0 261.0 460.0 254.0 432.0 Z" fill="url(#toro-iris)"/>
+    </g>
+    <g id="oeil_g_pupille" inkscape:groupmode="layer" inkscape:label="oeil_g_pupille" clip-path="url(#clip-g)">
+      <path d="M 296.0 445.0 C 296.0 426.2 311.2 411.0 330.0 411.0 C 348.8 411.0 364.0 426.2 364.0 445.0 C 364.0 463.8 348.8 479.0 330.0 479.0 C 311.2 479.0 296.0 463.8 296.0 445.0 Z" fill="#000000"/>
+    </g>
+    <g id="oeil_g_reflets" inkscape:groupmode="layer" inkscape:label="oeil_g_reflets" clip-path="url(#clip-g)">
+      <path d="M 317.5 438.4 C 317.5 435.9 321.8 433.9 327.0 433.7 C 332.2 433.5 336.5 435.4 336.5 437.9 C 336.5 440.4 332.2 442.5 327.0 442.7 C 321.8 442.9 317.5 440.9 317.5 438.4 Z" fill="#ffffff"/>
+    </g>
+    <g id="oeil_g_trait_bas" inkscape:groupmode="layer" inkscape:label="oeil_g_trait_bas">
+      <path d="M 222.0 474.0 C 260.0 487.0 330.0 494.0 380.0 492.0 C 400.0 490.0 412.0 486.0 420.0 480.0" fill="none" stroke="#f8ead6" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="oeil_g_masse_cils_haut" inkscape:groupmode="layer" inkscape:label="oeil_g_masse_cils_haut">
+      <path d="M 182.0 454.3 C 172.0 447.0 166.0 433.0 169.0 421.0 C 174.0 410.0 190.0 404.6 210.0 403.5 C 250.0 403.5 300.0 408.5 340.0 412.7 C 370.0 413.7 395.0 416.1 410.0 421.1 C 422.0 425.3 430.0 432.0 433.0 442.0 C 435.0 452.0 435.0 462.0 432.0 471.0 C 428.0 464.3 424.0 457.0 420.0 451.6 C 417.0 446.1 412.0 442.8 405.0 440.8 C 380.0 434.7 330.0 434.1 290.0 432.4 C 260.0 430.2 235.0 424.2 220.0 423.7 C 208.0 423.2 199.0 427.0 195.0 434.4 C 192.0 441.9 188.0 452.3 182.0 454.3 Z" fill="#0b0909"/>
+    </g>
+    <g id="oeil_g_pli_paupiere" inkscape:groupmode="layer" inkscape:label="oeil_g_pli_paupiere">
+      <path d="M 330.0 397.1 C 350.0 394.2 372.0 395.5 392.0 399.4 C 405.0 401.8 418.0 406.9 428.0 414.3 C 425.0 416.8 422.0 416.3 418.0 414.9 C 405.0 410.8 392.0 408.4 378.0 406.9 C 362.0 404.3 345.0 400.5 330.0 397.1 Z" fill="#0b0909"/>
+    </g>
+  </g>
+  </g>
+  <g id="agrandi_d_4" transform="translate(0 0) translate(723 440) scale(1.1 1.1) translate(-723 -440)">
+  <g id="oeil_d" inkscape:groupmode="layer" inkscape:label="oeil_d">
+    <g id="oeil_d_blanc" inkscape:groupmode="layer" inkscape:label="oeil_d_blanc">
+      
+    </g>
+    <g id="oeil_d_iris" inkscape:groupmode="layer" inkscape:label="oeil_d_iris" clip-path="url(#clip-d)">
+      
+    </g>
+    <g id="oeil_d_pupille" inkscape:groupmode="layer" inkscape:label="oeil_d_pupille" clip-path="url(#clip-d)">
+      
+    </g>
+    <g id="oeil_d_reflets" inkscape:groupmode="layer" inkscape:label="oeil_d_reflets" clip-path="url(#clip-d)">
+      
+    </g>
+    <g id="oeil_d_trait_bas" inkscape:groupmode="layer" inkscape:label="oeil_d_trait_bas">
+      
+    </g>
+    <g id="oeil_d_masse_cils_haut" inkscape:groupmode="layer" inkscape:label="oeil_d_masse_cils_haut">
+      <path d="M 842.4 478.0 C 852.3 479.5 858.5 478.1 855.7 476.1 C 850.9 474.0 835.9 463.5 817.9 443.3 C 780.6 416.0 731.5 405.0 690.9 408.3 C 660.0 415.0 633.7 426.3 617.6 436.3 C 604.6 444.6 596.0 450.4 592.8 451.5 C 590.7 452.7 590.6 454.1 593.4 455.7 C 597.6 453.7 602.0 450.3 606.3 448.2 C 609.5 446.1 614.8 443.7 622.1 440.8 C 648.2 431.5 699.0 427.0 739.0 428.9 C 768.7 433.5 793.3 438.3 807.6 445.8 C 818.9 453.1 827.2 460.8 830.7 465.6 C 833.3 469.2 836.9 473.3 842.4 478.0 Z" fill="#0b0909"/>
+    </g>
+    <g id="oeil_d_pli_paupiere" inkscape:groupmode="layer" inkscape:label="oeil_d_pli_paupiere">
+      
+    </g>
+  </g>
+  </g>
+  <g id="bouche" inkscape:groupmode="layer" inkscape:label="bouche">
+    <path d="M 392.0 712.0 L 397.5 718.1 L 404.0 723.3 L 411.0 728.0 L 418.5 732.3 L 426.4 736.2 L 434.7 739.8 L 443.2 742.9 L 452.1 745.8 L 461.1 748.2 L 470.4 750.3 L 479.8 752.0 L 489.3 753.4 L 499.0 754.4 L 508.7 755.0 L 518.4 755.2 L 528.2 755.1 L 537.9 754.7 L 547.5 753.8 L 557.0 752.6 L 566.4 751.0 L 575.7 749.1 L 584.7 746.8 L 593.5 744.1 L 602.1 741.0 L 610.3 737.6 L 618.1 733.7 L 625.5 729.4 L 632.0 724.0 L 632.0 724.0 L 623.9 726.0 L 615.9 728.5 L 607.8 730.8 L 599.5 732.9 L 591.0 734.8 L 582.4 736.5 L 573.6 737.9 L 564.6 739.1 L 555.5 740.0 L 546.4 740.7 L 537.2 741.2 L 527.9 741.4 L 518.6 741.3 L 509.3 741.0 L 500.1 740.5 L 490.9 739.7 L 481.7 738.6 L 472.7 737.4 L 463.8 735.8 L 455.1 734.1 L 446.5 732.1 L 438.1 729.8 L 430.0 727.3 L 422.0 724.5 L 414.3 721.6 L 406.8 718.4 L 399.5 715.0 L 392.0 712.0 Z" fill="#0b0909"/>
+  </g>
+  <g id="etincelle" inkscape:groupmode="layer" inkscape:label="etincelle">
+    <path d="M 783.5 436.2 C 784.996 449.46 787.24 451.704 800.5 453.2 C 787.24 454.69599999999997 784.996 456.94 783.5 470.2 C 782.004 456.94 779.76 454.69599999999997 766.5 453.2 C 779.76 451.704 782.004 449.46 783.5 436.2 Z" fill="#ffffff" stroke="#e8d6b0" stroke-width="2"/>
+  </g>
+</svg>

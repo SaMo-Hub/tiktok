@@ -1,0 +1,159 @@
+// Distribution du « Roi Démon » (a52, Anime Cube, partie 1, 21/12/2026 ; script : episodes/a52-roi-demon/script.md). Ville sainte
+// de pierre claire, école en uniforme bordeaux. Même compte TikTok que La flamme blanche, La deuxième vie, Le cadeau vide, Doomsday,
+// La lame rouge et Le Système : rien ne rappelle Milo, Kael, Sam, Riku, Yuna, Noa (Haru : noir à reflets bleu nuit en épis pleins de
+// volume, blasé, veste bordeaux ; Aiko : cuivre, queue haute à grand nœud blanc ; Tenzo : prêtre ivoire et cramoisi, mitre, longue
+// barbe blanche — le forgeron de La lame rouge est gris, bandé, en tablier).
+// Style Anime Cube façon Moussa City (`styleAC` : contour noir, yeux détaillés agrandis, sourcils épais) sur TOUS les personnages.
+// Têtes transparentes `tete-<nom>-1` (copies de tete-fig1-2) ; yeux dérivés par oeil_doux.py (+ iris_teinte.py), rangés À PART dans
+// `yeuxRoiDemon.json` (outils/yeux2/exporter_roi_demon.py) et ajoutés ici à `YEUX5` à l'import : yeux5.json ne change pas.
+// Haru 141 (02 blasé, brun foncé), Aiko 142 (08 ouvert, vert-ambre), Tenzo 143 (25 plissé, or pâle), le garçon moqueur 144 (04 mi-clos,
+// bleu glacier), le professeur 145 (21 las, brun). Les yeux rouges de Haru = alias `harurouge` de l'œil 141 (iris rouge vif, contour
+// du bas rouge) : même forme, il ne change que d'état (le Roi Démon se révèle).
+import React from "react";
+import {Perso4Props, Tenue4} from "./Perso4";
+import {YEUX5, R5} from "./Yeux5";
+import {VISAGES_A_CHARGER} from "./Visage4";
+import {VISAGE_PERSO} from "./VisageAnime";
+import YEUX_RD from "./yeuxRoiDemon.json";
+import "./TenuesRoiDemon";
+import {C_RD, COULEURS_VILLE} from "./TenuesRoiDemon";
+import {figurant, TETES_FIGURANTS} from "./Troupe4";
+import {styleAC} from "./StyleAC";
+import {alea} from "./Tex4";
+import {Gorgerin} from "./AccessoiresDeuxiemeVie";
+import {BaguesTenzo, BarbeTenzo, LueurYeux, LunettesEleve, LunettesProf, LunettesSoleilHaru, MedaillePaladin, MitreTenzo, MoustacheProf, RubanAiko} from "./AccessoiresRoiDemon";
+
+/** Tenue + objet tenu (les objets en main ne font pas partie de Tenue4). */
+export type TenueRD = Tenue4 & Partial<Pick<Perso4Props, "objetD" | "objetG">>;
+const h = React.createElement;
+const Frag = (...e: React.ReactNode[]) => h(React.Fragment, null, ...e);
+const SC = (dy: number, interieur: number, exterieur = 0, courbe = 0) => ({dy, interieur, exterieur, courbe});
+
+// ---- visages : yeux et têtes enregistrés à l'import (idempotent)
+type Calque = {f?: string};
+const Y = YEUX5 as Record<string, unknown>;
+for (const [nom, y] of Object.entries(YEUX_RD as Record<string, unknown>)) {
+	if (!Y[nom]) Y[nom] = y;
+	const img = `tete-${nom}-1`; if (!VISAGES_A_CHARGER.includes(img)) VISAGES_A_CHARGER.push(img);
+}
+// yeux rouges de Haru : même œil, iris rouge vif et lumineux, pupille rouge sombre, contour du bas rouge
+const hexRvb = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16) / 255);
+const lum = (c: string) => {const [r, g, b] = hexRvb(c); return (Math.max(r, g, b) + Math.min(r, g, b)) / 2;};
+const rouge = (l: number) => {const L = Math.min(0.72, Math.max(0.16, l)), v = (x: number) => Math.round(Math.min(1, Math.max(0, x)) * 255).toString(16).padStart(2, "0"); return "#" + v(Math.min(1, L * 1.9)) + v(L * 0.5) + v(L * 0.32);};
+if (!Y.harurouge) {
+	const c = JSON.parse(JSON.stringify(Y.haru)) as Record<string, Calque | Calque[]>;
+	const passe = (k: string, f: (x: string) => string) => {const v = c[k]; if (!v) return; for (const q of (Array.isArray(v) ? v : [v])) if (typeof q.f === "string" && q.f.startsWith("#") && q.f.length === 7) q.f = f(q.f);};
+	for (const k of ["disque", "fondIris", "facettes", "bordIris"]) passe(k, (x) => rouge(lum(x) * 1.9 + 0.12));
+	passe("pupille", () => "#3a0406");
+	passe("bas", (x) => rouge(lum(x) * 1.2 + 0.1));
+	Y.harurouge = c;
+	if (!VISAGES_A_CHARGER.includes("tete-harurouge-1")) VISAGES_A_CHARGER.push("tete-harurouge-1");
+}
+
+const tete = (nom: string, yeuxY: number) => ({visageImage: `tete-${nom}-1`, visageYeuxY: yeuxY, visageBoucheY: -0.05});
+const CREME = "#fcdfd0";
+/** Après `styleAC` : retouches du visage de l'alias (joues, bouche, sourcils, pattes d'oie). */
+const retouche = (t: Tenue4, o: Partial<(typeof VISAGE_PERSO)[string]>) => {const n = (t.visageImage ?? "").replace(/^tete-/, "").replace(/-\d+$/, ""); if (VISAGE_PERSO[n]) Object.assign(VISAGE_PERSO[n], o); return t;};
+
+// ================================================================ Haru
+// blasé : paupières mi-closes, sourcils plats et bas (le sourcil du style, relevé, lui donnait l'air étonné)
+const EXPR_HARU = {
+	neutre: {d: R5("neutre", {ferme: 0.3, iris: 1.02}), g: R5("neutre", {ferme: 0.3, iris: 1.02}), sourcil: SC(2, 2, -6, 2)},
+	sourire: {d: R5("sourire", {ferme: 0.2}), g: R5("sourire", {ferme: 0.2}), bouche: "sourireCoin" as const, sourcil: SC(-10, -6, -10, 4)},
+};
+const BASE_HARU: Tenue4 = {...tete("haru", -0.085), peau: CREME, iris: "#5a3a22", cheveux: "#1a1f30", cheveux2: "#2a3550", coiffure: "animeHaru", taille: 0.9,
+	habit: {type: "mesure", modele: "uniformeRD", c1: C_RD.bordeaux}};
+/** Haru, 11-12 ans, le Roi Démon (pouvoir caché à 1 %) : uniforme bordeaux, cheveux noirs à reflets bleu nuit en épis, œil 141 brun
+ *  foncé, blasé au neutre (paupières mi-closes). */
+export const HARU: Tenue4 = styleAC(BASE_HARU, {sat: 1.1, expr: EXPR_HARU});
+/** Haru aux yeux rouges (le très gros plan final, l'éclair d'une demi-seconde) : iris rouge vif + halo additif sur les yeux. */
+export const HARU_ROUGE: Tenue4 = {...styleAC({...BASE_HARU, visageImage: "tete-harurouge-1", iris: "#ff2a1a"}, {sat: 1.2, expr: EXPR_HARU}), extraTete: h(LueurYeux, {k: 0.7})};
+/** Haru avec ses lunettes de soleil rondes (photos de classe) ; `lueur` 0…1 = lueur rouge derrière les verres. */
+export const haruLunettes = (lueur = 0): Tenue4 => ({...HARU, extraTete: h(LunettesSoleilHaru, {lueur})});
+export const HARU_LUNETTES = haruLunettes(0);
+
+// ================================================================ Aiko
+const EXPR_AIKO = {
+	neutre: {d: R5("neutre", {ouvre: 0.7, iris: 1.04}), g: R5("neutre", {ouvre: 0.7, iris: 1.04}), sourcil: SC(-14, -10, -12, 6)},
+};
+/** Aiko, 11-12 ans, fille d'un paladin mort contre les démons : cuivre-orangé, queue de cheval haute au grand nœud blanc, frange légère
+ *  (sourcils dégagés), œil 142 vert-ambre (cils, rond et ouvert) ; même uniforme bordeaux en jupe plissée anthracite et chaussettes
+ *  hautes ; médaille de paladin de son père en pendentif. */
+export const AIKO: Tenue4 = retouche(styleAC({...tete("aiko", -0.0585), peau: CREME, iris: "#8ab83a", cheveux: "#8e6450", cheveux2: "#a87058", coiffure: "animeAiko", taille: 0.88,
+	habit: {type: "mesure", modele: "uniformeRDFille", c1: C_RD.bordeaux}, jupe: C_RD.anthracite, jupeModele: "jupePlisseeRD", jupeLong: 0.42,
+	extraTete: h(RubanAiko), extraBuste: h(MedaillePaladin)}, {sat: 1.2, expr: EXPR_AIKO}), {joues: 0.28});
+
+// ================================================================ le Grand Prêtre Tenzo
+// aimable en public (yeux plissés, sourire), dur quand il menace (paupières basses, sourcils froncés, bouche serrée)
+const EXPR_TENZO = {
+	neutre: {d: R5("neutre", {ferme: 0.32}), g: R5("neutre", {ferme: 0.32}), bouche: "sourire" as const, sourcil: SC(-8, -12, -6, 4)},
+	sourire: {d: R5("ferme_heureux", {arc: 1.2}), g: R5("ferme_heureux", {arc: 1.2}), bouche: "sourire" as const, sourcil: SC(-12, -18, -4, 6)},
+	colere: {d: R5("colere", {ferme: 0.2}), g: R5("colere", {ferme: 0.2}), bouche: "serre" as const, sourcil: SC(4, 40, -20, -4)},
+	determine: {d: R5("determine", {ferme: 0.25}), g: R5("determine", {ferme: 0.25}), bouche: "serre" as const, sourcil: SC(2, 26, -12, 0)},
+};
+/** Le Grand Prêtre Tenzo (~65 ans, grand : 1,1), héros de la guerre des démons : crâne rasé sous une haute mitre ivoire et or au
+ *  soleil, longue barbe blanche, sourcils blancs épais, longue robe ivoire et étole cramoisie brodée d'or, cape cramoisie, bagues ;
+ *  œil 143 (plissé, or pâle). Expressions : `neutre` = aimable (sourire léger), `sourire` = yeux en croissants, `colere` / `determine`
+ *  = dur. */
+export const TENZO: Tenue4 = retouche(styleAC({...tete("tenzo", -0.0695), peau: "#f0cdb4", iris: "#d8b070", cheveux: "#f2efe8", coiffure: "chauve", taille: 1.1,
+	habit: {type: "mesure", modele: "tenzo", c1: C_RD.ivoire}, jupe: C_RD.ivoire, jupeModele: "robeTenzo", jupeLong: 1.0,
+	capeCourte: C_RD.cramoisi, capeDoublure: "#c89a3a",
+	extraTete: Frag(h(BarbeTenzo, {key: "b"}), h(MitreTenzo, {key: "m"})), extraMainD: h(BaguesTenzo, {n: 1}), extraMainG: h(BaguesTenzo, {n: 2})},
+{sat: 1.0, expr: EXPR_TENZO, sourcilEp: 3.4}), {sourcilC: "#f6f4ee", bouche: 1.15, pattes: 0.7});
+
+// ================================================================ le garçon moqueur, le professeur
+const EXPR_MOQUEUR = {
+	neutre: {d: R5("neutre", {ferme: 0.22, bas: 0.06}), g: R5("neutre", {ferme: 0.08}), bouche: "coin" as const, sourcil: SC(-4, 8, -8, 2), sourcilG: SC(-22, -14, -14, 8)},
+};
+/** Le garçon moqueur (« Son aura, c'est moins mille ») : blond doré plaqué en raie de côté (`raieCote` ; la brosse `animeMoqueur`
+ *  laissait une mèche plate sur la tempe de 3/4), rictus en coin au neutre, œil 144 (mi-clos, bleu glacier). */
+export const MOQUEUR: Tenue4 = styleAC({...tete("moqueur", -0.0852), peau: "#f6d6c0", iris: "#7ab0e1", cheveux: "#e2b640", cheveux2: "#f6d878", coiffure: "raieCote", taille: 0.93,
+	habit: {type: "mesure", modele: "uniformeRD", c1: C_RD.bordeaux}}, {sat: 1.1, expr: EXPR_MOQUEUR});
+/** Le professeur (écrit le bulletin) : adulte (1,05), châtain grisonnant en raie de côté, lunettes rectangulaires, moustache, gilet gris
+ *  sur chemise bleu pâle et cravate bordeaux ; œil 145 (las, brun). */
+export const PROF: Tenue4 = retouche(styleAC({...tete("prof", -0.0633), peau: "#f0cdb4", iris: "#79614c", cheveux: "#6b5a4c", coiffure: "raieCote", taille: 1.05,
+	habit: {type: "mesure", modele: "profRD", c1: "#6f737c"},
+	extraTete: Frag(h(MoustacheProf, {key: "m"}), h(LunettesProf, {key: "l"}))}, {expr: {neutre: {d: R5("neutre", {ferme: 0.2}), g: R5("neutre", {ferme: 0.2}), sourcil: SC(-8, -4, -4, 2)}}}), {bouche: 1.05});
+
+// ================================================================ figurants
+/** Figurant sans les têtes aux yeux rouges ou roses (fig1 = œil 02 rouge, fig2 et fig4 = roses, rougis par `styleAC` : « les démons
+ *  ont les yeux rouges »). */
+const TETES_OK = TETES_FIGURANTS.filter(([n]) => !/tete-fig[124]-/.test(n));
+const figurantRD = (graine: number, o: Parameters<typeof figurant>[1] = {}): Tenue4 => {
+	const f = figurant(graine, o);
+	if (/tete-fig[124]-/.test(f.visageImage ?? "")) {const [img, dy] = TETES_OK[graine % TETES_OK.length]; return {...f, visageImage: img, visageYeuxY: dy};}
+	return f;
+};
+/** Élève de l'école (figurant) : tête, peau et coupe de `figurant()`, uniforme bordeaux (jupe plissée pour les filles), un sur quatre
+ *  à lunettes rondes fines ; taille 0,86 à 0,95. Reproductible : même graine = même élève. */
+export const eleveRD = (graine: number, o: {genre?: "garcon" | "fille"} = {}): Tenue4 => {
+	const genre = o.genre ?? (graine % 2 ? "fille" : "garcon"), r = alea(9100 + graine * 31);
+	const f = figurantRD(9000 + graine * 17, {maison: "village", genre});
+	const lunettes = graine % 4 === 3;
+	return styleAC({...f, taille: 0.86 + r() * 0.09, habit: {type: "mesure", modele: genre === "fille" ? "uniformeRDFille" : "uniformeRD", c1: C_RD.bordeaux},
+		jupe: genre === "fille" ? C_RD.anthracite : undefined, jupeModele: genre === "fille" ? "jupePlisseeRD" : undefined, jupeLong: genre === "fille" ? 0.42 : undefined, jupeTablier: undefined,
+		extraTete: lunettes ? h(LunettesEleve) : undefined});
+};
+/** Villageois de la ville sainte (figurant) : habits de ville propres et vifs (tunique ceinturée ou robe à tablier). */
+export const villageoisRD = (graine: number): Tenue4 => {
+	const f = figurantRD(9500 + graine * 23, {maison: "village"}), i = graine % COULEURS_VILLE.length, fille = f.habit.type === "robe";
+	return styleAC({...f, habit: {type: "mesure", modele: fille ? `villageoiseRD${i}` : `villageoisRD${i}`, c1: COULEURS_VILLE[i]},
+		jupe: fille ? COULEURS_VILLE[i] : undefined, jupeModele: fille ? `jupeVilleRD${i}` : undefined, jupeLong: fille ? 0.95 : undefined, jupeTablier: undefined});
+};
+/** Paladin de l'escorte de Tenzo (adulte, 1,08) : armure blanche et or au soleil, épaulières d'or en lames, gorgerin, gantelets, casque
+ *  ouvert blanc (visage visible), cape cramoisie ; `variante` 0 = plumet cramoisi, 1 = casque à crête d'or sans plumet. */
+export const paladinRD = (graine: number, variante: 0 | 1 = 0): Tenue4 => {
+	const f = figurantRD(9800 + graine * 11, {maison: "village", genre: "garcon"});
+	return styleAC({...f, taille: 1.08, habit: {type: "mesure", modele: "paladinRD", c1: C_RD.blanc, gant: "#d8b048"},
+		jupe: undefined, jupeModele: undefined, jupeTablier: undefined,
+		casque: variante ? "#e2b24a" : C_RD.blanc, casqueOuvert: true, plumet: variante ? undefined : C_RD.cramoisi,
+		epauliereLames: "#e2b24a", epauliereLis: C_RD.cramoisi, capeCourte: C_RD.cramoisi, capeDoublure: "#c89a3a",
+		extraBuste: h(Gorgerin, {or: "#e2b24a", lis: C_RD.cramoisi})});
+};
+export const PALADIN_A = paladinRD(1, 0), PALADIN_B = paladinRD(4, 1);
+
+/** Fiche : personnages principaux [nom, légende, tenue]. */
+export const TROUPE_ROI_DEMON: [string, string, TenueRD][] = [
+	["Haru", "héros · œil 141", HARU], ["Aiko", "œil 142", AIKO], ["Tenzo", "Grand Prêtre · œil 143", TENZO],
+	["Le moqueur", "œil 144", MOQUEUR], ["Le prof", "œil 145", PROF],
+];

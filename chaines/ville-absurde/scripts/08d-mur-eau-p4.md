@@ -3,9 +3,10 @@
 **Pourquoi** : la partie 1 a fait 43 400 vues (97 fois la médiane du compte) ; Sacha demande la suite le 19/12 au soir.
 La partie 3 a semé la date « qui n'est pas encore arrivée » sous le cœur L + N : la saison 2 la paie.
 **Saison 2 = 2 parties**, écrites en entier avant la sortie de celle-ci : 4 (ici) et 5 (`08e-mur-eau-p5.md`).
-**Publication** : dimanche 20/12/2026 à 17 h (brouillon-rappel, Sacha ajoute un son TikTok). Pas de musique composée.
+**Publication** : prévue le 23/12/2026 (date provisoire, fabriquée le 21/12 : atelier `v14-mur-eau-p4`) (brouillon-rappel, Sacha ajoute un son TikTok). Pas de musique composée.
 **Voix** : Léo = `sacha` (narr et ses répliques), Nina = `nina`. La mère et papi ne parlent pas dans cette partie.
 **Durée visée** : ~90 s (≈ 320 mots).
+**Ouverture réécrite le 21/12/2026** (retour de Sacha : l'enjeu dans les 10 premières secondes) : la règle en une phrase, puis « Moi, c'est Léo… Et il nous reste quatre jours » (1b), avec un flash-forward à l'image (« 24.12 » sur le rocher, Nina les mains dans le dos), avant les gags. La date n'est dite qu'au milieu (13-15). Script de la voix : `essais/style-roblox/episodes/v14-mur-eau-p4/script.json` (23 lignes).
 
 **Ce qui doit faire commenter** :
 1. Il se passe quoi le 24, à minuit ? (fin)
@@ -15,12 +16,13 @@ La partie 3 a semé la date « qui n'est pas encore arrivée » sous le cœur L 
 
 | # | Qui | Texte | Image |
 |---|---|---|---|
-| 1 | narr | Dans cette ville, il y a une porte dans le mur d'eau. Elle ne s'ouvre que pour deux mains. | **Carte postale** : l'arche d'eau ouverte (décor de la fin de la p3), lumière de fin d'après-midi ; Léo et Nina passent dessous main dans la main ; des deux côtés, une file de gens qui se tiennent la main. |
-| 2 | narr | Depuis, toute la ville fait la queue. | Plan large : la file serpente dans les dunes ; panneau « ATTENTE : 3 H ». |
+| 1 | narr | Dans cette ville, un mur d'eau coupe la ville en deux. Sa porte ne s'ouvre que pour deux mains : une du sable, une de l'eau. | **Carte postale** : contre-plongée symétrique sur l'arche d'eau ouverte ; Léo et Nina passent dessous main dans la main. |
+| 1b | narr | Moi, c'est Léo. Je la passe tous les jours avec Nina. Et il nous reste quatre jours. | **Enjeu avant 10 s (retour de Sacha, 21/12)** : Léo et Nina sous l'arche ; au mot « quatre jours », flash-forward : « 24.12 » gravé sur le rocher, puis Nina derrière la paroi, mains dans le dos, yeux baissés. |
+| 2 | narr | Quand la porte s'est ouverte, toute la ville a fait la queue. | Plan large : la file serpente dans les dunes ; panneau « ATTENTE : 3 H ». |
 | 3 | narr | Le boulanger a essayé de passer en tenant une baguette. La porte l'a recraché. Trempé. La baguette aussi. | Le boulanger éjecté de la paroi, trempé, la baguette molle qui pend. |
 | 4 | narr | Le maire a essayé avec ses deux mains à lui. Il est resté coincé dedans jusqu'au soir. | Le maire à moitié dans la paroi : jambes qui gigotent côté sable, tête et bulles côté eau. |
 | 5 | narr | Les pompiers de l'eau ont essayé avec le homard. Ça a marché. Personne ne sait pourquoi. | Un pompier de l'eau, main dans la pince du homard, passe l'arche ; la foule bouche bée. |
-| 6 | narr | Moi, c'est Léo. Et moi, je passe tous les jours à seize heures. Avec Nina. | Léo et Nina sous l'arche, main dans la main ; une horloge marque 16:00. |
+| 6 | narr | Nous, on passe tous les jours à seize heures. Main dans la main. | Léo et Nina sous l'arche ; l'horloge marque 16:00. |
 | 7 | narr | Le lundi, elle vient dans mon école. On se tient la main toute la journée. Sinon, elle se noie dans l'air. | Classe côté sable : Léo et Nina à la même table, mains jointes, chacun écrit de l'autre main ; les cheveux de Nina retombent mouillés. |
 | 8 | narr | La maîtresse a demandé si on comptait se tenir la main jusqu'au bac. Nina a dit oui. | La maîtresse hors champ (seulement sa main et une craie au tableau) ; Nina hoche la tête, très sérieuse ; la classe rit. |
 | 9 | narr | Le mardi, c'est moi qui vais dans la sienne. Là-bas, on apprend à nager avant de marcher. Moi, je coule. Les bébés m'aident. | École sous l'eau (décor de la p2) : Léo qui coule, deux bébés nageurs le poussent vers le haut. |
@@ -30,7 +32,7 @@ La partie 3 a semé la date « qui n'est pas encore arrivée » sous le cœur L 
 | 13 | narr | Ce matin, je l'ai lue. | Léo s'accroupit devant le rocher. |
 | 14 | narr | Vingt-quatre décembre. | Gros plan net : « 24.12 » gravé dans la pierre. |
 | 15 | narr | Dans quatre jours. | Léo, quatre doigts levés. |
-| 16 | narr | J'ai couru à la porte. Nina était là. Mais de son côté. Et pour la première fois, elle ne m'a pas tendu la main. | Nina derrière la paroi, les mains dans le dos, les yeux baissés. |
+| 16 | narr | J'ai couru à la porte. Nina était là. Mais de son côté. Et pour la première fois, elle ne m'a pas tendu la main. | Nina derrière la paroi, les mains dans le dos, les yeux baissés (le plan du 1b, cette fois en entier). |
 | 17 | narr | Nina… T'as vu la date ? | Léo, essoufflé, devant la paroi. |
 | 18 | nina | Je la vois tous les matins. Depuis le début. | Gros plan Nina, bulles. |
 | 19 | narr | Derrière elle, sa mère remplissait des cartons. Des cartons qui flottaient. | Devant la maison de corail, la mère scotche des cartons qui flottent. |

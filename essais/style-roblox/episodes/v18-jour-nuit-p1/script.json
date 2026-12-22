@@ -1,0 +1,242 @@
+{
+ "titre": "Le jour et la nuit — partie 1",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "lila": {
+   "voix": "nina",
+   "niveau_db": 0,
+   "par_ligne": true
+  }
+ },
+ "vitesse_commune": 1.05,
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, au lever du soleil, les gens de la nuit s'effacent. Au coucher du soleil, c'est nous. Et on ne partage qu'une seule minute.",
+   0.6
+  ],
+  [
+   "narr",
+   "Moi, je suis du jour. On vit sur la rive est. Les gens de la nuit vivent sur la rive ouest.",
+   0.45
+  ],
+  [
+   "narr",
+   "On partage la rivière, la boulangerie, et les fils à linge.",
+   0.45
+  ],
+  [
+   "narr",
+   "Ils étendent leur linge pour notre soleil. On laisse des lanternes sur leurs marches.",
+   0.45
+  ],
+  [
+   "narr",
+   "Quand tu t'effaces, tu reviens exactement là où tu étais.",
+   0.45
+  ],
+  [
+   "narr",
+   "Alors les gens de la nuit font attention à l'endroit où ils sont au lever du soleil.",
+   0.45
+  ],
+  [
+   "narr",
+   "Et au crépuscule, pendant que le soleil s'enfonce dans le lac, le jour et la nuit sont là tous les deux. Une minute.",
+   0.6
+  ],
+  [
+   "narr",
+   "On sait une seule chose. Lâche la main avant que le soleil disparaisse. Personne ne dit pourquoi.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le boulanger est le seul qui sursaute quand on le dit.",
+   0.45
+  ],
+  [
+   "narr",
+   "C'est un homme du jour, mais il parle des étoiles comme s'il les avait vues.",
+   0.45
+  ],
+  [
+   "narr",
+   "Chaque soir, il laisse un pain sur la marche de la boulangerie, et il rentre chez lui.",
+   0.45
+  ],
+  [
+   "narr",
+   "Derrière les roseaux, au bout du lac, il y a une barque retournée que personne n'utilise.",
+   0.45
+  ],
+  [
+   "narr",
+   "C'est là que je vais regarder le coucher du soleil. Tout seul.",
+   0.8
+  ],
+  [
+   "narr",
+   "Sauf qu'un soir, le soleil a touché l'eau… et une fille est apparue, assise sur ma barque. Une étoile en papier dans la main.",
+   0.45
+  ],
+  [
+   "narr",
+   "« T'es sur ma barque », j'ai dit.",
+   0.45
+  ],
+  [
+   "lila",
+   "Je me suis effacée ici ce matin. Donc techniquement, c'est toi qui es sur la mienne.",
+   0.45,
+   {
+    "emotion": "curieuse"
+   }
+  ],
+  [
+   "narr",
+   "Elle s'appelait Lila. Puis le soleil s'est couché, et j'ai disparu.",
+   0.8
+  ],
+  [
+   "narr",
+   "Après ça, elle faisait en sorte d'être sur la barque à chaque lever de soleil. Et moi, j'y étais à chaque coucher.",
+   0.45
+  ],
+  [
+   "narr",
+   "On jouait à un jeu. Les échanges. Je lui racontais une chose du jour. Le ciel bleu. Les papillons. Les ombres.",
+   0.45
+  ],
+  [
+   "narr",
+   "Elle me racontait une chose de la nuit. Les lucioles. La lune. Le lac qui brille.",
+   0.45
+  ],
+  [
+   "lila",
+   "Toi, t'as ma nuit. Moi, j'ai ton jour.",
+   0.45,
+   {
+    "emotion": "chuchote"
+   }
+  ],
+  [
+   "narr",
+   "Deux cent douze échanges. Deux cent douze minutes.",
+   0.45
+  ],
+  [
+   "narr",
+   "Elle a entendu parler du soleil deux cents fois. Elle ne l'a jamais senti chauffer.",
+   0.7
+  ],
+  [
+   "narr",
+   "Puis la ville a dit qu'on rentrerait les barques pour l'hiver. La semaine d'après, notre coin n'existerait plus.",
+   0.6
+  ],
+  [
+   "narr",
+   "C'est là que je me suis souvenu du boulanger.",
+   0.45
+  ],
+  [
+   "narr",
+   "Avant, c'était un homme de la nuit, d'après papi. Jusqu'au soir où il a tenu une main trop longtemps. Maintenant, il est du jour.",
+   0.45
+  ],
+  [
+   "narr",
+   "Donc ça marche. On peut passer.",
+   0.45
+  ],
+  [
+   "lila",
+   "Si je tiens bon, je passe de ton côté.",
+   0.45,
+   {
+    "emotion": "excitee"
+   }
+  ],
+  [
+   "narr",
+   "Notre dernier soir, le soleil a touché le lac. Elle m'a pris la main. Aucun de nous n'a lâché.",
+   0.5
+  ],
+  [
+   "narr",
+   "La moitié. Un filet.",
+   1.2
+  ],
+  [
+   "lila",
+   "Lâche pas.",
+   0.6,
+   {
+    "emotion": "chuchote"
+   }
+  ],
+  [
+   "narr",
+   "J'ai pas lâché.",
+   0.9
+  ],
+  [
+   "narr",
+   "Le soleil a disparu… et j'étais toujours là.",
+   0.9
+  ],
+  [
+   "narr",
+   "Les étoiles sont sorties au-dessus du lac. Des vraies. Pour la première fois de ma vie.",
+   0.45
+  ],
+  [
+   "narr",
+   "Ça a marché ! J'ai ri si fort que ça a résonné sur l'eau.",
+   0.45
+  ],
+  [
+   "narr",
+   "Puis j'ai regardé ma main. Elle était vide.",
+   0.9
+  ],
+  [
+   "narr",
+   "Elle n'était pas passée de mon côté. On avait échangé.",
+   0.7
+  ],
+  [
+   "narr",
+   "J'étais devenu un garçon de la nuit. Et Lila, une fille du jour, partie à la seconde où le soleil l'était.",
+   0.8
+  ],
+  [
+   "narr",
+   "Demain, au lever du soleil, elle reviendra sur la barque, au chaud pour la première fois. Et moi, je m'effacerai là où je serai.",
+   0.45
+  ],
+  [
+   "narr",
+   "Je suis rentré en ville dans le noir.",
+   0.45
+  ],
+  [
+   "narr",
+   "Sur la marche, une vieille dame de la nuit ramassait le pain. C'était la fille du jour à qui le boulanger avait tenu la main.",
+   0.45
+  ],
+  [
+   "narr",
+   "Elle a regardé la vitrine de la boulangerie, longtemps. Puis elle est partie.",
+   0.8
+  ],
+  [
+   "narr",
+   "Et j'ai enfin compris notre jeu. On a échangé nos moitiés en se tenant fort. Maintenant, t'as mon jour… et moi, j'ai ta nuit.",
+   0.0
+  ]
+ ]
+}

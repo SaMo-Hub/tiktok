@@ -1,0 +1,247 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, si tu bats quelqu'un, tu lui prends son pouvoir.",
+  "debut": 0.25,
+  "fin": 2.692
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Le perdant, lui, n'a plus rien. Pour toujours.",
+  "debut": 3.913,
+  "fin": 6.191
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Une fois par an, tous ceux qui ont quinze ans entrent dans le Cercle. Et ils se battent.",
+  "debut": 7.697,
+  "fin": 11.493
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Moi, c'est Eli.",
+  "debut": 12.999,
+  "fin": 13.612
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Et cette année, j'ai quinze ans.",
+  "debut": 14.735,
+  "fin": 16.02
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Le problème, c'est que je suis né sans pouvoir. Le seul de toute la ville.",
+  "debut": 18.1,
+  "fin": 21.374
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Personne comme moi n'a jamais gagné un combat.",
+  "debut": 21.785,
+  "fin": 23.303
+ },
+ {
+  "ligne": 7,
+  "qui": "gamine",
+  "texte": "Hé, la case vide ! T'as rien à perdre, toi !",
+  "debut": 23.714,
+  "fin": 26.197
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Mon grand frère, Nao, lui, n'a jamais perdu. Quarante-sept combats. Quarante-sept pouvoirs.",
+  "debut": 27.696,
+  "fin": 31.733
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le feu, la glace, la foudre… Il les garde tous dans son bras droit, sous un bandage.",
+  "debut": 33.327,
+  "fin": 37.617
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Le seul qui a accepté de m'entraîner, c'était lui.",
+  "debut": 39.4,
+  "fin": 41.344
+ },
+ {
+  "ligne": 11,
+  "qui": "nao",
+  "texte": "Ils regardent tous les pouvoirs.",
+  "debut": 42.111,
+  "fin": 43.251
+ },
+ {
+  "ligne": 12,
+  "qui": "nao",
+  "texte": "Personne ne surveille une main vide.",
+  "debut": 44.247,
+  "fin": 45.601
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Pendant un an, chaque nuit, sur le toit.",
+  "debut": 48.181,
+  "fin": 49.735
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Et un soir, pour la première fois, je l'ai touché.",
+  "debut": 61.513,
+  "fin": 63.42
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Il y avait juste un truc bizarre.",
+  "debut": 65.5,
+  "fin": 66.877
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Chaque soir, Nao écrivait un nom dans un vieux carnet. Quarante-sept noms. Ceux qu'il avait battus.",
+  "debut": 67.97,
+  "fin": 72.17
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Et son bandage remontait vers son cœur. Un peu plus chaque mois.",
+  "debut": 72.753,
+  "fin": 75.58
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Le jour du Cercle, toute la ville était là.",
+  "debut": 76.3,
+  "fin": 77.945
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Et le tirage a donné le pire combat possible. Eli contre Nao.",
+  "debut": 78.375,
+  "fin": 81.5
+ },
+ {
+  "ligne": 20,
+  "qui": "homme",
+  "texte": "Le frère sans pouvoir ? Ça va durer trois secondes !",
+  "debut": 82.18,
+  "fin": 84.075
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Une seconde. Deux. J'étais déjà par terre.",
+  "debut": 84.855,
+  "fin": 87.42
+ },
+ {
+  "ligne": 22,
+  "qui": "nao",
+  "texte": "Relève-toi. Main vide.",
+  "debut": 88.0,
+  "fin": 89.555
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Alors j'ai fermé le poing. Et j'ai attendu qu'il ne regarde plus ma main.",
+  "debut": 90.085,
+  "fin": 92.76
+ },
+ {
+  "ligne": 24,
+  "qui": "nao",
+  "texte": "Maintenant.",
+  "debut": 103.0,
+  "fin": 103.43
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Nao est tombé.",
+  "debut": 111.0,
+  "fin": 111.618
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Et ses quarante-sept pouvoirs sont sortis de son bras.",
+  "debut": 112.712,
+  "fin": 114.532
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Mais moi, je n'avais pas de place pour les prendre.",
+  "debut": 115.829,
+  "fin": 117.505
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Alors ils sont rentrés chez eux. Quarante-sept lumières, dans quarante-sept poitrines.",
+  "debut": 119.106,
+  "fin": 122.826
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Le carnet, c'était une liste de choses à rendre.",
+  "debut": 125.441,
+  "fin": 127.278
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Ils le dévoraient.",
+  "debut": 128.879,
+  "fin": 129.503
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Il attendait juste quelqu'un qui ne pouvait rien prendre.",
+  "debut": 129.887,
+  "fin": 131.922
+ },
+ {
+  "ligne": 32,
+  "qui": "nao",
+  "texte": "Tu vois ?",
+  "debut": 133.422,
+  "fin": 133.73
+ },
+ {
+  "ligne": 33,
+  "qui": "nao",
+  "texte": "Personne ne surveille une main vide.",
+  "debut": 134.216,
+  "fin": 135.569
+ },
+ {
+  "ligne": 34,
+  "qui": "narr",
+  "texte": "Mon frère n'avait jamais perdu. Sauf une fois. Et toi, t'aurais rendu les tiens ?",
+  "debut": 137.069,
+  "fin": 140.42
+ }
+]

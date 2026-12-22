@@ -11,8 +11,17 @@ mkdir -p "$dossier"
 nom=$(basename "$1" | tr -d '\n' | tr -c 'A-Za-z0-9_.-' '_')
 journal="${SILENCE_LOG:-$dossier/$(date +%Y%m%d-%H%M%S)-$nom.log}"
 debut=$(date +%s)
-"$@" >"$journal" 2>&1
+# (21/12/2026) si ce script est coupé (session fermée, Orca qui redémarre), la commande et ses Chrome de rendu sont fermés aussi :
+# sinon les Chrome lancés par Remotion restent orphelins et s'empilent (66 Go de RAM constatés).
+ICI_S="$(cd "$(dirname "$0")" && pwd)"
+enfant=""
+arreter() { [ -n "$enfant" ] && pkill -TERM -P "$enfant" 2>/dev/null; [ -n "$enfant" ] && kill -TERM "$enfant" 2>/dev/null; sleep 1; bash "$ICI_S/nettoyer_chrome.sh" >/dev/null 2>&1; exit 143; }
+trap arreter HUP INT TERM
+"$@" >"$journal" 2>&1 &
+enfant=$!
+wait "$enfant"
 code=$?
+case "$*" in *remotion*) bash "$ICI_S/nettoyer_chrome.sh" >/dev/null 2>&1 ;; esac
 duree=$(( $(date +%s) - debut ))
 if [ $code -eq 0 ]; then
   echo "OK (${duree} s) — journal : $journal"

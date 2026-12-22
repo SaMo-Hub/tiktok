@@ -1,0 +1,168 @@
+{
+ "titre": "La flamme blanche — partie 2 : Le prix de l'ombre",
+ "voix_commune": {
+  "narr": "sacha",
+  "come": {
+   "voix": "come"
+  },
+  "orbe": {
+   "voix": "ombre",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  },
+  "directrice": {
+   "voix": "directrice",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Personne ne s'était jamais battu avec la lumière."
+  ],
+  [
+   "narr",
+   "Mon orbe est devenue sombre, et on m'a jeté de l'académie."
+  ],
+  [
+   "narr",
+   "Le lendemain, tous les gardes de la ville cherchaient celui qui avait éteint les flammes."
+  ],
+  [
+   "narr",
+   "Ils me cherchaient, moi.",
+   0.25
+  ],
+  [
+   "narr",
+   "Ma mère toussait de plus en plus. Et le guérisseur ne m'a même pas ouvert sa porte."
+  ],
+  [
+   "narr",
+   "Alors, sur la porte de la ville, j'ai lu l'affiche du tournoi d'hiver."
+  ],
+  [
+   "narr",
+   "Si tu bats un élève de l'académie… tu prends sa place. Et avec elle, le guérisseur pour ma mère."
+  ],
+  [
+   "narr",
+   "Il me fallait un pouvoir de combat. Je n'avais que la lumière."
+  ],
+  [
+   "narr",
+   "Alors chaque nuit, hors des murs, j'ai essayé de la serrer."
+  ],
+  [
+   "narr",
+   "La première nuit, elle m'a brûlé la main."
+  ],
+  [
+   "narr",
+   "La troisième, elle est devenue dure. Une lame."
+  ],
+  [
+   "narr",
+   "La cinquième, je sautais de lanterne en lanterne, plus vite qu'un éclair."
+  ],
+  [
+   "narr",
+   "Mais plus ma lumière brillait… plus mon ombre grandissait."
+  ],
+  [
+   "narr",
+   "Une nuit, un mur s'est écroulé sur moi. Mon ombre l'a retenu. Toute seule."
+  ],
+  [
+   "orbe",
+   "Laisse-moi sortir une nuit… et ta mère respirera.",
+   0.2
+  ],
+  [
+   "narr",
+   "J'ai dit non.",
+   0.35
+  ],
+  [
+   "narr",
+   "Le jour des inscriptions, toute l'académie était dans l'arène."
+  ],
+  [
+   "come",
+   "Le paysan veut se battre ? Avec quoi ?"
+  ],
+  [
+   "narr",
+   "J'ai allumé une étincelle.",
+   0.15
+  ],
+  [
+   "narr",
+   "Toute l'arène a éclaté de rire."
+  ],
+  [
+   "come",
+   "Parfait. Il nous éclairera pendant qu'on le frappe."
+  ],
+  [
+   "narr",
+   "Puis la directrice est descendue. Elle a regardé l'ombre de chaque candidat."
+  ],
+  [
+   "directrice",
+   "Celui qui a éteint la ville est ici.",
+   0.25
+  ],
+  [
+   "narr",
+   "Alors, sous mes pieds, mon ombre est allée se cacher sous celle de Côme."
+  ],
+  [
+   "narr",
+   "La directrice est passée devant nous… sans rien voir.",
+   0.35
+  ],
+  [
+   "narr",
+   "Cette nuit-là, ma mère n'arrivait plus à respirer."
+  ],
+  [
+   "narr",
+   "Alors j'ai dit oui.",
+   0.55
+  ],
+  [
+   "narr",
+   "Mon ombre est sortie par la fenêtre, a glissé sur les toits, et s'est couchée sur elle."
+  ],
+  [
+   "narr",
+   "Ma mère a dormi toute la nuit. Sans tousser.",
+   0.3
+  ],
+  [
+   "narr",
+   "Au matin, elle a allumé sa bougie pour me faire un oiseau sur le mur."
+  ],
+  [
+   "narr",
+   "Elle souriait.",
+   0.45
+  ],
+  [
+   "narr",
+   "Mais sur le mur… il n'y avait plus d'ombre. Ni l'oiseau, ni ses mains, ni elle.",
+   0.4
+  ],
+  [
+   "orbe",
+   "Tu ne m'as pas demandé le prix."
+  ]
+ ]
+}

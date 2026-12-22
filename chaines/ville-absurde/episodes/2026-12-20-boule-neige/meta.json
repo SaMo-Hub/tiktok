@@ -42,7 +42,14 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-20T09:02:38.531Z",
-    "lien": "https://tiktok.com/@flagrantdelire/video/7721308582515412263"
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721308582515412263",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-23T13:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/ville-absurde/12-23 13h00 - 2026-12-20-boule-neige.mp4"
+      }
+    }
   },
   "statut": "publiée"
 }

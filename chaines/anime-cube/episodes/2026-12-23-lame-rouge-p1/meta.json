@@ -1,7 +1,7 @@
 {
   "titre": "La lame rouge — partie 1",
   "serie": "La lame rouge",
-  "source": "essais/style-roblox/out/t4/lr1/lame-rouge-p1-v4.mp4",
+  "source": "essais/style-roblox/out/t4/lr1/lame-rouge-p1-v7.mp4",
   "pret_a_publier": true,
   "note": "v4 validée par Sacha le 20/12/2026 ( lumière des lames baissée, accroche au narrateur, retours de Sacha). Programmée le mer. 23/12/2026 à 17 h via regie.py (mode rappel : Sacha ajoute le son dans TikTok).",
   "publier_avant": "2026-12-24",
@@ -10,14 +10,25 @@
     "image_s": 0.5
   },
   "texte_tiktok": "À quinze ans, ton sabre prend la couleur de ton âme… et le sien devient rouge. Partie 1 🗡️\nQuelle couleur aurait ta lame ? 🔵🟡🔴\n#anime #animation #roblox #sabre #histoire #fyp #pourtoi",
-  "statut": "programmée",
+  "statut": "publiée",
   "publication": {
-    "buffer_post": "6b27f1891ade8fa540a37778",
-    "prevue": "2026-12-23T17:00:00+01:00",
+    "buffer_post": "6b29cb3063db521ce10f4faf",
+    "prevue": "2026-12-22T10:00:00+01:00",
     "media": {
       "public_id": "tiktok/anime-cube/2026-12-23-lame-rouge-p1",
-      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797779845/tiktok/anime-cube/2026-12-23-lame-rouge-p1.mp4"
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797845035/tiktok/anime-cube/2026-12-23-lame-rouge-p1.mp4"
     },
-    "statut": "programmée"
-  }
+    "statut": "publiée",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b2927c23f25fd601ec572a2",
+        "prevue": "2026-12-24T17:00:00+01:00",
+        "statut": "programmée"
+      }
+    },
+    "publiee_le": "2026-12-22T07:43:19.589Z",
+    "lien": null
+  },
+  "note_v7": "21/12/2026 : nouvelle intro (règle → code bleu/or/rouge → Yuna → retournement), v7 validée par Sacha le 21/12 et reprogrammée le 23/12 à 17 h (mode rappel)."
 }

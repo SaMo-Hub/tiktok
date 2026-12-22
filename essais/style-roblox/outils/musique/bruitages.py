@@ -1081,3 +1081,164 @@ BRUITAGES.update({
     "porte_grince": (b_porte_grince, -3.0, "porte lourde qui grince en s'entrouvrant (« duree_s »)"),
     "fauteuil_pivote": (b_fauteuil_pivote, -3.0, "fauteuil de bureau qui pivote lentement (« duree_s »)"),
 })
+
+
+# ================================================================ a55 (22/12/2026) : pas, vent, grillons, oiseaux, feu, ballon, volet (ajouts seuls)
+def b_pas(r, p):
+    """un pas (« variante » : « dalle » = semelle sur la pierre avec écho, « paves » = course sèche, « herbe » = froissement doux)"""
+    var = p.get("variante", "dalle")
+    d = 0.3
+    t = tt(d)
+    nz = r.standard_normal(len(t))
+    if var == "herbe":
+        y = bp(nz, 700, 4200, 2) * np.exp(-t / 0.05) * np.clip(t / 0.012, 0, 1) + lp(nz, 260, 2) * np.exp(-t / 0.02) * 1.2
+        return _salle(fades(y, 0.002, 0.05), 0.35, 0.05), 0.0
+    talon = np.sin(phase(105 * r.uniform(0.9, 1.1) * (1 - 0.3 * (1 - np.exp(-t / 0.03))))) * np.exp(-t / 0.028) * 1.1
+    claque = bp(nz, 800, 3800, 2) * np.exp(-t / 0.007) * 0.9 + lp(nz, 500, 2) * np.exp(-t / 0.02) * 1.0
+    y = fades(talon + claque, 0.0005, 0.04)
+    if var == "paves":
+        return _salle(y, 0.4, 0.1), 0.0
+    y = np.concatenate([y, np.zeros(ns(0.5))])
+    return _salle(y, 1.3, 0.3), 0.0
+
+
+def b_vent(r, p):
+    """vent seul (« duree_s ») : souffle large qui respire, léger sifflement, entrée et sortie en fondu (« fondu_s »)"""
+    d = float(p.get("duree_s", 4.0))
+    n = ns(d)
+    t = tt(d)
+    f = float(p.get("fondu_s", 0.5))
+    souffle = bp(colored(n, r, 1.3), 120, 1100, 2) * (1 + 0.45 * smooth_noise(n, r, 0.7))
+    sif = reson(r.standard_normal(n), 620, 14) * (0.5 + 0.5 * smooth_noise(n, r, 0.5))
+    y = souffle / (np.std(souffle) + 1e-9) + 0.22 * sif / (np.std(sif) + 1e-9)
+    y *= np.clip(t / f, 0, 1) * np.clip((d - t) / f, 0, 1)
+    return widen(y, r, 19, 0.8), 0.0
+
+
+def b_grillons(r, p):
+    """grillons de nuit (« duree_s ») : trois insectes à des hauteurs et des cadences différentes, discrets"""
+    d = float(p.get("duree_s", 4.0))
+    n = ns(d)
+    t = tt(d)
+    out = np.zeros((2, n))
+    for f0, per, pn in ((4350, 0.74, -0.6), (4720, 0.93, 0.55), (3980, 1.31, 0.1)):
+        env = np.zeros(n)
+        tm = r.uniform(0, per)
+        while tm < d:
+            for k in range(3):
+                i = ns(tm + 0.045 * k); m = min(n - i, ns(0.028))
+                if m > 0:
+                    env[i:i + m] = np.sin(np.pi * np.arange(m) / m) ** 2
+            tm += per * r.uniform(0.92, 1.1)
+        out += pan(np.sin(TAU * f0 * t) * env * r.uniform(0.6, 1.0), pn)
+    return out * np.clip(t / 0.4, 0, 1) * np.clip((d - t) / 0.4, 0, 1), 0.0
+
+
+def b_oiseaux(r, p):
+    """oiseaux : « variante » « envol » (nuée qui passe : battements d'ailes + petits cris) ou « chant » (matin), « duree_s »"""
+    d = float(p.get("duree_s", 2.0))
+    n = ns(d)
+    t = tt(d)
+    y = np.zeros(n)
+    envol = p.get("variante", "chant") == "envol"
+    if envol:
+        for _ in range(int(d * 34)):
+            L = ns(0.05); i = int(r.uniform(0, d - 0.06) * SR); tb = np.arange(L) / SR
+            y[i:i + L] += lp(r.standard_normal(L), r.uniform(900, 2200), 2) * np.sin(np.pi * tb / 0.05) ** 2 * r.uniform(0.2, 0.9)
+    for _ in range(int(d * (5 if envol else 3.2))):
+        base = r.uniform(2400, 4200); tm = r.uniform(0, max(0.05, d - 0.4))
+        for k in range(int(r.integers(1, 4))):
+            L = ns(r.uniform(0.05, 0.11)); i = ns(tm + 0.13 * k); L = min(L, n - i)
+            if L <= 0:
+                break
+            tb = np.arange(L) / SR
+            fr = base * (1 + r.uniform(-0.25, 0.35) * tb / 0.1) + 160 * np.sin(tb * 220)
+            y[i:i + L] += np.sin(phase(fr)) * np.sin(np.pi * np.arange(L) / L) ** 2 * r.uniform(0.25, 0.6)
+    y *= np.clip(t / 0.2, 0, 1) * np.clip((d - t) / 0.3, 0, 1)
+    if envol:
+        return _salle(_pan_fil(y, -0.7, 0.7), 1.2, 0.2), 0.0
+    return _salle(widen(y, r, 23, 0.8), 1.2, 0.25), 0.0
+
+
+def b_feu(r, p):
+    """feu qui brûle (« duree_s ») : souffle grave qui ondule et crépitements secs"""
+    d = float(p.get("duree_s", 2.0))
+    n = ns(d)
+    t = tt(d)
+    lit = bp(colored(n, r, 1.5), 90, 900, 2)
+    lit = lit / (np.std(lit) + 1e-9) * 0.12 * (1 + 0.4 * smooth_noise(n, r, 3))
+    g = np.zeros(n); k = r.integers(0, n, int(d * 26)); g[k] = r.uniform(0.15, 1.0, len(k)) ** 2
+    crep = hp(reson(g, 2600, 3) + 0.5 * reson(g, 1300, 4), 700)
+    crep = crep / (np.abs(crep).max() + 1e-9)
+    y = (lit + crep) * np.clip(t / 0.12, 0, 1) * np.clip((d - t) / 0.35, 0, 1)
+    return _salle(widen(y, r, 11, 0.4), 0.5, 0.1), 0.0
+
+
+def b_rebond(r, p):
+    """rebond d'un ballon de jeu en cuir/caoutchouc sur les pavés (« hauteur »)"""
+    d = 0.35
+    t = tt(d)
+    h = float(p.get("hauteur", 1.0))
+    f = h * 150 * (1 + 0.7 * np.exp(-t / 0.015))
+    y = np.sin(phase(f)) * np.exp(-t / 0.055) + 0.4 * np.sin(phase(f * 2.31)) * np.exp(-t / 0.03)
+    y += bp(r.standard_normal(len(t)), 600, 3200, 1) * np.exp(-t / 0.006) * 0.5
+    return _salle(fades(y, 0.0005, 0.04), 0.5, 0.14), 0.0
+
+
+def b_volet(r, p):
+    """volet de bois qui claque contre le mur"""
+    d = 0.4
+    t = tt(d)
+    nz = r.standard_normal(len(t))
+    y = resbank(lp(nz, 3500) * np.exp(-t / 0.008), [(f * r.uniform(0.92, 1.08), q, g) for f, q, g in WOOD]) * 1.4
+    y += bp(nz, 900, 5000, 2) * np.exp(-t / 0.004) * 0.7 + lp(nz, 300, 2) * np.exp(-t / 0.02)
+    return _salle(fades(y, 0.0003, 0.05), 0.6, 0.15), 0.0
+
+
+def b_eclatement(r, p):
+    """ballon qui éclate : claquement sec, coup d'air, lambeaux qui retombent"""
+    d = 0.9
+    t = tt(d)
+    nz = r.standard_normal(len(t))
+    y = hp(nz, 500, 2) * np.exp(-t / 0.012) * 1.8 + lp(nz, 420, 2) * np.exp(-t / 0.05) * 1.4
+    y += np.sin(phase(90 * (1 - 0.4 * (1 - np.exp(-t / 0.05))))) * np.exp(-t / 0.09)
+    y += bp(nz, 1500, 6000, 2) * np.exp(-((t - 0.16) / 0.09) ** 2) * 0.18 * np.abs(smooth_noise(len(t), r, 30))
+    return _salle(widen(fades(y, 0.0002, 0.1), r, 7, 0.5), 1.0, 0.2), 0.0
+
+
+def b_envol(r, p):
+    """ballon qui file dans l'air (« duree_s ») : sifflement doux qui monte puis s'éloigne, sur un souffle"""
+    d = float(p.get("duree_s", 3.0))
+    n = ns(d)
+    t = tt(d)
+    env = np.sin(np.pi * np.clip(t / d, 0, 1)) ** 1.2
+    f = 880 + 520 * (t / d) ** 1.4 + 9 * np.sin(t * TAU * 5.2)
+    sif = np.sin(phase(f)) * 0.45 + bp(r.standard_normal(n), 900, 2600, 2) * 0.35
+    y = sif * env * (1 + 0.15 * smooth_noise(n, r, 4))
+    return _salle(_pan_fil(y, -0.4, 0.4), 1.4, 0.25), 0.0
+
+
+def b_halete(r, p):
+    """souffle court de coureur (« n » expirations, « pas_s » entre deux) : air seul, sans voix"""
+    nq = int(p.get("n", 6)); pas = float(p.get("pas_s", 0.42))
+    y = np.zeros(ns(nq * pas + 0.3))
+    for k in range(nq):
+        L = ns(0.2 if k % 2 else 0.24); tb = np.arange(L) / SR
+        x = bp(r.standard_normal(L), 500 if k % 2 else 800, 2200 if k % 2 else 3200, 2) * np.sin(np.pi * np.arange(L) / L) ** 2
+        i = ns(k * pas)
+        y[i:i + L] += x * (1.0 if k % 2 == 0 else 0.6)
+    return _salle(y, 0.3, 0.06), 0.0
+
+
+BRUITAGES.update({
+    "pas": (b_pas, -7.0, "un pas (« dalle » résonnant, « paves », « herbe »)"),
+    "vent": (b_vent, -10.0, "vent seul (« duree_s »)"),
+    "grillons": (b_grillons, -15.0, "grillons de nuit (« duree_s »)"),
+    "oiseaux": (b_oiseaux, -9.0, "oiseaux : « envol » ou « chant » (« duree_s »)"),
+    "feu": (b_feu, -8.0, "feu qui brûle et crépite (« duree_s »)"),
+    "rebond": (b_rebond, -4.0, "rebond d'un ballon sur les pavés"),
+    "volet": (b_volet, -4.0, "volet de bois qui claque"),
+    "eclatement": (b_eclatement, 0.0, "ballon qui éclate"),
+    "envol": (b_envol, -9.0, "ballon qui file dans l'air (« duree_s »)"),
+    "halete": (b_halete, -9.0, "souffle court de coureur (« n », « pas_s »)"),
+})

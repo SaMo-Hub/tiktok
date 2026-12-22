@@ -1,0 +1,303 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, au lever du soleil, les gens de la nuit s'effacent. Au coucher du soleil, c'est nous. Et on ne partage qu'une seule minute.",
+  "debut": 0.25,
+  "fin": 5.803
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Moi, je suis du jour. On vit sur la rive est. Les gens de la nuit vivent sur la rive ouest.",
+  "debut": 6.483,
+  "fin": 10.671
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "On partage la rivière, la boulangerie, et les fils à linge.",
+  "debut": 11.201,
+  "fin": 13.875
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Ils étendent leur linge pour notre soleil. On laisse des lanternes sur leurs marches.",
+  "debut": 14.405,
+  "fin": 17.68
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Quand tu t'effaces, tu reviens exactement là où tu étais.",
+  "debut": 18.21,
+  "fin": 20.506
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Alors les gens de la nuit font attention à l'endroit où ils sont au lever du soleil.",
+  "debut": 21.036,
+  "fin": 24.679
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Et au crépuscule, pendant que le soleil s'enfonce dans le lac, le jour et la nuit sont là tous les deux. Une minute.",
+  "debut": 25.209,
+  "fin": 29.614
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "On sait une seule chose. Lâche la main avant que le soleil disparaisse. Personne ne dit pourquoi.",
+  "debut": 30.294,
+  "fin": 34.382
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Le boulanger est le seul qui sursaute quand on le dit.",
+  "debut": 35.062,
+  "fin": 37.231
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "C'est un homme du jour, mais il parle des étoiles comme s'il les avait vues.",
+  "debut": 37.761,
+  "fin": 40.496
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Chaque soir, il laisse un pain sur la marche de la boulangerie, et il rentre chez lui.",
+  "debut": 41.026,
+  "fin": 45.005
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Derrière les roseaux, au bout du lac, il y a une barque retournée que personne n'utilise.",
+  "debut": 45.535,
+  "fin": 49.242
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "C'est là que je vais regarder le coucher du soleil. Tout seul.",
+  "debut": 49.772,
+  "fin": 52.272
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Sauf qu'un soir, le soleil a touché l'eau… et une fille est apparue, assise sur ma barque. Une étoile en papier dans la main.",
+  "debut": 53.152,
+  "fin": 58.468
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "« T'es sur ma barque », j'ai dit.",
+  "debut": 58.998,
+  "fin": 60.114
+ },
+ {
+  "ligne": 15,
+  "qui": "lila",
+  "texte": "Je me suis effacée ici ce matin. Donc techniquement, c'est toi qui es sur la mienne.",
+  "debut": 60.644,
+  "fin": 64.63
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Elle s'appelait Lila. Puis le soleil s'est couché, et j'ai disparu.",
+  "debut": 65.16,
+  "fin": 68.17
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Après ça, elle faisait en sorte d'être sur la barque à chaque lever de soleil. Et moi, j'y étais à chaque coucher.",
+  "debut": 69.05,
+  "fin": 73.097
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "On jouait à un jeu. Les échanges. Je lui racontais une chose du jour. Le ciel bleu. Les papillons. Les ombres.",
+  "debut": 73.627,
+  "fin": 79.207
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Elle me racontait une chose de la nuit. Les lucioles. La lune. Le lac qui brille.",
+  "debut": 79.737,
+  "fin": 83.566
+ },
+ {
+  "ligne": 20,
+  "qui": "lila",
+  "texte": "Toi, t'as ma nuit. Moi, j'ai ton jour.",
+  "debut": 84.096,
+  "fin": 86.364
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Deux cent douze échanges. Deux cent douze minutes.",
+  "debut": 86.894,
+  "fin": 88.876
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Elle a entendu parler du soleil deux cents fois. Elle ne l'a jamais senti chauffer.",
+  "debut": 89.406,
+  "fin": 92.709
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Puis la ville a dit qu'on rentrerait les barques pour l'hiver. La semaine d'après, notre coin n'existerait plus.",
+  "debut": 93.489,
+  "fin": 97.748
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "C'est là que je me suis souvenu du boulanger.",
+  "debut": 98.428,
+  "fin": 99.994
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Avant, c'était un homme de la nuit, d'après papi. Jusqu'au soir où il a tenu une main trop longtemps. Maintenant, il est du jour.",
+  "debut": 100.524,
+  "fin": 105.69
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Donc ça marche. On peut passer.",
+  "debut": 106.22,
+  "fin": 107.565
+ },
+ {
+  "ligne": 27,
+  "qui": "lila",
+  "texte": "Si je tiens bon, je passe de ton côté.",
+  "debut": 108.095,
+  "fin": 109.828
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Notre dernier soir, le soleil a touché le lac. Elle m'a pris la main. Aucun de nous n'a lâché.",
+  "debut": 110.358,
+  "fin": 114.688
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "La moitié. Un filet.",
+  "debut": 115.268,
+  "fin": 116.839
+ },
+ {
+  "ligne": 30,
+  "qui": "lila",
+  "texte": "Lâche pas.",
+  "debut": 118.119,
+  "fin": 118.88
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "J'ai pas lâché.",
+  "debut": 119.56,
+  "fin": 120.158
+ },
+ {
+  "ligne": 32,
+  "qui": "narr",
+  "texte": "Le soleil a disparu… et j'étais toujours là.",
+  "debut": 121.138,
+  "fin": 123.205
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Les étoiles sont sorties au-dessus du lac. Des vraies. Pour la première fois de ma vie.",
+  "debut": 124.185,
+  "fin": 127.6
+ },
+ {
+  "ligne": 34,
+  "qui": "narr",
+  "texte": "Ça a marché ! J'ai ri si fort que ça a résonné sur l'eau.",
+  "debut": 128.13,
+  "fin": 130.821
+ },
+ {
+  "ligne": 35,
+  "qui": "narr",
+  "texte": "Puis j'ai regardé ma main. Elle était vide.",
+  "debut": 131.351,
+  "fin": 133.232
+ },
+ {
+  "ligne": 36,
+  "qui": "narr",
+  "texte": "Elle n'était pas passée de mon côté. On avait échangé.",
+  "debut": 134.212,
+  "fin": 136.426
+ },
+ {
+  "ligne": 37,
+  "qui": "narr",
+  "texte": "J'étais devenu un garçon de la nuit. Et Lila, une fille du jour, partie à la seconde où le soleil l'était.",
+  "debut": 137.206,
+  "fin": 141.927
+ },
+ {
+  "ligne": 38,
+  "qui": "narr",
+  "texte": "Demain, au lever du soleil, elle reviendra sur la barque, au chaud pour la première fois. Et moi, je m'effacerai là où je serai.",
+  "debut": 142.807,
+  "fin": 147.841
+ },
+ {
+  "ligne": 39,
+  "qui": "narr",
+  "texte": "Je suis rentré en ville dans le noir.",
+  "debut": 148.371,
+  "fin": 149.681
+ },
+ {
+  "ligne": 40,
+  "qui": "narr",
+  "texte": "Sur la marche, une vieille dame de la nuit ramassait le pain. C'était la fille du jour à qui le boulanger avait tenu la main.",
+  "debut": 150.211,
+  "fin": 155.3
+ },
+ {
+  "ligne": 41,
+  "qui": "narr",
+  "texte": "Elle a regardé la vitrine de la boulangerie, longtemps. Puis elle est partie.",
+  "debut": 155.83,
+  "fin": 158.796
+ },
+ {
+  "ligne": 42,
+  "qui": "narr",
+  "texte": "Et j'ai enfin compris notre jeu. On a échangé nos moitiés en se tenant fort. Maintenant, t'as mon jour… et moi, j'ai ta nuit.",
+  "debut": 159.676,
+  "fin": 165.318
+ }
+]

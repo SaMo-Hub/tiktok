@@ -1,0 +1,585 @@
+{
+ "duree_s": 72.094,
+ "tonalite": "la mineur",
+ "tempo": 98,
+ "graine": 2112,
+ "sous_voix_lu": 9,
+ "remontee_db": 3,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 72.094,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.0,
+   "type": "impact",
+   "gain_db": -12
+  },
+  {
+   "t_s": 0.02,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -20
+  },
+  {
+   "t_s": 0.942,
+   "type": "papier",
+   "variante": "froisse",
+   "duree_s": 0.45,
+   "gain_db": -16
+  },
+  {
+   "t_s": 1.423,
+   "type": "papier",
+   "variante": "froisse",
+   "duree_s": 0.4,
+   "gain_db": -17
+  },
+  {
+   "t_s": 1.944,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -17
+  },
+  {
+   "t_s": 6.034,
+   "type": "raclement",
+   "gain_db": -17
+  },
+  {
+   "t_s": 6.978,
+   "type": "clic",
+   "gain_db": -18
+  },
+  {
+   "t_s": 9.214,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 13.649,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 15.277,
+   "type": "ding",
+   "hz": 1319,
+   "gain_db": -16
+  },
+  {
+   "t_s": 15.417,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -18
+  },
+  {
+   "t_s": 16.582,
+   "type": "clic",
+   "gain_db": -16
+  },
+  {
+   "t_s": 18.898,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 18.898,
+   "type": "tampon",
+   "gain_db": -10
+  },
+  {
+   "t_s": 18.948,
+   "type": "ding",
+   "hz": 1047,
+   "gain_db": -14
+  },
+  {
+   "t_s": 20.544,
+   "type": "ding",
+   "hz": 1175,
+   "gain_db": -15
+  },
+  {
+   "t_s": 20.774,
+   "type": "ding",
+   "hz": 1480,
+   "gain_db": -17
+  },
+  {
+   "t_s": 20.946,
+   "type": "clic",
+   "gain_db": -20
+  },
+  {
+   "t_s": 21.146,
+   "type": "pop",
+   "gain_db": -20
+  },
+  {
+   "t_s": 25.986,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 7.416999999999999,
+   "gain_db": -24
+  },
+  {
+   "t_s": 32.461,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -20
+  },
+  {
+   "t_s": 32.561,
+   "type": "clic",
+   "gain_db": -18
+  },
+  {
+   "t_s": 33.774,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 33.834,
+   "type": "bip",
+   "hz": 3150,
+   "duree_s": 0.34,
+   "gain_db": -24
+  },
+  {
+   "t_s": 34.014,
+   "type": "bip",
+   "hz": 2800,
+   "duree_s": 0.3,
+   "gain_db": -26
+  },
+  {
+   "t_s": 36.129,
+   "type": "impact",
+   "gain_db": -3
+  },
+  {
+   "t_s": 36.149,
+   "type": "ombre",
+   "duree_s": 1.5,
+   "gain_db": -9
+  },
+  {
+   "t_s": 36.579,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.9,
+   "gain_db": -20
+  },
+  {
+   "t_s": 38.274,
+   "type": "ding",
+   "hz": 392,
+   "gain_db": -24
+  },
+  {
+   "t_s": 41.846,
+   "type": "impact",
+   "gain_db": -16
+  },
+  {
+   "t_s": 42.099,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -22
+  },
+  {
+   "t_s": 45.718,
+   "type": "whoosh",
+   "gain_db": -14
+  },
+  {
+   "t_s": 46.28,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.8,
+   "gain_db": -20
+  },
+  {
+   "t_s": 47.343,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 47.413,
+   "type": "papier",
+   "variante": "froisse",
+   "duree_s": 0.6,
+   "gain_db": -12
+  },
+  {
+   "t_s": 47.663,
+   "type": "impact",
+   "gain_db": -6
+  },
+  {
+   "t_s": 47.703,
+   "type": "chute",
+   "gain_db": -14
+  },
+  {
+   "t_s": 48.065,
+   "type": "bois",
+   "gain_db": -12
+  },
+  {
+   "t_s": 48.115,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -17
+  },
+  {
+   "t_s": 48.165,
+   "type": "ding",
+   "hz": 3136,
+   "gain_db": -20
+  },
+  {
+   "t_s": 48.727,
+   "type": "whoosh",
+   "gain_db": -16
+  },
+  {
+   "t_s": 49.157,
+   "type": "claps",
+   "n": 10,
+   "pas_s": 0.2,
+   "gain_db": -4
+  },
+  {
+   "t_s": 50.584,
+   "type": "claps",
+   "n": 4,
+   "pas_s": 0.38,
+   "gain_db": -6
+  },
+  {
+   "t_s": 52.56,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 52.68,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 55.042,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 55.072,
+   "type": "tampon",
+   "gain_db": -14
+  },
+  {
+   "t_s": 55.566,
+   "type": "rue",
+   "duree_s": 2.5799999999999983,
+   "gain_db": -20
+  },
+  {
+   "t_s": 57.44,
+   "type": "clic",
+   "gain_db": -12
+  },
+  {
+   "t_s": 57.49,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 58.336,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 58.356,
+   "type": "tampon",
+   "gain_db": -8
+  },
+  {
+   "t_s": 58.376,
+   "type": "ding",
+   "hz": 784,
+   "gain_db": -13
+  },
+  {
+   "t_s": 58.775,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -17
+  },
+  {
+   "t_s": 59.998,
+   "type": "clic",
+   "gain_db": -14
+  },
+  {
+   "t_s": 60.101,
+   "type": "ding",
+   "hz": 1175,
+   "gain_db": -12
+  },
+  {
+   "t_s": 60.501,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -11
+  },
+  {
+   "t_s": 60.501,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -14
+  },
+  {
+   "t_s": 64.213,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 64.474,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 64.644,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 64.714,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 64.844,
+   "type": "pop",
+   "gain_db": -13
+  },
+  {
+   "t_s": 64.914,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -10
+  },
+  {
+   "t_s": 64.954,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -12
+  },
+  {
+   "t_s": 65.494,
+   "type": "pop",
+   "gain_db": -12
+  },
+  {
+   "t_s": 64.594,
+   "type": "moteur",
+   "duree_s": 4.32,
+   "force": 0.3,
+   "gain_db": -18
+  },
+  {
+   "t_s": 66.754,
+   "type": "foule",
+   "variante": "murmure",
+   "voix": 5,
+   "duree_s": 1.44,
+   "gain_db": -26
+  },
+  {
+   "t_s": 66.034,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -9.0
+  },
+  {
+   "t_s": 66.124,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -9.5
+  },
+  {
+   "t_s": 66.214,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -10.0
+  },
+  {
+   "t_s": 66.304,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -10.5
+  },
+  {
+   "t_s": 66.394,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -11.0
+  },
+  {
+   "t_s": 66.484,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -11.5
+  },
+  {
+   "t_s": 66.574,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -12.0
+  },
+  {
+   "t_s": 66.664,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -12.5
+  },
+  {
+   "t_s": 66.034,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 67.574,
+   "type": "ombre",
+   "duree_s": 1.4,
+   "gain_db": -24
+  },
+  {
+   "t_s": 67.874,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -16
+  },
+  {
+   "t_s": 70.404,
+   "type": "pieces",
+   "n": 3,
+   "gain_db": -9
+  },
+  {
+   "t_s": 68.764,
+   "type": "clic",
+   "gain_db": -9
+  },
+  {
+   "t_s": 68.814,
+   "type": "impact",
+   "gain_db": -9
+  },
+  {
+   "t_s": 69.014,
+   "type": "moteur",
+   "duree_s": 2.6,
+   "force": 0.9,
+   "gain_db": -8
+  },
+  {
+   "t_s": 70.654,
+   "type": "papier",
+   "variante": "froisse",
+   "duree_s": 0.3,
+   "gain_db": -14
+  },
+  {
+   "t_s": 0.0,
+   "type": "foule",
+   "variante": "murmure",
+   "voix": 7,
+   "duree_s": 14.349,
+   "gain_db": -17
+  },
+  {
+   "t_s": 1.2,
+   "type": "pieces",
+   "n": 2,
+   "gain_db": -22
+  },
+  {
+   "t_s": 9.5,
+   "type": "pieces",
+   "n": 2,
+   "gain_db": -24
+  },
+  {
+   "t_s": 10.412,
+   "type": "clic",
+   "gain_db": -24
+  },
+  {
+   "t_s": 14.149,
+   "type": "rue",
+   "duree_s": 12.137,
+   "gain_db": -22
+  },
+  {
+   "t_s": 25.986,
+   "type": "foule",
+   "variante": "murmure",
+   "voix": 18,
+   "duree_s": 8.328999999999997,
+   "gain_db": -12
+  },
+  {
+   "t_s": 27.186,
+   "type": "foule",
+   "variante": "oh",
+   "duree_s": 0.9,
+   "gain_db": -26
+  },
+  {
+   "t_s": 28.428,
+   "type": "pop",
+   "gain_db": -24
+  },
+  {
+   "t_s": 37.329,
+   "type": "foule",
+   "variante": "murmure",
+   "voix": 6,
+   "duree_s": 5.699999999999996,
+   "gain_db": -19
+  },
+  {
+   "t_s": 45.979,
+   "type": "foule",
+   "variante": "murmure",
+   "voix": 10,
+   "duree_s": 1.9860000000000042,
+   "gain_db": -15
+  },
+  {
+   "t_s": 49.107,
+   "type": "ombre",
+   "duree_s": 3.0429999999999993,
+   "gain_db": -30
+  },
+  {
+   "t_s": 58.276,
+   "type": "moteur",
+   "duree_s": 6.417999999999997,
+   "force": 0.25,
+   "gain_db": -20
+  },
+  {
+   "t_s": 58.376,
+   "type": "rue",
+   "duree_s": 6.217999999999996,
+   "gain_db": -26
+  }
+ ]
+}

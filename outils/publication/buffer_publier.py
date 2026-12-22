@@ -198,12 +198,12 @@ def post_par_id(post_id):
         raise
 
 
-def avec_compte(compte, fn, *args):
+def avec_compte(compte, fn, *args, **kwargs):
     """Appelle fn avec le compte Buffer `compte`, puis revient au compte en cours."""
     global COMPTE
     avant, COMPTE = COMPTE, compte
     try:
-        return fn(*args)
+        return fn(*args, **kwargs)
     finally:
         COMPTE = avant
 
@@ -213,7 +213,7 @@ def supprimer_post(post_id):
         ... on DeletePostSuccess { id } ... on VoidMutationError { message } } }""", {"input": {"id": post_id}})
 
 
-def creer_post(channel_id, texte, due_at, url_video, offset_ms, ia, service="tiktok", rappel=False):
+def creer_post(channel_id, texte, due_at, url_video, offset_ms, ia, service="tiktok", rappel=False, titre=None):
     """rappel=True : Buffer n'envoie rien tout seul, il notifie l'appli Buffer du téléphone à l'heure prévue ;
     on ouvre alors la vidéo dans TikTok pour ajouter un son et la publier à la main."""
     video = {"url": url_video}
@@ -222,6 +222,12 @@ def creer_post(channel_id, texte, due_at, url_video, offset_ms, ia, service="tik
     if service == "instagram":
         # pas de `firstComment` : Buffer le réserve aux offres payantes
         meta = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": ia}}
+    elif service == "youtube":
+        # Buffer ne publie que des Shorts (vertical, 3 min au plus). Jamais « conçu pour les enfants » :
+        # notre style cubique risque d'y être classé, ce qui coupe la monétisation et les commentaires.
+        meta = {"youtube": {"type": "short", "title": (titre or texte)[:100], "privacy": "public",
+                            "madeForKids": False, "notifySubscribers": True, "embeddable": True,
+                            "license": "youtube", "categoryId": "1", "isAiGenerated": ia}}
     else:
         meta = {"tiktok": {"isAiGenerated": ia}}
     d = buffer("""mutation($input: CreatePostInput!) { createPost(input: $input) {
@@ -428,6 +434,12 @@ def synchroniser(ep, posts_par_id):
                 change = True
             elif suivre(post, a, ep.nom, reseau):
                 change = True
+    for a in autres.values():  # copie hébergée propre à une destination en file (épisode déjà publié sur TikTok)
+        m = a.get("media")
+        if m and not m.get("supprime") and a.get("statut") not in EN_ATTENTE and not DRY:
+            cloudinary_supprimer(m["public_id"])
+            m["supprime"] = True
+            change = True
     # la vidéo hébergée ne sert plus quand toutes les destinations sont terminées
     tout_fini = pub.get("statut") not in EN_ATTENTE and all(a.get("statut") not in EN_ATTENTE for a in autres.values())
     media = pub.get("media")
@@ -519,6 +531,16 @@ def traiter(chaine, conf, posts, etat_seul):
         programmer(chaine, conf, ep, creneau)
 
 
+def duree_video(ep):
+    """Durée de render.mp4 en secondes (`duree_s` du meta.json n'est pas toujours rempli)."""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                            str(ep.dossier / "render.mp4")], capture_output=True, text=True)
+        return float(r.stdout.strip())
+    except (OSError, ValueError):
+        return float(ep.meta.get("duree_s") or 0)
+
+
 def texte_pour(ep, service):
     """Légende d'une destination. Sans premier commentaire possible (offre gratuite de Buffer),
     Instagram reçoit les sources dans la légende."""
@@ -560,19 +582,99 @@ def programmer(chaine, conf, ep, creneau):
     log(f"{ep.nom} : PROGRAMMÉ le {creneau:%a %d/%m %H:%M} (post {post['id']})")
     autres = {}
     for dest in conf.get("aussi", []):
+        if dest.get("file"):  # destination en file : programmée par file_destination(), pas ici
+            continue
         nom = dest.get("nom", dest["service"])
+        # `heures` : la destination ne prend que ces créneaux (YouTube via Buffer : 1 Short par jour et par chaîne)
+        if dest.get("heures") and f"{creneau:%H:%M}" not in dest["heures"]:
+            continue
+        if dest["service"] == "youtube" and duree_video(ep) > 180:
+            log(f"{ep.nom} : trop longue pour un Short ({duree_video(ep):.0f} s), pas envoyée sur {nom}")
+            continue
         try:
             p = avec_compte(dest["compte"], creer_post, dest["buffer_channel"], texte_pour(ep, dest["service"]),
-                            creneau, url, offset, ia, dest["service"])
+                            creneau, url, offset, ia, dest["service"],
+                            titre=ep.meta.get("titre_youtube") or ep.meta.get("titre"))
             autres[nom] = {"compte": dest["compte"], "buffer_post": p["id"], "statut": "programmée"}
             log(f"{ep.nom} : aussi programmé sur {nom} (post {p['id']})")
         except Erreur as e:  # la vidéo TikTok part quand même
+            if "maximum number of posts" in str(e):  # limite quotidienne de YouTube : pas une panne
+                log(f"{ep.nom} : pas envoyée sur {nom}, limite d'un post par jour déjà atteinte")
+                continue
             autres[nom] = {"compte": dest["compte"], "statut": "erreur", "erreur": str(e)}
             log(f"{ep.nom} : ÉCHEC de programmation sur {nom} : {e}")
             notifier(f"Échec de programmation {nom}", f"{ep.nom} : {e}")
     if autres:
         ep.meta["publication"]["autres"] = autres
         ep.sauver()
+
+
+def file_destination(chaine, dest):
+    """Destination « en file » (`"file": true`, 21/12/2026) : YouTube via Buffer n'accepte qu'un Short par jour
+    et par chaîne. Elle reçoit donc, un par jour à `heure`, les épisodes déjà programmés ou publiés sur TikTok,
+    dans l'ordre des dossiers, anciens compris : les parties d'une série sortent dans l'ordre."""
+    nom = dest.get("nom", dest["service"])
+    maintenant = datetime.now(TZ)
+    eps = [e for e in episodes(chaine) if e.publication]
+    pris = set()
+    for e in eps:
+        a = (e.publication.get("autres") or {}).get(nom)
+        if a and a.get("prevue") and a.get("statut") in EN_ATTENTE + ("publiée",):
+            pris.add(datetime.fromisoformat(a["prevue"]).astimezone(TZ).date())
+    candidats = [e for e in eps if e.publication.get("statut") in EN_ATTENTE + ("publiée",)
+                 and nom not in (e.publication.get("autres") or {})]
+    h, m = map(int, dest.get("heure", "17:00").split(":"))
+    marge = timedelta(minutes=CONFIG["marge_minutes"])
+    for j in range(CONFIG["horizon_jours"]):
+        jour = (maintenant + timedelta(days=j)).date()
+        quand = datetime(jour.year, jour.month, jour.day, h, m, tzinfo=TZ)
+        if jour in pris or quand < maintenant + marge:
+            continue
+        ep = None
+        while candidats and ep is None:
+            c = candidats.pop(0)
+            raison = ("render.mp4 absent" if not (c.dossier / "render.mp4").exists()
+                      else "plus de 3 min, trop long pour un Short" if dest["service"] == "youtube" and duree_video(c) > 180
+                      else None)
+            if raison is None:
+                ep = c
+                continue
+            log(f"{c.nom} : pas envoyée sur {nom} ({raison})")
+            if not DRY:
+                c.publication.setdefault("autres", {})[nom] = {"statut": "ignorée", "raison": raison}
+                c.sauver()
+        if ep is None:
+            break
+        if DRY:
+            log(f"{ep.nom} : serait programmé sur {nom} le {quand:%a %d/%m %H:%M}")
+            continue
+        pub = ep.publication
+        media, propre = pub.get("media"), None
+        if media and not media.get("supprime"):
+            url = media["url"]
+        else:  # la copie de la publication TikTok est supprimée : on en héberge une pour cette destination
+            public_id = f"tiktok/{chaine}/{ep.dossier.name}-{dest['service']}"
+            url = cloudinary_envoyer(video_a_envoyer(ep.dossier / "render.mp4", CONFIG["taille_max_mo"]), public_id)
+            propre = {"public_id": public_id, "url": url}
+        couverture = (ep.meta.get("couverture") or {}).get("image_s")
+        try:
+            post = avec_compte(dest["compte"], creer_post, dest["buffer_channel"], texte_pour(ep, dest["service"]), quand,
+                               url, int(couverture * 1000) if couverture is not None else None, False, dest["service"],
+                               titre=ep.meta.get("titre_youtube") or ep.meta.get("titre"))
+        except Erreur as e:
+            if propre:
+                cloudinary_supprimer(propre["public_id"])
+            if "maximum number of posts" in str(e):  # jour déjà pris (post créé à la main dans Buffer)
+                log(f"{nom} : le {quand:%d/%m} est déjà pris dans Buffer, {ep.nom} attend le jour suivant")
+                candidats.insert(0, ep)
+                continue
+            raise
+        a = {"compte": dest["compte"], "buffer_post": post["id"], "prevue": quand.isoformat(), "statut": "programmée"}
+        if propre:
+            a["media"] = propre
+        pub.setdefault("autres", {})[nom] = a
+        ep.sauver()
+        log(f"{ep.nom} : PROGRAMMÉ sur {nom} le {quand:%a %d/%m %H:%M} (post {post['id']})")
 
 
 # --- main --------------------------------------------------------------------
@@ -636,6 +738,10 @@ def main():
         for nom, conf in groupe.items():
             try:
                 traiter(nom, conf, posts, args.etat)
+                if not args.etat:
+                    for dest in conf.get("aussi", []):
+                        if dest.get("file"):
+                            file_destination(nom, dest)
             except (Erreur, subprocess.CalledProcessError) as e:
                 erreurs += 1
                 log(f"{nom} : ÉCHEC : {e}")

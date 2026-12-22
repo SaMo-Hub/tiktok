@@ -21,6 +21,13 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-20T12:05:45.369Z",
-    "lien": null
+    "lien": null,
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-23T20:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/anime-cube/12-23 20h00 - 2026-12-22-cadeau-vide-p1.mp4"
+      }
+    }
   }
 }

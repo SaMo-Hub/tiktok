@@ -25,7 +25,7 @@ export const normale = (h: HTMLCanvasElement, force = 3) => {
 export type Jeu = {couleur: HTMLCanvasElement; relief: HTMLCanvasElement};
 const jeux = new Map<string, Jeu>();
 /** Dessine la couleur et la hauteur d'une matière en même temps (`c` = couleur, `h` = hauteur, 0 creux … 255 saillant). */
-const jeu = (cle: string, W: number, H: number, dessin: (c: G, h: G, r: () => number) => void, force = 3): Jeu => {
+export const jeu = (cle: string, W: number, H: number, dessin: (c: G, h: G, r: () => number) => void, force = 3): Jeu => {
 	let j = jeux.get(cle);
 	if (!j) {
 		const a = toileC(W, H), b = toileC(W, H), r = alea(hache(cle));
@@ -36,7 +36,7 @@ const jeu = (cle: string, W: number, H: number, dessin: (c: G, h: G, r: () => nu
 	return j;
 };
 /** Petits points clairs et sombres « pierre Roblox » (sur la couleur ET la hauteur). */
-const mouchete = (c: G, h: G | null, x: number, y: number, w: number, hh: number, n: number, r: () => number, force = 0.12, taille = 3) => {
+export const mouchete = (c: G, h: G | null, x: number, y: number, w: number, hh: number, n: number, r: () => number, force = 0.12, taille = 3) => {
 	for (let i = 0; i < n; i++) {
 		const s = 1 + r() * taille, px = x + r() * w, py = y + r() * hh, clair = r() < 0.5;
 		c.fillStyle = clair ? `rgba(255,255,255,${force * r()})` : `rgba(0,0,0,${force * 1.3 * r()})`; c.fillRect(px, py, s, s);

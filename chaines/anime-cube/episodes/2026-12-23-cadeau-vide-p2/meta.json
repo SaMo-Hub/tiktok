@@ -1,23 +1,33 @@
 {
   "titre": "Le cadeau vide — partie 2 : L'Homme de suie",
   "serie": "Le cadeau vide",
-  "source": "essais/style-roblox/out/t4/cv2/cadeau-vide-p2-v4.mp4",
+  "source": "essais/style-roblox/out/t4/cv2/cadeau-vide-p2-v5.mp4",
   "pret_a_publier": true,
-  "note": "Avancé le 20/12/2026 à la demande de Sacha : programmé dans Buffer le lun. 21/12 à 14 h (mode rappel), via la Régie. Le nom du dossier garde l'ancienne date.",
+  "note": "Avancé le 20/12/2026 à la demande de Sacha : programmé dans Buffer le lun. 21/12 à 14 h (mode rappel), via la Régie. Le nom du dossier garde l'ancienne date. v5 du 21/12/2026 : nouvelle intro (« Dans ce monde, à quinze ans, un cadeau de Noël te donne ton pouvoir… »), à valider par Sacha.",
   "publier_avant": "2026-12-25",
   "etiquette_ia": false,
   "couverture": {
     "image_s": 0.5
   },
   "texte_tiktok": "L'Homme de suie avait le même ruban que moi… Partie 2 🎁\nTu l'aurais suivi, toi ? 👇\n#anime #animation #roblox #noel #pouvoirs #histoire #fyp #pourtoi",
-  "statut": "programmée",
+  "statut": "publiée",
   "publication": {
-    "buffer_post": "6b272ceecdca2b4c2a4f3450",
+    "buffer_post": "6b28f5ac5a04c29f7db48d38",
     "prevue": "2026-12-21T14:00:00+01:00",
     "media": {
       "public_id": "tiktok/anime-cube/2026-12-23-cadeau-vide-p2",
-      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797729516/tiktok/anime-cube/2026-12-23-cadeau-vide-p2.mp4"
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797846442/tiktok/anime-cube/2026-12-23-cadeau-vide-p2.mp4",
+      "supprime": true
     },
-    "statut": "programmée"
+    "statut": "publiée",
+    "publiee_le": "2026-12-21T12:53:57.147Z",
+    "lien": null,
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-24T13:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/anime-cube/12-24 13h00 - 2026-12-23-cadeau-vide-p2.mp4"
+      }
+    }
   }
 }

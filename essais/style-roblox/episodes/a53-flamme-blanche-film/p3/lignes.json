@@ -1,0 +1,240 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, une lumière n'a jamais battu un élève de l'académie.",
+  "debut": 0.25,
+  "fin": 3.07
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ma mère n'avait plus d'ombre. Et le bout de ses doigts devenait transparent.",
+  "debut": 3.15,
+  "fin": 5.789
+ },
+ {
+  "ligne": 2,
+  "qui": "orbe",
+  "texte": "Sans ombre, on s'efface. Elle a jusqu'à la fin du tournoi.",
+  "debut": 5.869,
+  "fin": 9.255
+ },
+ {
+  "ligne": 3,
+  "qui": "orbe",
+  "texte": "Laisse-moi sortir devant tout le monde… et je lui rends la sienne.",
+  "debut": 9.335,
+  "fin": 12.675
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Mais si la directrice voit mon ombre, je finis au cachot. Et ma mère, seule.",
+  "debut": 12.755,
+  "fin": 16.264
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Alors j'allais gagner avec la lumière. Seulement la lumière.",
+  "debut": 16.344,
+  "fin": 18.753
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "L'arène. Vingt mille personnes. Et jamais une lumière n'y avait gagné un combat.",
+  "debut": 18.833,
+  "fin": 22.701
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Bastien. La terre. Deux fois ma taille.",
+  "debut": 22.781,
+  "fin": 24.84
+ },
+ {
+  "ligne": 8,
+  "qui": "come",
+  "texte": "Dix pièces qu'il ne tient pas trois secondes !",
+  "debut": 24.92,
+  "fin": 26.427
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Bastien a frappé le sol. L'arène s'est soulevée sous mes pieds.",
+  "debut": 26.507,
+  "fin": 28.941
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "J'ai coupé un rocher. Puis un autre. Il en lançait dix.",
+  "debut": 29.021,
+  "fin": 31.693
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Le dernier m'a écrasé contre le mur.",
+  "debut": 31.773,
+  "fin": 33.363
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Je ne pouvais pas l'approcher. Mais la lumière, ça chauffe.",
+  "debut": 33.443,
+  "fin": 35.953
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "J'ai pris tout le soleil de l'arène… et je l'ai serré dans un seul point.",
+  "debut": 36.033,
+  "fin": 38.863
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Sous ses pieds, le sable est devenu rouge. Puis blanc. Puis du verre.",
+  "debut": 38.943,
+  "fin": 42.075
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Bastien a frappé le sol. Rien. Le verre, ce n'est plus de la terre.",
+  "debut": 42.155,
+  "fin": 45.665
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Il a glissé. Un seul coup de lumière, et il a traversé la barrière.",
+  "debut": 45.745,
+  "fin": 48.648
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Personne n'a applaudi. Ils n'avaient jamais vu la lumière gagner.",
+  "debut": 48.728,
+  "fin": 51.551
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Puis Côme s'est levé. Et il a applaudi. Lentement.",
+  "debut": 51.631,
+  "fin": 54.347
+ },
+ {
+  "ligne": 19,
+  "qui": "come",
+  "texte": "Joli. Mais ton ombre… elle est en retard sur toi.",
+  "debut": 54.427,
+  "fin": 56.902
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "J'ai baissé les yeux. Mon ombre bougeait après moi. Comme si elle était vivante.",
+  "debut": 56.982,
+  "fin": 60.562
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Puis ce fut le tour de Côme. Contre Naïa. L'eau.",
+  "debut": 60.642,
+  "fin": 63.709
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Tout le monde sait que l'eau éteint le feu.",
+  "debut": 63.789,
+  "fin": 65.37
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Naïa l'a enfermé dans une colonne d'eau, haute comme une tour.",
+  "debut": 65.45,
+  "fin": 67.888
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Mais à l'intérieur… son feu brûlait encore. Bleu.",
+  "debut": 67.968,
+  "fin": 70.741
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "La colonne s'est mise à bouillir. Puis elle a explosé en vapeur.",
+  "debut": 70.821,
+  "fin": 73.723
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Naïa est tombée à genoux. Il ne l'a même pas regardée.",
+  "debut": 73.803,
+  "fin": 75.787
+ },
+ {
+  "ligne": 27,
+  "qui": "come",
+  "texte": "Ton tour viendra, paysan.",
+  "debut": 75.867,
+  "fin": 77.007
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Le soir, ma mère n'arrivait plus à tenir sa cuillère. Ses bras s'effaçaient jusqu'aux coudes.",
+  "debut": 77.087,
+  "fin": 81.05
+ },
+ {
+  "ligne": 29,
+  "qui": "mere",
+  "texte": "Ne t'inquiète pas pour moi. Gagne, c'est tout.",
+  "debut": 81.13,
+  "fin": 83.437
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "À minuit, ils ont affiché les combats du lendemain.",
+  "debut": 83.517,
+  "fin": 85.459
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Demi-finale. Contre Zéphine. La foudre. Une chance sur mille.",
+  "debut": 85.539,
+  "fin": 89.047
+ },
+ {
+  "ligne": 32,
+  "qui": "narr",
+  "texte": "Personne n'avait jamais tenu une seconde contre elle.",
+  "debut": 89.127,
+  "fin": 90.992
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Et sous mon lit, dans le noir… mon ombre riait.",
+  "debut": 91.072,
+  "fin": 93.364
+ }
+]

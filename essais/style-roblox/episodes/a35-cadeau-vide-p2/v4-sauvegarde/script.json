@@ -1,0 +1,138 @@
+{
+ "titre": "Le cadeau vide — partie 2 : L'Homme de suie",
+ "voix_commune": {
+  "narr": "sacha",
+  "gaspard": {
+   "voix": "come"
+  },
+  "suie": {
+   "voix": "ombre",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, personne n'a jamais eu de ruban blanc. Sauf moi… et l'homme qui volait tous les pouvoirs.",
+   0.5
+  ],
+  [
+   "suie",
+   "Il y a cent ans, j'ai ouvert la même boîte. Sous le même sapin.",
+   0
+  ],
+  [
+   "suie",
+   "Ils ont ri, eux aussi.",
+   0
+  ],
+  [
+   "suie",
+   "Alors j'ai cherché celui qui pose les cadeaux. Je l'ai trouvé, sous l'horloge.",
+   0
+  ],
+  [
+   "suie",
+   "Il m'a dit que ma boîte n'était pas vide. Je ne l'ai pas cru. Alors j'ai pris.",
+   0.4
+  ],
+  [
+   "narr",
+   "Il a ouvert son manteau. Dedans, des centaines de petites lumières. Et elles s'éteignaient, une à une.",
+   0
+  ],
+  [
+   "suie",
+   "Elles ne restent jamais. Il m'en faut toujours plus.",
+   0
+  ],
+  [
+   "suie",
+   "Viens avec moi. Ce soir, on prend toute la ville.",
+   0
+  ],
+  [
+   "narr",
+   "Pendant une seconde… j'ai repensé aux rires.",
+   0.4
+  ],
+  [
+   "narr",
+   "Puis Pia a crié. Un bonhomme de suie avait enfermé son étoile dans un bocal.",
+   0
+  ],
+  [
+   "suie",
+   "À minuit, tout ce que j'ai pris sera à moi. Pour toujours.",
+   0
+  ],
+  [
+   "narr",
+   "L'horloge de l'église disait onze heures.",
+   0.3
+  ],
+  [
+   "narr",
+   "J'ai arraché le bocal. Et j'ai couru.",
+   0
+  ],
+  [
+   "narr",
+   "Les bonshommes de suie couraient derrière moi. Eux, ils ne fondent pas.",
+   0
+  ],
+  [
+   "gaspard",
+   "Attends-moi ! J'ai plus de pouvoir, moi non plus !",
+   0
+  ],
+  [
+   "narr",
+   "Bienvenue au club.",
+   0.4
+  ],
+  [
+   "narr",
+   "Il avait dit : sous l'horloge. Le seul endroit où il ne voulait jamais revenir.",
+   0
+  ],
+  [
+   "narr",
+   "Sous le cadran, il y avait une porte. Je ne l'avais jamais vue. Elle s'est ouverte toute seule.",
+   0
+  ],
+  [
+   "narr",
+   "Dedans : des milliers de boîtes. Toutes vides. Avec des rubans de toutes les couleurs.",
+   0
+  ],
+  [
+   "narr",
+   "Et sur l'établi, une lettre. Avec mon nom.",
+   0.3
+  ],
+  [
+   "narr",
+   "« Sam. Celui qui posait les cadeaux est parti cette année. Il n'y a plus personne. »",
+   0
+  ],
+  [
+   "narr",
+   "« Ta boîte n'est pas vide. C'est toi qui les remplis. »",
+   0.5
+  ],
+  [
+   "narr",
+   "Minuit moins dix. Sous la porte, la suie a commencé à passer.",
+   0.3
+  ],
+  [
+   "suie",
+   "Tu as trouvé sa lettre, toi aussi ?",
+   0
+  ]
+ ]
+}

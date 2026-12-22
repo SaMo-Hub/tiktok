@@ -12,7 +12,7 @@
 - [Compte neuf à réchauffer](compte-neuf-rechauffer.md) — comptes neufs : likes non enregistrés pendant ~48 h, pause de publication puis reprise le 29-30/10/2026
 - [Rétention Flagrant Délire](flagrant-retention.md) — plafond ~300 vues : vidéos raccourcies à 62-70 s, accroche immédiate, Trump un titre sur deux (29/10/2026)
 - [Flagrant Délire arrêtée](flagrant-delire-arretee.md) — 01/11/2026 : chaîne stoppée, @flagrantdelire publie Ça se construit (Instagram retiré le 03/11/2026)
-- [Skill narration virale](skill-narration-virale.md) — skill global d'écriture, relecture et diagnostic des vidéos courtes, imposé à la production du matin (02/11/2026)
+- [Skill analyse-chaines](skill-analyse-chaines.md) — 21/12/2026 : narration-virale supprimé ; analyse des chaînes et des vidéos (âge égal, Studio par Chrome, veille), réponse courte
 - [Comptes et e-mails](comptes-emails.md) — e-mail de chaque compte TikTok/Instagram/outil (etsitoitiktok@, foumaisvrai1@…)
 - [Style low-poly pixel](style-lowpoly-pixel.md) — perso étalon cat.explains.it modélisé dans Blender par script (+ version dérivée à publier) ; VRoid et pièces rigides rejetés
 - [Catalogue musical commun](catalogue-musical-commun.md) — une seule bibliothèque Tiktok/musique/ pour toutes les chaînes, libre de droits, choix par vidéo
@@ -70,8 +70,11 @@
 - [Bibliothèque commune](bibliotheque-commune.md) — 17/12/2026 : briques génériques partagées par moteur (bibliotheque/), héros et lieux signature propres à chaque compte ; migration du kit t4 à faire
 - [Effets et compositions](effets-et-compositions.md) — 17/12/2026 : effets au niveau Black Orb, plans lisibles sans le son, voix moins rapide, histoire expliquée
 - [Tableau de bord Régie](tableau-de-bord-voulu.md) — 18/12/2026 : Régie construite (outils/tableau-de-bord/, launchd :4747), reste Tailscale/iPhone ; prod 3 h-8 h et 2ᵉ PC pas faits
-- [Chaîne histoire (Historically)](chaine-histoire-historically.md) — 19/12/2026 : style Historically en SVG/Remotion, essais/style-histoire/ ; personnages validés avec Sacha avant décors
+- [Chaîne histoire (Historically)](chaine-histoire-historically.md) — style Historically en SVG, essais/style-histoire/ ; 22/12 : visage type = toute la chaîne (58 visages), jamais un seul court ; J1 visages en cours
 - [Papi pas partout](papi-pas-partout.md) — 20/12/2026 : papi seulement quand il sert l'histoire, pas par réflexe dans chaque script
 - [Chaîne Costard blanc (façon Toromation)](chaine-duo-toromation.md) — 20/12/2026 : chaines/costard-blanc/, persos style Toro sur Perso4 validés, 1re vidéo « J'ai fait semblant d'être pauvre… »
 - [Idées depuis les enregistrés](idees-depuis-enregistres.md) — 20/12/2026 : chaque vidéo enregistrée (anglais d'abord) → script français à notre sauce, rangé sur une chaîne, à automatiser ; modèle Miko
 - [Persos : même corps t4](persos-meme-corps-t4.md) — 20/12/2026 : nouveau style = corps Perso4 habituel, seules les textures changent ; jamais de corps Blender
+- [Style Moussa sur Anime Cube](style-moussa-anime-cube.md) — 21/12/2026 : rythme, musique Sethron montée, flou du fond, cris gros (Anime Cube) ; caméra Moussa partout
+- [YouTube Shorts](youtube-shorts.md) — 21/12/2026 : 2 chaînes YouTube via Buffer (1 Short/jour max), stock écoulé à 4/jour dont 3 à la main
+- [Script seulement](script-seulement.md) — 22/12/2026 : « fais le script » = script seul, jamais de fabrication sans demande claire

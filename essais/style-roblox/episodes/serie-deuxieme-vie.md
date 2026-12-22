@@ -136,6 +136,8 @@ Légende : « Qui est derrière Aurel sur le dessin ? 👀 » ; commentaires vis
 d'un jour qu'elle n'a pas vécu ? qu'a fait Kael dans les autres vies ?
 
 ## Épisode 3 — La nuit des cendres (a30)
+> **v4 du 21/12/2026 (retour de Sacha : l'intro ne disait pas qu'il revit sa vie)** : le texte fait foi dans `a30-nuit-des-cendres/script.json` (lignes 0, 1 et 3 réécrites : « Dans ce monde, on ne vit qu'une fois. Moi, j'en suis à ma deuxième vie… »). Le brouillon ci-dessous n'est plus à jour.
+
 0 narr — Dans ce monde, la Bête des cendres se réveille tous les cent ans. Cette fois, elle était en avance. À cause de moi.
 1 narr — J'avais changé trop de choses. Varen aux mines. L'épée prise au fermier. Et le futur avait bougé.
 2 narr — Les cloches ont sonné à minuit. Le ciel du nord brûlait.

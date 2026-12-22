@@ -1,0 +1,162 @@
+{
+ "titre": "La flamme blanche — partie 3 : Le tournoi",
+ "voix_commune": {
+  "narr": "sacha",
+  "come": {
+   "voix": "come"
+  },
+  "orbe": {
+   "voix": "ombre",
+   "niveau_db": 0
+  },
+  "mere": {
+   "voix": "mere",
+   "niveau_db": 0
+  },
+  "directrice": {
+   "voix": "directrice",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, une lumière n'a jamais battu un élève de l'académie."
+  ],
+  [
+   "narr",
+   "Ma mère n'avait plus d'ombre. Et le bout de ses doigts devenait transparent."
+  ],
+  [
+   "orbe",
+   "Sans ombre, on s'efface. Elle a jusqu'à la fin du tournoi."
+  ],
+  [
+   "orbe",
+   "Laisse-moi sortir devant tout le monde… et je lui rends la sienne."
+  ],
+  [
+   "narr",
+   "Mais si la directrice voit mon ombre, je finis au cachot. Et ma mère, seule."
+  ],
+  [
+   "narr",
+   "Alors j'allais gagner avec la lumière. Seulement la lumière."
+  ],
+  [
+   "narr",
+   "L'arène. Vingt mille personnes. Et jamais une lumière n'y avait gagné un combat."
+  ],
+  [
+   "narr",
+   "Bastien. La terre. Deux fois ma taille."
+  ],
+  [
+   "come",
+   "Dix pièces qu'il ne tient pas trois secondes !"
+  ],
+  [
+   "narr",
+   "Bastien a frappé le sol. L'arène s'est soulevée sous mes pieds."
+  ],
+  [
+   "narr",
+   "J'ai coupé un rocher. Puis un autre. Il en lançait dix."
+  ],
+  [
+   "narr",
+   "Le dernier m'a écrasé contre le mur."
+  ],
+  [
+   "narr",
+   "Je ne pouvais pas l'approcher. Mais la lumière, ça chauffe."
+  ],
+  [
+   "narr",
+   "J'ai pris tout le soleil de l'arène… et je l'ai serré dans un seul point."
+  ],
+  [
+   "narr",
+   "Sous ses pieds, le sable est devenu rouge. Puis blanc. Puis du verre."
+  ],
+  [
+   "narr",
+   "Bastien a frappé le sol. Rien. Le verre, ce n'est plus de la terre."
+  ],
+  [
+   "narr",
+   "Il a glissé. Un seul coup de lumière, et il a traversé la barrière."
+  ],
+  [
+   "narr",
+   "Personne n'a applaudi. Ils n'avaient jamais vu la lumière gagner."
+  ],
+  [
+   "narr",
+   "Puis Côme s'est levé. Et il a applaudi. Lentement."
+  ],
+  [
+   "come",
+   "Joli. Mais ton ombre… elle est en retard sur toi."
+  ],
+  [
+   "narr",
+   "J'ai baissé les yeux. Mon ombre bougeait après moi. Comme si elle était vivante."
+  ],
+  [
+   "narr",
+   "Puis ce fut le tour de Côme. Contre Naïa. L'eau."
+  ],
+  [
+   "narr",
+   "Tout le monde sait que l'eau éteint le feu."
+  ],
+  [
+   "narr",
+   "Naïa l'a enfermé dans une colonne d'eau, haute comme une tour."
+  ],
+  [
+   "narr",
+   "Mais à l'intérieur… son feu brûlait encore. Bleu."
+  ],
+  [
+   "narr",
+   "La colonne s'est mise à bouillir. Puis elle a explosé en vapeur."
+  ],
+  [
+   "narr",
+   "Naïa est tombée à genoux. Il ne l'a même pas regardée."
+  ],
+  [
+   "come",
+   "Ton tour viendra, paysan."
+  ],
+  [
+   "narr",
+   "Le soir, ma mère n'arrivait plus à tenir sa cuillère. Ses bras s'effaçaient jusqu'aux coudes."
+  ],
+  [
+   "mere",
+   "Ne t'inquiète pas pour moi. Gagne, c'est tout."
+  ],
+  [
+   "narr",
+   "À minuit, ils ont affiché les combats du lendemain."
+  ],
+  [
+   "narr",
+   "Demi-finale. Contre Zéphine. La foudre. Une chance sur mille."
+  ],
+  [
+   "narr",
+   "Personne n'avait jamais tenu une seconde contre elle."
+  ],
+  [
+   "narr",
+   "Et sous mon lit, dans le noir… mon ombre riait."
+  ]
+ ]
+}

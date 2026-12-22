@@ -1,0 +1,189 @@
+{
+ "titre": "Le Roi Démon — partie 1",
+ "voix_commune": {
+  "narr": "sacha",
+  "tenzo": {
+   "voix": "ombre",
+   "niveau_db": 0
+  },
+  "aiko": {
+   "voix": "nina",
+   "niveau_db": 0
+  },
+  "come": {
+   "voix": "come"
+  }
+ },
+ "prononcer": {
+  "Aiko": "Aïko"
+ },
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, tous les cinq cents ans, le Roi Démon renaît.",
+   0.6
+  ],
+  [
+   "narr",
+   "Et un héros naît pour le tuer.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le dernier Roi Démon a brûlé la moitié du monde.",
+   1.7
+  ],
+  [
+   "narr",
+   "Moi, c'est Haru. Je suis le Roi Démon.",
+   0.5
+  ],
+  [
+   "narr",
+   "Je suis aussi en sixième.",
+   0.9
+  ],
+  [
+   "narr",
+   "Si quelqu'un l'apprend, tout le royaume viendra me chercher.",
+   0.7
+  ],
+  [
+   "narr",
+   "Alors je garde mon pouvoir à un pour cent.",
+   0.3
+  ],
+  [
+   "narr",
+   "Un pour cent, c'est déjà un problème.",
+   0.6
+  ],
+  [
+   "narr",
+   "J'ai éternué en cours de maths.",
+   0.7
+  ],
+  [
+   "narr",
+   "La montagne derrière l'école a perdu son sommet.",
+   0.7
+  ],
+  [
+   "narr",
+   "Tous les chiens de la ville s'inclinent quand je passe.",
+   0.6
+  ],
+  [
+   "narr",
+   "Alors en cours d'épée, je perds exprès. Tous les matchs.",
+   0.6
+  ],
+  [
+   "come",
+   "Son aura, c'est moins mille.",
+   0.6
+  ],
+  [
+   "narr",
+   "Mon prof a écrit sur mon bulletin : « Aucun pouvoir. Aucun avenir. »",
+   0.8
+  ],
+  [
+   "narr",
+   "Seule Aiko s'assoit avec moi à la cantine.",
+   0.5
+  ],
+  [
+   "narr",
+   "Elle me donne toujours la moitié de sa boule de riz.",
+   0.6
+  ],
+  [
+   "narr",
+   "Son père était paladin. Il est mort en combattant les démons.",
+   0.6
+  ],
+  [
+   "narr",
+   "Aiko dit qu'un jour, elle fera payer les démons.",
+   0.6
+  ],
+  [
+   "narr",
+   "Elle dit que les démons ont les yeux rouges. Alors je porte des lunettes de soleil sur toutes les photos de classe.",
+   0.6
+  ],
+  [
+   "narr",
+   "Elle ne doit jamais savoir ce que je suis.",
+   1.8
+  ],
+  [
+   "narr",
+   "Puis le Grand Prêtre Tenzo est venu à l'école, avec l'épée sacrée.",
+   0.6
+  ],
+  [
+   "narr",
+   "C'est lui qui a mis fin à la guerre des démons. Toute la ville l'adore.",
+   0.5
+  ],
+  [
+   "tenzo",
+   "Le Roi Démon est dans cette école.",
+   0.6
+  ],
+  [
+   "tenzo",
+   "Quand on le trouvera, on le brûlera. Lui, et tous ceux qui l'ont caché.",
+   1.6
+  ],
+  [
+   "narr",
+   "L'épée sacrée choisit le héros. Puis elle trouve le Roi Démon.",
+   0.7
+  ],
+  [
+   "narr",
+   "Tous les élèves ont fait la queue pour la toucher.",
+   0.7
+  ],
+  [
+   "narr",
+   "Elle est restée éteinte pour tout le monde.",
+   1.5
+  ],
+  [
+   "narr",
+   "Puis Aiko l'a touchée.",
+   0.6
+  ],
+  [
+   "narr",
+   "Elle s'est allumée comme le soleil.",
+   1.7
+  ],
+  [
+   "narr",
+   "Puis l'épée a tourné dans sa main, toute seule…",
+   0.6
+  ],
+  [
+   "narr",
+   "et elle s'est pointée sur moi.",
+   2.3
+  ],
+  [
+   "narr",
+   "Mon pouvoir a sauté à dix pour cent.",
+   1.0
+  ],
+  [
+   "aiko",
+   "Haru… pourquoi elle te montre, toi ?!",
+   0.0
+  ]
+ ]
+}

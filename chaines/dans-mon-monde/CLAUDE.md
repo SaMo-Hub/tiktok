@@ -126,7 +126,7 @@ de paille, fruit à spirales, manteau « Justice »…) pour que le spectateur l
   jours plus tard. Preuves : `docs/veille/2026-12-01-francais-vs-nous.md`.
 - Dès qu'il n'y a plus de séries écrites : lire les **favoris TikTok récents** de Sacha (compte `@flagrantdelire`, onglet
   Favoris, dans Chrome) et sa **collection Instagram « Ai Creative »**, et en tirer de nouvelles séries (on ne reprend que la règle de départ, jamais l'intrigue).
-- À chaque fois, analyser nos vidéos (`stats_tiktok.py` du skill `narration-virale`) : ce qui a marché ou pas, comparé aux
+- À chaque fois, analyser nos vidéos (skill `analyse-chaines`) : ce qui a marché ou pas, comparé aux
   **vidéos françaises** de ces enregistrés (pourquoi elles marchent et pas nous). Outils : `docs/veille/outils/fetch_videos.py`
   (stats publiques), `analyse_videos.py` (transcription, coupes, planches).
 

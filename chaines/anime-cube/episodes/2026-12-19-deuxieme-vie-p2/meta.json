@@ -22,7 +22,22 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-19T06:31:56.449Z",
-    "lien": "https://tiktok.com/@foumaisvrai1/video/7720898600091372833"
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7720898600091372833",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b29279bfef3598bb3e8540c",
+        "prevue": "2026-12-22T17:00:00+01:00",
+        "statut": "publiée",
+        "media": {
+          "public_id": "tiktok/anime-cube/2026-12-19-deuxieme-vie-p2-youtube",
+          "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797859220/tiktok/anime-cube/2026-12-19-deuxieme-vie-p2-youtube.mp4",
+          "supprime": true
+        },
+        "publiee_le": "2026-12-22T16:03:44.181Z",
+        "lien": "https://www.youtube.com/shorts/7e4bJYfoBfk"
+      }
+    }
   },
   "statut": "publiée"
 }

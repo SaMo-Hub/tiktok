@@ -22,7 +22,7 @@ const hex = (h: number, s: number, l: number) => {
 };
 type Calque = {f?: string; [k: string]: unknown};
 /** Recolore les calques de l'iris (disque, fond, facettes, bord, reflets colorés) : teinte imposée, saturation × `sat`. */
-const recolorer = (Y: Record<string, unknown>, teinte: number, sat: number) => {
+export const recolorer = (Y: Record<string, unknown>, teinte: number, sat: number) => {
 	for (const k of ["disque", "fondIris", "facettes", "bordIris", "reflets", "pupille"]) {
 		const v = Y[k]; if (!v) continue;
 		for (const c of (Array.isArray(v) ? v : [v]) as Calque[]) if (typeof c.f === "string" && c.f.startsWith("#") && c.f.length === 7) {

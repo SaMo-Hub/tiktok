@@ -1,0 +1,225 @@
+{
+ "titre": "La fille qui arrête la pluie",
+ "serie": "Dans cette ville… (ville-absurde), épisode unique",
+ "voix_commune": {
+  "narr": "sacha",
+  "sora": {
+   "voix": "nina",
+   "niveau_db": 0,
+   "par_ligne": true
+  },
+  "nao": {
+   "voix": "come",
+   "niveau_db": 0,
+   "par_ligne": true
+  }
+ },
+ "affichage": {
+  "douze euros": "12 €",
+  "cinq euros": "5 €"
+ },
+ "vitesse_commune": 1.05,
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, comme dans toutes les villes du monde, il y a une fille capable d'arrêter la pluie.",
+   0.45
+  ],
+  [
+   "narr",
+   "Mais elles ont toutes disparu. Toutes, sauf une. Et tu es amoureux d'elle.",
+   0.6
+  ],
+  [
+   "narr",
+   "Il y a trois mois, tu as fugué jusqu'ici avec douze euros et un sac plein de vêtements mouillés.",
+   0.35
+  ],
+  [
+   "narr",
+   "Dans une laverie, une fille qui s'appelle Sora t'a proposé de les sécher. Gratuitement.",
+   0.35
+  ],
+  [
+   "narr",
+   "Sur le toit, elle a étendu tes habits à côté d'un petit portail rouge.",
+   0.3
+  ],
+  [
+   "narr",
+   "Dans la flaque en dessous, on voyait un ciel bleu. Mais quand tu levais la tête, il pleuvait à verse.",
+   0.4
+  ],
+  [
+   "narr",
+   "Alors Sora a joint les mains… et un rayon de soleil est tombé pile sur ton caleçon.",
+   0.5
+  ],
+  [
+   "narr",
+   "Son petit frère, Nao, n'avait qu'une question.",
+   0.2
+  ],
+  [
+   "nao",
+   "Sora, on a deux mois de loyer en retard, et toi tu fais ça gratuitement ?",
+   0.45
+  ],
+  [
+   "narr",
+   "Le soir même, en échange d'une place sur leur canapé, tu leur as fait un site internet.",
+   0.25
+  ],
+  [
+   "narr",
+   "« Pour cinq euros, on fait le soleil où vous voulez. »",
+   0.5
+  ],
+  [
+   "narr",
+   "Dans le train du retour, après votre premier client, Sora s'endort sur ton épaule, sa main dans la tienne.",
+   0.3
+  ],
+  [
+   "narr",
+   "Ses doigts sont gelés. Mais tu restes onze arrêts de plus, juste pour ne pas la lâcher.",
+   0.45
+  ],
+  [
+   "sora",
+   "Tu sais qu'on a raté notre arrêt, hein ?",
+   0.3,
+   {
+    "emotion": "chuchote"
+   }
+  ],
+  [
+   "narr",
+   "Tu dors depuis combien de temps ?",
+   0.35
+  ],
+  [
+   "sora",
+   "Je ne me suis jamais endormie.",
+   0.6,
+   {
+    "emotion": "chuchote"
+   }
+  ],
+  [
+   "narr",
+   "Tout l'été, vous prenez le chemin le plus long. Vous dégagez le ciel pour des mariages, des kermesses, et le jour de lessive d'une mamie.",
+   0.6
+  ],
+  [
+   "narr",
+   "Puis un soir, dans le train, tu prends la main de Sora. Et tes doigts passent à travers.",
+   0.5
+  ],
+  [
+   "sora",
+   "Chaque fois que je prie, un peu plus de moi se change en eau. Je ne sais pas quoi faire, Malo.",
+   0.5,
+   {
+    "emotion": "triste"
+   }
+  ],
+  [
+   "narr",
+   "Avant l'arrêt suivant, tu as supprimé le site. Et tu lui as fait promettre de ne plus jamais prier.",
+   0.45
+  ],
+  [
+   "narr",
+   "Mais sans les prières de Sora, il pleut deux semaines sans s'arrêter. Le fleuve déborde.",
+   0.35
+  ],
+  [
+   "narr",
+   "Par la fenêtre, vous regardez un papa descendre sa petite fille dans un bateau de secours.",
+   0.45
+  ],
+  [
+   "sora",
+   "Malo, tu sais ce qui s'est passé, le jour où chacune de ces filles a disparu ?",
+   0.3,
+   {
+    "emotion": "triste"
+   }
+  ],
+  [
+   "narr",
+   "Quoi ?",
+   0.3
+  ],
+  [
+   "sora",
+   "Leur ville a retrouvé le soleil. La pluie ne s'arrêtera pas tant que je ne disparaîtrai pas moi aussi.",
+   0.45,
+   {
+    "emotion": "triste"
+   }
+  ],
+  [
+   "narr",
+   "Je ne te laisserai pas faire.",
+   0.35
+  ],
+  [
+   "narr",
+   "Tu t'assois à côté d'elle, tu tiens ce qui reste de sa main pour qu'elle ne puisse pas prier, et tu essaies de rester éveillé.",
+   1.0
+  ],
+  [
+   "narr",
+   "Le lendemain matin, tu te réveilles au son des applaudissements. Le soleil remplit la pièce. Et ta main vide dégouline d'eau.",
+   0.5
+  ],
+  [
+   "nao",
+   "Malo ! Je l'ai trouvée !",
+   0.35
+  ],
+  [
+   "narr",
+   "Il est à genoux à côté de la même flaque, sous le petit portail rouge.",
+   0.3
+  ],
+  [
+   "narr",
+   "Là où devrait être ton reflet, il y a Sora. Seule, dans un champ d'herbe.",
+   0.45
+  ],
+  [
+   "narr",
+   "Tu plonges la tête la première dans deux centimètres d'eau. Et quand tu remontes respirer, tu es à des kilomètres au-dessus des nuages.",
+   0.7
+  ],
+  [
+   "sora",
+   "Pourquoi tu es là ?",
+   0.35,
+   {
+    "emotion": "inquiete"
+   }
+  ],
+  [
+   "narr",
+   "Je viens te ramener.",
+   0.4
+  ],
+  [
+   "sora",
+   "Malo, si je reviens, il ne s'arrêtera plus jamais de pleuvoir.",
+   0.5,
+   {
+    "emotion": "triste"
+   }
+  ],
+  [
+   "narr",
+   "Je te veux plus que n'importe quel ciel bleu.",
+   0.0
+  ]
+ ]
+}

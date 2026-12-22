@@ -1,0 +1,177 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, chacun a un minuteur au poignet qui affiche le temps qu'il lui reste. Ma petite sœur Lila n'avait plus que deux jours. Et moi, je l'avais fait pleurer toute la nuit.",
+  "debut": 0.25,
+  "fin": 6.644
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "C'est là que j'ai compris. Ça n'a jamais été moi. C'était son cœur.",
+  "debut": 7.324,
+  "fin": 10.462
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Chaque fois qu'elle ressentait quelque chose de fort, il s'emballait. Joyeux ou triste. Elle allait perdre ce temps de toute façon. Et moi, je venais de lui en gâcher une journée entière.",
+  "debut": 10.892,
+  "fin": 17.887
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Alors, le deuxième jour, je lui ai offert la plus belle journée de sa vie.",
+  "debut": 18.567,
+  "fin": 21.487
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Des pancakes animaux au petit-déjeuner. Une cabane en couvertures dans le salon. Je l'ai laissée me vernir les ongles. On a mangé de la glace au dîner. On s'est allongés dans le jardin pour compter les étoiles.",
+  "debut": 21.917,
+  "fin": 30.296
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Son minuteur a baissé toute la journée. Mais elle n'a jamais arrêté de rire.",
+  "debut": 30.726,
+  "fin": 33.793
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Ce soir-là, elle m'a fait promettre, petit doigt contre petit doigt, qu'on referait tout ça. Puis elle s'est endormie sur moi, en comptant encore les étoiles.",
+  "debut": 34.223,
+  "fin": 40.348
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Le troisième jour, elle ne s'est pas bien réveillée. Maman l'a portée jusqu'à la voiture, et ils ont foncé à l'hôpital.",
+  "debut": 41.128,
+  "fin": 45.977
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "J'y suis allé à travers l'orage, en courant. Par les routes, par les jardins.",
+  "debut": 46.407,
+  "fin": 49.361
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Elle avait l'air si petite dans ce lit. Elle a ouvert les yeux, elle m'a vu, et elle a souri.",
+  "debut": 49.791,
+  "fin": 53.385
+ },
+ {
+  "ligne": 10,
+  "qui": "lila",
+  "texte": "T'es venu.",
+  "debut": 53.815,
+  "fin": 54.275
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Je lui ai pris la main. Et j'ai repensé à ce que disait grand-père.",
+  "debut": 54.955,
+  "fin": 57.762
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "J'ai regardé mon minuteur. Soixante-huit ans. Puis le sien. Quarante-neuf minutes.",
+  "debut": 58.192,
+  "fin": 61.508
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Je n'ai rien dit à personne. J'ai juste tenu bon. Et je lui ai tout donné.",
+  "debut": 62.488,
+  "fin": 65.224
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Je l'ai senti partir de moi, tout chaud, comme du soleil qui coule de ma main dans la sienne.",
+  "debut": 65.904,
+  "fin": 69.384
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Son minuteur s'est mis à monter. Des jours. Des années. Soixante-dix ans.",
+  "debut": 69.814,
+  "fin": 73.304
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Le mien est tombé à quelques minutes.",
+  "debut": 73.734,
+  "fin": 74.897
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Je l'ai embrassée sur le front, et je suis sorti avant que quelqu'un voie mon poignet.",
+  "debut": 75.677,
+  "fin": 78.956
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Je suis monté sur le toit. L'orage était fini. Le ciel devenait orange.",
+  "debut": 79.386,
+  "fin": 82.722
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Quelque part en dessous, j'ai entendu maman crier. Pas le cri triste. Le cri heureux.",
+  "debut": 83.152,
+  "fin": 86.861
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Je me suis assis contre le mur et j'ai regardé le soleil se lever. Je n'avais jamais vu un lever de soleil.",
+  "debut": 87.291,
+  "fin": 91.469
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Mon cœur battait à toute vitesse. Et pour la première fois, je m'en fichais.",
+  "debut": 92.149,
+  "fin": 95.55
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "J'ai pensé à Lila. Qui fera du vélo, qui apprendra à conduire, qui se mariera, qui sera vieille et rira tellement fort qu'elle n'arrivera plus à respirer. Elle aura tout ça.",
+  "debut": 95.98,
+  "fin": 103.399
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Mon minuteur est arrivé à une minute. J'ai fermé les yeux.",
+  "debut": 103.829,
+  "fin": 106.109
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Dans cette ville, ton minuteur va plus vite quand ton cœur s'emballe. Alors Lila, fais-le battre à chaque seconde. Parce que ce sont les miennes, et que je te les ai toutes données.",
+  "debut": 107.389,
+  "fin": 113.953
+ }
+]

@@ -1,0 +1,160 @@
+{
+ "n1": {
+  "voix": "sacha",
+  "texte": "Moi, c'est Naël. Et le mien me tourne le dos.",
+  "fichier": "d7cc4d9e59c1b748.mp3",
+  "mots": [
+   {
+    "text": "Moi",
+    "start": 0.081,
+    "end": 0.202
+   },
+   {
+    "text": "c'est",
+    "start": 0.303,
+    "end": 0.444
+   },
+   {
+    "text": "Naël",
+    "start": 0.444,
+    "end": 0.726
+   },
+   {
+    "text": "Et",
+    "start": 1.009,
+    "end": 1.07
+   },
+   {
+    "text": "le",
+    "start": 1.11,
+    "end": 1.17
+   },
+   {
+    "text": "mien",
+    "start": 1.231,
+    "end": 1.433
+   },
+   {
+    "text": "me",
+    "start": 1.493,
+    "end": 1.574
+   },
+   {
+    "text": "tourne",
+    "start": 1.695,
+    "end": 1.957
+   },
+   {
+    "text": "le",
+    "start": 1.998,
+    "end": 2.058
+   },
+   {
+    "text": "dos",
+    "start": 2.099,
+    "end": 2.24
+   }
+  ]
+ },
+ "n2": {
+  "voix": "sacha",
+  "texte": "Si je tourne, il tourne.",
+  "fichier": "bfb473c0d1df27c5.mp3",
+  "mots": [
+   {
+    "text": "Si",
+    "start": 0.081,
+    "end": 0.143
+   },
+   {
+    "text": "je",
+    "start": 0.204,
+    "end": 0.244
+   },
+   {
+    "text": "tourne",
+    "start": 0.285,
+    "end": 0.55
+   },
+   {
+    "text": "il",
+    "start": 0.713,
+    "end": 0.794
+   },
+   {
+    "text": "tourne",
+    "start": 0.855,
+    "end": 1.1
+   }
+  ]
+ },
+ "n3": {
+  "voix": "sacha",
+  "texte": "Et puis le Dresseur est arrivé.",
+  "fichier": "d8726cceba8700df.mp3",
+  "mots": [
+   {
+    "text": "Et",
+    "start": 0.061,
+    "end": 0.102
+   },
+   {
+    "text": "puis",
+    "start": 0.122,
+    "end": 0.244
+   },
+   {
+    "text": "le",
+    "start": 0.264,
+    "end": 0.305
+   },
+   {
+    "text": "Dresseur",
+    "start": 0.366,
+    "end": 0.692
+   },
+   {
+    "text": "est",
+    "start": 0.732,
+    "end": 0.834
+   },
+   {
+    "text": "arrivé",
+    "start": 0.854,
+    "end": 1.098
+   }
+  ]
+ },
+ "d1": {
+  "voix": "ombre",
+  "texte": "Un. Deux. Trois. À moi.",
+  "fichier": "513641538221a00c.mp3",
+  "mots": [
+   {
+    "text": "Un",
+    "start": 0.101,
+    "end": 0.201
+   },
+   {
+    "text": "Deux",
+    "start": 0.764,
+    "end": 0.945
+   },
+   {
+    "text": "Trois",
+    "start": 1.387,
+    "end": 1.689
+   },
+   {
+    "text": "À",
+    "start": 2.272,
+    "end": 2.292
+   },
+   {
+    "text": "moi",
+    "start": 2.392,
+    "end": 2.513
+   }
+  ]
+ }
+}

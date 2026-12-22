@@ -1,0 +1,42 @@
+{
+ "pieces": [
+  {
+   "t": 0.0,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 0.0,
+   "a": 12.97,
+   "role": "sethron intro (règle), s'arrête sur « Moi, c'est Eli »"
+  },
+  {
+   "t": 12.97,
+   "morceau": "7-weeks-3-days-slowed.mp3",
+   "de": 0.0,
+   "a": 64.178,
+   "role": "7 weeks (Eli, Nao, entraînement, carnet)"
+  },
+  {
+   "t": 76.258,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 76.258,
+   "a": 111.9,
+   "role": "sethron : le Cercle, calme, dernier drop, combat"
+  },
+  {
+   "t": 110.1,
+   "morceau": "7-weeks-3-days-slowed.mp3",
+   "de": 63.278,
+   "a": 90.89,
+   "role": "7 weeks (résolution)"
+  },
+  {
+   "t": 135.912,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 135.912,
+   "a": 141.14,
+   "role": "sethron fin"
+  }
+ ],
+ "duree": 141.0,
+ "sous_voix_lu": 12.0,
+ "remontee_db": 8.0
+}

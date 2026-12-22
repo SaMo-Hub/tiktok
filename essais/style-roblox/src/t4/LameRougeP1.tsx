@@ -139,57 +139,71 @@ const forgeronA = (t: number, o: Partial<PjP> = {}): PjP => ({nom: "Fo", tn: for
 const sourcilsT = (t: number, piste: [number, string][]) => exprA(piste as never, t);
 
 // ---------------------------------------------------------------- plans
-const T_EXPIRE = M(5, "Et") - 0.05;
+type V5 = {brasD: [number, number, number, number, number]; angle: number; roule: number; tourne: number};
+/** 5b : prise à deux mains (la gauche calculée par priseDeuxMains), lame de profil qui part vers la droite en légère montée, garde visible */
+const P5B: V5 = {brasD: [8, -16, 80, 0, 0], angle: 8, roule: 270, tourne: 90};
 const SOIR: Ecl = fp({...ECL_LR.courSoir, etal: {expo: 1.6, sat: 0.1}} as Ecl, 2.3);
 const PLANS_RAW: PlanLR[] = [
 	// ======================================== accroche : la lame rouge dans le noir
-	{n: "0a", t: 0, lieu: "lrChambre", vue: {de: [2.4, 4.4, 3.5], vers: [-0.9, 3.2, -1.2], a: [1.8, 4.2, 3.0], aVers: [-0.9, 3.2, -1.2], fov: 58, flou: 2}, sujet: [-0.6, 3.7, -1.0], rayon: 3.4, ecl: ECH_R(0.6), lp: () => ({rouge: 0.5}), st: 1500,
-		jeu: ({t}) => <>{yunaLit(t, "peur", {lacet: 28, a: {...ASSISE, brasD: [10, 22, 16, 0, 0], brasG: [10, 22, 16, 0, 0], cou: [6, 0, 0]}, regard: [0.1, 0]})}{genoux(t, 0.5 + 0.5 * lis(k01(t, 0, 0.6)), {long: 0.72, lumiere: 2}, 0.45)}</>},
-	{n: "0b", t: M(0, "prend") - 0.06, lieu: "lrChambre", vue: {de: [0.6, 3.0, 3.5], vers: [-0.1, 3.0, 0.4], a: [0.3, 3.1, 3.2], aVers: [0.0, 3.1, 0.4], fov: 46, flou: 2}, sujet: [-0.1, 3.0, 0.4], rayon: 3, ecl: fp(ECL_LR.chambre, 1.0), st: 1500,
-		jeu: ({t}) => <group position={[-0.9, 1.5, 0.4]} rotation={[0, 0, -0.55]}><group rotation={[0, 0.9, 0]}><SabreAme cadre="lame" couleur="rouge" age={t} allume={0.55 + 0.45 * lis(k01(t, M(0, "prend"), M(0, "couleur")))} lumiere={9} /></group></group>},
-	{n: "1a", t: L(1) - 0.04, lieu: "lrMaison", vue: {de: [4.8, 3.3, -0.2], vers: [-0.4, 3.0, -1.3], a: [4.2, 3.2, -0.3], aVers: [-0.4, 3.0, -1.3], fov: 44, flou: 1}, sujet: [-0.4, 3.0, -1.3], rayon: 2.4, ecl: fp(ECL_LR.souvenir(0.25), 2.4), st: 1500,
-		lp: () => ({rouge: 0.3, lame: 0.2, ouvert: 0.5}),
-		jeu: ({t}) => <Pj nom="Ye" tn={YUNA_ENFANT} t={t} p={LR.maison.enfant} lacet={120} expr="peur" a={{...pose("repos"), brasD: [34, -10, 46, 118, 0], brasG: [34, 10, 46, 118, 0], cou: [0, 8, 0]}} humeur="tendu" vif={0.7} parties={VIF.haut} regard={[0.8, 0]} />},
-	{n: "1b", t: M(1, "une") - 0.05, lieu: "lrMaison", vue: {de: [-3.2, 3.2, 1.6], vers: [2.3, 3.0, -2.5], a: [-2.2, 3.1, 1.4], aVers: [2.3, 3.0, -2.5], fov: 46, flou: 1}, sujet: [2.2, 3.0, -2.4], rayon: 3, ecl: fp(ECL_LR.souvenir(0.8), 1.6), st: 1500,
-		lp: (t) => ({rouge: 0.8, lame: lis(k01(t, M(1, "une"), M(1, "tué") - 0.1)), ouvert: 0.6}),
-		jeu: () => null},
-	{n: "1c", t: M(1, "tué") - 0.15, lieu: "lrMaison", vue: {de: [4.2, 3.2, -0.4], vers: [-0.4, 3.0, -1.3], a: [3.6, 3.1, -0.6], aVers: [-0.4, 3.0, -1.3], fov: 36, flou: 1}, sujet: [-0.4, 3.0, -1.3], rayon: 2.4, ecl: (t) => fp(ECL_LR.souvenir(lis(k01(t, M(1, "tué") - 0.1, M(1, "tué") + 0.4))), 2.4), st: 1500,
-		lp: (t) => ({rouge: 0.7 + 0.3 * lis(k01(t, M(1, "tué") - 0.1, M(1, "tué") + 0.4)), lame: 1, ouvert: 0.6}),
-		jeu: ({t}) => <Pj nom="Ye" tn={YUNA_ENFANT} t={t} p={LR.maison.enfant} lacet={120} expr={t < M(1, "tué") + 0.1 ? "peur" : "fermes"} a={{...pose("repos"), brasD: [34, -10, 46, 118, 0], brasG: [34, 10, 46, 118, 0], cou: [0, 8, 0]}} humeur="tendu" vif={0.7} parties={VIF.haut} />},
-	{n: "2a", t: L(2) - 0.04, lieu: "lrChambre", vue: {de: [0.3, 3.9, 3.5], vers: [-0.6, 3.7, -1.2], a: [-0.1, 3.9, 2.9], aVers: [-0.6, 3.7, -1.2], fov: 38, flou: 3}, sujet: [-0.6, 3.7, -1.1], rayon: 2.4, ecl: ECH_R(0.8), lp: () => ({rouge: 0.8}), st: 1440,
-		jeu: ({t}) => <>{yunaLit(t, "peur", {regard: [0.1, -0.7]})}{genoux(t, 0.85)}</>},
-	{n: "2b", t: M(2, "Et") - 0.05, lieu: "lrChambre", vue: {de: [2.0, 5.0, 3.4], vers: [-0.6, 2.9, -1.0], a: [1.2, 4.8, 3.0], aVers: [-0.6, 2.9, -1.0], fov: 54, flou: 2}, sujet: [-0.6, 3.2, -1.0], rayon: 3.4, ecl: ECH_R(1), lp: () => ({rouge: 1}), st: 1500,
-		jeu: ({t, d}) => {const k = lis(k01(d, 0.35, 1.1));
-			return <>{yunaLit(t, "peur", {lacet: 22, regard: [-0.8, 0], a: {...ASSISE, brasD: [14, 22, 16, 0, 0], brasG: [14, 22, 16, 0, 0], cou: [0, -18, 0]}})}{genoux(t, 1, {lumiere: 8})}
-				<mesh position={[YP[0] + 0.45, CH.genouxSabre + 0.85 * (1 - k) + 0.17, YP[2] + 1.15]} rotation={[0.5 * (1 - k), 0, 0.1 * (1 - k)]}><boxGeometry args={[5.4, 0.12, 1.7]} /><meshStandardMaterial color="#d8d0c0" roughness={0.95} emissive="#ff3a2a" emissiveIntensity={0.1 * k} /></mesh></>;}},
-
-	// ======================================== l'échelle : une couleur franche par plan
-	{n: "3a", t: L(3) - 0.04, lieu: "terrasse", vue: {de: [8, 5.2, 9], vers: [-4, 5.4, -14], a: [6.5, 5.0, 7.5], aVers: [-3, 5.4, -14], fov: 48, flou: 1}, sujet: [2.4, 4.6, -8.2], rayon: 6, ecl: fp(ECL_LR.remparts, 1.6),
+	{n: "0a", t: 0, lieu: "lrChambre", vue: {de: [0.7, 3.0, 3.5], vers: [-0.1, 2.93, 0.4], a: [0.4, 3.05, 3.4], aVers: [0.0, 2.95, 0.4], fov: 46, flou: 2}, sujet: [-0.1, 3.0, 0.4], rayon: 3, ecl: fp(ECL_LR.chambre, 1.0), lp: (t) => ({rouge: 0.5 + 0.12 * S3(t * 8)}), st: 1500,
+		// v6 : la lame ENTIÈREMENT rouge dès l'image 0 (couverture), garde en bas à gauche au-dessus des sous-titres, pointe hors de l'image en haut à droite ; pulsation de lumière le long du fil
+		jeu: ({t}) => <group position={[-0.3, 2.6, 0.4]} rotation={[0, 0, -0.55]}><group rotation={[0, 0.9, 0]}><SabreAme cadre="lame" couleur="rouge" age={t} allume={1} lumiere={9 + 3 * S3(t * 8)} /></group></group>},
+	{n: "0b", t: M(0, "prend") - 0.06, lieu: "lrChambre", vue: {de: [0.0, 2.7, 3.5], vers: [0.0, 3.4, -1.4], a: [0.15, 2.9, 3.0], aVers: [0.0, 3.4, -1.4], fov: 56, flou: 2}, sujet: [0, 3.4, -1.4], rayon: 3.4, ecl: fp({...ECL_LR.chambre, hemi: ["#3a4290", "#06081a", 0.12], soleil: {c: "#9ab0ff", i: 0.1, dir: [6, 14, -18], ombre: 10}, etal: {expo: 1.1, sat: 0.25, contraste: 0.1}} as Ecl, 1.0), st: 1500,
+		jeu: ({t}) => <>{(["bleu", "or", "rouge"] as const).map((c, i) => <group key={c} position={[(i - 1) * 0.95, 1.7, -1.4]} rotation={[0, 0, -(i - 1) * 0.1]}><SabreAme cadre="lame" couleur={c} age={t + i} garniture={c === "or" ? "darius" : "yuna"} allume={lis(k01(t, M(0, "prend") + 0.02 + i * 0.36, M(0, "prend") + 0.3 + i * 0.36))} lumiere={7} /></group>)}</>},
+	{n: "1a", t: L(1) - 0.04, lieu: "terrasse", vue: {de: [8, 5.2, 9], vers: [-4, 5.4, -14], a: [6.5, 5.0, 7.5], aVers: [-3, 5.4, -14], fov: 48, flou: 1}, sujet: [2.4, 4.6, -8.2], rayon: 6, ecl: fp(ECL_LR.remparts, 1.6),
 		jeu: ({t}) => <>{[0, 1, 2].map((i) => <Pj key={i} nom={"Gr" + i} tn={gardeRempart(i + 1)} t={t + i} p={[-1 + i * 3.4, 0, -6 - i * 2.2]} lacet={20} a={DRESSE} humeur="fier" vif={0.5} expr="determine"
-			sab={sab("bleu", {angle: 0, roule: 90, lumiere: 9, allume: lis(k01(t, M(3, "Bleu") + 0.05 + i * 0.25, M(3, "Bleu") + 0.4 + i * 0.25))})} />)}</>},
-	{n: "3b", t: M(3, "gardes") - 0.02, lieu: "terrasse", vue: {de: [3.5, 4.0, 4.5], vers: [-1, 5.0, -8], a: [2.0, 4.4, 2.5], aVers: [-1.5, 5.0, -8], fov: 46, flou: 1}, sujet: [-1, 4.6, -7], rayon: 5, ecl: fp(ECL_LR.remparts, 1.6),
-		jeu: ({t}) => <><Pj nom="Gm" tn={gardeRempart(4)} t={t} p={[1.5 - (t - L(3)) * 0.9, 0, -7]} lacet={-100} a={poser({...pose("marcher", t, {vitesse: 0.9}), brasD: DRESSE.brasD})} humeur="fier" vif={0.4} parties={VIF.haut} expr="neutre" sab={sab("bleu", {angle: 0, roule: 90, lumiere: 9})} />
-			<Pj nom="Gn" tn={gardeRempart(5)} t={t + 1} p={[-6, 0, -9]} lacet={20} a={DRESSE} humeur="fier" vif={0.5} expr="neutre" sab={sab("bleu", {angle: 0, roule: 90, lumiere: 9})} /></>},
-	{n: "4a", t: L(4) - 0.04, lieu: "dvTrone", vue: {de: [3, 6.5, -14], vers: [0, 6, -38], a: [2, 6.0, -17], aVers: [0, 6, -38], fov: 46, flou: 1}, sujet: [0, 7, -31], rayon: 5, ecl: fp(ECL_LR.trone, 1.5), lp: () => ({cristalK: 0}),
-		jeu: ({t}) => <>{[-1, 1].map((s, i) => <Pj key={i} nom={"Ch" + i} tn={chevalierOr(i + 1)} t={t + i} p={[2.4 * s, 2.5, -31]} lacet={-15 * s} a={DRESSE} humeur="fier" vif={0.5} expr="determine"
-				sab={sab("or", {angle: 0, roule: 90, garniture: "darius", lumiere: 9, allume: lis(k01(t, M(4, "Or") + 0.05 + i * 0.2, M(4, "Or") + 0.4 + i * 0.2))})} />)}
+			sab={sab("bleu", {angle: 0, roule: 90, lumiere: 9, allume: lis(k01(t, M(1, "Bleu") + 0.05 + i * 0.25, M(1, "Bleu") + 0.4 + i * 0.25))})} />)}</>},
+	{n: "1b", t: M(1, "gardes") - 0.02, lieu: "terrasse", vue: {de: [2.6, 3.0, 6.2], vers: [0.2, 4.3, -6.5], a: [1.8, 3.1, 5.2], aVers: [0.2, 4.4, -6.5], fov: 48, flou: 1}, sujet: [0.6, 4.6, -6.5], rayon: 4, ecl: fp(ECL_LR.remparts, 1.6),
+		// v6 : un garde de 3/4 face, sabre bleu tenu à la main (poing et poignée visibles), créneaux et lune derrière, plus de garde coupé au bord
+		jeu: ({t}) => <Pj nom="Gm" tn={gardeRempart(4)} t={t} p={[0.6, 0, -6.5]} lacet={14} a={DRESSE} humeur="fier" vif={0.5} expr="neutre" sab={sab("bleu", {angle: 0, roule: 90, lumiere: 9})} />},
+	{n: "2a", t: L(2) - 0.04, lieu: "dvTrone", vue: {de: [0.5, 6.4, -14.5], vers: [0, 6.0, -38], a: [0.2, 6.3, -17.5], aVers: [0, 6.0, -38], fov: 48, flou: 1}, sujet: [0, 7, -36], rayon: 5, ecl: fp(ECL_LR.trone, 1.5), lp: () => ({cristalK: 0}),
+		jeu: ({t}) => <>{[-1, 1].map((s, i) => <Pj key={i} nom={"Ch" + i} tn={chevalierOr(i + 1)} t={t + i} p={[3.6 * s, 2.5, -33]} lacet={-15 * s} a={DRESSE} humeur="fier" vif={0.5} expr="determine"
+				sab={sab("or", {angle: 0, roule: 90, garniture: "darius", lumiere: 9, allume: lis(k01(t, M(2, "Or") + 0.05 + i * 0.2, M(2, "Or") + 0.4 + i * 0.2))})} />)}
 			<Pj nom="Roi" tn={{...figurant(77, {maison: "village", genre: "garcon"}), extraTete: <CouronneRoyale />, extraBuste: <ManteauRoyal />}} t={t} p={[0, 2.5, -41.5]} lacet={0} a={poser(pose("assis", t, {sol: false}))} humeur="calme" vif={0.4} expr="neutre" /></>},
-	{n: "4b", t: M(4, "tu") - 0.05, lieu: "dvTrone", vue: {de: [-2, 5.4, -18], vers: [0, 5.5, -36], a: [-1, 5.4, -21], aVers: [0, 5.5, -36], fov: 44, flou: 1}, sujet: [0, 7, -31], rayon: 5, ecl: fp(ECL_LR.trone, 1.5), lp: () => ({cristalK: 0}),
+	{n: "2b", t: M(2, "tu") - 0.05, lieu: "dvTrone", vue: {de: [-0.5, 5.6, -15], vers: [0, 5.8, -38], a: [0, 5.6, -18], aVers: [0, 5.8, -38], fov: 46, flou: 1}, sujet: [0, 7, -36], rayon: 5, ecl: fp(ECL_LR.trone, 1.5), lp: () => ({cristalK: 0}),
 		jeu: ({t, d}) => {const k = lis(k01(d, 0.05, 0.5));
-			return <>{[-1, 1].map((s, i) => <Pj key={i} nom={"Ch" + i} tn={chevalierOr(i + 1)} t={t + i} p={[2.4 * s, 2.5, -31]} lacet={-15 * s}
+			return <>{[-1, 1].map((s, i) => <Pj key={i} nom={"Ch" + i} tn={chevalierOr(i + 1)} t={t + i} p={[3.6 * s, 2.5, -33]} lacet={-15 * s}
 				a={poser(mix(DRESSE, {...pose("unGenou", t, {sol: false}), brasD: [34, 30, 80, -4, 0], brasG: [8, 8, 12]}, k))} humeur="fier" vif={0.3} parties={VIF.haut} expr="determine" sab={sab("or", {angle: 0, roule: 90, garniture: "darius", lumiere: 9})} />)}
 				<Pj nom="Roi" tn={{...figurant(77, {maison: "village", genre: "garcon"}), extraTete: <CouronneRoyale />, extraBuste: <ManteauRoyal />}} t={t} p={[0, 2.5, -41.5]} lacet={0} a={poser(pose("assis", t, {sol: false}))} humeur="calme" vif={0.4} expr="neutre" /></>;}},
-	{n: "5a", t: L(5) - 0.04, lieu: "lrCour", vue: {de: [6, 5, 8], vers: [12, 4.4, -20], a: [7, 4.8, 5], aVers: [11.5, 4.4, -20], fov: 46, flou: 1.5}, sujet: [10.5, 4.6, -12], rayon: 3, ecl: SOIR, lp: () => ({grille: 0.3}), st: 1400,
-		jeu: ({t, d}) => <><Pj nom="Er" tn={eleveSabre(40)} t={t} p={[10.5, 0, -12]} lacet={200} a={poser({...pose("repos"), brasD: [66, 12, 40], brasG: [20, 14, 34]})} humeur="tendu" vif={0.5} expr="peur" sab={sab("rouge", {lumiere: 10, allume: 1, angle: 0, roule: 90})} fourreau="eleve" vide />
-			<Eleves t={t} t0={L(5)} mode="recul" g={3} centre={[10.5, 0, -12]} l={[[14.2, -9.4, 120], [15.4, -12.8, 100], [7.0, -19.0, 20], [14.6, -16.2, 90]]} /></>},
-	{n: "5b", t: M(5, "On") - 0.05, lieu: "lrCour", vue: {de: [11.5, 6.4, 3.5], vers: [11.6, 4.4, -14.5], a: [11.8, 6.0, -1], aVers: [12.2, 4.4, -16.5], fov: 50, flou: 1}, sujet: [11, 4.6, -14], rayon: 4, ecl: SOIR, lp: (t) => ({grille: 0.3 + 0.1 * (t - L(5))}),
+	{n: "3a", t: L(3) - 0.04, lieu: "lrCour", vue: gros([10.5, 5.6, -12], 28, 15, {fov: 38, flou: 2, pas: 1.2, dy: -1.6}), sujet: [10.5, 4.8, -12], rayon: 3, ecl: SOIR, lp: () => ({grille: 0.3}), st: 1440,
+		// v6 : l'élève de 3/4 face, regard dur, lame rouge levée (grande), les autres reculent en fuyant
+		jeu: ({t}) => <><Pj nom="Er" tn={eleveSabre(40)} t={t} p={[10.5, 0, -12]} lacet={-6} expr="colere" a={{...LEVE, brasD: [165, 28, 12, 0, 0]}} humeur="tendu" vif={0.4} parties={VIF.corps} fourreau="eleve" vide sab={sab("rouge", {lumiere: 12, allume: 1, angle: 80})} />
+			<Eleves t={t} t0={L(3)} mode="recul" g={3} centre={[10.5, 0, -12]} l={[[7.4, -10.4, 119], [14.0, -10.2, -124], [8.2, -15.4, 35]]} /></>},
+	{n: "3b", t: M(3, "On") - 0.05, lieu: "lrCour", vue: {de: [11.5, 6.4, 3.5], vers: [11.6, 4.4, -14.5], a: [11.8, 6.0, -1], aVers: [12.2, 4.4, -16.5], fov: 50, flou: 1}, sujet: [11, 4.6, -14], rayon: 4, ecl: SOIR, lp: (t) => ({grille: 0.3 + 0.1 * (t - L(3))}),
 		jeu: ({t, d}) => {const u = lis(k01(d, 0, 0.9)), x = mx(10.5, 12.4, u), z = mx(-12, -16.5, u);
 			const g1 = (s: number): PjP => ({nom: "Gg" + s, tn: ({...gardeEcole(s + 1), objetD: undefined} as Tenue4), t, p: [x - 2.3 * s, 0, z + 0.4], lacet: 160 + 20 * s * 0 + (s > 0 ? 20 : -20) * -1, a: poser({...pose("marcher", t, {vitesse: 1.1}), brasD: [64, s > 0 ? 20 : -20, 20], brasG: [64, 20, 20]}), humeur: "tendu", vif: 0.4, parties: VIF.haut, expr: "colere"});
 			return <><Pj nom="Er" tn={eleveSabre(40)} t={t} p={[x, 0, z]} lacet={190} a={poser({...pose("marcher", t, {vitesse: 1.1}), brasD: [30, 70, 30], brasG: [30, 70, 30], racine: [0, -8, 0]})} humeur="tendu" vif={0.3} parties={VIF.haut} expr="horreur" fourreau="eleve" vide />
-				<Pj {...g1(1)} /><Pj {...g1(-1)} /></>;}},
-	{n: "5c", t: M(5, "Et", 0, 1) - 0.05, lieu: "lrCour", vue: {de: [5.5, 4.2, -9], vers: [12.4, 2.4, -20], a: [6.5, 4.0, -10], aVers: [12.6, 2.2, -20.5], fov: 50, flou: 1}, sujet: [13.5, 3, -21], rayon: 3, ecl: SOIR, st: 1400,
-		lp: (t) => ({grille: lis(k01(t, M(5, "personne") - 0.1, M(5, "revoit") + 0.1))}),
-		jeu: ({t}) => <group position={[9.6, 0.25, -17.2]} rotation={[0, 0.3, -Math.PI / 2]}><SabreAme cadre="lame" couleur="rouge" age={t} allume={1 - lis(k01(t, M(5, "revoit"), M(5, "revoit") + 0.8))} lumiere={6} /></group>},
+				<Pj {...g1(1)} /><Pj {...g1(-1)} />
+				<group position={[10.0, 0.25, -12.8]} rotation={[0, 0.6, -Math.PI / 2]}><SabreAme cadre="lame" couleur="rouge" age={t} allume={1} lumiere={6} /></group></>;}},
+	// 3c = une cellule : on filme à travers les barreaux de la grille (premier plan), l'élève dans le noir derrière, la lame rouge au sol s'éteint
+	{n: "3c", t: M(3, "et") - 0.05, lieu: "lrCour", vue: {de: [12.9, 1.2, -14.6], vers: [13.5, 2.2, -24.5], a: [13.3, 1.35, -16.2], aVers: [13.5, 2.25, -24.5], fov: 44, flou: 1.5}, sujet: [13.5, 3.8, -24.6], rayon: 3.4, ecl: fp({...ECL_LR.courSoir, etal: {expo: 1.5, sat: 0.12}} as Ecl, 2.6), st: 1440,
+		lp: (t) => ({grille: mx(0.6, 1, lis(k01(t, M(3, "personne") - 0.2, M(3, "personne") + 0.12) ** 2))}),
+		jeu: ({t, d}) => <>
+			<Pj nom="Er" tn={eleveSabre(40)} t={t} p={[13.5, -1.0, -25.2]} lacet={0} a={poser({...pose("repos"), brasD: [6, 8, 18], brasG: [6, 8, 18], cou: [8, 0, 0]})} humeur="tendu" vif={0.5} parties={VIF.haut} expr={d < 0.9 ? "horreur" : "triste"} fourreau="eleve" vide />
+			<pointLight position={[13.5, 2.6, -21]} color="#ff2a3a" intensity={18 * (1 - lis(k01(t, M(3, "revoit") - 0.1, M(3, "revoit") + 0.5)))} distance={9} decay={2} />
+			<group position={[13.0, 0.25, -18.7]} rotation={[0, 1.2, -Math.PI / 2]}><SabreAme cadre="lame" couleur="rouge" age={t} allume={1 - lis(k01(t, M(3, "revoit") - 0.1, M(3, "revoit") + 0.7))} lumiere={6} /></group></>},
+	{n: "4a", t: L(4) - 0.04, lieu: "lrMaison", vue: {de: [-0.9, 3.0, 0.3], vers: [4.2, 3.0, -1.55], a: [-0.3, 3.0, 0.1], aVers: [4.2, 3.0, -1.55], fov: 34, flou: 2}, sujet: [4.4, 3.0, -1.6], rayon: 2, ecl: fp(ECL_LR.souvenir(0.3), 2.6), st: 1500,
+		// v6 : elle se cache derrière le montant du couloir (premier plan flou), la cloison lumineuse au fond
+		lp: () => ({rouge: 0.5, lame: 0.2, ouvert: 0.5, chaud: true}),
+		jeu: ({t}) => <><Pj nom="Ye" tn={YUNA_ENFANT} t={t} p={[4.5, 0, -1.6]} lacet={-88} expr="peur" a={{...pose("repos"), brasD: [34, -10, 46, 118, 0], brasG: [34, 10, 46, 118, 0], cou: [0, 8, 0]}} humeur="tendu" vif={0.7} parties={VIF.haut} regard={[-0.8, 0]} />
+			<mesh position={[3.4, 2.8, -0.9]} castShadow><boxGeometry args={[0.5, 5.6, 0.5]} /><meshStandardMaterial color="#2a1a10" roughness={0.9} /></mesh></>},
+	{n: "4b", t: M(4, "a") - 0.05, lieu: "lrMaison", vue: {de: [-3.2, 3.2, 1.6], vers: [2.3, 3.0, -2.5], a: [-2.2, 3.1, 1.4], aVers: [2.3, 3.0, -2.5], fov: 46, flou: 1}, sujet: [2.2, 3.0, -2.4], rayon: 3, ecl: fp(ECL_LR.souvenir(0.8), 1.6), st: 1500,
+		lp: (t) => ({rouge: 0.8, lame: (lis(k01(t, M(4, "une") - 0.05, M(4, "tuer") - 0.45)) * (1 - 0.85 * lis(k01(t, M(4, "tuer") - 0.4, M(4, "tuer") - 0.2)))), ouvert: 0.6, chaud: true}),
+		jeu: () => null},
+	{n: "4c", t: M(4, "tuer") - 0.15, lieu: "lrMaison", vue: {de: [4.4, 2.9, -0.5], vers: [-0.4, 3.1, -1.3], a: [3.8, 2.9, -0.7], aVers: [-0.4, 3.1, -1.3], fov: 36, flou: 1}, sujet: [-0.4, 3.0, -1.3], rayon: 2.4, ecl: (t) => fp(ECL_LR.souvenir(0.3 + 0.3 * lis(k01(t, M(4, "tuer") - 0.1, M(4, "tuer") + 0.4))), 2.8), st: 1500,
+		// v6 : l'horreur — tête droite (menton relevé, frange au-dessus des sourcils), yeux grands ouverts, mains sur la bouche, voile rouge réduit
+		lp: (t) => ({rouge: 0.6 + 0.2 * lis(k01(t, M(4, "tuer") - 0.1, M(4, "tuer") + 0.4)), lame: 1, ouvert: 0.6, chaud: true}),
+		jeu: ({t}) => <Pj nom="Ye" tn={YUNA_ENFANT} t={t} p={LR.maison.enfant} lacet={100} expr="horreur" ouverts a={{...pose("repos"), brasD: [34, -10, 46, 118, 0], brasG: [34, 10, 46, 118, 0], cou: [-14, 6, 0]}} humeur="tendu" vif={0.6} parties={VIF.haut} />},
+	{n: "4d", t: M(4, "Elle", 0, 1) - 0.05, lieu: "lrMaison", vue: {de: [6.2, 2.75, -0.4], vers: [-0.4, 3.05, -1.3], a: [5.6, 2.8, -0.5], aVers: [-0.4, 3.05, -1.3], fov: 32, flou: 2}, sujet: [-0.4, 3.0, -1.3], rayon: 2.2, ecl: (t) => fp(ECL_LR.souvenir(0.8 - 0.6 * lis(k01(t, M(4, "Elle", 0, 1), L(5) - 0.2))), 3.0), st: 1500,
+		lp: (t) => ({rouge: 0.8 - 0.55 * lis(k01(t, M(4, "Elle", 0, 1), L(5) - 0.2)), lame: 1 - 0.6 * lis(k01(t, M(4, "Elle", 0, 1), L(5) - 0.2)), ouvert: 0.6}),
+		jeu: ({t}) => <Pj nom="Ye" tn={YUNA_ENFANT} t={t} p={LR.maison.enfant} lacet={100} expr={t < M(4, "huit") - 0.1 ? "fermes" : "peur"} a={{...pose("repos"), brasD: [30, -8, 40, 110, 0], brasG: [30, 8, 40, 110, 0], cou: [-9, 8, 0]}} humeur="triste" vif={0.5} parties={VIF.haut} ouverts={t >= M(4, "huit") - 0.1} />},
+	{n: "5a", t: L(5) - 0.04, lieu: "lrChambre", vue: {de: [1.9, 3.5, 3.4], vers: [-0.6, 3.35, -0.9], a: [1.4, 3.5, 3.0], aVers: [-0.6, 3.35, -0.9], fov: 50, flou: 2}, sujet: [-0.6, 4.3, -1.1], rayon: 2.6, ecl: fp(ECL_LR.chambre, 2.2), st: 1040,
+		jeu: ({t}) => <>{yunaLit(t, "neutre", {regard: [0.1, -0.7]})}{genoux(t, 0, {couleur: "eteint"})}</>},
+	// 5b : la lame de profil au premier plan (elle rougit de la garde à la pointe sur « rouge »), le visage dégagé au-dessus, rien devant lui (plus de couverture)
+	{n: "5b", t: M(5, "et") - 0.05, lieu: "lrChambre", vue: {de: [-0.2, 3.3, 3.5], vers: [-0.3, 3.5, -1.2], a: [-0.3, 3.35, 3.2], aVers: [-0.3, 3.55, -1.2], fov: 62, flou: 2}, sujet: [-0.6, 4.3, -1.2], rayon: 2.6,
+		ecl: (t) => fp(ECL_LR.chambreRouge(lis(k01(t, M(5, "rouge") - 0.1, M(5, "rouge") + 0.6))), 2.6), lp: (t) => ({rouge: lis(k01(t, M(5, "rouge") - 0.1, M(5, "rouge") + 0.6))}), st: 1520,
+		jeu: ({t}) => {const a = lis(k01(t, M(5, "rouge") - 0.1, M(5, "rouge") + 0.6)), v = P5B;
+			return yunaLit(t, t < M(5, "rouge") - 0.05 ? "neutre" : "choque", {a: {...ASSISE, brasD: v.brasD, brasG: v.brasD, cou: [16, 0, 0]}, regard: [0.1, t < M(5, "rouge") - 0.05 ? -0.7 : -0.5], sab: {couleur: "rouge", allume: a, lumiere: 4, angle: v.angle, roule: v.roule, tourne: v.tourne, deuxMains: true}});}},
 	{n: "6a", t: L(6) - 0.04, lieu: "lrCour", vue: {de: [19.5, 9.4, -3.5], vers: [12, 4.2, -16], a: [18.5, 9.0, -6], aVers: [12.6, 4.2, -17.5], fov: 46, flou: 1}, sujet: [11.5, 4.6, -16], rayon: 5, ecl: SOIR, lp: () => ({grille: 0.1}),
 		jeu: ({t, d}) => {const u = lis(k01(d, 0, 1.4)), x = mx(10.5, 13.5, u), z = mx(-14, -19.5, u);
 			return <><Pj nom="Er" tn={eleveSabre(40)} t={t} p={[x, 0, z]} lacet={190} a={poser({...pose("marcher", t, {vitesse: 1.1}), brasD: [30, 70, 30], brasG: [30, 70, 30]})} humeur="tendu" vif={0.3} parties={VIF.haut} expr="horreur" fourreau="eleve" vide />
@@ -424,17 +438,19 @@ const SousTitres: React.FC<{f: number}> = ({f}) => {
 	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
 	if (t > T_NOIR) return null;
 	const pi = idx(t);
+	// v6 : dans l'intro, un sous-titre ne déborde pas sur la coupe suivante (mot fini + coupe survenue depuis son début)
+	if (t < L(6) && t >= b.fin && PLANS[pi].t > b.debut + 0.02) return null;
 	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
-	const c = COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
+	const c = PLANS[pi].n === "5b" ? "#ffffff" : COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
 	return (
 		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1260}}>
 			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>
 		</AbsoluteFill>
 	);
 };
-const FLASHS: [number, string, number, number][] = [[1.0, "#ff2a3a", 0.0, 0.1], [M(1, "tué") - 0.1, "#ff3040", 0.7, 0.3], [T_ROUGE - 0.02, "#ff2a3a", 0.7, 0.35], [M(3, "Bleu") + 0.05, "#8ad0ff", 0.35, 0.2], [M(4, "Or") + 0.05, "#ffe08a", 0.35, 0.2],
+const FLASHS: [number, string, number, number][] = [[M(4, "tuer") - 0.1, "#ff3040", 0.4, 0.25], [T_ROUGE - 0.02, "#ff2a3a", 0.7, 0.35], [M(1, "Bleu") + 0.05, "#8ad0ff", 0.35, 0.2], [M(2, "Or") + 0.05, "#ffe08a", 0.35, 0.2], [M(3, "Rouge") + 0.05, "#ff2a3a", 0.35, 0.2], [M(5, "rouge") - 0.05, "#ff2a3a", 0.45, 0.3],
 	[T_B1, "#8ad0ff", 0.4, 0.18], [T_B2, "#8ad0ff", 0.4, 0.18], [T_O14, "#ffe08a", 0.4, 0.18], [T_CHANT, "#ff5a6a", 0.3, 0.25], [T_YU_OR, "#ffe08a", 0.3, 0.2], [T_C1, "#fff0c0", 0.3, 0.1], [T_C2, "#fff0c0", 0.35, 0.1], [T_CASSE, "#fff0c0", 0.6, 0.2]];
-const TEINTES: [number, number, string, number][] = [[L(3), L(4) - 0.05, "#2a8cff", 0.2], [L(4), L(5) - 0.05, "#ffc020", 0.12], [L(5), L(6) - 0.05, "#ff2030", 0.12],
+const TEINTES: [number, number, string, number][] = [[L(1), L(2) - 0.05, "#2a8cff", 0.2], [L(2), L(3) - 0.05, "#ffc020", 0.12], [L(3), M(3, "et") - 0.05, "#ff2030", 0.12],
 	[L(12), L(13) - 0.05, "#ff9a30", 0.12], [L(13), L(14) - 0.05, "#a0a8ff", 0.1]];
 const Voiles: React.FC<{t: number}> = ({t}) => {
 	const fl = FLASHS.map(([t0, c, a, dd]) => (t >= t0 && t < t0 + dd ? {c, a: a * (1 - (t - t0) / dd)} : null)).filter(Boolean) as {c: string; a: number}[];
@@ -445,13 +461,13 @@ const Voiles: React.FC<{t: number}> = ({t}) => {
 		{t >= T_NOIR && <AbsoluteFill style={{backgroundColor: "#000"}} />}
 	</>;
 };
-type Rep = {t0: number; t1: number; txt: string; c?: string; fs?: number; top?: number};
+type Rep = {t0: number; t1: number; txt: string; c?: string; fs?: number; top?: number; gauche?: boolean};
 const REPS: Rep[] = [
-	{t0: 0.05, t1: L(1) - 0.05, txt: "MA LAME EST ROUGE", c: "#ff4a5a", fs: 130, top: 190},
-	{t0: L(1) + 0.1, t1: M(1, "une") - 0.05, txt: "IL Y A 7 ANS", c: "#ffffff", fs: 100, top: 160},
-	{t0: L(3) - 0.02, t1: L(4) - 0.05, txt: "BLEU · LES REMPARTS", c: "#6fb8ff", fs: 80, top: 80},
-	{t0: L(4) - 0.02, t1: L(5) - 0.05, txt: "OR · LE ROI", c: "#ffd93b", fs: 80, top: 80},
-	{t0: L(5) - 0.02, t1: L(6) - 0.05, txt: "ROUGE · ASSASSIN", c: "#ff4a5a", fs: 80, top: 80},
+	{t0: 0, t1: L(1) - 0.05, txt: "LA LAME ROUGE", c: "#ff4a5a", fs: 150, top: 150, gauche: true},
+	{t0: L(1) - 0.02, t1: L(2) - 0.05, txt: "BLEU · LES REMPARTS", c: "#6fb8ff", fs: 80, top: 80},
+	{t0: L(2) - 0.02, t1: L(3) - 0.05, txt: "OR · LE ROI", c: "#ffd93b", fs: 80, top: 80},
+	{t0: L(3) - 0.02, t1: M(3, "et") - 0.05, txt: "ROUGE · ASSASSIN", c: "#ff4a5a", fs: 80, top: 80},
+	{t0: L(4) + 0.1, t1: M(4, "tuer") - 0.1, txt: "IL Y A 7 ANS", c: "#ffffff", fs: 100, top: 160},
 	{t0: M(7, "Devant") - 0.02, t1: L(8) - 0.05, txt: "CÉRÉMONIE DES LAMES", c: "#ffd93b", fs: 100, top: 160},
 	{t0: T_ROUGE - 0.05, t1: M(23, "Devant") - 0.1, txt: "ROUGE", c: "#ff4a5a", fs: 230, top: 170},
 ];
@@ -460,7 +476,7 @@ const Reperes: React.FC<{t: number}> = ({t}) => {
 	if (!r) return null;
 	const u = Math.min(1, (t - r.t0) / 0.15), sc = 1 + 0.1 * (1 - u);
 	const trait = {fontFamily: "Outfit", fontWeight: 900, color: r.c ?? "#ffffff", WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", lineHeight: 1} as const;
-	return <AbsoluteFill style={{alignItems: "center", paddingTop: r.top ?? 190}}><div style={{...trait, fontSize: r.fs ?? 150, transform: `scale(${sc})`, textAlign: "center", maxWidth: 1000}}>{r.txt}</div></AbsoluteFill>;
+	return <AbsoluteFill style={{alignItems: r.gauche ? "flex-start" : "center", paddingTop: r.top ?? 190, paddingLeft: r.gauche ? 70 : 0}}><div style={{...trait, fontSize: r.fs ?? 150, transform: `scale(${r.gauche ? 1 : sc})`, transformOrigin: "left top", textAlign: r.gauche ? "left" : "center", maxWidth: r.gauche ? 640 : 1000}}>{r.txt}</div></AbsoluteFill>;
 };
 const rendu = (t: number, repere = false) => (
 	<ThreeCanvas width={1080} height={1920} shadows dpr={1} gl={{antialias: false}}>

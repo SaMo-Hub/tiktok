@@ -22,7 +22,14 @@
     "statut": "publiée",
     "notification": "2026-12-19T16:00:00+01:00",
     "publiee_le": "2026-12-19T15:00:34.301Z",
-    "lien": null
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721050581275594023",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-23T10:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/ville-absurde/12-23 10h00 - 2026-12-19-mur-eau-p3.mp4"
+      }
+    }
   },
   "duree_s": 97.0
 }

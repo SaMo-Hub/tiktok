@@ -192,3 +192,48 @@ texte ni voix sans me le dire. Puis `python3 ~/.claude/skills/narration-virale/s
 3. `planche_rythme.py` (une image / 0,5 s) sur le mp4 final → me renvoyer son chemin. `brulures.py` sur le mp4.
 Renvoie seulement : chemins des planches et du mp4, durée, écarts au plan, problèmes de voix. Jamais le code ni les journaux.
 Notes et pièges nouveaux : `docs/episodes/a30-nuit-des-cendres.md` (une ligne de renvoi dans le CLAUDE.md de l'essai).
+
+---
+
+# v4 (21/12/2026) — nouvelle intro (retour de Sacha : « l'intro n'est pas claire, on ne dit jamais que le héros revit sa vie »)
+
+Règle appliquée : `docs/retours-sacha.md` §6 « intro ultra claire » (la suite redit la règle de la série dès la 1re phrase, aucun nom
+sans présentation). Sortie `out/t4/dv3/deuxieme-vie-p3-v4.mp4`. Tout le reste de l'épisode (lignes 4 à 30, carton) est inchangé.
+
+## Texte (déjà écrit dans `script.json`, numérotation des lignes inchangée)
+- 0 narr — « Dans ce monde, on ne vit qu'une fois. Moi, j'en suis à ma deuxième vie. Dans la première, cette nuit-là, la Bête des
+  cendres avait brûlé ma petite sœur, Lina. »
+- 1 narr — « Cette fois, la Bête était en avance. À cause de moi. »
+- 2 narr — inchangée (« À minuit, les cloches ont sonné. Le ciel du nord brûlait. »)
+- 3 narr — « La première fois, j'étais au fond de la mine. » (le doublon « Au matin… cendres. Et plus de Lina. » est retiré)
+- 4 et suivantes : inchangées.
+Voix : mêmes références et même vitesse (narr = `sacha`, `vitesse_commune` 1,05). Seules les lignes 0, 1 et 3 sont à refaire.
+Attention : `M(0, "Cette")` attrape maintenant « cette nuit-là » (la casse est ignorée) : réancrer tous les plans et repères des lignes 0 à 3.
+
+## Plans v4 (lignes 0 à 3)
+- 0a « Dans ce monde, » — **inchangé** (la Bête entière au-dessus des toits, rugissement, texte « LA BÊTE DES CENDRES »).
+- 0b « on ne vit qu'une fois. » — **inchangé** (flanc, fissures qui s'allument, texte « TOUS LES 100 ANS »), recalé sur « on ».
+- 0c « Moi, j'en suis à ma deuxième vie. » — **Kael présenté** : plan poitrine dans la rue en feu (cadrage de l'ancien 1a), épée basse
+  à l'extérieur, couronne au charbon bien visible sur la joue, regard caméra, `determine`, contre-jour orange + clé de face.
+  Texte « 2ᵉ VIE » (blanc-or, haut-milieu, jamais sur le visage).
+- 0d « Dans la première, cette nuit-là, » — **gris désaturé, « PREMIÈRE VIE » en coin** (comme le 3a de la mine) : très large, la
+  Bête dressée au-dessus du village qui brûle (cadrage de l'ancien 0c, mais traitement gris).
+- 0e « la Bête des cendres avait brûlé » — gris : la Bête crache le feu sur les toits (ou la rue en flammes vue de près), flammes qui
+  montent, secousse légère. Pas de corps, rien de macabre.
+- 0f « ma petite sœur, Lina. » — **Lina présentée** : gros plan d'elle (fov 32, ~10 unités, visage vers la caméra), gris, sourire
+  doux de souvenir, son charbon à la main près du visage (mais pas devant), **un petit dessin au charbon sur sa joue** (la même
+  couronne que celle de Kael, `Charbon forme="couronne"` ou équivalent, bien lisible). Texte « LINA ». Tenir l'image jusqu'à la fin
+  de la ligne 0 (+ la pause) : c'est l'émotion.
+- 1a « Cette fois, la Bête était en avance. » — **coupe sèche en couleur** : très large, `CielRouge`, la Bête qui se dresse sur la crête
+  des collines, village au premier plan (ancien 0c en couleur). Texte « EN AVANCE » facultatif, seulement s'il ne gêne pas.
+- 1b « À cause de moi. » — gros plan Kael (ancien 0d) : `malheureux` → mâchoire serrée (`determine`), braises qui passent.
+- **Supprimés** : ancien 1b (Varen à la mine), ancien 1c (l'épée grise sans fermier), ancien 1d (toits vides) et le texte
+  « LE FUTUR A CHANGÉ ».
+- 2a « À minuit, les cloches ont sonné. » — **la cloche dans le champ, en contre-plongée** : caméra sous le beffroi, la cloche
+  entière nette et grande dans le cadre, qui se balance fort, ciel rouge derrière (contre-jour, liseré pour la détacher). Texte
+  « MINUIT » sur « À minuit ». Chocs (son de cloche + petite secousse) sur « cloches » et « sonné ». L'ancien plan des villageois
+  (2b) est retiré (plus de place ; la cloche porte la phrase).
+- 2c « Le ciel du nord brûlait. » — inchangé.
+- 3a « La première fois, j'étais au fond de la mine. » — **inchangé** (Kael mineur, gris, « PREMIÈRE VIE » en coin) sur toute la ligne.
+- **Supprimés** : ancien 3b (village brûlé à l'aube) et 3c (lit vide), leur texte n'existe plus.
+- 4a et suivants : inchangés (ils suivent les nouveaux temps par `L()` / `M()`).

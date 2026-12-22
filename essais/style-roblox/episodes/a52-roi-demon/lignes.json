@@ -1,0 +1,233 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, tous les cinq cents ans, le Roi Démon renaît.",
+  "debut": 0.25,
+  "fin": 2.717
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Et un héros naît pour le tuer.",
+  "debut": 3.397,
+  "fin": 4.838
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le dernier Roi Démon a brûlé la moitié du monde.",
+  "debut": 5.318,
+  "fin": 7.409
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Moi, c'est Haru. Je suis le Roi Démon.",
+  "debut": 9.189,
+  "fin": 10.946
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Je suis aussi en sixième.",
+  "debut": 11.526,
+  "fin": 12.495
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Si quelqu'un l'apprend, tout le royaume viendra me chercher.",
+  "debut": 13.475,
+  "fin": 15.687
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Alors je garde mon pouvoir à un pour cent.",
+  "debut": 16.467,
+  "fin": 17.985
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Un pour cent, c'est déjà un problème.",
+  "debut": 18.365,
+  "fin": 19.966
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "J'ai éternué en cours de maths.",
+  "debut": 20.646,
+  "fin": 22.11
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "La montagne derrière l'école a perdu son sommet.",
+  "debut": 22.89,
+  "fin": 24.722
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Tous les chiens de la ville s'inclinent quand je passe.",
+  "debut": 25.502,
+  "fin": 27.335
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Alors en cours d'épée, je perds exprès. Tous les matchs.",
+  "debut": 28.015,
+  "fin": 30.654
+ },
+ {
+  "ligne": 12,
+  "qui": "come",
+  "texte": "Son aura, c'est moins mille.",
+  "debut": 31.334,
+  "fin": 32.304
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Mon prof a écrit sur mon bulletin : « Aucun pouvoir. Aucun avenir. »",
+  "debut": 32.984,
+  "fin": 36.347
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Seule Aiko s'assoit avec moi à la cantine.",
+  "debut": 37.227,
+  "fin": 39.191
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Elle me donne toujours la moitié de sa boule de riz.",
+  "debut": 39.771,
+  "fin": 41.659
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Son père était paladin. Il est mort en combattant les démons.",
+  "debut": 42.339,
+  "fin": 45.052
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Aiko dit qu'un jour, elle fera payer les démons.",
+  "debut": 45.732,
+  "fin": 47.635
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Elle dit que les démons ont les yeux rouges. Alors je porte des lunettes de soleil sur toutes les photos de classe.",
+  "debut": 48.315,
+  "fin": 52.941
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Elle ne doit jamais savoir ce que je suis.",
+  "debut": 53.621,
+  "fin": 55.296
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Puis le Grand Prêtre Tenzo est venu à l'école, avec l'épée sacrée.",
+  "debut": 57.176,
+  "fin": 60.068
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "C'est lui qui a mis fin à la guerre des démons. Toute la ville l'adore.",
+  "debut": 60.748,
+  "fin": 63.579
+ },
+ {
+  "ligne": 22,
+  "qui": "tenzo",
+  "texte": "Le Roi Démon est dans cette école.",
+  "debut": 64.159,
+  "fin": 65.72
+ },
+ {
+  "ligne": 23,
+  "qui": "tenzo",
+  "texte": "Quand on le trouvera, on le brûlera. Lui, et tous ceux qui l'ont caché.",
+  "debut": 66.4,
+  "fin": 70.433
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "L'épée sacrée choisit le héros. Puis elle trouve le Roi Démon.",
+  "debut": 72.113,
+  "fin": 74.627
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Tous les élèves ont fait la queue pour la toucher.",
+  "debut": 75.407,
+  "fin": 77.051
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Elle est restée éteinte pour tout le monde.",
+  "debut": 77.831,
+  "fin": 79.634
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Puis Aiko l'a touchée.",
+  "debut": 81.214,
+  "fin": 82.287
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Elle s'est allumée comme le soleil.",
+  "debut": 82.967,
+  "fin": 84.285
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Puis l'épée a tourné dans sa main, toute seule…",
+  "debut": 86.065,
+  "fin": 88.017
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "et elle s'est pointée sur moi.",
+  "debut": 88.697,
+  "fin": 89.653
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Mon pouvoir a sauté à dix pour cent.",
+  "debut": 92.033,
+  "fin": 93.621
+ },
+ {
+  "ligne": 32,
+  "qui": "aiko",
+  "texte": "Haru… pourquoi elle te montre, toi ?!",
+  "debut": 94.701,
+  "fin": 96.826
+ }
+]

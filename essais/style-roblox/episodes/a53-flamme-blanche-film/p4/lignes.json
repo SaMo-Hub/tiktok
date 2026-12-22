@@ -1,0 +1,198 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "On dit que la foudre ne frappe jamais deux fois. Zéphine, si. Cent fois par seconde.",
+  "debut": 0.25,
+  "fin": 4.312
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ma mère s'effaçait jusqu'aux épaules. Il me restait deux combats.",
+  "debut": 4.392,
+  "fin": 7.038
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Zéphine est entrée en souriant. Elle n'avait jamais perdu.",
+  "debut": 7.118,
+  "fin": 9.857
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le gong. Je ne l'ai même pas vue partir.",
+  "debut": 9.937,
+  "fin": 11.767
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Un éclair dans le dos. Un autre au visage. Un autre dans les jambes.",
+  "debut": 11.847,
+  "fin": 14.734
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Elle frappait de partout. Je frappais du vide.",
+  "debut": 14.814,
+  "fin": 16.809
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Au dixième, je suis tombé à genoux.",
+  "debut": 16.889,
+  "fin": 18.418
+ },
+ {
+  "ligne": 7,
+  "qui": "orbe",
+  "texte": "Elle va te tuer. Laisse-moi faire.",
+  "debut": 18.498,
+  "fin": 20.411
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Mon ombre a commencé à se lever. Toute seule. Devant vingt mille personnes.",
+  "debut": 20.491,
+  "fin": 24.198
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Non. J'ai planté ma main dans le sable, et je l'ai retenue.",
+  "debut": 24.278,
+  "fin": 26.837
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Puis j'ai compris. La foudre est rapide. Mais la lumière, c'est ce qu'il y a de plus rapide au monde.",
+  "debut": 26.917,
+  "fin": 30.934
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Et autour de l'arène, il y avait cent torches. Ma lumière pouvait sauter de l'une à l'autre.",
+  "debut": 31.014,
+  "fin": 34.522
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "J'ai sauté dans la première flamme. Puis dans toutes les autres. Plus vite que son éclair.",
+  "debut": 34.602,
+  "fin": 38.168
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Elle frappait à gauche. J'étais à droite. Elle frappait à droite. J'étais au-dessus.",
+  "debut": 38.248,
+  "fin": 42.226
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Pour la première fois, Zéphine a eu peur.",
+  "debut": 42.306,
+  "fin": 44.055
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Un seul coup. Ma lame. Son éclair s'est brisé comme du verre.",
+  "debut": 44.135,
+  "fin": 47.423
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Elle est restée assise dans le sable. Puis elle a souri.",
+  "debut": 47.503,
+  "fin": 49.691
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "« Personne ne m'avait jamais touchée », elle a dit.",
+  "debut": 49.771,
+  "fin": 51.667
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "L'arène criait mon nom. Pas celui de Côme. Le mien.",
+  "debut": 51.747,
+  "fin": 54.497
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Côme ne riait plus.",
+  "debut": 54.577,
+  "fin": 55.425
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Le soir, il m'attendait dans le couloir, sous l'arène.",
+  "debut": 55.505,
+  "fin": 57.615
+ },
+ {
+  "ligne": 21,
+  "qui": "come",
+  "texte": "Je sais ce qu'il y a dans ton ombre. Je l'ai sentie sous la mienne.",
+  "debut": 57.695,
+  "fin": 60.056
+ },
+ {
+  "ligne": 22,
+  "qui": "come",
+  "texte": "Demain, tu perds la finale. Sinon, je dis tout à la directrice.",
+  "debut": 60.136,
+  "fin": 63.097
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "J'ai pensé à ma mère. On ne voyait presque plus que son visage.",
+  "debut": 63.177,
+  "fin": 65.757
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Et j'ai dit non.",
+  "debut": 65.837,
+  "fin": 66.367
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Une heure plus tard, les gardes ont enfoncé notre porte.",
+  "debut": 66.447,
+  "fin": 69.109
+ },
+ {
+  "ligne": 26,
+  "qui": "directrice",
+  "texte": "Enchaînez-le. Il ne verra pas la finale.",
+  "debut": 69.189,
+  "fin": 71.179
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Côme allait gagner sans combattre. Et ma mère avait jusqu'au coucher du soleil.",
+  "debut": 71.259,
+  "fin": 74.383
+ }
+]

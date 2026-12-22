@@ -1,0 +1,49 @@
+{
+ "pieces": [
+  {
+   "t": 0.0,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 0.0,
+   "a": 20.816,
+   "role": "sethron intro (règle), s'arrête sur « Moi, c'est Nino »"
+  },
+  {
+   "t": 20.816,
+   "morceau": "7-weeks-3-days-slowed.mp3",
+   "de": 0.0,
+   "a": 52.57,
+   "role": "7 weeks (souvenir, ballon, oiseaux, nuit, porte), éteint avant « Dix. »"
+  },
+  {
+   "t": 77.035,
+   "morceau": "7-weeks-3-days-slowed.mp3",
+   "de": 52.54,
+   "a": 79.244,
+   "role": "7 weeks reprend sur « Onze. » (la prairie)"
+  },
+  {
+   "t": 103.389,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 44.416,
+   "a": 58.256,
+   "role": "sethron : « Fermez la porte ! », la course, « Pousse ! »"
+  },
+  {
+   "t": 115.929,
+   "morceau": "7-weeks-3-days-slowed.mp3",
+   "de": 84.944,
+   "a": 99.958,
+   "role": "7 weeks (retour, pierre, « C'était le mien »)"
+  },
+  {
+   "t": 127.743,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 133.919,
+   "a": 141.14,
+   "role": "sethron fin sur la dernière ligne"
+  }
+ ],
+ "duree": 134.964,
+ "sous_voix_lu": 12.0,
+ "remontee_db": 8.0
+}

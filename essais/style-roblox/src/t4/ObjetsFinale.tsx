@@ -18,6 +18,7 @@ import {NoirPlat, PetitOeil} from "./ObjetsFoudre";
 import type {Eclairage4Props} from "./Eclairage4";
 import {texBruit} from "./FX5";
 import {Sprites, Spr} from "./FXDeuxiemeVie";
+import {VerreSombre} from "./OrbeSombre5";
 
 const cl = THREE.MathUtils.clamp;
 const k01 = (t: number, a: number, b: number) => cl((t - a) / (b - a), 0, 1);
@@ -28,7 +29,7 @@ const mx = (a: number, b: number, s: number) => a + (b - a) * s;
 export const CACHOT = {O: [37000, 0, 0] as V3};
 /** Cellule de pierre noire (x ±6, z −7…12, haut 9), porte de fer en z 12,2 (charnière à x −2,2, s'ouvre vers +z), palier puis escalier qui monte vers +z
  *  (1 de haut pour 2 de long), torches rares. `porte` 0…1 ; `lueur` 0…1 = rai violet sous la porte (de l'autre côté : Zéphine). */
-export const CachotF: React.FC<{t: number; porte?: number; lueur?: number; glisse?: number}> = ({t, porte = 0, lueur = 0, glisse = 0}) => {
+export const CachotF: React.FC<{t: number; porte?: number; lueur?: number; glisse?: number; grille?: boolean; fill?: number}> = ({t, porte = 0, lueur = 0, glisse = 0, grille = false, fill = 1}) => {
 	const lot = useMemo(() => {
 		const pi = matJeu("cachf-pierre", pierre2("cachf", ["#5a5666", "#686476", "#4c4858", "#767088"], "#1a1822", 6), 4, {relief: 1.1});
 		const sol = matJeu("cachf-sol", dalles3("cachf", ["#46424e", "#524e5c", "#3c3846"], "#16141c", 5), 8, {rug: 0.9});
@@ -58,13 +59,20 @@ export const CachotF: React.FC<{t: number; porte?: number; lueur?: number; gliss
 		glow.opacity = 0.45 * lueur * (1 - porte); rai.opacity = 0.8 * lueur * (1 - porte) * (0.85 + 0.15 * Math.sin(t * 61));
 	return <group>
 		<Maillages lot={lot} />
-		{/* porte de fer, bandes et rivets */}
-		<group position={[-2.2, 0.35, 12.2]} rotation={[0, ang, 0]}>
+		{/* porte de fer, bandes et rivets (v5 : `grille` = porte à barreaux fins, vide au niveau de la tête d'un homme assis) */}
+		{grille ? <group position={[-2.2, 0.35, 12.2]} rotation={[0, ang, 0]}>
+			{[0.05, 4.35].map((x) => <mesh key={x} geometry={boite(0.2, 7.0, 0.2)} material={fer} position={[x, 3.5, 0]} castShadow />)}
+			{[0.3, 5.5, 6.85].map((y) => <mesh key={y} geometry={boite(4.4, 0.2, 0.2)} material={fer} position={[2.2, y, 0]} castShadow />)}
+			{[-1, 1].flatMap((sg) => [0.31, 0.93, 1.55].map((o) => <mesh key={sg + "-" + o} geometry={boite(0.1, 6.9, 0.1)} material={fer} position={[2.2 + sg * o, 3.5, 0]} castShadow />))}
+			<mesh geometry={boite(0.7, 0.9, 0.3)} material={fer} position={[3.75, 3.2, 0.1]} castShadow />
+		</group> : <group position={[-2.2, 0.35, 12.2]} rotation={[0, ang, 0]}>
 			<mesh geometry={boite(4.4, 7.0, 0.3)} material={fer} position={[2.2, 3.5, 0]} castShadow />
 			{[1.0, 3.5, 6.0].map((y) => <mesh key={y} geometry={boite(4.5, 0.4, 0.42)} material={fer} position={[2.2, y, 0]} />)}
 			{[-1.9, -0.6, 0.7, 1.9].map((x) => [1.0, 3.5, 6.0].map((y) => <mesh key={x + "-" + y} geometry={boite(0.22, 0.22, 0.5)} material={fer} position={[2.2 + x, y, 0]} />))}
 			<mesh geometry={boite(0.9, 0.9, 0.2)} material={fer} position={[3.7, 3.5, 0.3]} />
-		</group>
+		</group>}
+		{/* v5 : la lueur violette se voit entre les barreaux */}
+		{grille && lueur > 0.01 && porte < 0.98 && <mesh material={glow} position={[0, 3.8, 12.9]} scale={[4.6, 7.0, 1]} renderOrder={3}><planeGeometry args={[1, 1]} /></mesh>}
 		{/* rai violet : sur le sol dans la cellule, et la fente sous la porte fermée */}
 		{lueur > 0.01 && porte < 0.98 && <>
 			<mesh material={glow} position={[0, 0.06, 11.0]} rotation={[-Math.PI / 2, 0, 0]} scale={[4.2, 2.2, 1]} renderOrder={4}><planeGeometry args={[1, 1]} /></mesh>
@@ -77,13 +85,13 @@ export const CachotF: React.FC<{t: number; porte?: number; lueur?: number; gliss
 			<pointLight position={[0, 0.7, 10.6]} color="#b080ff" intensity={30 * lueur * (1 - porte)} distance={16} decay={1.6} />
 		</>}
 		{/* remplissage froid très faible : on lit la cellule et le visage sans que ce soit une pièce éclairée */}
-		<pointLight position={[-2.5, 8.0, 0.5]} color="#7a88d8" intensity={24} distance={26} decay={1.3} />
-		<pointLight position={[3.5, 3.0, 8.5]} color="#6a78c0" intensity={10} distance={16} decay={1.5} />
+		<pointLight position={[-2.5, 8.0, 0.5]} color="#7a88d8" intensity={24 * fill} distance={26} decay={1.3} />
+		<pointLight position={[3.5, 3.0, 8.5]} color="#6a78c0" intensity={10 * fill} distance={16} decay={1.5} />
 		{/* torches de l'escalier */}
 		{([[4.2, 10.0, 27.6], [-4.2, 18.6, 43.6]] as V3[]).map((q, i) => <group key={i}>
 			<mesh geometry={boite(0.4, 0.4, 1.0)} material={fer} position={[q[0], q[1] - 0.9, q[2]]} />
 			<Flamme p={[q[0] * 0.9, q[1], q[2]]} s={1.5} t={t} g={i * 2 + 1} />
-			<Point p={[q[0] * 0.8, q[1] + 0.4, q[2]]} c="#ff9440" i={i === 0 ? 120 : 70} portee={26} />
+			<Point p={[q[0] * 0.8, q[1] + 0.4, q[2]]} c="#ff9440" i={(i === 0 ? 120 : 70) * fill} portee={26} />
 		</group>)}
 	</group>;
 };
@@ -658,5 +666,65 @@ export const GantOmbre: React.FC<{k: number; t: number}> = ({k, t}) => {
 		{[-0.42, -0.14, 0.14, 0.42].map((x, i) => <group key={i} position={[x, -1.1, 0.1]} rotation={[0.25 + fr(i), 0, x * 0.25]}><Bl w={0.24} h={0.85 + (i === 1 || i === 2 ? 0.2 : 0)} d={0.26} p={[0, -0.42, 0]} /></group>)}
 		<Bl w={0.28} h={0.7} d={0.28} p={[0.78, -0.55, 0.2]} r={[0.3, 0, 0.7]} />
 		{[0, 1, 2].map((i) => <mesh key={"v" + i} material={BLOC_N} position={[Math.sin(t * 5 + i * 2.1) * 0.35, 0.35 + 0.45 * ((t * 1.4 + i * 0.33) % 1), Math.cos(t * 4 + i) * 0.3]} rotation={[0, i, 0.3 * Math.sin(t * 4 + i)]} scale={[0.1, 0.7 + 0.3 * (i % 2), 0.1]}><boxGeometry args={[1, 1, 1]} /></mesh>)}
+	</group>;
+};
+
+
+// ---------------------------------------------------------------- v5 : intro (cachot)
+/** Ombre de Milo posée à plat sur le mur du fond de la cellule (silhouette noire aplatie, mêmes angles que lui), agrandie par `sx` / `sy` :
+ *  la règle du monde (« plus ta lumière est forte, plus ton ombre est grande ») : de 1 à 2,8 en hauteur, elle monte jusqu'au plafond. */
+export const OmbreMurCachot: React.FC<{tenue: Tenue4; a: Angles4; t: number; x?: number; sx?: number; sy?: number; z?: number; ondule?: number}> = ({tenue, a, t, x = 0, sx = 1, sy = 1, z = -6.9, ondule = 0}) => {
+	const w = 1 + ondule * 0.05 * Math.sin(t * 5.3);
+	return <group position={[x, 0, z]} scale={[sx * w, sy * (1 + ondule * 0.04 * Math.sin(t * 3.7 + 1)), 0.02]}>
+		<Perso4 nom="ombreMur" {...tenue} silhouette pos={[0, 0, 0]} lacet={0} t={t} ampl={0.3} a={a} ouverts />
+	</group>;
+};
+/** Poussière qui tombe du plafond (plus grosse, plus dense et plus claire que `SableTombant`), pour une cellule sombre. */
+export const PoussiereCachot: React.FC<{t: number; x0: number; x1: number; z0: number; z1: number; y?: number; n?: number; o?: number}> = ({t, x0, x1, z0, z1, y = 9, n = 60, o = 1}) => {
+	const mat = useMemo(() => new THREE.MeshBasicMaterial({color: "#f4d49c", transparent: true, opacity: 0.9, depthWrite: false, side: THREE.DoubleSide, toneMapped: false}), []);
+	const g = useMemo(() => new THREE.PlaneGeometry(1, 1), []);
+	const gs = useMemo(() => {const r = alea(77); return Array.from({length: n}, () => ({x: mx(x0, x1, r()), z: mx(z0, z1, r()), v: 1.6 + r() * 2.6, ph: r() * 9, h: 0.07 + r() * 0.13, w: 0.05 + r() * 0.06}));}, [n, x0, x1, z0, z1]);
+	mat.opacity = 0.75 * o;
+	return <>{gs.map((q, i) => {const yy = y - ((t * q.v + q.ph) % (y + 0.5)); return <mesh key={i} geometry={g} material={mat} position={[q.x + 0.12 * Math.sin(t * 1.7 + i), yy, q.z]} scale={[q.w, q.h, 1]} />;})}</>;
+};
+let ENV_INSERT: THREE.Texture | null = null;
+/** Panorama minuscule pour le reflet de l'orbe : nuit violette, bandes chaudes (torches) et une fenêtre pâle. */
+const envInsert = () => {
+	if (ENV_INSERT) return ENV_INSERT;
+	const W = 512, H = 256, c = document.createElement("canvas"); c.width = W; c.height = H;
+	const g = c.getContext("2d")!;
+	const f = g.createLinearGradient(0, 0, 0, H); f.addColorStop(0, "#1a1030"); f.addColorStop(0.5, "#3a2458"); f.addColorStop(1, "#08060e");
+	g.fillStyle = f; g.fillRect(0, 0, W, H);
+	for (const [x, y, w, h, col] of [[60, 90, 26, 80, "#ffb070"], [200, 80, 18, 90, "#ffd9a0"], [330, 100, 40, 60, "#b8a0ff"], [440, 85, 22, 85, "#ff9a58"], [270, 40, 120, 14, "#e8dcff"]] as [number, number, number, number, string][]) {g.fillStyle = col; g.fillRect(x, y, w, h);}
+	const T = new THREE.CanvasTexture(c); T.mapping = THREE.EquirectangularReflectionMapping; T.colorSpace = THREE.SRGBColorSpace;
+	ENV_INSERT = T; return T;
+};
+/** Insert de l'orbe sombre (volutes d'encre violettes dans le verre) sur son socle, avec six petits yeux blancs à peine visibles qui s'entrouvrent
+ *  dedans (`yeux` 0…1). Posée hors de la cellule (fond noir) ; le centre du verre est en p + (0, 3,95, 0). */
+export const OrbeInsert: React.FC<{p: V3; t: number; yeux?: number}> = ({p, t, yeux = 0}) => {
+	const env = envInsert();
+	const pierre = useMemo(() => matUni("#7a7388", 0.75), []), or = useMemo(() => matUni("#d6a437", 0.32, 0.75), []);
+	const place: [number, number][] = [[-0.5, 0.34], [0.02, 0.5], [0.5, 0.32], [-0.36, -0.14], [0.14, -0.05], [0.54, -0.18]];
+	return <group position={p}>
+		<mesh geometry={cylindre(1.9, 2.2, 0.6, 24)} material={pierre} position={[0, 0.3, 0]} />
+		<mesh geometry={cylindre(0.85, 1.4, 2.0, 24)} material={pierre} position={[0, 1.6, 0]} />
+		<mesh geometry={cylindre(1.15, 0.9, 0.25, 24)} material={or} position={[0, 2.72, 0]} />
+		{Array.from({length: 4}, (_, i) => {const a = (i / 4) * Math.PI * 2 + 0.4; return <mesh key={i} geometry={boite(0.16, 1.0, 0.3)} material={or} position={[Math.cos(a) * 0.95, 3.15, Math.sin(a) * 0.95]} rotation={[0, -a, -0.38]} />;})}
+		<VerreSombre p={[0, 3.95, 0]} r={1.15} t={t} sombre={1} env={env} envK={1.6} />
+		{place.map(([x, y], i) => <PetitOeil key={i} p={[x * 1.15, 3.95 + y * 1.15, Math.sqrt(Math.max(0.05, 1 - x * x - y * y)) * 1.15 + 0.02]} lacet={0} w={0.22} o={0.42 * lis(k01(yeux, i * 0.1, i * 0.1 + 0.4))} />)}
+		<Point p={[-1.6, 4.9, 2.6]} c="#8a5cff" i={26} portee={14} />
+		<Point p={[2.6, 3.2, 2.2]} c="#ffb070" i={14} portee={12} />
+		<Point p={[0, 6.4, -1.8]} c="#b8a0ff" i={10} portee={10} />
+	</group>;
+};
+/** Tache de lumière sur le mur du fond de la cellule (reflet de la torche du couloir ou lueur froide), avec en option l'ombre des barreaux de la grille
+ *  (bandes sombres en biais) : c'est sur cette tache que se découpe `OmbreMurCachot`. */
+export const LueurMur: React.FC<{c: string; o: number; x?: number; z?: number; barreaux?: boolean}> = ({c, o, x = 0, z = -6.93, barreaux = false}) => {
+	const mat = useMemo(() => new THREE.MeshBasicMaterial({map: halo(), color: c, transparent: true, depthWrite: false, toneMapped: false, ...ADDITIF}), [c]);
+	const noir = useMemo(() => new THREE.MeshBasicMaterial({color: "#000000", transparent: true, opacity: 0.5, depthWrite: false, toneMapped: false}), []);
+	mat.opacity = o; noir.opacity = 0.55 * Math.min(1, o * 1.6);
+	return <group position={[x, 5.0, z]}>
+		<mesh material={mat} scale={[14, 11, 1]} renderOrder={3}><planeGeometry args={[1, 1]} /></mesh>
+		{barreaux && [-5.2, -2.6, 0, 2.6, 5.2].map((bx) => <mesh key={bx} material={noir} position={[bx, 0, 0.005]} rotation={[0, 0, 0.06]} scale={[0.8, 12, 1]} renderOrder={4}><planeGeometry args={[1, 1]} /></mesh>)}
 	</group>;
 };

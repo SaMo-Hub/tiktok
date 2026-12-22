@@ -18,13 +18,18 @@ b = lambda t, typ, **o: {"t_s": round(t, 3), "type": typ, **o}
 T_PRIS = M(4, "pris"); T_GRAB = round(L(12) + 0.46, 3); T_PORTE = round(M(17, "Elle") + 0.02, 3)
 T_NOIR = round(LG[-1]["fin"] - 0.12, 3)
 B = [
-    # accroche : les deux rubans
-    b(0.0, "ombre", duree_s=2.2, gain_db=-16), b(M(0, "ruban") - 0.05, "ding", hz=1568, gain_db=-12),
-    b(M(0, "ruban"), "foule", variante="murmure", duree_s=1.0, gain_db=-18),
+    # accroche v5 (21/12/2026) : règle de la cérémonie, pouvoir, boîte vide (silence net sur « vide »), foule, l'Homme qui vole
+    b(0.0, "ding", hz=1568, gain_db=-13), b(0.08, "clochettes", gain_db=-16),
+    b(M(0, "Noël") + 0.05, "bois", gain_db=-14), b(M(0, "donne") - 0.1, "whoosh", gain_db=-12),
+    b(M(0, "pouvoir") - 0.02, "ding", hz=2093, gain_db=-9), b(M(0, "pouvoir") + 0.02, "clochettes", gain_db=-11),
+    b(M(0, "Ruban") - 0.04, "ding", hz=1319, gain_db=-17),
+    b(M(0, "Personne") - 0.05, "foule", variante="murmure", duree_s=1.7, gain_db=-14),
+    b(M(0, "sauf") - 0.05, "ombre", duree_s=1.4, gain_db=-14), b(M(0, "volait") - 0.12, "ombre", duree_s=1.6, gain_db=-9),
+    b(M(0, "volait") + 0.05, "whoosh", gain_db=-9), b(M(0, "tous") + 0.02, "clochettes", gain_db=-17),
     # souvenir en sépia : vent, boîte à musique lointaine, rires étouffés
     b(L(1), "ombre", duree_s=3.6, gain_db=-20), b(M(1, "j'ai") + 0.3, "papier", variante="feuille", gain_db=-12),
     b(M(1, "boîte") + 0.1, "clochettes", gain_db=-21), b(M(1, "Sous") + 0.2, "clochettes", gain_db=-23),
-    b(L(2) + 0.0, "fichier", fichier="episodes/a35-cadeau-vide-p2/rires-souvenir.wav", duree_s=2.8, gain_db=-9),
+    b(M(2, "Ils") - 0.05, "fichier", fichier="episodes/a35-cadeau-vide-p2/rires-souvenir.wav", duree_s=2.8, gain_db=-6),
     b(L(3) + 0.1, "neige", n=5, pas_s=0.6, gain_db=-8), b(M(3, "Je") + 0.15, "grincement", duree_s=1.0, gain_db=-14),
     b(M(3, "sous") + 0.1, "tictac", duree_s=2.4, gain_db=-20),
     b(M(4, "dit") + 0.1, "bois", gain_db=-14), b(M(4, "cru") + 0.1, "ombre", duree_s=1.2, gain_db=-18),

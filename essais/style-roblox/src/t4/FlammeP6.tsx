@@ -29,9 +29,10 @@ import {
 	DEG, DUREE_P6, FIN_P6, L, M, k01, lis, mx, hash, lacetVers, T_ALLUM, T_ARRET, T_BADGE, T_BLANC, T_BOUL, T_CLIMB0, T_CLIMB1, T_CRI, T_DEMO, T_DEMO_RING, T_EAT_FIN, T_ENVOL, T_FILLE, T_IMP, T_LIVRE, T_MERE_L, T_MERE_OMB, T_OIS_2, T_OIS_M,
 	T_ONDE, T_PALE0, T_POSE, T_PRISE0, T_PRISE1, T_RENDU, T_RISE0, T_RUB0, T_RUE_L, T_SALVE, T_SAUT0, T_SHRINK0, T_SHRINK1, T_TORCHE, T_YEUX, T_LANT, T_FEN, T_RUE, T_FENETRE, T_ORBE0, T_ORBE1,
 	MILO_T, MERLON, GEANT_T, GEANT_V, ECH_V, S0, geantS, geantPos, geantLacet, geantBouche, geantSourire, geantPaupieres, geantPale, geantTord, shrink, lumVille, FENETRE_P, compteur, LANTERNES_V, lanterneOn, PASSANTS_V, priseOmbre,
-	MERE_V, priseMere, ELEVES_V, COME_V, salveK, COME_RUE0, comeRue, LANT_COME, ombreComeRise, OMBRE_FIN,
+	MERE_V, priseMere, flashFen, ELEVES_V, COME_V, salveK, COME_RUE0, comeRue, LANT_COME, ombreComeRise, OMBRE_FIN,
 } from "./FlammeP6Sim";
-import {OmbreP6, gueuleP, RubanOmbre, Filets, Filet, ColonneFeu, Convergence, BouleBlanche, PointsChauds, Insigne, Toque, VisageRouge, Grimoire, formatCompteur} from "./ObjetsFlammeP6";
+import {GrandeSalle, SALLE2} from "./LieuSalle";
+import {OmbreP6, gueuleP, NoirAvale, RubanOmbre, Filets, Filet, ColonneFeu, Convergence, BouleBlanche, PointsChauds, Insigne, Toque, VisageRouge, Grimoire, formatCompteur} from "./ObjetsFlammeP6";
 import mots from "../../episodes/a27-flamme-blanche-p6/mots.json";
 import bouches from "../../episodes/a27-flamme-blanche-p6/bouche.json";
 
@@ -52,7 +53,13 @@ const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 // ---------------------------------------------------------------- lumières
 /** Lune renforcée : l'ombre noire se découpe sur le ciel bleu nuit même quand toutes les lumières de la ville sont éteintes. */
 const NUIT_CLAIRE: Partial<Eclairage4Props> = {...ECL_REF.toitNuit, ciel: [[0, "#1c2c9a"], [0.5, "#3452d0"], [0.85, "#4a6ae4"], [1, "#5a7cf0"]], hemi: ["#7a8cff", "#1c2454", 0.8], soleil: {c: "#c4ceff", i: 3.8, dir: [-10, 16, 12], ombre: 30}};
+/** v4 (21/12/2026) : tant que la ville est éteinte (avant la montée des lumières, ligne 18), le ciel est un bleu nuit profond (luminance divisée par ~2,5), brume et lumière du ciel assombries ; la lune et le halo derrière l'ombre gardent la silhouette lisible. */
+const CIEL_SOMBRE: [number, string][] = [[0, "#04092a"], [0.5, "#091456"], [0.85, "#0a1a58"], [1, "#0a1c52"]];
+const SOMBRE_TER: Partial<Eclairage4Props> = {ciel: CIEL_SOMBRE, brume: ["#080e52", 15, 320], hemi: ["#5a66c0", "#141a42", 0.8]};
+const SOMBRE_VIL: Partial<Eclairage4Props> = {ciel: CIEL_SOMBRE, brume: ["#080c40", 40, 430], hemi: ["#5a66b8", "#161c40", 0.42]};
 /** Village de nuit : lune bleue, lanternes en accents. */
+/** v4 : la salle de l'académie la nuit autour de l'orbe fissurée : lune froide par les vitraux, rien d'autre d'allumé. */
+const ECL_ORBE_VIDE: Partial<Eclairage4Props> = {...ECL_REF.salleJour, hemi: ["#7a86d8", "#10163a", 0.1], soleil: {c: "#b8c8ff", i: 0.7, dir: [-8, 12, 10], ombre: 20}, etal: {expo: 1.0}};
 const NUIT_V: Partial<Eclairage4Props> = {...ECL_REF.toitNuit, amb: "nuit", brume: ["#1c2870", 40, 430], hemi: ["#6a78d8", "#1c2250", 0.5], soleil: {c: "#b4c0ff", i: 2.2, dir: [-6, 30, 8], ombre: 40}};
 
 // ---------------------------------------------------------------- distribution
@@ -135,29 +142,34 @@ const mainTer = (t: number, cote: 1 | -1 = -1, dz = 0.5, dy = -0.1): V3 => {
 const GeantT: React.FC<{t: number; sansBouche?: boolean}> = ({t}) => {
 	const s = geantS(t), six = s > 3.4;
 	const p = geantPos(t), lac = geantLacet(t);
-	return <OmbreP6 tenue={MILO} p={p} lacet={lac} t={t} s={s} a={six ? corpsOmbre(t) : poser({...pose("repos", t, {sol: false}), brasD: [10, 8, 20], brasG: [10, 8, 20], cou: [-4, 0, 0]})} six={six}
-		paup={geantPaupieres(t)} sourire={six ? geantSourire(t) : 0} bouche={six ? geantBouche(t, en("orbe", t)) : 0} pale={geantPale(t)} tord={geantTord(t)} />;
+	return <><OmbreP6 tenue={MILO} p={p} lacet={lac} t={t} s={s} a={six ? corpsOmbre(t) : poser({...pose("repos", t, {sol: false}), brasD: [10, 8, 20], brasG: [10, 8, 20], cou: [-4, 0, 0]})} six={six}
+		paup={geantPaupieres(t)} sourire={six ? geantSourire(t) : 0} bouche={six ? geantBouche(t, en("orbe", t)) : 0} pale={geantPale(t)} tord={geantTord(t)} />{six && t < T_RISE0 && <HaloGeant p={p} s={s} />}</>;
 };
 const GeantV: React.FC<{t: number}> = ({t}) => {
 	const s = geantS(t) * ECH_V;
-	return <OmbreP6 tenue={MILO} p={GEANT_V} lacet={0} t={t} s={s} a={corpsOmbre(t)} paup={geantPaupieres(t)} sourire={geantSourire(t)} bouche={geantBouche(t, en("orbe", t))} pale={geantPale(t)} tord={geantTord(t)} yeuxK={3} />;
+	return <><OmbreP6 tenue={MILO} p={GEANT_V} lacet={0} t={t} s={s} a={corpsOmbre(t)} paup={geantPaupieres(t)} sourire={geantSourire(t)} bouche={geantBouche(t, en("orbe", t))} pale={geantPale(t)} tord={geantTord(t)} yeuxK={3} />{t < T_RISE0 && <HaloGeant p={GEANT_V} s={s} fort />}</>;
 };
+/** Halo bleu froid derrière la tête et le torse de l'ombre géante (additif, derrière elle : il la découpe sur le ciel sombre). */
+const HaloGeant: React.FC<{p: V3; s: number; fort?: boolean}> = ({p, s, fort}) => <>
+	{fort && <><Halo p={[p[0], p[1] + 4.3 * s, p[2] - 1.5 * s]} c="#dfe6ff" s={3.2 * s} o={0.7} /><Halo p={[p[0], p[1] + 4.3 * s, p[2] - 1.5 * s]} c="#6a82ff" s={8 * s} o={0.6} /></>}
+	<Halo p={[p[0], p[1] + 4.3 * s, p[2] - 1.2 * s]} c="#4a62d8" s={6.5 * s} o={0.22} />
+	<Halo p={[p[0], p[1] + 2.2 * s, p[2] - 1.2 * s]} c="#3a50c8" s={11 * s} o={0.1} />
+</>;
 /** Rangées de lumières mangées : à chacune, des filets de lumière filent vers la gueule. */
-const T_ROW = [12.0, 11.3, 9.0, 4.0, 1.0];
+const T_ROW: number[] = [];   // v4 : plus de rangées aspirées pendant les lignes 0-2 (la ville est déjà éteinte)
 const FILETS_T: Filet[] = (() => {
 	const out: Filet[] = [];
 	for (let r = 0; r < T_ROW.length; r++) for (let i = 0; i < 9; i++) {
 		const z = -20 - ((r + 0.2 + 0.6 * hash(i, r)) / 8) * 170, x = (hash(i * 3, r) - 0.5) * (110 + r * 20);
 		out.push({src: [x, -12 + hash(r, i) * 4, z], t0: T_ROW[r] - 0.35 + hash(i, r + 5) * 0.55});
 	}
-	out.push({src: [-14.8, 5.2, -18.8], t0: T_TORCHE - 0.1, c: "#ff9a40"}, {src: [21.3, 2.8, -6], t0: T_TORCHE + 0.05, c: "#ff9a40"});
 	return out;
 })();
 /** Filets des lumières de la ville aspirées, puis tirées vers la paume de Milo. */
 const FiletsT: React.FC<{t: number}> = ({t}) => {
 	if (t > T_EAT_FIN + 1) return null;
 	const s = geantS(t), g = gueuleP(geantPos(t), geantLacet(t), s);
-	return <><Filets liste={FILETS_T} cible={g} t={t} dur={0.9} s={1.6} /><Filets liste={[{src: FENETRE_P, t0: -0.15, c: "#ffd890"}]} cible={g} t={t} dur={1.6} s={3.2} /></>;
+	return <><Filets liste={FILETS_T} cible={g} t={t} dur={0.9} s={1.6} entree={0.15} /><Filets liste={[{src: FENETRE_P, t0: 0.05, c: "#ffd890"}]} cible={g} t={t} dur={0.8} s={3.2} /></>;
 };
 const VilleLum: React.FC<{t: number; points?: boolean}> = ({t, points}) => {
 	const lum = lumVille(t);
@@ -199,8 +211,8 @@ const OndeBlanche: React.FC<{t: number}> = ({t}) => {
 const DIR_V: V3 = [0, 0, -8];
 const MOUTH_V = (t: number): V3 => gueuleP(GEANT_V, 0, geantS(t) * ECH_V);
 const HEAD = (p: V3, dy = 4.65): V3 => [p[0], p[1] + dy, p[2]];
-const LanternesVV: React.FC<{t: number; zc: number; larg?: number}> = ({t, zc, larg = 30}) => <>
-	{LANTERNES_V.map((q, i) => Math.abs(q[2] - zc) < larg ? <LanterneRue5 key={i} p={q} ry={q[0] > 0 ? Math.PI : 0} on={lanterneOn(q[2], t)} t={t} g={i} /> : null)}
+const LanternesVV: React.FC<{t: number; zc: number; larg?: number; ex?: (q: V3) => boolean}> = ({t, zc, larg = 30, ex}) => <>
+	{LANTERNES_V.map((q, i) => Math.abs(q[2] - zc) < larg && !(ex && ex(q)) ? <LanterneRue5 key={i} p={q} ry={q[0] > 0 ? Math.PI : 0} on={lanterneOn(q[2], t)} t={t} g={i} /> : null)}
 </>;
 /** Cage de la lanterne (repère du village) : sert de départ aux filets de lumière. */
 const cageV = (q: V3): V3 => [q[0] + (q[0] > 0 ? -1.1 : 1.1), 5.7, q[2]];
@@ -213,11 +225,12 @@ const Vil: React.FC<VProps> = ({t, nom, te, p, lacet, u = 0, expr = "surpris", a
 		fantome={u > 0.01 ? {k: 0, corps: corpsK(t, u)} : undefined} extraTete={extraTete} regard={regard} objetD={objetD} />
 );
 const OMB_DIR = 168;
-const PassantsV: React.FC<{t: number; ids?: number[]; big?: boolean}> = ({t, ids, big}) => <>
-	{PASSANTS_V.filter((q) => !ids || ids.includes(q.i)).map((q) => {
+const PassantsV: React.FC<{t: number; ids?: number[]; big?: boolean; mains?: boolean; at?: Record<number, V3>}> = ({t, ids, big, at, mains = true}) => <>
+	{PASSANTS_V.filter((q) => !ids || ids.includes(q.i)).map((q0) => {
+		const q = at && at[q0.i] ? {...q0, p: at[q0.i]} : q0;
 		const u = priseOmbre(t, q.t0), mouth = MOUTH_V(t);
 		return <React.Fragment key={q.i}>
-			<Vil t={t} nom={"Pa" + q.i} te={PASS_F[q.i]} p={q.p} lacet={q.lacet} u={u} expr={t < q.t0 + 0.2 ? "surpris" : "peur"} a={u > 0.15 && t < L(6) ? A_MAINS : undefined} humeur="nerveux" />
+			<Vil t={t} nom={"Pa" + q.i} te={PASS_F[q.i]} p={q.p} lacet={q.lacet} u={u} expr={t < q.t0 + 0.2 ? "surpris" : "peur"} a={mains && u > 0.15 && t < L(6) ? A_MAINS : undefined} humeur="nerveux" />
 			{u < 0.45 && <OmbrePlate tenue={{...PASS_F[q.i], silhouetteSansYeux: true} as Tenue4} p={q.p} dir={OMB_DIR + 18 * u} long={0.05 + 1.5 * (1 - u / 0.45)} large={1.0 * (1 - 0.3 * u)} a={pose("repos", 0)} t={t} nom={"Om" + q.i} />}
 			<RubanOmbre pied={q.p} cible={mouth} u={u} t={t} epais={big ? 0.9 : 0.4} />
 		</React.Fragment>;
@@ -322,7 +335,7 @@ const DirV: React.FC<{t: number; parle?: boolean; expr?: Ex}> = ({t, parle, expr
 };
 const T_FEU_ORD_ = L(6) + 0.1;
 const GROUPE_V: React.FC<{t: number}> = ({t}) => <><PassantsV t={t} /><MereV t={t} /><CrowdV t={t} /></>;
-const Rue: React.FC<{t: number; zc?: number; geant?: boolean; larg?: number}> = ({t, zc = 0, geant = true, larg}) => <>{geant && <GeantV t={t} />}<LanternesVV t={t} zc={zc} larg={larg} /></>;
+const Rue: React.FC<{t: number; zc?: number; geant?: boolean; larg?: number; ex?: (q: V3) => boolean}> = ({t, zc = 0, geant = true, larg, ex}) => <>{geant && <GeantV t={t} />}<LanternesVV t={t} zc={zc} larg={larg} ex={ex} /></>;
 /** Tapis rouge assombri de moitié (nuit). */
 const TapisSombre: React.FC = () => <mesh position={[0, 0.07, -5]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[5.9, 74]} /><meshBasicMaterial color="#000" transparent opacity={0.5} depthWrite={false} /></mesh>;
 /** Filet d'une lanterne avalée (insert). */
@@ -449,7 +462,7 @@ const SolTerrasse: React.FC = () => {
 };
 // ---------------------------------------------------------------- plans
 import type {Vue as VueP} from "./FlammeBlanche";
-type Pl = Plan & {suivi?: (t: number) => {de: V3; vers: V3; fov?: number; flou?: number}; sujetF?: (t: number) => V3; eclF?: (t: number) => Partial<Eclairage4Props>};
+type Pl = Plan & {decor?: (t: number) => React.ReactNode; suivi?: (t: number) => {de: V3; vers: V3; fov?: number; flou?: number}; sujetF?: (t: number) => V3; eclF?: (t: number) => Partial<Eclairage4Props>};
 const Vw = (de: V3, vers: V3, fov = 46, a?: V3, aVers?: V3, flou = 0): VueP => ({de, vers, a, aVers, fov, flou});
 type JeuP = Pl["jeu"];
 const TP = (n: string, t: number, vue: VueP, jeu: JeuP, o: Partial<Pl> = {}): Pl => ({n, t, lieu: TE, vue, sujet: null, ecl: NUIT_CLAIRE, jeu, ...o});
@@ -458,51 +471,63 @@ const GROS = (c: V3, az: number, d: number, o: Parameters<typeof gros>[3] = {}) 
 const HM = (t: number): V3 => HEAD(miloPosT(t));
 const MT_HEAD = HEAD(MILO_T), MR_HEAD = HEAD(MERLON);
 const AZ = 218;   // Milo regarde la ville (−z) : la caméra le prend de face, un peu à sa gauche, la main droite (+x) du côté opposé
+const T_3B0 = L(3) + 0.2;
 const FIL_FEU: Filet[] = Array.from({length: 9}, (_, i) => ({src: [(hash(i, 1) - 0.5) * 70, 6 + hash(i, 2) * 38, -32 - hash(i, 3) * 20] as V3, t0: L(9) - 0.2 + i * 0.16, c: "#ff9a40"}));
 const FeuMange: React.FC<{t: number; terrasse?: boolean}> = ({t}) => <Filets liste={FIL_FEU} cible={gueuleP(geantPos(t), 0, geantS(t))} t={t} dur={0.7} s={2.2} />;
 const PLANS_RAW: Pl[] = [
 	// ======================================== ligne 0 : « Dans ce monde, plus ta lumière est forte… plus ton ombre est grande. »
 	TP("0a", 0, Vw([5, 6, -17.5], [0, 16, -110], 45, [3, 6.2, -21], [0, 17, -110]), ({t}) => <TerMonde t={t} sansMilo />, {ecl: {...NUIT_CLAIRE, force: 1.15}}),
-	TP("0b", L(0) + 0.7, Vw([-8, -3, -66], [0, 40, -110], 62, [-6, -2, -70], [0, 46, -110]), ({t}) => <TerMonde t={t} sansMilo />),
-	TP("0c", L(0) + 1.55, Vw([12, 25, -42], [0, 30, -105], 38, [8, 26, -48], [0, 30.5, -105]), ({t}) => <TerMonde t={t} sansMilo />),
+	TP("0b", L(0) + 0.7, Vw([-8, -3, -66], [0, 17.5, -105], 62, [-6, -2, -70], [0, 18, -105]), ({t}) => <><TerMonde t={t} sansMilo /><Lune p={[4, 95, -185]} d={42} /></>),
+	TP("0c", L(0) + 1.55, Vw([12, 25, -42], [0, 19.5, -105], 38, [8, 26, -48], [0, 20, -105]), ({t}) => <TerMonde t={t} sansMilo />),
 	// ligne 1 : « Et la mienne venait d'éteindre toute la ville. »
 	TP("1a", L(1) - 0.05, GROS(MT_HEAD, AZ, 10.5, {dy: -0.3, flou: 2}), ({t}) => <><TerMonde t={t} luneP /><OmbreP6 tenue={MILO} p={[125, -18, 100]} lacet={-133} t={t} s={9.5} a={corpsOmbre(t)} paup={1} sourire={1} bouche={0.5} /></>, {sujet: MT_HEAD, rayon: 2.6, ecl: {...NUIT_CLAIRE, forcePerso: 1.7}}),
-	TP("1b", M(1, "toute") - 0.2, Vw([3, 8, -6], [0, 13, -100], 58, [2, 8.5, -9], [0, 15, -104]), ({t}) => <TerMonde t={t} />),
+	TP("1b", M(1, "toute") - 0.2, Vw([3, 8, -6], [0, 13, -100], 58, [2, 8.5, -9], [0, 15, -104]), ({t}) => <TerMonde t={t} sansMilo />),
 	// ligne 2 (l'Orbe) : « Mille ans enfermée dans une orbe. Ce soir, je mange toutes vos lumières. »
-	TP("2a", L(2) - 0.05, Vw([0, 34, -60], [0, 35, -103], 44, [0, 34.5, -66], [0, 35.5, -103]), ({t}) => <TerMonde t={t} sansMilo />),
-	TP("2b", M(2, "enfermée") - 0.1, Vw([-22, 20, -62], [0, 31, -105], 46, [-16, 22, -68], [0, 31, -105]), ({t}) => <TerMonde t={t} sansMilo />),
-	TP("2c", M(2, "Ce") - 0.05, Vw([6, 22, -62], [0, 24, -103], 40, [4, 22.5, -68], [0, 25, -103]), ({t}) => <TerMonde t={t} sansMilo />),
-	TP("2d", M(2, "mange") - 0.2, Vw([-12, 25, -64], [0, 26, -105], 38, [-8, 25.5, -68], [0, 26.5, -105]), ({t}) => <TerMonde t={t} sansMilo />),
+	TP("2a", L(2) - 0.05, Vw([0, 24, -60], [0, 20.6, -103], 44, [0, 24.5, -66], [0, 21, -103]), ({t}) => <TerMonde t={t} sansMilo />),
+	// v4 : insert de l'orbe fissurée et vide (salle de l'académie la nuit, lune par les vitraux), sur « Mille ans enfermée dans une orbe »
+	{n: "2b", t: M(2, "enfermée") - 0.1, lieu: SA, vue: Vw([2.4, 4.7, -13.6], [0, 3.9, -22], 38, [0.9, 4.3, -15.8], [0, 3.85, -22]), sujet: null, rayon: 3, ecl: ECL_ORBE_VIDE, jeu: () => null,
+		decor: (t) => <><GrandeSalle t={t} bougies={0} foule={false} eleves={false} orbeK={0} orbeFissure nuit /><pointLight position={[SALLE2.orbe[0] + 5.5, 8.5, SALLE2.orbe[2] + 8]} color="#cfd8ff" intensity={110} distance={30} decay={1.5} /><pointLight position={[SALLE2.orbe[0] - 4, 3.6, SALLE2.orbe[2] + 5]} color="#8a9cff" intensity={22} distance={14} decay={1.5} /></>},
+	TP("2c", M(2, "Ce") - 0.05, Vw([6, 22, -62], [0, 21, -103], 40, [4, 22.5, -68], [0, 21.5, -103]), ({t}) => <TerMonde t={t} sansMilo />),
+	// v4 : 3/4 de côté, plan moyen (épaules, ville en dessous), très différent du gros plan 2c
+	TP("2d", M(2, "mange") - 0.2, Vw([-34, 26, -70], [0, 19.5, -105], 46, [-30, 27, -72], [0, 20, -105]), ({t}) => <TerMonde t={t} sansMilo />),
 	// ligne 3 : « Elle avalait les lanternes, les torches, les fenêtres. Rue après rue. »
 	TP("3a", L(3) - 0.05, Vw([0, 10, -30], [0, 22, -110], 56, [0, 12, -36], [0, 22, -110]), ({t}) => <TerMonde t={t} sansMilo />),
-	VP("3b", M(3, "lanternes") - 0.15, Vw([-3.4, 4.6, -80.5], [-6.1, 6.0, -88], 40, [-3.9, 4.9, -81.5], [-6.0, 6.8, -88]), ({t}) => <><Rue t={t} zc={-84} geant={false} /><FiletLanterne t={t} q={[-7.2, 0, -88]} /></>, {sujet: null, ecl: {...NUIT_V, force: 1.1}}),
-	TP("3c", M(3, "torches") - 0.2, Vw([-8.5, 5.8, -12.5], [-14.8, 5.4, -18.8], 40, [-9.5, 6, -13.5], [-14.8, 5.6, -18.8]), ({t}) => <TerMonde t={t} sansMilo />),
-	TP("3d", M(3, "fenêtres") - 0.1, Vw([12, 5, -14], [-6, -2, -60], 56, [8, 5, -20], [-6, -3, -62]), ({t}) => <TerMonde t={t} sansMilo />),
+	// v4 : dans le même plan, le noir de l'ombre (vrilles à liseré violet, masse noire, nappe au sol) arrive sur la lanterne, l'enveloppe, et la flamme meurt
+	VP("3b", T_3B0, Vw([-3.4, 4.6, -80.5], [-6.1, 5.0, -88], 40, [-3.9, 4.9, -81.5], [-6.0, 5.1, -88]), ({t}) => {
+		const u = k01(t, T_3B0, T_3B0 + 0.42), r = k01(t, T_3B0 + 0.45, T_3B0 + 0.65), on = (1 - lis(k01(u, 0.55, 0.9)));
+		return <><Rue t={t} zc={-84} geant={false} ex={(q) => q[0] < 0 && q[2] === -88} /><LanterneRue5 p={[-7.2, 0, -88]} ry={0} on={on} t={t} g={11} /><NoirAvale c={cageV([-7.2, 0, -88])} sol={[-7.2, 0, -88]} u={u} r={r} t={t} /></>;
+	}, {sujet: null, ecl: {...NUIT_V, force: 1.1}}),
+	TP("3c", M(3, "torches") - 0.2, Vw([-8.5, 5.8, -12.5], [-14.8, 5.4, -18.8], 40, [-9.5, 6, -13.5], [-14.8, 5.6, -18.8]), ({t}) => <><TerMonde t={t} sansMilo /><NoirAvale c={[-14.5, 6.1, -18.5]} sol={[-14.5, 0, -18.5]} nappe={false} dec={[5, 1, 6]} u={k01(t, M(3, "torches") - 0.17, M(3, "torches") + 0.33)} t={t} /></>),
+	// v4 : une rangée de fenêtres allumées qui s'éteignent en vague vers l'ombre (flash violet-blanc froid), tête entière dans le cadre
+	TP("3d", M(3, "fenêtres") - 0.1, Vw([12, 5, -14], [-2, -4, -100], 64, [9, 5.5, -20], [-2, -3.5, -100]), ({t}) => <TerMonde t={t} sansMilo />),
 	TP("3e", M(3, "Rue") - 0.1, Vw([0, 30, -6], [0, -18, -90], 60, [0, 36, -4], [0, -18, -86]), ({t}) => <TerMonde t={t} sansMilo />),
 	// ligne 4 : « Puis elle s'est mise à avaler les ombres des gens. Et sans ombre… on s'efface. »
 	VP("4a", L(4) - 0.04, Vw([0, 2, 6], [0, 100, -100], 60, [0, 2.2, 4], [0, 102, -100]), ({t}) => <><Rue t={t} zc={-10} /><FouleCourt t={t} /></>, {sujet: null}),
-	VP("4b", T_RUB0 - 0.2, Vw([-2, 8.5, 23], [-4.2, 2.4, 8], 44, [-2.5, 8.0, 21.5], [-4.2, 2.6, 8]), ({t}) => <><Rue t={t} zc={8} geant={false} /><PassantsV t={t} ids={[0]} /></>, {sujetF: () => [-4.2, 2.6, 8], rayon: 4, ecl: {...NUIT_V, forcePerso: 1.5}}),
+	// v4 : 3/4 face, ruban épais qui monte au-dessus du sous-titre
+	VP("4b", T_RUB0 - 0.2, Vw([5.5, 3.6, -2.2], [-4.2, 3.4, 8], 48, [5.0, 3.8, -1.2], [-4.2, 3.6, 8]), ({t}) => <><Rue t={t} zc={8} geant={false} /><PassantsV t={t} ids={[0]} big mains={false} /></>, {sujetF: () => [-4.2, 3.4, 8], rayon: 4, ecl: {...NUIT_V, forcePerso: 1.6}}),
 	VP("4c", M(4, "gens") - 0.1, Vw([0, 2, 36], [0, 100, -100], 62, [0, 2.4, 38], [0, 104, -100]), ({t}) => <><Rue t={t} zc={0} /><PassantsV t={t} /><MereV t={t} /></>),
-	VP("4d", M(4, "Et") - 0.1, GROS(HEAD([-1, 0, -2]), 205, 10, {dy: -0.1, pas: 2.2, fov: 32, tourne: 14, flou: 0}), ({t}) => <><Rue t={t} zc={-2} geant={false} /><PassantsV t={t} ids={[2]} /></>, {sujet: HEAD([-1, 0, -2]), rayon: 2.6, st: 1560, ecl: {...NUIT_V, forcePerso: 1.9}}),
-	VP("4e", M(4, "s'efface") - 0.2, Vw([2, 4, -9], [0, 4.4, 2], 50, [1, 4.2, -8], [-1, 4.4, 2]), ({t}) => <><Rue t={t} zc={2} geant={false} /><PassantsV t={t} ids={[1, 4]} /><Vil t={t} nom="Vo" te={VILLAGEOIS} p={[1.6, 0, -0.4]} lacet={175} expr="peur" humeur="nerveux" /></>, {sujet: [0, 4.5, 2], rayon: 7, ecl: {...NUIT_V, forcePerso: 1.5}}),
+	VP("4d", M(4, "Et") - 0.1, GROS(HEAD([-1, 0, -2]), 205, 10, {dy: -0.1, pas: 2.2, fov: 32, tourne: 14, flou: 0, vy: -0.68}), ({t}) => <><Rue t={t} zc={-2} geant={false} /><PassantsV t={t} ids={[2]} /></>, {sujet: HEAD([-1, 0, -2]), rayon: 2.6, st: 1250, ecl: {...NUIT_V, forcePerso: 1.9}}),
+	// v4 : deux figurants translucides au centre, éclairés par la lune
+	VP("4e", M(4, "s'efface") - 0.2, Vw([0, 3.3, -10], [0, 3.1, 2], 46, [0.3, 3.5, -9], [0, 3.1, 2]), ({t}) => <><Rue t={t} zc={2} geant={false} /><PassantsV t={t} ids={[1, 4]} mains={false} at={{1: [-1.7, 0, 1.2], 4: [1.9, 0, 2.6]}} /></>, {sujet: [0, 4, 1.8], rayon: 4, ecl: {...NUIT_V, forcePerso: 3, source: {p: [0, 8, -4], c: "#b8c4ff", i: 110, portee: 22}}}),
 	// ligne 5 : « La première qu'elle a tirée, c'était celle de ma mère. »
-	VP("5a", L(5) - 0.04, Vw([-5, 2.4, 27], [1.2, 6.8, 14], 48, [-4, 2.6, 26], [1.2, 7.4, 14]), ({t}) => <><Rue t={t} zc={10} /><MereV t={t} /></>),
-	VP("5b", M(5, "c'était") - 0.4, GROS(HEAD(MERE_V, 4.3), MERE_LAC + 70, 11.5, {dy: -1.1, pas: 1.4, fov: 32}), ({t}) => <><Rue t={t} zc={14} geant={false} /><MereV t={t} sansRuban opaque /></>, {sujet: HEAD(MERE_V, 4.3), rayon: 2.6, ecl: {...NUIT_V, forcePerso: 1.8}}),
+	// v4 : 3/4 face, caméra devant elle (côté ville), plan tenu avec un lent rapprochement ; le ruban d'ombre part de ses pieds dans le même plan
+	VP("5a", L(5) - 0.04, Vw([-5.0, 4.2, 5.6], [1.2, 2.9, 14], 50, [-3.6, 4.0, 7.6], [1.2, 3.2, 14]), ({t}) => <><Rue t={t} zc={10} /><MereV t={t} /></>, {sujet: HEAD(MERE_V, 4.3), rayon: 3, ecl: {...NUIT_V, forcePerso: 1.8}}),
 	TP("5c", M(5, "mère") - 0.25, GROS(MT_HEAD, AZ, 10.5, {dy: -0.2, pas: 0.9}), ({t}) => <TerMonde t={t} luneP />, {sujetF: (t) => HM(t), rayon: 2.6, ecl: {...NUIT_CLAIRE, forcePerso: 1.7}}),
 	// ligne 6 : « Le feu ! Toute l'académie, brûlez-la ! »
-	VP("6a", L(6) - 0.03, GROS(HEAD(DIR_V, 4.9), 230, 9.5, {fov: 32, dy: -0.4, pas: 1.0}), ({t}) => <><Rue t={t} zc={-14} geant={false} /><DirV t={t} parle /></>, {sujet: HEAD(DIR_V, 4.9), rayon: 2.8, st: 1520, ecl: {...NUIT_V, forcePerso: 1.8}}),
+	VP("6a", L(6) - 0.03, GROS(HEAD(DIR_V, 4.9), 230, 9.5, {fov: 32, dy: -0.4, pas: 1.0, vy: -0.65}), ({t}) => <><Rue t={t} zc={-14} geant={false} /><DirV t={t} parle /></>, {sujet: HEAD(DIR_V, 4.9), rayon: 2.8, st: 1250, ecl: {...NUIT_V, forcePerso: 1.8}}),
 	VP("6b", M(6, "l'académie") - 0.1, Vw([-4, 2, 6], [0, 96, -100], 58, [-3, 2.2, 3], [0, 100, -100]), ({t}) => <><Rue t={t} zc={-14} /><DirV t={t} parle /><FeuV t={t} sansColonnes /></>, {sujet: null}),
-	VP("6c", M(6, "brûlez-la") - 0.25, GROS(HEAD(DIR_V, 4.9), 200, 7.5, {fov: 36, dy: -0.4, pas: 1.4, tourne: 12}), ({t}) => <><Rue t={t} zc={-14} geant={false} /><DirV t={t} parle /></>, {sujet: HEAD(DIR_V, 4.9), rayon: 2.8, st: 1520, ecl: {...NUIT_V, forcePerso: 1.8}}),
+	VP("6c", M(6, "brûlez-la") - 0.25, GROS(HEAD(DIR_V, 4.9), 200, 7.5, {fov: 36, dy: -0.4, pas: 1.4, tourne: 12, vy: -0.6}), ({t}) => <><Rue t={t} zc={-14} geant={false} /><DirV t={t} parle /></>, {sujet: HEAD(DIR_V, 4.9), rayon: 2.8, st: 1250, ecl: {...NUIT_V, forcePerso: 1.8}}),
 	// ligne 7 : « Côme et tous les élèves de feu ont tiré en même temps. »
-	VP("7a", M(7, "élèves") - 0.15, GROS(HEAD(COME_V, 4.75), 205, 10, {dy: -0.3, pas: 1.4, fov: 32}), ({t}) => <><Rue t={t} zc={-24} geant={false} /><FeuV t={t} sansColonnes /></>, {sujet: HEAD(COME_V, 4.75), rayon: 2.6, st: 1540, ecl: {...NUIT_V, forcePerso: 1.8, source: {p: [-1.3, 4, -27], c: "#ff9a40", i: 10, portee: 10}}}),
+	VP("7a", M(7, "élèves") - 0.15, GROS(HEAD(COME_V, 4.75), 205, 10, {dy: -0.3, pas: 1.4, fov: 32, vy: -0.68}), ({t}) => <><Rue t={t} zc={-24} geant={false} /><FeuV t={t} sansColonnes /></>, {sujet: HEAD(COME_V, 4.75), rayon: 2.6, st: 1250, ecl: {...NUIT_V, forcePerso: 1.8, source: {p: [-1.3, 4, -27], c: "#ff9a40", i: 10, portee: 10}}}),
 	VP("7b", L(7) - 0.03, Vw([0, 3.6, -44], [0, 4.4, -26], 52, [0, 3.8, -42], [0, 4.4, -26]), ({t}) => <><Rue t={t} zc={-26} geant={false} /><FeuV t={t} sansColonnes /></>, {sujet: [0, 4.4, -24], rayon: 8, ecl: {...NUIT_V, forcePerso: 1.6}}),
 	VP("7c", M(7, "tiré") - 0.2, Vw([5, 3.0, -6], [0, 18, -70], 58, [4, 3.4, -6.5], [0, 22, -70]), ({t}) => <><Rue t={t} zc={-30} /><FeuV t={t} /></>, {sujet: null, ecl: {...NUIT_V, force: 1.1}}),
 	// ligne 8 : « L'ombre a doublé. Plus on l'éclairait… plus elle grandissait. »
 	TP("8a", T_IMP - 0.12, Vw([4, 6, -17.5], [0, 26, -110], 68, [2.5, 6.2, -20], [0, 30, -110]), ({t}) => <TerMonde t={t} sansMilo />, {chocs: [T_IMP]}),
-	VP("8b", M(8, "Plus") - 0.15, Vw([0, 1.6, 0], [0, 112, -100], 64, [0, 1.8, -1.5], [0, 120, -100]), ({t}) => <><Rue t={t} zc={-30} /><FeuV t={t} sansColonnes /></>, {chocs: [T_IMP]}),
+	// v4 : 3/4 de loin, tête, yeux et épaules entiers dans le cadre, lune et halo derrière la silhouette (l'ancien plan de rue était presque noir)
+	TP("8b", M(8, "Plus") - 0.15, Vw([-45, 10, -10], [0, 43, -105], 62, [-43, 11, -14], [0, 44, -105]), ({t}) => <><TerMonde t={t} sansMilo /><Lune p={[63, 130, -238]} d={90} /></>, {chocs: [T_IMP]}),
 	VP("8c", M(8, "grandissait") - 0.4, GROS(HEAD(COME_V, 4.75), 195, 10, {dy: -0.3, pas: 0.5, fov: 32}), ({t}) => <><Rue t={t} zc={-24} geant={false} /><FeuV t={t} sansColonnes /></>, {sujet: HEAD(COME_V, 4.75), rayon: 2.6, ecl: {...NUIT_V, forcePerso: 1.8, source: {p: [-1.3, 4, -28], c: "#ff9a40", i: 12, portee: 10}}}),
 	// ligne 9 (l'Orbe) : « Encore. Votre feu me nourrit. »
-	TP("9a", L(9) - 0.04, Vw([0, 70, -26], [0, 76, -100], 40, [0, 72, -32], [0, 76, -100]), ({t}) => <><TerMonde t={t} sansMilo /><FeuMange t={t} /></>),
+	TP("9a", L(9) - 0.04, Vw([0, 70, -26], [0, 60, -100], 40, [0, 72, -32], [0, 60.5, -100]), ({t}) => <><TerMonde t={t} sansMilo /><FeuMange t={t} /></>),
 	TP("9b", M(9, "nourrit") - 0.5, Vw([-20, 14, -40], [0, 48, -108], 60, [-14, 16, -46], [0, 50, -108]), ({t}) => <><TerMonde t={t} sansMilo /><FeuMange t={t} /></>),
 	// ligne 10 : « Contre une ombre, une lumière forte ne sert à rien. »
 	TP("10a", L(10) - 0.03, GROS(MT_HEAD, AZ, 10.5, {dy: -0.9, pas: 1.1}), ({t}) => <TerMonde t={t} luneP />, {sujet: MT_HEAD, rayon: 2.6, ecl: {...NUIT_CLAIRE, forcePerso: 1.7}}),
@@ -542,7 +567,7 @@ const PLANS_RAW: Pl[] = [
 	// ligne 20 : « Même pas elle. »
 	TP("20a", L(20) - 0.03, Vw([3, 6, -17.5], [0, 30, -110], 70, [2.5, 6.2, -19], [0, 34, -110]), ({t}) => <TerMonde t={t} sansMilo />),
 	// ligne 21 (l'Orbe) : « Non… Non ! »
-	TP("21a", L(21) - 0.03, Vw([0, 80, -26], [0, 86, -100], 46, [0, 82, -32], [0, 86, -100]), ({t}) => <TerMonde t={t} sansMilo />),
+	TP("21a", L(21) - 0.03, Vw([0, 80, -26], [0, 62, -100], 46, [0, 82, -32], [0, 62.5, -100]), ({t}) => <TerMonde t={t} sansMilo />),
 	TP("21b", M(21, "Non", 0, 1) - 0.1, Vw([-24, 20, -40], [0, 45, -108], 62, [-18, 22, -46], [0, 46, -108]), ({t}) => <TerMonde t={t} sansMilo />),
 	// ligne 22 : « J'ai pris toutes ces lumières dans ma main. Elles sont devenues blanches. »
 	TP("22a", L(22) - 0.05, Vw([7, 6.5, -12.5], [0, 6, -26], 52, [6, 6.5, -13.5], [0, 7, -26]), ({t}) => <TerMonde t={t} />, {sujetF: (t) => HM(t), rayon: 3, ecl: {...NUIT_CLAIRE, forcePerso: 1.5}}),
@@ -554,7 +579,7 @@ const PLANS_RAW: Pl[] = [
 	// ligne 24 : « Elle n'a pas disparu. Elle a rendu toutes les ombres. »
 	TP("24a", L(24) - 0.03, Vw([4, 6, -17.5], [0, 30, -110], 70, [2.5, 6.4, -19], [0, 34, -110]), ({t}) => <TerMonde t={t} sansMilo />),
 	VP("24b", M(24, "rendu") - 0.35, Vw([0, 34, 30], [0, 0, 4], 62, [0, 30, 26], [0, 0, 4]), ({t}) => <><Rue t={t} zc={6} geant={false} /><PassantsV t={t} big /><MereV t={t} /><CrowdV t={t} /></>, {ecl: {...NUIT_V, force: 1.3}}),
-	VP("24c", M(24, "toutes") - 0.2, Vw([0, 0, 0], [0, 0, 1], 30), ({t}) => <><Rue t={t} zc={14} geant={false} /><MereV t={t} /></>, {suivi: (t) => {const q = mereV(t), a = palmeV(q, -1, 0.3, 0), b = palmeV(q, 1, 0.3, 0), m: V3 = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2]; return {de: [m[0] - 3.4, m[1] + 0.8, m[2] - 6.2], vers: m, fov: 32, flou: 0};}, sujetF: (t) => {const q = mereV(t), a = palmeV(q, -1, 0.3, 0); return a;}, rayon: 2.8, st: 1560, ecl: {...NUIT_V, forcePerso: 1.7}}),
+	VP("24c", M(24, "toutes") - 0.2, Vw([0, 0, 0], [0, 0, 1], 30), ({t}) => <><Rue t={t} zc={14} geant={false} /><MereV t={t} /></>, {suivi: (t) => {const q = mereV(t), a = palmeV(q, -1, 0.3, 0), b = palmeV(q, 1, 0.3, 0), m: V3 = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2]; return {de: [m[0] - 3.4, m[1] + 0.8, m[2] - 6.2], vers: m, fov: 32, flou: 0};}, sujetF: (t) => {const q = mereV(t), a = palmeV(q, -1, 0.3, 0); return a;}, rayon: 2.8, st: 1250, ecl: {...NUIT_V, forcePerso: 1.7}}),
 	// ligne 25 : « Puis elle est redevenue petite. Juste assez pour tenir derrière moi. »
 	TP("25a", L(25) - 0.03, Vw([10, 14, 32], [0, 10, -50], 56, [8, 12, 30], [0, 8, -50]), ({t}) => <TerMonde t={t} />),
 	TP("25b", M(25, "Juste") - 0.1, GROS([0, 5.1, -13.8], AZ - 8, 12.5, {fov: 38, dy: -0.6, pas: 0.9}), ({t}) => <TerMonde t={t} luneP />, {sujet: [0, 4.4, -13.8], rayon: 5, ecl: {...NUIT_CLAIRE, forcePerso: 1.8}}),
@@ -573,7 +598,7 @@ const PLANS_RAW: Pl[] = [
 	{n: "28g", t: M(28, "blanc") - 0.05, lieu: SA, vue: GROS([7.4, 3.6, 1.6], -90, 10.5, {fov: 36, dy: 0, pas: 0.6, flou: 2}), sujet: [7.4, 4.2, 1.6], rayon: 2.6, ecl: {forcePerso: 1.7}, jeu: ({t}) => <SalleP6 t={t} />},
 	{n: "28f", t: M(28, "blanc") + 0.3, lieu: SA, vue: Vw([2.8, 3.8, -2.4], [2.6, 3.3, -8], 42, [2.6, 3.8, -3.0], [2.6, 3.3, -8]), sujet: null, ecl: {forcePerso: 1.2}, jeu: ({t}) => <SalleP6 t={t} voisins />},
 	// ligne 29 : « Le soir, ma mère a fait un oiseau sur le mur. Mon ombre en a fait un deuxième. »
-	{n: "29a", t: L(29) - 0.03, lieu: CH, vue: Vw([4.4, 7.4, 4.2], [-5.0, 7.0, -7.5], 44, [3.6, 7.4, 3.4], [-4.8, 7.0, -7.5]), sujet: null, ecl: ECL_REF.bougie, jeu: ({t}) => <><MereCh t={t} /><MiloCh t={t} /><Oiseaux t={t} /></>},
+	{n: "29a", t: L(29) - 0.03, lieu: CH, vue: Vw([4.4, 7.4, 4.2], [-5.0, 7.0, -7.5], 44, [3.6, 7.4, 3.4], [-4.8, 7.0, -7.5]), sujet: null, st: 800, ecl: ECL_REF.bougie, jeu: ({t}) => <><MereCh t={t} /><MiloCh t={t} /><Oiseaux t={t} /></>},
 	{n: "29b", t: M(29, "mère") - 0.05, lieu: CH, vue: Vw([5.6, 6.6, 4.2], [-3.6, 3.8, -3.8], 54, [4.2, 6.1, 2.8], [-3.6, 3.9, -4.0]), sujet: [-2.8, 5.2, -6.0], rayon: 4, ecl: {...ECL_REF.bougie, forcePerso: 0.8}, jeu: ({t}) => <><MereCh t={t} /><MiloCh t={t} /><Oiseaux t={t} /></>},
 	{n: "29b2", t: M(29, "mère") + 0.45, lieu: CH, vue: Vw([-0.5, 7.2, -1.2], [-6.5, 7.0, -7.5], 28, [-0.8, 7.2, -1.6], [-6.5, 7.0, -7.5]), sujet: null, ecl: ECL_REF.bougie, jeu: ({t}) => <><MereCh t={t} /><MiloCh t={t} /><Oiseaux t={t} /></>},
 	{n: "29c", t: M(29, "Mon") - 0.12, lieu: CH, vue: Vw([6.5, 7.4, 6.0], [-5.8, 7.3, -7.5], 54, [6.0, 7.4, 5.4], [-5.6, 7.3, -7.5]), sujet: null, ecl: ECL_REF.bougie, jeu: ({t}) => <><MereCh t={t} /><MiloCh t={t} /><Oiseaux t={t} /></>},
@@ -585,12 +610,13 @@ const PLANS_RAW: Pl[] = [
 	TP("31a", L(31) - 0.03, Vw([0, 154, 294], [0, 153, 260], 30, [0, 153.6, 276], [0, 153, 260]), ({t}) => <FenetreTour t={t} />, {ecl: {...NUIT_CLAIRE, force: 1.0}}),
 	TP("31c", T_LIVRE - 0.35, Vw([0.45, 157.4, 260.0], [0.45, 153.35, 260.2], 58, [0.45, 156.8, 260.15], [0.45, 153.35, 260.2]), ({t}) => <FenetreTour t={t} />, {sujet: [0.3, 153.5, 260.2], rayon: 3.0, ecl: {...NUIT_CLAIRE, force: 0.9, forcePerso: 1.0}}),
 	// ligne 32 (la directrice) : « Il y avait deux ombres. Où est la deuxième ? »
-	TP("32a", L(32) - 0.03, GROS([0, 155.3, 257.95], 20, 8.5, {fov: 32, dy: 0, pas: 0.9}), ({t}) => <FenetreTour t={t} />, {sujet: [0, 155.1, 257.95], rayon: 2.4, st: 1560, ecl: {...NUIT_CLAIRE, force: 0.9, forcePerso: 1.7}}),
-	TP("32b", M(32, "Où") - 0.15, GROS([0, 155.6, 257.95], -22, 8.8, {fov: 32, dy: -0.8, pas: 0.9}), ({t}) => <FenetreTour t={t} />, {sujet: [0, 155.1, 257.95], rayon: 2.4, st: 1560, ecl: {...NUIT_CLAIRE, force: 0.6, forcePerso: 1.2}}),
+	TP("32a", L(32) - 0.03, GROS([0, 155.3, 257.95], 20, 8.5, {fov: 32, dy: 0, pas: 0.9, vy: -0.5}), ({t}) => <FenetreTour t={t} />, {sujet: [0, 155.1, 257.95], rayon: 2.4, st: 1250, ecl: {...NUIT_CLAIRE, force: 0.9, forcePerso: 1.7}}),
+	TP("32b", M(32, "Où") - 0.15, GROS([0, 155.6, 257.95], -22, 8.8, {fov: 32, dy: -0.8, pas: 0.9, vy: -0.5}), ({t}) => <FenetreTour t={t} />, {sujet: [0, 155.1, 257.95], rayon: 2.4, st: 1250, ecl: {...NUIT_CLAIRE, force: 0.6, forcePerso: 1.2}}),
 	// ligne 33 : « Dans la rue, Côme rentrait seul. Et derrière lui, son ombre s'est arrêtée. »
 	VP("33a", L(33) - 0.03, Vw([0.2, 1.4, 36], [0, 5.6, 0], 36, [0.4, 1.6, 16], [0.4, 5.3, 1]), ({t}) => <><LanternesVV t={t} zc={-10} /><LanterneRue5 p={LANT_COME} ry={0} on={1} t={t} g={2} /><pointLight position={[0.6, 7, -6]} color="#ffc880" intensity={90} distance={36} decay={1.4} /><ComeRue t={t} /></>, {sujet: null, kf: (k) => k * k, ecl: {...NUIT_V, force: 0.9}}),
 ];
-export const PLANS: Pl[] = [...PLANS_RAW].sort((a, b) => a.t - b.t);
+const sombre = (p: Pl): Pl => p.t < T_RISE0 && (p.lieu === TE || p.lieu === VI) && p.n !== "2b" ? {...p, ecl: {...p.ecl, ...(p.lieu === TE ? SOMBRE_TER : SOMBRE_VIL)}} : p;
+export const PLANS: Pl[] = PLANS_RAW.map(sombre).sort((a, b) => a.t - b.t);
 
 // ---------------------------------------------------------------- scène
 const CamLibre = React.createContext<{de: V3; vers: V3; fov?: number} | null>(null);
@@ -609,9 +635,10 @@ const Scene: React.FC<{t: number; repere?: boolean}> = ({t: tv, repere}) => {
 	const sujet = p.sujetF ? w(p.sujetF(t)) : p.sujet === null ? null : p.sujet ? w(p.sujet) : cam;
 	const net = sujet ?? cam;
 	let decor: React.ReactNode;
-	if (p.lieu === "terrasse") decor = <><TerrasseNuit t={t} ville lum={lumVille(t)} /><SolTerrasse /></>;
+	if (p.lieu === "terrasse") decor = <><TerrasseNuit t={t} ville lum={lumVille(t)} flash={flashFen(t)} lueur={t < T_RISE0 ? "#04061a" : undefined} collines={t < T_RISE0 ? ["#16301f", "#183822", "#122a1a", "#1c3a24"] : undefined} /><SolTerrasse /></>;
 	else if (p.lieu === "village") decor = <Lx.Comp t={t} {...({nuit: p.n === "33a" ? 2 : 1} as object)} />;
 	else decor = <Lx.Comp t={t} />;
+	if (p.decor) decor = p.decor(t);
 	const ef = p.eclF ? p.eclF(t) : {};
 	return (<>
 		<Cam4 v={vue} k={kc} t={t} />
@@ -657,6 +684,8 @@ const BLOCS: Bloc[] = (() => {
 	return out;
 })();
 const COUL: [RegExp, string][] = [[/flamme|feu|bougie|brûlez/i, "#ff8a4a"], [/ombre|noir|éteindre|Non|yeux/i, "#9b8cff"], [/lumière|lanternes|torches|fenêtres|lueur|blanche|lumières/i, "#fff4c8"], [/mère|Côme|insigne|directrice|oiseau|livre/i, "#ffd93b"]];
+/** v4 : plans sur le visage violet de l'ombre : les mots restent blancs (le violet ne se lit pas sur la gueule). */
+const SUR_OMBRE = new Set(["0a", "0b", "0c", "1a", "1b", "2a", "2c", "2d", "9a", "9b", "20a", "21a", "21b"]);
 const SousTitres: React.FC<{f: number}> = ({f}) => {
 	const t = f / 30;
 	if (t > FIN_P6 - 0.12) return null;
@@ -665,8 +694,8 @@ const SousTitres: React.FC<{f: number}> = ({f}) => {
 	const b = BLOCS[j], suiv = BLOCS[j + 1];
 	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
 	let pi = 0; for (let q = 0; q < PLANS.length; q++) if (t >= PLANS[q].t) pi = q;
-	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
-	const c = COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
+	const s = interpolate(spring({frame: Math.max(0, Math.round((t - (b.debut - 0.03)) * 30)), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.9, 1]);
+	const c = SUR_OMBRE.has(PLANS[pi].n) ? "#ffffff" : COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
 	return (
 		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1250}}>
 			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>

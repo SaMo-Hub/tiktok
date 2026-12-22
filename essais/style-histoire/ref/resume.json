@@ -1,0 +1,102 @@
+{
+ "2IoM5KZNTvQ": {
+  "duree": 80.034,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 18,
+  "plan_median_s": 4.2,
+  "plans_par_min": 13.5,
+  "premiere_coupe_s": 1.22
+ },
+ "4JTpX2wPYu4": {
+  "duree": 72.314,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 13,
+  "plan_median_s": 5.35,
+  "plans_par_min": 10.8,
+  "premiere_coupe_s": 7.8
+ },
+ "G-4NtKNZYtw": {
+  "duree": 47.934,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 10,
+  "plan_median_s": 3.44,
+  "plans_par_min": 12.5,
+  "premiere_coupe_s": 3.32
+ },
+ "IQSpWEA1BL4": {
+  "duree": 70.794,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 13,
+  "plan_median_s": 4.68,
+  "plans_par_min": 11.0,
+  "premiere_coupe_s": 4.68
+ },
+ "VmAodg8mm_0": {
+  "duree": 68.894,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 14,
+  "plan_median_s": 4.93,
+  "plans_par_min": 12.2,
+  "premiere_coupe_s": 9.28
+ },
+ "d2M7KDDePCM": {
+  "duree": 72.814,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 17,
+  "plan_median_s": 3.33,
+  "plans_par_min": 14.0,
+  "premiere_coupe_s": 9.02
+ },
+ "gnhlnzT18s8": {
+  "duree": 83.634,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 10,
+  "plan_median_s": 6.97,
+  "plans_par_min": 7.2,
+  "premiere_coupe_s": 25.58
+ },
+ "kSHMhrcBgvc": {
+  "duree": 72.854,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 13,
+  "plan_median_s": 4.12,
+  "plans_par_min": 10.7,
+  "premiere_coupe_s": 15.1
+ },
+ "sZYePl9PEGg": {
+  "duree": 81.394,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 34,
+  "plan_median_s": 1.23,
+  "plans_par_min": 25.1,
+  "premiere_coupe_s": 3.53
+ },
+ "zseR9cUS8Os": {
+  "duree": 69.554,
+  "w": 1080,
+  "h": 1920,
+  "fps": 60.0,
+  "plans": 11,
+  "plan_median_s": 5.0,
+  "plans_par_min": 9.5,
+  "premiere_coupe_s": 4.1
+ }
+}

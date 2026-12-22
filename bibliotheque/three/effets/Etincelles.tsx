@@ -8,7 +8,7 @@ import {useThree} from "@react-three/fiber";
 
 type V3 = [number, number, number];
 const alea = (s: number) => {let x = s * 9301 + 49297; return () => {x = (x * 9301 + 49297) % 233280; return x / 233280;};};
-const texEtoile = (() => {
+export const texEtoile = (() => {
 	let t: THREE.CanvasTexture | null = null;
 	return () => {
 		if (t) return t;

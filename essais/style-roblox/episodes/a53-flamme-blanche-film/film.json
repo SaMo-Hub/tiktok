@@ -1,0 +1,1411 @@
+[
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, à quinze ans, une orbe choisit ton pouvoir.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Rouge, le feu : tu commandes l'armée.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Bleu, l'eau : tu remplis les fontaines du roi.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Vert, la terre : tu bâtis ses remparts.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Violet, la foudre : une chance sur mille.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Et blanc, la lumière… tu allumes les lanternes. Comme presque tout le monde.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Et si l'orbe reste vide… on te jette hors des murs.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Moi, c'est Milo. Ma mère recoud les habits des riches, avec une seule bougie.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Son seul pouvoir : faire danser des ombres sur le mur.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Mais cet hiver, elle tousse de plus en plus. Et les guérisseurs ne soignent que les familles de l'académie.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 10,
+  "qui": "mere",
+  "texte": "Entre à l'académie, Milo. Pour nous deux.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Le jour de la cérémonie, toute l'académie était là.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Naïa a fait monter une vague jusqu'aux vitraux.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Bastien a fendu le sol en deux.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Puis Côme, le fils du gouverneur. Sa flamme a léché le plafond.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Toute la salle s'est levée d'un bond.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 16,
+  "qui": "come",
+  "texte": "Dépêche-toi, le paysan.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "J'ai posé la main. J'ai pensé à ma mère.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "L'orbe est devenue sombre. Tout le monde a cru qu'elle était vide.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 19,
+  "qui": "directrice",
+  "texte": "Aucun pouvoir. Sortez-le.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Deux gardes m'ont attrapé par les bras.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 21,
+  "qui": "come",
+  "texte": "Pas d'académie, pas de guérisseur. Dommage pour ta mère.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Ils m'ont traîné devant toute l'académie… et jeté dehors, sous la pluie.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Tout le monde riait. Personne n'a vu que mon ombre était restée devant l'orbe.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Ni que mon orbe n'était pas vide. Dedans, quelque chose venait d'ouvrir les yeux.",
+  "avant": "Ni que dedans, quelque chose venait d'ouvrir les yeux.",
+  "etat": "reecrite",
+  "raison": "on comprend que l'orbe n'était pas vide"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 25,
+  "qui": "orbe",
+  "texte": "Mille ans que personne n'a eu l'ombre.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 26,
+  "qui": "orbe",
+  "texte": "Ta mère, je peux la sauver… si tu me laisses sortir.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Mon pouvoir, c'était l'ombre. Le plus rare, et le plus craint. Je ne l'ai dit à personne.",
+  "avant": "Je ne l'ai dit à personne. Pas même à ma mère.",
+  "etat": "reecrite",
+  "raison": "le pouvoir de Milo est enfin nommé"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Cette nuit-là, sur le toit, j'ai ouvert la main.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Et mon ombre a avalé toutes les flammes de la ville. D'un coup.",
+  "avant": "Et toutes les flammes de la ville se sont éteintes d'un coup.",
+  "etat": "reecrite",
+  "raison": "on sait qui éteint la ville (avant : les flammes s'éteignaient sans cause)"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Il ne restait qu'une lumière. La mienne.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Et derrière moi, sur les toits, mon ombre faisait la taille de la ville.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 32,
+  "qui": "narr",
+  "texte": "Et là-haut, dans la tour de la directrice, une fenêtre s'est rallumée.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 33,
+  "qui": "directrice",
+  "texte": "La dernière fois qu'un élève a eu l'ombre…",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 34,
+  "qui": "directrice",
+  "texte": "il a fallu reconstruire la ville.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a22-flamme-blanche",
+  "ligne": 35,
+  "qui": "directrice",
+  "texte": "Trouvez-le. Avant le tournoi.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Personne ne s'était jamais battu avec la lumière.",
+  "avant": "Dans ce monde, personne ne s'est jamais battu avec la lumière.",
+  "etat": "reecrite",
+  "raison": "plus de « Dans ce monde » en milieu de film"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Mon orbe est devenue sombre, et on m'a jeté de l'académie.",
+  "etat": "coupee",
+  "raison": "rappel de la partie 1"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Le lendemain, tous les gardes de la ville cherchaient celui qui avait éteint les flammes.",
+  "avant": "Depuis, tous les gardes de la ville cherchent celui qui a éteint les flammes, d'un seul geste.",
+  "etat": "reecrite",
+  "raison": "temps du récit (passé)"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Ils me cherchaient, moi.",
+  "avant": "Ils me cherchent, moi.",
+  "etat": "reecrite",
+  "raison": "temps du récit"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Ma mère toussait de plus en plus. Et le guérisseur ne m'a même pas ouvert sa porte.",
+  "avant": "Ma mère tousse de plus en plus. Le guérisseur ne m'a même pas ouvert la porte.",
+  "etat": "reecrite",
+  "raison": "temps du récit"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Alors, sur la porte de la ville, j'ai lu l'affiche du tournoi d'hiver.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Si tu bats un élève de l'académie… tu prends sa place. Et avec elle, le guérisseur pour ma mère.",
+  "avant": "Si tu bats un élève de l'académie… tu prends sa place.",
+  "etat": "reecrite",
+  "raison": "on dit pourquoi le tournoi compte"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Il me fallait un pouvoir de combat. Je n'avais que la lumière.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Alors chaque nuit, hors des murs, j'ai essayé de la serrer.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "La première nuit, elle m'a brûlé la main.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "La troisième, elle est devenue dure. Une lame.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "La cinquième, je sautais de lanterne en lanterne, plus vite qu'un éclair.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Mais plus ma lumière brillait… plus mon ombre grandissait.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Une nuit, un mur s'est écroulé sur moi. Mon ombre l'a retenu. Toute seule.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 14,
+  "qui": "orbe",
+  "texte": "Laisse-moi sortir une nuit… et ta mère respirera.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "J'ai dit non.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Le jour des inscriptions, toute l'académie était dans l'arène.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 17,
+  "qui": "come",
+  "texte": "Le paysan veut se battre ? Avec quoi ?",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "J'ai allumé une étincelle.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Toute l'arène a éclaté de rire.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 20,
+  "qui": "come",
+  "texte": "Parfait. Il nous éclairera pendant qu'on le frappe.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Puis la directrice est descendue. Elle a regardé l'ombre de chaque candidat.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 22,
+  "qui": "directrice",
+  "texte": "Celui qui a éteint la ville est ici.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Alors, sous mes pieds, mon ombre est allée se cacher sous celle de Côme.",
+  "avant": "Sous mes pieds, mon ombre s'est glissée sous celle de Côme.",
+  "etat": "reecrite",
+  "raison": "on comprend que c'est une cachette (servira en partie 4)"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "La directrice est passée devant nous… sans rien voir.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Cette nuit-là, ma mère n'arrivait plus à respirer.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Alors j'ai dit oui.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Mon ombre est sortie par la fenêtre, a glissé sur les toits, et s'est couchée sur elle.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Ma mère a dormi toute la nuit. Sans tousser.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Au matin, elle a allumé sa bougie pour me faire un oiseau sur le mur.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Elle souriait.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Mais sur le mur… il n'y avait plus d'ombre. Ni l'oiseau, ni ses mains, ni elle.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a23-flamme-blanche-p2",
+  "ligne": 32,
+  "qui": "orbe",
+  "texte": "Tu ne m'as pas demandé le prix.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, une lumière n'a jamais battu un élève de l'académie.",
+  "etat": "coupee",
+  "raison": "redite de la partie 2 ; l'idée passe à la ligne 6"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ma mère n'avait plus d'ombre. Et le bout de ses doigts devenait transparent.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 2,
+  "qui": "orbe",
+  "texte": "Sans ombre, on s'efface. Elle a jusqu'à la fin du tournoi.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 3,
+  "qui": "orbe",
+  "texte": "Laisse-moi sortir devant tout le monde… et je lui rends la sienne.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Mais si la directrice voit mon ombre, je finis au cachot. Et ma mère, seule.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Alors j'allais gagner avec la lumière. Seulement la lumière.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "L'arène. Vingt mille personnes. Et jamais une lumière n'y avait gagné un combat.",
+  "avant": "L'arène. Vingt mille personnes. Premier combat.",
+  "etat": "reecrite",
+  "raison": "reprend l'enjeu de la ligne coupée"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Bastien. La terre. Deux fois ma taille.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 8,
+  "qui": "come",
+  "texte": "Dix pièces qu'il ne tient pas trois secondes !",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Bastien a frappé le sol. L'arène s'est soulevée sous mes pieds.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "J'ai coupé un rocher. Puis un autre. Il en lançait dix.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Le dernier m'a écrasé contre le mur.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Je ne pouvais pas l'approcher. Mais la lumière, ça chauffe.",
+  "avant": "Je ne pouvais pas le frapper. Mais je pouvais chauffer.",
+  "etat": "reecrite",
+  "raison": "l'idée du verre devient évidente"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "J'ai pris tout le soleil de l'arène… et je l'ai serré dans un seul point.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Sous ses pieds, le sable est devenu rouge. Puis blanc. Puis du verre.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Bastien a frappé le sol. Rien. Le verre, ce n'est plus de la terre.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Il a glissé. Un seul coup de lumière, et il a traversé la barrière.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Personne n'a applaudi. Ils n'avaient jamais vu la lumière gagner.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Puis Côme s'est levé. Et il a applaudi. Lentement.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 19,
+  "qui": "come",
+  "texte": "Joli. Mais ton ombre… elle est en retard sur toi.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "J'ai baissé les yeux. Mon ombre bougeait après moi. Comme si elle était vivante.",
+  "avant": "J'ai baissé les yeux. Il avait raison.",
+  "etat": "reecrite",
+  "raison": "on explique la réplique de Côme"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Puis ce fut le tour de Côme. Contre Naïa. L'eau.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Tout le monde sait que l'eau éteint le feu.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Naïa l'a enfermé dans une colonne d'eau, haute comme une tour.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Mais à l'intérieur… son feu brûlait encore. Bleu.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "La colonne s'est mise à bouillir. Puis elle a explosé en vapeur.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Naïa est tombée à genoux. Il ne l'a même pas regardée.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 27,
+  "qui": "come",
+  "texte": "Ton tour viendra, paysan.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Le soir, ma mère n'arrivait plus à tenir sa cuillère. Ses bras s'effaçaient jusqu'aux coudes.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 29,
+  "qui": "mere",
+  "texte": "Ne t'inquiète pas pour moi. Gagne, c'est tout.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "À minuit, ils ont affiché les combats du lendemain.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Demi-finale. Contre Zéphine. La foudre. Une chance sur mille.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 32,
+  "qui": "narr",
+  "texte": "Personne n'avait jamais tenu une seconde contre elle.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a24-flamme-blanche-p3",
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Et sous mon lit, dans le noir… mon ombre riait.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "On dit que la foudre ne frappe jamais deux fois. Zéphine, si. Cent fois par seconde.",
+  "avant": "Dans ce monde, la foudre ne frappe jamais deux fois. Zéphine, si. Cent fois par seconde.",
+  "etat": "reecrite",
+  "raison": "plus de « Dans ce monde » en milieu de film"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Ma mère s'effaçait jusqu'aux épaules. Il me restait deux combats.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Zéphine est entrée en souriant. Elle n'avait jamais perdu.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le gong. Je ne l'ai même pas vue partir.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Un éclair dans le dos. Un autre au visage. Un autre dans les jambes.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Elle frappait de partout. Je frappais du vide.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Au dixième, je suis tombé à genoux.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 7,
+  "qui": "orbe",
+  "texte": "Elle va te tuer. Laisse-moi faire.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Mon ombre a commencé à se lever. Toute seule. Devant vingt mille personnes.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Non. J'ai planté ma main dans le sable, et je l'ai retenue.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Puis j'ai compris. La foudre est rapide. Mais la lumière, c'est ce qu'il y a de plus rapide au monde.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Et autour de l'arène, il y avait cent torches. Ma lumière pouvait sauter de l'une à l'autre.",
+  "avant": "Et autour de l'arène, il y avait cent torches. Cent portes pour ma lumière.",
+  "etat": "reecrite",
+  "raison": "le mécanisme dit en clair (rappel de l'entraînement)"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "J'ai sauté dans la première flamme. Puis dans toutes les autres. Plus vite que son éclair.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Elle frappait à gauche. J'étais à droite. Elle frappait à droite. J'étais au-dessus.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Pour la première fois, Zéphine a eu peur.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Un seul coup. Ma lame. Son éclair s'est brisé comme du verre.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Elle est restée assise dans le sable. Puis elle a souri.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "« Personne ne m'avait jamais touchée », elle a dit.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "L'arène criait mon nom. Pas celui de Côme. Le mien.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Côme ne riait plus.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Le soir, il m'attendait dans le couloir, sous l'arène.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 21,
+  "qui": "come",
+  "texte": "Je sais ce qu'il y a dans ton ombre. Je l'ai sentie sous la mienne.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 22,
+  "qui": "come",
+  "texte": "Demain, tu perds la finale. Sinon, je dis tout à la directrice.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "J'ai pensé à ma mère. On ne voyait presque plus que son visage.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Et j'ai dit non.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Une heure plus tard, les gardes ont enfoncé notre porte.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 26,
+  "qui": "directrice",
+  "texte": "Enchaînez-le. Il ne verra pas la finale.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a25-flamme-blanche-p4",
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Côme allait gagner sans combattre. Et ma mère avait jusqu'au coucher du soleil.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Le soir de la finale, j'étais au fond d'un cachot. Seul avec mon ombre.",
+  "avant": "Dans ce monde, plus ta lumière est forte, plus ton ombre est grande. La mienne vivait dans une orbe. Et le soir de la finale, on m'a jeté au cachot avec elle.",
+  "etat": "reecrite",
+  "raison": "rappel de la règle inutile ici, on enchaîne"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Pas une bougie. Pas une fenêtre. Ma lumière ne s'allumait même plus.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Au-dessus, j'entendais l'arène. Le soleil se couchait.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 3,
+  "qui": "orbe",
+  "texte": "Dans le noir complet, c'est moi le plus fort. Laisse-moi ouvrir.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Puis une petite lueur violette est passée sous la porte.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Zéphine. Elle avait volé la clé.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "« Cours. Ta mère est dans les tribunes », elle m'a dit.",
+  "avant": "« Cours. Ta mère est dans les tribunes. »",
+  "etat": "reecrite",
+  "raison": "on sait qui parle"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Ils l'avaient portée sur une chaise. On ne voyait plus que son sourire.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Je suis entré dans l'arène au moment où la directrice levait la main de Côme.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 9,
+  "qui": "come",
+  "texte": "Le paysan veut perdre devant sa mère ?",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Il n'a pas attendu le gong.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Un mur de feu. Puis un deuxième. Puis toute l'arène en flammes.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Ma lame a fondu. Ma lumière a tremblé. Puis elle s'est éteinte.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Côme a levé les bras. Un dragon de feu est monté au-dessus des tours.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Il brillait si fort que toute l'arène est devenue blanche.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Et derrière moi… mon ombre faisait la taille de l'arène.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Plus la lumière est forte, plus l'ombre est grande. Et c'est le feu de Côme qui rendait la mienne géante.",
+  "avant": "Plus la lumière est forte, plus l'ombre est grande. C'est Côme qui me l'avait donnée.",
+  "etat": "reecrite",
+  "raison": "la cause dite en clair"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "J'ai regardé ma mère. Elle a hoché la tête.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Alors, pour la première fois… je l'ai laissée sortir.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Six yeux se sont ouverts au-dessus des gradins.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 20,
+  "qui": "directrice",
+  "texte": "L'ombre… Elle est revenue.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Le dragon de Côme a plongé. Mon ombre l'a avalé. D'une bouchée.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 22,
+  "qui": "come",
+  "texte": "C'est impossible… Tu n'as aucun pouvoir !",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "J'en ai deux.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Un coup de lumière. Un coup d'ombre. En même temps.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Côme a traversé le mur de l'arène.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Ma mère s'est levée de sa chaise. Elle avait de nouveau des mains. Et une ombre.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "L'ombre avait tenu parole. Ma mère s'est levée. Elle avait de nouveau des mains. Et une ombre.",
+  "avant": "Puis mon ombre s'est retournée vers moi. Et elle a souri.",
+  "etat": "reecrite",
+  "raison": "on comprend pourquoi la mère guérit"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 28,
+  "qui": "orbe",
+  "texte": "Merci, Milo. Maintenant, c'est mon tour.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a26-flamme-blanche-p5",
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Et toutes les lumières de la ville se sont éteintes.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, plus ta lumière est forte… plus ton ombre est grande.",
+  "etat": "coupee",
+  "raison": "rappel : la partie 5 vient de finir sur la ville éteinte"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Et la mienne venait d'éteindre toute la ville.",
+  "etat": "coupee",
+  "raison": "redite de la dernière phrase de la partie 5"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 2,
+  "qui": "orbe",
+  "texte": "Mille ans enfermée dans une orbe. Ce soir, je mange toutes vos lumières.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Elle avalait les lanternes, les torches, les fenêtres. Rue après rue.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Puis elle s'est mise à avaler les ombres des gens. Et sans ombre… on s'efface.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "La première qu'elle a tirée, c'était celle de ma mère.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 6,
+  "qui": "directrice",
+  "texte": "Le feu ! Toute l'académie, brûlez-la !",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Côme et tous les élèves de feu ont tiré en même temps.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "L'ombre a doublé. Plus on l'éclairait… plus elle grandissait.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 9,
+  "qui": "orbe",
+  "texte": "Encore. Votre feu me nourrit.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Contre une ombre, une lumière forte ne sert à rien.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Mais une lumière qui vient de tous les côtés à la fois… ne fait pas d'ombre.",
+  "avant": "Il fallait une lumière qui vient de partout à la fois. Celle-là ne fait pas d'ombre.",
+  "etat": "reecrite",
+  "raison": "la clé du final, en une phrase simple"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Alors je suis monté sur le plus haut toit, et j'ai crié.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "« Tous ceux qui ont la lumière… allumez-vous ! »",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Personne n'a bougé. La lumière, c'était le pouvoir dont tout le monde se moquait. Le pouvoir des gens comme moi.",
+  "avant": "Personne n'a bougé. La lumière, c'est le pouvoir des allumeurs. Des gens comme moi.",
+  "etat": "reecrite",
+  "raison": "rappel du début du film"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Puis une fillette a levé la main. Une toute petite lueur.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Puis l'allumeur. Puis le boulanger. Puis toute la rue.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Même ma mère a allumé sa bougie.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Mille lumières. Dix mille. De tous les côtés à la fois.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Et sous dix mille lumières… plus rien n'avait d'ombre.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Même pas elle.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 21,
+  "qui": "orbe",
+  "texte": "Non… Non !",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "J'ai pris toutes ces lumières dans ma main. Elles sont devenues blanches.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Une flamme blanche. Et je l'ai posée sur son cœur.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Elle n'a pas disparu. Elle a rendu toutes les ombres.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Puis elle est redevenue petite. Juste assez pour tenir derrière moi.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 26,
+  "qui": "orbe",
+  "texte": "Tu aurais pu me détruire. Pourquoi ?",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Parce qu'une lumière sans ombre, ça n'existe pas.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Le lendemain, la directrice m'a donné l'insigne de l'académie. Le premier insigne blanc de l'histoire.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Le soir, ma mère a fait un oiseau sur le mur. Mon ombre en a fait un deuxième.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Et ils se sont envolés ensemble.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Mais dans sa tour, la directrice a ouvert un livre fermé depuis mille ans.",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 32,
+  "qui": "directrice",
+  "texte": "Il y avait deux ombres. Où est la deuxième ?",
+  "etat": "gardee"
+ },
+ {
+  "partie": "a27-flamme-blanche-p6",
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Dans la rue, Côme rentrait seul. Et derrière lui, son ombre s'est arrêtée.",
+  "etat": "gardee"
+ }
+]

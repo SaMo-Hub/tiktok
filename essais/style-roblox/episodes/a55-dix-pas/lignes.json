@@ -1,0 +1,261 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, personne n'est jamais revenu de dehors.",
+  "debut": 0.25,
+  "fin": 2.266
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Un mur. Une porte. Et dix pas.",
+  "debut": 2.946,
+  "fin": 4.926
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Huit. Neuf. Dix.",
+  "debut": 5.706,
+  "fin": 7.269
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Au dixième pas, tu disparais. Alors on referme la porte. Vite.",
+  "debut": 9.149,
+  "fin": 12.321
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Ici, les appartements « vue sur mur » sont les plus chers.",
+  "debut": 12.901,
+  "fin": 15.223
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "On a perdu quatre mille ballons. Et quand il y en a un qui retombe, on le brûle. Sans regarder. C'est la règle.",
+  "debut": 15.703,
+  "fin": 20.266
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Moi, c'est Nino. Le dernier ballon, c'était le mien.",
+  "debut": 20.846,
+  "fin": 22.899
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Mon grand frère est allé le chercher. J'ai compté ses pas.",
+  "debut": 23.679,
+  "fin": 26.05
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Depuis, il a son nom sur le mur des disparus.",
+  "debut": 29.13,
+  "fin": 31.027
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Et puis, la semaine dernière, un ballon est retombé dans la cour.",
+  "debut": 32.107,
+  "fin": 34.695
+ },
+ {
+  "ligne": 10,
+  "qui": "garde",
+  "texte": "Au feu ! Personne ne regarde !",
+  "debut": 35.175,
+  "fin": 36.605
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Moi, j'ai regardé. Il y avait une étoile dessus. C'est moi qui l'avais dessinée.",
+  "debut": 37.285,
+  "fin": 40.251
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Et derrière, il y avait trois mots. L'écriture de mon frère.",
+  "debut": 40.931,
+  "fin": 43.429
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "« Compte jusqu'à onze. »",
+  "debut": 44.609,
+  "fin": 45.601
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Onze. Personne n'a jamais compté jusqu'à onze.",
+  "debut": 47.681,
+  "fin": 49.852
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Alors j'ai observé les oiseaux. Dehors, ils disparaissent aussi. Mais le soir, ils reviennent.",
+  "debut": 50.532,
+  "fin": 54.496
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Cette nuit-là, j'ai pris mon ballon, et je suis allé à la porte.",
+  "debut": 55.176,
+  "fin": 57.61
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Il y avait une pancarte. « Ne pas ouvrir. Même un peu. »",
+  "debut": 58.19,
+  "fin": 60.872
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "J'ai ouvert un peu.",
+  "debut": 61.752,
+  "fin": 62.427
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "J'ai coincé le ballon dans la porte. Et j'ai marché.",
+  "debut": 63.307,
+  "fin": 65.483
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Un. Deux. Trois.",
+  "debut": 66.763,
+  "fin": 68.174
+ },
+ {
+  "ligne": 21,
+  "qui": "garde",
+  "texte": "Hé ! Petit ! Reviens !",
+  "debut": 69.254,
+  "fin": 71.228
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Huit. Neuf.",
+  "debut": 71.808,
+  "fin": 72.656
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Dix.",
+  "debut": 73.636,
+  "fin": 73.955
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Onze.",
+  "debut": 77.035,
+  "fin": 77.387
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "J'étais toujours là. Je me suis retourné. Et c'est la ville qui avait disparu.",
+  "debut": 78.667,
+  "fin": 81.908
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Il restait juste une porte entrouverte, au milieu de l'herbe. Et mon ballon, dedans.",
+  "debut": 83.788,
+  "fin": 87.366
+ },
+ {
+  "ligne": 27,
+  "qui": "timo",
+  "texte": "T'en as mis, du temps.",
+  "debut": 88.446,
+  "fin": 89.295
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Ils étaient tous là. Avec leurs enfants. Et les enfants de leurs enfants.",
+  "debut": 91.175,
+  "fin": 94.358
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Quand on la ferme, la porte n'existe plus. Alors ils nous lançaient des ballons. Quatre mille.",
+  "debut": 95.038,
+  "fin": 98.853
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Ça fait cent ans qu'ils nous écrivent. Et nous, on brûlait le courrier.",
+  "debut": 99.433,
+  "fin": 102.359
+ },
+ {
+  "ligne": 31,
+  "qui": "garde",
+  "texte": "Fermez la porte !",
+  "debut": 103.439,
+  "fin": 104.303
+ },
+ {
+  "ligne": 32,
+  "qui": "timo",
+  "texte": "Pousse !",
+  "debut": 114.683,
+  "fin": 115.429
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Ce soir-là, pour la première fois, quelqu'un est revenu de dehors.",
+  "debut": 116.709,
+  "fin": 119.353
+ },
+ {
+  "ligne": 34,
+  "qui": "narr",
+  "texte": "Et dehors, j'ai trouvé une grande pierre, avec les noms des disparus. J'ai cherché celui de mon frère.",
+  "debut": 120.433,
+  "fin": 124.467
+ },
+ {
+  "ligne": 35,
+  "qui": "narr",
+  "texte": "C'était le mien.",
+  "debut": 125.947,
+  "fin": 126.563
+ },
+ {
+  "ligne": 36,
+  "qui": "narr",
+  "texte": "Personne n'avait jamais laissé la porte ouverte. Alors si un ballon tombe chez toi ce soir… lis ce qu'il y a derrière.",
+  "debut": 128.643,
+  "fin": 133.184
+ }
+]

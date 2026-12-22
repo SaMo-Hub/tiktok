@@ -75,6 +75,8 @@ def lire(chemin, vitesse=1.0):
 EFFETS = {  # effets optionnels de `voix_commune` : chaîne de filtres ffmpeg appliquée après le décalage de hauteur
     "orbe": "highpass=f=70,lowpass=f=5200,equalizer=f=180:t=q:w=1:g=3,aecho=0.8:0.55:70|150|260:0.30|0.20|0.12,volume=0.9",
     # a22 v10 (16/12/2026, « on ne l'entend pas bien ») : écho discret et court, présence vers 2-4 kHz, aigus gardés
+    # v19 (22/12/2026) : voix d'un haut-parleur de hall, sobre (passe-bande doux, léger creux de bas-médium, très court écho de pièce), jamais de décalage de hauteur
+    "haut_parleur": "highpass=f=180,lowpass=f=6200,equalizer=f=320:t=q:w=1:g=-2,equalizer=f=2600:t=q:w=1:g=2.5,aecho=0.9:0.6:38|71:0.14|0.07",
     "orbe2": "highpass=f=75,lowpass=f=9000,equalizer=f=160:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1.1:g=4,"
              "aecho=0.9:0.7:35|85:0.16|0.08",
 }
@@ -142,7 +144,11 @@ def main(dossier):
     lignes = [(l[0], l[1], l[2] if len(l) > 2 else 0.0) for l in sc["lignes"]]
     # Émotion par réplique (18/12/2026) : 4ᵉ élément optionnel d'une ligne, {"emotion": "chuchote"} (ou la chaîne seule) → voix « nina:chuchote »
     # (référence `voix/nina/emotions/chuchote.wav`, réglages de `nina`) ; le locuteur reste `nina` (bouche, niveau, vitesse inchangés).
-    emo = {(l[0], l[1].strip()): (l[3].get("emotion") if isinstance(l[3], dict) else l[3]) for l in sc["lignes"] if len(l) > 3 and l[3]}
+    emo = {(l[0], l[1].strip()): (l[3].get("emotion") if isinstance(l[3], dict) else l[3]) for l in sc["lignes"] if len(l) > 3 and l[3] and (l[3].get("emotion") if isinstance(l[3], dict) else l[3])}
+    # Silence dans une réplique (22/12/2026, v19) : 4ᵉ élément {"silence": {"apres": "puis…", "duree": 0.5}} = vrai silence d'au moins `duree` s juste après ce mot
+    sil = {(l[0], l[1].strip()): l[3]["silence"] for l in sc["lignes"] if len(l) > 3 and isinstance(l[3], dict) and l[3].get("silence")}
+    # Vitesse d'une seule réplique (22/12/2026, v17/v20) : 4ᵉ élément {"vitesse": 0.9} (voix commune seulement), remplace la vitesse du locuteur
+    lent = {(l[0], l[1].strip()): float(l[3]["vitesse"]) for l in sc["lignes"] if len(l) > 3 and isinstance(l[3], dict) and l[3].get("vitesse")}
     cache = d / ".voix-edge"; cache.mkdir(exist_ok=True)
     commune = sc.get("voix_commune", {})   # locuteur → voix de outils/voix (ex. {"narr": "sacha"})
     # Valeur = objet {"voix": "sacha", "demi_tons": -5, "effet": "orbe"} : même voix Qwen, hauteur décalée sans changer le débit.
@@ -174,13 +180,23 @@ def main(dossier):
         for q_, t_ in {(q, t) for q, t, _ in lignes if q in commune and nom_ligne(q, t) == nom}:
             mp3, bornes = res[dire(t_)]
             inv = {v: k for k, v in pron.items()}
-            v_ = float(reglage[q_].get("vitesse", vc))
+            v_ = lent.get((q_, t_.strip()), float(reglage[q_].get("vitesse", vc)))
             qwen[(q_, t_.strip())] = (lire(mp3, v_), [(inv.get(b["text"], b["text"]), b["start"] / v_, b["end"] / v_) for b in bornes])
     morceaux = []
     for qui, texte, pause in lignes:
         x, mots = qwen[(qui, texte.strip())] if qui in commune else voix_ligne(cache, qui, texte, ve)
         if qui in reglage and (reglage[qui].get("demi_tons") or reglage[qui].get("effet")):
             x = decaler(x, float(reglage[qui].get("demi_tons", 0)), reglage[qui].get("effet"))
+        if (qui, texte.strip()) in sil:
+            cfg = sil[(qui, texte.strip())]
+            print("  silence : mots de la ligne", [w for w, _, _ in mots])
+            norm = lambda m: m.strip().strip(",.;:!?…").lower()
+            k = next(j for j, (w, _, _) in enumerate(mots) if norm(w) == norm(cfg["apres"]))
+            fin_k, deb_n = mots[k][2], (mots[k + 1][1] if k + 1 < len(mots) else mots[k][2] + 0.1)
+            ajout = max(0.0, float(cfg["duree"]) - max(0.0, deb_n - fin_k))
+            coupe = int((fin_k + max(0.0, deb_n - fin_k) / 2) * SR)
+            x = np.concatenate([x[:coupe], np.zeros(int(ajout * SR), np.float32), x[coupe:]])
+            mots = [(w, s_ + (ajout if j > k else 0), e_ + (ajout if j > k else 0)) for j, (w, s_, e_) in enumerate(mots)]
         idx = np.where(np.abs(x) > 0.01)[0]
         a = max(0, idx[0] - int(0.02 * SR)) if len(idx) else 0
         b = min(len(x), idx[-1] + int(0.05 * SR)) if len(idx) else len(x)

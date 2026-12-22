@@ -22,12 +22,16 @@ Code : `essais/style-roblox/src/t4/TroupeToro.ts`, `TenuesToro.ts`, `Accessoires
 ## Âges et voix (20/12/2026)
 
 - Lycéens, ~16 ans (pas 20 ans : retour de Sacha). Pas de voiture conduite par eux (chauffeur, limousine, scooter).
-- Dorian = voix `dorian` (narrateur et répliques) et Romy = voix `romy`, créées par Sacha dans ElevenLabs le 20/12/2026 (nonchalantes, confiantes, insolentes ; `assets/voix/`) ; **Inès = voix à créer** par Sacha (sûre d'elle, traînante, moqueuse, plus aiguë que Romy). Prompts ElevenLabs : décrire une « young adult, around 19, very youthful voice » (un âge mineur est refusé), « Native French speaker… no English accent », et coller soi-même le texte français.
+- Dorian = voix `dorian` (narrateur et répliques) et Romy = voix `romy`, créées par Sacha dans ElevenLabs le 20/12/2026 (nonchalantes, confiantes, insolentes ; `assets/voix/`) ; Inès = voix `ines` (« Voice 4.1 », blasée, traînante, moqueuse). Prompts ElevenLabs : décrire une « young adult, around 19, very youthful voice » (un âge mineur est refusé), « Native French speaker… no English accent », et coller soi-même le texte français.
 
 ## Règles de la chaîne
 
+- **Pas de musique** (Sacha, 21/12/2026) : voix + bruitages seulement. Bouches qui bougent sur la voix, expressions franches et fréquentes, corps animé sur chaque réplique. Voix : répliques générées dans ElevenLabs v3 avec balises d'émotion puis découpées (le clone local est jugé plat).
+
+- **Animation calée sur la référence (décision de Sacha, 21/12/2026)** : règles chiffrées à la fin de `docs/veille/2026-12-21-toromation-animation.md` (plan médian 0,7 s, 80-100 plans, coupe à chaque réplique, zoom avant sur ~80 % des plans, expressions en coupe sèche, sous-titres karaoké 1-3 mots, écrans de téléphone, bulle de pensée, flashs/aberration/glitch rares, fin muette en montage-récompense). Très gros plans de visage autorisés sur 5-10 % des plans (exception à la règle du kit t4).
+
 - Le titre est une **mauvaise décision ou un test** à la 1ʳᵉ personne (« J'ai… »), compris dès la première image ; chaque épisode est une histoire complète avec un retournement final et une question qui fait commenter.
-- Première vidéo : « J'ai fait semblant d'être pauvre pour tester ma copine » (titre validé par Sacha le 20/12/2026), à écrire en visant 18/20 à la grille `narration-virale` (règle « première vidéo ultra virale » de la racine).
+- Première vidéo : « J'ai fait semblant d'être pauvre pour tester ma copine » (titre validé par Sacha le 20/12/2026), à soigner au maximum (règle « première vidéo ultra virale » de la racine).
 - Les personnages évoluent d'un épisode à l'autre (règle 5 de la racine : jamais le même squelette avec un nouveau titre).
 
 ## À faire

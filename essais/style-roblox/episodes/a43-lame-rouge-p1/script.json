@@ -29,16 +29,6 @@
   ],
   [
    "narr",
-   "Yuna avait huit ans quand une lame rouge a tué ses parents.",
-   0.3
-  ],
-  [
-   "narr",
-   "Cette nuit, elle a eu quinze ans. Et sa lame est devenue rouge.",
-   0.5
-  ],
-  [
-   "narr",
    "Bleu : tu gardes les remparts.",
    0.3
   ],
@@ -49,8 +39,18 @@
   ],
   [
    "narr",
-   "Rouge : la couleur des assassins. On t'enferme. Et personne ne te revoit.",
-   0.35
+   "Rouge : tu es un assassin. On t'enferme, et personne ne te revoit.",
+   0.45
+  ],
+  [
+   "narr",
+   "Yuna, elle, a vu une lame rouge tuer ses parents. Elle avait huit ans.",
+   0.4
+  ],
+  [
+   "narr",
+   "Cette nuit, elle a eu quinze ans… et sa lame est devenue rouge.",
+   0.4
   ],
   [
    "narr",

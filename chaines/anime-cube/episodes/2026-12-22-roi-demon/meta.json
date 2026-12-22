@@ -1,0 +1,48 @@
+{
+  "titre": "Le Roi Démon — partie 1",
+  "serie": "Le Roi Démon",
+  "source": "essais/style-roblox/out/t4/roi-demon/roi-demon-p1-v3.mp4",
+  "atelier": "essais/style-roblox/episodes/a52-roi-demon",
+  "pret_a_publier": true,
+  "rappel": false,
+  "etiquette_ia": false,
+  "duree_s": 97.4,
+  "style": "Moussa City (1re vidéo) : rythme de voix à silences, 60 i/s + flou de mouvement, flou du fond, contour noir, sous-titres mots clés jaunes et cris",
+  "musique": {
+    "fichier": "MONTAGEM SETHRON (super slowed) + 7 Weeks & 3 Days (Instrumental, Slowed), montage musique_a52.py",
+    "attribution": null
+  },
+  "couverture": {
+    "image_s": 0.8,
+    "texte_conseille": "LE ROI DÉMON EST EN 6e"
+  },
+  "texte_tiktok": "Dans ce monde, le Roi Démon renaît tous les 500 ans… et cette fois, il est en sixième 😈 Tu l'avais vu venir ? 👇\n#anime #animation #roblox #histoire #fyp #pourtoi",
+  "titre_youtube": "Le Roi Démon est en 6e… et l'épée sacrée vient de le trouver 😈",
+  "notes": "Partie 1 (cliffhanger : l'épée pointe vers Haru). Script repris de framethesis.studio, noms japonais (décision de Sacha). Heure de sortie à choisir par Sacha.",
+  "publication": {
+    "buffer_post": "6b2a902b8c3a8296d3b6450f",
+    "prevue": "2026-12-22T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-22-roi-demon",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797951528/tiktok/anime-cube/2026-12-22-roi-demon.mp4",
+      "supprime": true
+    },
+    "statut": "publiée",
+    "publiee_le": "2026-12-22T15:56:50.925Z",
+    "lien": "https://tiktok.com/@foumaisvrai1/video/7722157595334610209",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b2aa369c2400027f5e5ed5b",
+        "prevue": "2026-12-26T17:00:00+01:00",
+        "statut": "programmée",
+        "media": {
+          "public_id": "tiktok/anime-cube/2026-12-22-roi-demon-youtube",
+          "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797956454/tiktok/anime-cube/2026-12-22-roi-demon-youtube.mp4"
+        }
+      }
+    }
+  },
+  "statut": "publiée",
+  "version": "v5 (compositions v2, caméra qui fait les transitions, bouches synchronisées)"
+}

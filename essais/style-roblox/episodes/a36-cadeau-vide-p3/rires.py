@@ -17,8 +17,8 @@ for i, (txt, (dt, dl)) in enumerate(zip(TEXTES, poses)):
     mp3 = res[txt][0]
     f = 2 ** (dt / 12)
     ent += ["-i", str(mp3)]
-    filt.append(f"[{i}:a]aresample=48000,asetrate={int(48000*f)},aresample=48000,atempo={1/f:.4f},lowpass=f=5200,volume=0.7,adelay={int((t0+dl)*1000)}|{int((t0+dl)*1000)}[r{i}]")
+    filt.append(f"[{i}:a]aresample=48000,asetrate={int(48000*f)},aresample=48000,atempo={1/f:.4f},lowpass=f=5200,volume=0.7,asetpts=N/SR/TB,adelay={int((t0+dl)*1000)}|{int((t0+dl)*1000)},apad=whole_dur={FIN:.3f}[r{i}]")
     mix.append(f"[r{i}]")
-graph = ";".join(filt) + ";" + "".join(mix) + f"amix=inputs={len(TEXTES)}:normalize=0,apad,atrim=0:{FIN:.3f}[o]"
+graph = ";".join(filt) + ";" + "".join(mix) + f"amix=inputs={len(TEXTES)}:normalize=0:duration=longest[o]"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ent, "-filter_complex", graph, "-map", "[o]", "-ac", "1", str(D / "rires.wav")], check=True)
 print("rires.wav posé à", round(t0, 2), "s")

@@ -20,8 +20,13 @@ TH = [M(10, "lançait") - 0.05, M(10, "boîtes") - 0.12, M(10, "vides") + 0.1]
 T_ENV = round(M(18, "Toutes") - 0.05, 3)
 B = [
     # accroche : minuit moins dix, l'Homme derrière la porte
-    b(0.0, "tictac", duree_s=1.2, gain_db=-13), b(M(0, "l'Homme") - 0.1, "clochettes", duree_s=1.4, gain_db=-16), b(M(0, "l'Homme"), "ombre", duree_s=1.6, gain_db=-16),
-    b(M(0, "il"), "extinction", gain_db=-14), b(M(0, "Il", 0, 1) - 0.1, "tictac", duree_s=1.4, gain_db=-13),
+    # v5 : tic-tac dès l'image 0 ; couvercle + glace sur « pouvoir » ; aspiration grave sur « vole » ; verre sur « l'étoile » ; extinction sur « toujours » ; tic-tac fort sur « dix »
+    b(0.0, "tictac", duree_s=2.4, gain_db=-13), b(M(0, "cadeau") + 0.1, "bois", gain_db=-16), b(M(0, "cadeau") + 0.25, "clochettes", duree_s=1.0, gain_db=-20),
+    b(M(0, "pouvoir") - 0.1, "clochettes", duree_s=1.4, gain_db=-11), b(M(0, "pouvoir") - 0.05, "ding", hz=2637, gain_db=-12),
+    b(M(0, "l'Homme") - 0.1, "ombre", duree_s=1.3, gain_db=-16), b(M(0, "les") - 0.1, "ombre", duree_s=1.4, gain_db=-9), b(M(0, "vole") - 0.15, "whoosh", gain_db=-9), b(M(0, "vole") + 0.1, "ding", hz=1568, gain_db=-12),
+    b(M(0, "l'étoile") - 0.05, "verre", gain_db=-11), b(M(0, "l'étoile") + 0.1, "ding", hz=2093, gain_db=-12),
+    b(M(0, "toujours") - 0.1, "extinction", gain_db=-12),
+    b(M(0, "Il", 0, 2) - 0.1, "tictac", duree_s=1.6, gain_db=-9), b(M(0, "dix") - 0.05, "tictac", duree_s=0.9, gain_db=-8),
     b(L(1) - 0.3, "raclement", duree_s=1.2, gain_db=-14), b(L(1) - 0.2, "grincement", duree_s=1.0, gain_db=-20),
     b(L(1), "ombre", duree_s=3.8, gain_db=-17), b(M(1, "remplit"), "clochettes", gain_db=-22),
     # remplir : souffle chaud, carillon doux

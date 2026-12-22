@@ -1,0 +1,257 @@
+{
+ "duree_s": 166.133,
+ "tonalite": "ré majeur",
+ "tempo": 80,
+ "graine": 1822,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 166.133,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.0,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/ambiance.wav",
+   "gain_db": -6.18
+  },
+  {
+   "t_s": 0.25,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_dore.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 0.85,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_argent.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 3.565,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_dore.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 11.451,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/claque0.wav",
+   "gain_db": -4.0
+  },
+  {
+   "t_s": 12.701,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/claque1.wav",
+   "gain_db": -4.0
+  },
+  {
+   "t_s": 14.555,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/claque2.wav",
+   "gain_db": -4.0
+  },
+  {
+   "t_s": 15.305,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/claque3.wav",
+   "gain_db": -4.0
+  },
+  {
+   "t_s": 16.105,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/claque4.wav",
+   "gain_db": -4.0
+  },
+  {
+   "t_s": 17.313,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/lanterne.wav",
+   "gain_db": -3.0
+  },
+  {
+   "t_s": 18.428,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_argent.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 19.643,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_argent.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 25.259,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_dore.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 25.359,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/cloche0.wav",
+   "gain_db": -10.01
+  },
+  {
+   "t_s": 25.609,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_argent.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 26.109,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_argent.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 27.909,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/cloche1.wav",
+   "gain_db": -10.01
+  },
+  {
+   "t_s": 36.394,
+   "type": "whoosh",
+   "gain_db": -17.0
+  },
+  {
+   "t_s": 36.624,
+   "type": "impact",
+   "gain_db": -16.0
+  },
+  {
+   "t_s": 42.908,
+   "type": "pop",
+   "gain_db": -17.0
+  },
+  {
+   "t_s": 45.835,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/froisse12.wav",
+   "gain_db": -4.01
+  },
+  {
+   "t_s": 48.135,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/froisse12b.wav",
+   "gain_db": -4.01
+  },
+  {
+   "t_s": 55.084,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_argent.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 67.201,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/eclat_dore.wav",
+   "gain_db": -3.01
+  },
+  {
+   "t_s": 71.727,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/froisse18.wav",
+   "gain_db": -4.0
+  },
+  {
+   "t_s": 87.164,
+   "type": "gratte",
+   "gain_db": -11.0
+  },
+  {
+   "t_s": 93.659,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/marteau0.wav",
+   "gain_db": 1.0
+  },
+  {
+   "t_s": 94.209,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/marteau1.wav",
+   "gain_db": 1.0
+  },
+  {
+   "t_s": 94.759,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/marteau2.wav",
+   "gain_db": 1.0
+  },
+  {
+   "t_s": 99.098,
+   "type": "pop",
+   "gain_db": -17.0
+  },
+  {
+   "t_s": 110.458,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/cloche2.wav",
+   "gain_db": -10.01
+  },
+  {
+   "t_s": 130.45,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/rire.wav",
+   "gain_db": 11.06
+  },
+  {
+   "t_s": 148.381,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas0.wav",
+   "gain_db": -7.0
+  },
+  {
+   "t_s": 148.801,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas1.wav",
+   "gain_db": -7.0
+  },
+  {
+   "t_s": 149.221,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas2.wav",
+   "gain_db": -7.0
+  },
+  {
+   "t_s": 149.641,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas3.wav",
+   "gain_db": -7.0
+  },
+  {
+   "t_s": 150.061,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas4.wav",
+   "gain_db": -7.0
+  },
+  {
+   "t_s": 153.251,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/croute.wav",
+   "gain_db": -1.0
+  },
+  {
+   "t_s": 158.181,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas5.wav",
+   "gain_db": -7.0
+  },
+  {
+   "t_s": 158.761,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas6.wav",
+   "gain_db": -7.0
+  },
+  {
+   "t_s": 159.341,
+   "type": "fichier",
+   "fichier": "episodes/v18-jour-nuit-p1/sons/pas7.wav",
+   "gain_db": -7.0
+  }
+ ]
+}

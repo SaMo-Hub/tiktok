@@ -339,7 +339,20 @@ export type Eclairage4Props = {
 	/** (18/12/2026, « La boule à neige ») profondeur de la zone nette en unités du monde (absent = 3,2, ou 2 si flou ≥ 5, comme avant) :
 	 *  ~150 pour une boule de 110 de rayon filmée de dehors (la boule nette, le salon flou). */
 	plageNette?: number;
+	/** (21/12/2026, Anime Cube seulement) flou du décor DERRIÈRE le sujet, force du bokeh (3 à 6 ; 0 = effet monté mais rien de flou).
+	 *  Tout ce qui est plus près que le sujet le plus lointain (`net` et `sujets`) + `margeFond` reste net : pas de flou proche.
+	 *  Absent = rendu identique à avant (aucun effet monté). Garder la prop définie sur tous les plans d'un épisode qui s'en sert. */
+	flouFond?: number;
+	/** marge nette derrière le sujet le plus lointain, en unités (défaut 1,8) */ margeFond?: number;
 };
+// Flou du fond (21/12/2026) : le cercle de confusion de postprocessing vaut smoothstep(0, focusRange, |d − focusDistance|) (d = distance
+// euclidienne à la caméra), canal rouge = devant le point net (flou proche), vert = derrière. On remet le rouge à 0 (rien de ce qui est
+// devant ne floute), on pose le point net au sujet le plus lointain + marge, et la rampe et la force suivent la distance du sujet
+// (plan large : presque rien ne change).
+const COC_AVANT = "gl_FragColor.rg=magnitude*vec2(step(signedDistance,0.0),step(0.0,signedDistance));";
+const COC_FOND = "gl_FragColor.rg=vec2(0.0,magnitude*step(0.0,signedDistance));";
+// rayon du bokeh en pixels = PX_FOND × flouFond × min(1, 14 / distance du sujet)² (5 → 20 px en gros plan à ≤ 14 unités, ~9 à 20, ~2 à 40)
+const MARGE_FOND = 1.8, D_REF_FOND = 14, PX_FOND = 4;
 export const Eclairage4: React.FC<Eclairage4Props> = (p) => {
 	const A = AMBIANCES[p.amb], force = p.force ?? 1, cible = p.cible ?? [0, 0, 0];
 	const R: Reglage = {...A, ciel: p.ciel ?? A.ciel, brume: p.brume ?? A.brume, hemi: p.hemi ?? A.hemi, soleil: {...A.soleil, ...p.soleil}};
@@ -348,7 +361,22 @@ export const Eclairage4: React.FC<Eclairage4Props> = (p) => {
 	// (18/12/2026) la profondeur de champ garde le near/far de la caméra au moment de sa création : on les recopie à chaque image
 	// (une caméra dont near/far ne changent jamais rend exactement comme avant ; « La boule à neige » les change d'un plan à l'autre)
 	const dof = useRef<DepthOfFieldEffect>(null);
-	useFrame(() => {(dof.current?.cocMaterial as unknown as {copyCameraSettings?: (c: THREE.Camera) => void} | undefined)?.copyCameraSettings?.(camera);});
+	useFrame(() => {
+		(dof.current?.cocMaterial as unknown as {copyCameraSettings?: (c: THREE.Camera) => void} | undefined)?.copyCameraSettings?.(camera);
+		const e = dof.current;
+		if (!e || p.flouFond === undefined) return;
+		const m = e.cocMaterial as unknown as THREE.ShaderMaterial & {focusDistance: number; focusRange: number};
+		if (!m.userData.fond) {
+			if (!m.fragmentShader.includes(COC_AVANT)) throw new Error("Eclairage4 flouFond : shader du cercle de confusion inconnu (postprocessing a changé)");
+			m.fragmentShader = m.fragmentShader.replace(COC_AVANT, COC_FOND); m.needsUpdate = true; m.userData.fond = true;
+		}
+		const pts = [...(p.net ? [p.net] : []), ...(p.sujets ?? [])];
+		if (!pts.length) pts.push(new THREE.Vector3(...(p.cible ?? [0, 0, 0])));
+		let d = 0; for (const s of pts) d = Math.max(d, camera.position.distanceTo(s));
+		m.focusDistance = d + (p.margeFond ?? MARGE_FOND);
+		m.focusRange = Math.max(2, 0.5 * d);
+		e.bokehScale = PX_FOND * Math.max(0, p.flouFond) * Math.min(1, D_REF_FOND / Math.max(d, 1)) ** 2;
+	});
 	if (!p.sansCiel) {
 		scene.fog = new THREE.Fog(...R.brume);
 		scene.background = typeof R.ciel === "string" ? new THREE.Color(R.ciel) : degrade("ecl-" + (p.ciel ? JSON.stringify(p.ciel) : p.amb), R.ciel);
@@ -389,6 +417,8 @@ export const Eclairage4: React.FC<Eclairage4Props> = (p) => {
 				{/* worldFocusRange reste constant : le changer recrée l'effet, qui sort alors à basse résolution (image entière floue) ;
 				    la plage nette se règle par focusRange (même unité, réglable à chaud) */}
 				{flou > 0 && <DepthOfField ref={dof} target={net} worldFocusRange={3.2} focusRange={p.plageNette ?? (flou >= 5 ? 2.0 : 3.2)} bokehScale={flou >= 5 ? flou * 1.8 : flou} />}
+					{/* flouFond : sans cible (point net posé à chaque image dans useFrame), worldFocusRange constant */}
+					{flou === 0 && p.flouFond !== undefined && <DepthOfField ref={dof} worldFocusRange={3.2} bokehScale={0} />}
 				<Bloom intensity={etal.halo} luminanceThreshold={Math.max(etal.seuil, 1.35)} luminanceSmoothing={0.3} mipmapBlur radius={etal.rayon} />
 				<primitive object={effet} dispose={null} />
 				<SMAA />

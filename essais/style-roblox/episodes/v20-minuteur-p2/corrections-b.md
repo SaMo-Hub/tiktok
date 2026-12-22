@@ -1,0 +1,10 @@
+# Corrections après la relecture B de la partie 2 (22/12/2026, session principale)
+
+Planche relue : `out/t4/minuteur/p2/relecture-b.jpg`. Bons maintenant : 0b, 30b, 33a, 33b, 33c, 36a, 36b, 36c, 39a, 40a, 47b, 48a, 48b. Il reste :
+
+1. **0a image choc** : le minuteur couvre tout le visage de Lila. Le poignet doit être au premier plan en BAS du cadre (tiers inférieur), écran vers la caméra, chiffres grands ; le visage endormi de Lila entier et net au-dessus, dans le tiers du milieu, avec la trace de larme brillante, l'oreiller mouillé autour (taches humides sombres et brillantes, pas un motif). Rien devant le visage.
+2. **37a et 38a, le don : on ne voit jamais le visage de Lila** (seulement l'arrière de ses cheveux). Lila couchée sur le dos, tête tournée vers Hugo ; caméra au pied du lit côté opposé à Hugo, en 3/4, à hauteur du matelas + un peu : on voit le visage de Lila de 3/4 (yeux mi-clos, sourire fatigué) ET celui d'Hugo de 3/4 face penché vers elle, les mains tenues entre eux sur le drap, la lumière dorée qui va de l'une à l'autre et éclaire les deux visages par en dessous. Garder le contrôle chiffré des mains.
+3. **41a le baiser sur le front** : on ne voit que le sommet du crâne d'Hugo et les cheveux de Lila. Caméra basse de l'autre côté du lit (côté opposé à Hugo), qui regarde vers le haut : visage endormi de Lila de 3/4 au premier plan, Hugo qui se penche de 3/4 face, yeux fermés, lèvres au front. Les deux visages lisibles.
+4. **0c** : la tête d'Hugo est coupée en haut du cadre : le recadrer entier, visage coupable lisible ; enlever l'abat-jour du bas du cadre.
+5. **31b** : jardin en plein soleil puis nuit d'orage en 31c : passer 31b sous un ciel d'orage gris sombre (aube grise, pluie qui commence) ; maman de 3/4 face, visage lisible, Lila dans ses bras la tête sur son épaule, son visage vers la caméra.
+6. **Yeux d'Hugo** : un autre fabricant corrige en ce moment l'expression neutre d'Hugo (paupières trop tombantes, air blasé) dans les fichiers partagés de la troupe. Ne touche pas à son visage ; reprends simplement les fichiers à jour avant de rendre la relecture.

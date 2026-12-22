@@ -170,7 +170,19 @@
         }
       },
       "note": "20/12/2026 (Sacha) : vacances de Noël jusqu'au 03/01/2027 = 10 h, 14 h, 17 h tous les jours (matin, après-midi, soir), puis semaine 7 h 30 / 18 h et week-end 10 h / 17 h. 19/12/2026 : créneau du matin 7 h 30 rétabli tous les jours pour « La deuxième vie » (série du matin). 16/12/2026 : chaîne « Anime Cube » (séries anime en style cubique t4), compte de fou-mais-vrai à renommer @animecube.fr dans l'appli. 17/12/2026 : rappel = brouillon via l'appli Buffer (Sacha ajoute la musique TikTok et publie à la main).",
-      "rappel": true
+      "rappel": true,
+      "aussi": [
+        {
+          "service": "youtube",
+          "nom": "YouTube Shorts",
+          "compte": "second",
+          "buffer_channel": "6b291cc701be4a856c9b004f",
+          "chaine_youtube": "Dans-ce-monde-animation",
+          "file": true,
+          "heure": "17:00",
+          "pourquoi_file": "Buffer n'accepte qu'un Short par jour et par chaîne YouTube : file à part, un par jour, épisodes dans l'ordre (anciens compris)"
+        }
+      ]
     },
     "ville-absurde": {
       "compte": "principal",
@@ -188,7 +200,19 @@
       "note": "17/12/2026 : @flagrantdelire. Matin = série du matin (montagne de cadeaux…), soir = Le mur d'eau. 17/12/2026 : rappel = brouillon (Sacha ajoute la musique TikTok et publie à la main), après le mur d'eau p1 parti sans musique.",
       "compte_tiktok": "flagrantdelire",
       "rappel": true,
-      "rappel_avance_minutes": 60
+      "rappel_avance_minutes": 60,
+      "aussi": [
+        {
+          "service": "youtube",
+          "nom": "YouTube Shorts",
+          "compte": "second",
+          "buffer_channel": "6b291c5701be4a856c9afc33",
+          "chaine_youtube": "Blox Animation",
+          "file": true,
+          "heure": "17:00",
+          "pourquoi_file": "Buffer n'accepte qu'un Short par jour et par chaîne YouTube : file à part, un par jour, épisodes dans l'ordre (anciens compris)"
+        }
+      ]
     }
   }
 }

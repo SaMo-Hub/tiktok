@@ -14,16 +14,20 @@ FIN = round(LG[-1]["fin"] + 0.35, 3)
 b = lambda t, typ, **o: {"t_s": round(t, 3), "type": typ, **o}
 T_SIL0 = LG[16]["fin"] + 0.05
 B = [
-    # ouverture : rugissement (graves superposés), puis le feu du village
+    # ouverture (v4) : rugissement, flanc (« on »), Kael (« Moi »), séquence grise (souvenir : sons assourdis), Lina
     b(0.0, "ombre", duree_s=2.6, gain_db=-8), b(0.0, "impact", gain_db=-5), b(0.02, "forge", gain_db=-8), b(0.1, "whoosh", gain_db=-12),
-    b(M(0, "la") - 0.05, "forge", gain_db=-11), b(M(0, "la") + 0.4, "ombre", duree_s=1.6, gain_db=-16),
-    b(M(0, "Cette") - 0.05, "ombre", duree_s=2.0, gain_db=-14), b(M(0, "À") - 0.1, "whoosh", gain_db=-14), b(M(0, "À"), "impact", gain_db=-14),
-    b(M(1, "Varen") - 0.05, "roche", gain_db=-16), b(M(1, "L'épée") - 0.05, "ding", hz=1976, gain_db=-16), b(M(1, "Et"), "ombre", duree_s=1.6, gain_db=-14), b(M(1, "Et"), "tremble", duree_s=1.4, gain_db=-16),
-    # minuit : les cloches
-    b(M(2, "minuit"), "gong", gain_db=-6), b(M(2, "minuit") + 0.55, "gong", gain_db=-8), b(M(2, "minuit") + 1.1, "gong", gain_db=-9), b(M(2, "minuit") + 1.65, "gong", gain_db=-11),
+    b(M(0, "on") - 0.05, "forge", gain_db=-11), b(M(0, "on") + 0.4, "ombre", duree_s=1.4, gain_db=-17),
+    b(M(0, "Moi") - 0.05, "whoosh", gain_db=-16), b(M(0, "deuxième"), "ding", hz=1319, gain_db=-20),
+    b(M(0, "Dans", n=1) - 0.05, "ombre", duree_s=1.6, gain_db=-22),
+    b(M(0, "la", n=1) - 0.05, "whoosh", gain_db=-16), b(M(0, "la", n=1), "forge", gain_db=-13), b(M(0, "brûlé") - 0.05, "forge", gain_db=-11),
+    b(M(0, "ma", n=1), "ding", hz=988, gain_db=-22),
+    # 1a : la Bête en avance, 1b : « À cause de moi »
+    b(L(1) - 0.04, "ombre", duree_s=2.0, gain_db=-13), b(M(1, "À") - 0.1, "whoosh", gain_db=-14), b(M(1, "À"), "impact", gain_db=-14),
+    # minuit : les cloches (plan 2a : un coup sur « minuit », « cloches », « sonné »)
+    b(M(2, "minuit"), "gong", gain_db=-9), b(M(2, "cloches"), "gong", gain_db=-5), b(M(2, "sonné"), "gong", gain_db=-6), b(M(2, "sonné") + 0.55, "gong", gain_db=-10),
     b(M(2, "Le") - 0.1, "ombre", duree_s=2.6, gain_db=-12), b(M(2, "Le"), "forge", gain_db=-14),
     # première vie : presque rien
-    b(M(3, "Au"), "extinction", gain_db=-16), b(M(3, "Et"), "ombre", duree_s=1.2, gain_db=-24),
+    b(L(3), "extinction", gain_db=-20),
     b(L(4) - 0.04, "impact", gain_db=-10), b(L(4) - 0.04, "forge", gain_db=-10), b(L(4), "whoosh", gain_db=-10),
     # la Bête entre
     b(L(5), "ombre", duree_s=3.0, gain_db=-12), b(M(5, "pas"), "impact", gain_db=-4), b(M(5, "pas"), "tremble", duree_s=1.0, gain_db=-12),
@@ -60,7 +64,7 @@ B = [
 # feu qui crépite en fond pendant le village (hors mine, puits, silence)
 fond = [t / 10 for t in range(0, int(L(17) * 10), 15)]
 for t in fond:
-    if L(3) - 0.1 <= t < L(4) - 0.1 or L(7) + 1.0 <= t < L(11) or T_SIL0 - 0.3 <= t:
+    if M(0, "ma", n=1) <= t < L(1) or L(3) - 0.1 <= t < L(4) - 0.1 or L(7) + 1.0 <= t < L(11) or T_SIL0 - 0.3 <= t:
         continue
     B.append(b(t, "forge", gain_db=-27))
 B.sort(key=lambda e: e["t_s"])

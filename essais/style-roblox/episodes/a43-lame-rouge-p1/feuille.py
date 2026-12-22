@@ -19,18 +19,21 @@ T_ROUGE = M(23, "Rouge") - 0.04
 T_C1 = M(19, "bloqué") - 0.05; T_C2 = M(20, "éclat") - 0.55; T_ECL = M(20, "éclat") + 0.1; T_C3 = M(21, "coup") + 0.1; T_CASSE = M(21, "brisée") - 0.1
 T_CHANT = M(10, "chanter") + 0.15; T_YU_OR = M(16, "Or") - 0.1
 B = [
-    # chambre : nuit, souffle de vent lointain, lame qui s'allume
+    # 0a : la lame rouge s'allume (nuit, vent lointain) ; 0b : trois sabres qui s'allument bleu, or, rouge (v5 : intro réécrite)
     b(0.0, "ombre", duree_s=3.0, gain_db=-22), F(0.0, "allume-rouge", -9), F(0.05, "gronde", -15),
-    F(M(1, "tué") - 0.1, "gronde", -9), b(M(1, "tué") - 0.1, "impact", gain_db=-10),
-    b(L(1) + 0.2, "ombre", duree_s=2.2, gain_db=-20),
-    b(M(2, "Et") + 0.2, "papier", variante="froisse", gain_db=-9), F(M(2, "Et") + 0.9, "tremble", -22),
-    # l'échelle
-    F(M(3, "Bleu") + 0.05, "allume-bleu", -9), F(M(3, "Bleu") + 0.3, "allume-bleu", -12), F(M(3, "Bleu") + 0.55, "allume-bleu", -12),
-    F(M(4, "Or") + 0.05, "allume-or", -9), F(M(4, "Or") + 0.25, "allume-or", -12),
-    b(M(4, "Les") if False else M(4, "tu") + 0.05, "raclement", duree_s=0.6, gain_db=-14),
-    F(L(5) + 0.05, "allume-rouge", -11), b(L(5) + 0.2, "foule", variante="oh", duree_s=1.0, gain_db=-12),
-    b(M(5, "On") + 0.1, "prise", gain_db=-9), b(M(5, "On") + 0.5, "raclement", duree_s=0.9, gain_db=-14),
-    F(M(5, "personne") - 0.1, "grille", -6), F(M(5, "revoit") + 0.2, "gronde", -16),
+    F(M(0, "prend") - 0.2, "allume-bleu", -10), F(M(0, "prend") + 0.16, "allume-or", -10), F(M(0, "prend") + 0.52, "allume-rouge", -9),
+    # l'échelle : bleu, or, rouge
+    F(M(1, "Bleu") + 0.05, "allume-bleu", -9), F(M(1, "Bleu") + 0.3, "allume-bleu", -12), F(M(1, "Bleu") + 0.55, "allume-bleu", -12),
+    F(M(2, "Or") + 0.05, "allume-or", -9), F(M(2, "Or") + 0.25, "allume-or", -12),
+    b(M(2, "tu") + 0.05, "raclement", duree_s=0.6, gain_db=-14),
+    F(M(3, "Rouge") - 0.25, "allume-rouge", -11), b(M(3, "Rouge") + 0.2, "foule", variante="oh", duree_s=1.0, gain_db=-12),
+    b(M(3, "On") + 0.1, "prise", gain_db=-9), b(M(3, "On") + 0.5, "raclement", duree_s=0.9, gain_db=-14),
+    F(M(3, "personne") + 0.1, "grille", -6), F(M(3, "revoit") + 0.2, "gronde", -16),
+    # souvenir (ligne 4) : la lame rouge tue ses parents (jamais montré), puis l'enfant
+    b(L(4) + 0.1, "ombre", duree_s=2.2, gain_db=-20),
+    F(M(4, "tuer") - 0.1, "gronde", -9), b(M(4, "tuer") - 0.1, "impact", gain_db=-10),
+    # 5b : la lame de Yuna devient rouge
+    F(M(5, "rouge") - 0.2, "allume-rouge", -6), F(M(5, "rouge") - 0.1, "gronde", -13), b(M(5, "rouge") + 0.45, "ombre", duree_s=1.2, gain_db=-20),
     b(L(6) + 0.3, "ombre", duree_s=2.0, gain_db=-18), b(M(6, "Lui-même") - 0.1, "gong", gain_db=-14),
     # forge
     b(L(7), "ombre", duree_s=2.4, gain_db=-22), b(M(7, "Devant") - 0.05, "foule", variante="murmure", duree_s=1.0, gain_db=-20),

@@ -18,6 +18,7 @@ import {LIEUX_BOULE} from "./LieuBoule";
 import {LIEUX_PONT} from "./LieuPont";
 import {LIEUX_CORDE} from "./LieuCorde";
 import {LIEUX_LR} from "./LieuxLameRouge";
+import {LIEUX_CB} from "./LieuxCostard";
 import {COULOIR, Couloir, ECL_COULOIR} from "./ObjetsFoudre";
 import {CACHOT, CachotF, ECL_CACHOT} from "./ObjetsFinale";
 import {COUR, CourAcademie, ECL_COUR, ECL_TERRASSE, TERRASSE, TerrasseNuit} from "./LieuNuit";
@@ -59,5 +60,7 @@ export const LIEUX = {
 	...(LIEUX_CORDE as Record<keyof typeof LIEUX_CORDE, Lieu>),
 	/** « La lame rouge » (a43-a48, Anime Cube) : lrCour (props nuit, rouge, rougeP, grille), lrForge (dore, porte, trappe, aube, bougie, rouge…), lrChambre (rouge, lune), lrMaison (souvenir : rouge, lame, ouvert) (LieuxLameRouge.tsx) */
 	...(LIEUX_LR as Record<keyof typeof LIEUX_LR, Lieu>),
+	/** « Costard blanc » cb01 : cbCafe (props mallette, tasses), cbChambre (reflet, sac), cbFete (micro, gateau, fete), cbRue (porte, fenetres), cbLimo (ville) (LieuxCostard.tsx) */
+	...(LIEUX_CB as Record<keyof typeof LIEUX_CB, Lieu>),
 } satisfies Record<string, Lieu>;
 export type NomLieu = keyof typeof LIEUX;

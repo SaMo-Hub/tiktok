@@ -1,5 +1,5 @@
 {
- "duree_s": 86.886,
+ "duree_s": 88.291,
  "tonalite": "ré mineur",
  "tempo": 90,
  "graine": 43,
@@ -8,7 +8,7 @@
  "sections": [
   {
    "debut_s": 0,
-   "fin_s": 86.886,
+   "fin_s": 88.291,
    "ambiance": "silence"
   }
  ],
@@ -33,507 +33,531 @@
    "gain_db": -15
   },
   {
-   "t_s": 5.323,
+   "t_s": 1.743,
    "type": "fichier",
-   "fichier": "episodes/a43-lame-rouge-p1/sons/gronde.wav",
-   "gain_db": -9
-  },
-  {
-   "t_s": 5.323,
-   "type": "impact",
+   "fichier": "episodes/a43-lame-rouge-p1/sons/allume-bleu.wav",
    "gain_db": -10
   },
   {
-   "t_s": 3.722,
-   "type": "ombre",
-   "duree_s": 2.2,
-   "gain_db": -20
+   "t_s": 2.103,
+   "type": "fichier",
+   "fichier": "episodes/a43-lame-rouge-p1/sons/allume-or.wav",
+   "gain_db": -10
   },
   {
-   "t_s": 8.21,
-   "type": "papier",
-   "variante": "froisse",
+   "t_s": 2.463,
+   "type": "fichier",
+   "fichier": "episodes/a43-lame-rouge-p1/sons/allume-rouge.wav",
    "gain_db": -9
   },
   {
-   "t_s": 8.91,
-   "type": "fichier",
-   "fichier": "episodes/a43-lame-rouge-p1/sons/tremble.wav",
-   "gain_db": -22
-  },
-  {
-   "t_s": 9.79,
+   "t_s": 3.658,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-bleu.wav",
    "gain_db": -9
   },
   {
-   "t_s": 10.04,
+   "t_s": 3.908,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-bleu.wav",
    "gain_db": -12
   },
   {
-   "t_s": 10.29,
+   "t_s": 4.158,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-bleu.wav",
    "gain_db": -12
   },
   {
-   "t_s": 11.63,
+   "t_s": 5.497,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-or.wav",
    "gain_db": -9
   },
   {
-   "t_s": 11.83,
+   "t_s": 5.697,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-or.wav",
    "gain_db": -12
   },
   {
-   "t_s": 12.037,
+   "t_s": 5.904,
    "type": "raclement",
    "duree_s": 0.6,
    "gain_db": -14
   },
   {
-   "t_s": 13.108,
+   "t_s": 6.749,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-rouge.wav",
    "gain_db": -11
   },
   {
-   "t_s": 13.258,
+   "t_s": 7.199,
    "type": "foule",
    "variante": "oh",
    "duree_s": 1.0,
    "gain_db": -12
   },
   {
-   "t_s": 14.729,
+   "t_s": 8.956,
    "type": "prise",
    "gain_db": -9
   },
   {
-   "t_s": 15.129,
+   "t_s": 9.356,
    "type": "raclement",
    "duree_s": 0.9,
    "gain_db": -14
   },
   {
-   "t_s": 15.506,
+   "t_s": 9.76,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/grille.wav",
    "gain_db": -6
   },
   {
-   "t_s": 16.399,
+   "t_s": 10.453,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/gronde.wav",
    "gain_db": -16
   },
   {
-   "t_s": 17.217,
+   "t_s": 11.181,
+   "type": "ombre",
+   "duree_s": 2.2,
+   "gain_db": -20
+  },
+  {
+   "t_s": 12.653,
+   "type": "fichier",
+   "fichier": "episodes/a43-lame-rouge-p1/sons/gronde.wav",
+   "gain_db": -9
+  },
+  {
+   "t_s": 12.653,
+   "type": "impact",
+   "gain_db": -10
+  },
+  {
+   "t_s": 17.362,
+   "type": "fichier",
+   "fichier": "episodes/a43-lame-rouge-p1/sons/allume-rouge.wav",
+   "gain_db": -6
+  },
+  {
+   "t_s": 17.462,
+   "type": "fichier",
+   "fichier": "episodes/a43-lame-rouge-p1/sons/gronde.wav",
+   "gain_db": -13
+  },
+  {
+   "t_s": 18.012,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -20
+  },
+  {
+   "t_s": 18.621,
    "type": "ombre",
    "duree_s": 2.0,
    "gain_db": -18
   },
   {
-   "t_s": 20.167,
+   "t_s": 21.572,
    "type": "gong",
    "gain_db": -14
   },
   {
-   "t_s": 21.123,
+   "t_s": 22.527,
    "type": "ombre",
    "duree_s": 2.4,
    "gain_db": -22
   },
   {
-   "t_s": 23.112,
+   "t_s": 24.516,
    "type": "foule",
    "variante": "murmure",
    "duree_s": 1.0,
    "gain_db": -20
   },
   {
-   "t_s": 23.926,
+   "t_s": 25.33,
    "type": "raclement",
    "duree_s": 1.4,
    "gain_db": -12
   },
   {
-   "t_s": 25.354,
+   "t_s": 26.758,
    "type": "forge",
    "gain_db": -14
   },
   {
-   "t_s": 26.588,
+   "t_s": 27.992,
    "type": "impact",
    "gain_db": -17
   },
   {
-   "t_s": 27.003,
+   "t_s": 28.407,
    "type": "forge",
    "gain_db": -20
   },
   {
-   "t_s": 29.247,
+   "t_s": 30.651,
    "type": "ding",
    "hz": 1568,
    "gain_db": -14
   },
   {
-   "t_s": 29.697,
+   "t_s": 31.101,
    "type": "ding",
    "hz": 1760,
    "gain_db": -14
   },
   {
-   "t_s": 30.147,
+   "t_s": 31.551,
    "type": "ding",
    "hz": 1397,
    "gain_db": -14
   },
   {
-   "t_s": 31.069,
+   "t_s": 32.473,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/chant.wav",
    "gain_db": -4
   },
   {
-   "t_s": 31.089,
+   "t_s": 32.493,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/gronde.wav",
    "gain_db": -16
   },
   {
-   "t_s": 32.845,
+   "t_s": 34.249,
    "type": "ombre",
    "duree_s": 1.2,
    "gain_db": -16
   },
   {
-   "t_s": 36.594,
+   "t_s": 37.998,
    "type": "ombre",
    "duree_s": 1.6,
    "gain_db": -17
   },
   {
-   "t_s": 39.046,
+   "t_s": 40.45,
    "type": "forge",
    "gain_db": -16
   },
   {
-   "t_s": 40.61,
+   "t_s": 42.014,
    "type": "papier",
    "variante": "feuille",
    "gain_db": -14
   },
   {
-   "t_s": 41.11,
+   "t_s": 42.514,
    "type": "papier",
    "variante": "feuille",
    "gain_db": -14
   },
   {
-   "t_s": 41.75,
+   "t_s": 43.154,
    "type": "ding",
    "hz": 2349,
    "gain_db": -14
   },
   {
-   "t_s": 45.837,
+   "t_s": 47.241,
    "type": "ding",
    "hz": 2637,
    "gain_db": -6
   },
   {
-   "t_s": 45.837,
+   "t_s": 47.241,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/paillettes.wav",
    "gain_db": -14
   },
   {
-   "t_s": 46.323,
+   "t_s": 47.727,
    "type": "rue",
    "duree_s": 4.0,
    "gain_db": -14
   },
   {
-   "t_s": 46.623,
+   "t_s": 48.027,
    "type": "foule",
    "variante": "murmure",
    "duree_s": 1.8,
    "gain_db": -17
   },
   {
-   "t_s": 49.436,
+   "t_s": 50.84,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-bleu.wav",
    "gain_db": -8
   },
   {
-   "t_s": 50.086,
+   "t_s": 51.49,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-bleu.wav",
    "gain_db": -8
   },
   {
-   "t_s": 50.469,
+   "t_s": 51.873,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-or.wav",
    "gain_db": -7
   },
   {
-   "t_s": 50.669,
+   "t_s": 52.073,
    "type": "foule",
    "variante": "oh",
    "duree_s": 1.0,
    "gain_db": -12
   },
   {
-   "t_s": 50.821,
+   "t_s": 52.225,
    "type": "raclement",
    "duree_s": 0.6,
    "gain_db": -14
   },
   {
-   "t_s": 52.978,
+   "t_s": 54.382,
    "type": "whoosh",
    "gain_db": -8
   },
   {
-   "t_s": 53.328,
+   "t_s": 54.732,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-or.wav",
    "gain_db": -10
   },
   {
-   "t_s": 54.209,
+   "t_s": 55.613,
    "type": "foule",
    "variante": "murmure",
    "duree_s": 1.4,
    "gain_db": -17
   },
   {
-   "t_s": 55.395,
+   "t_s": 56.799,
    "type": "ding",
    "hz": 2349,
    "gain_db": -15
   },
   {
-   "t_s": 55.595,
+   "t_s": 56.999,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-or.wav",
    "gain_db": -8
   },
   {
-   "t_s": 55.845,
+   "t_s": 57.249,
    "type": "foule",
    "variante": "oh",
    "duree_s": 1.2,
    "gain_db": -10
   },
   {
-   "t_s": 57.52,
+   "t_s": 58.924,
    "type": "whoosh",
    "gain_db": -10
   },
   {
-   "t_s": 59.062,
+   "t_s": 60.466,
    "type": "whoosh",
    "gain_db": -7
   },
   {
-   "t_s": 59.748,
+   "t_s": 61.152,
    "type": "foule",
    "variante": "murmure",
    "duree_s": 1.0,
    "gain_db": -17
   },
   {
-   "t_s": 60.936,
+   "t_s": 62.34,
    "type": "whoosh",
    "gain_db": -9
   },
   {
-   "t_s": 61.236,
+   "t_s": 62.64,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/choc.wav",
    "gain_db": -3
   },
   {
-   "t_s": 61.256,
+   "t_s": 62.66,
    "type": "impact",
    "gain_db": -16
   },
   {
-   "t_s": 63.468,
+   "t_s": 64.872,
    "type": "whoosh",
    "gain_db": -8
   },
   {
-   "t_s": 63.768,
+   "t_s": 65.172,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/choc-fort.wav",
    "gain_db": -1
   },
   {
-   "t_s": 63.788,
+   "t_s": 65.192,
    "type": "impact",
    "gain_db": -12
   },
   {
-   "t_s": 64.418,
+   "t_s": 65.822,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/paillettes.wav",
    "gain_db": -14
   },
   {
-   "t_s": 65.99,
+   "t_s": 67.394,
    "type": "whoosh",
    "gain_db": -6
   },
   {
-   "t_s": 66.29,
+   "t_s": 67.694,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/choc-fort.wav",
    "gain_db": -2
   },
   {
-   "t_s": 67.3,
+   "t_s": 68.704,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/casse.wav",
    "gain_db": -1
   },
   {
-   "t_s": 67.35,
+   "t_s": 68.754,
    "type": "impact",
    "gain_db": -9
   },
   {
-   "t_s": 68.05,
+   "t_s": 69.454,
    "type": "chute",
    "gain_db": -13
   },
   {
-   "t_s": 68.651,
+   "t_s": 70.055,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/paillettes.wav",
    "gain_db": -6
   },
   {
-   "t_s": 68.651,
+   "t_s": 70.055,
    "type": "ding",
    "hz": 3136,
    "gain_db": -14
   },
   {
-   "t_s": 69.893,
+   "t_s": 71.297,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/gronde.wav",
    "gain_db": -3
   },
   {
-   "t_s": 69.913,
+   "t_s": 71.317,
    "type": "impact",
    "gain_db": -6
   },
   {
-   "t_s": 69.933,
+   "t_s": 71.337,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/allume-rouge.wav",
    "gain_db": -7
   },
   {
-   "t_s": 70.213,
+   "t_s": 71.617,
    "type": "foule",
    "variante": "oh",
    "duree_s": 1.2,
    "gain_db": -8
   },
   {
-   "t_s": 70.547,
+   "t_s": 71.951,
    "type": "raclement",
    "duree_s": 0.8,
    "gain_db": -12
   },
   {
-   "t_s": 71.733,
+   "t_s": 73.137,
    "type": "chute",
    "gain_db": -16
   },
   {
-   "t_s": 74.022,
+   "t_s": 75.426,
    "type": "raclement",
    "duree_s": 2.4,
    "gain_db": -14
   },
   {
-   "t_s": 75.052,
+   "t_s": 76.456,
    "type": "ding",
    "hz": 1568,
    "gain_db": -20
   },
   {
-   "t_s": 75.202,
+   "t_s": 76.606,
    "type": "impact",
    "gain_db": -18
   },
   {
-   "t_s": 75.752,
+   "t_s": 77.156,
    "type": "impact",
    "gain_db": -18
   },
   {
-   "t_s": 76.059,
+   "t_s": 77.463,
    "type": "ombre",
    "duree_s": 1.8,
    "gain_db": -16
   },
   {
-   "t_s": 77.696,
+   "t_s": 79.1,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/tremble.wav",
    "gain_db": -12
   },
   {
-   "t_s": 77.696,
+   "t_s": 79.1,
    "type": "fichier",
    "fichier": "episodes/a43-lame-rouge-p1/sons/gronde.wav",
    "gain_db": -16
   },
   {
-   "t_s": 78.599,
+   "t_s": 80.003,
    "type": "ombre",
    "duree_s": 1.2,
    "gain_db": -18
   },
   {
-   "t_s": 80.44,
+   "t_s": 81.844,
    "type": "impact",
    "gain_db": -14
   },
   {
-   "t_s": 81.203,
+   "t_s": 82.607,
    "type": "raclement",
    "duree_s": 1.0,
    "gain_db": -14
   },
   {
-   "t_s": 83.956,
+   "t_s": 85.36,
    "type": "impact",
    "gain_db": -14
   },
   {
-   "t_s": 84.439,
+   "t_s": 85.843,
    "type": "tampon",
    "gain_db": -22
   },
   {
-   "t_s": 84.98,
+   "t_s": 86.385,
    "type": "ombre",
    "duree_s": 0.4,
    "gain_db": -30

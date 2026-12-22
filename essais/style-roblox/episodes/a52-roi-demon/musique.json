@@ -1,0 +1,512 @@
+{
+ "duree_s": 97.176,
+ "tonalite": "ré mineur",
+ "tempo": 92,
+ "graine": 52,
+ "sous_voix_lu": 21.5,
+ "remontee_db": 4,
+ "sections": [
+  {
+   "debut_s": 0,
+   "fin_s": 97.176,
+   "ambiance": "silence"
+  }
+ ],
+ "evenements": [],
+ "bruitages": [
+  {
+   "t_s": 0.2,
+   "type": "ombre",
+   "duree_s": 2.0,
+   "gain_db": -22
+  },
+  {
+   "t_s": 2.1,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -18
+  },
+  {
+   "t_s": 3.6,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -20
+  },
+  {
+   "t_s": 3.75,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -22
+  },
+  {
+   "t_s": 5.4,
+   "type": "forge",
+   "gain_db": -14
+  },
+  {
+   "t_s": 6.9,
+   "type": "forge",
+   "gain_db": -16
+  },
+  {
+   "t_s": 8.1,
+   "type": "impact",
+   "gain_db": -8
+  },
+  {
+   "t_s": 8.1,
+   "type": "ombre",
+   "duree_s": 1.2,
+   "gain_db": -12
+  },
+  {
+   "t_s": 8.2,
+   "type": "forge",
+   "gain_db": -9
+  },
+  {
+   "t_s": 10.468,
+   "type": "ombre",
+   "duree_s": 0.9,
+   "gain_db": -14
+  },
+  {
+   "t_s": 17.0,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -18
+  },
+  {
+   "t_s": 17.7,
+   "type": "extinction",
+   "gain_db": -20
+  },
+  {
+   "t_s": 19.0,
+   "type": "bois",
+   "gain_db": -12
+  },
+  {
+   "t_s": 19.12,
+   "type": "impact",
+   "gain_db": -16
+  },
+  {
+   "t_s": 21.7,
+   "type": "fichier",
+   "fichier": "episodes/a52-roi-demon/sons/atchoum.wav",
+   "gain_db": 3
+  },
+  {
+   "t_s": 21.9,
+   "type": "pouf",
+   "gain_db": -8
+  },
+  {
+   "t_s": 21.95,
+   "type": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t_s": 22.05,
+   "type": "verre",
+   "gain_db": -5
+  },
+  {
+   "t_s": 22.95,
+   "type": "roche",
+   "duree_s": 2.0,
+   "gain_db": -8
+  },
+  {
+   "t_s": 24.5,
+   "type": "roche",
+   "duree_s": 1.5,
+   "gain_db": -7
+  },
+  {
+   "t_s": 24.95,
+   "type": "impact",
+   "gain_db": -5
+  },
+  {
+   "t_s": 25.0,
+   "type": "pouf",
+   "gain_db": -9
+  },
+  {
+   "t_s": 25.6,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 25.9,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 26.2,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 26.5,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 26.8,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 26.9,
+   "type": "pouf",
+   "gain_db": -22
+  },
+  {
+   "t_s": 27.1,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 27.1,
+   "type": "pouf",
+   "gain_db": -22
+  },
+  {
+   "t_s": 27.3,
+   "type": "pouf",
+   "gain_db": -22
+  },
+  {
+   "t_s": 27.4,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 27.5,
+   "type": "pouf",
+   "gain_db": -22
+  },
+  {
+   "t_s": 27.7,
+   "type": "clic",
+   "gain_db": -26
+  },
+  {
+   "t_s": 27.7,
+   "type": "pouf",
+   "gain_db": -22
+  },
+  {
+   "t_s": 28.45,
+   "type": "bois",
+   "gain_db": -14
+  },
+  {
+   "t_s": 28.85,
+   "type": "bois",
+   "gain_db": -14
+  },
+  {
+   "t_s": 29.3,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 29.55,
+   "type": "chute",
+   "gain_db": -8
+  },
+  {
+   "t_s": 30.15,
+   "type": "bois",
+   "gain_db": -10
+  },
+  {
+   "t_s": 30.62,
+   "type": "impact",
+   "gain_db": -12
+  },
+  {
+   "t_s": 31.02,
+   "type": "bois",
+   "gain_db": -9
+  },
+  {
+   "t_s": 33.2,
+   "type": "gratte",
+   "gain_db": -16
+  },
+  {
+   "t_s": 34.0,
+   "type": "gratte",
+   "gain_db": -16
+  },
+  {
+   "t_s": 36.9,
+   "type": "papier",
+   "variante": "feuille",
+   "gain_db": -14
+  },
+  {
+   "t_s": 38.9,
+   "type": "pouf",
+   "gain_db": -18
+  },
+  {
+   "t_s": 40.5,
+   "type": "pouf",
+   "gain_db": -20
+  },
+  {
+   "t_s": 46.0,
+   "type": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t_s": 46.35,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 49.0,
+   "type": "ombre",
+   "duree_s": 1.4,
+   "gain_db": -20
+  },
+  {
+   "t_s": 50.9,
+   "type": "clic",
+   "gain_db": -9
+  },
+  {
+   "t_s": 51.48,
+   "type": "clic",
+   "gain_db": -7
+  },
+  {
+   "t_s": 51.5,
+   "type": "ding",
+   "hz": 3136,
+   "gain_db": -16
+  },
+  {
+   "t_s": 54.9,
+   "type": "ombre",
+   "duree_s": 2.4,
+   "gain_db": -20
+  },
+  {
+   "t_s": 57.3,
+   "type": "porte_grince",
+   "gain_db": -14
+  },
+  {
+   "t_s": 57.4,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.8,
+   "gain_db": -18
+  },
+  {
+   "t_s": 59.62,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 60.07,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 60.07,
+   "type": "gong",
+   "gain_db": -11
+  },
+  {
+   "t_s": 60.1,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -14
+  },
+  {
+   "t_s": 62.75,
+   "type": "claps",
+   "duree_s": 1.4,
+   "gain_db": -14
+  },
+  {
+   "t_s": 64.4,
+   "type": "ombre",
+   "duree_s": 1.8,
+   "gain_db": -24
+  },
+  {
+   "t_s": 68.6,
+   "type": "gong",
+   "gain_db": -12
+  },
+  {
+   "t_s": 68.65,
+   "type": "extinction",
+   "gain_db": -20
+  },
+  {
+   "t_s": 70.9,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -18
+  },
+  {
+   "t_s": 72.3,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -20
+  },
+  {
+   "t_s": 73.7,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 78.2,
+   "type": "clic",
+   "gain_db": -16
+  },
+  {
+   "t_s": 78.8,
+   "type": "clic",
+   "gain_db": -16
+  },
+  {
+   "t_s": 79.3,
+   "type": "clic",
+   "gain_db": -16
+  },
+  {
+   "t_s": 79.35,
+   "type": "pouf",
+   "gain_db": -16
+  },
+  {
+   "t_s": 81.5,
+   "type": "ding",
+   "hz": 1760,
+   "gain_db": -14
+  },
+  {
+   "t_s": 82.95,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 83.2,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -10
+  },
+  {
+   "t_s": 83.4,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -11
+  },
+  {
+   "t_s": 83.4,
+   "type": "verre",
+   "gain_db": -14
+  },
+  {
+   "t_s": 83.6,
+   "type": "ding",
+   "hz": 2637,
+   "gain_db": -12
+  },
+  {
+   "t_s": 86.3,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 86.9,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 87.5,
+   "type": "whoosh",
+   "gain_db": -12
+  },
+  {
+   "t_s": 88.8,
+   "type": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t_s": 89.508,
+   "type": "gong",
+   "gain_db": -10
+  },
+  {
+   "t_s": 89.7,
+   "type": "impact",
+   "gain_db": -16
+  },
+  {
+   "t_s": 90.4,
+   "type": "impact",
+   "gain_db": -16
+  },
+  {
+   "t_s": 91.05,
+   "type": "impact",
+   "gain_db": -15
+  },
+  {
+   "t_s": 91.55,
+   "type": "impact",
+   "gain_db": -14
+  },
+  {
+   "t_s": 92.1,
+   "type": "impact",
+   "gain_db": -4
+  },
+  {
+   "t_s": 92.12,
+   "type": "ombre",
+   "duree_s": 2.2,
+   "gain_db": -9
+  },
+  {
+   "t_s": 92.3,
+   "type": "roche",
+   "duree_s": 1.2,
+   "gain_db": -8
+  },
+  {
+   "t_s": 93.532,
+   "type": "clic",
+   "gain_db": -10
+  },
+  {
+   "t_s": 94.8,
+   "type": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t_s": 94.9,
+   "type": "ding",
+   "hz": 2349,
+   "gain_db": -14
+  },
+  {
+   "t_s": 96.5,
+   "type": "ombre",
+   "duree_s": 1.5,
+   "gain_db": -16
+  }
+ ]
+}

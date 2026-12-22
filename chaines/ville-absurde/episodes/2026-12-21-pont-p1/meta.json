@@ -22,7 +22,14 @@
     "statut": "publiée",
     "notification": "2026-12-20T12:20:00+01:00",
     "publiee_le": "2026-12-20T11:20:05.491Z",
-    "lien": null
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721351502794607905",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-24T10:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/ville-absurde/12-24 10h00 - 2026-12-21-pont-p1.mp4"
+      }
+    }
   },
   "statut": "publiée"
 }

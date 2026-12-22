@@ -1,82 +1,100 @@
 {
- "genere": "2026-12-20T19:53:00+00:00",
+ "genere": "2026-12-22T17:24:39+00:00",
  "objectif_abonnes": 10000,
  "objectif_vues_30j": 100000,
  "comptes": [
   {
    "pseudo": "flagrantdelire",
    "publie": "ville-absurde",
-   "abonnes": 7066,
-   "dernier_releve": "2026-12-20",
-   "gain_par_jour_7j": 303.3,
-   "sur_jours_7j": 23,
-   "gain_par_jour_30j": 219.7,
-   "sur_jours_30j": 32,
-   "objectif_abonnes_le_rythme_7j": "2026-12-30",
-   "objectif_abonnes_le_rythme_30j": "2027-01-02",
-   "vues_30j": 894878,
+   "abonnes": 9446,
+   "dernier_releve": "2026-12-22",
+   "gain_par_jour_7j": 374.2,
+   "sur_jours_7j": 25,
+   "gain_par_jour_30j": 276.7,
+   "sur_jours_30j": 34,
+   "objectif_abonnes_le_rythme_7j": "2026-12-23",
+   "objectif_abonnes_le_rythme_30j": "2026-12-24",
+   "vues_30j": 1602461,
    "vues_30j_exactes": true,
-   "abonnes_pour_1000_vues_30j": 7.85,
-   "videos_suivies": 38,
-   "vues_totales": 916616,
-   "mediane_vues": 470.0,
+   "abonnes_pour_1000_vues_30j": 5.87,
+   "videos_suivies": 46,
+   "vues_totales": 1624199,
+   "mediane_vues": 644.0,
    "alertes": [
     {
      "episode": "2026-12-17-mur-eau-p1",
      "chaine": "ville-absurde",
-     "vues": 695600,
-     "ratio_mediane": 1480.0
+     "vues": 864200,
+     "ratio_mediane": 1341.9
     },
     {
      "episode": "2026-12-18-montagne-p1",
      "chaine": "ville-absurde",
-     "vues": 62600,
-     "ratio_mediane": 133.2
+     "vues": 83300,
+     "ratio_mediane": 129.3
     },
     {
      "episode": "2026-12-19-montagne-p2",
      "chaine": "ville-absurde",
-     "vues": 83500,
-     "ratio_mediane": 177.7
+     "vues": 117600,
+     "ratio_mediane": 182.6
     },
     {
      "episode": "2026-12-20-lutins-p1",
      "chaine": "ville-absurde",
-     "vues": 16000,
-     "ratio_mediane": 34.0
+     "vues": 32900,
+     "ratio_mediane": 51.1
     },
     {
      "episode": "2026-12-20-boule-neige",
      "chaine": "ville-absurde",
-     "vues": 3565,
+     "vues": 4894,
      "ratio_mediane": 7.6
+    },
+    {
+     "episode": "2026-12-18-mur-eau-p2",
+     "chaine": "ville-absurde",
+     "vues": 316100,
+     "ratio_mediane": 490.8
+    },
+    {
+     "episode": "2026-12-19-minute-grise-p1",
+     "chaine": "ville-absurde",
+     "vues": 5010,
+     "ratio_mediane": 7.8
+    },
+    {
+     "episode": "2026-12-19-mur-eau-p3",
+     "chaine": "ville-absurde",
+     "vues": 135800,
+     "ratio_mediane": 210.9
     }
    ],
    "top": [
     {
      "episode": "2026-12-17-mur-eau-p1",
      "chaine": "ville-absurde",
-     "vues": 695600
+     "vues": 864200
+    },
+    {
+     "episode": "2026-12-18-mur-eau-p2",
+     "chaine": "ville-absurde",
+     "vues": 316100
+    },
+    {
+     "episode": "2026-12-19-mur-eau-p3",
+     "chaine": "ville-absurde",
+     "vues": 135800
     },
     {
      "episode": "2026-12-19-montagne-p2",
      "chaine": "ville-absurde",
-     "vues": 83500
+     "vues": 117600
     },
     {
      "episode": "2026-12-18-montagne-p1",
      "chaine": "ville-absurde",
-     "vues": 62600
-    },
-    {
-     "episode": "2026-11-25-sabre-rouge",
-     "chaine": "dans-mon-monde",
-     "vues": 26000
-    },
-    {
-     "episode": "2026-12-20-lutins-p1",
-     "chaine": "ville-absurde",
-     "vues": 16000
+     "vues": 83300
     }
    ],
    "courbe_abonnes": [
@@ -111,39 +129,47 @@
     [
      "2026-12-20",
      7066
+    ],
+    [
+     "2026-12-21",
+     9293
+    ],
+    [
+     "2026-12-22",
+     9446
     ]
    ]
   },
   {
    "pseudo": "foumaisvrai1",
    "publie": "anime-cube",
-   "abonnes": 202,
-   "dernier_releve": "2026-12-20",
-   "gain_par_jour_7j": 5.1,
-   "sur_jours_7j": 24,
+   "abonnes": 215,
+   "dernier_releve": "2026-12-22",
+   "gain_par_jour_7j": 5.2,
+   "sur_jours_7j": 26,
    "gain_par_jour_30j": 5.8,
-   "sur_jours_30j": 32,
-   "objectif_abonnes_le_rythme_7j": "2032-03-30",
-   "objectif_abonnes_le_rythme_30j": "2031-08-11",
-   "vues_30j": 115804,
+   "sur_jours_30j": 34,
+   "objectif_abonnes_le_rythme_7j": "2032-02-19",
+   "objectif_abonnes_le_rythme_30j": "2031-07-29",
+   "vues_30j": 116809,
    "vues_30j_exactes": true,
-   "abonnes_pour_1000_vues_30j": 1.6,
-   "videos_suivies": 42,
-   "vues_totales": 148507,
+   "abonnes_pour_1000_vues_30j": 1.7,
+   "videos_suivies": 44,
+   "vues_totales": 151132,
    "mediane_vues": 738.0,
    "alertes": [
     {
      "episode": "2026-12-18-deuxieme-vie-p1",
      "chaine": "anime-cube",
-     "vues": 10500,
-     "ratio_mediane": 14.2
+     "vues": 11600,
+     "ratio_mediane": 15.7
     }
    ],
    "top": [
     {
      "episode": "2026-11-24-voix-couleur-p1",
      "chaine": "dans-ce-monde",
-     "vues": 61200
+     "vues": 61400
     },
     {
      "episode": "2026-11-25-voix-couleur-p2",
@@ -153,12 +179,12 @@
     {
      "episode": "2026-12-18-deuxieme-vie-p1",
      "chaine": "anime-cube",
-     "vues": 10500
+     "vues": 11600
     },
     {
      "episode": "2026-11-25b-cauchemar-p1",
      "chaine": "dans-ce-monde",
-     "vues": 9689
+     "vues": 9708
     },
     {
      "episode": "2026-11-06-rails-parfaits",
@@ -194,25 +220,33 @@
     [
      "2026-12-20",
      202
+    ],
+    [
+     "2026-12-21",
+     211
+    ],
+    [
+     "2026-12-22",
+     215
     ]
    ]
   },
   {
    "pseudo": "histoirefolle37",
    "publie": "dans-cette-ville (en pause)",
-   "abonnes": 81,
-   "dernier_releve": "2026-12-20",
-   "gain_par_jour_7j": -0.0,
-   "sur_jours_7j": 24,
+   "abonnes": 80,
+   "dernier_releve": "2026-12-22",
+   "gain_par_jour_7j": -0.1,
+   "sur_jours_7j": 26,
    "gain_par_jour_30j": 0.2,
-   "sur_jours_30j": 32,
+   "sur_jours_30j": 34,
    "objectif_abonnes_le_rythme_7j": null,
-   "objectif_abonnes_le_rythme_30j": "2151-02-12",
-   "vues_30j": 5802,
+   "objectif_abonnes_le_rythme_30j": "2180-11-17",
+   "vues_30j": 5829,
    "vues_30j_exactes": true,
-   "abonnes_pour_1000_vues_30j": 1.21,
+   "abonnes_pour_1000_vues_30j": 1.03,
    "videos_suivies": 36,
-   "vues_totales": 93753,
+   "vues_totales": 93780,
    "mediane_vues": 1077.5,
    "alertes": [],
    "top": [
@@ -234,7 +268,7 @@
     {
      "episode": "2026-12-01-ken",
      "chaine": "dans-cette-ville",
-     "vues": 4271
+     "vues": 4294
     },
     {
      "episode": "2026-11-16-frigo-pour-rien",
@@ -270,6 +304,14 @@
     [
      "2026-12-20",
      81
+    ],
+    [
+     "2026-12-21",
+     81
+    ],
+    [
+     "2026-12-22",
+     80
     ]
    ]
   },
@@ -277,16 +319,16 @@
    "pseudo": "onenconnaittousun",
    "publie": "rien (on-en-connait-tous-un arrêtée)",
    "abonnes": 3,
-   "dernier_releve": "2026-12-20",
+   "dernier_releve": "2026-12-22",
    "gain_par_jour_7j": 0.0,
-   "sur_jours_7j": 24,
+   "sur_jours_7j": 26,
    "gain_par_jour_30j": 0.0,
-   "sur_jours_30j": 32,
+   "sur_jours_30j": 34,
    "objectif_abonnes_le_rythme_7j": null,
-   "objectif_abonnes_le_rythme_30j": "2902-11-02",
-   "vues_30j": 5280,
+   "objectif_abonnes_le_rythme_30j": "2957-08-01",
+   "vues_30j": 4572,
    "vues_30j_exactes": true,
-   "abonnes_pour_1000_vues_30j": 0.19,
+   "abonnes_pour_1000_vues_30j": 0.22,
    "videos_suivies": 28,
    "vues_totales": 9859,
    "mediane_vues": 107.0,
@@ -345,6 +387,14 @@
     ],
     [
      "2026-12-20",
+     3
+    ],
+    [
+     "2026-12-21",
+     3
+    ],
+    [
+     "2026-12-22",
      3
     ]
    ]

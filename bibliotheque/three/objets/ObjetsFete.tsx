@@ -107,6 +107,11 @@ export const MetreRuban: React.FC<{long?: number; dir?: number; mou?: number; ta
 };
 
 // ---------------------------------------------------------------- baguette
+const texBaguettePale = () => toile("baguette-pale", 256, 1024, (g) => {
+	g.fillStyle = "#dccb9c"; g.fillRect(0, 0, 256, 1024);
+	for (let i = 0; i < 6; i++) {g.fillStyle = "rgba(170,140,86,0.55)"; g.beginPath(); g.ellipse(128, 130 + i * 150, 70, 16, 0.5, 0, 7); g.fill(); g.fillStyle = "rgba(240,228,196,0.5)"; g.beginPath(); g.ellipse(128, 124 + i * 150, 54, 9, 0.5, 0, 7); g.fill();}
+	g.fillStyle = "rgba(120,100,70,0.12)"; for (let i = 0; i < 80; i++) g.fillRect((i * 97) % 256, (i * 211) % 1024, 6, 3);
+});
 const texBaguette = () => toile("baguette", 512, 1024, (g) => {
 	// u (x) = tour, v (y) = longueur ; la face « dessus » (grignes) est centrée sur u = 0,5
 	const r = alea(12);
@@ -135,4 +140,31 @@ export const Baguette: React.FC<{long?: number; dore?: number; taille?: number}>
 	}, [long]);
 	const mat = useMemo(() => new THREE.MeshStandardMaterial({map: texBaguette(), roughness: 0.75, color: new THREE.Color().setHSL(0.09, 0.2 * dore, 1 - 0.18 * (1 - dore))}), [dore]);
 	return <mesh geometry={geo} material={mat} scale={taille} castShadow receiveShadow />;
+};
+
+/** @brique objets — baguette détrempée, pliée en deux et molle : tenue par son milieu (origine, haut du pli), les deux moitiés pendent en arc ; pâle, gonflée, sans grignes nettes ; `plie` 0…1 = de droite à pendante ; `pale` = pâte détrempée sans croûte (beige uni) ; `long` = longueur totale (3,6) ; les gouttes sont à ajouter par l'appelant (`GoutteChute`) */
+export const BaguetteMolle: React.FC<{long?: number; plie?: number; taille?: number; pale?: boolean}> = ({long = 3.6, plie = 1, taille = 1, pale = false}) => {
+	const geo = useMemo(() => {
+		const N = 40, M = 12, pos: number[] = [], uv: number[] = [], idx: number[] = [];
+		const demi = long / 2;
+		// ligne moyenne : x = ±s·cos(a), y = -s·sin(a) avec a qui grandit avec s (la baguette s'incurve et pend), s = distance au pli
+		const P = (u: number): [number, number] => {
+			const s = Math.abs(u - 0.5) * 2 * demi, sg = u < 0.5 ? -1 : 1, a = plie * (0.35 + 1.0 * Math.pow(s / demi, 1.4));
+			let x = 0, y = 0; const n = 20;
+			for (let i = 0; i < n; i++) {const q = (i + 0.5) / n * s, aa = plie * (0.35 + 1.0 * Math.pow(q / demi, 1.4)); x += Math.cos(aa) * s / n; y -= Math.sin(aa) * s / n;}
+			void a; return [sg * x, y];
+		};
+		for (let i = 0; i <= N; i++) {
+			const u = i / N, prof = Math.pow(Math.sin(Math.PI * (0.03 + 0.94 * u)), 0.45), r = 0.2 * (0.6 + 0.4 * prof) * (1 + 0.05 * Math.sin(u * 23));
+			const [x, y] = P(u), [x2, y2] = P(Math.min(1, u + 0.02)), [x1, y1] = P(Math.max(0, u - 0.02));
+			const tx = x2 - x1, ty = y2 - y1, l = Math.hypot(tx, ty) || 1, nx = -ty / l, ny = tx / l;
+			for (let j = 0; j <= M; j++) {const th = (j / M - 0.5) * Math.PI * 2, c = Math.cos(th) * r * 0.92, z = Math.sin(th) * r; pos.push(x + nx * c, y + ny * c, z); uv.push(j / M, u);}
+		}
+		for (let i = 0; i < N; i++) for (let j = 0; j < M; j++) {const a = i * (M + 1) + j, b = a + M + 1; idx.push(a, b, a + 1, a + 1, b, b + 1);}
+		const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); g.userData.bouts = [P(0), P(1)]; return g;
+	}, [long, plie]);
+	const mat = useMemo(() => pale ? new THREE.MeshStandardMaterial({map: texBaguettePale(), roughness: 0.4, metalness: 0.03, side: THREE.DoubleSide}) : new THREE.MeshStandardMaterial({map: texBaguette(), roughness: 0.35, metalness: 0.05, color: new THREE.Color("#e0c898"), side: THREE.DoubleSide}), [pale]);
+	const bouts = geo.userData.bouts as [number, number][];
+	return <group scale={taille}><mesh geometry={geo} material={mat} castShadow receiveShadow />
+		{bouts.map(([x, y], q) => <mesh key={q} material={mat} position={[x, y, 0]} scale={[0.9, 0.9, 1]} castShadow><sphereGeometry args={[0.16, 12, 10]} /></mesh>)}</group>;
 };

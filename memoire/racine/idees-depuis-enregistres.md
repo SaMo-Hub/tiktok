@@ -12,3 +12,7 @@ Décision de Sacha (20/12/2026) : à terme, **chaque vidéo qu'il enregistre** (
 
 **Why:** Miko (@mikorobloxx) fait exactement ça (traductions d'histoires « In this town » : 4 juillet, prénoms américains) et est passé à 100 k abonnés en 7 semaines, avec des vidéos de 2 min 15 (vues médianes ×12 par rapport à ses 40 s). Analyse : `docs/veille/2026-12-20-miko-moussa.md`.
 **How to apply:** garder la règle du monde, la construction et le moule d'intro de Miko ; réécrire l'histoire, les répliques et la chute (originalité Creator Rewards). Les enregistrés se lisent dans le Chrome du Mac (les deux Chrome Windows sont connectés à un autre compte, @horscadre.motion). Ne pas fermer le dernier onglet du groupe : l'extension décroche. Voir [[veille-favoris-tiktok-series]], [[veille-recente-seulement]], [[deux-types-chaines-ai-creative]].
+
+21/12/2026 : **une veille se regarde toujours** (règle de Sacha) : chaque enregistré est téléchargé, transcrit et sa planche regardée avant d'être classé ; jamais sur le titre. Commande `/ai-creative [N]` (racine), fiches dans `docs/veille/ai-creative/fiches.md`.
+
+21/12/2026 : pour une vidéo **américaine/anglaise**, Sacha veut **presque le même script** (traduction fidèle, mêmes temps forts ; seuls noms, monnaie, formule d'ouverture changent). Premiers : `chaines/ville-absurde/scripts/18-fille-pluie.md`, `19-minuteur.md`.

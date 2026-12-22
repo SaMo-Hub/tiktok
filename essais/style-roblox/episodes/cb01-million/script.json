@@ -1,0 +1,133 @@
+{
+ "titre": "On m'a payé un million pour larguer ma copine devant tout le monde",
+ "voix_commune": {
+  "narr": "dorian",
+  "dorian": {
+   "voix": "dorian",
+   "niveau_db": 0
+  },
+  "romy": {
+   "voix": "romy",
+   "niveau_db": 0
+  },
+  "ines": {
+   "voix": "ines",
+   "niveau_db": 0
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.0,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "La pire ennemie de ma copine m'a proposé un million… pour la larguer devant tout le monde.",
+   0.3
+  ],
+  [
+   "ines",
+   "Demain soir, à sa fête. Au micro. Devant tout le monde.",
+   0.35
+  ],
+  [
+   "narr",
+   "Inès déteste Romy depuis le collège. Romy lui a piqué sa place de déléguée, sa meilleure amie… et moi.",
+   0.3
+  ],
+  [
+   "narr",
+   "Romy, c'est ma copine depuis deux ans.",
+   0.3
+  ],
+  [
+   "narr",
+   "J'ai regardé la mallette. J'ai regardé Inès. Et j'ai dit : deal.",
+   0.45
+  ],
+  [
+   "narr",
+   "Le lendemain, je n'ai rien dit à Romy. Rien du tout.",
+   0.3
+  ],
+  [
+   "romy",
+   "T'es bizarre ce soir, toi.",
+   0.2
+  ],
+  [
+   "dorian",
+   "Moi ? Je suis toujours bizarre.",
+   0.35
+  ],
+  [
+   "narr",
+   "Sa fête. Cent invités. Un gâteau à trois étages, avec nos deux têtes dessus. Inès au premier rang… déjà en train de filmer.",
+   0.3
+  ],
+  [
+   "narr",
+   "J'ai pris le micro.",
+   0.5
+  ],
+  [
+   "dorian",
+   "Romy… c'est fini. Je te quitte.",
+   0.6
+  ],
+  [
+   "romy",
+   "Quoi ?… Mais… pourquoi ?",
+   0.4
+  ],
+  [
+   "dorian",
+   "T'as rien fait. C'est juste que… je mérite mieux.",
+   0.5
+  ],
+  [
+   "narr",
+   "Elle a pleuré. Pas un peu : le mascara jusqu'au menton. Elle est partie en courant… et elle a emporté le gâteau avec elle.",
+   0.3
+  ],
+  [
+   "narr",
+   "Inès applaudissait. Toute seule.",
+   0.3
+  ],
+  [
+   "ines",
+   "Un homme de parole.",
+   0.35
+  ],
+  [
+   "narr",
+   "J'ai pris la mallette. Et je suis parti sans me retourner.",
+   0.3
+  ],
+  [
+   "narr",
+   "Dehors, la limousine de mon père m'attendait.",
+   0.6
+  ],
+  [
+   "romy",
+   "Cinq cent mille chacun ?",
+   0.3
+  ],
+  [
+   "dorian",
+   "C'était le deal.",
+   0.4
+  ],
+  [
+   "romy",
+   "Et le « je mérite mieux »… t'étais obligé ?",
+   0.3
+  ],
+  [
+   "dorian",
+   "Ça, c'était cadeau.",
+   0.0
+  ]
+ ]
+}

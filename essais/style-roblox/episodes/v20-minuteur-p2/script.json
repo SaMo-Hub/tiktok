@@ -1,0 +1,147 @@
+{
+ "titre": "Le minuteur — partie 2 (fin)",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "lila": {
+   "voix": "nina",
+   "niveau_db": 0,
+   "par_ligne": true
+  }
+ },
+ "affichage": {},
+ "vitesse_commune": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, chacun a un minuteur au poignet qui affiche le temps qu'il lui reste. Ma petite sœur Lila n'avait plus que deux jours. Et moi, je l'avais fait pleurer toute la nuit.",
+   0.6
+  ],
+  [
+   "narr",
+   "C'est là que j'ai compris. Ça n'a jamais été moi. C'était son cœur.",
+   0.35,
+   {
+    "vitesse": 0.9
+   }
+  ],
+  [
+   "narr",
+   "Chaque fois qu'elle ressentait quelque chose de fort, il s'emballait. Joyeux ou triste. Elle allait perdre ce temps de toute façon. Et moi, je venais de lui en gâcher une journée entière.",
+   0.6
+  ],
+  [
+   "narr",
+   "Alors, le deuxième jour, je lui ai offert la plus belle journée de sa vie.",
+   0.35
+  ],
+  [
+   "narr",
+   "Des pancakes animaux au petit-déjeuner. Une cabane en couvertures dans le salon. Je l'ai laissée me vernir les ongles. On a mangé de la glace au dîner. On s'est allongés dans le jardin pour compter les étoiles.",
+   0.35
+  ],
+  [
+   "narr",
+   "Son minuteur a baissé toute la journée. Mais elle n'a jamais arrêté de rire.",
+   0.35
+  ],
+  [
+   "narr",
+   "Ce soir-là, elle m'a fait promettre, petit doigt contre petit doigt, qu'on referait tout ça. Puis elle s'est endormie sur moi, en comptant encore les étoiles.",
+   0.7
+  ],
+  [
+   "narr",
+   "Le troisième jour, elle ne s'est pas bien réveillée. Maman l'a portée jusqu'à la voiture, et ils ont foncé à l'hôpital.",
+   0.35
+  ],
+  [
+   "narr",
+   "J'y suis allé à travers l'orage, en courant. Par les routes, par les jardins.",
+   0.35
+  ],
+  [
+   "narr",
+   "Elle avait l'air si petite dans ce lit. Elle a ouvert les yeux, elle m'a vu, et elle a souri.",
+   0.35
+  ],
+  [
+   "lila",
+   "T'es venu.",
+   0.6,
+   {
+    "emotion": "chuchote"
+   }
+  ],
+  [
+   "narr",
+   "Je lui ai pris la main. Et j'ai repensé à ce que disait grand-père.",
+   0.35
+  ],
+  [
+   "narr",
+   "J'ai regardé mon minuteur. Soixante-huit ans. Puis le sien. Quarante-neuf minutes.",
+   0.9
+  ],
+  [
+   "narr",
+   "Je n'ai rien dit à personne. J'ai juste tenu bon. Et je lui ai tout donné.",
+   0.6
+  ],
+  [
+   "narr",
+   "Je l'ai senti partir de moi, tout chaud, comme du soleil qui coule de ma main dans la sienne.",
+   0.35
+  ],
+  [
+   "narr",
+   "Son minuteur s'est mis à monter. Des jours. Des années. Soixante-dix ans.",
+   0.35
+  ],
+  [
+   "narr",
+   "Le mien est tombé à quelques minutes.",
+   0.7
+  ],
+  [
+   "narr",
+   "Je l'ai embrassée sur le front, et je suis sorti avant que quelqu'un voie mon poignet.",
+   0.35
+  ],
+  [
+   "narr",
+   "Je suis monté sur le toit. L'orage était fini. Le ciel devenait orange.",
+   0.35
+  ],
+  [
+   "narr",
+   "Quelque part en dessous, j'ai entendu maman crier. Pas le cri triste. Le cri heureux.",
+   0.35
+  ],
+  [
+   "narr",
+   "Je me suis assis contre le mur et j'ai regardé le soleil se lever. Je n'avais jamais vu un lever de soleil.",
+   0.6
+  ],
+  [
+   "narr",
+   "Mon cœur battait à toute vitesse. Et pour la première fois, je m'en fichais.",
+   0.35
+  ],
+  [
+   "narr",
+   "J'ai pensé à Lila. Qui fera du vélo, qui apprendra à conduire, qui se mariera, qui sera vieille et rira tellement fort qu'elle n'arrivera plus à respirer. Elle aura tout ça.",
+   0.35
+  ],
+  [
+   "narr",
+   "Mon minuteur est arrivé à une minute. J'ai fermé les yeux.",
+   1.2
+  ],
+  [
+   "narr",
+   "Dans cette ville, ton minuteur va plus vite quand ton cœur s'emballe. Alors Lila, fais-le battre à chaque seconde. Parce que ce sont les miennes, et que je te les ai toutes données.",
+   1.5
+  ]
+ ]
+}

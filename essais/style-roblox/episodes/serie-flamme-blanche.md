@@ -127,7 +127,7 @@ Script détaillé avec les images : `a23-flamme-blanche-p2/script.md`.
 → À SUIVRE… PARTIE 5 — LA FINALE
 
 ## Épisode 5 — La finale (a26)
-0 narr — Dans ce monde, personne ne sort des cachots de l'académie. Ils sont faits pour qu'aucune lumière n'y entre.
+0 narr — Dans ce monde, plus ta lumière est forte, plus ton ombre est grande. La mienne vivait dans une orbe. Et le soir de la finale, on m'a jeté au cachot avec elle.  *(réécrite le 21/12 : intro ultra claire ; ancienne : « Dans ce monde, personne ne sort des cachots de l'académie. Ils sont faits pour qu'aucune lumière n'y entre. »)*
 1 narr — Pas une bougie. Pas une fenêtre. Ma lumière ne s'allumait même plus.
 2 narr — Au-dessus, j'entendais l'arène. Le soleil se couchait.
 3 orbe — Dans le noir complet, c'est moi le plus fort. Laisse-moi ouvrir.

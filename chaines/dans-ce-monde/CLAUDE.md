@@ -6,7 +6,7 @@ validé le 22/11/2026 (Jade abandonnée). Tournage animé image par image à 30 
 du CLAUDE.md racine). **Feuilleton depuis le 23/11/2026** : les concepts forts sont coupés en deux parties, la 1ʳᵉ finit
 sur un cliffhanger et une question au spectateur sur lui-même (carton final), la 2ᵉ ne se ferme pas sagement.
 Écriture : seulement les veilles récentes (`docs/veille/2026-11-22-roblox-collection.md` partie 9,
-`2026-11-23-roblox-recents.md`), pas le skill `narration-virale` (consigne de Sacha). Publiée sur le **compte TikTok de fou-mais-vrai**
+`2026-11-23-roblox-recents.md`), pas une grille d'écriture générique (consigne de Sacha). Publiée sur le **compte TikTok de fou-mais-vrai**
 (décision de Sacha, 22/11/2026 ; la production de fou-mais-vrai est en pause). Branchée dans Buffer le 24/11/2026
 (même `buffer_channel` que fou-mais-vrai, qui passe en `buffer_channel_ancien`), créneau 18 h tous les jours. Grille temporaire 7 h 30 / 12 h / 18 h jusqu'au 26/11/2026 inclus (demande de Sacha du 25/11 : partie 2 de « voix couleur » à 7 h 30, « Cauchemar » parties 1 et 2 à 12 h et 18 h, « L'ombre » partie 1 (vote A/B) le 26/11 à 7 h 30) ; le 18 h seul reprend ensuite.
 
@@ -40,7 +40,7 @@ sur un cliffhanger et une question au spectateur sur lui-même (carton final), l
   jours plus tard. Preuves : `docs/veille/2026-12-01-francais-vs-nous.md`.
 - Dès qu'il n'y a plus de séries écrites : lire les **favoris TikTok récents** de Sacha (compte `@flagrantdelire`, onglet
   Favoris, dans Chrome) et sa **collection Instagram « Ai Creative »**, et en tirer de nouvelles séries (on ne reprend que la règle de départ, jamais l'intrigue).
-- À chaque fois, analyser nos vidéos (`stats_tiktok.py` du skill `narration-virale`) : ce qui a marché ou pas, comparé aux
+- À chaque fois, analyser nos vidéos (skill `analyse-chaines`) : ce qui a marché ou pas, comparé aux
   **vidéos françaises** de ces enregistrés (pourquoi elles marchent et pas nous). Outils : `docs/veille/outils/fetch_videos.py`
   (stats publiques), `analyse_videos.py` (transcription, coupes, planches).
 

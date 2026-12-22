@@ -157,7 +157,41 @@ const pupillePoint = (Y: Oeil5): Calque => {
 	return c;
 };
 
-export type Extras5 = {larmes?: number; coule?: number; reflets?: number; tremble?: number; t?: number};
+/** (21/12/2026, « Le Roi Démon » a52) iris et pupille façon Kuro, à la place des calques d'iris de l'œil (forme, paupières, cils et
+ *  blanc inchangés) : grand iris cerclé d'un liseré sombre, dégradé sombre en haut → clair en bas, croissant pastel le long du bord
+ *  inférieur, anneau concentrique plus foncé, pupille ronde un peu haute, gros reflet blanc en haut à gauche (écran) qui chevauche la
+ *  pupille + petit point en bas à droite. Couleurs en hex ; `r` = rayon × celui de l'iris d'origine (défaut 1). Absent = rendu d'origine. */
+export type IrisRD = {c: string; haut: string; croissant: string; anneau: string; pupille: string; lisere: string; r?: number};
+export type Extras5 = {larmes?: number; coule?: number; reflets?: number; tremble?: number; t?: number; irisRD?: IrisRD;
+	/** (21/12/2026, a52 variante C, retour de Sacha) sans le pli de paupière (trait fin au-dessus de l'œil) ; absent = rendu d'origine */ sansPli?: boolean};
+const melHex = (a: string, b: string, k: number) => {
+	const p = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+	const A = p(a), B = p(b);
+	return "#" + A.map((v, i) => Math.round(v + (B[i] - v) * k).toString(16).padStart(2, "0")).join("");
+};
+/** Iris façon Kuro (repère local de l'œil, contexte déjà découpé à l'ouverture). `up` = ligne de paupière du haut (y à l'abscisse x). */
+const dessinerIrisRD = (g: CanvasRenderingContext2D, o: IrisRD, ix: number, iy: number, R: number, cote: 1 | -1, up: (x: number) => number, lo: (x: number) => number, pale: number) => {
+	const disque = () => {g.beginPath(); g.ellipse(ix, iy, R, R, 0, 0, Math.PI * 2);};
+	g.save(); disque(); g.clip();
+	// croissant pastel au bas : tout l'iris en pastel, puis un disque un peu plus petit et décalé vers le haut par-dessus
+	g.fillStyle = o.croissant; disque(); g.fill();
+	const d = g.createLinearGradient(0, iy - R, 0, iy + R);
+	d.addColorStop(0, o.haut); d.addColorStop(0.36, o.haut); d.addColorStop(0.64, o.c); d.addColorStop(1, melHex(o.c, o.croissant, 0.12));
+	g.fillStyle = d; g.beginPath(); g.ellipse(ix, iy - R * 0.1, R * 0.9, R * 0.9, 0, 0, Math.PI * 2); g.fill();
+	// anneau concentrique plus foncé, pupille ronde un peu haute
+	g.strokeStyle = o.anneau; g.lineWidth = R * 0.11; g.beginPath(); g.ellipse(ix, iy - R * 0.05, R * 0.6, R * 0.6, 0, 0, Math.PI * 2); g.stroke();
+	g.fillStyle = o.pupille; g.beginPath(); g.ellipse(ix, iy - R * 0.08, R * 0.38, R * 0.38, 0, 0, Math.PI * 2); g.fill();
+	g.restore();
+	// liseré sombre tout autour
+	g.strokeStyle = o.lisere; g.lineWidth = R * 0.13; disque(); g.stroke();
+	if (pale > 0.5) return;
+	// reflets : mêmes positions à l'écran sur les deux yeux (le repère de l'œil gauche est en miroir), le gros toujours sous la paupière
+	const rx = ix - R * 0.3 * cote, ry = Math.max(iy - R * 0.3, up(rx) + R * 0.44);
+	g.fillStyle = "#ffffff";
+	g.beginPath(); g.ellipse(rx, ry, R * 0.4, R * 0.4, 0, 0, Math.PI * 2); g.fill();
+	const px = ix + R * 0.42 * cote, py = Math.min(iy + R * 0.4, lo(px) - R * 0.24);
+	g.beginPath(); g.ellipse(px, py, R * 0.15, R * 0.15, 0, 0, Math.PI * 2); g.fill();
+};
 /** Dessine un œil (repère local 576 × 384 de la variante Figma ; le contexte porte déjà l'échelle et le miroir).
  *  `cote` = 1 pour l'œil d'origine (à droite de l'écran), −1 pour son miroir ; `regard` en coordonnées écran. */
 export const dessinerOeil5 = (g: CanvasRenderingContext2D, nom: string, s: ReglageOeil, cote: 1 | -1, regard: [number, number], ex: Extras5 = {}) => {
@@ -173,7 +207,10 @@ export const dessinerOeil5 = (g: CanvasRenderingContext2D, nom: string, s: Regla
 	const t = ex.t ?? 0, tr = ex.tremble ?? 0;
 	const rx = Math.max(-0.6, Math.min(0.6, (regard[0] + s.regard[0]) * cote)), ry = Math.max(-0.6, Math.min(0.6, regard[1] + s.regard[1]));
 	const dx = rx * r * 0.62 + (tr ? Math.sin(t * 47) * 2.2 * tr : 0), dy = -ry * r * 0.34 + (tr ? Math.cos(t * 41) * 1.3 * tr : 0);
-	if (s.iris > 0.01) {
+	if (s.iris > 0.01 && ex.irisRD) {
+		dessinerIrisRD(g, ex.irisRD, cx + dx, cy + dy, r * (ex.irisRD.r ?? 1) * s.iris, cote, (x) => interp(Y.xs, G.Up, x), (x) => interp(Y.xs, G.Lp, x), s.pale);
+		if (s.pale > 0.01) {g.globalAlpha = 0.8 * Math.min(1, s.pale); g.fillStyle = Y.fond.f; g.beginPath(); g.ellipse(cx + dx, cy + dy, r * s.iris * 1.05, r * s.iris * 1.05, 0, 0, Math.PI * 2); g.fill(); g.globalAlpha = 1;}
+	} else if (s.iris > 0.01) {
 		g.save();
 		g.translate(cx + dx, cy + dy); g.scale(s.iris, s.iris); g.translate(-cx, -cy);
 		// disque, facettes et pupille coupés au disque de l'iris (l'encre voisine prise avec le disque ne déborde plus)
@@ -207,7 +244,7 @@ export const dessinerOeil5 = (g: CanvasRenderingContext2D, nom: string, s: Regla
 	if (G.basOp > 0.01) {g.globalAlpha = G.basOp; remplir(g, Y.bas, G.basf); g.globalAlpha = 1;}
 	// œil fermé : la masse des cils (et le pli) laisse place à une seule ligne, en fin de fermeture
 	const fc = fonduFerme(s);
-	if (fc < 0.999) {g.globalAlpha = 1 - fc; remplir(g, Y.masse, G.haut); remplir(g, Y.pli, G.haut); g.globalAlpha = 1;}
+	if (fc < 0.999) {g.globalAlpha = 1 - fc; remplir(g, Y.masse, G.haut); if (!ex.sansPli) remplir(g, Y.pli, G.haut); g.globalAlpha = 1;}
 	if (fc > 0.001) {g.globalAlpha = fc; g.fillStyle = Y.masse[0].f; for (const q of lignesFermees(nom, Y, s)) g.fill(q); g.globalAlpha = 1;}
 	return G;
 };
@@ -340,4 +377,65 @@ export const hautEncre = (nom: string, x: number) => {
 	let m = 999;
 	for (let d = -8; d <= 8; d++) {const v = h[Math.max(0, Math.min(575, Math.round(x) + d))]; if (v >= 0) m = Math.min(m, v);}
 	return m === 999 ? 150 : m;
+};
+
+// ---------------------------------------------------------------- œil simplifié (21/12/2026, essai « style Moussa City », Anime Cube)
+// Ajout : les yeux d'origine ne changent pas. Même géométrie de paupières que l'œil du personnage (forme d'ensemble, inclinaison,
+// expressions) mais rendu en 4 calques nets : `blanc` (l'ouverture), `iris` (un seul aplat, plus petit, recentré dans l'ouverture),
+// `pupille` + un seul `reflet` rond, `paupiere` (trait supérieur noir épais, effilé côté nez, petite aile côté tempe) et `bas`
+// (trait fin partiel). Plus de cils fins, de dégradés, de facettes d'iris, de liseré ni de pli de paupière.
+export type OptsOeilSimple = {iris: string; pupille?: string; blanc?: string; trait?: string;
+	/** (21/12/2026, a52 variante « Moussa ») réglages en plus, absents = rendu d'origine : `aile` false = pas de pointe d'eye-liner au coin
+	 *  externe ; `irisK` = rayon de l'iris × celui de l'œil (0,64) ; `pupilleK` = rayon de la pupille × celui de l'iris (0,46) ; `traitK` =
+	 *  épaisseur du trait du haut (× 1) ; `basK` = épaisseur du trait du bas (× 1, soit 0,3 du trait du haut) ; `centre` 0…1 = iris recentré
+	 *  dans l'ouverture (0,5 d'origine). */
+	aile?: boolean; irisK?: number; pupilleK?: number; traitK?: number; basK?: number; centre?: number};
+export const dessinerOeilSimple = (g: CanvasRenderingContext2D, nom: string, s: ReglageOeil, cote: 1 | -1, regard: [number, number], o: OptsOeilSimple) => {
+	const Y = YEUX5[nom]; if (!Y) return null;
+	const G0 = geometrie(Y, s), xs = Y.xs, n = xs.length, xg = xs[0], xd = xs[n - 1], W = xd - xg;
+	let hmax = 0; for (let i = 0; i < n; i++) hmax = Math.max(hmax, Y.L[i] - Y.U[i]);
+	// lignes de paupière lissées (moyenne glissante, coins fixes) : les petites ondulations des tracés d'origine faisaient des crans
+	const lisser = (v: ArrayLike<number>) => {const o = new Float64Array(n); for (let i = 0; i < n; i++) {const k = Math.min(5, i, n - 1 - i); let t = 0; for (let j = -k; j <= k; j++) t += v[i + j]; o[i] = t / (2 * k + 1);} return o;};
+	const Up = lisser(G0.Up), Lp = lisser(G0.Lp); for (let i = 0; i < n; i++) Lp[i] = Math.max(Lp[i], Up[i]);
+	const G: Geo5 = {...G0, Up, Lp};
+	const [cx0, cy0, r0] = Y.iris, trait = o.trait ?? "#15111a";
+	// iris recentré à mi-hauteur de l'ouverture au repos (fixe : les paupières glissent dessus selon l'expression)
+	const ce = o.centre ?? 0.5, cx = cx0, cy = (1 - ce) * cy0 + ce * (interp(xs, Y.U, cx0) + interp(xs, Y.L, cx0)) / 2;
+	const fc = fonduFerme(s);
+	if (fc < 0.999) {
+		const ouv = ouverture(Y, G);
+		g.save(); g.clip(ouv);
+		g.fillStyle = o.blanc ?? "#fbf8f4"; g.fill(ouv);
+		if (s.iris > 0.01) {
+			const rx = Math.max(-0.6, Math.min(0.6, (regard[0] + s.regard[0]) * cote)), ry = Math.max(-0.6, Math.min(0.6, regard[1] + s.regard[1]));
+			const R = r0 * (o.irisK ?? 0.64) * s.iris, ix = cx + rx * r0 * 0.55, iy = cy - ry * r0 * 0.3;
+			g.fillStyle = o.iris; g.beginPath(); g.ellipse(ix, iy, R, R, 0, 0, 7); g.fill();
+			g.fillStyle = o.pupille ?? "#0e0d14"; g.beginPath(); g.ellipse(ix, iy, R * (o.pupilleK ?? 0.46), R * (o.pupilleK ?? 0.46), 0, 0, 7); g.fill();
+			// un seul reflet rond, en haut à gauche de l'écran sur les deux yeux, toujours sous la paupière
+			const up = interp(xs, G.Up, ix), yr = Math.max(iy - R * 0.32, up + R * 0.3);
+			g.fillStyle = "#ffffff"; g.beginPath(); g.ellipse(ix - R * 0.34 * cote, yr, R * 0.2, R * 0.2, 0, 0, 7); g.fill();
+		}
+		g.restore();
+	}
+	// trait de paupière supérieure : épais, effilé côté nez, petite aile au coin externe
+	const E = Math.max(14, 0.24 * hmax) * (o.traitK ?? 1), haut: [number, number][] = [], bas: [number, number][] = [];
+	for (let i = 0; i < n; i++) {
+		const u = (xs[i] - xg) / W, e = E * (0.35 + 0.65 * Math.pow(u, 0.8)) * Math.pow(Math.min(1, u / 0.06 + 0.15), 0.6);
+		haut.push([xs[i], G.Up[i] - e * 0.85]); bas.push([xs[i], G.Up[i] + e * 0.15]);
+	}
+	const yN = G.Up[n - 1], pente = (G.Up[n - 1] - G.Up[n - 4]) / (xs[n - 1] - xs[n - 4]);
+	const pointe: [number, number] = [xd + 0.07 * W, yN + pente * 0.07 * W - 0.05 * W];
+	const p = new Path2D();
+	haut.forEach(([x, y], i) => (i ? p.lineTo(x, y) : p.moveTo(x, y)));
+	if (o.aile !== false) p.lineTo(pointe[0], pointe[1]);
+	for (let i = n - 1; i >= 0; i--) p.lineTo(bas[i][0], bas[i][1]);
+	p.closePath(); g.fillStyle = trait; g.fill(p);
+	// trait du bas : fin, sur toute la longueur (il ferme le blanc), effilé aux deux bouts, effacé quand l'œil se ferme
+	if (G.basOp > 0.01 && fc < 0.9) {
+		const q = new Path2D(), e2 = E * 0.3 * (o.basK ?? 1), i0 = 0;
+		for (let i = i0; i < n; i++) {const u = (i - i0) / (n - 1 - i0), e = e2 * Math.sin(Math.PI * Math.min(1, u * 0.9 + 0.1)) ** 0.7; i === i0 ? q.moveTo(xs[i], G.Lp[i] - e * 0.5) : q.lineTo(xs[i], G.Lp[i] - e * 0.5);}
+		for (let i = n - 1; i >= i0; i--) {const u = (i - i0) / (n - 1 - i0), e = e2 * Math.sin(Math.PI * Math.min(1, u * 0.9 + 0.1)) ** 0.7; q.lineTo(xs[i], G.Lp[i] + e * 0.5);}
+		q.closePath(); g.globalAlpha = G.basOp * (1 - fc); g.fill(q); g.globalAlpha = 1;
+	}
+	return G;
 };

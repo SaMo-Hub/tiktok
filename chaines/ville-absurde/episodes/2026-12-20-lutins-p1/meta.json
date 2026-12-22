@@ -22,7 +22,19 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-19T18:03:16.224Z",
-    "lien": "https://tiktok.com/@flagrantdelire/video/7721076866836221217"
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721076866836221217",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b2927fe7c33a659f7839257",
+        "prevue": "2026-12-23T17:00:00+01:00",
+        "statut": "programmée",
+        "media": {
+          "public_id": "tiktok/ville-absurde/2026-12-20-lutins-p1-youtube",
+          "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797859320/tiktok/ville-absurde/2026-12-20-lutins-p1-youtube.mp4"
+        }
+      }
+    }
   },
   "musique": {
     "fichier": "ukulele-etirwer.mp3",

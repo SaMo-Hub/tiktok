@@ -1,0 +1,240 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans ce monde, plus ta lumière est forte… plus ton ombre est grande.",
+  "debut": 0.25,
+  "fin": 3.147
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Et la mienne venait d'éteindre toute la ville.",
+  "debut": 3.227,
+  "fin": 4.785
+ },
+ {
+  "ligne": 2,
+  "qui": "orbe",
+  "texte": "Mille ans enfermée dans une orbe. Ce soir, je mange toutes vos lumières.",
+  "debut": 4.865,
+  "fin": 9.992
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Elle avalait les lanternes, les torches, les fenêtres. Rue après rue.",
+  "debut": 10.072,
+  "fin": 13.401
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Puis elle s'est mise à avaler les ombres des gens. Et sans ombre… on s'efface.",
+  "debut": 13.481,
+  "fin": 16.761
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "La première qu'elle a tirée, c'était celle de ma mère.",
+  "debut": 16.841,
+  "fin": 19.02
+ },
+ {
+  "ligne": 6,
+  "qui": "directrice",
+  "texte": "Le feu ! Toute l'académie, brûlez-la !",
+  "debut": 19.1,
+  "fin": 20.85
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Côme et tous les élèves de feu ont tiré en même temps.",
+  "debut": 20.93,
+  "fin": 22.912
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "L'ombre a doublé. Plus on l'éclairait… plus elle grandissait.",
+  "debut": 22.992,
+  "fin": 25.997
+ },
+ {
+  "ligne": 9,
+  "qui": "orbe",
+  "texte": "Encore. Votre feu me nourrit.",
+  "debut": 26.077,
+  "fin": 28.484
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Contre une ombre, une lumière forte ne sert à rien.",
+  "debut": 28.564,
+  "fin": 30.516
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Mais une lumière qui vient de tous les côtés à la fois… ne fait pas d'ombre.",
+  "debut": 30.596,
+  "fin": 33.425
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Alors je suis monté sur le plus haut toit, et j'ai crié.",
+  "debut": 33.505,
+  "fin": 35.991
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "« Tous ceux qui ont la lumière… allumez-vous ! »",
+  "debut": 36.071,
+  "fin": 37.721
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Personne n'a bougé. La lumière, c'était le pouvoir dont tout le monde se moquait. Le pouvoir des gens comme moi.",
+  "debut": 37.801,
+  "fin": 42.496
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Puis une fillette a levé la main. Une toute petite lueur.",
+  "debut": 42.576,
+  "fin": 44.859
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Puis l'allumeur. Puis le boulanger. Puis toute la rue.",
+  "debut": 44.939,
+  "fin": 48.252
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Même ma mère a allumé sa bougie.",
+  "debut": 48.332,
+  "fin": 49.936
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Mille lumières. Dix mille. De tous les côtés à la fois.",
+  "debut": 50.016,
+  "fin": 52.832
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Et sous dix mille lumières… plus rien n'avait d'ombre.",
+  "debut": 52.912,
+  "fin": 54.821
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Même pas elle.",
+  "debut": 54.901,
+  "fin": 55.565
+ },
+ {
+  "ligne": 21,
+  "qui": "orbe",
+  "texte": "Non… Non !",
+  "debut": 55.645,
+  "fin": 56.844
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "J'ai pris toutes ces lumières dans ma main. Elles sont devenues blanches.",
+  "debut": 56.924,
+  "fin": 59.338
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Une flamme blanche. Et je l'ai posée sur son cœur.",
+  "debut": 59.418,
+  "fin": 61.756
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Elle n'a pas disparu. Elle a rendu toutes les ombres.",
+  "debut": 61.836,
+  "fin": 63.957
+ },
+ {
+  "ligne": 25,
+  "qui": "narr",
+  "texte": "Puis elle est redevenue petite. Juste assez pour tenir derrière moi.",
+  "debut": 64.037,
+  "fin": 66.981
+ },
+ {
+  "ligne": 26,
+  "qui": "orbe",
+  "texte": "Tu aurais pu me détruire. Pourquoi ?",
+  "debut": 67.061,
+  "fin": 68.975
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Parce qu'une lumière sans ombre, ça n'existe pas.",
+  "debut": 69.055,
+  "fin": 70.963
+ },
+ {
+  "ligne": 28,
+  "qui": "narr",
+  "texte": "Le lendemain, la directrice m'a donné l'insigne de l'académie. Le premier insigne blanc de l'histoire.",
+  "debut": 71.043,
+  "fin": 75.229
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Le soir, ma mère a fait un oiseau sur le mur. Mon ombre en a fait un deuxième.",
+  "debut": 75.309,
+  "fin": 78.74
+ },
+ {
+  "ligne": 30,
+  "qui": "narr",
+  "texte": "Et ils se sont envolés ensemble.",
+  "debut": 78.82,
+  "fin": 80.241
+ },
+ {
+  "ligne": 31,
+  "qui": "narr",
+  "texte": "Mais dans sa tour, la directrice a ouvert un livre fermé depuis mille ans.",
+  "debut": 80.321,
+  "fin": 83.123
+ },
+ {
+  "ligne": 32,
+  "qui": "directrice",
+  "texte": "Il y avait deux ombres. Où est la deuxième ?",
+  "debut": 83.203,
+  "fin": 85.378
+ },
+ {
+  "ligne": 33,
+  "qui": "narr",
+  "texte": "Dans la rue, Côme rentrait seul. Et derrière lui, son ombre s'est arrêtée.",
+  "debut": 85.458,
+  "fin": 89.065
+ }
+]

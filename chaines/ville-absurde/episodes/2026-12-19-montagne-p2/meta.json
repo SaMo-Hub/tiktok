@@ -27,7 +27,14 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-19T09:03:47.932Z",
-    "lien": "https://tiktok.com/@flagrantdelire/video/7720937840489549089"
+    "lien": "https://tiktok.com/@flagrantdelire/video/7720937840489549089",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-22T20:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/ville-absurde/12-22 20h00 - 2026-12-19-montagne-p2.mp4"
+      }
+    }
   },
   "statut": "publiée"
 }

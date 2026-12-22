@@ -16,3 +16,5 @@ Le 19/12/2026 au soir, Sacha a rejeté les bases tirées de la vidéo Rome (trop
 
 **Why:** il veut valider le personnage avant d'investir dans décors et animation.
 **How to apply:** ne pas lancer décors, cartes ou vidéo tant que les personnages ne sont pas validés ; montrer chaque version de tête et attendre son avis. Nos propres personnages dans ce style, jamais les leurs.
+
+**21-22/12/2026 : reprise avec le skill `copier-style`, J1 (planche des visages) d'abord.** Sacha a donné le court « Why RISK a DUEL? » (4JTpX2wPYu4), puis a refusé qu'on base le visage sur lui seul : Jackson et ses sourcils fourchus sont un cas particulier, la référence est **toute la chaîne** (relevé de 58 visages sur 22 vidéos : `ref/visages-chaine/releve.tsv`). Visage type : petits yeux ovales noirs bas et écartés (souvent mi-clos sous une paupière plate à petit cil), sourcils absents ou trait fin, bouche minuscule, pas de nez, tête blanche en disque à gros contour brun sombre et ombre lavande en croissant. Moteur SVG à paramètres : `outils/visages.py` + `expressions.py`, planches `planches/J1-visages-vN.jpg`.

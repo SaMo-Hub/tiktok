@@ -19,7 +19,7 @@ tu produis toujours **l'épisode qui suit le dernier épisode de cette série pr
    et écris toi-même `vote_resultat` avec `"regle": "non compté : <raison>"` et `"phrase": "Vous avez choisi <MOT>."`.
 4. **Le gagnant est la loi** : l'épisode raconte ce choix-là et ses conséquences, même s'il casse ce que tu aurais préféré.
 
-### 2. Écrire l'épisode (skill `narration-virale`, grille ≥ 17/20)
+### 2. Écrire l'épisode
 
 - Lis d'abord `series/<serie>.md` (la bible : personnages, faits déjà utilisés, fils ouverts, journal des épisodes).
 - **Première phrase = la conséquence du vote**, en action, moins de 2 s (« Tu as menti. Il a souri. »). Jamais de « Bonjour », jamais
@@ -44,7 +44,7 @@ Depuis le dossier de la chaîne ; dossier de l'épisode `episodes/<AAAA-MM-JJ>-<
 
 1. `script.md` (bloc de code = le texte dit, `# titre de bloc` pour les temps ; sous le bloc : écran de vote, couverture, sources).
 2. Voix : `pipeline/.venv/bin/python pipeline/tts_edge.py episodes/<dossier>`, puis
-   `python3 ~/.claude/skills/narration-virale/scripts/minutage.py episodes/<dossier>` ; corrige si l'accroche ou la durée sont en alerte.
+   `python3 ~/.claude/skills/analyse-chaines/scripts/minutage.py episodes/<dossier>` ; corrige si l'accroche ou la durée sont en alerte.
 3. Composition `remotion/src/episodes/<Serie>E<NN>.tsx` sur le modèle de l'épisode précédent (`SacE01.tsx`, `ZoneRougeE01.tsx`) :
    plans ancrés sur les mots (`A.debut(n)`, `A.mot(n, "mot")`), `Hud` avec `jaugeA`, `SousTitres`, `BandeSonCompose`, plan final
    « couverture » de 0,4 s + `…Couverture` (titre `TitreCouverture` : « ÉPISODE N » + titre court). Réutilise et enrichis les

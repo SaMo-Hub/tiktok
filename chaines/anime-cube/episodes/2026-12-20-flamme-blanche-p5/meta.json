@@ -1,18 +1,29 @@
 {
   "titre": "La flamme blanche — partie 5 : La finale",
   "serie": "La flamme blanche",
-  "source": "essais/style-roblox/out/t4/flamme5/finale-p5-v4.mp4",
+  "source": "essais/style-roblox/out/t4/flamme5/finale-p5-v5.mp4",
   "pret_a_publier": true,
   "etiquette_ia": false,
   "texte_tiktok": "Partie 5 — La finale 🐉🌑\nIl aurait dû la laisser sortir ? 👇\n#anime #animation #roblox #pouvoirs #histoire #fyp #pourtoi",
   "publication": {
-    "buffer_post": "6b272ec1544619e160d483a6",
+    "buffer_post": "6b28f6765a04c29f7db4bfdb",
     "prevue": "2026-12-21T17:00:00+01:00",
     "media": {
       "public_id": "tiktok/anime-cube/2026-12-20-flamme-blanche-p5",
-      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797604061/tiktok/anime-cube/2026-12-20-flamme-blanche-p5.mp4"
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797846644/tiktok/anime-cube/2026-12-20-flamme-blanche-p5.mp4",
+      "supprime": true
     },
-    "statut": "programmée"
+    "statut": "publiée",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-23T13:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/anime-cube/12-23 13h00 - 2026-12-20-flamme-blanche-p5.mp4"
+      }
+    },
+    "publiee_le": "2026-12-21T15:42:40.636Z",
+    "lien": null
   },
-  "statut": "programmée"
+  "statut": "publiée",
+  "valide_par_sacha": "2026-12-21 (v5, intro refaite)"
 }

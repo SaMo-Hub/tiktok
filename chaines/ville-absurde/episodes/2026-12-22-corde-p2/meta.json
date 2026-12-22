@@ -2,13 +2,34 @@
   "titre": "La corde de lettres — partie 2 (fin)",
   "serie": "La corde de lettres",
   "source": "essais/style-roblox/out/t4/corde2/corde-p2-v9.mp4",
-  "pret_a_publier": false,
+  "pret_a_publier": true,
   "etiquette_ia": false,
   "rappel": true,
   "texte_tiktok": "Partie 2 (fin) ☁️ 600 lettres, 60 ans, une seule réponse… Et toi, à qui tu écrirais ? 👇 #histoire #animation #roblox #partie2",
   "couverture": {
     "image_s": 61.2
   },
-  "note": "v9 (atelier essais/style-roblox/episodes/v12-corde-p2, src/t4/CordeP2.tsx, entrée src/index-corde2.tsx). Sortie prévue mardi 22/12 à 17 h (brouillon-rappel, sans musique : voix + bruitages). Texte de couverture à ajouter dans l'appli : IL A ATTENDU 60 ANS SA RÉPONSE. Couverture = le maire qui pleure dans sa moustache, la lettre à la main (16d, 61,2 s). Porte vers une saison 2 : par la fenêtre du maire (image figée de fin), une deuxième corde argent et or qui descend d'au-dessus des nuages, avec un seau. v9 = v3 corrigée après le retour de Sacha du 20/12 (sauts, coupures, corps qui se traversent) : contrôles chiffrés à zéro (sauts.py, distances corps / objets / caméra, coupes ≥ 30°) et relectures denses indépendantes. En attente de validation de Sacha.",
-  "duree_s": 79.4
+  "note": "v9 (atelier essais/style-roblox/episodes/v12-corde-p2, src/t4/CordeP2.tsx, entrée src/index-corde2.tsx). Sortie prévue mardi 22/12 à 17 h (brouillon-rappel, sans musique : voix + bruitages). Texte de couverture à ajouter dans l'appli : IL A ATTENDU 60 ANS SA RÉPONSE. Couverture = le maire qui pleure dans sa moustache, la lettre à la main (16d, 61,2 s). Porte vers une saison 2 : par la fenêtre du maire (image figée de fin), une deuxième corde argent et or qui descend d'au-dessus des nuages, avec un seau. v9 = v3 corrigée après le retour de Sacha du 20/12 (sauts, coupures, corps qui se traversent) : contrôles chiffrés à zéro (sauts.py, distances corps / objets / caméra, coupes ≥ 30°) et relectures denses indépendantes. Validée par Sacha le 21/12/2026.",
+  "duree_s": 79.4,
+  "publication": {
+    "buffer_post": "6b29cb2eb73269c5660db90e",
+    "prevue": "2026-12-22T07:30:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-22-corde-p2",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797840841/tiktok/ville-absurde/2026-12-22-corde-p2.mp4"
+    },
+    "statut": "publiée",
+    "notification": "2026-12-22T06:30:00+01:00",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b2927ffa4e740bf158bb5c1",
+        "prevue": "2026-12-24T17:00:00+01:00",
+        "statut": "programmée"
+      }
+    },
+    "publiee_le": "2026-12-22T05:30:13.139Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7722032059434290465"
+  },
+  "statut": "publiée"
 }

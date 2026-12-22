@@ -1,0 +1,163 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, un mur d'eau coupe la ville en deux. Sa porte ne s'ouvre que pour deux mains : une du sable, une de l'eau.",
+  "debut": 0.25,
+  "fin": 5.136
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Moi, c'est Léo. Je la passe tous les jours avec Nina. Et il nous reste quatre jours.",
+  "debut": 5.516,
+  "fin": 8.621
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Quand la porte s'est ouverte, toute la ville a fait la queue.",
+  "debut": 9.401,
+  "fin": 11.254
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Le boulanger a essayé de passer en tenant une baguette. La porte l'a recraché. Trempé. La baguette aussi.",
+  "debut": 11.734,
+  "fin": 16.206
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Le maire a essayé avec ses deux mains à lui. Il est resté coincé dedans jusqu'au soir.",
+  "debut": 16.786,
+  "fin": 20.829
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Les pompiers de l'eau ont essayé avec le homard. Ça a marché. Personne ne sait pourquoi.",
+  "debut": 21.409,
+  "fin": 25.529
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Nous, on passe tous les jours à seize heures. Main dans la main.",
+  "debut": 26.209,
+  "fin": 28.257
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Le lundi, elle vient dans mon école. On se tient la main toute la journée. Sinon, elle se noie dans l'air.",
+  "debut": 28.737,
+  "fin": 32.782
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "La maîtresse a demandé si on comptait se tenir la main jusqu'au bac. Nina a dit oui.",
+  "debut": 33.262,
+  "fin": 36.613
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Le mardi, c'est moi qui vais dans la sienne. Là-bas, on apprend à nager avant de marcher. Moi, je coule. Les bébés m'aident.",
+  "debut": 37.293,
+  "fin": 42.089
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Mais chaque matin, je passais devant le rocher. Notre cœur. Et la date, en dessous.",
+  "debut": 42.769,
+  "fin": 47.011
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Chaque matin, elle était un peu moins floue. Comme si quelqu'un la gravait pendant la nuit.",
+  "debut": 47.491,
+  "fin": 50.7
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Papi, lui, ne passait plus jamais devant le rocher. Il faisait le grand tour. Par les dunes.",
+  "debut": 51.38,
+  "fin": 55.691
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "Ce matin, je l'ai lue.",
+  "debut": 56.471,
+  "fin": 57.375
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Vingt-quatre décembre.",
+  "debut": 58.055,
+  "fin": 58.897
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Dans quatre jours.",
+  "debut": 59.677,
+  "fin": 60.307
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "J'ai couru à la porte. Nina était là. Mais de son côté. Et pour la première fois, elle ne m'a pas tendu la main.",
+  "debut": 61.287,
+  "fin": 65.724
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Nina… T'as vu la date ?",
+  "debut": 66.504,
+  "fin": 67.906
+ },
+ {
+  "ligne": 18,
+  "qui": "nina",
+  "texte": "Je la vois tous les matins. Depuis le début.",
+  "debut": 68.386,
+  "fin": 70.951
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Derrière elle, sa mère remplissait des cartons. Des cartons qui flottaient.",
+  "debut": 71.831,
+  "fin": 74.382
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Et elle pleurait. Sous l'eau, les larmes font des bulles qui ne remontent pas.",
+  "debut": 74.862,
+  "fin": 77.963
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Il se passe quoi, le vingt-quatre ?",
+  "debut": 78.843,
+  "fin": 79.88
+ },
+ {
+  "ligne": 22,
+  "qui": "nina",
+  "texte": "Léo… Le vingt-quatre, à minuit…",
+  "debut": 80.46,
+  "fin": 82.544
+ }
+]

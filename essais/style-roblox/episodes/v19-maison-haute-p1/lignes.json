@@ -1,0 +1,212 @@
+[
+ {
+  "ligne": 0,
+  "qui": "narr",
+  "texte": "Dans cette ville, plus tu es riche, plus ta maison est haute.",
+  "debut": 0.25,
+  "fin": 2.308
+ },
+ {
+  "ligne": 1,
+  "qui": "narr",
+  "texte": "Les pauvres vivent tout en bas, dans de toutes petites maisons en bois.",
+  "debut": 2.888,
+  "fin": 5.066
+ },
+ {
+  "ligne": 2,
+  "qui": "narr",
+  "texte": "Ceux qui ont un peu plus d'argent habitent sur des petites tours, d'une dizaine d'étages.",
+  "debut": 5.496,
+  "fin": 8.75
+ },
+ {
+  "ligne": 3,
+  "qui": "narr",
+  "texte": "Puis il y a les familles riches.",
+  "debut": 9.18,
+  "fin": 10.276
+ },
+ {
+  "ligne": 4,
+  "qui": "narr",
+  "texte": "Leurs maisons sont à des centaines d'étages au-dessus du sol, avec des piscines géantes, des toboggans et des ascenseurs privés.",
+  "debut": 10.606,
+  "fin": 15.414
+ },
+ {
+  "ligne": 5,
+  "qui": "narr",
+  "texte": "Mais les milliardaires ?",
+  "debut": 15.894,
+  "fin": 16.564
+ },
+ {
+  "ligne": 6,
+  "qui": "narr",
+  "texte": "Leurs maisons sont tellement hautes qu'elles touchent l'espace.",
+  "debut": 16.944,
+  "fin": 19.029
+ },
+ {
+  "ligne": 7,
+  "qui": "narr",
+  "texte": "Certains ont même une piscine qui flotte à côté de la Lune.",
+  "debut": 19.409,
+  "fin": 21.396
+ },
+ {
+  "ligne": 8,
+  "qui": "narr",
+  "texte": "Et moi ? Ben, ma maison, c'est ça.",
+  "debut": 21.976,
+  "fin": 23.583
+ },
+ {
+  "ligne": 9,
+  "qui": "narr",
+  "texte": "Une petite caisse en bois, juste à côté de la décharge.",
+  "debut": 23.963,
+  "fin": 25.993
+ },
+ {
+  "ligne": 10,
+  "qui": "narr",
+  "texte": "Tous les matins, je regarde les enfants riches prendre leur ascenseur privé pour aller à l'école, pendant que moi, je grimpe une échelle cassée juste pour atteindre le trottoir.",
+  "debut": 26.523,
+  "fin": 32.221
+ },
+ {
+  "ligne": 11,
+  "qui": "narr",
+  "texte": "Mon meilleur pote, Sami, habite au deux-centième étage.",
+  "debut": 32.751,
+  "fin": 34.849
+ },
+ {
+  "ligne": 12,
+  "qui": "narr",
+  "texte": "Il a son propre toboggan, une piscine géante, et même un dinosaure de compagnie !",
+  "debut": 35.229,
+  "fin": 38.624
+ },
+ {
+  "ligne": 13,
+  "qui": "narr",
+  "texte": "La semaine dernière, il m'a invité chez lui. Mais le vigile a regardé mes habits et il m'a mis dehors.",
+  "debut": 39.104,
+  "fin": 42.523
+ },
+ {
+  "ligne": 14,
+  "qui": "narr",
+  "texte": "Apparemment, les gens d'en bas n'ont pas le droit de monter au-dessus des nuages.",
+  "debut": 42.953,
+  "fin": 45.452
+ },
+ {
+  "ligne": 15,
+  "qui": "narr",
+  "texte": "Mais un matin, tout a changé.",
+  "debut": 46.132,
+  "fin": 47.527
+ },
+ {
+  "ligne": 16,
+  "qui": "narr",
+  "texte": "Je me suis réveillé en plein tremblement de terre. Le sol tremblait. Les gens criaient.",
+  "debut": 48.007,
+  "fin": 51.529
+ },
+ {
+  "ligne": 17,
+  "qui": "narr",
+  "texte": "Et puis… boum !",
+  "debut": 51.909,
+  "fin": 52.991
+ },
+ {
+  "ligne": 18,
+  "qui": "narr",
+  "texte": "Un gigantesque manoir en or est tombé du ciel, pile sur le terrain vague à côté de chez moi.",
+  "debut": 53.371,
+  "fin": 57.031
+ },
+ {
+  "ligne": 19,
+  "qui": "narr",
+  "texte": "Des murs en or, des fenêtres en diamant, et une piscine plus grande que tout mon quartier.",
+  "debut": 57.511,
+  "fin": 61.068
+ },
+ {
+  "ligne": 20,
+  "qui": "narr",
+  "texte": "Des milliers de gens se sont rassemblés autour. Mais personne n'osait entrer.",
+  "debut": 61.548,
+  "fin": 64.493
+ },
+ {
+  "ligne": 21,
+  "qui": "narr",
+  "texte": "Puis j'ai remarqué un truc bizarre.",
+  "debut": 65.073,
+  "fin": 66.361
+ },
+ {
+  "ligne": 22,
+  "qui": "narr",
+  "texte": "Une petite clé en or, posée juste devant ma porte.",
+  "debut": 66.741,
+  "fin": 68.84
+ },
+ {
+  "ligne": 23,
+  "qui": "narr",
+  "texte": "Je l'ai ramassée. Et d'un coup, les grandes portes du manoir se sont ouvertes.",
+  "debut": 69.32,
+  "fin": 72.261
+ },
+ {
+  "ligne": 24,
+  "qui": "narr",
+  "texte": "Un écran géant s'est allumé, et une voix de robot a dit :",
+  "debut": 72.741,
+  "fin": 74.991
+ },
+ {
+  "ligne": 25,
+  "qui": "robot",
+  "texte": "Nouveau propriétaire identifié.",
+  "debut": 75.371,
+  "fin": 76.723
+ },
+ {
+  "ligne": 26,
+  "qui": "narr",
+  "texte": "Mon visage est apparu sur tous les écrans de la ville. Même les milliardaires dans l'espace pouvaient me voir.",
+  "debut": 77.303,
+  "fin": 80.844
+ },
+ {
+  "ligne": 27,
+  "qui": "narr",
+  "texte": "Puis la voix a dit un truc qui a glacé tout le monde.",
+  "debut": 81.324,
+  "fin": 83.061
+ },
+ {
+  "ligne": 28,
+  "qui": "robot",
+  "texte": "Attention. L'ancien propriétaire n'est pas tombé. On l'a poussé.",
+  "debut": 83.641,
+  "fin": 87.603
+ },
+ {
+  "ligne": 29,
+  "qui": "narr",
+  "texte": "Et d'un coup, tous les manoirs au-dessus des nuages se sont mis à bouger… droit vers moi.",
+  "debut": 88.283,
+  "fin": 91.551
+ }
+]

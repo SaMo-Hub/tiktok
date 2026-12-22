@@ -53,7 +53,9 @@ export const T_CLAC = T_ENTRE + 44 * 0.022 * LAG_PLONGE + 0.04;   // la queue es
 export const T_CHUTE = T_CLAC + 0.06;                      // toutes les flammes tombent d'un coup
 export const T_J2 = M(23, "ai");                           // la seconde épée de lumière (age 0 : la lame jaillit)
 export const T_HIT = M(24, "même") + 0.05;                 // les deux coups à la fois
-export const T_DASH0 = 54.03, T_L1 = 54.33, T_L2 = M(24, "d'ombre") + 0.08;   // l'élan (après 1 s de « J'en ai deux »), le coup de lumière, le coup d'ombre (avant les deux ensemble)
+export const T_DASH0 = T_J2 + 0.819, T_L1 = T_J2 + 1.119, T_L2 = M(24, "d'ombre") + 0.08;   // l'élan (après 1 s de « J'en ai deux »), le coup de lumière, le coup d'ombre (avant les deux ensemble) ; v5 : relatifs à T_J2 (ils valaient 54,03 et 54,33 s)
+/** v5 : repères du cachot, relatifs à la voix (ils valaient 16,5 / 16,9 / 16,95 s : Zéphine entre, Milo se met à courir) */
+export const T_ZEPH0 = L(6) + 0.351, T_ZEPH1 = L(6) + 0.751, T_COURSE = L(6) + 0.801;
 export const T_MUR = T_HIT + 0.34;                         // Côme arrive devant le mur (il s'arrête à 1,2 au moins : le trou à sa forme apparaît, on coupe)
 /** Plan intérieur du mur du podium (côté +z) et contact : écart des centres Milo / Côme pendant les coups (bras tendus : seuls la pointe et le poing touchent). */
 export const Z_MUR = 37.9, ECART_CONTACT = 3.2, COME_Z_COMBAT = 27.2, Z_BORD_ESTRADE = 22.8, H_ESTRADE = 1.55;
@@ -128,14 +130,19 @@ export const miloAng = (t: number): Angles4 => {
 	ks.push({u: M(26, "levée") - 0.4, d: 0.5, c: "doux", a: () => ({...DEBOUT, cou: [-4, 0, 0]})});
 	return cles(t, ks);
 };
-/** Milo dans le cachot : assis par terre, il tend la paume (étincelles), puis se lève. */
+/** v5 : recroquevillé au fond de la cellule (genoux remontés, bras autour des genoux, tête basse). */
+export const ENROULE: Angles4 = {jambeD: [-112, 128, 8, 6], jambeG: [-108, 128, 8, 10], taille: [14, 0, 0], cou: [16, 0, 0], brasD: [62, 8, 74, 82, 0], brasG: [62, 8, 74, 82, 0], racine: [0, 0, 0]};
+/** Milo dans le cachot : recroquevillé (intro), assis, il tend la paume (une étincelle), lève les yeux vers l'arène, puis se lève. */
 export const miloCachot = (t: number): Angles4 => cles(t, [
-	{u: -99, a: () => ajouter(ASSIS_SOL, {taille: [1.2 * S3(t * 1.7), 0, 0], cou: [1.5 * S3(t * 1.3), 0, 0]})},
-	{u: M(1, "Ma") - 0.4, d: 0.5, c: "doux", a: () => PAUME},
-	{u: M(1, "plus") + 0.2, d: 0.5, c: "doux", a: () => ({...ASSIS_SOL, cou: [10, 0, 0]})},
-	{u: L(3) + 0.6, d: 0.4, c: "doux", a: () => ({...ASSIS_SOL, cou: [4, 0, 0], taille: [4, 0, 0]})},
+	{u: -99, a: () => ajouter(ENROULE, {taille: [1.4 * S3(t * 1.9), 0, 0], cou: [-5 * lis(k01(t, 0.2, 1.1)) + 1.5 * S3(t * 1.3), 0, 0]})},
+	{u: M(0, "avec") - 0.3, d: 0.5, c: "doux", a: () => ajouter(ENROULE, {taille: [1.4 * S3(t * 1.9), 0, 0], cou: [1.5 * S3(t * 1.3), 0, 0]})},
+	{u: L(1) + 0.2, d: 0.7, c: "doux", a: () => ajouter(ASSIS_SOL, {taille: [1.2 * S3(t * 1.7), 0, 0], cou: [1.5 * S3(t * 1.3), 0, 0]})},
+	{u: M(1, "Ma") - 0.4, d: 0.5, c: "doux", a: () => ({...PAUME, cou: [18, 0, 0]})},
+	{u: M(1, "plus") + 0.3, d: 0.5, c: "doux", a: () => ({...ASSIS_SOL, cou: [12, 0, 0]})},
+	{u: L(2) - 0.05, d: 0.6, c: "doux", a: () => ajouter(ASSIS_SOL, {cou: [-26, 0, 0], taille: [-2, 0, 0]})},   // v5 : il lève la tête vers l'arène au-dessus
+	{u: L(3) + 0.1, d: 0.45, c: "doux", a: () => ({...ASSIS_SOL, cou: [4, 0, 0], taille: [4, 0, 0]})},
 	{u: M(5, "clé") + 0.15, d: 0.7, c: "sortie", a: () => ({...DEBOUT, cou: [-2, 0, 0]})},
-	{u: 16.95, d: 0.14, c: "sortie", a: () => SPRINT(t)},
+	{u: T_COURSE, d: 0.14, c: "sortie", a: () => SPRINT(t)},
 ]);
 
 // ---------------------------------------------------------------- l'épée : naissance, fonte

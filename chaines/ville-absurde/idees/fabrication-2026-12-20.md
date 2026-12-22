@@ -5,7 +5,7 @@ Grille validée : 13 h = la série du créneau de midi, 17 h = celle du soir, la
 | Session | Vidéo | Sortie | Script | Code d'atelier | Dossier à publier |
 |---|---|---|---|---|---|
 | 1 | Le pont, partie 2 (fin) | lun 21/12, 13 h | `scripts/14b-pont-une-fois-p2.md` | `v11-pont-p2` | `episodes/2026-12-21-pont-p2/` |
-| 2 | Le train de 1936, partie 1 | mar 22/12, 13 h | `scripts/17-train-1936-p1.md` | `v13-train-p1` | `episodes/2026-12-22-train-p1/` |
+| 2 | ~~Le train de 1936, partie 1~~ | supprimé le 21/12 (série sans vue) | | | |
 | 3 | La corde, partie 2 (fin) | mar 22/12, 17 h | `scripts/15b-corde-lettres-p2.md` | `v12-corde-p2` | `episodes/2026-12-22-corde-p2/` |
 
 Lancer chaque session depuis `chaines/ville-absurde/` (`cd chaines/ville-absurde && claude`). **Le Mac tient 2 ou 3 rendus 3D à la fois** : si deux rendus tournent déjà, la session attend. Ordre conseillé : le Pont d'abord (il sort le premier).
@@ -26,21 +26,9 @@ Lancer chaque session depuis `chaines/ville-absurde/` (`cd chaines/ville-absurde
 > - Livrable : `episodes/2026-12-21-pont-p2/render.mp4` + `meta.json` avec `pret_a_publier: false` (je valide avant), `rappel: true`, `etiquette_ia: false`, légende et couverture reprises du script.
 > - Relis `RETOURS.md` de l'atelier avant chaque étape s'il existe. Mets à jour le `CLAUDE.md` de la chaîne (section « État ») à la fin.
 
-## Session 2 : Le train de 1936, partie 1
+## Session 2 : supprimée le 21/12/2026
 
-> Fabrique « Le train de 1936 », partie 1, de la chaîne ville-absurde. Script validé par Sacha : `scripts/17-train-1936-p1.md`, texte à ne pas changer (lis aussi `17b-train-1936-p2.md` pour semer les bons indices : le pendentif en forme de pomme, papi qui ne vient jamais à la gare). Code d'atelier : `v13-train-p1` dans `essais/style-roblox/episodes/`. Sortie : mardi 22/12 à 13 h.
->
-> À lire d'abord : le `CLAUDE.md` de la chaîne, celui de `essais/style-roblox/`, et `docs/episodes/` pour « Le mur d'eau » et « Le pont » (`src/t4/MurEau.tsx` et `PontP1.tsx` sont les gabarits les plus proches ; troupe de base `TroupeVille.ts`).
->
-> Règles :
-> - Nouveau décor de référence (une gare d'aujourd'hui, une locomotive à vapeur de 1936 avec ses voyageurs) : décide-le toi-même sur Opus, montre-moi une image fixe du plan d'ouverture avant d'animer. La première image fait les likes : la locomotive qui entre dans la gare moderne, fumée noire, voyageurs de 1936 aux fenêtres, lisible sans le son.
-> - Tout nouveau personnage (Suzanne, les voyageurs de 1936, le chef de gare) passe d'abord par une fiche en gros plan (face, 3/4, profil), vérifiée avant d'animer.
-> - Opus écrit le plan de fabrication plan par plan, le sous-agent `fabricant` fabrique, le `relecteur` relit les planches intermédiaires ; tu regardes toi-même la planche finale avant de me montrer quoi que ce soit.
-> - Voix : Léo = `sacha`, Suzanne = `nina`. Pas de musique (vidéo de 13 h en rappel).
-> - Durée : le script, raccourci le 20/12, vise ~80 s ; 65 s au moins. Si une phrase te semble encore à couper, demande-moi.
-> - Fin : on coupe juste avant le moment clé, image figée, coupe sèche, `CartonFin` (1 s) ; pas de carton « À suivre » (« suite demain 13 h » va dans la légende, pas à l'écran).
-> - Livrable : `episodes/2026-12-22-train-p1/render.mp4` + `meta.json` avec `pret_a_publier: false`, `rappel: true`, `etiquette_ia: false`, légende et couverture reprises du script.
-> - Relis `RETOURS.md` de l'atelier avant chaque étape s'il existe. Documente le décor et les personnages dans `essais/style-roblox/docs/episodes/v13-train-p1.md` (réutilisables pour la p2). Mets à jour le `CLAUDE.md` de la chaîne (section « État ») à la fin.
+Le train de 1936 (script et idée) a été supprimé à la demande de Sacha : série jamais publiée, sans vue. Voir `fabrication-2026-12-21.md`.
 
 ## Session 3 : La corde, partie 2
 

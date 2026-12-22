@@ -1,0 +1,35 @@
+{
+  "titre": "La maison la plus haute — partie 1",
+  "serie": "La maison la plus haute",
+  "source": "essais/style-roblox/out/t4/maisonHaute/v3.mp4",
+  "pret_a_publier": true,
+  "etiquette_ia": false,
+  "rappel": true,
+  "texte_tiktok": "Dans cette ville, plus tu es riche, plus ta maison est haute 🏰 Qui a poussé le manoir ? 👇 #histoire #animation #roblox #partie1",
+  "couverture": {
+    "image_s": 71.93
+  },
+  "note": "v3 (lots A et B corrigés le 22/12, 27a et 30b retouchés). Texte de couverture à ajouter dans l'appli : PLUS TU ES RICHE, PLUS TA MAISON EST HAUTE. Sans musique (voix + bruitages), aucun rire. couverture.jpg = image 2158 (71,93 s, 24b) sans sous-titres (prop sansSousTitres). Fabrication : essais/style-roblox/episodes/v19-maison-haute-p1/, src/t4/MaisonHaute.tsx. Validée par Sacha le 22/12/2026.",
+  "duree_s": 92.1,
+  "publication": {
+    "buffer_post": "6b2a3185ff865ad6e848528b",
+    "prevue": "2026-12-23T17:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/ville-absurde/2026-12-23-maison-haute-p1",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797927298/tiktok/ville-absurde/2026-12-23-maison-haute-p1.mp4"
+    },
+    "statut": "publiée",
+    "notification": "2026-12-23T16:00:00+01:00",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b2a4d2b3e9c41d7d177d7b3",
+        "prevue": "2026-12-26T17:00:00+01:00",
+        "statut": "programmée"
+      }
+    },
+    "publiee_le": "2026-12-22T11:40:46.187Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7722099417678974241"
+  },
+  "statut": "publiée"
+}

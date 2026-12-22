@@ -2,211 +2,211 @@
  {
   "ligne": 0,
   "qui": "narr",
-  "texte": "Dans ce monde, personne ne sort des cachots de l'académie. Ils sont faits pour qu'aucune lumière n'y entre.",
+  "texte": "Dans ce monde, plus ta lumière est forte, plus ton ombre est grande. La mienne vivait dans une orbe. Et le soir de la finale, on m'a jeté au cachot avec elle.",
   "debut": 0.25,
-  "fin": 3.971
+  "fin": 6.017
  },
  {
   "ligne": 1,
   "qui": "narr",
   "texte": "Pas une bougie. Pas une fenêtre. Ma lumière ne s'allumait même plus.",
-  "debut": 4.051,
-  "fin": 7.048
+  "debut": 6.097,
+  "fin": 9.093
  },
  {
   "ligne": 2,
   "qui": "narr",
   "texte": "Au-dessus, j'entendais l'arène. Le soleil se couchait.",
-  "debut": 7.128,
-  "fin": 9.197
+  "debut": 9.173,
+  "fin": 11.243
  },
  {
   "ligne": 3,
   "qui": "orbe",
   "texte": "Dans le noir complet, c'est moi le plus fort. Laisse-moi ouvrir.",
-  "debut": 9.277,
-  "fin": 12.134
+  "debut": 11.323,
+  "fin": 14.18
  },
  {
   "ligne": 4,
   "qui": "narr",
   "texte": "Puis une petite lueur violette est passée sous la porte.",
-  "debut": 12.214,
-  "fin": 14.516
+  "debut": 14.26,
+  "fin": 16.562
  },
  {
   "ligne": 5,
   "qui": "narr",
   "texte": "Zéphine. Elle avait volé la clé.",
-  "debut": 14.596,
-  "fin": 16.069
+  "debut": 16.642,
+  "fin": 18.115
  },
  {
   "ligne": 6,
   "qui": "narr",
   "texte": "« Cours. Ta mère est dans les tribunes. »",
-  "debut": 16.149,
-  "fin": 17.614
+  "debut": 18.195,
+  "fin": 19.66
  },
  {
   "ligne": 7,
   "qui": "narr",
   "texte": "Ils l'avaient portée sur une chaise. On ne voyait plus que son sourire.",
-  "debut": 17.694,
-  "fin": 20.103
+  "debut": 19.74,
+  "fin": 22.149
  },
  {
   "ligne": 8,
   "qui": "narr",
   "texte": "Je suis entré dans l'arène au moment où la directrice levait la main de Côme.",
-  "debut": 20.183,
-  "fin": 22.851
+  "debut": 22.229,
+  "fin": 24.897
  },
  {
   "ligne": 9,
   "qui": "come",
   "texte": "Le paysan veut perdre devant sa mère ?",
-  "debut": 22.931,
-  "fin": 24.317
+  "debut": 24.977,
+  "fin": 26.363
  },
  {
   "ligne": 10,
   "qui": "narr",
   "texte": "Il n'a pas attendu le gong.",
-  "debut": 24.397,
-  "fin": 25.418
+  "debut": 26.443,
+  "fin": 27.463
  },
  {
   "ligne": 11,
   "qui": "narr",
   "texte": "Un mur de feu. Puis un deuxième. Puis toute l'arène en flammes.",
-  "debut": 25.498,
-  "fin": 28.005
+  "debut": 27.543,
+  "fin": 30.051
  },
  {
   "ligne": 12,
   "qui": "narr",
   "texte": "Ma lame a fondu. Ma lumière a tremblé. Puis elle s'est éteinte.",
-  "debut": 28.085,
-  "fin": 30.8
+  "debut": 30.131,
+  "fin": 32.846
  },
  {
   "ligne": 13,
   "qui": "narr",
   "texte": "Côme a levé les bras. Un dragon de feu est monté au-dessus des tours.",
-  "debut": 30.88,
-  "fin": 33.713
+  "debut": 32.926,
+  "fin": 35.759
  },
  {
   "ligne": 14,
   "qui": "narr",
   "texte": "Il brillait si fort que toute l'arène est devenue blanche.",
-  "debut": 33.793,
-  "fin": 36.093
+  "debut": 35.839,
+  "fin": 38.139
  },
  {
   "ligne": 15,
   "qui": "narr",
   "texte": "Et derrière moi… mon ombre faisait la taille de l'arène.",
-  "debut": 36.173,
-  "fin": 38.192
+  "debut": 38.219,
+  "fin": 40.238
  },
  {
   "ligne": 16,
   "qui": "narr",
   "texte": "Plus la lumière est forte, plus l'ombre est grande. C'est Côme qui me l'avait donnée.",
-  "debut": 38.272,
-  "fin": 41.213
+  "debut": 40.318,
+  "fin": 43.259
  },
  {
   "ligne": 17,
   "qui": "narr",
   "texte": "J'ai regardé ma mère. Elle a hoché la tête.",
-  "debut": 41.293,
-  "fin": 42.971
+  "debut": 43.339,
+  "fin": 45.017
  },
  {
   "ligne": 18,
   "qui": "narr",
   "texte": "Alors, pour la première fois… je l'ai laissée sortir.",
-  "debut": 43.051,
-  "fin": 45.132
+  "debut": 45.097,
+  "fin": 47.178
  },
  {
   "ligne": 19,
   "qui": "narr",
   "texte": "Six yeux se sont ouverts au-dessus des gradins.",
-  "debut": 45.212,
-  "fin": 46.748
+  "debut": 47.258,
+  "fin": 48.794
  },
  {
   "ligne": 20,
   "qui": "directrice",
   "texte": "L'ombre… Elle est revenue.",
-  "debut": 46.828,
-  "fin": 48.435
+  "debut": 48.874,
+  "fin": 50.481
  },
  {
   "ligne": 21,
   "qui": "narr",
   "texte": "Le dragon de Côme a plongé. Mon ombre l'a avalé. D'une bouchée.",
-  "debut": 48.515,
-  "fin": 51.227
+  "debut": 50.561,
+  "fin": 53.273
  },
  {
   "ligne": 22,
   "qui": "come",
   "texte": "C'est impossible… Tu n'as aucun pouvoir !",
-  "debut": 51.307,
-  "fin": 52.967
+  "debut": 53.353,
+  "fin": 55.013
  },
  {
   "ligne": 23,
   "qui": "narr",
   "texte": "J'en ai deux.",
-  "debut": 53.047,
-  "fin": 53.467
+  "debut": 55.093,
+  "fin": 55.513
  },
  {
   "ligne": 24,
   "qui": "narr",
   "texte": "Un coup de lumière. Un coup d'ombre. En même temps.",
-  "debut": 53.547,
-  "fin": 55.425
+  "debut": 55.593,
+  "fin": 57.471
  },
  {
   "ligne": 25,
   "qui": "narr",
   "texte": "Côme a traversé le mur de l'arène.",
-  "debut": 55.505,
-  "fin": 56.75
+  "debut": 57.551,
+  "fin": 58.795
  },
  {
   "ligne": 26,
   "qui": "narr",
   "texte": "Ma mère s'est levée de sa chaise. Elle avait de nouveau des mains. Et une ombre.",
-  "debut": 56.83,
-  "fin": 59.706
+  "debut": 58.875,
+  "fin": 61.752
  },
  {
   "ligne": 27,
   "qui": "narr",
   "texte": "Puis mon ombre s'est retournée vers moi. Et elle a souri.",
-  "debut": 59.786,
-  "fin": 61.804
+  "debut": 61.832,
+  "fin": 63.85
  },
  {
   "ligne": 28,
   "qui": "orbe",
   "texte": "Merci, Milo. Maintenant, c'est mon tour.",
-  "debut": 61.884,
-  "fin": 64.149
+  "debut": 63.93,
+  "fin": 66.195
  },
  {
   "ligne": 29,
   "qui": "narr",
   "texte": "Et toutes les lumières de la ville se sont éteintes.",
-  "debut": 64.229,
-  "fin": 65.892
+  "debut": 66.275,
+  "fin": 67.938
  }
 ]

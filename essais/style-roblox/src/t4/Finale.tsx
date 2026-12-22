@@ -26,13 +26,13 @@ import {SansOmbre, TorcheMain, MainOmbre} from "./ObjetsPrixOmbre";
 import {Gong, SoleilCiel} from "./ObjetsTournoi";
 import {Eclair, EclairsCorps, PetitOeil, SableTombant, TORCHES_N} from "./ObjetsFoudre";
 import {OmbrePlate} from "./Ombre5";
-import {Halo, ADDITIF} from "./Archi4";
-import {BrecheMur, Chaise, DragonFeu, Estrade, Fumee, GantOmbre, GouttesDorees, OmbreArene, OmbreGeante, OndeDouble, TrouForme, YeuxCachot, centreGueule, dansOmbreArene, planBouche, OMBRE_LONG} from "./ObjetsFinale";
+import {Halo, ADDITIF, Point} from "./Archi4";
+import {BrecheMur, Chaise, DragonFeu, Estrade, Fumee, GantOmbre, GouttesDorees, OmbreArene, OmbreGeante, LueurMur, OmbreMurCachot, OndeDouble, OrbeInsert, PoussiereCachot, TrouForme, YeuxCachot, centreGueule, dansOmbreArene, planBouche, OMBRE_LONG} from "./ObjetsFinale";
 import {
 	CP, DP, DP2, dirPos, dirLacet, feuEchelle, DUREE_FINALE, FIN_FINALE, GEANT_P, L, M, MP, MAIN_FEU, MERE_TR, PORTE_M, T_ARMS, T_AVALE, T_BLANC0, T_BLANC1, T_DIVE, T_DR0, T_ETEINT, T_FB, T_FBH, T_FONTE0, T_FONTE1, T_HIT, T_J2, T_L1, T_L2, T_DASH0, T_LEVE, T_LEVEE0, T_LEVEE1,
 	T_MERE0, T_MUR, T_NOIR, T_R0, T_R1, T_SOURIT, T_SW, T_TOURNE0, T_W1, T_W2, T_W3, T_YEUX0, ASSIS_SOL, DEBOUT, GARDE, blanc, boulePos, cheminDragon, comeAng, comeLacet, comePos, dragonVisible, epee2Age, epeeAge,
 	epeeFonte, epeeVisible, feuVivant, geantAng, geantBouche, geantLacet, geantYeux, k01, lacetVers, lis, miloAng, miloCachot, miloLacet, miloPos, mx, ombreHaute, ombrePlat, COME_BRAS_CROISES,
-	T_ENTRE, T_CLAC, T_CHUTE, tailleDragon, DRAGON_N, DRAGON_LAG, lagDragon, comeVisible, Z_MUR, COME_Z_MUR, ECART_CONTACT, COME_Z_COMBAT, H_ESTRADE,
+	T_COURSE, T_ZEPH0, T_ZEPH1, ENROULE, T_ENTRE, T_CLAC, T_CHUTE, tailleDragon, DRAGON_N, DRAGON_LAG, lagDragon, comeVisible, Z_MUR, COME_Z_MUR, ECART_CONTACT, COME_Z_COMBAT, H_ESTRADE,
 } from "./FinaleSim";
 import mots from "../../episodes/a26-flamme-blanche-p5/mots.json";
 import bouches from "../../episodes/a26-flamme-blanche-p5/bouche.json";
@@ -101,7 +101,7 @@ const MiloA: React.FC<{t: number; regard?: [number, number]}> = ({t, regard}) =>
 	return <PersoVif4 {...p} expr={force ?? MILO_EXPR} regard={regard} objetD={epeeMilo(t)} objetG={poing > 0.01 ? <GantOmbre k={poing} t={t} /> : undefined} />;
 };
 const MiloC: React.FC<{t: number; regard?: [number, number]}> = ({t, regard}) => {
-	const cour = k01(t, 16.95, 17.85), z = -4.4 + 31 * COURBES.entree(cour), y = Math.max(0, 0.5 * (z - 16.0));
+	const cour = k01(t, T_COURSE, T_COURSE + 0.9), z = -4.4 + 31 * COURBES.entree(cour), y = Math.max(0, 0.5 * (z - 16.0));
 	return <PersoVif4 nom="Mi" {...MILO} pos={[0, y, z]} lacet={0} t={t} ampl={0.3} expr={MILO_EXPR} regard={regard} a={poser(miloCachot(t))} humeur="tendu" vif={0.5} parties={cour > 0 ? VIF.marche : VIF.souffle} />;
 };
 const palmeMilo = (t: number): V3 => [-0.25, 3.0, -3.4];
@@ -135,14 +135,19 @@ const Foule6: React.FC<{t: number; p?: V3; expr?: Ex; joie?: boolean; face?: boo
 const recul_ = (t: number, i: number, k: number): Angles4 => recul(t - 0.1 - i * 0.06 + 0.3 * k, i);
 
 // ---------------------------------------------------------------- Zéphine (cachot) et sa boule de foudre
-const T_CL = M(0, "cachots") - 0.12;                                     // la porte claque
-const T_OP = M(5, "Zéphine") - 0.1;                                      // la porte s'ouvre
-const porteK = (t: number) => t < T_CL ? 1 - COURBES.entree(k01(t, T_CL, T_CL + 0.16)) : t < T_OP ? 0 : COURBES.sortie(k01(t, T_OP, T_OP + 0.42));
+const T_CL = M(0, "cachot") + 0.02;                                      // v5 : la grille claque sur le mot « cachot »
+const T_0D = M(0, "Et") - 0.08;                                          // début du plan 0d (retour en arrière : la grille est ouverte, le garde est là)
+const T_OP = M(5, "Zéphine") - 0.1;                                      // la grille s'ouvre
+/** v5 : fermée dans le présent (plans 0a-0c, 0e), ouverte pendant le retour en arrière 0d, elle claque à T_CL. */
+const porteK = (t: number) => t < T_0D ? 0 : t < T_CL ? 1 - COURBES.entree(k01(t, T_CL - 0.4, T_CL)) : t < T_OP ? 0 : COURBES.sortie(k01(t, T_OP, T_OP + 0.42));
 const lueurK = (t: number) => t < L(4) ? 0 : 0.4 + 0.6 * lis(k01(t, L(4), M(4, "lueur") + 0.45));
-const ZEPH_X = (t: number) => 0.2 + 3.0 * lis(k01(t, 16.5, 16.9));
+/** v5 : remplissage de la cellule (la cellule est 40 à 50 % plus sombre jusqu'à la ligne 3, puis la lueur violette revient). */
+const FILL0 = 0.6;
+const fillK = (t: number) => FILL0 + (1 - FILL0) * lis(k01(t, L(4) - 0.1, L(4) + 1.0));
+const ZEPH_X = (t: number) => 0.2 + 3.0 * lis(k01(t, T_ZEPH0, T_ZEPH1));
 const ZEPH_P = (t: number): V3 => [ZEPH_X(t), 0, 14.4];
 const ZEPH_A: Angles4 = {brasD: [74, 16, 58, 0, -10], brasG: [46, -8, 90, 14, 0], taille: [-2, 0, 0], cou: [-4, 0, 0], jambeD: [-6, 18, 0, 6], jambeG: [4, 12, 0, 6]};
-const propsZ = (t: number): Perso4Props & Vif => ({nom: "Ze", ...ZEPHINE, pos: ZEPH_P(t), lacet: 180 + 25 * lis(k01(t, 16.5, 16.9)), t, ampl: 0.4, a: poser(ZEPH_A), humeur: "fier", vif: 0.8, parties: VIF.corps});
+const propsZ = (t: number): Perso4Props & Vif => ({nom: "Ze", ...ZEPHINE, pos: ZEPH_P(t), lacet: 180 + 25 * lis(k01(t, T_ZEPH0, T_ZEPH1)), t, ampl: 0.4, a: poser(ZEPH_A), humeur: "fier", vif: 0.8, parties: VIF.corps});
 /** Point du repère de la main droite de Zéphine (repère de la clé) vers le monde. */
 const ptMainZ = (t: number, x: number, y: number, z: number): V3 => {const v = new THREE.Vector3(x, y, z).applyMatrix4(repereMain4(propsVif(propsZ(t)), -1)); return [v.x, v.y, v.z];};
 const mainZ = (t: number, cote: 1 | -1): V3 => {const v = new THREE.Vector3(0, -0.3, 0.25).applyMatrix4(repereMain4(propsVif(propsZ(t)), cote)); return [v.x, v.y, v.z];};
@@ -334,46 +339,88 @@ const HD: V3 = [DP2[0], 5.0, DP2[2]];
 const GT = (): V3 => [GEANT_P[0], 6.5 * 4.95, GEANT_P[2]];
 const cachotMilo = (t: number): Perso4Props & Vif => ({nom: "Mi", ...MILO, pos: [0, 0, -4.4], lacet: 0, t, ampl: 0.3, a: poser(miloCachot(t)), humeur: "tendu", vif: 0.5, parties: VIF.souffle});
 const mainC = (t: number, cote: 1 | -1 = -1): V3 => {const v = new THREE.Vector3(0, -0.3, 0.25).applyMatrix4(repereMain4(propsVif(cachotMilo(t)), cote)); return [v.x, v.y, v.z];};
-const TC_SPARK = [M(1, "s'allumait") - 0.15, M(1, "même") - 0.05, M(1, "plus") - 0.05];
+/** v5 : UNE seule petite étincelle naît dans la paume (≈ 0,15 s) et s'éteint aussitôt (≈ 0,2 s) ; la main reste sombre (halo minuscule, lumière très faible). */
+const TC_SPARK = M(1, "s'allumait") + 0.02;
+const etincelleK = (t: number) => {const e = t - TC_SPARK; return e < 0 ? 0 : e < 0.15 ? lis(e / 0.15) : Math.max(0, 1 - (e - 0.15) / 0.2);};
 const SparksPaume: React.FC<{t: number}> = ({t}) => {
-	const h = mainC(t);
-	return <>{TC_SPARK.map((s, i) => t >= s && t < s + 0.45 ? <React.Fragment key={i}>
-		<Etincelles5 p={h} age={t - s} n={16} vitesse={4.5} dur={0.45} c="#ffe8b0" seed={i + 2} />
-		<Halo p={[h[0], h[1] + 0.2, h[2] + 0.2]} c="#ffd890" s={2.6} o={0.9 * Math.exp(-(t - s) * 7)} />
-		<pointLight position={[h[0], h[1] + 0.4, h[2] + 0.5]} color="#ffd890" intensity={34 * Math.exp(-(t - s) * 8)} distance={10} decay={1.7} />
-	</React.Fragment> : null)}</>;
+	const h = mainC(t), k = etincelleK(t);
+	if (k < 0.01) return null;
+	return <>
+		<Etincelles5 p={h} age={t - TC_SPARK} n={5} vitesse={1.5} dur={0.35} c="#ffe8b0" seed={2} />
+		<Halo p={[h[0], h[1] + 0.12, h[2] + 0.12]} c="#ffd890" s={0.85 * k} o={0.9 * k} />
+		<pointLight position={[h[0], h[1] + 0.3, h[2] + 0.4]} color="#ffd890" intensity={5 * k} distance={4} decay={1.7} />
+	</>;
 };
+/** v5 : liseré froid (contre-jour bleuté sur les contours, lumière d'appoint sur le visage) : la cellule est sombre mais Milo reste lisible. */
+const Lisere: React.FC<{k?: number}> = ({k = 1}) => <>
+	<pointLight position={[-1.9, 4.2, -5.2]} color="#7a9cff" intensity={6 * k} distance={4.6} decay={1.6} />
+	<pointLight position={[1.8, 3.2, -2.4]} color="#8aa8ff" intensity={3 * k} distance={4.2} decay={1.6} />
+</>;
 const ECL_C = (o: Partial<Eclairage4Props> = {}): Partial<Eclairage4Props> => ({forcePerso: 2.4, force: 1.4, ...o});
 
 type Pl = Plan & {suivi?: (t: number) => {de: V3; vers: V3; fov?: number; flou?: number}; sujetF?: (t: number) => V3; eclF?: (t: number) => Partial<Eclairage4Props>; vague?: number; exalte?: number; sansTorches?: boolean};
 const VUE0 = {de: [0, 5, 0] as V3, vers: [0, 5, -1] as V3, fov: 40, flou: 0};
-const CaF: React.FC<{t: number}> = ({t}) => <><MiloC t={t} /><SparksPaume t={t} /></>;
+const CaF: React.FC<{t: number; regard?: [number, number]; lisere?: number}> = ({t, regard, lisere = 1}) => <><MiloC t={t} regard={regard} /><SparksPaume t={t} /><Lisere k={lisere} /></>;
 const mere = (az: number, d: number, o: {y?: number; dy?: number; fov?: number; pas?: number} = {}) => gros([MERE_TR[0], o.y ?? 11.2, MERE_TR[2]], az, d, {flou: 5, pas: o.pas ?? 1.0, fov: o.fov ?? 34, dy: o.dy ?? -0.8});
 const milo = (az: number, d: number, o: {dy?: number; fov?: number; pas?: number; y?: number; z?: number; x?: number} = {}) => gros([o.x ?? 0, o.y ?? 4.65, o.z ?? MP[2]], az, d, {flou: 5, pas: o.pas ?? 1.2, fov: o.fov ?? 34, dy: o.dy ?? -0.2});
+const ECL_S = (o: Partial<Eclairage4Props> = {}): Partial<Eclairage4Props> => ({forcePerso: 1.7, force: 0.8, etal: {expo: 0.66} as Partial<Eclairage4Props>["etal"], ...o});
+/** Orbe de l'insert 0c : posée hors de la cellule (fond noir). */
+const OB: V3 = [30, 0, -22];
+// ---- v5 : le garde du couloir (torche), vu dans le présent (0a-0b2 : il arrive, lève sa torche qui s'embrase) et dans le retour en arrière (0d : il s'éloigne, la grille claque)
+const GARDE_BRAS: Angles4 = {brasD: [60, 20, 70, 0, 0], brasG: [20, 12, 40], taille: [2, 0, 0]};
+const marcheGarde = (t: number): Angles4 => ({...pose("marcher", t * 1.5, {sol: false}), brasD: [60, 20, 70, 0, 0], brasG: [20, 12, 40]});
+const stairY = (z: number) => {const u = (z - 16.6) / 2; if (u < 0) return 0.5 * lis(k01(z, 16.0, 16.6)) * 2; const n = Math.floor(u); return n + 1 + lis(k01(u - n, 0.7, 1.0));};
+/** Garde du présent : arrive de la gauche, s'arrête devant la grille, lève sa torche. */
+const gardePresent = (t: number): {p: V3; a: Angles4} => {const k = lis(k01(t, 0.4, 1.4)); return {p: [mx(-4.4, -0.9, k), 0, 14.4], a: {...GARDE_BRAS, brasD: [mx(60, 82, lis(k01(t, 1.0, 2.0))), 14, mx(70, 84, k), 0, 0]}};};
+const gardeProps = (t: number, p: V3, lacet: number, a: Angles4): Perso4Props & Vif => ({nom: "Ga1", ...GARDE_A, pos: p, lacet, t, ampl: 0.4, expr: "determine", a: poser(a), humeur: "tendu", vif: 0.7, parties: VIF.corps});
+/** Flamme de la torche tenue dans la main droite du garde (repère de la cellule). */
+const flammeGarde = (t: number, p: V3, lacet: number, a: Angles4): V3 => {const v = new THREE.Vector3(0, 1.555, -0.709).applyMatrix4(repereMain4(propsVif(gardeProps(t, p, lacet, a)), -1)); return [v.x, v.y, v.z];};
+const Torche0: React.FC<{t: number}> = ({t}) => {
+	const g = gardePresent(t), f = flammeGarde(t, g.p, 180, g.a), flare = lis(k01(t, 1.0, 2.2)), arrive = lis(k01(t, 0.0, 0.9));
+	const i = (12 + 40 * arrive + 270 * flare) * (1 + 0.05 * S3(t * 23));
+	return <>
+		<PersoVif4 {...gardeProps(t, g.p, 180, g.a)} objetD={<TorcheMain t={t} g={1} lumiere={3} />} />
+		<Halo p={f} c="#ffb060" s={1.6 + 3.2 * flare} o={0.35 + 0.5 * flare} />
+		<Point p={f} c="#ff9440" i={i} portee={60} ombre taille={1024} />
+		{flare > 0.02 && t < M(0, "La") + 0.3 && <LueurMur c="#ff9448" o={0.5 * flare} x={0.2} barreaux />}
+		{flare > 0.02 && t < M(0, "La") + 0.3 && <OmbreMurCachot tenue={{...MILO, silhouetteSansYeux: true} as typeof MILO} a={poser(miloCachot(t))} t={t} x={0.1} sx={1.15 + 1.35 * lis(k01(t, 1.85, 2.8))} sy={1.15 + 1.6 * lis(k01(t, 1.85, 2.8))} ondule={0.6} />}
+	</>;
+};
+/** Garde du retour en arrière : il s'éloigne dans l'escalier avec sa torche pendant que la grille se referme. */
+const Garde0d: React.FC<{t: number}> = ({t}) => {
+	const u = k01(t, T_0D + 0.1, T_CL + 0.55), z = mx(13.6, 21.4, u), p: V3 = [mx(-1.0, 0.4, u), stairY(z), z], a = marcheGarde(t - T_0D);
+	const f = flammeGarde(t, p, 0, a);
+	return <>
+		<PersoVif4 {...gardeProps(t, p, 0, a)} objetD={<TorcheMain t={t} g={1} lumiere={3} />} />
+		<Halo p={f} c="#ffb060" s={2.6} o={0.6} />
+		<Point p={f} c="#ff9440" i={170} portee={50} ombre taille={1024} />
+	</>;
+};
 const PLANS: Pl[] = [
-	// ======================================== ligne 0 : le cachot, la porte claque
-	{n: "0a", t: 0, lieu: CA, vue: {de: [1.0, 25.5, 56.5], vers: [0, 3.5, 12.0], a: [0.2, 7.5, 26.0], aVers: [0, 3.8, 8.0], fov: 62, flou: 0}, sujet: null, ecl: ECL_C({force: 1.3}), jeu: ({t}) => <><MiloC t={t} /></>},
-	{n: "0b", t: T_CL - 0.14, lieu: CA, vue: {de: [-3.6, 4.2, -1.8], vers: [-0.2, 3.8, 12.4], a: [-3.2, 4.2, -0.6], aVers: [0, 3.8, 12.4], fov: 54, flou: 0}, sujet: null, ecl: ECL_C({force: 1.4}), chocs: [T_CL + 0.15], jeu: ({t}) => <><Poussiere5 p={[0, 0.6, 11.6]} age={t - T_CL - 0.1} n={7} rayon={2.4} dur={1.4} taille={0.9} c="#9a94a8" seed={3} /></>},
-	{n: "0c", t: M(0, "des") + 0.05, lieu: CA, vue: {de: [-5.5, 4.4, 7.6], vers: [0.2, 2.8, -4.4], a: [-5.0, 4.4, 7.0], aVers: [0.2, 2.8, -4.4], fov: 46, flou: 0}, sujet: [0, 3.2, -4.4], rayon: 4, ecl: ECL_C({forcePerso: 2.8}), jeu: ({t}) => <CaF t={t} />},
-	{n: "0d", t: M(0, "Ils") - 0.05, lieu: CA, vue: {de: [2.8, 1.6, 2.5], vers: [-3.2, 8.4, -5.4], a: [2.4, 2.0, 2.0], aVers: [-2.6, 8.0, -5.4], fov: 58, flou: 0}, sujet: null, ecl: ECL_C({force: 1.8}), jeu: ({t}) => <></>},
-	{n: "0e", t: M(0, "lumière") - 0.12, lieu: CA, vue: gros([0, 3.9, -4.4], -32, 10.4, {flou: 3, pas: 1.0, fov: 34, dy: -0.2}), sujetF: () => [0, 3.5, -4.4], rayon: 2.6, ecl: ECL_C({forcePerso: 3.0}), jeu: ({t}) => <CaF t={t} />},
+	// ======================================== ligne 0 (v5) : la règle du monde, l'orbe, la grille qui claque (clair pour qui n'a pas vu les épisodes d'avant)
+	{n: "0a", t: 0, lieu: CA, vue: {de: [0, 2.8, 17.6], vers: [0, 2.9, -4.4], a: [0, 2.7, 15.2], aVers: [0, 2.9, -4.4], fov: 34, flou: 0}, sujet: [0, 3.0, -4.4], rayon: 4, ecl: ECL_S({forcePerso: 1.8}), jeu: ({t}) => <><CaF t={t} /><Torche0 t={t} /></>},
+	{n: "0b", t: M(0, "plus") - 0.04, lieu: CA, vue: {de: [-3.6, 4.0, 20.8], vers: [1.4, 4.8, 12.4], a: [-2.8, 4.1, 19.4], aVers: [1.2, 4.9, 12.4], fov: 58, flou: 0}, sujet: [0, 3.2, -4.4], rayon: 5, ecl: ECL_S({forcePerso: 1.6}), jeu: ({t}) => <><CaF t={t} /><Torche0 t={t} /></>},
+	{n: "0b2", t: M(0, "plus", 0, 1) - 0.1, lieu: CA, vue: {de: [5.6, 3.0, 7.6], vers: [-0.4, 4.8, -5.0], a: [5.2, 3.2, 6.4], aVers: [-0.2, 5.0, -5.0], fov: 56, flou: 0}, sujet: [0, 3.2, -4.4], rayon: 4, ecl: ECL_S({forcePerso: 1.6}), jeu: ({t}) => <><CaF t={t} /><Torche0 t={t} /></>},
+	{n: "0c", t: M(0, "La") - 0.05, lieu: CA, vue: {de: [OB[0] + 0.9, 4.4, OB[2] + 11.6], vers: [OB[0], 4.1, OB[2]], a: [OB[0] + 0.4, 4.3, OB[2] + 9.6], aVers: [OB[0], 4.1, OB[2]], fov: 30, flou: 0}, sujet: [OB[0], 4.1, OB[2]], rayon: 3, ecl: ECL_S({forcePerso: 1.0, force: 1.2, etal: {expo: 1.0} as Partial<Eclairage4Props>["etal"]}), jeu: ({t}) => <><mesh position={[OB[0], -0.05, OB[2]]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[14, 40]} /><meshStandardMaterial color="#0c0a12" roughness={0.9} /></mesh><OrbeInsert p={OB} t={t} yeux={k01(t, M(0, "orbe") - 0.25, M(0, "orbe") + 0.3)} /></>},
+	{n: "0d", t: T_0D, lieu: CA, vue: {de: [-0.9, 3.4, 2.6], vers: [0.2, 3.6, 13.4], a: [-0.5, 3.3, 4.8], aVers: [0.2, 3.6, 13.4], fov: 54, flou: 0}, sujet: [0, 3.2, 13.5], rayon: 6, ecl: ECL_S({force: 1.1, etal: {expo: 0.95} as Partial<Eclairage4Props>["etal"]}), chocs: [T_CL], jeu: ({t}) => <><Garde0d t={t} /><PoussiereCachot t={t} x0={-2.2} x1={2.2} z0={10.8} z1={12.0} y={8} n={26} o={lis(k01(t, T_CL, T_CL + 0.05)) * (1 - lis(k01(t, T_CL + 0.2, T_CL + 0.7)))} /></>},
+	{n: "0e", t: M(0, "avec") - 0.1, lieu: CA, vue: gros([0, 2.7, -4.4], -34, 9.6, {flou: 3, pas: 0.6, fov: 34, dy: 0.5}), sujetF: () => [0, 2.7, -4.4], rayon: 2.6, ecl: ECL_S({forcePerso: 1.9}), jeu: ({t}) => <><CaF t={t} lisere={1.3} /><OmbreMurCachot tenue={{...MILO, silhouetteSansYeux: true} as typeof MILO} a={poser(miloCachot(t))} t={t} x={0.2} sx={1.5} sy={1.5} ondule={1} /><LueurMur c="#5a6cff" o={0.3} x={0.2} /><Point p={[0.8, 6.2, 14.5]} c="#7a90ff" i={50} portee={40} ombre /></>},
 	// ======================================== ligne 1 : pas une bougie, pas une fenêtre, ma lumière ne s'allumait plus
-	{n: "1a", t: L(1) - 0.03, lieu: CA, vue: {de: [0.6, 3.8, 5.4], vers: [-6.6, 5.0, -2.2], a: [0.6, 3.8, 4.6], aVers: [-6.6, 5.2, -2.2], fov: 52, flou: 0}, sujet: null, ecl: ECL_C({force: 2.0}), jeu: ({t}) => <></>},
-	{n: "1b", t: M(1, "Pas", 0, 1) - 0.06, lieu: CA, vue: {de: [-1.4, 2.2, 3.4], vers: [1.6, 9.4, -3.6], a: [-1.0, 2.4, 3.0], aVers: [1.4, 9.4, -3.6], fov: 60, flou: 0}, sujet: null, ecl: ECL_C({force: 2.0}), jeu: ({t}) => <SableTombant t={t} z0={-5} z1={3} x0={-4} x1={4} y={9} n={24} o={0.7} />},
-	{n: "1c", t: M(1, "Ma") - 0.12, lieu: CA, vue: gros([0, 3.8, -4.4], 34, 10.6, {flou: 3, pas: 1.4, fov: 34, dy: -0.2}), sujetF: () => [0, 3.4, -4.4], rayon: 2.8, ecl: ECL_C({forcePerso: 3.0}), jeu: ({t}) => <CaF t={t} />},
-	{n: "1d", t: M(1, "s'allumait") - 0.2, lieu: CA, vue: VUE0, suivi: (t) => {const h = mainC(t); return {de: [h[0] + 4.6, h[1] + 1.6, h[2] + 6.4], vers: [h[0] - 0.1, h[1] + 0.9, h[2] - 0.3], fov: 34, flou: 0};}, sujetF: (t) => mainC(t), rayon: 2.8, ecl: ECL_C({forcePerso: 3.2}), jeu: ({t}) => <CaF t={t} />},
+	{n: "1a", t: L(1) - 0.03, lieu: CA, vue: {de: [0.6, 3.8, 5.4], vers: [-6.6, 5.0, -2.2], a: [0.6, 3.8, 4.6], aVers: [-6.6, 5.2, -2.2], fov: 52, flou: 0}, sujet: null, ecl: ECL_S({force: 2.0, etal: {expo: 0.9} as Partial<Eclairage4Props>["etal"]}), jeu: ({t}) => <></>},
+	{n: "1b", t: M(1, "Pas", 0, 1) - 0.06, lieu: CA, vue: {de: [-3.4, 3.6, 5.6], vers: [6.2, 4.6, 2.2], a: [-3.0, 3.4, 5.0], aVers: [0.0, 3.0, -4.4], fov: 50, flou: 0}, sujetF: (t) => [mx(5.0, 0, lis(k01(t, M(1, "Pas", 0, 1) + 0.3, M(1, "Ma") - 0.2))), 3.4, mx(1.5, -4.4, lis(k01(t, M(1, "Pas", 0, 1) + 0.3, M(1, "Ma") - 0.2)))], rayon: 3, ecl: ECL_S({force: 1.5, etal: {expo: 0.9} as Partial<Eclairage4Props>["etal"]}), jeu: ({t}) => <CaF t={t} />},
+	{n: "1c", t: M(1, "Ma") - 0.12, lieu: CA, vue: gros([0, 3.8, -4.4], 34, 10.6, {flou: 3, pas: 1.4, fov: 34, dy: -0.2}), sujetF: () => [0, 3.4, -4.4], rayon: 2.8, ecl: ECL_S({forcePerso: 1.0, etal: {expo: 0.5} as Partial<Eclairage4Props>["etal"]}), jeu: ({t}) => <CaF t={t} regard={[0.2, -1]} />},
+	{n: "1d", t: M(1, "s'allumait") - 0.2, lieu: CA, vue: VUE0, suivi: (t) => {const h = mainC(t); return {de: [h[0] + 4.6, h[1] + 1.6, h[2] + 6.4], vers: [h[0] - 0.1, h[1] + 0.9, h[2] - 0.3], fov: 34, flou: 0};}, sujetF: (t) => mainC(t), rayon: 2.8, ecl: ECL_S({forcePerso: 0.9, etal: {expo: 0.6} as Partial<Eclairage4Props>["etal"]}), jeu: ({t}) => <CaF t={t} regard={[0.2, -1]} />},
 	// ======================================== ligne 2 : j'entendais l'arène, le soleil se couchait
-	{n: "2a", t: L(2) - 0.03, lieu: CA, vue: gros([0, 4.0, -4.4], 30, 10.4, {flou: 3, pas: 1.0, fov: 34, dy: -0.4}), sujetF: () => [0, 3.7, -4.4], rayon: 2.8, ecl: ECL_C({forcePerso: 3.0}), chocs: [L(2) + 0.1, L(2) + 0.65],
-		jeu: ({t}) => <><CaF t={t} /><SableTombant t={t} z0={-7} z1={-5.5} x0={-5} x1={-2.6} y={9} n={26} o={0.8} /></>},
+	{n: "2a", t: L(2) - 0.03, lieu: CA, vue: gros([0, 4.0, -4.4], 30, 10.4, {flou: 3, pas: 1.0, fov: 34, dy: -0.4}), sujetF: () => [0, 3.7, -4.4], rayon: 2.8, ecl: ECL_S({forcePerso: 0.9, etal: {expo: 0.42} as Partial<Eclairage4Props>["etal"]}), chocs: [L(2) + 0.1, L(2) + 0.65],
+		jeu: ({t}) => <><CaF t={t} regard={[0, 1]} /><PoussiereCachot t={t} x0={-3.4} x1={2.8} z0={-6.4} z1={-1.8} y={9.2} n={54} /><pointLight position={[-3.0, 8.4, -3.6]} color="#ffbc70" intensity={3 * lis(k01(t, L(2) - 0.05, L(2) + 0.3))} distance={9} decay={1.6} /></>},
 	{n: "2b", t: M(2, "Le") - 0.1, lieu: AR, vue: {de: [14, 3.6, 8], vers: [-30, 13, 8], a: [13, 3.6, 8], aVers: [-30, 11, 8], fov: 46, flou: 0}, sujet: null, ecl: {...SOL_G, force: 1.05}, vague: 0.9, exalte: 0.9, jeu: ({t}) => <SoleilCiel dir={[-30, 9, -2]} o={1} />},
 	// ======================================== ligne 3 : « Laisse-moi ouvrir. » les six yeux dans le noir
-	{n: "3a", t: L(3) - 0.04, lieu: CA, vue: {de: [-5.2, 3.6, 8.6], vers: [0, 4.4, -5], a: [-4.6, 3.6, 8.0], aVers: [0, 4.4, -5], fov: 50, flou: 0}, sujet: [0, 3.4, -4.4], rayon: 4, ecl: ECL_C({forcePerso: 2.8}),
+	{n: "3a", t: L(3) - 0.04, lieu: CA, vue: {de: [-5.2, 3.6, 8.6], vers: [0, 4.4, -5], a: [-4.6, 3.6, 8.0], aVers: [0, 4.4, -5], fov: 50, flou: 0}, sujet: [0, 3.4, -4.4], rayon: 4, ecl: ECL_S({forcePerso: 2.2, etal: {expo: 0.58} as Partial<Eclairage4Props>["etal"]}),
 		jeu: ({t}) => <><CaF t={t} /><YeuxCachot t0={L(3) + 0.1} t={t} k={k01(t, L(3) + 0.3, L(3, 1))} /></>},
-	{n: "3b", st: 1600, t: M(3, "c'est") - 0.1, lieu: CA, vue: gros([0, 3.9, -4.4], 30, 10.8, {flou: 5, pas: 1.0, fov: 34, dy: 0.2}), sujetF: () => [0, 3.5, -4.4], rayon: 2.6, ecl: ECL_C({forcePerso: 3.0}),
+	{n: "3b", st: 480, t: M(3, "c'est") - 0.1, lieu: CA, vue: gros([0, 3.9, -4.4], 30, 10.8, {flou: 5, pas: 1.0, fov: 34, dy: 0.2}), sujetF: () => [0, 3.5, -4.4], rayon: 2.6, ecl: ECL_S({forcePerso: 1.6, etal: {expo: 0.47} as Partial<Eclairage4Props>["etal"]}),
 		jeu: ({t}) => <><CaF t={t} /><YeuxCachot t0={L(3) + 0.1} t={t} k={k01(t, L(3) + 0.3, L(3, 1))} /></>},
-	{n: "3c", st: 1600, t: M(3, "plus") - 0.1, lieu: CA, vue: {de: [0.8, 4.8, 3.6], vers: [0, 5.2, -6.6], a: [0.6, 4.8, 3.2], aVers: [0, 5.2, -6.6], fov: 52, flou: 0}, sujet: null, ecl: ECL_C({force: 1.2}),
+	{n: "3c", st: 480, t: M(3, "plus") - 0.1, lieu: CA, vue: {de: [0.8, 4.8, 3.6], vers: [0, 4.5, -6.6], a: [0.6, 4.8, 3.2], aVers: [0, 4.5, -6.6], fov: 52, flou: 0}, sujet: null, ecl: ECL_S({force: 1.2}),
 		jeu: ({t}) => <><CaF t={t} /><YeuxCachot t0={L(3) + 0.1} t={t} k={k01(t, L(3) + 0.3, L(3, 1))} /></>},
-	{n: "3d", st: 1600, t: M(3, "Laisse-moi") - 0.12, lieu: CA, vue: {de: [3.4, 3.6, 4.2], vers: [-0.6, 4.2, -5.2], a: [3.0, 3.6, 3.8], aVers: [-0.6, 4.2, -5.2], fov: 46, flou: 0}, sujet: [0, 3.4, -4.4], rayon: 4, ecl: ECL_C({forcePerso: 2.8}),
+	{n: "3d", st: 480, t: M(3, "Laisse-moi") - 0.12, lieu: CA, vue: {de: [3.4, 3.6, 4.2], vers: [-0.6, 4.2, -5.2], a: [3.0, 3.6, 3.8], aVers: [-0.6, 4.2, -5.2], fov: 46, flou: 0}, sujet: [0, 3.4, -4.4], rayon: 4, ecl: ECL_S({forcePerso: 1.5, etal: {expo: 0.43} as Partial<Eclairage4Props>["etal"]}),
 		jeu: ({t}) => <><CaF t={t} /><YeuxCachot t0={L(3) + 0.1} t={t} k={k01(t, L(3) + 0.3, L(3, 1))} /></>},
 	// ======================================== ligne 4 : une petite lueur violette passe sous la porte
 	{n: "4a", t: L(4) - 0.04, lieu: CA, vue: {de: [-4.6, 5.2, -6.2], vers: [0.6, 1.4, 9.5], a: [-4.2, 4.8, -5.6], aVers: [0.3, 1.2, 10.5], fov: 64, flou: 0}, sujet: [0, 1.5, 6], rayon: 5, ecl: ECL_C({force: 1.9, forcePerso: 2.6}), jeu: ({t}) => <CaF t={t} />},
@@ -388,7 +435,7 @@ const PLANS: Pl[] = [
 	// ======================================== ligne 6 : « Cours. Ta mère est dans les tribunes. »
 	{n: "6a", t: L(6) - 0.04, lieu: CA, vue: gros([0.2, 4.8, 14.4], 165, 11.0, {flou: 5, pas: 1.0, fov: 32, dy: -0.2}), sujet: [0.2, 4.7, 14.4], rayon: 2.4, ecl: ECL_C({forcePerso: 2.0}), jeu: ({t}) => <ZephC t={t} />},
 	{n: "6b", t: M(6, "Ta") - 0.1, lieu: CA, vue: gros([0, 4.5, -4.4], -30, 10.2, {flou: 5, pas: 0.9, fov: 34, dy: -0.1}), sujetF: () => [0, 4.5, -4.4], rayon: 2.6, ecl: ECL_C({forcePerso: 2.6}), jeu: ({t}) => <><MiloC t={t} /><ZephC t={t} /></>},
-	{n: "6c", t: M(6, "mère") - 0.12, lieu: CA, vue: {de: [-2.7, 6.0, 25.5], vers: [-0.4, 4.2, 8], a: [-2.5, 5.8, 24.0], aVers: [-0.4, 4.2, 8], fov: 46, flou: 0}, sujetF: (t) => [0, 4.6, -4.4 + 31 * COURBES.entree(k01(t, 16.95, 17.85))], rayon: 3.6, ecl: ECL_C({forcePerso: 2.0}), jeu: ({t}) => <><MiloC t={t} /><ZephC t={t} /></>},
+	{n: "6c", t: M(6, "mère") - 0.12, lieu: CA, vue: {de: [-2.7, 6.0, 25.5], vers: [-0.4, 4.2, 8], a: [-2.5, 5.8, 24.0], aVers: [-0.4, 4.2, 8], fov: 46, flou: 0}, sujetF: (t) => [0, 4.6, -4.4 + 31 * COURBES.entree(k01(t, T_COURSE, T_COURSE + 0.9))], rayon: 3.6, ecl: ECL_C({forcePerso: 2.0}), jeu: ({t}) => <><MiloC t={t} /><ZephC t={t} /></>},
 	// ======================================== ligne 7 : la mère sur une chaise portée, on ne voyait plus que son sourire
 	{n: "7a", t: L(7) - 0.04, lieu: AR, vue: {de: [-17.5, 9.0, 18.5], vers: [MERE_TR[0], 10.6, MERE_TR[2]], a: [-17.0, 9.2, 19.2], aVers: [MERE_TR[0], 10.8, MERE_TR[2]], fov: 34, flou: 0}, sujet: [MERE_TR[0], 10.6, MERE_TR[2]], rayon: 6, ecl: {...SOL_P, forcePerso: 2.0}, vague: 0.4, exalte: 0.4,
 		jeu: ({t}) => <><MereT t={t} corpsMax={0.5} halo /><Porteurs t={t} /></>},
@@ -563,6 +610,7 @@ const YeuxCiel: React.FC<{t: number}> = ({t}) => {
 	return <>{place.map(([x, y, sc], i) => <PetitOeil key={i} p={[x * 0.85 + YC[0], YC[1] + y * 0.9, YC[2]]} lacet={0} w={24 * sc} o={lis(k01(t, T_V1 - 0.1 + i * 0.07, T_V1 + 0.2 + i * 0.07))} />)}</>;
 };
 
+
 // ---------------------------------------------------------------- scène
 /** Relecture : caméra libre (repère du lieu) à la place de celle du plan. */
 const CamLibre = React.createContext<{de: V3; vers: V3; fov?: number} | null>(null);
@@ -583,7 +631,7 @@ const Scene: React.FC<{t: number; repere?: boolean}> = ({t: tv, repere}) => {
 	const net = sujet ?? cam;
 	let decor: React.ReactNode = null;
 	if (p.lieu === "arene") decor = <Arene t={t} exalte={p.exalte ?? 0.35} vague={p.vague ?? 0} torches={feuVivant(t) && !p.sansTorches ? TORCHES_N : 0} torchesEchelle={t > T_W3 ? feuEchelle(t) : 1} assombrir={assombrirFoule(t)} torchesExactes couleursCollines={blanc(t) > 0.3 ? COLLINES_BLANC : undefined} />;
-	else if (p.lieu === "cachot") decor = <LIEUX.cachot.Comp t={t} {...({porte: porteK(t), lueur: lueurK(t), glisse: lis(k01(t, L(4), M(4, "violette")))} as object)} />;
+	else if (p.lieu === "cachot") decor = <LIEUX.cachot.Comp t={t} {...({porte: porteK(t), lueur: lueurK(t), glisse: lis(k01(t, L(4), M(4, "violette"))), grille: true, fill: fillK(t)} as object)} />;
 	else if (p.lieu === "terrasse") decor = <TerrasseNuit t={t} ville lum={lumVille(t)} />;
 	else decor = <Lx.Comp t={t} />;
 	const ef = p.eclF ? p.eclF(t) : p.lieu === "arene" ? eclArene(t, p.ecl ?? {}) : {};
@@ -628,12 +676,23 @@ const SousTitres: React.FC<{f: number}> = ({f}) => {
 		</AbsoluteFill>
 	);
 };
+/** v5 : texte de la règle du monde (même style que les textes de règle de la partie 6), en haut au milieu, de la 1re image jusqu'à « La mienne ». */
+const TXT_STYLE: React.CSSProperties = {fontFamily: "Outfit", fontWeight: 900, color: "#ffd93b", WebkitTextStroke: "14px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", lineHeight: 1.04};
+const Regle: React.FC<{t: number}> = ({t}) => t < M(0, "La") - 0.02 ? (
+	<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: 205}}>
+		<div style={{...TXT_STYLE, fontSize: 84, transform: `scale(${interpolate(spring({frame: Math.round(t * 30), fps: 30, config: {damping: 12, stiffness: 240, mass: 0.5}}), [0, 1], [0.9, 1])})`}}>PLUS DE LUMIÈRE<br />= PLUS D'OMBRE</div>
+	</AbsoluteFill>
+) : null;
+/** v5 : assombrissement de la cellule (lignes 1 à 3), réglé plan par plan pour tomber à 55-60 % de la luminance moyenne de la v4 (mesurée sur la vidéo). */
+const NOIR_CELLULE: Record<string, number> = {"1a": 0.08, "1b": 0.08, "1c": 0.19, "2a": 0.2, "3a": 0.15, "3b": 0.15, "3c": 0.1, "3d": 0.15};
 const Voiles: React.FC<{t: number}> = ({t}) => {
+	let pn = ""; for (let q = 0; q < PLANS.length; q++) if (t >= PLANS[q].t) pn = PLANS[q].n;
+	const cellule = NOIR_CELLULE[pn] ?? 0;
 	const fl = (t0: number, f = 0.55, d = 0.1) => t >= t0 && t < t0 + d ? f * (1 - (t - t0) / d) : 0;
 	const flash = fl(T_FBH, 0.12, 0.07) + fl(T_W1, 0.12, 0.1) + fl(T_W3, 0.25, 0.1) + fl(T_AVALE, 0.35, 0.1) + fl(T_HIT, 0.6, 0.1) + fl(T_MUR, 0.4, 0.1) + fl(T_SW, 0.12, 0.1) + fl(T_J2, 0.12, 0.1) + fl(T_CL, 0.25, 0.1);
 	const noir = t >= FIN_FINALE - 0.02 ? 1 : t > FIN_FINALE - 0.26 ? (t - (FIN_FINALE - 0.26)) / 0.26 : 0;
 	const pic = lis(k01(t, T_BLANC1 - 0.25, T_BLANC1 - 0.15)) * (1 - lis(k01(t, T_BLANC1 - 0.1, T_BLANC1 + 0.0)));
-		return <>{pic > 0.01 && <AbsoluteFill style={{backgroundColor: "#fff8ea", opacity: 0.32 * pic}} />}{flash > 0 && <AbsoluteFill style={{backgroundColor: "#fff4e0", opacity: Math.min(0.8, flash)}} />}{noir > 0 && <AbsoluteFill style={{backgroundColor: "#000", opacity: Math.min(1, noir)}} />}</>;
+		return <>{cellule > 0 && <AbsoluteFill style={{backgroundColor: "#000", opacity: cellule}} />}{pic > 0.01 && <AbsoluteFill style={{backgroundColor: "#fff8ea", opacity: 0.32 * pic}} />}{flash > 0 && <AbsoluteFill style={{backgroundColor: "#fff4e0", opacity: Math.min(0.8, flash)}} />}{noir > 0 && <AbsoluteFill style={{backgroundColor: "#000", opacity: Math.min(1, noir)}} />}</>;
 };
 const rendu = (t: number, repere = false) => (
 	<ThreeCanvas width={1080} height={1920} shadows dpr={1} gl={{antialias: false}}>
@@ -646,6 +705,7 @@ export const Finale: React.FC = () => {
 		<AbsoluteFill style={{backgroundColor: "#000"}}>
 			{rendu(t)}
 			<Voiles t={t} />
+			<Regle t={t} />
 			<SousTitres f={f} />
 			<Audio src={staticFile(`ep/${SLUG}/voice.mp3`)} />
 			{!(getInputProps() as {sansBruitages?: boolean}).sansBruitages && <Audio src={staticFile(`ep/${SLUG}/bruitages.mp3`)} />}
@@ -662,7 +722,7 @@ export const controleFinale = (dt = 1 / 30) => {
 		let pi = 0; for (let j = 0; j < PLANS.length; j++) if (t >= PLANS[j].t) pi = j;
 		const p = PLANS[pi], A: {n: string; p: V3}[] = [];
 		if (p.lieu === "cachot") {
-			const cour = k01(t, 16.95, 17.85), z = -4.4 + 31 * COURBES.entree(cour);
+			const cour = k01(t, T_COURSE, T_COURSE + 0.9), z = -4.4 + 31 * COURBES.entree(cour);
 			A.push({n: "Milo", p: [0, 0, z]});
 			if (t >= L(5) - 0.1) A.push({n: "Zephine", p: ZEPH_P(t)});
 		} else if (p.lieu === "arene") {
@@ -730,6 +790,7 @@ export const RelectureFinale: React.FC<{pos?: number; liste?: [string, number][]
 		<AbsoluteFill style={{backgroundColor: "#000"}}>
 			{rendu(t)}
 			<Voiles t={t} />
+			<Regle t={t} />
 			<SousTitres f={Math.round(t * 30)} />
 			<div style={{position: "absolute", top: 40, left: 40, fontSize: 90, fontFamily: "Outfit", fontWeight: 900, color: "#fff", WebkitTextStroke: "8px #000", paintOrder: "stroke fill"}}>{PLANS[i].n}<span style={{fontSize: 50}}> {Math.round(u * 100)}%</span></div>
 		</AbsoluteFill>

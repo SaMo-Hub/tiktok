@@ -78,7 +78,7 @@ const FEN_VILLE = (() => {
 	return f;
 })();
 const REVERBERES_VILLE = (() => {const out: V3[] = []; for (let z = -36; z > -175; z -= 12) for (let x = -104; x < 130; x += 22) out.push([x + 5.5, Y_VILLE + 6.5, z - 5.5]); return out;})();
-export const VilleBasse: React.FC<{t: number; lum: (x: number, z: number) => number}> = ({lum}) => {
+export const VilleBasse: React.FC<{t: number; lum: (x: number, z: number) => number; flash?: (x: number, z: number) => number}> = ({lum, flash}) => {
 	const lots = useMemo(() => {
 		const l = new Lot(), toit = matJeu("ville-toit", tuiles("nuit", "#3a2a3a"), 4);
 		for (const h of MAISONS_VILLE) {
@@ -89,12 +89,12 @@ export const VilleBasse: React.FC<{t: number; lum: (x: number, z: number) => num
 		return l.fusion();
 	}, []);
 	const fen = useRef<THREE.InstancedMesh>(null), glo = useRef<THREE.InstancedMesh>(null);
-	const geoF = useMemo(() => new THREE.PlaneGeometry(1.2, 1.5), []), geoG = useMemo(() => new THREE.SphereGeometry(0.6, 10, 8), []);
+	const geoF = useMemo(() => new THREE.PlaneGeometry(flash ? 2.2 : 1.2, flash ? 2.7 : 1.5), [!!flash]), geoG = useMemo(() => new THREE.SphereGeometry(0.6, 10, 8), []);
 	const matF = useMemo(() => new THREE.MeshBasicMaterial({toneMapped: false, fog: false}), []);
-	const chaud = new THREE.Color("#ffbf60"), eteint = new THREE.Color("#141420"), c = new THREE.Color();
+	const froid = new THREE.Color(2.6, 2.2, 4.2), chaud = new THREE.Color("#ffbf60"), eteint = new THREE.Color("#141420"), c = new THREE.Color();
 	useLayoutEffect(() => {
 		const o = new THREE.Object3D();
-		FEN_VILLE.forEach((f, i) => {o.position.set(...f.p); o.rotation.set(0, f.ry, 0); o.updateMatrix(); fen.current!.setMatrixAt(i, o.matrix); c.copy(eteint).lerp(chaud.clone().multiplyScalar(1.7), lum(f.p[0], f.p[2])); fen.current!.setColorAt(i, c);});
+		FEN_VILLE.forEach((f, i) => {o.position.set(...f.p); o.rotation.set(0, f.ry, 0); o.updateMatrix(); fen.current!.setMatrixAt(i, o.matrix); c.copy(eteint).lerp(chaud.clone().multiplyScalar(flash ? 4.2 : 1.7), lum(f.p[0], f.p[2])); if (flash) c.lerp(froid, flash(f.p[0], f.p[2])); fen.current!.setColorAt(i, c);});
 		REVERBERES_VILLE.forEach((q, i) => {o.position.set(...q); o.rotation.set(0, 0, 0); o.updateMatrix(); glo.current!.setMatrixAt(i, o.matrix); c.copy(eteint).lerp(chaud.clone().multiplyScalar(2.4), lum(q[0], q[2])); glo.current!.setColorAt(i, c);});
 		for (const m of [fen.current!, glo.current!]) {m.instanceMatrix.needsUpdate = true; m.instanceColor!.needsUpdate = true; m.computeBoundingSphere();}
 	});
@@ -115,7 +115,7 @@ export const VilleBasse: React.FC<{t: number; lum: (x: number, z: number) => num
 export const TERRASSE = {O: [6000, 0, 0] as V3, C: 22};
 /** `ville` (a22) : ville basse allumée en contrebas (collines repoussées) ; `lum(x, z)` : état de chaque lumière (ville, château,
  * torches) ; `fenetre` 0…1 : fenêtre de la plus haute tour du château qui s'allume. Sans ces props, décor d'origine. */
-export const TerrasseNuit: React.FC<{t: number; ville?: boolean; lum?: (x: number, z: number) => number; fenetre?: number}> = ({t, ville = false, lum, fenetre = 0}) => {
+export const TerrasseNuit: React.FC<{t: number; ville?: boolean; lum?: (x: number, z: number) => number; fenetre?: number; flash?: (x: number, z: number) => number; lueur?: string; collines?: string[]}> = ({t, ville = false, lum, fenetre = 0, flash, lueur = "#0a3a1c", collines = ["#2f8a4a", "#3a9a52", "#287a40", "#45a85a"]}) => {
 	const L = lum ?? (() => 1);
 	const {C} = TERRASSE;
 	const lots = useMemo(() => {
@@ -139,8 +139,8 @@ export const TerrasseNuit: React.FC<{t: number; ville?: boolean; lum?: (x: numbe
 			<Torche p={[-C + 7.2, 5.2, -C + 3.2]} ry={0.78} t={t} i={40} portee={26} ombre allume={L(-C + 7.2, -C + 3.2)} />
 			<Torche p={[C - 0.7, 2.8, -6]} ry={-Math.PI / 2} t={t} g={3} i={18} portee={18} allume={L(C - 0.7, -6)} />
 			{/* contrebas : collines, forêt sombre, village éteint, château de l'académie, ciel */}
-			<Collines centre={[0, -18, 0]} r0={ville ? 180 : 40} r1={600} haut={30} seed={7} couleurs={["#2f8a4a", "#3a9a52", "#287a40", "#45a85a"]} lueur="#0a3a1c" />
-			{ville ? <VilleBasse t={t} lum={L} /> : <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -18, 0]}><circleGeometry args={[45, 32]} /><meshStandardMaterial color="#2a5a3c" roughness={1} /></mesh>}
+			<Collines centre={[0, -18, 0]} r0={ville ? 180 : 40} r1={600} haut={30} seed={7} couleurs={collines} lueur={lueur} />
+			{ville ? <VilleBasse t={t} lum={L} flash={flash} /> : <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -18, 0]}><circleGeometry args={[45, 32]} /><meshStandardMaterial color="#2a5a3c" roughness={1} /></mesh>}
 			<ChateauNuit p={[34, -2, -210]} ry={-0.2} s={1.0} t={t} allume={L(34, -210)} fenetre={fenetre} />
 			<ChateauNuit p={[50, -2, 230]} ry={Math.PI + 0.25} s={1.0} t={t} />
 			<Lune p={[-55, 62, -240]} d={42} />

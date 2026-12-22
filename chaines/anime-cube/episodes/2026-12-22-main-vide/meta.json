@@ -1,0 +1,34 @@
+{
+  "titre": "La main vide",
+  "serie": "épisode unique",
+  "source": "essais/style-roblox/out/t4/main-vide/main-vide-v1.mp4",
+  "pret_a_publier": true,
+  "note": "a54, 1er épisode au gabarit Moussa de 141 s. VALIDÉE par Sacha le 22/12/2026 (60 i/s + flou gardé après comparaison au 30 i/s). Heure de sortie à choisir par Sacha. Texte de couverture à poser à la main : « IL AVAIT 47 POUVOIRS… ET IL A PERDU ».",
+  "etiquette_ia": false,
+  "rappel": false,
+  "couverture": {
+    "image_s": 106.5,
+    "texte": "IL AVAIT 47 POUVOIRS… ET IL A PERDU"
+  },
+  "texte_tiktok": "Dans ce monde, si tu bats quelqu'un, tu lui prends son pouvoir… 👊 Et toi, t'aurais rendu les tiens ?\n#danscemonde #anime #animation #histoire",
+  "titre_youtube": "Il avait 47 pouvoirs… et il a perdu contre son frère sans pouvoir",
+  "validee": "2026-12-22",
+  "statut": "programmée",
+  "publication": {
+    "buffer_post": "6b2a90e48c3a8296d3b6db43",
+    "prevue": "2026-12-23T10:00:00+01:00",
+    "media": {
+      "public_id": "tiktok/anime-cube/2026-12-22-main-vide",
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797951705/tiktok/anime-cube/2026-12-22-main-vide.mp4"
+    },
+    "statut": "programmée",
+    "autres": {
+      "YouTube Shorts": {
+        "compte": "second",
+        "buffer_post": "6b2aa19ac1104e0a01e69161",
+        "prevue": "2026-12-25T17:00:00+01:00",
+        "statut": "programmée"
+      }
+    }
+  }
+}

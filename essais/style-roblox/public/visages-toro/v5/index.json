@@ -1,0 +1,840 @@
+{
+ "gabarit": {
+  "taille": 1024,
+  "yeux": [
+   [
+    312,
+    440
+   ],
+   [
+    712,
+    440
+   ]
+  ],
+  "tetes": {
+   "toro": {
+    "x0": 127,
+    "x1": 897,
+    "menton": 880
+   },
+   "mia": {
+    "x0": 100,
+    "x1": 924,
+    "menton": 935
+   },
+   "jade": {
+    "x0": 114,
+    "x1": 910,
+    "menton": 915
+   }
+  },
+  "note": "PNG transparents au même gabarit 1024 que v1/v4 : composer visage (ou cligne1/cligne2) + une bouche."
+ },
+ "formes_bouche": [
+  "fermee",
+  "entrouverte",
+  "a",
+  "o",
+  "e"
+ ],
+ "clignements": [
+  "cligne1",
+  "cligne2"
+ ],
+ "personnages": {
+  "toro": {
+   "nom": "Dorian",
+   "expressions": {
+    "neutre": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      520,
+      734.3
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "sourire_leger": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      520,
+      728.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "sourire_coin": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      520,
+      716.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "sourire": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      520,
+      720.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "clin": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      520,
+      724.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "cri": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      520,
+      708.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "agace": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      520,
+      739.3
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "moue": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      520,
+      730.4
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "narquois": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "mepris": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "surpris": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "choque": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "rire": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "yeux_ciel": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "froid": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "satisfait": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "inquiet": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "regard_cote": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      520,
+      733
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    }
+   }
+  },
+  "mia": {
+   "nom": "Romy",
+   "expressions": {
+    "neutre": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      432.0,
+      759.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "colere": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      411.5,
+      742.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "choc": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      403.0,
+      754.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "fermes": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      429.0,
+      822.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "triste": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      414.0,
+      696.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "pleurs": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      381.0,
+      754.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "clin": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      450.0,
+      804.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "sourire": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      410.0,
+      752.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "rire": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      432,
+      762
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "colere_franche": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      432,
+      762
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "larmes": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      432,
+      762
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "complice": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      432,
+      762
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "boudeuse": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      432,
+      762
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "yeux_ciel": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      432,
+      762
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    }
+   }
+  },
+  "jade": {
+   "nom": "Inès",
+   "expressions": {
+    "moue": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      529.0,
+      654.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "suppliant": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      506.0,
+      701.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "sourire": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      470.0,
+      644.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "rire": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      516.5,
+      652.0
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "rire_mechant": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      526,
+      668
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "mepris": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      526,
+      668
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "choquee": {
+     "humeur": "neutre",
+     "ancre_bouche": [
+      526,
+      668
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "colere": {
+     "humeur": "triste",
+     "ancre_bouche": [
+      526,
+      668
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    },
+    "triomphante": {
+     "humeur": "sourire",
+     "ancre_bouche": [
+      526,
+      668
+     ],
+     "fichiers": [
+      "visage",
+      "cligne1",
+      "cligne2",
+      "bouche-repos",
+      "bouche-fermee",
+      "bouche-entrouverte",
+      "bouche-a",
+      "bouche-o",
+      "bouche-e",
+      "complet"
+     ]
+    }
+   }
+  }
+ }
+}

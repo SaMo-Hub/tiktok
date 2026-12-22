@@ -16,10 +16,20 @@
     "prevue": "2026-12-21T13:00:00+01:00",
     "media": {
       "public_id": "tiktok/ville-absurde/2026-12-21-pont-p2",
-      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797781058/tiktok/ville-absurde/2026-12-21-pont-p2.mp4"
+      "url": "https://res.cloudinary.com/sw1bcza4/video/upload/v1797781058/tiktok/ville-absurde/2026-12-21-pont-p2.mp4",
+      "supprime": true
     },
-    "statut": "programmée",
-    "notification": "2026-12-21T12:00:00+01:00"
+    "statut": "publiée",
+    "notification": "2026-12-21T12:00:00+01:00",
+    "publiee_le": "2026-12-21T11:01:35.631Z",
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721712591252229415",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-24T13:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/ville-absurde/12-24 13h00 - 2026-12-21-pont-p2.mp4"
+      }
+    }
   },
-  "statut": "programmée"
+  "statut": "publiée"
 }

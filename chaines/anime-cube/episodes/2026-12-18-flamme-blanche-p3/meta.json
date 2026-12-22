@@ -15,7 +15,14 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-19T16:25:22.101Z",
-    "lien": null
+    "lien": null,
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-22T13:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/anime-cube/12-22 13h00 - 2026-12-18-flamme-blanche-p3.mp4"
+      }
+    }
   },
   "statut": "publiée"
 }

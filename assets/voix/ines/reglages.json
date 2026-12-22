@@ -1,0 +1,5 @@
+{
+ "source": "ElevenLabs Voice Design (« Voice 4.1 », jeune femme française blasée et moqueuse, description en français), créée par Sacha le 20/12/2026 (original-elevenlabs.mp3, texte d'aperçu transcrit par mlx-whisper)",
+ "note": "Inès (Costard blanc) ; référence = 12,3 premières secondes, clonée telle quelle par outils/voix",
+ "precision": "float32"
+}

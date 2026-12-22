@@ -1,0 +1,206 @@
+{
+ "titre": "Dix pas (a55)",
+ "voix_commune": {
+  "narr": "sacha",
+  "timo": {
+   "voix": "dorian",
+   "niveau_db": 0
+  },
+  "garde": {
+   "voix": "come"
+  }
+ },
+ "prononcer": {
+  "T'en": "Tant",
+  "as": "a"
+ },
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, personne n'est jamais revenu de dehors.",
+   0.6
+  ],
+  [
+   "narr",
+   "Un mur. Une porte. Et dix pas.",
+   0.7
+  ],
+  [
+   "narr",
+   "Huit. Neuf. Dix.",
+   1.8
+  ],
+  [
+   "narr",
+   "Au dixième pas, tu disparais. Alors on referme la porte. Vite.",
+   0.5
+  ],
+  [
+   "narr",
+   "Ici, les appartements « vue sur mur » sont les plus chers.",
+   0.4
+  ],
+  [
+   "narr",
+   "On a perdu quatre mille ballons. Et quand il y en a un qui retombe, on le brûle. Sans regarder. C'est la règle.",
+   0.5
+  ],
+  [
+   "narr",
+   "Moi, c'est Nino. Le dernier ballon, c'était le mien.",
+   0.7
+  ],
+  [
+   "narr",
+   "Mon grand frère est allé le chercher. J'ai compté ses pas.",
+   3.0
+  ],
+  [
+   "narr",
+   "Depuis, il a son nom sur le mur des disparus.",
+   1.0
+  ],
+  [
+   "narr",
+   "Et puis, la semaine dernière, un ballon est retombé dans la cour.",
+   0.4
+  ],
+  [
+   "garde",
+   "Au feu ! Personne ne regarde !",
+   0.6
+  ],
+  [
+   "narr",
+   "Moi, j'ai regardé. Il y avait une étoile dessus. C'est moi qui l'avais dessinée.",
+   0.6
+  ],
+  [
+   "narr",
+   "Et derrière, il y avait trois mots. L'écriture de mon frère.",
+   1.1
+  ],
+  [
+   "narr",
+   "« Compte jusqu'à onze. »",
+   2.0
+  ],
+  [
+   "narr",
+   "Onze. Personne n'a jamais compté jusqu'à onze.",
+   0.6
+  ],
+  [
+   "narr",
+   "Alors j'ai observé les oiseaux. Dehors, ils disparaissent aussi. Mais le soir, ils reviennent.",
+   0.6
+  ],
+  [
+   "narr",
+   "Cette nuit-là, j'ai pris mon ballon, et je suis allé à la porte.",
+   0.5
+  ],
+  [
+   "narr",
+   "Il y avait une pancarte. « Ne pas ouvrir. Même un peu. »",
+   0.8
+  ],
+  [
+   "narr",
+   "J'ai ouvert un peu.",
+   0.8
+  ],
+  [
+   "narr",
+   "J'ai coincé le ballon dans la porte. Et j'ai marché.",
+   1.2
+  ],
+  [
+   "narr",
+   "Un. Deux. Trois.",
+   1.0
+  ],
+  [
+   "garde",
+   "Hé ! Petit ! Reviens !",
+   0.5
+  ],
+  [
+   "narr",
+   "Huit. Neuf.",
+   0.9
+  ],
+  [
+   "narr",
+   "Dix.",
+   3.0
+  ],
+  [
+   "narr",
+   "Onze.",
+   1.2
+  ],
+  [
+   "narr",
+   "J'étais toujours là. Je me suis retourné. Et c'est la ville qui avait disparu.",
+   1.8
+  ],
+  [
+   "narr",
+   "Il restait juste une porte entrouverte, au milieu de l'herbe. Et mon ballon, dedans.",
+   1.0
+  ],
+  [
+   "timo",
+   "T'en as mis, du temps.",
+   1.8
+  ],
+  [
+   "narr",
+   "Ils étaient tous là. Avec leurs enfants. Et les enfants de leurs enfants.",
+   0.6
+  ],
+  [
+   "narr",
+   "Quand on la ferme, la porte n'existe plus. Alors ils nous lançaient des ballons. Quatre mille.",
+   0.5
+  ],
+  [
+   "narr",
+   "Ça fait cent ans qu'ils nous écrivent. Et nous, on brûlait le courrier.",
+   1.0
+  ],
+  [
+   "garde",
+   "Fermez la porte !",
+   10.3
+  ],
+  [
+   "timo",
+   "Pousse !",
+   1.2
+  ],
+  [
+   "narr",
+   "Ce soir-là, pour la première fois, quelqu'un est revenu de dehors.",
+   1.0
+  ],
+  [
+   "narr",
+   "Et dehors, j'ai trouvé une grande pierre, avec les noms des disparus. J'ai cherché celui de mon frère.",
+   1.4
+  ],
+  [
+   "narr",
+   "C'était le mien.",
+   2.0
+  ],
+  [
+   "narr",
+   "Personne n'avait jamais laissé la porte ouverte. Alors si un ballon tombe chez toi ce soir… lis ce qu'il y a derrière.",
+   0.0
+  ]
+ ]
+}

@@ -11,10 +11,10 @@
  "vitesse_commune": 1.05,
  "vitesse_edge": 1.0,
  "lignes": [
-  ["narr", "Dans ce monde, la Bête des cendres se réveille tous les cent ans. Cette fois, elle était en avance. À cause de moi.", 0.3],
-  ["narr", "J'avais changé trop de choses. Varen aux mines. L'épée du fermier. Et le futur avait bougé.", 0.2],
+  ["narr", "Dans ce monde, on ne vit qu'une fois. Moi, j'en suis à ma deuxième vie. Dans la première, cette nuit-là, la Bête des cendres avait brûlé ma petite sœur, Lina.", 0.3],
+  ["narr", "Cette fois, la Bête était en avance. À cause de moi.", 0.2],
   ["narr", "À minuit, les cloches ont sonné. Le ciel du nord brûlait.", 0.2],
-  ["narr", "Dans ma première vie, cette nuit-là, j'étais au fond de la mine. Au matin, il ne restait que des cendres. Et plus de Lina.", 0.3],
+  ["narr", "La première fois, j'étais au fond de la mine.", 0.3],
   ["narr", "Cette fois, j'étais là.", 0.4],
   ["narr", "La Bête faisait la taille de la colline. Chaque pas mettait le feu aux toits.", 0.2],
   ["narr", "Les gardes ont fui. Les rangs S aussi.", 0.3],

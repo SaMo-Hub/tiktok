@@ -35,3 +35,15 @@ tienne la poignée (`mainPos` à l'origine puis décalage). Boîtes de la tête 
 sortait en carré noir plein sur la tête couchée.
 
 v3 (20/12/2026) : `out/t4/dv3/deuxieme-vie-p3-v3.mp4` (83,2 s, 68 plans, −14,2 LUFS), seuls 20a, 22b, 27b refaits (morceaux p8, p9, p11) : 20a vue de l'ouest (tête couchée à gauche, Kael à droite, `CielRouge dir 90`), 22b plan moyen au puits caméra haute (le bras ne cache plus le visage), 27b plan large, lumière du lieu baissée (`force` 0,5, `lisere` 0,12) pour que la Bête morte reste sombre.
+
+## v4 (21/12/2026) : nouvelle intro (lignes 0 à 3), `out/t4/dv3/deuxieme-vie-p3-v4.mp4`
+Voix : seules les lignes 0, 1 et 3 refaites (cache `.voix-max`, les 28 autres prises identiques à la v3, durées inchangées) ; voix 80,8 s. Plans : 0a, 0b (« UNE SEULE VIE »), 0c Kael « 2ᵉ VIE », 0d-0f gris (Bête, feu sur les toits, Lina avec la couronne au charbon), 1a Bête sur la crête, 1b Kael, 2a cloche entière, 2c, 3a ; supprimés : 1b Varen, 1c, 1d, 2b, 3b, 3c et « LE FUTUR A CHANGÉ ». Musique : section `P` (arpège seul très filtré) sous 0d-0f.
+Pièges :
+- `M(0, "la")` n'est plus « la Bête » (c'est « Dans la première ») : « la Bête » = `M(0, "la", 0, 1)`, « ma petite sœur » = `M(0, "ma", 0, 1)`, « Dans la première » = `M(0, "Dans", 0, 1)`.
+- 2a : le parapet de la chambre des cloches (y 21,6) cache la cloche (y 22,5-25,5) depuis une caméra basse : pour la voir entière il faut une caméra à y ≥ 19 à 11-13 de distance (contre-plongée modérée seulement).
+- 0f : un bras de Lina devant elle (`brasG` [60,-45,115], ou la main à hauteur du menton) cache la couronne de la joue et la bouche ; `brasG [40,-20,60]` garde le poing à hauteur d'épaule, hors du visage. Le bâton de charbon (`BatonCharbon`, cylindre) tourné de π/2 en x se voit à la verticale ; sans rotation il s'affiche de bout (hexagone noir).
+- 0e : la Bête est cadrée trop bas par défaut (on ne voit que ses pattes) : viser `vers` y 17,5 depuis z 52, fov 62, tête baissée de 14° pendant le jet de feu.
+- Rendu v4 final : `TOTAL=2441 V=v4 bash outils/assembler_dv3.sh rendre|mixer` (81,4 s, −14,2 LUFS). Intro finalement : 0a prolongé (0b supprimé), 0d = 0a en gris (`GRIS`, saturation −1), 0e = 5c en gris, 0f Lina (vrai visage, expression `tendre` = yeux ouverts et bouche souriante ; `joie` et `rire` ferment les yeux ; poing et bâton illisibles de face, abandonnés), 1a silhouette sur ciel doublé + crête sombre.
+- `Reperes` affiche maintenant tous les repères actifs (sinon « PREMIÈRE VIE » en coin masquait « LINA »). `ouverts` sur `Pj` coupe les clignements parasites (yeux mi-clos au milieu d'un plan).
+- `brulures.py` : sur les plans gris (0d-0f) le détecteur de visage donne ~52 % (faux positif, il cherche des teintes de peau) ; le contrôle visuel prime.
+- La première tentative de rendu d'une planche échoue parfois sans raison quand d'autres sessions rendent : relancer.

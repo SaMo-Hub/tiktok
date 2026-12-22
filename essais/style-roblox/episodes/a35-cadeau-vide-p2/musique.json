@@ -1,5 +1,5 @@
 {
- "duree_s": 75.896,
+ "duree_s": 79.166,
  "tonalite": "ré mineur",
  "tempo": 96,
  "graine": 35,
@@ -8,7 +8,7 @@
  "sections": [
   {
    "debut_s": 0,
-   "fin_s": 75.896,
+   "fin_s": 79.166,
    "ambiance": "silence"
   }
  ],
@@ -16,455 +16,503 @@
  "bruitages": [
   {
    "t_s": 0.0,
-   "type": "ombre",
-   "duree_s": 2.2,
+   "type": "ding",
+   "hz": 1568,
+   "gain_db": -13
+  },
+  {
+   "t_s": 0.08,
+   "type": "clochettes",
    "gain_db": -16
   },
   {
-   "t_s": 1.679,
-   "type": "ding",
-   "hz": 1568,
+   "t_s": 1.834,
+   "type": "bois",
+   "gain_db": -14
+  },
+  {
+   "t_s": 2.104,
+   "type": "whoosh",
    "gain_db": -12
   },
   {
-   "t_s": 1.729,
-   "type": "foule",
-   "variante": "murmure",
-   "duree_s": 1.0,
-   "gain_db": -18
+   "t_s": 2.509,
+   "type": "ding",
+   "hz": 2093,
+   "gain_db": -9
   },
   {
-   "t_s": 5.687,
+   "t_s": 2.549,
+   "type": "clochettes",
+   "gain_db": -11
+  },
+  {
+   "t_s": 4.398,
+   "type": "ding",
+   "hz": 1319,
+   "gain_db": -17
+  },
+  {
+   "t_s": 5.094,
+   "type": "foule",
+   "variante": "murmure",
+   "duree_s": 1.7,
+   "gain_db": -14
+  },
+  {
+   "t_s": 6.698,
+   "type": "ombre",
+   "duree_s": 1.4,
+   "gain_db": -14
+  },
+  {
+   "t_s": 7.278,
+   "type": "ombre",
+   "duree_s": 1.6,
+   "gain_db": -9
+  },
+  {
+   "t_s": 7.448,
+   "type": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t_s": 7.761,
+   "type": "clochettes",
+   "gain_db": -17
+  },
+  {
+   "t_s": 8.956,
    "type": "ombre",
    "duree_s": 3.6,
    "gain_db": -20
   },
   {
-   "t_s": 7.559,
+   "t_s": 10.829,
    "type": "papier",
    "variante": "feuille",
    "gain_db": -12
   },
   {
-   "t_s": 8.087,
+   "t_s": 11.356,
    "type": "clochettes",
    "gain_db": -21
   },
   {
-   "t_s": 9.47,
+   "t_s": 12.739,
    "type": "clochettes",
    "gain_db": -23
   },
   {
-   "t_s": 10.333,
+   "t_s": 13.608,
    "type": "fichier",
    "fichier": "episodes/a35-cadeau-vide-p2/rires-souvenir.wav",
    "duree_s": 2.8,
-   "gain_db": -9
+   "gain_db": -6
   },
   {
-   "t_s": 11.871,
+   "t_s": 15.141,
    "type": "neige",
    "n": 5,
    "pas_s": 0.6,
    "gain_db": -8
   },
   {
-   "t_s": 14.431,
+   "t_s": 17.701,
    "type": "grincement",
    "duree_s": 1.0,
    "gain_db": -14
   },
   {
-   "t_s": 15.278,
+   "t_s": 18.548,
    "type": "tictac",
    "duree_s": 2.4,
    "gain_db": -20
   },
   {
-   "t_s": 16.286,
+   "t_s": 19.555,
    "type": "bois",
    "gain_db": -14
   },
   {
-   "t_s": 18.727,
+   "t_s": 21.997,
    "type": "ombre",
    "duree_s": 1.2,
    "gain_db": -18
   },
   {
-   "t_s": 18.977,
+   "t_s": 22.247,
    "type": "raclement",
    "duree_s": 0.6,
    "gain_db": -12
   },
   {
-   "t_s": 19.544,
+   "t_s": 22.813,
    "type": "whoosh",
    "gain_db": -9
   },
   {
-   "t_s": 19.606,
+   "t_s": 22.875,
    "type": "ombre",
    "duree_s": 0.5,
    "gain_db": -8
   },
   {
-   "t_s": 19.866,
+   "t_s": 23.135,
    "type": "impact",
    "gain_db": -3
   },
   {
-   "t_s": 19.886,
+   "t_s": 23.155,
    "type": "forge",
    "gain_db": -8
   },
   {
-   "t_s": 21.118,
+   "t_s": 24.387,
    "type": "whoosh",
    "gain_db": -10
   },
   {
-   "t_s": 21.859,
+   "t_s": 25.129,
    "type": "clochettes",
    "gain_db": -9
   },
   {
-   "t_s": 22.644,
+   "t_s": 25.913,
    "type": "clochettes",
    "gain_db": -13
   },
   {
-   "t_s": 23.646,
+   "t_s": 26.916,
    "type": "ombre",
    "duree_s": 1.6,
    "gain_db": -14
   },
   {
-   "t_s": 23.766,
+   "t_s": 27.036,
    "type": "clic",
    "gain_db": -12.0
   },
   {
-   "t_s": 23.906,
+   "t_s": 27.176,
    "type": "clic",
    "gain_db": -12.5
   },
   {
-   "t_s": 24.046,
+   "t_s": 27.316,
    "type": "clic",
    "gain_db": -13.0
   },
   {
-   "t_s": 24.186,
+   "t_s": 27.456,
    "type": "clic",
    "gain_db": -13.5
   },
   {
-   "t_s": 24.326,
+   "t_s": 27.596,
    "type": "clic",
    "gain_db": -14.0
   },
   {
-   "t_s": 24.466,
+   "t_s": 27.736,
    "type": "clic",
    "gain_db": -14.5
   },
   {
-   "t_s": 24.606,
+   "t_s": 27.876,
    "type": "clic",
    "gain_db": -15.0
   },
   {
-   "t_s": 24.746,
+   "t_s": 28.016,
    "type": "clic",
    "gain_db": -15.5
   },
   {
-   "t_s": 24.886,
+   "t_s": 28.156,
    "type": "clic",
    "gain_db": -16.0
   },
   {
-   "t_s": 25.075,
+   "t_s": 28.344,
    "type": "ombre",
    "duree_s": 2.4,
    "gain_db": -15
   },
   {
-   "t_s": 27.875,
+   "t_s": 31.144,
    "type": "grincement",
    "duree_s": 0.8,
    "gain_db": -20
   },
   {
-   "t_s": 29.069,
+   "t_s": 32.339,
    "type": "foule",
    "variante": "murmure",
    "duree_s": 2.0,
    "gain_db": -20
   },
   {
-   "t_s": 30.674,
+   "t_s": 33.944,
    "type": "ombre",
    "duree_s": 0.9,
    "gain_db": -20
   },
   {
-   "t_s": 31.666,
+   "t_s": 34.935,
    "type": "fichier",
    "fichier": "episodes/a35-cadeau-vide-p2/rires-echo.wav",
    "duree_s": 1.8,
    "gain_db": -8
   },
   {
-   "t_s": 32.864,
+   "t_s": 36.134,
    "type": "foule",
    "variante": "oh",
    "duree_s": 0.9,
    "gain_db": -4
   },
   {
-   "t_s": 32.894,
+   "t_s": 36.164,
    "type": "ding",
    "hz": 2637,
    "gain_db": -10
   },
   {
-   "t_s": 34.664,
+   "t_s": 37.933,
    "type": "ombre",
    "duree_s": 1.4,
    "gain_db": -14
   },
   {
-   "t_s": 35.394,
+   "t_s": 38.663,
    "type": "verre",
    "gain_db": -8
   },
   {
-   "t_s": 36.243,
+   "t_s": 39.512,
    "type": "bois",
    "gain_db": -16
   },
   {
-   "t_s": 36.493,
+   "t_s": 39.762,
    "type": "clochettes",
    "gain_db": -14
   },
   {
-   "t_s": 36.942,
+   "t_s": 40.211,
    "type": "ombre",
    "duree_s": 3.8,
    "gain_db": -9
   },
   {
-   "t_s": 37.042,
+   "t_s": 40.311,
    "type": "forge",
    "gain_db": -14
   },
   {
-   "t_s": 40.27,
+   "t_s": 43.539,
    "type": "impact",
    "gain_db": -12
   },
   {
-   "t_s": 42.723,
+   "t_s": 45.993,
    "type": "gong",
    "gain_db": -6
   },
   {
-   "t_s": 43.373,
+   "t_s": 46.643,
    "type": "gong",
    "gain_db": -9
   },
   {
-   "t_s": 43.707,
+   "t_s": 46.977,
    "type": "whoosh",
    "gain_db": -9
   },
   {
-   "t_s": 43.857,
+   "t_s": 47.127,
    "type": "impact",
    "gain_db": -6
   },
   {
-   "t_s": 43.897,
+   "t_s": 47.167,
    "type": "verre",
    "gain_db": -10
   },
   {
-   "t_s": 44.427,
+   "t_s": 47.697,
    "type": "neige",
    "n": 7,
    "pas_s": 0.2,
    "gain_db": -4
   },
   {
-   "t_s": 44.963,
+   "t_s": 48.232,
    "type": "neige",
    "n": 10,
    "pas_s": 0.2,
    "gain_db": -5
   },
   {
-   "t_s": 45.063,
+   "t_s": 48.332,
    "type": "raclement",
    "duree_s": 1.8,
    "gain_db": -12
   },
   {
-   "t_s": 45.063,
+   "t_s": 48.332,
    "type": "ombre",
    "duree_s": 1.8,
    "gain_db": -14
   },
   {
-   "t_s": 46.917,
+   "t_s": 50.186,
    "type": "forge",
    "gain_db": -12
   },
   {
-   "t_s": 47.61,
+   "t_s": 50.879,
    "type": "neige",
    "n": 10,
    "pas_s": 0.2,
    "gain_db": -5
   },
   {
-   "t_s": 50.122,
+   "t_s": 53.391,
    "type": "neige",
    "n": 4,
    "pas_s": 0.2,
    "gain_db": -6
   },
   {
-   "t_s": 51.458,
+   "t_s": 54.728,
    "type": "neige",
    "n": 7,
    "pas_s": 0.2,
    "gain_db": -5
   },
   {
-   "t_s": 52.136,
+   "t_s": 55.405,
    "type": "raclement",
    "duree_s": 0.6,
    "gain_db": -8
   },
   {
-   "t_s": 52.891,
+   "t_s": 56.16,
    "type": "ombre",
    "duree_s": 2.8,
    "gain_db": -18
   },
   {
-   "t_s": 55.174,
+   "t_s": 58.444,
    "type": "tictac",
-   "duree_s": 2.8629999999999995,
+   "duree_s": 2.862000000000002,
    "gain_db": -19
   },
   {
-   "t_s": 56.473,
+   "t_s": 59.743,
    "type": "clochettes",
    "gain_db": -24
   },
   {
-   "t_s": 57.637,
+   "t_s": 60.906,
    "type": "grincement",
    "duree_s": 1.4,
    "gain_db": -6
   },
   {
-   "t_s": 57.787,
+   "t_s": 61.056,
    "type": "clochettes",
    "gain_db": -12
   },
   {
-   "t_s": 58.037,
+   "t_s": 61.306,
    "type": "whoosh",
    "gain_db": -14
   },
   {
-   "t_s": 58.712,
+   "t_s": 61.982,
    "type": "tictac",
    "duree_s": 3.2,
    "gain_db": -17
   },
   {
-   "t_s": 58.762,
+   "t_s": 62.032,
    "type": "clochettes",
    "gain_db": -20
   },
   {
-   "t_s": 60.383,
+   "t_s": 63.652,
    "type": "papier",
    "variante": "feuille",
    "gain_db": -12
   },
   {
-   "t_s": 60.996,
+   "t_s": 64.265,
    "type": "papier",
    "variante": "feuille",
    "gain_db": -12
   },
   {
-   "t_s": 62.328,
+   "t_s": 65.598,
    "type": "tictac",
    "duree_s": 2.0,
    "gain_db": -17
   },
   {
-   "t_s": 64.907,
+   "t_s": 68.176,
    "type": "papier",
    "variante": "froisse",
    "gain_db": -9
   },
   {
-   "t_s": 69.515,
+   "t_s": 72.784,
    "type": "ding",
    "hz": 2349,
    "gain_db": -14
   },
   {
-   "t_s": 69.941,
+   "t_s": 73.21,
    "type": "clochettes",
    "gain_db": -12
   },
   {
-   "t_s": 70.859,
+   "t_s": 74.129,
    "type": "tictac",
    "duree_s": 4.4,
    "gain_db": -8
   },
   {
-   "t_s": 71.009,
+   "t_s": 74.279,
    "type": "gong",
    "gain_db": -14
   },
   {
-   "t_s": 72.041,
+   "t_s": 75.31,
    "type": "ombre",
    "duree_s": 2.2,
    "gain_db": -12
   },
   {
-   "t_s": 72.241,
+   "t_s": 75.51,
    "type": "raclement",
    "duree_s": 1.8,
    "gain_db": -16
   },
   {
-   "t_s": 73.766,
+   "t_s": 77.035,
    "type": "impact",
    "gain_db": -8
   },
   {
-   "t_s": 73.916,
+   "t_s": 77.185,
    "type": "ombre",
    "duree_s": 1.6,
    "gain_db": -8
   },
   {
-   "t_s": 74.066,
+   "t_s": 77.335,
    "type": "forge",
    "gain_db": -12
   }

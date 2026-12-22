@@ -1,0 +1,197 @@
+{
+ "titre": "La main vide (a54)",
+ "voix_commune": {
+  "narr": "sacha",
+  "nao": {
+   "voix": "dorian",
+   "niveau_db": 0
+  },
+  "gamine": {
+   "voix": "nina",
+   "niveau_db": 0
+  },
+  "homme": {
+   "voix": "come"
+  }
+ },
+ "prononcer": {},
+ "vitesse_commune": 1.05,
+ "vitesse_edge": 1.1,
+ "lignes": [
+  [
+   "narr",
+   "Dans ce monde, si tu bats quelqu'un, tu lui prends son pouvoir.",
+   1.141
+  ],
+  [
+   "narr",
+   "Le perdant, lui, n'a plus rien. Pour toujours.",
+   1.426
+  ],
+  [
+   "narr",
+   "Une fois par an, tous ceux qui ont quinze ans entrent dans le Cercle. Et ils se battent.",
+   1.426
+  ],
+  [
+   "narr",
+   "Moi, c'est Eli.",
+   1.043
+  ],
+  [
+   "narr",
+   "Et cette année, j'ai quinze ans.",
+   2.0
+  ],
+  [
+   "narr",
+   "Le problème, c'est que je suis né sans pouvoir. Le seul de toute la ville.",
+   0.331
+  ],
+  [
+   "narr",
+   "Personne comme moi n'a jamais gagné un combat.",
+   0.331
+  ],
+  [
+   "gamine",
+   "Hé, la case vide ! T'as rien à perdre, toi !",
+   1.419
+  ],
+  [
+   "narr",
+   "Mon grand frère, Nao, lui, n'a jamais perdu. Quarante-sept combats. Quarante-sept pouvoirs.",
+   1.514
+  ],
+  [
+   "narr",
+   "Le feu, la glace, la foudre… Il les garde tous dans son bras droit, sous un bandage.",
+   1.703
+  ],
+  [
+   "narr",
+   "Le seul qui a accepté de m'entraîner, c'était lui.",
+   0.687
+  ],
+  [
+   "nao",
+   "Ils regardent tous les pouvoirs.",
+   0.916
+  ],
+  [
+   "nao",
+   "Personne ne surveille une main vide.",
+   2.5
+  ],
+  [
+   "narr",
+   "Pendant un an, chaque nuit, sur le toit.",
+   11.698
+  ],
+  [
+   "narr",
+   "Et un soir, pour la première fois, je l'ai touché.",
+   2.0
+  ],
+  [
+   "narr",
+   "Il y avait juste un truc bizarre.",
+   1.013
+  ],
+  [
+   "narr",
+   "Chaque soir, Nao écrivait un nom dans un vieux carnet. Quarante-sept noms. Ceux qu'il avait battus.",
+   0.503
+  ],
+  [
+   "narr",
+   "Et son bandage remontait vers son cœur. Un peu plus chaque mois.",
+   0.64
+  ],
+  [
+   "narr",
+   "Le jour du Cercle, toute la ville était là.",
+   0.35
+  ],
+  [
+   "narr",
+   "Et le tirage a donné le pire combat possible. Eli contre Nao.",
+   0.6
+  ],
+  [
+   "homme",
+   "Le frère sans pouvoir ? Ça va durer trois secondes !",
+   0.7
+  ],
+  [
+   "narr",
+   "Une seconde. Deux. J'étais déjà par terre.",
+   0.5
+  ],
+  [
+   "nao",
+   "Relève-toi. Main vide.",
+   0.45
+  ],
+  [
+   "narr",
+   "Alors j'ai fermé le poing. Et j'ai attendu qu'il ne regarde plus ma main.",
+   10.16
+  ],
+  [
+   "nao",
+   "Maintenant.",
+   7.49
+  ],
+  [
+   "narr",
+   "Nao est tombé.",
+   1.014
+  ],
+  [
+   "narr",
+   "Et ses quarante-sept pouvoirs sont sortis de son bras.",
+   1.217
+  ],
+  [
+   "narr",
+   "Mais moi, je n'avais pas de place pour les prendre.",
+   1.521
+  ],
+  [
+   "narr",
+   "Alors ils sont rentrés chez eux. Quarante-sept lumières, dans quarante-sept poitrines.",
+   2.535
+  ],
+  [
+   "narr",
+   "Le carnet, c'était une liste de choses à rendre.",
+   1.521
+  ],
+  [
+   "narr",
+   "Ils le dévoraient.",
+   0.304
+  ],
+  [
+   "narr",
+   "Il attendait juste quelqu'un qui ne pouvait rien prendre.",
+   1.42
+  ],
+  [
+   "nao",
+   "Tu vois ?",
+   0.406
+  ],
+  [
+   "nao",
+   "Personne ne surveille une main vide.",
+   1.42
+  ],
+  [
+   "narr",
+   "Mon frère n'avait jamais perdu. Sauf une fois. Et toi, t'aurais rendu les tiens ?",
+   0.0
+  ]
+ ]
+}

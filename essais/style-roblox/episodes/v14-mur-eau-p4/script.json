@@ -1,0 +1,138 @@
+{
+ "titre": "Le mur d'eau — partie 4",
+ "serie": "Dans cette ville… (ville-absurde)",
+ "voix_commune": {
+  "narr": "sacha",
+  "nina": {
+   "voix": "nina",
+   "niveau_db": 0,
+   "par_ligne": true
+  }
+ },
+ "affichage": {
+  "seize heures": "16 h",
+  "Vingt-quatre décembre": "24 décembre",
+  "vingt-quatre": "24"
+ },
+ "vitesse_commune": 1.15,
+ "prononcer": {
+  "deux": "deux,"
+ },
+ "lignes": [
+  [
+   "narr",
+   "Dans cette ville, un mur d'eau coupe la ville en deux. Sa porte ne s'ouvre que pour deux mains : une du sable, une de l'eau.",
+   0.3
+  ],
+  [
+   "narr",
+   "Moi, c'est Léo. Je la passe tous les jours avec Nina. Et il nous reste quatre jours.",
+   0.7
+  ],
+  [
+   "narr",
+   "Quand la porte s'est ouverte, toute la ville a fait la queue.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le boulanger a essayé de passer en tenant une baguette. La porte l'a recraché. Trempé. La baguette aussi.",
+   0.5
+  ],
+  [
+   "narr",
+   "Le maire a essayé avec ses deux mains à lui. Il est resté coincé dedans jusqu'au soir.",
+   0.5
+  ],
+  [
+   "narr",
+   "Les pompiers de l'eau ont essayé avec le homard. Ça a marché. Personne ne sait pourquoi.",
+   0.6
+  ],
+  [
+   "narr",
+   "Nous, on passe tous les jours à seize heures. Main dans la main.",
+   0.4
+  ],
+  [
+   "narr",
+   "Le lundi, elle vient dans mon école. On se tient la main toute la journée. Sinon, elle se noie dans l'air.",
+   0.4
+  ],
+  [
+   "narr",
+   "La maîtresse a demandé si on comptait se tenir la main jusqu'au bac. Nina a dit oui.",
+   0.6
+  ],
+  [
+   "narr",
+   "Le mardi, c'est moi qui vais dans la sienne. Là-bas, on apprend à nager avant de marcher. Moi, je coule. Les bébés m'aident.",
+   0.6
+  ],
+  [
+   "narr",
+   "Mais chaque matin, je passais devant le rocher. Notre cœur. Et la date, en dessous.",
+   0.4
+  ],
+  [
+   "narr",
+   "Chaque matin, elle était un peu moins floue. Comme si quelqu'un la gravait pendant la nuit.",
+   0.6
+  ],
+  [
+   "narr",
+   "Papi, lui, ne passait plus jamais devant le rocher. Il faisait le grand tour. Par les dunes.",
+   0.7
+  ],
+  [
+   "narr",
+   "Ce matin, je l'ai lue.",
+   0.6
+  ],
+  [
+   "narr",
+   "Vingt-quatre décembre.",
+   0.7
+  ],
+  [
+   "narr",
+   "Dans quatre jours.",
+   0.9
+  ],
+  [
+   "narr",
+   "J'ai couru à la porte. Nina était là. Mais de son côté. Et pour la première fois, elle ne m'a pas tendu la main.",
+   0.7
+  ],
+  [
+   "narr",
+   "Nina… T'as vu la date ?",
+   0.4
+  ],
+  [
+   "nina",
+   "Je la vois tous les matins. Depuis le début.",
+   0.8
+  ],
+  [
+   "narr",
+   "Derrière elle, sa mère remplissait des cartons. Des cartons qui flottaient.",
+   0.4
+  ],
+  [
+   "narr",
+   "Et elle pleurait. Sous l'eau, les larmes font des bulles qui ne remontent pas.",
+   0.8
+  ],
+  [
+   "narr",
+   "Il se passe quoi, le vingt-quatre ?",
+   0.5
+  ],
+  [
+   "nina",
+   "Léo… Le vingt-quatre, à minuit…",
+   0.3
+  ]
+ ]
+}

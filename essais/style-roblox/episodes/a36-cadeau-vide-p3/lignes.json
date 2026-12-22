@@ -2,162 +2,162 @@
  {
   "ligne": 0,
   "qui": "narr",
-  "texte": "Dans ce monde, ce que l'Homme de suie vole avant minuit, il le garde pour toujours. Il était minuit moins dix.",
+  "texte": "Dans ce monde, un cadeau de Noël te donne ton pouvoir. L'Homme de suie, lui, les vole. Il avait pris l'étoile de Pia, ma meilleure amie. Et ce qu'il vole avant minuit, il le garde pour toujours. Il était minuit moins dix.",
   "debut": 0.25,
-  "fin": 4.832
+  "fin": 9.935
  },
  {
   "ligne": 1,
   "qui": "suie",
   "texte": "Moi aussi, j'avais une lettre. Je n'ai jamais compris comment on remplit une boîte.",
-  "debut": 5.312,
-  "fin": 10.13
+  "debut": 10.415,
+  "fin": 15.234
  },
  {
   "ligne": 2,
   "qui": "narr",
   "texte": "Moi non plus. Alors j'ai pensé à Pia.",
-  "debut": 10.21,
-  "fin": 12.039
+  "debut": 15.314,
+  "fin": 17.142
  },
  {
   "ligne": 3,
   "qui": "narr",
   "texte": "Pas à son étoile. À elle. À sa main dans la mienne, sous le sapin.",
-  "debut": 12.119,
-  "fin": 15.398
+  "debut": 17.222,
+  "fin": 20.501
  },
  {
   "ligne": 4,
   "qui": "narr",
   "texte": "Le fond de la boîte s'est allumé.",
-  "debut": 15.478,
-  "fin": 16.498
+  "debut": 20.581,
+  "fin": 21.602
  },
  {
   "ligne": 5,
   "qui": "narr",
   "texte": "J'ai ouvert le bocal au-dessus. L'étoile est entrée dans la boîte… et elle est ressortie deux fois plus grande.",
-  "debut": 16.878,
-  "fin": 21.067
+  "debut": 21.982,
+  "fin": 26.17
  },
  {
   "ligne": 6,
   "qui": "narr",
   "texte": "La porte a explosé.",
-  "debut": 21.547,
-  "fin": 22.427
+  "debut": 26.65,
+  "fin": 27.531
  },
  {
   "ligne": 7,
   "qui": "suie",
   "texte": "Donne-moi ça !",
-  "debut": 22.507,
-  "fin": 23.166
+  "debut": 27.611,
+  "fin": 28.269
  },
  {
   "ligne": 8,
   "qui": "gaspard",
   "texte": "C'est quoi le plan ?",
-  "debut": 23.246,
-  "fin": 23.851
+  "debut": 28.349,
+  "fin": 28.955
  },
  {
   "ligne": 9,
   "qui": "narr",
   "texte": "Je remplis. Toi, tu lances.",
-  "debut": 23.931,
-  "fin": 25.61
+  "debut": 29.035,
+  "fin": 30.714
  },
  {
   "ligne": 10,
   "qui": "narr",
   "texte": "Gaspard me lançait les boîtes vides. Moi, je les ouvrais vers lui.",
-  "debut": 25.69,
-  "fin": 28.357
+  "debut": 30.794,
+  "fin": 33.461
  },
  {
   "ligne": 11,
   "qui": "narr",
   "texte": "Et à chaque boîte, une lumière quittait son manteau. Vert. Bleu. Bleu. Or. Les pouvoirs rentraient à la maison.",
-  "debut": 28.437,
-  "fin": 34.261
+  "debut": 33.541,
+  "fin": 39.365
  },
  {
   "ligne": 12,
   "qui": "narr",
   "texte": "Il rapetissait. La suie tombait de lui comme de la neige sale.",
-  "debut": 34.341,
-  "fin": 37.072
+  "debut": 39.445,
+  "fin": 42.175
  },
  {
   "ligne": 13,
   "qui": "narr",
   "texte": "Minuit moins une. Il ne restait qu'un vieux monsieur. Avec un ruban blanc au poignet.",
-  "debut": 37.452,
-  "fin": 41.917
+  "debut": 42.555,
+  "fin": 47.021
  },
  {
   "ligne": 14,
   "qui": "suie",
   "texte": "Cent ans… et personne ne m'a jamais rien offert.",
-  "debut": 41.997,
-  "fin": 44.831
+  "debut": 47.101,
+  "fin": 49.935
  },
  {
   "ligne": 15,
   "qui": "narr",
   "texte": "Il me restait une boîte. La mienne. Je n'avais plus rien à mettre dedans.",
-  "debut": 45.411,
-  "fin": 48.155
+  "debut": 50.515,
+  "fin": 53.259
  },
  {
   "ligne": 16,
   "qui": "narr",
   "texte": "Alors j'y ai mis ce qu'il n'avait jamais eu. Une étiquette. Avec son nom.",
-  "debut": 48.235,
-  "fin": 51.118
+  "debut": 53.339,
+  "fin": 56.222
  },
  {
   "ligne": 17,
   "qui": "narr",
   "texte": "« Pour Anselme. »",
-  "debut": 51.198,
-  "fin": 51.738
+  "debut": 56.302,
+  "fin": 56.842
  },
  {
   "ligne": 18,
   "qui": "narr",
   "texte": "Minuit. Toutes les boîtes de l'atelier sont parties par les cheminées.",
-  "debut": 52.718,
-  "fin": 55.61
+  "debut": 57.822,
+  "fin": 60.714
  },
  {
   "ligne": 19,
   "qui": "narr",
   "texte": "Le matin de Noël, toute la ville avait retrouvé ses pouvoirs. Et personne ne savait qui les avait posés.",
-  "debut": 56.29,
-  "fin": 60.709
+  "debut": 61.394,
+  "fin": 65.812
  },
  {
   "ligne": 20,
   "qui": "narr",
   "texte": "Sous le sapin, il y avait une boîte de plus. Ruban or. Pour ma mère.",
-  "debut": 61.189,
-  "fin": 64.511
+  "debut": 66.292,
+  "fin": 69.615
  },
  {
   "ligne": 21,
   "qui": "mere",
   "texte": "Sam… c'est toi ?",
-  "debut": 64.591,
-  "fin": 65.734
+  "debut": 69.695,
+  "fin": 70.837
  },
  {
   "ligne": 22,
   "qui": "narr",
   "texte": "Personne ne sait qui pose les cadeaux. Moi, si.",
-  "debut": 66.214,
-  "fin": 68.397
+  "debut": 71.317,
+  "fin": 73.5
  }
 ]

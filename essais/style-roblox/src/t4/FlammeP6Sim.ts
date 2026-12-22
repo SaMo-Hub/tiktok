@@ -24,9 +24,13 @@ export const lacetVers = (de: V3, vers: V3) => Math.atan2(vers[0] - de[0], vers[
 export const hash = (i: number, j = 0) => {const s = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return s - Math.floor(s);};
 
 // ---------------------------------------------------------------- repères de temps
-export const T_FENETRE = 0.55;                                   // la dernière fenêtre proche est aspirée par la gueule
+export const T_FENETRE = 0.25;                                   // la dernière fenêtre proche est aspirée par la gueule
 export const T_ORBE0 = L(2), T_ORBE1 = L(2, 1);
 export const T_LANT = M(3, "lanternes"), T_TORCHE = M(3, "torches"), T_FEN = M(3, "fenêtres"), T_RUE = M(3, "Rue");
+/** v4 : la vague de fenêtres qui s'éteignent (plans 3d et 3e, exception tolérée comme la lanterne) : allumées à `T_FENW0`, chacune s'éteint à `teFen`, de la plus proche vers l'ombre ; flash violet-blanc froid de 0,2 s au moment où elle meurt. */
+export const T_FENW0 = M(3, "fenêtres") - 0.1;
+export const teFen = (x: number, z: number) => T_FENW0 + 0.14 + 1.2 * cl((-z - 30) / 105, 0, 1) + 0.12 * hash(x * 0.7, z * 0.4);
+export const flashFen = (t: number) => (x: number, z: number) => {const te = teFen(x, z); return lis(k01(t, te - 0.03, te + 0.02)) * (1 - lis(k01(t, te + 0.02, te + 0.2)));};
 export const T_EAT_FIN = L(3, 1) + 0.25;                         // la dernière rue est mangée
 export const T_RUB0 = M(4, "ombres") - 0.3;                               // les premiers rubans d'ombre
 export const T_MERE_OMB = M(5, "première");                      // l'ombre de la mère est tirée
@@ -116,9 +120,9 @@ export const FENETRE_P: V3 = [8, -10, -60];
 export const lumVille = (t: number) => (x: number, z: number): number => {
 	const f = cl((-z - 20) / 170, 0, 1);
 	let k: number;
-	if (z > -26) k = 1 - lis(k01(t, T_TORCHE - 0.05, T_TORCHE + 0.2));
+	if (z > -26) k = 1 - lis(k01(t, T_TORCHE + 0.12, T_TORCHE + 0.3));
 	else if (Math.hypot(x - FENETRE_P[0], z - FENETRE_P[2]) < 7) k = 1 - lis(k01(t, T_FENETRE, T_FENETRE + 0.3));
-	else if (f > 0.9 && hash(x * 0.3, z * 0.2) < 0.15) k = 1 - lis(k01(t, 1.6 + hash(x, z) * 1.2, 2.2 + hash(x, z) * 1.2));
+	else if (t >= T_FENW0 - 0.02 && t < 12.7) k = lis(k01(t, T_FENW0 - 0.02, T_FENW0 + 0.02)) * (1 - lis(k01(t, teFen(x, z), teFen(x, z) + 0.08)));   // v4 : seule la vague de fenêtres des plans 3d-3e
 	else k = 0;
 	const rise = cl((t - T_RISE0 - dRise(x, z) / 24) / 0.35, 0, 1);
 	const gone = 1 - cl((t - T_PRISE0 - 0.15 - 1.55 * (1 - f) * (0.4 + 0.6 * hash(x * 0.37, z * 0.21))) / 0.22, 0, 1);

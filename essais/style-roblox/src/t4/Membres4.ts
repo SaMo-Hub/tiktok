@@ -6,6 +6,7 @@
 // À pli nul, on rend la géométrie d'origine (rendu identique).
 import * as THREE from "three";
 import {RoundedBoxGeometry} from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
+import {passeCourante, recente} from "./Passe4";
 
 /** Rayon du coin extérieur du pli (unités du membre, profondeur 1). */
 export const R_EXT = 0.3;
@@ -39,6 +40,23 @@ const couper = (tris: Sommet[][], axe: number, c: number) => {
 	return out;
 };
 
+/** (22/12/2026, fuite mémoire) Sommets identiques (position, normale, UV exactement égales) fusionnés + index : la découpe
+ *  laisse ~6 copies de chaque sommet (151 536 sommets pour 25 666 distincts dans un bras). Mêmes triangles dans le même ordre,
+ *  donc même image ; chaque pli calcule 6 fois moins de sommets et un membre plié pèse ~1,2 Mo au lieu de ~5,5 Mo (+ sa coque).
+ *  `userData.parCoin` : la géométrie vient d'un maillage sans index ; ceux qui pondèrent par sommet (normales de la coque du
+ *  contour, `finBras`) parcourent l'index pour garder exactement le même résultat qu'avant. */
+const indexer = (pos: number[], nor: number[], uv: number[]) => {
+	const n = pos.length / 3, vu = new Map<string, number>(), idx = new Uint32Array(n), P: number[] = [], N: number[] = [], U: number[] = [];
+	for (let i = 0; i < n; i++) {
+		const k = `${pos[i * 3]},${pos[i * 3 + 1]},${pos[i * 3 + 2]},${nor[i * 3]},${nor[i * 3 + 1]},${nor[i * 3 + 2]},${uv[i * 2]},${uv[i * 2 + 1]}`;
+		let j = vu.get(k);
+		if (j === undefined) {j = P.length / 3; vu.set(k, j); P.push(pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]); N.push(nor[i * 3], nor[i * 3 + 1], nor[i * 3 + 2]); U.push(uv[i * 2], uv[i * 2 + 1]);}
+		idx[i] = j;
+	}
+	return {pos: new Float32Array(P), nor: new Float32Array(N), uv: new Float32Array(U), idx};
+};
+const avecIndex = (g: THREE.BufferGeometry, idx: Uint32Array) => {g.setIndex(new THREE.BufferAttribute(idx, 1)); g.userData.parCoin = true;};
+
 /** Bloc de membre 1 × 2 × 1 (celui de Perso4) recoupé autour du pli : tranches en hauteur et quelques coupes en profondeur. */
 const base = (() => {
 	const g = new RoundedBoxGeometry(1, 2, 1, 3, 0.065);
@@ -55,7 +73,8 @@ const base = (() => {
 		sortie.groupes.push({start: debut, count: sortie.pos.length / 3 - debut, materialIndex: gr.materialIndex ?? 0});
 	}
 	g.dispose();
-	return {pos: new Float32Array(sortie.pos), nor: new Float32Array(sortie.nor), uv: new Float32Array(sortie.uv), groupes: sortie.groupes};
+	// les arrondis Float32 d'avant la fusion sont gardés (mêmes valeurs que l'ancien Float32Array)
+	return {...indexer(Array.from(new Float32Array(sortie.pos)), Array.from(new Float32Array(sortie.nor)), Array.from(new Float32Array(sortie.uv))), groupes: sortie.groupes};
 })();
 
 // ---------------------------------------------------------------- pliage
@@ -130,11 +149,25 @@ export const pliBout = (flex: number, lat: number, jambe = false): Pli | null =>
 	? {y: Y_CHEVILLE, haut: false, w: ZONE_CHEVILLE, demi: [0.5, 0.5], rExt: R_POIGNET}
 	: {y: Y_POIGNET, haut: false, w: ZONE_POIGNET, demi: [0.5, 0.5], rExt: R_POIGNET}) : null;
 
-const cache = new Map<string, THREE.BufferGeometry>();
+// Cache des plis (22/12/2026) : vrai LRU (une lecture remet l'entrée au bout) et jamais de libération d'une géométrie lue pendant
+// la passe en cours ou la précédente (voir Passe4.ts). Avant : file simple (premier entré, premier libéré, même s'il venait d'être
+// lu) → une géométrie encore affichée était libérée, rechargée par three.js puis jamais plus libérée (Roi Démon, photo de classe :
+// ~70 membres perdus en 100 images). Au-delà de MAX, seules les entrées anciennes partent ; une passe qui en lit plus les garde.
+const cache = new Map<string, {g: THREE.BufferGeometry; p: number}>(), MAX = 160;
 const r1 = (x: number) => Number(x.toFixed(1));
+const lire = (cle: string) => {
+	const e = cache.get(cle);
+	if (!e) return undefined;
+	cache.delete(cle); e.p = passeCourante(); cache.set(cle, e);
+	return e.g;
+};
 const garder = (cle: string, g: THREE.BufferGeometry) => {
-	if (cache.size > 600) {const [k0, g0] = cache.entries().next().value!; g0.dispose(); cache.delete(k0);}
-	cache.set(cle, g); return g;
+	cache.set(cle, {g, p: passeCourante()});
+	for (const [k, e] of cache) {
+		if (cache.size <= MAX || recente(e.p)) break;
+		e.g.dispose(); cache.delete(k);
+	}
+	return g;
 };
 /** Géométrie du membre plié de `deg` degrés au coude/genou (vers +z si `signe` = 1, vers -z sinon), avec en option le pli du
  *  bout (`bout` = [flexion, latéral] en degrés : poignet du bras, cheville de la jambe si `zone` = ZONE_JAMBE).
@@ -143,7 +176,7 @@ export const membrePlie = (deg: number, signe: 1 | -1, zone = ZONE_BRAS, bout?: 
 	if (deg < 0) {deg = -deg; signe = -signe as 1 | -1;}
 	const bf = r1(bout?.[0] ?? 0), bl = r1(bout?.[1] ?? 0);
 	const cle = `${signe}:${zone}:${deg.toFixed(1)}:${bf}:${bl}`;
-	let g = cache.get(cle);
+	let g = lire(cle);
 	if (g) return g;
 	const th = THREE.MathUtils.degToRad(r1(deg));
 	const n = base.pos.length / 3, pos = new Float32Array(n * 3), nor = new Float32Array(n * 3);
@@ -163,6 +196,7 @@ export const membrePlie = (deg: number, signe: 1 | -1, zone = ZONE_BRAS, bout?: 
 	g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
 	g.setAttribute("normal", new THREE.BufferAttribute(nor, 3));
 	g.setAttribute("uv", new THREE.BufferAttribute(base.uv, 2));
+	avecIndex(g, base.idx);
 	for (const gr of base.groupes) g.addGroup(gr.start, gr.count, gr.materialIndex);
 	g.computeBoundingSphere();
 	return garder(cle, g);
@@ -196,12 +230,13 @@ const baseTorse = (() => {
 		sortie.groupes.push({start: debut, count: sortie.pos.length / 3 - debut, materialIndex: gr.materialIndex ?? 0});
 	}
 	g.dispose();
-	return {pos: new Float32Array(sortie.pos), nor: new Float32Array(sortie.nor), uv: new Float32Array(sortie.uv), groupes: sortie.groupes};
+	// les arrondis Float32 d'avant la fusion sont gardés (mêmes valeurs que l'ancien Float32Array)
+	return {...indexer(Array.from(new Float32Array(sortie.pos)), Array.from(new Float32Array(sortie.nor)), Array.from(new Float32Array(sortie.uv))), groupes: sortie.groupes};
 })();
 /** Torse (géométrie centrée, comme `RoundedBoxGeometry(2, 2, 1)`) plié à la taille. */
 export const torsePlie = (t: [number, number, number]): THREE.BufferGeometry => {
 	const cle = `torse:${t.map(r1).join(":")}`;
-	let g = cache.get(cle);
+	let g = lire(cle);
 	if (g) return g;
 	const pos = new Float32Array(baseTorse.pos), nor = new Float32Array(baseTorse.nor);
 	plierSommets(pos, nor, pliTaille(t, -1)!);
@@ -209,6 +244,7 @@ export const torsePlie = (t: [number, number, number]): THREE.BufferGeometry => 
 	g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
 	g.setAttribute("normal", new THREE.BufferAttribute(nor, 3));
 	g.setAttribute("uv", new THREE.BufferAttribute(baseTorse.uv, 2));
+	avecIndex(g, baseTorse.idx);
 	for (const gr of baseTorse.groupes) g.addGroup(gr.start, gr.count, gr.materialIndex);
 	g.computeBoundingSphere();
 	return garder(cle, g);
@@ -217,7 +253,7 @@ export const torsePlie = (t: [number, number, number]): THREE.BufferGeometry => 
  *  `nom` sert de clé de cache. Les pièces entièrement au-dessus de la zone suivent simplement `matricePli(pliTaille(t))`. */
 export const piecePliee = (nom: string, src: THREE.BufferGeometry, t: [number, number, number]): THREE.BufferGeometry => {
 	const cle = `${nom}:${t.map(r1).join(":")}`;
-	let g = cache.get(cle);
+	let g = lire(cle);
 	if (g) return g;
 	g = src.clone();
 	const P = g.getAttribute("position") as THREE.BufferAttribute, N = g.getAttribute("normal") as THREE.BufferAttribute | undefined;

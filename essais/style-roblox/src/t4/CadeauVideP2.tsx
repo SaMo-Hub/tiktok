@@ -17,9 +17,11 @@ import {GrandSapin} from "./LieuMontagne";
 import {Bonnet} from "./AccessoiresHiver";
 import {BonhommeSuie, DoigtsLongs} from "./AccessoiresCadeauVide";
 import {CV, ECL_CV} from "./LieuxCadeauVide";
-import {GASPARD, PIA, SAM_NU, anselmeSuie, bonhommeSuie, figurantHiver} from "./TroupeCadeauVide";
-import {BoiteRuban, Bocal, EtoilePia, Lettre, PORTE_BOITE, SuieTombe, TEXTE_LETTRE, posBoite} from "./ObjetsCadeauVide";
+import {GASPARD, PIA, SAM_NU, adoCeremonie, anselmeSuie, bonhommeSuie, figurantHiver} from "./TroupeCadeauVide";
+import {BoiteRuban, Bocal, EtoilePia, FilPouvoir, Lettre, PORTE_BOITE, SuieTombe, TEXTE_LETTRE, posBoite} from "./ObjetsCadeauVide";
 import {ANSELME_JEUNE, DONNEUR, LanterneMain, figurantEpoque} from "./TroupeCV2";
+import {Pousses} from "./ObjetsCV1";
+import {Sprites, Spr} from "./FXDeuxiemeVie";
 import {Plan as _P, choc, gros, k01, lis, mx, vif} from "./FlammeBlanche";
 import {CartonFin, DUREE_CARTON_FIN} from "./CartonFin";
 import mots from "../../episodes/a35-cadeau-vide-p2/mots.json";
@@ -55,12 +57,12 @@ const rad = THREE.MathUtils.degToRad;
 
 // ---------------------------------------------------------------- acteurs
 type Boite = {lumiere?: number; ruban?: "vert" | "bleu" | "or" | "blanc"; ouvert?: number; s?: number; fondGrave?: boolean; fondLumiere?: number; rx?: number};
-type PjP = {nom: string; tn: Tenue4; t: number; p: V3; lacet?: number; expr?: Ex; a?: Angles4; qui?: string; regard?: [number, number]; humeur?: Vif["humeur"]; vif?: number; parties?: readonly Partie[]; ampl?: number;
+type PjP = {nom: string; tn: Tenue4; t: number; p: V3; lacet?: number; expr?: Ex; a?: Angles4; qui?: string; regard?: [number, number]; humeur?: Vif["humeur"]; parle?: number; vif?: number; parties?: readonly Partie[]; ampl?: number;
 	boite?: Boite; tient?: (b: {p: V3; ry: number}) => React.ReactNode; tientS?: number; fx?: (pv: Perso4Props, main: (cote: 1 | -1) => V3) => React.ReactNode};
 const handOf = (pv: Perso4Props, cote: 1 | -1): V3 => {const m = new THREE.Vector3().setFromMatrixPosition(repereMain4(pv, cote)); return [m.x, m.y, m.z];};
 const specProps = (s: PjP): Perso4Props & Vif => {
-	const {tn, qui, t, p, lacet = 0, ampl = 0.35, humeur = "calme", vif: v = 0.9, parties = VIF.debout, boite: _b, tient: _ti, tientS: _ts, fx: _f, ...r} = s;
-	return {...tn, ...r, t, pos: p, lacet, ampl, parle: qui ? en(qui, t) : 0, humeur, vif: v, parties} as Perso4Props & Vif;
+	const {tn, qui, parle: parleF, t, p, lacet = 0, ampl = 0.35, humeur = "calme", vif: v = 0.9, parties = VIF.debout, boite: _b, tient: _ti, tientS: _ts, fx: _f, ...r} = s;
+	return {...tn, ...r, t, pos: p, lacet, ampl, parle: parleF ?? (qui ? en(qui, t) : 0), humeur, vif: v, parties} as Perso4Props & Vif;
 };
 const Pj: React.FC<PjP> = (s) => {
 	const pv = propsVif(specProps(s));
@@ -77,18 +79,36 @@ const BR: Angles4 = {brasD: [8, 8, 20, 0, 0], brasG: [8, 8, 20, 0, 0]};
 const FIG = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => figurantHiver(700 + i * 13, {genre: i % 3 === 2 ? "fille" : "garcon"}));
 const FIGE = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => figurantEpoque(1600 + i * 17, {genre: i % 3 === 2 ? "fille" : "garcon"}));
 /** Figurants placés à la main : `l` = [x, z, lacet] ; `mode` = rire | pointe | choc | calme | leve ; `fig` = distribution (hiver ou époque). */
-const Groupe: React.FC<{t: number; l: [number, number, number][]; mode?: "rire" | "pointe" | "choc" | "calme" | "leve"; expr?: Ex; g?: number; t0?: number; fig?: Tenue4[]}> = ({t, l, mode = "calme", expr, g = 0, t0 = 0, fig = FIG}) => (
+const Groupe: React.FC<{t: number; l: [number, number, number][]; mode?: "rire" | "pointe" | "pointeTous" | "choc" | "calme" | "leve" | "murmure"; expr?: Ex; g?: number; t0?: number; fig?: Tenue4[]; regard?: [number, number]; yaw?: number}> = ({t, l, mode = "calme", expr, g = 0, t0 = 0, fig = FIG, regard, yaw = 0}) => (
 	<>{l.map(([x, z, lac], i) => {
 		const f = fig[(i + g) % fig.length];
 		const a = mode === "rire" ? ajouter(rireVif(t, i * 1.9 + g), sautille(t, i, 0.6), ["jambeD", "jambeG", "racine"])
 			: mode === "pointe" ? (i % 2 ? ajouter(rireVif(t, i * 1.9 + g), sautille(t, i, 0.5), ["jambeD", "jambeG", "racine"]) : pointerRire(Math.max(0, t - t0 - 0.12 * i), i + g))
 			: mode === "choc" ? ajouter(recul(t - t0 - 0.05 * i, i), sautille(t, i, 0.3), ["jambeD", "jambeG"])
+			: mode === "pointeTous" ? ajouter(pointerRire(Math.max(0, t - t0 - 0.1 * i), i + g), {cou: [0, yaw, 0]}, ["cou"])
+			: mode === "murmure" ? ajouter({...BR, cou: [-2, (i % 2 ? 1 : -1) * (20 + 6 * S3(t * 1.7 + i)), (i % 2 ? 1 : -1) * 7], taille: [2, 0, (i % 2 ? -1 : 1) * 4], brasD: [8, 8, 20, 0, 0]}, sautille(t, i, 0.3), ["jambeD", "jambeG"])
 			: mode === "leve" ? ajouter({...BR, cou: [-26, 0, 0]}, sautille(t, i + g, 0.2), ["jambeD", "jambeG"])
 			: ajouter(BR, sautille(t, i + g, 0.3), ["jambeD", "jambeG"]);
-		const e: Ex = expr ?? (mode === "rire" || mode === "pointe" ? "rire" : mode === "choc" ? "surpris" : mode === "leve" ? "peur" : "neutre");
-		return <Pj key={i} nom={"Fg" + i + "_" + g} tn={f} t={t + i * 0.7} p={[x, 0, z]} lacet={lac} expr={e} a={a} humeur={mode === "calme" ? "calme" : "nerveux"} vif={0.9} />;
+		const e: Ex = expr ?? (mode === "rire" || mode === "pointe" || mode === "pointeTous" ? "rire" : mode === "choc" ? "surpris" : mode === "murmure" ? (i % 2 ? "choque" : "surpris") : mode === "leve" ? "peur" : "neutre");
+		return <Pj key={i} nom={"Fg" + i + "_" + g} tn={f} t={t + i * 0.7} p={[x, 0, z]} lacet={lac} expr={e} regard={regard} parle={undefined} a={a} humeur={mode === "calme" ? "calme" : "nerveux"} vif={0.9} />;
 	})}</>
 );
+
+/** Fil de pouvoir bleu épais (copie du fil or de la partie 3) : cœur blanc, halo bleu, particules qui filent de A vers B ; `k` = tête, `fin` = queue, `w` = largeur. */
+const FilBleu: React.FC<{A: V3; B: V3; k: number; fin?: number; t: number; w?: number}> = ({A, B, k, fin = 0, t, w = 1.3}) => {
+	if (k <= 0.01) return null;
+	const N = 34, core: Spr[] = [], halo: Spr[] = [], part: Spr[] = [];
+	const pt = (u: number, o = 0): V3 => [mx(A[0], B[0], u), mx(A[1], B[1], u) + o + 0.1 * S3(u * 12 - t * 9) * Math.sin(Math.PI * u), mx(A[2], B[2], u)];
+	for (let i = 0; i <= N; i++) {
+		const u = fin + (k - fin) * (i / N); if (k <= fin) break;
+		const e = 1 - 0.25 * (i / N), p = pt(u);
+		core.push({p, w: w * 0.62 * e, h: w * 0.62 * e, c: [2.8, 3.2, 3.6], a: 1});
+		halo.push({p, w: w * 1.9 * e, h: w * 1.9 * e, c: [0.35, 0.9, 2.6], a: 0.6});
+	}
+	for (let i = 0; i < 26; i++) {const u = fin + (k - fin) * (((i / 26) + t * 1.4) % 1); part.push({p: pt(u, 0.18 * S3(i * 3.1 + t * 7)), w: 0.13, h: 0.13, c: [0.8, 2.0, 3.4], a: 1});}
+	return <><Sprites forme="doux" melange="additif" items={halo} t={t} emissif={1.5} /><Sprites forme="doux" melange="additif" items={core} t={t} emissif={2.2} /><Sprites forme="braise" items={part} t={t} emissif={2.4} />
+		<pointLight position={[(A[0] + B[0]) / 2, (A[1] + B[1]) / 2 + 0.3, (A[2] + B[2]) / 2 + 1.5]} color="#5aa8ff" intensity={26 * Math.min(1, k)} distance={9} decay={2} /></>;
+};
 
 // ---------------------------------------------------------------- lumières et temps clés
 type Ecl = Partial<Eclairage4Props>;
@@ -97,6 +117,13 @@ const EC = (extra: Ecl = {}): Ecl => ({...ECL_CV.placeProche, forcePerso: 1.8, c
 const ER = (extra: Ecl = {}): Ecl => ({...ECL_CV.rue, forcePerso: 1.8, contre: {c: "#a8c0ff", i: 4.4, az: 150, el: 30}, ...extra} as Ecl);
 const EA = (extra: Ecl = {}): Ecl => ({...ECL_CV.atelier, forcePerso: 1.7, ...extra} as Ecl);
 const SAM_P: V3 = [0.2, 0, 11.8], SUIE_P: V3 = [0, 0, 11];
+const T_POUV = M(0, "pouvoir");
+/** Bras bas : la boîte tenue au ventre, visage dégagé et couvercle qui bascule loin du menton. */
+const BRAS_BAS = {brasD: [18, -14, 40, 10, 8, 0] as [number, number, number, number, number, number], brasG: [18, -14, 40, 10, 8, 0] as [number, number, number, number, number, number]};
+/** Lieu de la cérémonie (intro v5) : la place en fête, sans suie. */
+const lpC = (foule: number, extra: Record<string, unknown> = {}) => (_t: number): Record<string, unknown> => ({heure: 21, suie: 0, foule, ...extra});
+/** Passant adulte (intro v5, plan 0g) : sa peau pâlit à mesure qu'on lui prend son pouvoir (`pale` 0…1). */
+const PASSANT = (pale: number): Tenue4 => {const b = figurantHiver(2310, {genre: "garcon", bonnet: true}); return {...b, taille: 1.12, peau: pale > 0.01 ? "#" + [0xf4, 0xd2, 0xc0].map((v, i) => Math.round(v + (([0xd8, 0xdc, 0xe8][i]) - v) * pale).toString(16).padStart(2, "0")).join("") : b.peau} as Tenue4;};
 const SAM_FACE: V3 = [-3.0, 0, 14.5], PIA_FACE: V3 = [-4.6, 0, 17.8];
 // temps clés
 const T_SEPIA0 = M(1, "j'ai") - 0.06, T_SEPIA1 = M(4, "pris") - 0.04, T_PRIS = M(4, "pris");
@@ -157,9 +184,9 @@ const Trace: React.FC<{x: number; z0: number; z1: number}> = ({x, z0, z1}) => (
 const PetitSapin: React.FC<{t: number}> = ({t}) => (
 	<group>
 		<GrandSapin p={[0, 0, 0]} h={11} t={t} />
-		{[[-2.2, 3.2, 1.4], [2.0, 4.6, -1.6], [-1.2, 6.4, -2.0], [1.4, 7.8, 1.2]].map(([x, y, z], i) => (
+		{[[-3.6, 3.2, 1.4], [3.4, 4.6, -1.6], [-2.8, 6.4, -2.0], [2.6, 7.8, 1.2]].map(([x, y, z], i) => (
 			<group key={i} position={[x, y, z]}>
-				<mesh><boxGeometry args={[0.34, 0.5, 0.34]} /><meshBasicMaterial color={[1.1, 0.75, 0.32]} toneMapped={false} /></mesh>
+				<mesh><boxGeometry args={[0.34, 0.5, 0.34]} /><meshBasicMaterial color={[0.7, 0.46, 0.2]} toneMapped={false} /></mesh>
 			</group>))}
 		{[[3.4, 0.4, 9.0], [-4.0, 0.4, 8.4], [1.0, 0.35, 9.8]].map(([x, y, z], i) => <mesh key={i} position={[x, y, z]} rotation={[0, i, 0]} castShadow><boxGeometry args={[0.8, 0.7, 0.8]} /><meshStandardMaterial color={["#5a4630", "#3a4a3c", "#6a4a3a"][i]} roughness={0.9} /></mesh>)}
 	</group>
@@ -233,225 +260,245 @@ const LETTRE_BAS = {brasD: [38, -16, 24, 12, 10, 0] as [number, number, number, 
 const samLettre = (t: number, o: Partial<PjP> = {}): PjP => ({nom: "Sa", tn: SAM_NU, t, p: SAM_BANC, lacet: 180, expr: "triste", a: poser(LETTRE_BAS), humeur: "tendu", vif: 0.4, parties: VIF.haut, tientS: 0.8, ...o});
 const A_LETTRE: V3 = [0.7, 2.79, 1.5];
 const PLANS_RAW: PlanCV[] = [
-	// ======================================== accroche : les deux rubans (ligne 0)
-	{n: "0a", t: 0, vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 32, flou: 0}, sujet: null, ecl: EC({forcePerso: 1.4}), lp: lpP(0), st: 1450,
-		suivi: (t) => {const c = camPoignet(SUIE_RUBAN(t), 8.2 - 0.6 * k01(t, 0, 2.0), 0.2), w = new THREE.Vector3(...c.vers); return {de: c.de, vers: [w.x, w.y - 0.95, w.z], fov: 32, flou: 0};},
-		jeu: ({t}) => {const c = camPoignet(SUIE_RUBAN(t), 8.2, 0.2), w = new THREE.Vector3(...c.vers), dir = new THREE.Vector3(...c.de).sub(w).normalize(), side = new THREE.Vector3(dir.z, 0, -dir.x);
-			const bp: V3 = [w.x + dir.x * 0.5, w.y - 1.75, w.z + dir.z * 0.5], ry = (Math.atan2(dir.x, dir.z) * 180) / Math.PI;
+	// ======================================== v5 : intro claire (ligne 0) : règle, cérémonie, pouvoir, vide, ruban blanc, foule, l'Homme, le vol
+	{n: "0a", t: 0, vue: gros([0.2, 3.9, 11.8], -10, 14.5, {flou: 2, pas: 1.6, fov: 34, dy: -0.5, tourne: -8}), sujet: [0.2, 4.4, 11.8], rayon: 3.4, ecl: EC({forcePerso: 1.7}), lp: lpC(60), st: 1330, kf: (k) => k,
+		jeu: ({t, d}) => <>
+			<pointLight position={[1.1, 4.0, 15.0]} color="#cfe0ff" intensity={8} distance={6} decay={2} />
+			<Pj nom="Sa" tn={SAM_NU} t={t} p={SAM_P} lacet={-6} expr="malheureux" regard={[mx(0.7, -0.7, lis(k01(d, 0.3, 1.2))), -0.15]} a={poser({brasD: [20 + 5 * S3(d * 9), -14, 42, 10, 8, 0], brasG: [20 + 5 * S3(d * 9), -14, 42, 10, 8, 0], cou: [mx(-8, -2, lis(k01(d, 0, 1))), mx(10, -12, lis(k01(d, 0.2, 1.2))), 0]})} boite={PBL(0, {s: 1.0, lumiere: 1})} humeur="triste" vif={0.6} parties={VIF.haut} />
+			{([["vert", -2.3, 10.6, 22], ["or", 2.5, 10.4, -22], ["bleu", -0.6, 8.4, 8]] as ["vert" | "bleu" | "or", number, number, number][]).map(([r, x, z, lc], i) =>
+				<Pj key={r} nom={"Ad" + i} tn={adoCeremonie(i, r)} t={t + i} p={[x, 0, z]} lacet={lc} expr="sourire" regard={[i === 1 ? -0.4 : 0.4, 0]} a={poser(BRAS_BAS)} boite={{ruban: r, ouvert: 0, s: 0.8, lumiere: 4}} humeur="joyeux" vif={0.8} parties={VIF.haut} />)}</>},
+	{n: "0b", t: M(0, "un") - 0.05, vue: gros([0, 3.1, 11.6], 15, 13.6, {flou: 4, pas: 1.4, fov: 40, dy: 1.3, tourne: -7}), sujet: [0, 4.6, 11.6], rayon: 2.8, ecl: EC({forcePerso: 1.6}), lp: lpC(30), st: 1450,
+		jeu: ({t}) => {const ou = k01(t, M(0, "donne") - 0.2, M(0, "donne") + 0.2);
+			return <><Pousses p={[0, 0, 11.6]} age={t - T_POUV} n={46} h={2.6} r={3.2} />
+			<pointLight position={[1.2, 3.0, 14.0]} color="#bcd8ff" intensity={9} distance={6} decay={2} />
+			<Pj nom="Ad0" tn={adoCeremonie(0, "vert")} t={t} p={[0, 0, 11.6]} lacet={0} expr={t < T_POUV - 0.35 ? "neutre" : t < T_POUV + 0.3 ? "surpris" : "joie"} a={poser(BRAS_BAS)}
+				boite={{ruban: "vert", ouvert: ou, s: 0.8, rx: 14 * ou, fondLumiere: 0.25 * lis(k01(t, T_POUV - 0.3, T_POUV + 0.3))}} humeur="attentif" vif={0.7} parties={VIF.haut} /></>;}},
+	{n: "0c", t: M(0, "Le") - 0.05, vue: {de: [1.3, 7.6, 16.2], vers: [0.2, 0.5, 13.5], a: [0.6, 6.0, 15.0], aVers: [0.2, 0.4, 13.5], fov: 32, flou: 3}, sujet: [0.2, 0.6, 13.5], rayon: 2, ecl: EC({forcePerso: 1.2}), lp: lpC(20), st: 1340,
+		jeu: ({t, d}) => <><BoiteRuban charniere="arriere" p={[0.2, 0.2, 13.5]} s={1.0} ouvert={1} ruban="blanc" t={t} lumiere={8} /></>},
+	{n: "0d", t: M(0, "Ruban") - 0.05, vue: {de: [0.8, 3.8, 21.0], vers: [0, 1.0, 9.4], a: [0.4, 3.2, 18.8], aVers: [0, 1.0, 9.4], fov: 48, flou: 2}, sujet: [0, 1.2, 9.4], rayon: 3.6, ecl: EC({forcePerso: 1.2}), lp: lpC(20), st: 1340,
+		jeu: ({t}) => <>
+			{([["vert", -3.4, 9.0], ["bleu", -1.7, 10.0], ["or", 1.7, 10.0], ["vert", 3.4, 9.0], ["bleu", -5.1, 8.4], ["or", 5.1, 8.4]] as ["vert" | "bleu" | "or", number, number][]).map(([r, x, z], i) =>
+				<BoiteRuban key={i} p={[x, 0, z]} s={1.2} ry={(i % 3 - 1) * 16} ruban={r} t={t} lumiere={8} />)}
+			<BoiteRuban p={[0, 0, 10.4]} s={1.3} ry={-6} ruban="blanc" t={t} lumiere={5} />
+			<pointLight position={[0.6, 3.6, 13.6]} color="#cfe0ff" intensity={9} distance={6} decay={2} /></>},
+	{n: "0e", t: M(0, "Personne") - 0.05, vue: {de: [2.6, 5.0, 10.4], vers: [-0.3, 4.7, 21.5], a: [2.1, 5.0, 11.4], aVers: [-0.3, 4.7, 21.5], fov: 50, flou: 3}, sujet: [-0.1, 4.9, 21.0], rayon: 3.4, ecl: EC({forcePerso: 1.7}), lp: lpC(30), st: 1450,
+		jeu: ({t}) => <>
+			<Groupe t={t} l={[[-2.3, 21.8, 184], [-0.8, 20.6, 176], [0.7, 21.2, 182], [2.2, 21.9, 174]]} mode="murmure" g={3} regard={[0.8, -0.1]} /></>},
+	{n: "0f", t: M(0, "sauf") - 0.06, vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 40, flou: 1}, sujet: null, ecl: EC({forcePerso: 1.4}), lp: lpP(30), st: 1450,
+		suivi: (t) => {const c = camPoignet(SUIE_RUBAN(t), 7.2 - 0.5 * k01(t, M(0, "sauf"), M(0, "pouvoirs")), 0.3), w = new THREE.Vector3(...c.vers); return {de: c.de, vers: [w.x, w.y + 1.2, w.z], fov: 40, flou: 1};},
+		jeu: ({t}) => {const c = camPoignet(SUIE_RUBAN(t), 7.2, 0.3), w = new THREE.Vector3(...c.vers), dir = new THREE.Vector3(...c.de).sub(w).normalize();
 			return <><Pj {...SUIE_RUBAN(t)} />
-				<BoiteRuban p={bp} ry={ry} rx={8} s={0.8} ouvert={0} ruban="blanc" t={t} lumiere={10} />
-				<pointLight position={[w.x + side.x * 1.8 + dir.x * 1.2, w.y - 0.4, w.z + side.z * 1.8 + dir.z * 1.2]} color="#ff9a40" intensity={30} distance={8} decay={2} />
-				<pointLight position={[w.x + dir.x * 3, w.y + 1.0, w.z + dir.z * 3]} color="#ffe6c8" intensity={14} distance={9} decay={2} /></>;}},
-	{n: "0c", t: M(0, "Sauf") - 0.06, vue: gros([0.2, 3.7, 12.2], 0, 6.8, {flou: 3, pas: 0.8, fov: 30, dy: 0.3, tourne: 8}), sujet: [0.2, 4.0, 11.8], rayon: 2.6, ecl: EC({forcePerso: 1.8}), lp: lpP(30), st: 1450,
-		jeu: ({t}) => <><pointLight position={[1.6, 3.4, 15]} color="#ff9a40" intensity={14} distance={8} decay={2} /><Pj nom="Sa" tn={SAM_NU} t={t} p={SAM_P} lacet={0} expr="triste" a={poser(PORTE_BOITE)} boite={PBL(0, {s: 1.0, lumiere: 8})} humeur="triste" vif={0.4} parties={VIF.haut} /></>},
-	{n: "0d", t: M(0, "et") - 0.05, vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 38, flou: 1}, sujet: null, ecl: EC({forcePerso: 1.4}), lp: lpP(30), st: 1450,
-		suivi: (t) => {const c = camPoignet(SUIE_RUBAN(t), 9.5 - 1.0 * k01(t, M(0, "et"), M(0, "pouvoirs")), -0.45), w = new THREE.Vector3(...c.vers); return {de: [c.de[0], 1.0, c.de[2]], vers: [w.x, w.y + 1.6, w.z], fov: 38, flou: 1};},
-		jeu: ({t}) => {const c = camPoignet(SUIE_RUBAN(t), 9.5, 0.2), w = new THREE.Vector3(...c.vers), dir = new THREE.Vector3(...c.de).sub(w).normalize();
-			return <><Pj {...SUIE_RUBAN(t)} /><pointLight position={[w.x + dir.x * 2.2, w.y + 0.2, w.z + dir.z * 2.2]} color="#ffe0b8" intensity={22} distance={8} decay={2} /><pointLight position={[w.x - dir.z * 2, w.y + 1.6, w.x * 0 + w.z + dir.x * 2]} color="#a8c0ff" intensity={20} distance={10} decay={2} /></>;}},
-	{n: "0b", t: M(0, "volait") - 0.05, vue: {de: [8.4, 5.4, 29], vers: [-1.4, 5.6, 14.0], a: [7.2, 5.4, 27.0], aVers: [-1.4, 5.8, 14.0], fov: 46, flou: 1}, sujet: [-2, 5.4, 14.5], rayon: 4.2, ecl: EC({forcePerso: 1.6}), lp: lpP(60), st: 1450,
-		jeu: ({t}) => <><Suie t={t} lacet={-48} a={poser(BR)} />
-			<Pj {...samFace(t, 150)} fx={(pv, main) => {const h = main(1); return <BoiteRuban p={[h[0], h[1] - 0.45, h[2]]} s={0.7} ry={pv.lacet} ruban="blanc" ouvert={0} t={t} />;}} />
-			<Pj nom="Pi" tn={PIA} t={t} p={PIA_FACE} lacet={160} expr="peur" a={poser({...BR, taille: [-6, 0, 0]})} humeur="nerveux" vif={0.7} />
-			<EtoilePia p={[PIA_FACE[0] - 1.6, PIA_FACE[1] + 3.1, PIA_FACE[2] + 0.8]} t={t} force={1} s={0.34} lumiere={3} /><CercleSuie t={t} /></>},
+				<pointLight position={[w.x + dir.x * 1.6, w.y - 0.3, w.z + dir.z * 1.6]} color="#ffffff" intensity={2.5} distance={4} decay={2} />
+				<pointLight position={[w.x - dir.z * 2, w.y + 2.4, w.z + dir.x * 2]} color="#a8c0ff" intensity={14} distance={10} decay={2} /></>;}},
+	{n: "0g", t: M(0, "volait") - 0.05, vue: {de: [7.6, 5.8, 28.0], vers: [0.9, 5.0, 12.0], a: [6.6, 5.7, 25.5], aVers: [0.9, 5.0, 12.0], fov: 52, flou: 1}, sujet: [1.8, 5.2, 11.8], rayon: 5.2, ecl: EC({forcePerso: 1.6}), lp: lpP(10), st: 1450,
+		jeu: ({t, d}) => {const k = lis(k01(d, 0.05, 0.5)), aspi = lis(k01(d, 0.12, 0.8)), aff = lis(k01(d, 0.3, 1.3));
+			const o: OSuie = {p: [3.4, 0, 11.2], lacet: -26, a: poser(SUIE_BRAS_TENDU(mx(20, 18, k), mx(14, 54, k), mx(0, 14, k))), crochu: mx(40, 0, k), yeux: 1};
+			const sp = suieSpec(t, o), PP: V3 = [-1.2, 0, 12.4], hm = mainDe(sp, -1);
+			const pass: PjP = {nom: "Pa", tn: PASSANT(aff), t, p: PP, lacet: 14, expr: aff < 0.4 ? "surpris" : "malheureux", a: poser({...BR, ...tombeGenoux(0.15 + 0.45 * aff), brasD: [4, 14, 20], brasG: [4, 14, 20], cou: [10 * aff, 0, 0]}), humeur: "nerveux", vif: 0.6, parties: VIF.haut};
+			return <><Pj {...sp} />
+				<pointLight position={[3.3 - 1.6, 8.0, 14.6]} color="#bcd0ff" intensity={30} distance={9} decay={2} />
+				<Pj {...pass} />
+				<pointLight position={[PP[0] + 0.5, 4.2, PP[2] + 1.6]} color="#4aa0ff" intensity={14 * (1 - 0.6 * aff)} distance={7} decay={2} />
+				<FilBleu A={[PP[0] + 0.1, 3.9 - 1.0 * aff, PP[2] + 0.9]} B={[hm[0], hm[1] + 0.05, hm[2] + 0.2]} k={aspi} fin={lis(k01(d, 0.85, 1.6)) * 0.6} t={t} w={1.3} />
+				<pointLight position={[hm[0] + 0.8, hm[1] + 0.8, hm[2] + 1.8]} color="#4a9aff" intensity={40 * lis(k01(d, 0.4, 0.8))} distance={7} decay={2} /></>;}},
 
 	// ======================================== le souvenir d'Anselme (lignes 1-4) : sépia
-	{n: "1a", t: L(1) - 0.04, vue: gros([0, 7.0, 11], 0, 11.2, {flou: 5, pas: 1.4, fov: 32, dy: -0.4, tourne: 6}), sujet: [0, 7.0, 11], rayon: 3.6, ecl: EC({forcePerso: 1.6, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(40), st: 1400,
+	{n: "1a", t: L(1) - 0.04, vue: gros([0, 7.8, 11], 0, 11.2, {flou: 5, pas: 1.4, fov: 32, dy: -0.9, tourne: 6}), sujet: [0, 7.0, 11], rayon: 3.6, ecl: EC({forcePerso: 1.6, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(40), st: 1300,
 		jeu: ({t, d}) => <Suie t={t} lacet={0} a={poser({...BR, cou: [mx(26, 14, lis(k01(d, 0, 1.4))), 0, 0]})} yeux={1} />},
-	{n: "1b", t: M(1, "j'ai") - 0.05, vue: gros([0, 4.3, 11.6], 0, 10.4, {flou: 4, pas: 1.4, fov: 32, dy: -0.4, tourne: 6}), sujet: [0, 4.6, 11.6], rayon: 3, ecl: EC({forcePerso: 2.0}), lp: lpS(), st: 1400,
+	{n: "1b", t: M(1, "j'ai") - 0.05, vue: gros([0, 4.3, 11.6], 0, 10.4, {flou: 4, pas: 1.4, fov: 32, dy: -0.4, tourne: 6}), sujet: [0, 4.6, 11.6], rayon: 3, ecl: EC({forcePerso: 2.0}), lp: lpS(), st: 1370,
 		jeu: ({t, d}) => <><PetitSapin t={t} />
-			<Pj nom="Aj" tn={AJ} t={t} p={[0, 0, 11.6]} lacet={0} expr={d < 0.7 ? "sourire" : "choque"} a={poser(PORTE_BOITE)} boite={PBL(lis(k01(d, 0.15, 0.6)), {rx: 12 * lis(k01(d, 0.2, 0.7))})} humeur="attentif" vif={0.5} parties={VIF.haut} /></>},
-	{n: "1c", t: M(1, "Sous") - 0.05, vue: {de: [4, 9.0, 30], vers: [0, 4.6, 8], a: [2.6, 8.4, 26], aVers: [0, 4.6, 8], fov: 40, flou: 0}, sujet: [0, 4.4, 11.6], rayon: 3.6, ecl: EC({forcePerso: 1.7}), lp: lpS(), st: 1450,
+			<Pj nom="Aj" tn={AJ} t={t} p={[0, 0, 11.6]} lacet={0} expr={d < 0.7 ? "sourire" : "choque"} a={poser(BRAS_BAS)} boite={PBL(lis(k01(d, 0.15, 0.6)), {rx: 12 * lis(k01(d, 0.2, 0.7))})} humeur="attentif" vif={0.5} parties={VIF.haut} /></>},
+	{n: "1c", t: M(1, "Sous") - 0.05, vue: {de: [3.2, 7.4, 22.0], vers: [0, 4.4, 8], a: [2.2, 7.0, 19.0], aVers: [0, 4.4, 8], fov: 40, flou: 0}, sujet: [0, 4.4, 11.6], rayon: 3.6, ecl: EC({forcePerso: 1.7}), lp: lpS(), st: 1350,
+		jeu: ({t}) => <><group position={[0, -2.6, -5]}><PetitSapin t={t} /></group>
+			<Pj nom="Aj" tn={AJ} t={t} p={[0, 0, 11.6]} lacet={0} expr="choque" a={poser(BRAS_BAS)} boite={PBL(1, {rx: 12})} humeur="tendu" vif={0.5} parties={VIF.haut} />
+			<Groupe t={t} fig={FIGE} l={[[-4.6, 15.4, 50], [-2.4, 18.0, 25]]} mode="calme" g={1} /></>},
+	{n: "2a", t: M(2, "Ils") - 0.06, vue: {de: [-5.6, 4.9, 25.0], vers: [1.4, 4.9, 11.9], a: [-4.6, 4.9, 22.6], aVers: [1.4, 4.9, 11.9], fov: 40, flou: 2}, sujet: [1.4, 5.0, 11.9], rayon: 3.6, ecl: EC({forcePerso: 1.9}), lp: lpS(), st: 1450,
 		jeu: ({t}) => <><PetitSapin t={t} />
-			<Pj nom="Aj" tn={AJ} t={t} p={[0, 0, 11.6]} lacet={0} expr="choque" a={poser(PORTE_BOITE)} boite={PBL(1, {rx: 12})} humeur="tendu" vif={0.5} parties={VIF.haut} />
-			<Groupe t={t} fig={FIGE} l={[[-6.4, 15, 60], [-3.4, 17.6, 30], [3.4, 17.4, -30], [6.6, 14.8, -60], [-9, 12.4, 80], [9, 12.2, -80]]} mode="calme" g={1} /></>},
-	{n: "2a", t: L(2) - 0.04, vue: {de: [2.4, 7.0, 37], vers: [0, 3.8, 12], a: [1.8, 6.4, 34], aVers: [0, 3.8, 12], fov: 44, flou: 1}, sujet: [0, 4.4, 11.6], rayon: 3.8, ecl: EC({forcePerso: 1.8}), lp: lpS(), st: 1450,
+			<Groupe t={t} fig={FIGE} l={[[0.0, 11.9, 296], [1.4, 12.6, 292], [2.8, 11.7, 298]]} mode="pointeTous" t0={M(2, "Ils")} g={5} yaw={25} /> </>},
+	{n: "2b", t: M(2, "eux") - 0.1, vue: gros([0, 4.5, 11.6], 0, 10.2, {flou: 5, pas: 0.9, fov: 32, dy: -0.2, tourne: -4}), sujet: [0, 4.7, 11.6], rayon: 2.8, ecl: EC({forcePerso: 2.0}), lp: lpS(), st: 1380,
 		jeu: ({t, d}) => <><PetitSapin t={t} />
-			<Pj nom="Aj" tn={AJ} t={t} p={[0, 0, 11.6]} lacet={0} expr="choque" a={poser(PORTE_BOITE)} boite={PBL(1, {rx: 12})} humeur="tendu" vif={0.4} parties={VIF.haut} />
-			<Groupe t={t} fig={FIGE} l={[[-3.4, 15.4, 80], [-4.4, 18.4, 80], [-3.0, 21.6, 70], [3.6, 15.2, -80], [4.6, 18.2, -80], [3.2, 21.2, -70], [-5.6, 13.2, 80], [5.6, 13.0, -80]]} mode="pointe" t0={L(2)} g={2} /></>},
-	{n: "2b", t: M(2, "eux") - 0.1, vue: gros([0, 4.5, 11.6], 0, 10.2, {flou: 5, pas: 0.9, fov: 32, dy: -0.2, tourne: -4}), sujet: [0, 4.7, 11.6], rayon: 2.8, ecl: EC({forcePerso: 2.0}), lp: lpS(), st: 1420,
-		jeu: ({t, d}) => <><PetitSapin t={t} />
-			<Pj nom="Aj" tn={AJ} t={t} p={[0, 0, 11.6]} lacet={0} expr={d < 0.5 ? "triste" : "malheureux"} a={poser({...PORTE_BOITE, cou: [8 * lis(k01(d, 0.2, 0.9)), 0, 0]})} boite={PBL(1, {rx: 16})} humeur="triste" vif={0.3} parties={VIF.haut} /></>},
+			<Pj nom="Aj" tn={AJ} t={t} p={[0, 0, 11.6]} lacet={0} expr={d < 0.5 ? "triste" : "malheureux"} a={poser({...BRAS_BAS, cou: [8 * lis(k01(d, 0.2, 0.9)), 0, 0]})} boite={PBL(1, {rx: 16})} humeur="triste" vif={0.3} parties={VIF.haut} /></>},
 	// 3a : la rue la nuit, il marche une lanterne à la main
-	{n: "3a", t: L(3) - 0.04, lieu: "cvRue", vue: {de: [0.4, 3.8, -24], vers: [0, 3.6, -34], fov: 40, flou: 1}, sujet: null, ecl: ER({forcePerso: 2.0}), lp: lpR({heure: 21, suie: 0, guirlandes: false}), st: 1400,
+	{n: "3a", t: L(3) - 0.04, lieu: "cvRue", vue: {de: [0.4, 3.8, -24], vers: [0, 3.6, -34], fov: 40, flou: 1}, sujet: null, ecl: ER({forcePerso: 2.0}), lp: lpR({heure: 21, suie: 0, guirlandes: false}), st: 1300,
 		suivi: (t) => {const z = mx(-27, -37, lis(k01(t, L(3), M(3, "pose")))); return {de: [0.9, 3.9, z + 10.5], vers: [0, 4.2, z], fov: 40, flou: 1};},
 		sujetF: (t) => tete([0, 0, mx(-27, -37, lis(k01(t, L(3), M(3, "pose"))))]),
 		jeu: ({t}) => {const z = mx(-27, -37, lis(k01(t, L(3), M(3, "pose"))));
 			return <Pj nom="Aj" tn={{...AJ, extraMainD: <LanterneMain t={t} lumiere={26} />}} t={t} p={[0, 0, z]} lacet={180} expr="determine" a={{...poser(marcheLasse(t)), brasD: [38, 8, 70, 0, 0], cou: [6, 0, 0]}} humeur="tendu" vif={0.7} parties={VIF.marche} />;}},
-	{n: "3b", t: M(3, "pose") - 0.05, lieu: "cvRue", vue: {de: [0.4, 3.0, -36], vers: [0, 12, -96], a: [0.2, 3.4, -39], aVers: [0, 16.0, -96], fov: 52, flou: 0}, sujet: [0, 4.6, -52], rayon: 4, ecl: ER({forcePerso: 2.0}), lp: lpR({heure: 23, suie: 0, guirlandes: false}), st: 1450,
+	{n: "3b", t: M(3, "pose") - 0.05, lieu: "cvRue", vue: {de: [0.4, 3.0, -36], vers: [0, 12, -96], a: [0.2, 3.4, -39], aVers: [0, 16.0, -96], fov: 52, flou: 0}, sujet: [0, 4.6, -52], rayon: 4, ecl: ER({forcePerso: 2.0}), lp: lpR({heure: 23, suie: 0, guirlandes: false}), st: 1350,
 		jeu: ({t, d}) => <Pj nom="Aj" tn={{...AJ, extraMainD: <LanterneMain t={t} lumiere={26} />}} t={t} p={[0, 0, -48]} lacet={180} expr="surpris" a={poser({brasD: [34, 8, 70, 0, 0], brasG: [8, 8, 20], cou: [-30 * lis(k01(d, 0.1, 0.7)), 0, 0]})} humeur="tendu" vif={0.5} parties={VIF.haut} />},
-	{n: "3c", t: M(3, "Je") - 0.06, lieu: "cvAtelier", vue: {de: [2.8, 5.8, 8.6], vers: [0, 3.0, 1.6], a: [2.2, 5.6, 8.2], aVers: [0, 3.2, 1.6], fov: 66, flou: 1}, sujet: [0, 4.2, 3.3], rayon: 3.4, ecl: EA({forcePerso: 1.9}), lp: lpA({porteOuverte: 0.12}), st: 1450,
+	{n: "3c", t: M(3, "Je") - 0.06, lieu: "cvAtelier", vue: {de: [2.8, 5.8, 8.6], vers: [0, 3.0, 1.6], a: [2.2, 5.6, 8.2], aVers: [0, 3.2, 1.6], fov: 66, flou: 1}, sujet: [0, 4.2, 3.3], rayon: 3.4, ecl: EA({forcePerso: 1.9}), lp: lpA({porteOuverte: 0.12}), st: 1350,
 		jeu: ({t, d}) => <><pointLight position={[0, 7.5, -6.5]} color="#ffd890" intensity={90} distance={22} decay={2} /><Pj nom="Do" tn={DONNEUR} t={t} p={DONNEUR_P} lacet={180} expr="neutre" a={poser({brasG: [44 + 4 * S3(d * 2), 6, 24, 0, 0], brasD: [30, 10, 40, 0, 0], taille: [14, 0, 0], cou: [10, 0, 0]})} humeur="las" vif={0.4} parties={VIF.souffle} /></>},
-	{n: "3d", t: M(3, "sous") - 0.05, lieu: "cvAtelier", vue: {de: [-3.4, 4.8, 8.4], vers: [0.8, 6.0, -7], a: [-2.8, 4.8, 7.4], aVers: [0.6, 6.6, -8], fov: 48, flou: 0}, sujet: null, ecl: EA({forcePerso: 1.7}), lp: lpA({porteOuverte: 0.12}), st: 1450,
+	{n: "3d", t: M(3, "sous") - 0.05, lieu: "cvAtelier", vue: {de: [-3.4, 4.8, 8.4], vers: [0.8, 6.0, -7], a: [-2.8, 4.8, 7.4], aVers: [0.6, 6.6, -8], fov: 48, flou: 0}, sujet: null, ecl: EA({forcePerso: 1.7}), lp: lpA({porteOuverte: 0.12}), st: 1350,
 		jeu: ({t, d}) => <><pointLight position={[0, 7.5, -6.5]} color="#ffd890" intensity={120} distance={22} decay={2} /><Pj nom="Do" tn={DONNEUR} t={t} p={DONNEUR_P} lacet={180} expr="neutre" a={poser({brasG: [44, 6, 24, 0, 0], brasD: [30, 10, 40, 0, 0], taille: [14, 0, 0], cou: [10 + 4 * lis(k01(d, 0, 1)), 0, 0]})} humeur="las" vif={0.3} parties={VIF.souffle} /></>},
 	// 4a : par-dessus l'épaule du Donneur, sa main sur la boîte d'Anselme
-	{n: "4a", t: L(4) - 0.04, lieu: "cvAtelier", vue: {de: [-3.8, 6.6, 8.6], vers: [0.7, 3.9, -0.2], a: [-3.2, 6.2, 7.8], aVers: [0.7, 3.9, -0.2], fov: 58, flou: 2}, sujet: [0.6, 4.7, -0.7], rayon: 3.4, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1400,
+	{n: "4a", t: L(4) - 0.04, lieu: "cvAtelier", vue: {de: [-3.8, 6.6, 8.6], vers: [0.7, 3.9, -0.2], a: [-3.2, 6.2, 7.8], aVers: [0.7, 3.9, -0.2], fov: 58, flou: 2}, sujet: [0.6, 4.7, -0.7], rayon: 3.4, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1300,
 		jeu: ({t, d}) => <><Pj nom="Do" tn={DONNEUR} t={t} p={DONNEUR_P} lacet={180} a={poser({brasG: [48 + 3 * S3(d * 3), 4, 18, 0, 0], brasD: [20, 12, 30, 0, 0], taille: [10, 0, 0], cou: [6, 0, 0]})} humeur="calme" vif={0.3} parties={VIF.souffle} />
 			<BoiteRuban p={[0.55, 2.79, 1.7]} charniere="arriere" ry={20} s={0.8} ouvert={1} ruban="blanc" t={t} />
 			<Pj nom="Aj" tn={AJ} t={t} p={[0.6, 0, -0.8]} lacet={0} expr={d < 0.9 ? "surpris" : "colere"} a={poser({...BR, taille: [-4, 0, 0]})} humeur="tendu" vif={0.5} parties={VIF.haut} /></>},
-	{n: "4b", t: M(4, "Je") - 0.08, lieu: "cvAtelier", vue: {de: [-2.4, 5.4, 7.4], vers: [0.6, 4.7, -1.8], a: [-2.0, 5.2, 6.8], aVers: [0.6, 4.7, -1.8], fov: 32, flou: 3}, sujet: [0.6, 4.7, -1.8], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1450,
+	{n: "4b", t: M(4, "Je") - 0.08, lieu: "cvAtelier", vue: {de: [-2.4, 5.4, 7.4], vers: [0.6, 4.7, -1.8], a: [-2.0, 5.2, 6.8], aVers: [0.6, 4.7, -1.8], fov: 32, flou: 3}, sujet: [0.6, 4.7, -1.8], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1350,
 		jeu: ({t, d}) => <><Pj nom="Aj" tn={AJ} t={t} p={[0.6, 0, -1.8]} lacet={0} expr={d < 0.9 ? "colere" : "determine"} a={poser({...BR, cou: [0, 16 * S3(d * 9) * Math.exp(-d * 1.2), 0]})} humeur="tendu" vif={0.6} parties={VIF.haut} />
 			<BoiteRuban p={[0.55, 2.79, 0.1]} charniere="arriere" ry={20} s={0.8} ouvert={1} ruban="blanc" t={t} />
 			<Pj nom="Do" tn={DONNEUR} t={t} p={[0.4, 0, 3.6]} lacet={180} a={poser({brasG: [48, 4, 18, 0, 0], brasD: [20, 12, 30, 0, 0], taille: [10, 0, 0]})} humeur="calme" vif={0.2} parties={VIF.souffle} /></>},
-	{n: "4c", t: M(4, "cru") + 0.2, lieu: "cvAtelier", vue: {de: [-0.2, 4.8, 6.4], vers: [-6.2, 3.6, -0.4], a: [-0.8, 4.6, 6.0], aVers: [-6.2, 3.6, -0.4], fov: 52, flou: 0}, sujet: [-5.4, 4.2, -0.4], rayon: 4, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1450,
+	{n: "4c", t: M(4, "cru") + 0.2, lieu: "cvAtelier", vue: {de: [-0.2, 4.8, 6.4], vers: [-6.2, 3.6, -0.4], a: [-0.8, 4.6, 6.0], aVers: [-6.2, 3.6, -0.4], fov: 52, flou: 0}, sujet: [-5.4, 4.2, -0.4], rayon: 4, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1350,
 		jeu: ({t, d}) => {const u = k01(d, 0.05, 0.6), grabbed = u >= 0.62, bx = -6.9;
 			return <><Pj nom="Aj" tn={AJ} t={t} p={[-5.2, 0, -0.4]} lacet={-90} expr="determine" a={grabbed ? poser(PORTE_BOITE) : poser({brasD: [96 + 12 * u, 8, 14, 0, 0], brasG: [30, 10, 30], taille: [-6, 0, 0], cou: [-14, 0, 0]})} humeur="tendu" vif={0.5} parties={VIF.haut}
 				tient={grabbed ? (b) => <BoiteRuban p={b.p} ry={b.ry} s={0.8} ruban="or" ouvert={0} t={t} lumiere={4} /> : undefined} />
 				{!grabbed && <BoiteRuban p={[bx, 3.55, -0.4]} ry={90} s={0.8} ruban="or" ouvert={0} t={t} lumiere={4} />}
 				{grabbed && <SuieTombe p={[-5.5, 3, -0.4]} t={t} k={lis(k01(d, 0.45, 0.75))} r={1.6} h={2.2} n={420} taille={0.2} />}</>;}},
-	{n: "4d", t: M(4, "Alors") - 0.06, lieu: "cvAtelier", vue: {de: [3.2, 3.6, 8.2], vers: [-2.0, 3.4, 2.0], a: [3.0, 3.6, 7.6], aVers: [-2.4, 3.4, 2.0], fov: 46, flou: 0}, sujet: [-2.4, 4.0, 3], rayon: 4, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1450,
+	{n: "4d", t: M(4, "Alors") - 0.06, lieu: "cvAtelier", vue: {de: [3.2, 3.6, 8.2], vers: [-2.0, 3.4, 2.0], a: [3.0, 3.6, 7.6], aVers: [-2.4, 3.4, 2.0], fov: 46, flou: 0}, sujet: [-2.4, 4.0, 3], rayon: 4, ecl: EA({forcePerso: 2.0}), lp: lpA(), st: 1350,
 		jeu: ({t, d}) => {const x = mx(-5.3, -1.6, lis(k01(d, 0, 0.45))), z = mx(-0.3, 3.2, lis(k01(d, 0, 0.45)));
 			return <><Pj nom="Aj" tn={AJ} t={t} p={[x, 0, z]} lacet={43} expr="determine" a={combiner(pose("courir", t, {vitesse: 1.15}), poser(PORTE_BOITE), ["brasD", "brasG"])} humeur="tendu" vif={0.5} parties={VIF.tete}
 				tient={(b) => <><BoiteRuban p={b.p} ry={b.ry} s={0.8} ruban="or" ouvert={0} t={t} lumiere={0} /><SuieTombe p={b.p} t={t} k={1} r={1.0} h={1.6} n={380} taille={0.2} /></>} /></>;}},
 
 	// ======================================== le manteau et l'offre (lignes 5-8) : retour en couleur sur « pris »
-	{n: "4e", t: T_SEPIA1, vue: gros([0, 7.2, 11], 0, 7.4, {flou: 3, pas: 1.4, fov: 28, dy: 0.0, tourne: 0}), sujet: [0, 7.2, 11], rayon: 3.2, ecl: EC({forcePerso: 1.6, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(30), chocs: [T_PRIS], st: 1450,
+	{n: "4e", t: T_SEPIA1, vue: gros([0, 7.2, 11], 0, 7.4, {flou: 3, pas: 1.4, fov: 28, dy: 0.0, tourne: 0}), sujet: [0, 7.2, 11], rayon: 3.2, ecl: EC({forcePerso: 1.6, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(30), chocs: [T_PRIS], st: 1350,
 		jeu: ({t, d}) => <Suie t={t} lacet={0} a={poser({...BR, cou: [10, 0, 0]})} yeux={mx(0.2, 1.9, lis(k01(d, 0, 0.25)))} />},
-	{n: "5a", t: L(5) - 0.04, vue: {de: [3.4, 1.0, 21], vers: [0, 5.2, 11], a: [2.6, 1.6, 19.4], aVers: [0, 5.6, 11], fov: 48, flou: 0}, sujet: [0, 5.6, 11], rayon: 5, ecl: EC({forcePerso: 1.9}), lp: lpP(40), st: 1450,
+	{n: "5a", t: L(5) - 0.04, vue: {de: [3.4, 1.0, 21], vers: [0, 5.2, 11], a: [2.6, 1.6, 19.4], aVers: [0, 5.6, 11], fov: 48, flou: 0}, sujet: [0, 5.6, 11], rayon: 5, ecl: EC({forcePerso: 1.9}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => {const op = lis(k01(d, 0.35, 1.2));
 			return <Suie t={t} lacet={0} ouvert={op} a={poser({brasD: [18 + 54 * op, 20 + 52 * op, 20], brasG: [18 + 54 * op, 20 + 52 * op, 20], taille: [-3, 0, 0]})} />;}},
-	{n: "5b", t: M(5, "Dedans") - 0.05, vue: gros([0, 4.9, 11], 0, 9.2, {flou: 3, pas: 0.9, fov: 36, dy: 0.0, tourne: 0}), sujet: [0, 5.0, 11], rayon: 4.4, ecl: EC({forcePerso: 1.4}), lp: lpP(40), st: 1450,
+	{n: "5b", t: M(5, "Dedans") - 0.05, vue: gros([0, 4.9, 11], 0, 9.2, {flou: 3, pas: 0.9, fov: 36, dy: 0.0, tourne: 0}), sujet: [0, 5.0, 11], rayon: 4.4, ecl: EC({forcePerso: 1.4}), lp: lpP(40), st: 1350,
 		jeu: ({t}) => <Suie t={t} lacet={0} ouvert={1} a={poser({brasD: [72, 72, 20], brasG: [72, 72, 20], taille: [-3, 0, 0]})} yeux={1} />},
-	{n: "5c", t: M(5, "centaines") - 0.05, vue: gros([-3.0, 4.7, 14.5], 40, 9.6, {flou: 5, pas: 0.9, fov: 32, dy: -0.2, tourne: -6}), sujet: [-3.0, 4.8, 14.5], rayon: 2.8, ecl: EC({forcePerso: 1.3}), lp: lpP(40), st: 1450,
+	{n: "5c", t: M(5, "centaines") - 0.05, vue: gros([-3.0, 4.7, 14.5], 40, 9.6, {flou: 5, pas: 0.9, fov: 32, dy: -0.2, tourne: -6}), sujet: [-3.0, 4.8, 14.5], rayon: 2.8, ecl: EC({forcePerso: 1.3}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <><pointLight position={[-0.6, 4.4, 17.4]} color="#58e08a" intensity={5} distance={9} decay={2} /><pointLight position={[-5.6, 5.4, 17.6]} color="#6fb8ff" intensity={7} distance={9} decay={2} /><pointLight position={[-3, 6.6, 18.0]} color="#ffd93b" intensity={9} distance={9} decay={2} />
 			<Pj nom="Sa" tn={SAM_NU} t={t} p={SAM_FACE} lacet={40} expr="surpris" regard={[0.5, 0.2]} a={poser({...PORTE_BOITE, cou: [-4, 0, 0]})} boite={PBL(0, {s: 0.7})} humeur="tendu" vif={0.5} parties={VIF.haut} /></>},
-	{n: "5d", t: M(5, "Et") - 0.05, vue: gros([0, 4.9, 11], 0, 9.2, {flou: 3, pas: 0.9, fov: 36, dy: 0.0, tourne: 0}), sujet: [0, 5.0, 11], rayon: 4.4, ecl: EC({forcePerso: 1.4}), lp: lpP(40), st: 1450,
+	{n: "5d", t: M(5, "Et") - 0.05, vue: gros([0, 4.9, 11], 0, 9.2, {flou: 3, pas: 0.9, fov: 36, dy: 0.0, tourne: 0}), sujet: [0, 5.0, 11], rayon: 4.4, ecl: EC({forcePerso: 1.4}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <Suie t={t} lacet={0} ouvert={1} eteintes={lis(k01(d, 0.1, 1.2))} a={poser({brasD: [72, 72, 20], brasG: [72, 72, 20], taille: [-3, 0, 0]})} yeux={1 - 0.5 * lis(k01(d, 0.2, 1.2))} />},
-	{n: "6a", t: L(6) - 0.04, vue: gros([0, 7.5, 11], 30, 9.6, {flou: 4, pas: 1.4, fov: 32, dy: -1.3, tourne: -10}), sujet: [0, 6.8, 11], rayon: 3.4, ecl: EC({forcePerso: 1.7, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(40), st: 1450,
+	{n: "6a", t: L(6) - 0.04, vue: gros([0, 7.5, 11], 30, 9.6, {flou: 4, pas: 1.4, fov: 32, dy: -1.3, tourne: -10}), sujet: [0, 6.8, 11], rayon: 3.4, ecl: EC({forcePerso: 1.7, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <Suie t={t} lacet={30} a={poser({...BR, cou: [mx(8, 20, lis(k01(d, 0.5, 1.6))), 0, 0]})} yeux={mx(0.9, 0.6, lis(k01(d, 0.5, 2.0)))} />},
-	{n: "7a", t: L(7) - 0.04, vue: {de: [9.4, 6.4, 22.6], vers: [-2.0, 5.2, 13.2], a: [8.4, 6.2, 21.4], aVers: [-2.0, 5.2, 13.2], fov: 50, flou: 1}, sujet: [-1.2, 5.2, 12.8], rayon: 5, ecl: EC({forcePerso: 1.6}), lp: lpP(40), st: 1450,
+	{n: "7a", t: L(7) - 0.04, vue: {de: [9.4, 6.4, 22.6], vers: [-2.0, 5.2, 13.2], a: [8.4, 6.2, 21.4], aVers: [-2.0, 5.2, 13.2], fov: 50, flou: 1}, sujet: [-1.2, 5.2, 12.8], rayon: 5, ecl: EC({forcePerso: 1.6}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => {const k = lis(k01(d, 0.1, 0.8));
 			const o: OSuie = {lacet: -41, a: poser(SUIE_BRAS_TENDU(mx(30, 98, k), 14, mx(0, 25, k))), crochu: mx(40, 6, k), yeux: 1};
 			return <><Suie t={t} {...o} /><LumMain spec={suieSpec(t, o)} d={[1.4, 1.0, 1.6]} i={22} />
 				<Pj {...samFace(t, 150)} expr="surpris" fx={(pv, main) => {const h = main(1); return <BoiteRuban p={[h[0], h[1] - 0.45, h[2]]} s={0.7} ry={pv.lacet} ruban="blanc" ouvert={0} t={t} />;}} /></>;}},
-	{n: "7b", t: M(7, "Ce") - 0.06, vue: {de: [-14.0, 9.8, 18.5], vers: [16, 4.0, 4], a: [-13.0, 9.8, 18.0], aVers: [16, 4.0, 4], fov: 54, flou: 0}, sujet: null, ecl: EW, lp: lpP(100), st: 1450,
+	{n: "7b", t: M(7, "Ce") - 0.06, vue: {de: [-14.0, 9.8, 18.5], vers: [16, 4.0, 4], a: [-13.0, 9.8, 18.0], aVers: [16, 4.0, 4], fov: 54, flou: 0}, sujet: null, ecl: EW, lp: lpP(100), st: 1350,
 		jeu: ({t, d}) => {const k = lis(k01(d, 0.1, 1.0));
 			return <><Suie t={t} lacet={90} a={poser({brasD: [30 + 40 * k, 30 + 30 * k, 20], brasG: [30 + 40 * k, 30 + 30 * k, 20], taille: [-2, 0, 0]})} yeux={1} /><CercleSuie t={t} /></>;}},
-	{n: "8a", t: L(8) - 0.03, vue: gros([-3.0, 4.6, 14.5], 40, 9.8, {flou: 5, pas: 0.7, fov: 32, dy: -0.2, tourne: -4}), sujet: [-3.0, 4.7, 14.5], rayon: 2.8, ecl: EC({forcePerso: 1.9}), lp: lpP(40), st: 1450,
+	{n: "8a", t: L(8) - 0.03, vue: gros([-3.0, 4.6, 14.5], 40, 9.8, {flou: 5, pas: 0.7, fov: 32, dy: -0.2, tourne: -4}), sujet: [-3.0, 4.7, 14.5], rayon: 2.8, ecl: EC({forcePerso: 1.9}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <Pj nom="Sa" tn={SAM_NU} t={t} p={SAM_FACE} lacet={40} expr={d < 0.5 ? "triste" : "malheureux"} regard={[0.7, mx(-0.5, 0.2, lis(k01(d, 0.3, 0.9)))]} a={poser({...PORTE_BOITE, cou: [6, -10, 0]})} boite={PBL(0, {s: 0.7})} humeur="tendu" vif={0.5} parties={VIF.haut} />},
-	{n: "8b", t: T_ECHO0, vue: {de: [-2.4, 5.8, 21], vers: [3.0, 4.6, 11.6], a: [-1.6, 5.6, 19.6], aVers: [3.0, 4.6, 11.6], fov: 44, flou: 1}, sujet: [3.2, 4.8, 11.8], rayon: 4.4, ecl: EC({forcePerso: 1.7}), lp: lpP(80), st: 1450,
+	{n: "8b", t: T_ECHO0, vue: {de: [-2.4, 5.8, 21], vers: [3.0, 4.6, 11.6], a: [-1.6, 5.6, 19.6], aVers: [3.0, 4.6, 11.6], fov: 44, flou: 1}, sujet: [3.2, 4.8, 11.8], rayon: 4.4, ecl: EC({forcePerso: 1.7}), lp: lpP(80), st: 1350,
 		jeu: ({t, d}) => <><Pj nom="Ga" tn={GASPARD} t={t} p={[3.4, 0, 11.6]} lacet={-62} expr="moqueur" a={poser({brasD: [84 + 3 * S3(d * 6), 4, 6, 0, 0], brasG: [8, 8, 20], taille: [3, 0, 6], cou: [0, 4, 0]})} humeur="fier" vif={0.5} parties={VIF.haut} />
 			<Groupe t={t} l={[[-5.0, 15, 90], [-5.6, 18, 90], [-4.6, 21, 90], [8.0, 14.6, -90], [8.8, 17.6, -90], [7.8, 21, -90]]} mode="rire" g={1} />
 			<Pj nom="Sa" tn={SAM_NU} t={t} p={[-0.8, 0, 11.8]} lacet={0} expr="triste" a={poser({...PORTE_BOITE})} boite={PBL(1, {rx: 14})} humeur="triste" vif={0.4} parties={VIF.haut} /></>},
-	{n: "8c", t: T_ECHO1, vue: gros([-3.0, 4.7, 14.5], 40, 9.0, {flou: 5, pas: 0.5, fov: 30, dy: -0.2, tourne: 0}), sujet: [-3.0, 4.8, 14.5], rayon: 2.6, ecl: EC({forcePerso: 2.0}), lp: lpP(40), st: 1450,
+	{n: "8c", t: T_ECHO1, vue: gros([-3.0, 4.7, 14.5], 40, 9.0, {flou: 5, pas: 0.5, fov: 30, dy: -0.2, tourne: 0}), sujet: [-3.0, 4.8, 14.5], rayon: 2.6, ecl: EC({forcePerso: 2.0}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <Pj nom="Sa" tn={SAM_NU} t={t} p={SAM_FACE} lacet={40} expr="colere" regard={[0.7, 0]} a={poser({...PORTE_BOITE, cou: [8, -8, 0]})} boite={PBL(0, {s: 0.7})} humeur="tendu" vif={0.3} parties={VIF.souffle} />},
 
 	// ======================================== le bocal et minuit (lignes 9-11)
-	{n: "9a", t: L(9) - 0.04, vue: gros([-4.6, 4.5, 17.8], 135, 10.0, {flou: 5, pas: 1.2, fov: 32, dy: -0.2, tourne: -6}), sujet: [-4.6, 4.6, 17.8], rayon: 2.8, ecl: EC({forcePerso: 1.9}), lp: lpP(40), st: 1450,
+	{n: "9a", t: L(9) - 0.04, vue: gros([-4.6, 4.5, 17.8], 135, 10.0, {flou: 5, pas: 1.2, fov: 32, dy: -0.2, tourne: -6}), sujet: [-4.6, 4.6, 17.8], rayon: 2.8, ecl: EC({forcePerso: 1.9}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <><Pj nom="Pi" tn={PIA} t={t} p={PIA_FACE} lacet={135} expr="horreur" a={poser({brasD: [60 + 5 * S3(d * 20), 40, 90, 0, 0], brasG: [30, 24, 40], taille: [-8, 0, 0], cou: [-10, 0, 0]})} humeur="nerveux" vif={0.6} parties={VIF.souffle} />
 			<BonhommeSuie {...bonhommeSuie(4)} p={[-6.0, 0, 16.6]} ry={rad(95)} t={t} bras={1} penche={10} />
 			<EtoilePia p={[PIA_FACE[0] + 2.0, 6.2 + 0.2 * S3(t * 6), PIA_FACE[2] - 1.4]} t={t} force={1.6} s={0.34} lumiere={3} /></>},
-	{n: "9b", t: M(9, "Un") - 0.06, vue: gros([-6.6, 3.2, 16.4], 60, 9.0, {flou: 4, pas: 1.4, fov: 32, dy: 0.2, tourne: -8}), sujet: [-6.6, 3.2, 16.4], rayon: 2.6, ecl: EC({forcePerso: 1.2}), lp: lpP(40), st: 1450,
+	{n: "9b", t: M(9, "Un") - 0.06, vue: gros([-6.6, 3.2, 16.4], 60, 9.0, {flou: 4, pas: 1.4, fov: 32, dy: 0.2, tourne: -8}), sujet: [-6.6, 3.2, 16.4], rayon: 2.6, ecl: EC({forcePerso: 1.2}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => {const k = lis(k01(d, 0.2, 0.9));
 			return <><BonhommeSuie {...bonhommeSuie(4)} p={[-7.6, 0, 16.2]} ry={rad(70)} t={t} bras={0.6} penche={8} />
 				<Bocal p={[-6.4, 1.6, 16.9]} s={1.5} t={t} etoile={k > 0.99} />
 				{k <= 0.99 && <EtoilePia p={[mx(-4.0, -6.4, k), mx(4.2, 2.2, k), mx(17.4, 16.9, k)]} t={t} force={1.6} s={mx(0.34, 0.2, k)} lumiere={3} />}</>;}},
-	{n: "9c", t: M(9, "avait") - 0.05, vue: {de: [-4.2, 3.0, 23.6], vers: [-6.4, 2.3, 16.9], a: [-4.8, 2.9, 22.4], aVers: [-6.4, 2.3, 16.9], fov: 28, flou: 3}, sujet: [-6.4, 2.4, 16.9], rayon: 2.2, ecl: EC({forcePerso: 1.1}), lp: lpP(40), st: 1450,
+	{n: "9c", t: M(9, "avait") - 0.05, vue: {de: [-4.2, 3.0, 23.6], vers: [-6.4, 2.3, 16.9], a: [-4.8, 2.9, 22.4], aVers: [-6.4, 2.3, 16.9], fov: 28, flou: 3}, sujet: [-6.4, 2.4, 16.9], rayon: 2.2, ecl: EC({forcePerso: 1.1}), lp: lpP(40), st: 1350,
 		jeu: ({t}) => <><BonhommeSuie {...bonhommeSuie(4)} p={[-7.6, 0, 16.2]} ry={rad(70)} t={t} bras={0.6} penche={8} /><Bocal p={[-6.4, 1.6, 16.9]} s={1.5} t={t} etoile />
 			<pointLight position={[-6.4, 2.8, 18.4]} color="#ffd060" intensity={8} distance={7} decay={2} /></>},
-	{n: "10a", t: L(10) - 0.04, vue: gros([0, 7.0, 11], 0, 11.0, {flou: 5, pas: 1.4, fov: 32, dy: -0.4, tourne: 6}), sujet: [0, 7.0, 11], rayon: 3.6, ecl: EC({forcePerso: 1.7, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(40), st: 1450,
+	{n: "10a", t: L(10) - 0.04, vue: gros([0, 7.0, 11], 0, 11.0, {flou: 5, pas: 1.4, fov: 32, dy: -0.4, tourne: 6}), sujet: [0, 7.0, 11], rayon: 3.6, ecl: EC({forcePerso: 1.7, contre: {c: "#a8c0ff", i: 5.5, az: 150, el: 30}}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <Suie t={t} lacet={0} a={poser({...BR, cou: [12, 0, 0]})} yeux={mx(0.7, 1.6, lis(k01(d, 0, 1.0)))} />},
-	{n: "10b", t: M(10, "tout") - 0.05, vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 34, flou: 2}, sujet: null, ecl: EC({forcePerso: 1.7}), lp: lpP(40), st: 1450,
+	{n: "10b", t: M(10, "tout") - 0.05, vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 34, flou: 2}, sujet: null, ecl: EC({forcePerso: 1.7}), lp: lpP(40), st: 1350,
 		suivi: (t) => {const k = lis(k01(t, M(10, "tout") + 0.15, M(10, "tout") + 1.3)), h = mainDe(suieSpec(t, {lacet: -20, a: poser({brasD: [mx(40, 82, k), 10, 80, 0, 0], brasG: [8, 8, 20], taille: [4, 0, 0]}), vif: 0}), -1);
 			return {de: [h[0] + 2.6, h[1] + 0.8, h[2] + 6.6], vers: [h[0], h[1] + 0.2, h[2]], fov: 34, flou: 2};},
 		jeu: ({t, d}) => {const k = lis(k01(d, 0.2, 1.25)), o: OSuie = {lacet: -20, a: poser({brasD: [mx(40, 82, k), 10, 80, 0, 0], brasG: [8, 8, 20], taille: [4, 0, 0]}), crochu: mx(30, 90, k), yeux: 1.4};
 			return <><Pj {...suieSpec(t, o)} fx={(pv, main) => {const h = main(-1); return <Bocal p={[h[0], h[1] - 0.2, h[2] + 0.2]} s={1.4} t={t} />;}} /><LumMain spec={suieSpec(t, o)} d={[1.6, 1.2, 2.4]} i={26} /></>;}},
-	{n: "10c", t: M(10, "Pour") - 0.05, vue: gros([0, 7.0, 11], 0, 9.4, {flou: 5, pas: 1.0, fov: 30, dy: -0.4, tourne: 0}), sujet: [0, 7.0, 11], rayon: 3.4, ecl: EC({forcePerso: 1.7, contre: {c: "#a8c0ff", i: 6, az: 150, el: 30}}), lp: lpP(40), st: 1450,
+	{n: "10c", t: M(10, "Pour") - 0.05, vue: gros([0, 7.0, 11], 0, 9.4, {flou: 5, pas: 1.0, fov: 30, dy: -0.4, tourne: 0}), sujet: [0, 7.0, 11], rayon: 3.4, ecl: EC({forcePerso: 1.7, contre: {c: "#a8c0ff", i: 6, az: 150, el: 30}}), lp: lpP(40), st: 1350,
 		jeu: ({t, d}) => <Suie t={t} lacet={0} a={poser({...BR, cou: [mx(14, 4, lis(k01(d, 0, 1))), 0, 0]})} yeux={mx(1.4, 2.2, lis(k01(d, 0, 0.9)))} />},
-	{n: "11a", t: L(11) - 0.04, vue: {de: [34, 9, 10], vers: [13, 22, -34], a: [32, 10, 6], aVers: [13, 23, -34], fov: 44, flou: 0}, sujet: null, ecl: EW, lp: lpP(0), chocs: [M(11, "onze") + 0.3, M(11, "onze") + 0.9], st: 1400,
+	{n: "11a", t: L(11) - 0.04, vue: {de: [34, 9, 10], vers: [13, 22, -34], a: [32, 10, 6], aVers: [13, 23, -34], fov: 44, flou: 0}, sujet: null, ecl: EW, lp: lpP(0), chocs: [M(11, "onze") + 0.3, M(11, "onze") + 0.9], st: 1300,
 		jeu: () => null},
-	{n: "11b", t: M(11, "onze") - 0.06, vue: {de: [19, 21.5, -20], vers: [13, 23, -34.75], a: [16.4, 22.8, -26], aVers: [13, 23, -34.75], fov: 26, flou: 0}, sujet: null, ecl: EW, lp: lpP(0), chocs: [M(11, "onze") + 0.3, M(11, "onze") + 0.9], st: 1400,
+	{n: "11b", t: M(11, "onze") - 0.06, vue: {de: [19, 21.5, -20], vers: [13, 23, -34.75], a: [16.4, 22.8, -26], aVers: [13, 23, -34.75], fov: 26, flou: 0}, sujet: null, ecl: EW, lp: lpP(0), chocs: [M(11, "onze") + 0.3, M(11, "onze") + 0.9], st: 1300,
 		jeu: () => null},
 
 	// ======================================== la poursuite (lignes 12-15)
-	{n: "12a", t: L(12) - 0.04, vue: {de: [2.6, 5.4, 24.5], vers: [-3.4, 3.6, 16], a: [1.8, 5.2, 23.0], aVers: [-3.6, 3.6, 16], fov: 42, flou: 0}, sujet: [-3.2, 3.8, 16], rayon: 4.4, ecl: EC({forcePerso: 1.6}), lp: lpP(40), chocs: [T_GRAB], st: 1450,
+	{n: "12a", t: L(12) - 0.04, vue: {de: [2.6, 5.4, 24.5], vers: [-3.4, 3.6, 16], a: [1.8, 5.2, 23.0], aVers: [-3.6, 3.6, 16], fov: 42, flou: 0}, sujet: [-3.2, 3.8, 16], rayon: 4.4, ecl: EC({forcePerso: 1.6}), lp: lpP(40), chocs: [T_GRAB], st: 1350,
 		jeu: ({t}) => {const u = t - L(12), run = lis(k01(u, 0.06, 0.46)), g = t >= T_GRAB, sx = mx(-0.6, -3.7, run), sz = mx(14.6, 16.6, run);
 			const aA: Angles4 = {brasD: [mx(40, 100, k01(u, 0, 0.4)), 8, 10, 0, 0], brasG: [mx(40, 100, k01(u, 0, 0.4)), 8, 10, 0, 0], taille: [8, 0, 0], racine: [0, 10, 0], jambeD: [-30 * S3(u * 22), 20, 0, 4], jambeG: [30 * S3(u * 22), 20, 0, 4]};
 			return <><Pj nom="Sa" tn={SAM_NU} t={t} p={[sx, 0, sz]} lacet={-52} expr={g ? "determine" : "colere"} a={g ? poser(PORTE_BOITE) : poser(aA)} humeur="tendu" vif={0.5} parties={VIF.tete} tient={g ? bocalTient(t, 1.2) : undefined} />
 				<BonhommeSuie {...bonhommeSuie(4)} p={[-5.4, 0, 17.4]} ry={rad(70) - (g ? 0.5 : 0)} t={t} bras={g ? 0.1 : 1} penche={g ? 22 : 8} />
 				{!g && <Bocal p={[-4.6, 3.0, 17.0]} s={1.4} t={t} />}
 				{g && <SuieTombe p={[-4.4, 3.0, 17.0]} t={t - T_GRAB} k={lis(k01(t, T_GRAB, T_GRAB + 0.4))} r={1.4} h={2.2} n={380} taille={0.2} />}</>;}},
-	{n: "12b", t: M(12, "Et") - 0.03, vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 38, flou: 1}, sujet: null, ecl: EC({forcePerso: 1.8}), lp: lpP(40), st: 1450,
+	{n: "12b", t: M(12, "Et") - 0.03, vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 38, flou: 1}, sujet: null, ecl: EC({forcePerso: 1.8}), lp: lpP(40), st: 1350,
 		suivi: (t) => {const z = mx(16.6, 34, lis(k01(t, M(12, "Et"), L(13)))), x = mx(-3.7, -0.8, lis(k01(t, M(12, "Et"), L(13)))); return {de: [x + 3.2, 3.6, z + 9.5], vers: [x, 3.8, z], fov: 38, flou: 1};},
 		sujetF: (t) => tete([mx(-3.7, -0.8, lis(k01(t, M(12, "Et"), L(13)))), 0, mx(16.6, 34, lis(k01(t, M(12, "Et"), L(13))))], 1, -0.4),
 		jeu: ({t}) => {const k = lis(k01(t, M(12, "Et"), L(13)));
 			return <Pj nom="Sa" tn={SAM_NU} t={t} p={[mx(-3.7, -0.8, k), 0, mx(16.6, 34, k)]} lacet={mx(10, 0, k)} expr="determine" a={COURSE_PORTE(t)} humeur="tendu" vif={0.4} parties={VIF.tete} tient={bocalTient(t, 1.1)} />;}},
-	{n: "13a", t: L(13) - 0.03, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 40, flou: 1}, sujet: null, ecl: ER({forcePerso: 1.9}), lp: lpR({guirlandes: true}), st: 1450,
+	{n: "13a", t: L(13) - 0.03, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 40, flou: 1}, sujet: null, ecl: ER({forcePerso: 1.9}), lp: lpR({guirlandes: true}), st: 1350,
 		suivi: (t) => {const z = mx(-8, -26, lis(k01(t, L(13), M(13, "Eux")))); return {de: [0.6, 3.9, z - 11.5], vers: [0, 3.4, z + 1.5], fov: 46, flou: 1};},
 		sujetF: (t) => tete([0, 0, mx(-8, -26, lis(k01(t, L(13), M(13, "Eux"))))], 1, -0.4),
 		jeu: ({t}) => {const k = lis(k01(t, L(13), M(13, "Eux"))), z = mx(-8, -26, k);
 			return <><Pj nom="Sa" tn={SAM_NU} t={t} p={[0, 0, z]} lacet={180} expr="peur" a={COURSE_PORTE(t)} humeur="tendu" vif={0.4} parties={VIF.tete} tient={bocalTient(t, 1.1)} />
 				{[[-1.6, 3.0], [1.7, 4.4], [0.0, 5.8]].map(([dx, dz], i) => <React.Fragment key={i}><BonhommeSuie {...bonhommeSuie(i + 1)} s={1.55} p={[dx, 0, z + dz]} ry={Math.PI + 0.1 * (i - 1)} t={t + i} bras={0.9} penche={20} /><Trace x={dx} z0={-8 + dz + 3} z1={z + dz} /></React.Fragment>)}</>;}},
-	{n: "13b", t: M(13, "Eux") - 0.08, lieu: "cvRue", vue: {de: [2.4, 2.8, -47.5], vers: [-0.6, 2.8, -38], a: [2.2, 2.8, -46.5], aVers: [-0.6, 2.8, -38], fov: 46, flou: 1}, sujet: [-0.4, 3.0, -37], rayon: 4, ecl: ER({forcePerso: 1.7}), lp: lpR({guirlandes: true}), st: 1450,
+	{n: "13b", t: M(13, "Eux") - 0.08, lieu: "cvRue", vue: {de: [2.4, 2.8, -47.5], vers: [-0.6, 2.8, -38], a: [2.2, 2.8, -46.5], aVers: [-0.6, 2.8, -38], fov: 46, flou: 1}, sujet: [-0.4, 3.0, -37], rayon: 4, ecl: ER({forcePerso: 1.7}), lp: lpR({guirlandes: true}), st: 1350,
 		jeu: ({t, d}) => <><Brasero p={[-1.9, 0, -36.8]} t={t} />
 			<BonhommeSuie {...bonhommeSuie(2)} s={1.3} p={[-0.2, 0, mx(-29, -44.5, lis(k01(d, 0, 1.0)))]} ry={Math.PI} t={t} bras={0.9} penche={20} />
 			<BonhommeSuie {...bonhommeSuie(3)} s={1.2} p={[1.2, 0, mx(-26, -41.5, lis(k01(d, 0.05, 1.0)))]} ry={Math.PI} t={t + 1} bras={0.9} penche={20} /></>},
-	{n: "14a", t: L(14) - 0.04, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 38, flou: 1}, sujet: null, ecl: ER({forcePerso: 1.9}), lp: lpR({guirlandes: true}), st: 1450,
+	{n: "14a", t: L(14) - 0.04, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 38, flou: 1}, sujet: null, ecl: ER({forcePerso: 1.9}), lp: lpR({guirlandes: true}), st: 1350,
 		suivi: (t) => {const z = mx(-40, -54, lis(k01(t, L(14), L(15)))); return {de: [2.7, 3.7, z - 10], vers: [0.6, 3.9, z], fov: 38, flou: 1};},
 		sujetF: (t) => tete([0.2, 0, mx(-40, -54, lis(k01(t, L(14), L(15))))], 1, -0.6),
 		jeu: ({t, d}) => {const z = mx(-40, -54, lis(k01(t, L(14), L(15)))), gx = mx(5.6, 1.7, lis(k01(d, 0, 0.55)));
 			return <><Pj nom="Sa" tn={SAM_NU} t={t} p={[-0.7, 0, z]} lacet={180} expr="determine" a={COURSE_PORTE(t)} humeur="tendu" vif={0.4} parties={VIF.tete} tient={bocalTient(t, 1.1)} />
 				<Pj nom="Ga" tn={GASPARD_ROUSSI} t={t} p={[gx, 0, z + 0.4]} lacet={180} qui="gaspard" expr="peur" a={pose("courir", t + 0.3, {vitesse: 1.1})} humeur="nerveux" vif={0.5} parties={VIF.tete} /></>;}},
-	{n: "15a", t: L(15) - 0.03, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 32, flou: 4}, sujet: null, ecl: ER({forcePerso: 2.0}), lp: lpR({guirlandes: true}), st: 1450,
+	{n: "15a", t: L(15) - 0.03, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 32, flou: 4}, sujet: null, ecl: ER({forcePerso: 2.0}), lp: lpR({guirlandes: true}), st: 1350,
 		suivi: (t) => {const z = mx(-56, -62, lis(k01(t, L(15), LG[15].fin))); return {de: [-1.6, 4.6, z - 9.2], vers: [-0.7, 4.6, z], fov: 32, flou: 4};},
 		sujetF: (t) => tete([-0.7, 0, mx(-56, -62, lis(k01(t, L(15), LG[15].fin)))], 1, -0.2),
 		jeu: ({t}) => {const z = mx(-56, -62, lis(k01(t, L(15), LG[15].fin)));
 			return <Pj nom="Sa" tn={SAM_NU} t={t} p={[-0.7, 0, z]} lacet={180} expr="sourire" regard={[0.0, -0.1]} a={COURSE_PORTE(t)} humeur="tendu" vif={0.3} parties={VIF.tete} tient={bocalTient(t, 1.1)} />;}},
 
 	// ======================================== l'atelier (lignes 16-21)
-	{n: "16a", t: L(16) - 0.04, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 40, flou: 0}, sujet: null, ecl: ER({forcePerso: 1.7}), lp: lpR({guirlandes: true}), st: 1450,
+	{n: "16a", t: L(16) - 0.04, lieu: "cvRue", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 40, flou: 0}, sujet: null, ecl: ER({forcePerso: 1.7}), lp: lpR({guirlandes: true}), st: 1350,
 		suivi: (t) => {const z = mx(-62, -78, lis(k01(t, L(16), M(16, "sous") + 0.12))); return {de: [0.4, 3.6, z + 12.5], vers: [0, 7.0, mx(-96, -92, 0.5)], fov: 40, flou: 0};},
 		jeu: ({t}) => {const k = lis(k01(t, L(16), M(16, "sous") + 0.12)), z = mx(-62, -78, k), arret = t > M(16, "sous") + 0.12;
 			const a = arret ? poser(recul(t - M(16, "sous") - 0.12, 1)) : COURSE_PORTE(t);
 			return <><Pj nom="Sa" tn={SAM_NU} t={t} p={[-0.7, 0, z]} lacet={180} expr={arret ? "surpris" : "determine"} a={a} humeur="tendu" vif={0.4} parties={VIF.tete} tient={bocalTient(t, 1.1)} />
 				<Pj nom="Ga" tn={GASPARD_ROUSSI} t={t} p={[1.1, 0, z + 0.3]} lacet={180} expr={arret ? "surpris" : "peur"} a={arret ? poser(recul(t - M(16, "sous") - 0.12, 2)) : pose("courir", t + 0.3, {vitesse: 1.1})} humeur="nerveux" vif={0.5} parties={VIF.tete} /></>;}},
-	{n: "16b", t: M(16, "Le") - 0.05, vue: {de: [11.2, 2.8, -22], vers: [16.8, 2.0, -34.9], a: [12.4, 2.8, -24], aVers: [16.8, 2.2, -34.9], fov: 38, flou: 1}, sujet: null, ecl: EC({forcePerso: 1.4}), lp: lpP(0, {porteLueur: 0.3}), st: 1450,
+	{n: "16b", t: M(16, "Le") - 0.05, vue: {de: [11.2, 2.8, -22], vers: [16.8, 2.0, -34.9], a: [12.4, 2.8, -24], aVers: [16.8, 2.2, -34.9], fov: 38, flou: 1}, sujet: null, ecl: EC({forcePerso: 1.4}), lp: lpP(0, {porteLueur: 0.3}), st: 1350,
 		jeu: () => null},
-	{n: "17a", t: L(17) - 0.04, vue: {de: [19.6, 3.6, -15.5], vers: [16.6, 2.8, -33.6], a: [19.2, 3.6, -16.5], aVers: [16.6, 3.0, -33.8], fov: 36, flou: 1}, sujet: [14.6, 4.2, -30], rayon: 4, ecl: EC({forcePerso: 1.7}), lp: lpP(0, {porteLueur: 0.7}), st: 1450,
+	{n: "17a", t: L(17) - 0.04, vue: {de: [19.6, 3.6, -15.5], vers: [16.6, 2.8, -33.6], a: [19.2, 3.6, -16.5], aVers: [16.6, 3.0, -33.8], fov: 36, flou: 1}, sujet: [14.6, 4.2, -30], rayon: 4, ecl: EC({forcePerso: 1.7}), lp: lpP(0, {porteLueur: 0.7}), st: 1350,
 		jeu: ({t, d}) => {const k = lis(k01(d, 0, 1.6)); return <Pj nom="Sa" tn={SAM_NU} t={t} p={[mx(15.2, 15.7, k), 0, mx(-25.2, -31.0, k)]} lacet={175 - 24 * k} expr="surpris" a={poser(marcheLasse(t))} humeur="attentif" vif={0.6} parties={VIF.marche} />;}},
-	{n: "17b", t: M(17, "Je") - 0.06, vue: {de: [22.4, 4.8, -33.2], vers: [15.6, 4.8, -31.2], a: [21.4, 4.8, -32.8], aVers: [15.6, 4.8, -31.2], fov: 28, flou: 4}, sujet: [15.6, 4.9, -31.2], rayon: 2.8, ecl: EC({forcePerso: 1.5}), lp: lpP(0, {porteLueur: 0.8}), st: 1450,
+	{n: "17b", t: M(17, "Je") - 0.06, vue: {de: [22.4, 4.8, -33.2], vers: [15.6, 4.8, -31.2], a: [21.4, 4.8, -32.8], aVers: [15.6, 4.8, -31.2], fov: 28, flou: 4}, sujet: [15.6, 4.9, -31.2], rayon: 2.8, ecl: EC({forcePerso: 1.5}), lp: lpP(0, {porteLueur: 0.8}), st: 1350,
 		jeu: ({t}) => <><pointLight position={[17.4, 2.4, -33.4]} color="#ffc060" intensity={16} distance={10} decay={2} /><Pj nom="Sa" tn={SAM_NU} t={t} p={[15.6, 0, -31.2]} lacet={151} expr="surpris" regard={[0.2, 0.2]} a={poser({...BR, cou: [-8, 0, 0]})} humeur="attentif" vif={0.5} parties={VIF.haut} /></>},
-	{n: "17c", t: T_OUVRE_PORTE - 0.1, vue: {de: [24.5, 4.6, -30.5], vers: [16.0, 3.6, -33.0], a: [23.5, 4.6, -30.8], aVers: [16.0, 3.8, -33.0], fov: 42, flou: 1}, sujet: [14.8, 4.8, -31.2], rayon: 4.4, ecl: EC({forcePerso: 1.5}), lp: lpP(0, {porteLueur: 1}), st: 1450, chocs: [T_OUVRE_PORTE],
+	{n: "17c", t: T_OUVRE_PORTE - 0.1, vue: {de: [24.5, 4.6, -30.5], vers: [16.0, 3.6, -33.0], a: [23.5, 4.6, -30.8], aVers: [16.0, 3.8, -33.0], fov: 42, flou: 1}, sujet: [14.8, 4.8, -31.2], rayon: 4.4, ecl: EC({forcePerso: 1.5}), lp: lpP(0, {porteLueur: 1}), st: 1350, chocs: [T_OUVRE_PORTE],
 		jeu: ({t}) => {const k = lis(k01(t, T_OUVRE_PORTE, T_OUVRE_PORTE + 1.1));
 			return <><PorteOuvre k={k} />
 				<Pj nom="Sa" tn={SAM_NU} t={t} p={[15.6, 0, -31.2]} lacet={151} expr="surpris" a={poser({...BR, cou: [-6, 0, 0]})} humeur="attentif" vif={0.5} parties={VIF.haut} />
 				<Pj nom="Ga" tn={GASPARD_ROUSSI} t={t} p={[13.6, 0, -30.2]} lacet={151} expr="choque" a={poser({...BR, taille: [-4, 0, 0]})} humeur="nerveux" vif={0.5} parties={VIF.haut} /></>;}},
-	{n: "18a", t: L(18) - 0.04, lieu: "cvAtelier", vue: {de: [0.4, 2.8, 8.2], vers: [0, 5.2, -6], a: [0.4, 6.4, 8.2], aVers: [0, 8.8, -8], fov: 66, flou: 0}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "18a", t: L(18) - 0.04, lieu: "cvAtelier", vue: {de: [0.4, 2.8, 8.2], vers: [0, 5.2, -6], a: [0.4, 6.4, 8.2], aVers: [0, 8.8, -8], fov: 66, flou: 0}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: () => null},
-	{n: "18b", t: M(18, "Toutes") - 0.05, lieu: "cvAtelier", vue: gros([4.4, 4.5, 2.5], -90, 8.4, {flou: 4, pas: 1.0, fov: 32, dy: 0.2, tourne: 8}), sujet: [4.4, 4.6, 2.5], rayon: 2.8, ecl: EA({forcePerso: 1.9}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "18b", t: M(18, "Toutes") - 0.05, lieu: "cvAtelier", vue: gros([4.4, 4.5, 2.5], -90, 8.4, {flou: 4, pas: 1.0, fov: 32, dy: 0.2, tourne: 8}), sujet: [4.4, 4.6, 2.5], rayon: 2.8, ecl: EA({forcePerso: 1.9}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t, d}) => <Pj nom="Ga" tn={GASPARD_ROUSSI} t={t} p={[4.4, 0, 2.5]} lacet={-90} expr={d < 0.4 ? "surpris" : "triste"} a={poser(PORTE_BOITE)} boite={PBL(lis(k01(d, 0.1, 0.4)), {ruban: "or", rx: 16 * lis(k01(d, 0.2, 0.5))})} humeur="attentif" vif={0.6} parties={VIF.haut} />},
-	{n: "18c", t: M(18, "Avec") - 0.05, lieu: "cvAtelier", vue: {de: [-2.8, 5.0, 6.8], vers: [2.8, 4.2, 2.8], a: [-2.4, 4.8, 6.4], aVers: [2.8, 4.2, 2.8], fov: 44, flou: 1}, sujet: [3.4, 4.6, 2.8], rayon: 4.4, ecl: EA({forcePerso: 1.8}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "18c", t: M(18, "Avec") - 0.05, lieu: "cvAtelier", vue: {de: [-2.8, 5.0, 6.8], vers: [2.8, 4.2, 2.8], a: [-2.4, 4.8, 6.4], aVers: [2.8, 4.2, 2.8], fov: 44, flou: 1}, sujet: [3.4, 4.6, 2.8], rayon: 4.4, ecl: EA({forcePerso: 1.8}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t, d}) => <><Pj nom="Ga" tn={GASPARD_ROUSSI} t={t} p={[4.6, 0, 2.5]} lacet={-100} expr={d < 0.6 ? "triste" : "peur"} regard={[mx(0, -0.7, lis(k01(d, 0.5, 0.9))), -0.2]} a={poser({...PORTE_BOITE, cou: [4, mx(0, 18, lis(k01(d, 0.5, 0.9))), 0]})} boite={PBL(lis(k01(d, 0.1, 0.4)), {ruban: "bleu", rx: 14})} humeur="tendu" vif={0.5} parties={VIF.haut} />
 			<Pj nom="Sa" tn={SAM_NU} t={t} p={[1.0, 0, 3.4]} lacet={80} expr="triste" a={poser({...BR, cou: [6, 0, 0]})} humeur="tendu" vif={0.5} parties={VIF.haut} /></>},
-	{n: "19a", t: L(19) - 0.04, lieu: "cvAtelier", vue: {de: [-4.6, 5.6, 6.4], vers: [-1.0, 3.4, 1.6], a: [-1.6, 4.6, 4.6], aVers: [0.5, 3.0, 1.6], fov: 34, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "19a", t: L(19) - 0.04, lieu: "cvAtelier", vue: {de: [-4.6, 5.6, 6.4], vers: [-1.0, 3.4, 1.6], a: [-1.6, 4.6, 4.6], aVers: [0.5, 3.0, 1.6], fov: 34, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t}) => <Lettre p={A_LETTRE} aPlat ry={-12} s={0.9} lignes={["Sam"]} />},
-	{n: "19b", t: M(19, "Avec") - 0.08, lieu: "cvAtelier", vue: {de: [0.9, 6.2, 3.4], vers: [0.7, 2.8, 1.5], a: [0.9, 5.0, 2.8], aVers: [0.7, 2.8, 1.5], fov: 30, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "19b", t: M(19, "Avec") - 0.08, lieu: "cvAtelier", vue: {de: [0.9, 6.2, 3.4], vers: [0.7, 2.8, 1.5], a: [0.9, 5.0, 2.8], aVers: [0.7, 2.8, 1.5], fov: 30, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t}) => <Lettre p={A_LETTRE} aPlat ry={-12} s={0.9} lignes={["Sam"]} />},
-	{n: "20a", t: L(20) - 0.04, lieu: "cvAtelier", vue: {de: [5.0, 8.4, 6.6], vers: [1.3, 3.5, 2.4], a: [4.4, 8.0, 6.0], aVers: [1.3, 3.5, 2.4], fov: 40, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.7}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "20a", t: L(20) - 0.04, lieu: "cvAtelier", vue: {de: [5.0, 8.4, 6.6], vers: [1.3, 3.5, 2.4], a: [4.4, 8.0, 6.0], aVers: [1.3, 3.5, 2.4], fov: 40, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.7}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t, d}) => <Pj {...samLettre(t)} tient={(b) => <group position={b.p}><group scale={[1, lis(k01(d, 0.05, 0.6)) * 0.8 + 0.2, 1]}><Lettre p={[0, 0, 0]} ry={b.ry + 180} rx={-38} s={0.95} lignes={TEXTE_LETTRE} /></group></group>} />},
-	{n: "20b", t: M(20, "Celui") - 0.05, lieu: "cvAtelier", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 30, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.5}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "20b", t: M(20, "Celui") - 0.05, lieu: "cvAtelier", vue: {de: [0, 0, 0], vers: [0, 0, 1], fov: 30, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.5}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		suivi: (t) => {const b = posBoite(propsVif(specProps({...samLettre(t), vif: 0})), 0.8).p,
 			u = k01(t, M(20, "Celui"), M(20, "Il")); return {de: [b[0] + 3.0, b[1] + 6.0 - 1.4 * u, b[2] + 2.8 - 0.6 * u], vers: [b[0] + 0.55, b[1] + 0.3, b[2] - 0.5], fov: 30, flou: 2};},
 		jeu: ({t}) => <Pj {...samLettre(t)} tient={(b) => <Lettre p={b.p} ry={b.ry + 180} rx={-38} s={0.95} lignes={TEXTE_LETTRE} />} />},
-	{n: "20c", t: M(20, "Il") - 0.05, lieu: "cvAtelier", vue: {de: [0.7, 5.4, -4.8], vers: [0.7, 4.6, 3.9], a: [0.7, 5.3, -4.2], aVers: [0.7, 4.7, 3.9], fov: 28, flou: 3}, sujet: [0.7, 4.8, 3.9], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "20c", t: M(20, "Il") - 0.05, lieu: "cvAtelier", vue: {de: [0.7, 5.4, -4.8], vers: [0.7, 4.6, 3.9], a: [0.7, 5.3, -4.2], aVers: [0.7, 4.7, 3.9], fov: 28, flou: 3}, sujet: [0.7, 4.8, 3.9], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t, d}) => <Pj {...samLettre(t, {expr: d < 0.7 ? "choque" : "malheureux", regard: [0, -0.5]})} tient={(b) => <Lettre p={b.p} ry={b.ry + 180} rx={-38} s={0.8} lignes={TEXTE_LETTRE} />} />},
-	{n: "21a", t: L(21) - 0.04, lieu: "cvAtelier", vue: {de: [0.7, 5.4, -4.8], vers: [0.7, 4.6, 3.9], a: [0.7, 5.3, -3.6], aVers: [0.7, 4.7, 3.9], fov: 26, flou: 3}, sujet: [0.7, 4.8, 3.9], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "21a", t: L(21) - 0.04, lieu: "cvAtelier", vue: {de: [0.7, 5.4, -4.8], vers: [0.7, 4.6, 3.9], a: [0.7, 5.3, -3.6], aVers: [0.7, 4.7, 3.9], fov: 26, flou: 3}, sujet: [0.7, 4.8, 3.9], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t, d}) => <><BoiteRuban p={[-0.9, 2.79, 2.0]} ry={14} s={0.7} charniere="arriere" ouvert={1} ruban="blanc" t={t} />
 			<Pj nom="Sa" tn={SAM_NU} t={t} p={SAM_BANC} lacet={180} expr="choque" regard={[mx(0.1, -0.7, lis(k01(d, 0.6, 1.2))), mx(-0.5, -0.3, lis(k01(d, 0.6, 1.2)))]} a={poser(LETTRE_BAS)} humeur="tendu" vif={0.4} parties={VIF.haut} tientS={0.8}
 				tient={(b) => <Lettre p={b.p} ry={b.ry + 180} rx={-38} s={0.8} lignes={TEXTE_LETTRE} />} /></>},
-	{n: "21b", t: M(21, "C'est") - 0.06, lieu: "cvAtelier", vue: {de: [-0.9, 8.2, 4.4], vers: [-0.9, 2.8, 2.0], a: [-0.9, 7.0, 3.8], aVers: [-0.9, 2.8, 2.0], fov: 30, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1450,
+	{n: "21b", t: M(21, "C'est") - 0.06, lieu: "cvAtelier", vue: {de: [-0.9, 8.2, 4.4], vers: [-0.9, 2.8, 2.0], a: [-0.9, 7.0, 3.8], aVers: [-0.9, 2.8, 2.0], fov: 30, flou: 2}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({porteOuverte: 0.9}), st: 1350,
 		jeu: ({t, d}) => <BoiteRuban p={[-0.9, 2.79, 2.0]} ry={14} s={0.9} charniere="arriere" ouvert={1} ruban="blanc" t={t} fondLumiere={0.6 * lis(k01(d, 0.2, 1.2))} lumiere={4} />},
 
 	// ======================================== la fin (lignes 22-23)
 	{n: "22a", t: L(22) - 0.04, lieu: "cvAtelier", vue: {de: [0.2, 2.2, 7.8], vers: [0, 7.4, -8.8], a: [0.2, 2.6, 6.6], aVers: [0, 8.0, -8.8], fov: 46, flou: 0}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: lpA({heure: 23.833, porteOuverte: 0}),
-		chocs: [L(22) + 0.2, L(22) + 0.7, L(22) + 1.2], st: 1450,
+		chocs: [L(22) + 0.2, L(22) + 0.7, L(22) + 1.2], st: 1350,
 		jeu: () => null},
-	{n: "22b", t: M(22, "Sous") - 0.05, lieu: "cvAtelier", vue: {de: [1.4, 0.6, 0.6], vers: [3.4, 0.6, 8.8], a: [1.6, 0.55, 1.2], aVers: [3.4, 0.6, 8.8], fov: 50, flou: 1}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: (t) => ({heure: 23.833, lettre: false, porteOuverte: 0, suiePorte: lis(k01(t, M(22, "Sous"), L(23)))}), st: 1450,
+	{n: "22b", t: M(22, "Sous") - 0.05, lieu: "cvAtelier", vue: {de: [1.4, 0.6, 0.6], vers: [3.4, 0.6, 8.8], a: [1.6, 0.55, 1.2], aVers: [3.4, 0.6, 8.8], fov: 50, flou: 1}, sujet: null, ecl: EA({forcePerso: 1.4}), lp: (t) => ({heure: 23.833, lettre: false, porteOuverte: 0, suiePorte: lis(k01(t, M(22, "Sous"), L(23)))}), st: 1350,
 		jeu: ({t, d}) => <><pointLight position={[3.4, 0.9, 8.5]} color="#ffb060" intensity={34} distance={12} decay={2} /><pointLight position={[-2, 3.4, 1.2]} color="#ffcf90" intensity={24} distance={14} decay={2} />
 			<FumeeSol t={t} k={lis(k01(d, 0, 1.4))} x={3.4} z0={8.7} larg={1.6} long={5.0} />
 			<Pj nom="Ga" tn={GASPARD_ROUSSI} t={t} p={[mx(0.2, -0.9, lis(k01(d, 0.1, 1.3))), 0, mx(3.4, 2.2, lis(k01(d, 0.1, 1.3)))]} lacet={20} expr="peur" a={poser(recul(Math.max(0, d - 0.1), 3))} humeur="nerveux" vif={0.5} parties={VIF.haut} /></>},
-	{n: "23a", t: L(23) - 0.03, lieu: "cvAtelier", vue: {de: [4.3, 3.5, 5.0], vers: [4.3, 3.2, 9], a: [4.3, 3.4, 6.2], aVers: [4.3, 3.2, 9], fov: 24, flou: 1}, sujet: null, ecl: EA({forcePerso: 1.2}), lp: lpA({heure: 23.833, porteOuverte: 0, suiePorte: 0.4}), st: 1450,
+	{n: "23a", t: L(23) - 0.03, lieu: "cvAtelier", vue: {de: [4.3, 3.5, 5.0], vers: [4.3, 3.2, 9], a: [4.3, 3.4, 6.2], aVers: [4.3, 3.2, 9], fov: 24, flou: 1}, sujet: null, ecl: EA({forcePerso: 1.2}), lp: lpA({heure: 23.833, porteOuverte: 0, suiePorte: 0.4}), st: 1350,
 		jeu: ({t, d}) => <><FenteBraises t={t} k={lis(k01(d, 0.05, 0.4))} /><FumeeSol t={t} k={1} x={4.3} z0={8.7} larg={0.5} long={3.4} /></>},
-	{n: "23b", t: M(23, "toi") - 0.12, lieu: "cvAtelier", vue: {de: [0.7, 5.2, -4.4], vers: [0.7, 4.6, 3.9], a: [0.7, 5.1, -3.8], aVers: [0.7, 4.7, 3.9], fov: 28, flou: 3}, sujet: [0.7, 4.8, 3.9], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA({heure: 23.833, porteOuverte: 0, suiePorte: 1}), st: 1450,
+	{n: "23b", t: M(23, "toi") - 0.12, lieu: "cvAtelier", vue: {de: [0.7, 5.2, -4.4], vers: [0.7, 4.6, 3.9], a: [0.7, 5.1, -3.8], aVers: [0.7, 4.7, 3.9], fov: 28, flou: 3}, sujet: [0.7, 4.8, 3.9], rayon: 2.8, ecl: EA({forcePerso: 2.0}), lp: lpA({heure: 23.833, porteOuverte: 0, suiePorte: 1}), st: 1350,
 		jeu: ({t}) => <Pj nom="Sa" tn={SAM_NU} t={t} p={SAM_BANC} lacet={180} expr="choque" regard={[0.0, 0.1]} a={poser(PORTE_BOITE)} humeur="nerveux" vif={0.3} parties={VIF.souffle} tient={bocalTient(t, 1.0)}
 			fx={(pv, main) => {const h = main(1); return <Lettre p={[h[0] + 0.2, h[1] - 0.3, h[2] + 0.3]} ry={20} rx={-8} s={0.45} lignes={TEXTE_LETTRE} />;}} />},
 ];
@@ -507,10 +554,10 @@ const SousTitres: React.FC<{f: number}> = ({f}) => {
 	if (t > Math.min(b.fin + 0.55, suiv ? suiv.debut : 1e9)) return null;
 	if (t > T_NOIR) return null;
 	const pi = idx(t);
-	const s = interpolate(spring({frame: Math.round((t - b.debut) * 30), fps: 30, config: {damping: 12, stiffness: 260, mass: 0.5}}), [0, 1], [0.7, 1]);
+	const s = interpolate(Math.round((t - b.debut) * 30), [0, 3], [0.85, 1], {extrapolateLeft: "clamp", extrapolateRight: "clamp"});
 	const c = COUL.find(([r]) => r.test(b.m))?.[1] ?? "#ffffff";
 	return (
-		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1260}}>
+		<AbsoluteFill style={{justifyContent: "flex-start", alignItems: "center", paddingTop: PLANS[pi].st ?? 1160}}>
 			<div style={{transform: `scale(${s})`, fontFamily: "Outfit", fontWeight: 900, fontSize: 104, lineHeight: 1, color: c, WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", textAlign: "center", maxWidth: 1000}}>{b.m}</div>
 		</AbsoluteFill>
 	);
@@ -540,7 +587,7 @@ const Voiles: React.FC<{t: number}> = ({t}) => {
 };
 type Rep = {t0: number; t1: number; txt: string; c?: string; coin?: boolean; fs?: number};
 const REPS: Rep[] = [
-	{t0: 0.05, t1: M(0, "Sauf") - 0.1, txt: "LE MÊME RUBAN", fs: 150},
+	{t0: 0, t1: M(0, "un") - 0.05, txt: "RUBAN BLANC :\nJAMAIS VU", fs: 108},
 	{t0: M(11, "onze") - 0.1, t1: L(12) - 0.1, txt: "23 H", coin: true, c: "#e8d9a8"},
 	{t0: M(20, "Il") - 0.02, t1: LG[20].fin + 0.45, txt: "IL N'Y A PLUS PERSONNE", c: "#ffd93b", fs: 112},
 	{t0: M(21, "C'est") - 0.1, t1: L(22) - 0.05, txt: "C'EST TOI QUI LES REMPLIS", c: "#ffd93b", fs: 108},
@@ -549,10 +596,10 @@ const REPS: Rep[] = [
 const Reperes: React.FC<{t: number}> = ({t}) => {
 	const r = REPS.find((q) => t >= q.t0 && t < q.t1);
 	if (!r) return null;
-	const u = Math.min(1, (t - r.t0) / 0.15), sc = 1 + 0.1 * (1 - u), fs = r.fs ?? 150;
+	const u = Math.min(1, (t - r.t0) / 0.15), sc = r.t0 === 0 ? 1 : 1 + 0.1 * (1 - u), fs = r.fs ?? 150;
 	const trait = {fontFamily: "Outfit", fontWeight: 900, color: r.c ?? "#ffffff", WebkitTextStroke: "16px #0d0d10", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,0.35)", lineHeight: 1} as const;
 	if (r.coin) return <AbsoluteFill style={{alignItems: "flex-end", paddingTop: 70, paddingRight: 40}}><div style={{...trait, fontSize: 72, transform: `scale(${sc})`, transformOrigin: "top right"}}>{r.txt}</div></AbsoluteFill>;
-	return <AbsoluteFill style={{alignItems: "center", paddingTop: 190}}><div style={{...trait, fontSize: fs, transform: `scale(${sc})`, textAlign: "center", maxWidth: 1000}}>{r.txt}</div></AbsoluteFill>;
+	return <AbsoluteFill style={{alignItems: "center", paddingTop: 260}}><div style={{...trait, fontSize: fs, transform: `scale(${sc})`, textAlign: "center", maxWidth: 1000, whiteSpace: "pre-line"}}>{r.txt}</div></AbsoluteFill>;
 };
 const rendu = (t: number, repere = false) => (
 	<AbsoluteFill style={{filter: filtreAt(t)}}>

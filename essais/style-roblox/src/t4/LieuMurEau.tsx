@@ -843,8 +843,8 @@ export type PropsMurEau = {t: number; exalte?: number;
 	/** heure de l'horloge de l'école (16 par défaut ; 24 = minuit) */ heure?: number;
 	/** barrières de bois devant la cachette, lanterne du gardien (0…1) */ barrieres?: boolean; lanterne?: number;
 	/** panneau « NE PAS TOUCHER » (vrai par défaut), poissons (vrai par défaut) */ panneau?: boolean; poissons?: boolean; /** les trois méduses libres de la cachette de nuit (vrai par défaut) */ meduses?: boolean;
-	/** (p3, 1526) rue sans mur : ni paroi, ni eau en volume, ni socle de pierre */ sansMur?: boolean; /** (p3) pas de cœur gravé sur le rocher (dessiné par l'épisode) */ sansCoeur?: boolean};
-export const LieuMurEau: React.FC<PropsMurEau> = ({t, nuit = false, heure = 16, barrieres = false, lanterne = 0, panneau = true, poissons = true, meduses = true, sansMur = false, sansCoeur = false}) => {
+	/** (p3, 1526) rue sans mur : ni paroi, ni eau en volume, ni socle de pierre */ sansMur?: boolean; /** (p4) sans l'étal de la place devant l'arche (plans d'ouverture) */ sansEtal?: boolean; /** (p3) pas de cœur gravé sur le rocher (dessiné par l'épisode) */ sansCoeur?: boolean; /** (p4) pas de palmiers (file d'attente lisible) */ sansPalmiers?: boolean};
+export const LieuMurEau: React.FC<PropsMurEau> = ({t, nuit = false, heure = 16, barrieres = false, lanterne = 0, panneau = true, poissons = true, meduses = true, sansMur = false, sansEtal = false, sansCoeur = false, sansPalmiers = false}) => {
 	const M = useMemo(MATS, []);
 	const {lots, deco} = useMemo(() => {
 		const sable = new Lot(), eau = new Lot(), D: Deco = {coraux: [], anemones: [], algues: [], jarres: [], coquilles: [], bulles: []};
@@ -970,13 +970,13 @@ export const LieuMurEau: React.FC<PropsMurEau> = ({t, nuit = false, heure = 16, 
 			{/* places : fontaines (à sec / qui crache des bulles), étals */}
 			<Fontaine p={MUR.place} M={M} />
 			<Fontaine p={MUR.placeEau} M={M} eau />
-			{[[-30, -7, 0.4], [-45, 6, -2.6]].map(([x, z, ry], i) => <group key={i} position={[x, 0, z]} rotation={[0, ry, 0]}>
+			{[[-30, -7, 0.4], [-45, 6, -2.6]].filter((_, i) => !(sansEtal && i === 1)).map(([x, z, ry], i) => <group key={i} position={[x, 0, z]} rotation={[0, ry, 0]}>
 				<mesh material={matUni("#7a5634", 0.9)} position={[0, 1.0, 0]} castShadow><boxGeometry args={[3.4, 0.2, 1.6]} /></mesh>
 				{[[-1.5, -0.7], [1.5, -0.7], [-1.5, 0.7], [1.5, 0.7]].map(([a, b], k) => <mesh key={k} material={matUni("#6a4428", 0.9)} position={[a, 1.4, b]}><boxGeometry args={[0.12, 2.8, 0.12]} /></mesh>)}
 				<mesh material={M[i ? "aRouge" : "aOcre"]} position={[0, 2.85, 0]} rotation={[0.12, 0, 0]} castShadow><boxGeometry args={[3.8, 0.05, 2.2]} /></mesh>
 				{Array.from({length: 9}, (_, k) => <mesh key={k} material={matUni(["#e8a030", "#c83a2a", "#e8d040", "#7aa83a"][k % 4], 0.7)} position={[-1.3 + (k % 5) * 0.62, 1.28, -0.3 + Math.floor(k / 5) * 0.6]}><sphereGeometry args={[0.22, 10, 8]} /></mesh>)}
 			</group>)}
-			{palmiers.map(([p, seed, s]) => <Palmier key={seed} p={p} seed={seed} s={s} ry={seed} />)}
+			{!sansPalmiers && palmiers.map(([p, seed, s]) => <Palmier key={seed} p={p} seed={seed} s={s} ry={seed} />)}
 			{/* la grande dune qui domine le mur (cachette du maire), dunes du lointain */}
 			<mesh material={M.dune} position={[-33, -4, 66]} scale={[30, 17.6, 30]} castShadow receiveShadow><sphereGeometry args={[1, 40, 20, 0, Math.PI * 2, 0, Math.PI / 2]} /></mesh>
 			<mesh material={M.dune} position={[-12, -2, 58]} scale={[9, 9, 14]} receiveShadow><sphereGeometry args={[1, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2]} /></mesh>

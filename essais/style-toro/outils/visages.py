@@ -21,6 +21,9 @@ VARIANTE = os.environ.get('VARIANTE', '')
 if VARIANTE == 'chaine':
     import persos_chaine as P
     SORTIE = 'visages-chaine'
+elif VARIANTE == 'v4':   # version chaîne v4 : bouches qui parlent, clignements, nouvelles expressions (outils/export_v4.py)
+    import persos_v4 as P
+    SORTIE = 'visages-chaine/v4'
 else:
     import persos as P
     SORTIE = 'visages'
@@ -82,7 +85,7 @@ def profil_ouverture(oe, x):
 
 def oeil(base, e, cote):
     """Rend les calques d'un œil (dict nom -> liste d'éléments SVG) pour une expression e (dict)."""
-    oe = base
+    oe = dict(base, ouv=e['ouv']) if 'ouv' in e else base   # 'ouv' : profil de fermeture propre (clignement v4)
     c = oe['centre']
     k = e.get('ferme', 0.0)        # 0 ouvert, 1 paupière posée sur la paupière basse
     m = e.get('monte', 0.0)        # paupière basse qui remonte (sourire, plissé), en fraction d'ouverture
@@ -232,7 +235,30 @@ def calque(nom, contenu, cache=False, extra=''):
     return (f'  <g id="{nom}" inkscape:groupmode="layer" inkscape:label="{nom}"{st}{extra}>\n    {inner}\n  </g>')
 
 
-def svg_visage(perso, expr, peau_visible=False, ref_visible=False):
+def cligner(ee, etat, base):
+    """Clignement (version chaîne v4) : 1 = paupière haute à mi-course, 2 = œil fermé (même masse de cils posée sur la
+    paupière basse). Un œil déjà fermé reste tel quel."""
+    k = ee.get('ferme', 0.0)
+    if k >= 0.9 or not etat:
+        return ee
+    ee = dict(ee)
+    if 'ouv_cligne' in base:   # profil plus large : la paupière descend parallèlement à sa courbe, sans pivoter
+        ee['ouv'] = base['ouv_cligne']
+    if etat == 1:
+        ee['ferme'] = k + (1 - k) * 0.55
+    else:
+        ee['ferme'] = 1.0; ee['sans_pli'] = True
+        ee['haut_echy'] = ee.get('haut_echy', 1.0) * base.get('cligne_echy', 0.75)
+        for cle in ('iris', 'monte'):
+            ee.pop(cle, None)
+        if 'ligne_cils' in base and base.get('cligne_effile', 0.8):
+            ee['effile'] = base.get('cligne_effile', 0.8)
+    return ee
+
+
+def svg_visage(perso, expr, peau_visible=False, ref_visible=False, partie='tout', bouche=None, cligne=0):
+    """partie : 'tout', 'sans_bouche' (visage seul) ou 'bouche' (calque bouche seul, même gabarit) ;
+    bouche : remplace la bouche de l'expression ; cligne : 0, 1 (mi-clos) ou 2 (fermé)."""
     D = P.PERSOS[perso]; E = copy.deepcopy(D['expressions'][expr])
     ref = f'../../ref/visages/{perso}-{expr}-01.png'
     if E.get('ref'): ref = f'../../ref/visages/{E["ref"]}.png'
@@ -242,6 +268,8 @@ def svg_visage(perso, expr, peau_visible=False, ref_visible=False):
         for ee in (eg, ed):
             if ee.get('ferme', 0.0) < 0.98:
                 ee['ferme'] = ee.get('ferme', 0.0) - D['ouvre']
+    if cligne:
+        eg, ed = cligner(eg, cligne, D['oeil']), cligner(ed, cligne, D['oeil'])
     sg = {**E.get('sourcil', {}), **E.get('sourcil_g', {})}
     sd = {**E.get('sourcil', {}), **E.get('sourcil_d', {})}
     AG = D.get('agrandir')   # (version chaîne) yeux, sourcils et marques d'un côté agrandis autour du centre de l'œil
@@ -305,9 +333,13 @@ def svg_visage(perso, expr, peau_visible=False, ref_visible=False):
             extra = f' clip-path="url(#{clip})"' if nom in ('iris', 'pupille', 'reflets') else ''
             sous.append(calque(f'oeil_{cote}_{nom}', lay[nom], extra=extra).replace('\n', '\n  '))
         out.append(cote_ag(cote, f'  <g id="oeil_{cote}" inkscape:groupmode="layer" inkscape:label="oeil_{cote}">\n' + '\n'.join('  ' + s for s in sous) + '\n  </g>'))
-    out.append(calque('bouche', E.get('bouche', [])))
-    for nom, cont in E.get('extras', {}).items():
-        out.append(calque(nom, cont))
+    if partie == 'bouche':   # calque bouche seul : on ne garde que l'en-tête, les defs et (pour contrôle) la peau
+        out = out[:i_defs + 2] + ([] if not peau_visible else [])
+    if partie != 'sans_bouche':
+        out.append(calque('bouche', E.get('bouche', []) if bouche is None else bouche))
+    if partie != 'bouche':
+        for nom, cont in E.get('extras', {}).items():
+            out.append(calque(nom, cont))
     out.insert(i_defs, '  <defs>\n    ' + '\n    '.join(defs) + '\n  </defs>')
     out.append('</svg>')
     return '\n'.join(out)

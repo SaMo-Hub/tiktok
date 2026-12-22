@@ -11,7 +11,7 @@ donne à chaque session Claude neuve ce qu'elle fabrique. Lancer chaque session 
 | 3 | La corde de lettres, partie 1 | `scripts/15-corde-lettres-p1.md` | `v09-corde-p1` | `episodes/<date>-corde-p1/` |
 
 À faire plus tard (une session neuve chacune, quand les parties 1 sont finies) : les parties 2 (`13b`, `14b`, `15b`, codes
-`v10` à `v12`), puis « Les lunettes de papi » (`16`, `16b`) et « Le train de 1936 » (`17`, `17b`), codes à partir de `v13`.
+`v10` à `v12`) (lunettes et train supprimés le 21/12).
 
 **Attention machine** : le Mac tient 2 ou 3 rendus 3D en même temps, pas plus. Si une session voit déjà 2 rendus en cours
 (`ps -eo command | grep -E "remotion (render|still)"`), elle attend avant de lancer le sien.

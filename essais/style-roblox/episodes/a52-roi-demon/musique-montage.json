@@ -1,0 +1,63 @@
+{
+ "pieces": [
+  {
+   "t": 0.0,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 15.584,
+   "a": 20.944,
+   "role": "sethron intro"
+  },
+  {
+   "t": 5.36,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 20.944,
+   "a": 25.484,
+   "role": "sethron drop (monde en feu), fondu vers 7 weeks"
+  },
+  {
+   "t": 8.3,
+   "morceau": "7-weeks-3-days-slowed.mp3",
+   "de": 0.0,
+   "a": 74.69,
+   "role": "7 weeks (chill), fondu vers sethron"
+  },
+  {
+   "t": 81.19,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 19.144,
+   "a": 20.944,
+   "role": "sethron fin d'intro qui monte sous 7 weeks"
+  },
+  {
+   "t": 82.99,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 20.944,
+   "a": 24.409,
+   "role": "sethron drop (l'épée s'allume)"
+  },
+  {
+   "t": 86.455,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 42.191,
+   "a": 44.466,
+   "role": "sethron coupure (l'épée tourne)"
+  },
+  {
+   "t": 88.73,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 44.466,
+   "a": 48.814,
+   "role": "sethron drop (pointée sur moi)"
+  },
+  {
+   "t": 93.078,
+   "morceau": "montagem-sethron-super-slowed.mp3",
+   "de": 136.812,
+   "a": 141.14,
+   "role": "sethron fin"
+  }
+ ],
+ "duree": 97.406,
+ "sous_voix_lu": 12.0,
+ "remontee_db": 8.0
+}

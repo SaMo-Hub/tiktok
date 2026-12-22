@@ -1,0 +1,16 @@
+{
+  "titre": "On m'a payé un million pour larguer ma copine devant tout le monde",
+  "source": "essais/style-roblox/out/t4/cb01/million-v1.mp4",
+  "pret_a_publier": false,
+  "etiquette_ia": false,
+  "texte_tiktok": "Il l'a larguée devant tout le monde pour un million 💰 Qui est le vrai méchant ? 👇 #histoire #couple #animation #roblox #storytime",
+  "couverture": {
+    "image_s": 0.4,
+    "fichier": "couverture.jpg",
+    "texte": "1 MILLION POUR LA LARGUER"
+  },
+  "duree_s": 71.7,
+  "nombre_plans": 109,
+  "note": "cb01, fabriquée le 21/12/2026 (atelier essais/style-roblox/episodes/cb01-million, src/t4/CostardMillion.tsx + CostardHorloge.ts, entrée src/index-cb01.tsx, assemblage outils/assembler_cb01.sh). Voix dorian/romy/ines clonées telles quelles ; musique composée (tension feutrée, 5 coupures, montage final muet remontée de 8 dB) ; 109 plans, plan médian 0,67 s ; loudness -14,3 LUFS. Non validée par Sacha. Texte de couverture à ajouter dans l'appli : 1 MILLION POUR LA LARGUER (couverture.jpg = image 1a sans sous-titre). Aucun compte ni branchement Buffer pour cette chaîne.",
+  "statut": "fabriquée"
+}

@@ -27,7 +27,14 @@
     },
     "statut": "publiée",
     "publiee_le": "2026-12-20T16:04:49.117Z",
-    "lien": "https://tiktok.com/@flagrantdelire/video/7721417272618700065"
+    "lien": "https://tiktok.com/@flagrantdelire/video/7721417272618700065",
+    "autres": {
+      "YouTube Shorts": {
+        "statut": "à la main",
+        "prevue": "2026-12-23T20:00:00+01:00",
+        "fichier": "/Users/smoricet/Desktop/Shorts à publier/ville-absurde/12-23 20h00 - 2026-12-21-lutins-p2.mp4"
+      }
+    }
   },
   "statut": "publiée"
 }
