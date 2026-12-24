@@ -19,9 +19,9 @@ export type ExprAnim = "neutre" | "surpris" | "joie" | "calme" | "mepris" | "col
 /** Suite d'expressions dans le temps : [début en secondes, expression], triée. Le passage de l'une à l'autre se fait en 3 images. */
 export type PisteExpr = [number, ExprAnim][];
 
-type Bouche = "origine" | "serre" | "sourire" | "croissant" | "sourireCoin" | "bas" | "coin" | "vague" | "tremble" | "petitO" | "entrouverte" | "a" | "o" | "grandSourire" | "rire" | "grimace" | "dents" | "crie";
+type Bouche = "origine" | "serre" | "sourire" | "croissant" | "sourireCoin" | "bas" | "coin" | "vague" | "tremble" | "petitO" | "entrouverte" | "a" | "o" | "grandSourire" | "rire" | "grimace" | "dents" | "crie" | "crieBas" | "dentsBas";
 type Sourcil = {dy: number; interieur: number; exterieur: number; courbe: number};
-type Etat = {d: ReglageOeil; g: ReglageOeil; bouche: Bouche; sourcil: Sourcil | null; sourcilG?: Sourcil; rougeur: number; larmes: number; coule: number; sueur: number; ombre: number; reflets: number; tremble: number; gene: number};
+type Etat = {d: ReglageOeil; g: ReglageOeil; bouche: Bouche; /** (24/12/2026, a63) échelle de la bouche dessinée pour cette expression seulement (absent = 1, rendu inchangé) */ boucheK?: number; sourcil: Sourcil | null; sourcilG?: Sourcil; rougeur: number; larmes: number; coule: number; sueur: number; ombre: number; reflets: number; tremble: number; gene: number};
 
 const SC = (dy: number, interieur: number, exterieur = 0, courbe = 0): Sourcil => ({dy, interieur, exterieur, courbe});
 const E = (o: ReglageOeil, bouche: Bouche, x: Partial<Etat> = {}): Etat => ({d: o, g: o, bouche, sourcil: null, rougeur: 0, larmes: 0, coule: 0, sueur: 0, ombre: 0, reflets: 0, tremble: 0, gene: 0, ...x});
@@ -105,7 +105,7 @@ const etatA = (e: ExprAnim | PisteExpr | undefined, t: number, nom?: string): {e
 	if (i === 0 || k0 >= 1) return {etat: cur, neutre: e[i][1] === "neutre"};
 	const prev = EX(e[i - 1][1]), k = Math.round(Math.min(1, Math.max(0, k0 + 1 / 3)) * 3) / 3; // 1/3, 2/3, 1
 	const s = (a: number, b: number) => lerp(a, b, k);
-	return {neutre: false, etat: {d: melangerReglages(prev.d, cur.d, k), g: melangerReglages(prev.g, cur.g, k), bouche: k >= 0.5 ? cur.bouche : prev.bouche,
+	return {neutre: false, etat: {d: melangerReglages(prev.d, cur.d, k), g: melangerReglages(prev.g, cur.g, k), bouche: k >= 0.5 ? cur.bouche : prev.bouche, boucheK: k >= 0.5 ? cur.boucheK : prev.boucheK,
 		sourcil: lerpSc(prev.sourcil, cur.sourcil, k), sourcilG: (prev.sourcilG || cur.sourcilG) ? lerpSc(prev.sourcilG ?? prev.sourcil, cur.sourcilG ?? cur.sourcil, k) ?? undefined : undefined,
 		rougeur: s(prev.rougeur, cur.rougeur), larmes: s(prev.larmes, cur.larmes), coule: s(prev.coule, cur.coule), sueur: s(prev.sueur, cur.sueur),
 		ombre: s(prev.ombre, cur.ombre), reflets: s(prev.reflets, cur.reflets), tremble: s(prev.tremble, cur.tremble), gene: s(prev.gene, cur.gene)}};
@@ -235,6 +235,15 @@ const bouche = (g: CanvasRenderingContext2D, forme: Bouche, mx: number, my: numb
 		case "rire": ouverte(() => {g.beginPath(); g.moveTo(-125, -22); g.quadraticCurveTo(0, -8, 125, -22); g.quadraticCurveTo(102, 112, 0, 120); g.quadraticCurveTo(-102, 112, -125, -22); g.closePath();}, 6); break;
 		/** a52 plan 60 : cri accusateur, trapèze (haut droit, coins qui tombent), rangée de dents du haut, langue. */
 		case "crie": ouverte(() => {g.beginPath(); g.moveTo(-122, -16); g.lineTo(122, -16); g.quadraticCurveTo(112, 20, 84, 96); g.quadraticCurveTo(0, 124, -84, 96); g.quadraticCurveTo(-112, 20, -122, -16); g.closePath();}, 22); break;
+		/** v16 contour (22/12/2026) : cri de colère bouche grande ouverte, coins tirés vers le bas, dents du haut. */
+		case "crieBas": ouverte(() => {g.beginPath(); g.moveTo(-98, 62); g.quadraticCurveTo(-62, -26, 0, -22); g.quadraticCurveTo(62, -26, 98, 62); g.quadraticCurveTo(0, 96, -98, 62); g.closePath();}, 12); break;
+		/** v16 contour : dents serrées, coins tirés vers le bas (la « grimace » droite faisait un sourire). */
+		case "dentsBas": {
+			const p = () => {g.beginPath(); g.moveTo(-100, 40); g.quadraticCurveTo(0, -36, 100, 40); g.quadraticCurveTo(0, 44, -100, 40); g.closePath();};
+			g.save(); p(); g.fillStyle = "#fbf6f2"; g.fill(); g.clip(); g.strokeStyle = "#b9a8a8"; g.lineWidth = 4;
+			for (let i = -3; i <= 3; i++) {g.beginPath(); g.moveTo(i * 24, -40); g.lineTo(i * 24, 60); g.stroke();}
+			g.restore(); p(); g.strokeStyle = BOUCHE_TRAIT; g.lineWidth = 9; g.stroke(); break;
+		}
 		case "grimace": case "dents": {
 			const w = forme === "grimace" ? 160 : 120, h = forme === "grimace" ? 64 : 40, b = forme === "grimace" ? 0 : 10;
 			const p = () => {g.beginPath(); g.moveTo(-w, b); g.quadraticCurveTo(0, -h * 0.55, w, b); g.quadraticCurveTo(w + 4, h * 0.55 + b, 0, h * 0.6 + b); g.quadraticCurveTo(-w - 4, h * 0.55 + b, -w, b); g.closePath();};
@@ -351,7 +360,7 @@ export const composerVisage = (o: OptsAnim, s: ReturnType<typeof etatVisage>): H
 	// bouche : celle du dessin (trait fin de Sacha) ou une forme dessinée
 	if (s.bouche === "origine") g.drawImage(img, 540 * img.width / 1800, 1368 * Hh / 1800, 720 * img.width / 1800, 306 * Hh / 1800, 540, 1368 + dyB, 720, 306);
 	else {
-		const kb = vp?.bouche ?? 1, bdy = vp?.boucheDy ?? 0;
+		const ke = s.bouche === etat.bouche ? etat.boucheK ?? 1 : 1, kb = (vp?.bouche ?? 1) * ke, bdy = (vp?.boucheDy ?? 0) - 45 * (ke - 1);
 		if (kb === 1 && !bdy) bouche(g, s.bouche, 900, 1524 + dyB, t, vp?.trou);
 		else {g.save(); g.translate(900, 1524 + dyB - 20 * (kb - 1) + bdy); g.scale(kb, kb); bouche(g, s.bouche, 0, 0, t, VISAGE_PERSO[o.nom]?.trou); g.restore();}
 	}

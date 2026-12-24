@@ -40,3 +40,7 @@ out/
 !**/public/**
 !bibliotheque/**
 !chaines/pas-un-radis/marque/**
+!essais/style-roblox/docs/style-fusion/**
+
+# Modèle de musique local (code cloné, venv, poids ~10 Go)
+outils/musique-ia/ACE-Step-1.5/

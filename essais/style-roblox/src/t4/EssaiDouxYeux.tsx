@@ -1,4 +1,5 @@
 // Yeux de l'essai « lumière douce » (22/12/2026) : COPIES recomposées des calques vectoriels de Sacha (yeux5.json, jamais modifiés) et yeux neufs.
+import {dessinerOeilPropre} from "../../../../bibliotheque/three/yeux";
 import {YEUX5, dessinerOeil5, geometrie, R5} from "./Yeux5";
 import {Color} from "three";
 import {OeilPropre, dessinerPropre} from "./EssaiDouxYeuxPropres";
@@ -89,9 +90,18 @@ const dessinerDoux = (g: G, o: OeilDoux, s: number, c: string, reg: [number, num
 };
 
 /** Un œil d'un visage : `sacha` = calques d'origine (iris teinté seulement), `embelli` = les mêmes, iris et ombre refaits, `doux` = œil neuf. */
-export type Yeux = {genre: "sacha" | "embelli"; source: string; ouvre?: number; ferme?: number; k?: number; encre?: string} | ({genre: "doux"} & OeilDoux) | ({genre: "propre"} & OeilPropre);
+/** (24/12/2026) yeux anime détaillés de l'ancien style (Kael, Milo, Côme…), version propre de `bibliotheque/three/yeux`. Mêmes réglages chiffrés que
+ *  les yeux « propres » (ferme, ouvre, colere, triste, bas, r, k, rit), donc animables pareil ; `iris` du visage = teinte. */
+export type OeilBiblio = {nom: string; ferme?: number; ouvre?: number; colere?: number; triste?: number; bas?: number; rit?: number; r?: number; k?: number; /** étirement vertical (œil plus rond) */ haut?: number; pente?: number; cils?: number; cilsPlus?: number; traits?: number; pli?: number; dessinIris?: string};
+const dessinerBiblio = (g: G, o: OeilBiblio, s: 1 | -1, c: string, reg: [number, number]) => {
+	const K = 0.7465 * (o.k ?? 1); g.save(); g.translate(s * 190 * ((o.k ?? 1) - 0.98), 0); g.scale(s * K, K * (o.haut ?? 1)); g.rotate((-(o.pente ?? 0) * Math.PI) / 180); g.translate(-264, -228);
+	dessinerOeilPropre(g, o.nom, {teinte: c, cote: s, regard: reg, etat: {ferme: o.rit ? 1 : o.ferme ?? 0, arc: o.rit ? 1 : 0, ouvre: o.ouvre ?? 0, colere: o.colere ?? 0, triste: o.triste ?? 0, bas: o.bas ?? 0}, tailleIris: o.r, cils: o.cils, cilsPlus: o.cilsPlus, traits: o.traits, pli: o.pli ?? 0.7, iris: o.dessinIris});
+	g.restore();
+};
+export type Yeux = ({genre: "biblio"} & OeilBiblio) | {genre: "sacha" | "embelli"; source: string; ouvre?: number; ferme?: number; k?: number; encre?: string} | ({genre: "doux"} & OeilDoux) | ({genre: "propre"} & OeilPropre);
 /** `g` centré sur l'œil, px du canevas du visage ; `s` = côté de l'image (−1 gauche, 1 droite). */
 export const dessinerYeux = (g: G, y: Yeux, s: 1 | -1, c: string, reg: [number, number]) => {
+	if (y.genre === "biblio") return dessinerBiblio(g, y, s, c, reg);
 	if (y.genre === "doux") return dessinerDoux(g, y, s, c, reg);
 	if (y.genre === "propre") return dessinerPropre(g, y, s, c, reg, (q, r) => {iris(q, 0, 0, r, c, 1, 0.42); reflets(q, 0, 0, r, 3);});
 	const Y = SOURCES[y.source], K = 0.7465 * (y.k ?? 1), st = R5("neutre", {ouvre: y.ouvre ?? 0, ferme: y.ferme ?? 0}), cx = (Y.xs[0] + Y.xs[Y.xs.length - 1]) / 2, cy = (Math.min(...Y.U) + Math.max(...Y.L)) / 2;

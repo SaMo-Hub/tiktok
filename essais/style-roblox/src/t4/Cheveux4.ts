@@ -35,7 +35,11 @@ export type CoifAnime = "animeNaia" | "animeBastien" | "animeZephine" | "animeEl
 	// « La fille qui arrête la pluie » (v16, ville-absurde, 22/12/2026, ajout)
 	| "animeFPMalo" | "animeFPSora" | "animeFPSoraVent" | "animeFPNao" | "animeFPMamie"
 	// « Dix pas » (a55, Anime Cube, 22/12/2026, ajout)
-	| "animeNinoDP" | "animeTimoDP" | "animeMereDP" | "animeNinoDP2" | "animeNinoDP3";
+	| "animeNinoDP" | "animeTimoDP" | "animeMereDP" | "animeNinoDP2" | "animeNinoDP3"
+	// « Mon ange gardien, c'est la Mort » (v24, ville-absurde, 24/12/2026, ajout)
+	| "animeEtoileMere" | "animeNoeAN" | "animeReineAN" | "animeMamanAN" | "animeAngeAN1" | "animeAngeAN2"
+	// « Le sol de verre » (a63, Anime Cube, 24/12/2026, ajout)
+	| "animeHerosSV" | "animeAmiSV" | "animeMaireSV" | "animeDameSV" | "animeFilleSV";
 const rad = THREE.MathUtils.degToRad;
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 const dir = (az: number, r: number, y: number) => V(Math.sin(rad(az)) * r, y, Math.cos(rad(az)) * r);
@@ -223,7 +227,8 @@ type ReglageAnime = {frange: [number, number, number, number][]; fw?: number; co
 	 *  et de la couche intermédiaire qui tombent au milieu du front sont repoussées à ±raie et déviées vers l'extérieur (le milieu du front
 	 *  reste dégagé, rideau d'anime) ; `herisse` = nombre de pics dressés au-dessus du front et sur le dessus (visibles de face), plus une
 	 *  couronne de pics vers l'arrière ; `herisseH` = hauteur de leur pointe (défaut 1,02). */
-	raie?: number; herisse?: number; herisseH?: number};
+	raie?: number; herisse?: number; herisseH?: number;
+	/** (24/12/2026, a63) une seule grosse mèche en virgule au sommet, épaisse à la base, recourbée vers +x (1) ou −x (−1) ; absent = rien. */ virgule?: 1 | -1};
 const REGLAGES_ANIME = {
 	// Naïa : carré long plongeant, frange balayée de côté, mèches qui encadrent le visage jusqu'aux épaules
 	animeNaia: {frange: [[-56, 0.12, 0.2, -0.08], [-40, 0.16, 0.2, -0.1], [-22, 0.22, 0.2, -0.1], [-6, 0.26, 0.2, -0.08], [10, 0.3, 0.18, -0.06], [28, 0.3, 0.16, 0.06], [46, 0.22, 0.18, 0.08], [60, 0.14, 0.2, 0.06]],
@@ -492,6 +497,43 @@ Object.assign(REGLAGES_ANIME, {
 	// la mère de Nino et Timo : brun moyen, frange balayée de côté, queue basse nouée dans la nuque
 	animeMereDP: {frange: [[-54, 0.48, 0.2, -0.1], [-34, 0.56, 0.19, -0.12], [-14, 0.63, 0.17, -0.12], [6, 0.66, 0.15, 0.08], [26, 0.63, 0.16, 0.1], [46, 0.54, 0.18, 0.1], [62, 0.42, 0.18, 0.06]],
 		fw: 0.36, cote: 0.12, coteY: -0.1, dos: -0.5, bombe: 1.0, dessus: 0.9, queueBasse: true, queueLong: 1.0, epi: 0.5, apex: true, nuqueK: 0.9, calotteK: 0.85},
+} as Partial<Record<CoifAnime, ReglageAnime>>);
+// ---- « Mon ange gardien, c'est la Mort » (v24, ville-absurde, 24/12/2026) : réglages ajoutés, rien ne change pour les coupes précédentes
+Object.assign(REGLAGES_ANIME, {
+	// Noé (18, 13 et 7 ans) : noir bleuté en bataille, mèches inégales qui rebiquent, gros épi au sommet ; tempes couvertes, yeux dégagés
+	animeNoeAN: {frange: [[-64, 0.3, 0.2, 0.14], [-46, 0.42, 0.18, -0.18], [-28, 0.38, 0.2, 0.18], [-10, 0.47, 0.16, -0.18], [8, 0.4, 0.2, 0.16], [26, 0.49, 0.16, -0.2], [44, 0.4, 0.19, 0.18], [62, 0.32, 0.18, -0.12]],
+		fw: 0.34, cote: 0.14, coteY: -0.04, dos: -0.52, bombe: 1.2, dessus: 1.15, epi: 0, apex: true, pointes: 12, rebelles: 1, nuqueK: 0.9, calotteK: 0.88},
+	// la Reine des anges : raie au milieu nette, longs cheveux lisses jusqu'au milieu du dos, deux longues mèches devant les épaules
+	animeReineAN: {frange: [[-14, 0.4, 0.18, -0.22], [-30, 0.28, 0.2, -0.2], [-48, 0.1, 0.22, -0.12], [-64, -0.1, 0.24, -0.06], [14, 0.4, 0.18, 0.22], [30, 0.28, 0.2, 0.2], [48, 0.1, 0.22, 0.12], [64, -0.1, 0.24, 0.06]],
+		fw: 0.36, cote: 0.12, coteY: -0.3, dos: -0.7, bombe: 0.9, dessus: 0.6, longs: -1.3, raie: 14, epi: 0, apex: true, nuqueK: 0.95, calotteK: 0.9,
+		encadrent: [[-72, -0.46, 0.2], [72, -0.46, 0.2]]},
+	// la maman : chignon lâche, frange séparée, mèches échappées devant les oreilles et dans la nuque
+	animeMamanAN: {frange: [[-62, 0.26, 0.2, -0.1], [-42, 0.42, 0.18, -0.16], [-22, 0.52, 0.15, -0.18], [18, 0.52, 0.15, 0.18], [38, 0.44, 0.18, 0.16], [60, 0.28, 0.2, 0.1]],
+		fw: 0.36, cote: 0.1, coteY: -0.02, dos: -0.4, bombe: 0.95, dessus: 0.8, chignon: true, chignonY: 0.1, chignonK: 1.35, epi: 0.4, apex: true, nuqueK: 0.95, calotteK: 0.88,
+		nuque: 5},
+	// anges gardiens : 1 = blonds aux épaules, 2 = roux longs, frange balayée
+	animeAngeAN1: {frange: [[-56, 0.3, 0.18, 0.06], [-38, 0.4, 0.17, 0.1], [-20, 0.44, 0.17, 0.1], [-2, 0.47, 0.16, 0.12], [16, 0.44, 0.17, 0.12], [34, 0.36, 0.18, 0.1], [54, 0.26, 0.19, 0.06]],
+		fw: 0.34, cote: 0.14, coteY: -0.2, dos: -0.55, bombe: 1.0, dessus: 0.8, longs: -0.85, epi: 0, apex: true, nuqueK: 0.95, calotteK: 0.9, encadrent: [[-74, -0.44, 0.16], [74, -0.44, 0.16]]},
+	animeAngeAN2: {frange: [[-60, 0.3, 0.19, -0.06], [-42, 0.42, 0.17, -0.12], [-24, 0.5, 0.16, -0.14], [-6, 0.55, 0.14, -0.12], [12, 0.54, 0.14, 0.1], [32, 0.44, 0.17, 0.12], [54, 0.3, 0.19, 0.06]],
+		fw: 0.36, cote: 0.12, coteY: -0.1, dos: -0.6, bombe: 1.0, dessus: 0.9, queue: true, queueK: 1.3, queueZ: 0.7, epi: 0.3, apex: true, nuqueK: 0.95, calotteK: 0.9},
+} as Partial<Record<CoifAnime, ReglageAnime>>);
+// ---- « Le sol de verre » (a63, Anime Cube, 24/12/2026) : réglages ajoutés, rien ne change pour les coupes précédentes
+Object.assign(REGLAGES_ANIME, {
+	// le héros ET son ami d'en bas (même coupe, deux couleurs) : en bataille, mèches qui rebiquent, grand épi au sommet
+	animeHerosSV: {frange: [[-64, 0.38, 0.2, 0.18], [-46, 0.53, 0.17, -0.18], [-27, 0.5, 0.19, 0.22], [-9, 0.6, 0.16, -0.18], [9, 0.52, 0.19, 0.2], [27, 0.61, 0.15, -0.2], [45, 0.51, 0.18, 0.22], [62, 0.38, 0.19, -0.14]],
+		fw: 0.34, cote: 0.14, coteY: -0.02, dos: -0.5, bombe: 1.18, dessus: 1.1, epi: 0, virgule: 1, apex: true, pointes: 9, rebelles: 1, nuqueK: 0.9, calotteK: 0.88},
+	animeAmiSV: {frange: [[-64, 0.38, 0.2, 0.18], [-46, 0.53, 0.17, -0.18], [-27, 0.5, 0.19, 0.22], [-9, 0.6, 0.16, -0.18], [9, 0.52, 0.19, 0.2], [27, 0.61, 0.15, -0.2], [45, 0.51, 0.18, 0.22], [62, 0.38, 0.19, -0.14]],
+		fw: 0.34, cote: 0.14, coteY: -0.02, dos: -0.5, bombe: 1.18, dessus: 1.1, epi: 0, virgule: -1, apex: true, pointes: 9, rebelles: 1, nuqueK: 0.9, calotteK: 0.88},
+	// la maire : grande coiffure laquée, mèche balayée d'un seul côté, chignon haut et rond sur le dessus
+	animeMaireSV: {frange: [[-60, 0.34, 0.2, -0.1], [-40, 0.52, 0.2, -0.2], [-18, 0.66, 0.2, -0.22], [6, 0.68, 0.2, -0.22], [30, 0.6, 0.2, -0.18], [54, 0.42, 0.18, -0.1]],
+		fw: 0.38, cote: 0.08, coteY: 0.06, dos: -0.35, bombe: 1.4, dessus: 1.7, chignon: true, chignonY: 0.62, chignonK: 2.4, epi: 0, apex: true, nuqueK: 0.95, calotteK: 0.92},
+	// la femme à la couverture : longs cheveux, raie au milieu, deux mèches devant les épaules
+	animeDameSV: {frange: [[-14, 0.42, 0.18, -0.22], [-30, 0.3, 0.2, -0.2], [-48, 0.14, 0.22, -0.12], [-64, -0.06, 0.24, -0.06], [14, 0.42, 0.18, 0.22], [30, 0.3, 0.2, 0.2], [48, 0.14, 0.22, 0.12], [64, -0.06, 0.24, 0.06]],
+		fw: 0.38, cote: 0.12, coteY: -0.3, dos: -0.7, bombe: 0.8, dessus: 0.35, longs: -1.1, raie: 7, epi: 0, apex: true, nuqueK: 0.95, calotteK: 0.9,
+		encadrent: [[-72, -0.5, 0.18], [72, -0.5, 0.18]]},
+	// la petite fille d'au-dessus : frange ronde et deux couettes hautes
+	animeFilleSV: {frange: [[-50, 0.34, 0.18, 0.04], [-30, 0.38, 0.18, 0.04], [-10, 0.4, 0.18, 0.04], [10, 0.4, 0.18, -0.04], [30, 0.38, 0.18, -0.04], [50, 0.34, 0.18, -0.04]],
+		fw: 0.36, cote: 0.1, coteY: -0.02, dos: -0.4, bombe: 1.1, dessus: 0.9, couettesHautes: true, couettesY: 0.3, epi: 0.4, apex: true, nuqueK: 0.95, calotteK: 0.9},
 } as Partial<Record<CoifAnime, ReglageAnime>>);
 const cacheGeo = new Map<string, THREE.BufferGeometry>();
 export const coiffure = (style: Coif, couleur: string, couleur2?: string): THREE.BufferGeometry | null => {
@@ -771,6 +813,26 @@ export const coiffure = (style: Coif, couleur: string, couleur2?: string): THREE
 				const az = 100 + (160 * i) / Math.max(1, Math.ceil(n * 0.7) - 1), h = HH * 0.82 + r() * 0.08;
 				gs.push(meche([dir(az, 0.4, 0.56), dir(az, 0.58, 0.68), dir(az, 0.78, (0.68 + h) / 2), dir(az, 0.96, h - 0.08)], 0.38, 0.26, 0.04, 2, b, 0.92 + r() * 0.16, true, true, true));
 			}
+		}
+		// (24/12/2026, a63) la mèche en virgule : forme pleine dans le plan de face, épaisse à la base, pointe fine recourbée
+		if (R.virgule) {
+			const d = R.virgule, f = new THREE.Shape();
+			f.moveTo(-0.23 * d, 0.62);
+			f.bezierCurveTo(-0.18 * d, 0.84, -0.1 * d, 1.08, 0.14 * d, 1.14);
+			f.bezierCurveTo(0.32 * d, 1.18, 0.48 * d, 1.12, 0.6 * d, 0.95);
+			f.bezierCurveTo(0.45 * d, 1.02, 0.33 * d, 1.02, 0.23 * d, 0.96);
+			f.bezierCurveTo(0.16 * d, 0.88, 0.17 * d, 0.76, 0.19 * d, 0.62);
+			f.closePath();
+			const g = new THREE.ExtrudeGeometry(f, {depth: 0.16, bevelEnabled: true, bevelSize: 0.012, bevelThickness: 0.05, bevelSegments: 3, curveSegments: 20});
+			g.translate(0, 0, -0.08);
+			// la mèche s'affine vers la pointe et tourne un peu : elle garde du volume de trois quarts et de profil
+			const Q = g.getAttribute("position");
+			for (let i = 0; i < Q.count; i++) Q.setZ(i, Q.getZ(i) * (1 - 0.82 * Math.min(1, Math.max(0, (Q.getY(i) - 0.7) / 0.45))));
+			g.rotateY(-0.42 * d); g.computeVertexNormals();
+			const n = g.getAttribute("position").count, col = new Float32Array(n * 3), uv = new Float32Array(n * 2), P = g.getAttribute("position");
+			for (let i = 0; i < n; i++) {col.set([b.r * 2, b.g * 2, b.b * 2], i * 3); uv.set([0.5, Math.min(1, Math.max(0, (P.getY(i) - 0.66) / 0.56))], i * 2);}
+			g.setAttribute("color", new THREE.BufferAttribute(col, 3)); g.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
+			gs.push(g);
 		}
 		const SOM = V(0.04, 0.68, -0.12), E = R.epi ?? 1;
 		if (E > 0) for (const [dx, dz, h, w] of [[0.04, -0.16, 0.3, 0.2], [0.17, -0.08, 0.22, 0.17], [-0.12, -0.12, 0.2, 0.15]] as [number, number, number, number][]) {
@@ -1144,3 +1206,16 @@ const coupeLisse = (style: CoifLisse, b: THREE.Color, b2: THREE.Color, r: () => 
 	}
 	return gs;
 };
+
+// ---- « Le prix des cadeaux » (v25, ville-absurde, 24/12/2026) : ajouts seulement
+// la mère (vieille et jeune) : même base (raie au milieu, frange en rideau qui dégage le front, deux mèches libres devant les oreilles) ;
+// le chignon bas (vieille) et la longue chevelure en demi-queue (jeune) sont des pièces animées d'AccessoiresEtoile
+Object.assign(REGLAGES_ANIME, {
+	animeEtoileMere: {frange: [[-64, 0.2, 0.2, -0.1], [-48, 0.42, 0.16, -0.2], [-30, 0.56, 0.1, -0.26], [28, 0.56, 0.1, 0.26], [46, 0.42, 0.16, 0.2], [62, 0.22, 0.2, 0.1]],
+		fw: 0.36, cote: 0.06, coteY: 0.0, dos: -0.34, bombe: 0.8, dessus: 0.55, apex: true, raie: 14, epi: 0, nuqueK: 0.95, calotteK: 0.9,
+		encadrent: [[-72, -0.5, 0.13], [72, -0.5, 0.13]]},
+} as Partial<Record<CoifAnime, ReglageAnime>>);
+/** Ruban de cheveux libre (mêmes mèches que les coupes anime), pour des pièces de coiffure animées posées en `extraTete` : points dans
+ *  le repère de la tête, couleur des sommets blanche (la teinte vient de la matière). Géométrie neuve : à garder en cache par l'appelant. */
+export const rubanCheveux = (pts: [number, number, number][], w: number, k = 1) =>
+	meche(pts.map(([x, y, z]) => V(x, y, z)), w, w * 0.8, 0.04, 2, new THREE.Color(1, 1, 1), k, true, true, true);

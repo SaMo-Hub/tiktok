@@ -1,0 +1,8 @@
+[
+  {"nom": "La fille qui arrête la pluie", "motif": "FillePluie|FPAC|fille-pluie"},
+  {"nom": "Le dos", "motif": "^Dos|t4/dos/"},
+  {"nom": "Le mur interdit", "motif": "^MurI|t4/muri/"},
+  {"nom": "Sept jours dans son corps", "motif": "^SeptJours|t4/sept-jours/"},
+  {"nom": "Dix pas", "motif": "^DixPas|t4/dix-pas/"},
+  {"nom": "Mon ange gardien, c'est la Mort", "motif": "AN$|index-v24|t4/ange-mort/"}
+]

@@ -6,6 +6,7 @@ Essai hors chaînes (pas un workspace npm : il utilise le `node_modules` de la r
 
 Ce fichier est relu à chaque appel de chaque session : il ne garde que ce qui sert à fabriquer un épisode t4. Le reste est dans `docs/`, texte intact :
 
+- `docs/style-fusion.md` (24/12/2026) : **référence du style fusion** (lumière douce + contour noir, proportions humaines, yeux communs, iris par personnage, ambiances, commandes). À lire avant tout plan de fabrication dans ce style.
 - `docs/kit-t3-et-studio.md` : tournage Roblox Studio, images fixes, style t3 (`Perso.tsx`, `CouleurP1/P2`, `OmbreP1`, `Cauchemar`, `Habillage.tsx`, `levres()`). À lire avant de toucher un épisode t3 ou Studio.
 - `docs/kit-t4-visages.md` : visages dessinés dans Figma, variantes et études d'yeux, yeux de Sacha, visages animés v2 (`VisageAnime.ts`, `Yeux5.ts`, chaîne `outils/yeux2/`, ajouter un personnage). À lire avant de créer ou modifier un visage, des yeux ou une expression.
 - `docs/kit-t4-tenues.md` : coiffure `anime`, pièces de tenue 3D (`Vetements4.ts`), tenues de Milo et Côme, pièces réutilisables (`Tenues4.ts`), manches, coupes des figurants. À lire avant de créer ou modifier une tenue, une coiffure ou un figurant (avec `docs/personnages-t4.md`).

@@ -37,7 +37,8 @@ export type Visage = {
 	sourcils?: [number, number]; taches?: boolean; joues?: number; moustache?: boolean; monocle?: boolean; cils?: boolean; ride?: boolean;
 	/** yeux de EssaiDouxYeux (absent = yeux ronds de A) ; `trait` = sourcil effilé [hauteur, pente, épaisseur, arc] ; `sansNez` */
 	yeux?: Yeux; trait?: [number, number, number, number?]; sansNez?: boolean; encreSourcil?: string; levres?: string; cicatrice?: boolean; /** finesse du canevas : × 1024 (défaut 2) */ def?: number;
-	/** second sourcil (côté gauche de la tête, à droite de l'image) s'il diffère ; décalage vertical des yeux (px, + = bas) ; larme 0-1 */ trait2?: [number, number, number, number?]; oeilDy?: number; larme?: number; /** visage animé : nom du personnage, une seule toile réutilisée et repeinte à chaque image */ anime?: string; /** ombre de contact de la frange : hauteur de la lisière (unité de tête) */ ombre?: number;
+	/** second sourcil (côté gauche de la tête, à droite de l'image) s'il diffère ; décalage vertical des yeux (px, + = bas) ; larme 0-1 */ trait2?: [number, number, number, number?]; oeilDy?: number; larme?: number; /** vraies larmes qui coulent des deux yeux, 0-1 (absent = rendu inchangé) */ coulee?: number; /** visage animé : nom du personnage, une seule toile réutilisée et repeinte à chaque image */ anime?: string; /** ombre de contact de la frange : hauteur de la lisière (unité de tête) */ ombre?: number;
+	/** « Le dos » (a57) : cicatrices [x0, y0, x1, y1, largeur] (unité de tête), cernes 0-1, sans bouche peinte (bec) */ griffes?: [number, number, number, number, number][]; cernes?: number; sansBouche?: boolean;
 };
 const U = 860;
 const peindreVisage = (g: G, v: Visage) => {
@@ -47,6 +48,12 @@ const peindreVisage = (g: G, v: Visage) => {
 	joue(-0.35); joue(0.35);
 	if (v.ombre !== undefined) {const d = g.createLinearGradient(0, Y(v.ombre), 0, Y(v.ombre - 0.13)); d.addColorStop(0, "rgba(120,44,40,0.5)"); d.addColorStop(0.4, "rgba(130,52,44,0.2)"); d.addColorStop(1, "rgba(130,52,44,0)"); g.fillStyle = d; g.fillRect(0, Y(v.ombre) - 120, S, 120 + 0.13 * U);}
 	if (v.taches) {g.fillStyle = "rgba(170,92,52,0.55)"; for (const s of [-1, 1]) for (const [x, y] of [[0.27, -0.13], [0.33, -0.17], [0.39, -0.12], [0.23, -0.18], [0.36, -0.215]]) {g.beginPath(); g.arc(X(s * x), Y(y), 7, 0, 7); g.fill();}}
+	if (v.cernes) for (const s of [-1, 1]) {g.save(); g.translate(X(s * 0.215), Y(-0.085) + (v.oeilDy ?? 0)); g.scale(1, 0.42); const d = g.createRadialGradient(0, 0, 20, 0, 0, 150); d.addColorStop(0, `rgba(112,62,92,${0.5 * v.cernes})`); d.addColorStop(0.6, `rgba(112,62,92,${0.26 * v.cernes})`); d.addColorStop(1, "rgba(112,62,92,0)"); g.fillStyle = d; g.fillRect(-160, -160, 320, 320); g.restore();}
+	for (const [x0, y0, x1, y1, w] of v.griffes ?? []) for (const [c, k, dx] of [["rgba(150,62,52,0.34)", 1.9, 0], ["rgba(168,70,62,0.95)", 1, 0], ["rgba(255,226,206,0.75)", 0.3, w * 0.22]] as const) {
+		// cicatrice : fuseau refermé, bord rougi, filet clair
+		const nx = y1 - y0, ny = -(x1 - x0), l = Math.hypot(nx, ny) || 1, e = (w * k) / l, cx = (x0 + x1) / 2 + nx * 0.07, cy = (y0 + y1) / 2 + ny * 0.07;
+		g.fillStyle = c; g.beginPath(); g.moveTo(X(x0 + dx), Y(y0)); g.quadraticCurveTo(X(cx + nx * e + dx), Y(cy + ny * e), X(x1 + dx), Y(y1)); g.quadraticCurveTo(X(cx - nx * e + dx), Y(cy - ny * e), X(x0 + dx), Y(y0)); g.fill();
+	}
 	const ex = 0.215, ey = 0.03;
 	for (const s of [-1, 1]) {
 		g.save(); g.translate(X(s * ex), Y(ey) + (v.oeilDy ?? 0));
@@ -76,12 +83,18 @@ const peindreVisage = (g: G, v: Visage) => {
 	if (!v.sansNez) {g.strokeStyle = "rgba(150,72,48,0.6)"; g.lineWidth = 9; g.beginPath(); g.arc(X(0), Y(-0.12), 20, 0.25, Math.PI - 0.25); g.stroke();}
 	const mx = X(0), my = Y(-0.285);
 	const ouverte = (l: number, h: number, haut: number) => {const q = new Path2D(); q.moveTo(mx - l, my - haut); q.quadraticCurveTo(mx, my + haut * 0.4, mx + l, my - haut); q.bezierCurveTo(mx + l * 0.95, my + h, mx - l * 0.95, my + h, mx - l, my - haut); q.closePath(); g.save(); g.fillStyle = "#6b1c22"; g.fill(q); g.clip(q); g.fillStyle = "#c94a48"; g.beginPath(); g.ellipse(mx, my + h * 0.85, l * 0.62, h * 0.42, 0, 0, 7); g.fill(); g.fillStyle = "#fffaf0"; g.fillRect(mx - l, my - haut - 6, 2 * l, haut + h * 0.16); g.restore(); g.strokeStyle = noir; g.lineWidth = 11; g.stroke(q);};
+	if (v.coulee) for (const s of [-1, 1]) {
+		const x = X(s * 0.222), y = Y(-0.075), L = 300 * v.coulee, d = g.createLinearGradient(0, y, 0, y + L); d.addColorStop(0, "rgba(196,232,255,0.95)"); d.addColorStop(1, "#8accff");
+		g.beginPath(); g.moveTo(x - 24, y); g.bezierCurveTo(x - 12, y + L * 0.3, x - 20, y + L * 0.7, x - 21, y + L); g.arc(x, y + L, 21, Math.PI, 0, true); g.bezierCurveTo(x + 18, y + L * 0.7, x + 12, y + L * 0.3, x + 24, y); g.quadraticCurveTo(x, y + 14, x - 24, y); g.closePath();
+		g.fillStyle = d; g.fill(); g.strokeStyle = "rgba(52,84,128,0.8)"; g.lineWidth = 5; g.stroke(); g.strokeStyle = "rgba(255,255,255,0.9)"; g.lineWidth = 6; g.lineCap = "round"; g.beginPath(); g.moveTo(x - 7, y + L * 0.3); g.lineTo(x - 8, y + L * 0.95); g.stroke();
+	}
 	if (v.larme) {
 		// larme : perle claire qui déborde de la paupière du bas et glisse sur la joue
 		const k = v.larme, x = X(-0.3), y0 = Y(-0.05), y = y0 + 95 * k, r = 17 + 7 * k; g.fillStyle = "rgba(214,238,255,0.5)"; g.beginPath(); g.moveTo(x - 5, y0); g.quadraticCurveTo(x - 9, (y0 + y) / 2, x - 8, y); g.lineTo(x + 8, y); g.quadraticCurveTo(x + 7, (y0 + y) / 2, x + 5, y0); g.closePath(); g.fill();
 		g.beginPath(); g.moveTo(x, y - r * 2.1); g.bezierCurveTo(x + r * 0.5, y - r, x + r, y - r * 0.4, x + r, y + r * 0.2); g.arc(x, y + r * 0.2, r, 0, Math.PI); g.bezierCurveTo(x - r, y - r * 0.4, x - r * 0.5, y - r, x, y - r * 2.1); g.closePath(); g.fillStyle = "#86c8ff"; g.fill(); g.strokeStyle = "rgba(52,84,128,0.85)"; g.lineWidth = 5; g.stroke(); g.fillStyle = "#ffffff"; g.beginPath(); g.ellipse(x - r * 0.35, y + r * 0.05, r * 0.2, r * 0.36, 0.3, 0, 7); g.fill();
 	}
-	if (typeof v.bouche === "object") {g.save(); g.translate(mx, my); dessinerBouche(g, v.bouche, v.levres ?? ((v.yeux && "encre" in v.yeux ? v.yeux.encre : undefined) ?? "#1c1114")); g.restore();}
+	if (v.sansBouche) {/* bec ou museau modelé */}
+	else if (typeof v.bouche === "object") {g.save(); g.translate(mx, my); dessinerBouche(g, v.bouche, v.levres ?? ((v.yeux && "encre" in v.yeux ? v.yeux.encre : undefined) ?? "#1c1114")); g.restore();}
 	else if (v.bouche === "ravi") ouverte(84, 92, 14);
 	else if (v.bouche === "chante") {g.fillStyle = "#6b1c22"; g.beginPath(); g.ellipse(mx, my + 14, 74, 92, 0, 0, 7); g.save(); g.fill(); g.clip(); g.fillStyle = "#c94a48"; g.beginPath(); g.ellipse(mx, my + 86, 58, 44, 0, 0, 7); g.fill(); g.fillStyle = "#fffaf0"; g.fillRect(mx - 80, my - 90, 160, 36); g.restore(); g.strokeStyle = "#b8463e"; g.lineWidth = 17; g.stroke();}
 	else if (v.bouche === "etonne") {g.fillStyle = "#6b1c22"; g.beginPath(); g.ellipse(mx, my + 6, 34, 42, 0, 0, 7); g.fill(); g.strokeStyle = noir; g.lineWidth = 9; g.stroke();}
@@ -117,6 +130,8 @@ const visageAnime = (v: Visage) => {
 	if (e.k !== k) {const g = e.c.getContext("2d")!; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, D, D); g.save(); g.scale(D / 1024, D / 1024); peindreVisage(g, v); g.restore(); e.t.needsUpdate = true; e.k = k;}
 	return e.m;
 };
+/** Matière d'un visage animé, pour une plaque d'une autre forme (« Le dos »). */
+export {visageAnime as matVisageAnime, plaqueVisage, U as U_VISAGE, ACIER, ACIER2, mats2 as OR_CAPE, LAME, geoSoulier, boite3};
 export const VisagePeint: React.FC<{v: Visage}> = ({v}) => {
 	if (v.anime) return <mesh geometry={plaqueVisage()} material={visageAnime(v)} receiveShadow renderOrder={2} />;
 	const k = JSON.stringify(v); let m = matsVis.get(k); const D = 1024 * (v.def ?? 2);
@@ -257,10 +272,10 @@ export const Botte: React.FC<{c: string; bord?: THREE.Material; semelle?: string
 const Pied: React.FC<{c: string; pantalon?: string}> = ({c, pantalon}) => <><Soulier c={c} />{pantalon && <Ourlet m={etoffe(pantalon, 0, 0.92)} revers={etoffe("#" + new THREE.Color(pantalon).multiplyScalar(0.92).getHexString(), 0, 0.92)} />}</>;
 const BASE = {nom: "ed", t: 1, ampl: 0, ouverts: true as const, visageNu: true, teteCarree: K_TETE, coiffure: "chauve" as const, cheveux: "#000000"};
 const tete = (v: Visage, coiffe: React.ReactNode) => <><VisagePeint v={v} />{coiffe}{[-1, 1].map((s) => <mesh key={s} geometry={rond(0.13, 0.3, 0.24, 0.06)} position={[s * 0.62, -0.02, 0.0]} castShadow receiveShadow><meshStandardMaterial color={v.peau} roughness={0.62} /></mesh>)}</>;
-export const Heros: React.FC<{coiffe?: React.ReactNode; pos: P3; lacet: number; taille?: number; plaque?: string; epauleG?: [number, number]; a: Angles4; visage?: Partial<Visage>; mainD?: PoseMain; mainG?: PoseMain; doigtsD?: boolean; doigtsG?: boolean; tourneD?: number; tourneG?: number; poignetD?: P3; poignetG?: P3; tientD?: React.ReactNode; tientG?: React.ReactNode; chevD?: P3; chevG?: P3}> = (p) => {
+export const Heros: React.FC<{coiffe?: React.ReactNode; pos: P3; lacet: number; taille?: number; plaque?: string; epauleG?: [number, number]; epauleD?: [number, number]; a: Angles4; visage?: Partial<Visage>; mainD?: PoseMain; mainG?: PoseMain; doigtsD?: boolean; doigtsG?: boolean; tourneD?: number; tourneG?: number; poignetD?: P3; poignetG?: P3; tientD?: React.ReactNode; tientG?: React.ReactNode; chevD?: P3; chevG?: P3}> = (p) => {
 	const v: Visage = {peau: "#f0bd98", iris: "#3d7f7a", sourcil: "#7a4c28", oeil: "rond", bouche: "ravi", taches: true, ep: 1.25, sourcils: [16, -6], regard: [0, 0.35], ...p.visage}, or = GALON, man = etoffe("#1d6878", 0.5, 0.88);
 	const ouverte: PoseMain = {plis: [0, 0.06, 0.02, 0.05, 0.12], ecart: 9};
-	return <Perso4 {...BASE} peau={v.peau} habit={{type: "mesure", modele: "edAnatole", c1: "#f2e7d2", gant: "#f2e7d2"}} pos={p.pos} lacet={p.lacet} taille={p.taille ?? 1} corpsK={0.8} manche={0.5} epauleG={p.epauleG} a={p.a}
+	return <Perso4 {...BASE} peau={v.peau} habit={{type: "mesure", modele: "edAnatole", c1: "#f2e7d2", gant: "#f2e7d2"}} pos={p.pos} lacet={p.lacet} taille={p.taille ?? 1} corpsK={0.8} manche={0.5} epauleG={p.epauleG} epauleD={p.epauleD} a={p.a}
 		extraTete={tete(v, <CheveuxAnatole />)} extraBuste={<Gilet nom={p.plaque} />} extraBassin={<Bassin c="#6b5a4c" />} jambeK={0.3} extraPiedD={<Cheville.Provider value={p.chevD ?? null}><Pied c="#7a4a2c" pantalon="#6b5a4c" /></Cheville.Provider>} extraPiedG={<Cheville.Provider value={p.chevG ?? null}><Pied c="#7a4a2c" pantalon="#6b5a4c" /></Cheville.Provider>}
 		objetD={<Main droite doigts={p.doigtsD} pose={p.mainD ?? ouverte} m={etoffe(v.peau, 0, 0.62)} manchette={man} lisere={or} tourne={p.tourneD} poignet={p.poignetD}>{p.tientD}</Main>} objetG={<Main doigts={p.doigtsG} pose={p.mainG ?? ouverte} m={etoffe(v.peau, 0, 0.62)} manchette={man} lisere={or} tourne={p.tourneG} poignet={p.poignetG}>{p.tientG}</Main>} />;
 };

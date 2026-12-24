@@ -29,7 +29,7 @@ const vitre = () => toile("edr-vitre", 128, 192, (g) => {
 	for (const s of [0, 1]) {g.save(); if (s) {g.translate(128, 0); g.scale(-1, 1);} g.fillStyle = "#efe2c8"; g.beginPath(); g.moveTo(0, 0); g.lineTo(58, 0); g.quadraticCurveTo(46, 90, 14, 120); g.lineTo(18, 192); g.lineTo(0, 192); g.fill(); g.strokeStyle = "rgba(120,90,60,0.35)"; g.lineWidth = 2; for (let i = 0; i < 4; i++) {g.beginPath(); g.moveTo(10 + i * 12, 0); g.quadraticCurveTo(10 + i * 8, 80, 4 + i * 3, 118); g.stroke();} g.restore();}
 });
 const cacheMat = new Map<string, THREE.MeshStandardMaterial>();
-const matRue = (m: Mat, gris: number): THREE.MeshStandardMaterial => {
+export const matRue = (m: Mat, gris: number): THREE.MeshStandardMaterial => {
 	const k = m + gris; let r = cacheMat.get(k); if (r) return r;
 	const S = (o: THREE.MeshStandardMaterialParameters) => new THREE.MeshStandardMaterial({vertexColors: true, ...o});
 	r = m === "mur" ? S({map: bruit("crepi", 236, 0.16, 60), bumpMap: bruit("crepiB", 128, 0.2, 40), bumpScale: 1.2, roughness: 0.95})
@@ -68,7 +68,7 @@ const CREME = "#efe3cc", FER = "#2b2a2d";
 const FLEURS = ["#d8483a", "#f0a63a", "#f2d9d0", "#c95a86"];
 const arcGeo = (R: number, e: number, prof: number) => {const s = new THREE.Shape(); s.absarc(0, 0, R + e, 0, Math.PI, false); s.absarc(0, 0, R, Math.PI, 0, true); return new THREE.ExtrudeGeometry(s, {depth: prof, bevelEnabled: true, bevelSize: 0.015, bevelThickness: 0.015, bevelSegments: 2, curveSegments: 14});};
 const demiDisque = (R: number) => {const s = new THREE.Shape(); s.absarc(0, 0, R, 0, Math.PI, false); return new THREE.ShapeGeometry(s, 14);};
-const touffe = (b: Bati, x: number, y: number, z: number, w: number, r: () => number, fl: string) => {
+export const touffe = (b: Bati, x: number, y: number, z: number, w: number, r: () => number, fl: string) => {
 	const n = Math.round(w * 11);
 	for (let i = 0; i < n; i++) b.add("feuille", gl(0.27 + r() * 0.06, 0.38, 0.24 + r() * 0.1), new THREE.IcosahedronGeometry(0.09 + r() * 0.05, 1), [x + (r() - 0.5) * w, y + r() * 0.12, z + (r() - 0.5) * 0.16]);
 	for (let i = 0; i < n; i++) b.add("feuille", fl, new THREE.IcosahedronGeometry(0.045 + r() * 0.025, 1), [x + (r() - 0.5) * w, y + 0.1 + r() * 0.12, z + (r() - 0.35) * 0.26]);
@@ -255,8 +255,8 @@ export const Paves: React.FC<{gris: number; de?: number; a?: number}> = ({gris, 
 	return <primitive object={im} />;
 };
 /** Nuages en grappes de boules douces. */
-const nuageGeo = (g0: number) => {const k = "nuage" + g0; let g = cacheGeo.get(k); if (!g) {const r = alea(g0), L: THREE.BufferGeometry[] = []; for (let i = 0; i < 26; i++) {const x = (r() + r() - 1) * 1.5, s = 0.55 * (1 - Math.abs(x) / 1.9) * (0.6 + r() * 0.6), q = new THREE.IcosahedronGeometry(s, 4); q.translate(x, s * 0.45 + r() * 0.28 * (1 - Math.abs(x) / 1.6), (r() - 0.5) * 0.7); L.push(q);} g = mergeGeometries(L)!; cacheGeo.set(k, g);} return g;};
-const Ciel: React.FC<{haut: string; milieu: string; bas: string}> = ({haut, milieu, bas}) => {
+export const nuageGeo = (g0: number) => {const k = "nuage" + g0; let g = cacheGeo.get(k); if (!g) {const r = alea(g0), L: THREE.BufferGeometry[] = []; for (let i = 0; i < 26; i++) {const x = (r() + r() - 1) * 1.5, s = 0.55 * (1 - Math.abs(x) / 1.9) * (0.6 + r() * 0.6), q = new THREE.IcosahedronGeometry(s, 4); q.translate(x, s * 0.45 + r() * 0.28 * (1 - Math.abs(x) / 1.6), (r() - 0.5) * 0.7); L.push(q);} g = mergeGeometries(L)!; cacheGeo.set(k, g);} return g;};
+export const Ciel: React.FC<{haut: string; milieu: string; bas: string}> = ({haut, milieu, bas}) => {
 	const m = useMemo(() => new THREE.ShaderMaterial({side: THREE.BackSide, depthWrite: false, fog: false, toneMapped: false, uniforms: {a: {value: new THREE.Color(haut)}, b: {value: new THREE.Color(milieu)}, c: {value: new THREE.Color(bas)}}, vertexShader: "varying vec3 d; void main() {d = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);}", fragmentShader: "varying vec3 d; uniform vec3 a, b, c; void main() {float y = normalize(d).y; vec3 k = mix(c, b, smoothstep(-0.02, 0.22, y)); k = mix(k, a, smoothstep(0.2, 0.75, y)); gl_FragColor = vec4(k, 1.0);}"}), [haut, milieu, bas]);
 	return <mesh material={m} renderOrder={-10}><sphereGeometry args={[700, 32, 24]} /></mesh>;
 };

@@ -5,7 +5,7 @@ import * as THREE from "three";
 import {Angles4, Perso4} from "./EssaiDouxPerso4";
 import {LAITON, rond} from "./EssaiDouxRue";
 import {aReflet} from "./EssaiDouxRendu";
-import {Meche, cone, geoCheveux, mailler, smax, smin} from "./EssaiDouxSdf";
+import {PoseMain, Meche, cone, geoCheveux, mailler, smax, smin} from "./EssaiDouxSdf";
 import {Cheville, ME, BASE, Bassin, Botte, Bouton, COLROND, Chaine, Costume, DS, GALON, M, Main, Pied, SPH, Visage, dirs, etoffe, extr, lis, nappe, surfaceCape, tete, verni} from "./EssaiDouxTroupe";
 import {MODELES_TENUE} from "./Tenues4";
 import {G, alea} from "./Tex4";
@@ -20,17 +20,21 @@ const uni = (nom: string, haut: string, bas: string, bras = haut) => {
 };
 const G_ = new Map<string, THREE.BufferGeometry>();
 const geo = (k: string, f: () => THREE.BufferGeometry) => {let g = G_.get(k); if (!g) {g = f(); G_.set(k, g);} return g;};
-const cheveux = (reflet: string, rug = 0.5) => new THREE.MeshPhysicalMaterial({vertexColors: true, roughness: rug, sheen: 0.4, sheenRoughness: 0.4, sheenColor: new THREE.Color(reflet)});
+export const cheveux = (reflet: string, rug = 0.5) => new THREE.MeshPhysicalMaterial({vertexColors: true, roughness: rug, sheen: 0.4, sheenRoughness: 0.4, sheenColor: new THREE.Color(reflet)});
 const ARGENT = aReflet(new THREE.MeshStandardMaterial({color: "#b9c0cc", metalness: 0.9, roughness: 0.32}), 1.1);
-export type PersoProps = {pos: P3; lacet?: number; a: Angles4; yeux?: Yeux; visage?: Partial<Visage>; /** extrait animé : rotation de chaque chaussure autour de la cheville (rad) */ chevD?: P3; chevG?: P3};
+export type PersoProps = {pos: P3; lacet?: number; a: Angles4; yeux?: Yeux; visage?: Partial<Visage>; /** extrait animé : rotation de chaque chaussure autour de la cheville (rad) */ chevD?: P3; chevG?: P3; /** vraie main gauche ouverte (plis, tour et flexion du poignet en degrés) ; absent = main cubique */ paumeG?: {pose: PoseMain; tourne?: number; poignet?: P3}};
 
+/** (23/12/2026) Corps de remplacement (proportions plus humaines, `SilhouetteTroupe.tsx`) ; absent = corps habituel, rien ne change. */
+export type CorpsProps = PersoProps & {v: Visage; coiffe: React.ReactNode; modele: string; manche: string; main: string; poignet?: THREE.Material; lisere?: THREE.Material; corpsK: number; taille: number; kx?: number; kz?: number; buste: React.ReactNode; bassin?: React.ReactNode; pied: React.ReactNode; bas: string; tientD?: React.ReactNode; jaugeMain?: number};
+export const CorpsAlt = React.createContext<React.FC<CorpsProps> | null>(null);
 /** Corps commun : `kx`/`kz` = carrure (tout le personnage), `corpsK` = corps par rapport à la tête (0,8 enfant … 1,1 adulte massif). */
-const Corps: React.FC<PersoProps & {v: Visage; coiffe: React.ReactNode; modele: string; manche: string; main: string; poignet?: THREE.Material; lisere?: THREE.Material; corpsK: number; taille: number; kx?: number; kz?: number; buste: React.ReactNode; bassin?: React.ReactNode; pied: React.ReactNode; bas: string; tientD?: React.ReactNode; jaugeMain?: number}> = (p) => {
+export const Corps: React.FC<PersoProps & {v: Visage; coiffe: React.ReactNode; modele: string; manche: string; main: string; poignet?: THREE.Material; lisere?: THREE.Material; corpsK: number; taille: number; kx?: number; kz?: number; buste: React.ReactNode; bassin?: React.ReactNode; pied: React.ReactNode; bas: string; tientD?: React.ReactNode; jaugeMain?: number}> = (p) => {
+	const Alt = React.useContext(CorpsAlt); if (Alt) return <Alt {...p} />;
 	const mm = etoffe(p.main, 0.1, 0.62), v = {...p.v, ...(p.yeux ? {yeux: p.yeux} : {}), ...p.visage};
 	return (<group position={p.pos} rotation={[0, THREE.MathUtils.degToRad(p.lacet ?? 0), 0]} scale={[p.kx ?? 1, 1, p.kz ?? 1]}>
 		<Perso4 {...BASE} peau={v.peau} habit={{type: "mesure", modele: p.modele, c1: p.manche, gant: p.manche}} pos={[0, 0, 0]} lacet={0} taille={p.taille} corpsK={p.corpsK} manche={0.5} a={p.a}
 			extraTete={tete(v, p.coiffe)} extraBuste={<>{p.buste}</>} extraBassin={<><Bassin c={p.bas} />{p.bassin}</>} jambeK={0.3} extraPiedD={<Cheville.Provider value={p.chevD ?? null}>{p.pied}</Cheville.Provider>} extraPiedG={<Cheville.Provider value={p.chevG ?? null}>{p.pied}</Cheville.Provider>}
-			objetD={<Main droite m={mm} manchette={p.poignet} lisere={p.lisere}>{p.tientD}</Main>} objetG={<Main m={mm} manchette={p.poignet} lisere={p.lisere} />} />
+			objetD={<Main droite m={mm} manchette={p.poignet} lisere={p.lisere}>{p.tientD}</Main>} objetG={<Main m={mm} manchette={p.poignet} lisere={p.lisere} doigts={!!p.paumeG} pose={p.paumeG?.pose} tourne={p.paumeG?.tourne} poignet={p.paumeG?.poignet} />} />
 	</group>);
 };
 /** Point de la surface de la tête carrée dans la direction (azimut, site), à `k` fois la surface. */
@@ -39,7 +43,7 @@ const sousVisage = {oeil: "rond" as const, sansNez: true};
 
 // ---------------------------------------------------------------- a) le Dresseur : maigre, long manteau prune, cheveux longs plaqués en arrière
 /** Sillons d'un peigne : gros brins irréguliers + fins, le long de la direction où `a` (rad) est constant. */
-const sillons = (a: number, n: number, e = 0.02) => e * Math.cos(a * n + 0.7 * Math.sin(a * n * 0.37)) + e * 0.22 * Math.cos(a * n * 4.3);
+export const sillons = (a: number, n: number, e = 0.02) => e * Math.cos(a * n + 0.7 * Math.sin(a * n * 0.37)) + e * 0.22 * Math.cos(a * n * 4.3);
 const lisses = (): Meche[] => {
 	const L: Meche[] = [];
 	// longueurs, épaisseurs et courbures toutes différentes : une nuque coiffée, pas un peigne
@@ -100,7 +104,7 @@ export const Brute: React.FC<PersoProps> = (p) => {const [bB, hB] = bouchePoilue
 const MAT_ROUX = cheveux("#ffb27a", 0.62);
 
 // ---------------------------------------------------------------- c) la fille au chevalier de feu : grandes tresses, robe-salopette vermillon
-const raie = (): Meche[] => {
+export const raie = (): Meche[] => {
 	const L: Meche[] = []; for (const s of [-1, 1]) L.push({a: [s * 0.07, 0.6, 0.66], b: [s * 0.56, 0.6, 0.8], c: [s * 0.625, 0.0, 0.6], r: 0.08, ra: 0.05, lisse: true}, {a: [s * 0.58, 0.28, 0.68], b: [s * 0.7, 0.0, 0.7], c: [s * 0.59, -0.27, 0.615], r: 0.036, ra: 0.02, lisse: true});
 	return L;
 };
@@ -134,7 +138,7 @@ export const Fille: React.FC<PersoProps> = (p) => (<Corps {...p} corpsK={0.8} ta
 	pied={<Botte c="#8a4a2a" bord={etoffe("#f6ead2", 0.6)} />} />);
 
 // ---------------------------------------------------------------- d) le garçon au golem : coupe au bol, gros pull bleu
-const bol = (): Meche[] => {
+export const bol = (): Meche[] => {
 	// frange balayée vers sa gauche : mèches larges qui se chevauchent, longueurs inégales ; pattes devant les oreilles ; pointes sur la nuque
 	// tout part du crâne : racines dans la tête, corps des mèches au ras des tempes, pointes posées sur la peau
 	const L: Meche[] = ([[-0.6, 0.17, 0.105], [-0.42, 0.24, 0.125], [-0.2, 0.19, 0.12], [0.04, 0.27, 0.135], [0.25, 0.2, 0.12], [0.4, 0.13, 0.105]] as const).map(([x, y, r]) => ({a: [x * 0.7 - 0.1, 0.62, 0.36], b: [x - 0.04, 0.64, 0.8], c: [x + 0.19, y, 0.612], r, ra: 0.06, lisse: true}));
@@ -150,7 +154,7 @@ const bol = (): Meche[] => {
 };
 const MAT_BLOND = cheveux("#fff0c0", 0.52);
 uni("edGarcon", "#2f66c4", "#b99a6e"); const BLEU = "#2f66c4";
-const colRoule = () => mailler((x, y, z) => {const a = Math.atan2(x, z), R = Math.pow(Math.pow(Math.abs(x) / 0.72, 3.4) + Math.pow(Math.abs(z) / 0.62, 3.4), 1 / 3.4); return Math.hypot((R - 1) * 0.66, y * 0.8) - 0.16 - 0.014 * Math.cos(a * 34);}, [-1.1, -0.35, -1.0], [1.1, 0.35, 1.0], 0.022);
+export const colRoule = () => mailler((x, y, z) => {const a = Math.atan2(x, z), R = Math.pow(Math.pow(Math.abs(x) / 0.72, 3.4) + Math.pow(Math.abs(z) / 0.62, 3.4), 1 / 3.4); return Math.hypot((R - 1) * 0.66, y * 0.8) - 0.16 - 0.014 * Math.cos(a * 34);}, [-1.1, -0.35, -1.0], [1.1, 0.35, 1.0], 0.022);
 export const Garcon: React.FC<PersoProps> = (p) => (<Corps {...p} corpsK={0.82} taille={0.32} kx={1.04} modele="edGarcon" manche={BLEU} main="#f3c6a4" poignet={etoffe("#f4e8d0", 0.4)} bas="#b99a6e"
 	v={{...sousVisage, peau: "#f3c6a4", iris: "#3f7fd0", sourcil: "#a8742e", encreSourcil: "#a8742e", bouche: {...BOUCHES.neutre.fermee, w: 100, coin: 22, haut: 20, bas: 20}, ombre: 0.34, joues: 1.2, taches: true, yeux: {genre: "propre", forme: 3, ouvre: 0.3, pli: 0.55, r: 1.02}, trait: [-206, 0, 24, 18], regard: [-0.1, 0.05]}}
 	coiffe={<M g={geoCheveux("bol", bol, {front: (x) => 0.34 - 0.08 * x, cote: 0.02, nuque: -0.16, ep: 0.075, bord: 0.05, racine: 0.07, peigne: (x, y, z) => sillons(Math.atan2(x, z + 0.18) - 0.5 * (0.7 - y), 17, 0.012), bas: "#a8742e", haut: "#f0c869", pas: 0.02, k: 0.03, ymin: -0.7})} m={MAT_BLOND} />}

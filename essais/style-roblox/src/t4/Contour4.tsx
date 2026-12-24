@@ -13,15 +13,20 @@ import React, {useLayoutEffect, useRef} from "react";
 import {useFrame, useThree} from "@react-three/fiber";
 import * as THREE from "three";
 
-export type OptsContour = {/** épaisseur en pixels de l'image finale (défaut 4 à 1080 × 1920) */ px?: number; /** couleur (défaut noir) */ c?: string};
+export type OptsContour = {/** épaisseur en pixels de l'image finale (défaut 4 à 1080 × 1920) */ px?: number; /** couleur (défaut noir) */ c?: string;
+	/** (22/12/2026, a55, « quand les personnages ne sont pas zoomés les contours sont très gros ») épaisseur maximale en unités du monde :
+	 *  de près le trait fait `px` pixels, de loin il rétrécit avec le personnage. Absent = même épaisseur à toute distance. */ monde?: number;
+	/** plancher en pixels quand `monde` est donné (défaut 1,2) : le trait ne scintille pas au loin */ pxMin?: number;
+	/** hauteur d'image pour laquelle `px` est donné (1920) : un brouillon à demi-résolution garde les proportions du rendu final. Absent = pixels réels. */ base?: number};
 
 const VERT = /* glsl */ `
-uniform float px, hEcran;
+uniform float px, hEcran, monde, pxMin;
 attribute vec3 nContour;
 void main() {
 	vec4 mv = modelViewMatrix * vec4(position, 1.0);
 	vec3 n = normalize(normalMatrix * nContour);
 	float k = px * 2.0 * max(0.05, -mv.z) / (hEcran * projectionMatrix[1][1]);
+	if (monde > 0.0) k = max(min(k, monde), k * pxMin / px);
 	mv.xyz += n * k;
 	gl_Position = projectionMatrix * mv;
 }`;
@@ -30,12 +35,12 @@ uniform vec3 couleur;
 void main() {gl_FragColor = vec4(couleur, 1.0);}`;
 
 const MATS = new Map<string, THREE.ShaderMaterial>();
-const matContour = (px: number, c: string) => {
-	const k = `${px}-${c}`;
+const matContour = (px: number, c: string, monde = 0, pxMin = 1.2, base = 0) => {
+	const k = `${px}-${c}-${monde}-${pxMin}-${base}`;
 	let m = MATS.get(k);
 	if (!m) {
 		m = new THREE.ShaderMaterial({vertexShader: VERT, fragmentShader: FRAG, side: THREE.BackSide, fog: false, toneMapped: false,
-			uniforms: {px: {value: px}, hEcran: {value: 1920}, couleur: {value: new THREE.Color(c)}}});
+			uniforms: {px: {value: px}, hEcran: {value: 1920}, monde: {value: monde}, pxMin: {value: pxMin}, couleur: {value: new THREE.Color(c)}}});
 		m.userData.contour4 = true;
 		MATS.set(k, m);
 	}
@@ -85,7 +90,7 @@ const geoCoque = (g: THREE.BufferGeometry): THREE.BufferGeometry | null => {
 	return res;
 };
 
-const eligible = (m: THREE.Mesh) => {
+export const eligible = (m: THREE.Mesh) => {
 	if (!(m as any).isMesh || (m as any).isInstancedMesh || m.userData.coqueContour4) return false;
 	const L = (Array.isArray(m.material) ? m.material : [m.material]) as THREE.Material[];
 	if (!L.length) return false;
@@ -98,8 +103,8 @@ const eligible = (m: THREE.Mesh) => {
 const _rien = () => {};
 /** Pose ou met à jour la coque de chaque maillage éligible sous `racine`. */
 export const synchroniserContour = (racine: THREE.Object3D, o: OptsContour, hEcran: number) => {
-	const mat = matContour(o.px ?? 4, o.c ?? "#000000");
-	mat.uniforms.hEcran.value = hEcran;
+	const mat = matContour(o.px ?? 4, o.c ?? "#000000", o.monde, o.pxMin, o.base);
+	mat.uniforms.hEcran.value = o.base ?? hEcran;
 	const cibles: THREE.Mesh[] = [];
 	racine.traverse((x) => {if (eligible(x as THREE.Mesh)) cibles.push(x as THREE.Mesh);});
 	for (const m of cibles) {

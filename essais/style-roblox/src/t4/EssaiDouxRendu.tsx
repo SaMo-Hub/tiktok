@@ -86,6 +86,8 @@ export const RenduDoux: React.FC<RenduProps> = (p) => {
 		};
 	}, [gl]);
 
+	// plan suivant : rend au GPU les cibles et les cartes d'ombre de celui-ci
+	React.useEffect(() => () => {[R.passe, R.somme, R.a, R.b, R.c, R.d, R.copie, R.env].forEach((c) => c?.dispose()); [J.fond, J.avant].forEach((j) => [j.soleil, j.ciel].forEach((l) => l.shadow.map?.dispose()));}, [R, J]);
 	useFrame(() => {
 		const regler = (j: Jeu, pl: Plan, near: number, far: number) => {
 			j.cam.fov = pl.fov; j.cam.aspect = R.w / R.h; j.cam.near = near; j.cam.far = far; j.cam.position.set(...pl.de); j.cam.up.set(0, 1, 0); j.cam.lookAt(...pl.vers); if (pl.roulis) j.cam.rotateZ(THREE.MathUtils.degToRad(pl.roulis)); j.cam.updateMatrixWorld();
